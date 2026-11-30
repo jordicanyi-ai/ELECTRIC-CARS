@@ -38,7 +38,7 @@ function renderMotoBrandProfile() {
 function minimumMotoLicense(moto) {
     if (moto.versions?.some(version => version.licenses)) return 'AM o A1, según versión';
     const license = ['AM', 'A1', 'A2', 'A'].find(value => moto.licenses?.includes(value));
-    if (license === 'AM') return 'AM · Ciclomotor';
+    if (license === 'AM') return moto.category === 'Cuadriciclo ligero' ? 'AM · Desde 15 años' : 'AM · Ciclomotor';
     return license || 'Consultar';
 }
 function motoCarLicense(moto) {

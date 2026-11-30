@@ -16972,6 +16972,7 @@ const carsData = [
     "charging": "Toma doméstica de 230 V · 4 h (0–100 %)",
     "description": "El cuadriciclo eléctrico de Citroën para desplazamientos cortos. Mide 2,46 m, tiene dos plazas y su velocidad máxima es de 45 km/h. Su batería se recarga en una toma doméstica.",
     "highlights": [
+      "Permiso mínimo en España: AM desde los 15 años. También son válidos el AM limitado a triciclos y cuadriciclos ligeros y los permisos A1, A2, A y B.",
       "75 km de autonomía homologada en el ciclo WMTC.",
       "63 litros de almacenamiento delante del asiento del pasajero.",
       "El Ami Buggy añade un techo de lona practicable y sustituye las puertas por estructuras tubulares."
@@ -17081,7 +17082,8 @@ const carsData = [
       "https://www.citroen.es/vehiculos-citroen/ami.html?journey=cash",
       "https://store.citroen.es/ami/pro/ami-buggy?journey=cash",
       "https://www.citroen.es/content/dam/citroen/spain/pdf/ami/caracteristicas-tecnicas-ami.pdf",
-      "https://service.citroen.com/ACddb/Battery_Report_Citroen.pdf"
+      "https://service.citroen.com/ACddb/Battery_Report_Citroen.pdf",
+      "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/clases-de-permisos-de-conducir/"
     ],
     "dataStatus": {
       "checkedAt": "30/11/2026",
