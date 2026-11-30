@@ -17434,25 +17434,83 @@ const carsData = [
     "brand": "Peugeot",
     "model": "E-308 SW",
     "type": "Familiar",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "444 km WLTP",
-    "minRangeVal": 444,
+    "seats": 5,
+    "priceMin": 39440,
+    "priceMax": 44900,
+    "priceText": "39.440–44.900 €",
+    "rangeText": "441–444 km WLTP",
+    "minRangeVal": 441,
     "maxRangeVal": 444,
-    "batteryText": "58 kWh",
+    "batteryText": "58,3 kWh",
     "powerText": "156 CV",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Carrocería familiar. Validar la autonomía con el PDF de homologación de la versión SW.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
+    "trunk": 505,
+    "acceleration": "9,5 s",
+    "dimensions": "4.636 × 1.852 × 1.454 mm",
+    "charging": "100 kW CC · 11 kW CA",
+    "description": "El familiar eléctrico de Peugeot. Es 27 cm más largo que el E-308 de cinco puertas y su maletero gana 144 litros, hasta los 505. La actualización de 2026 combina el motor de 156 CV con una batería de 58,3 kWh.",
+    "highlights": [
+      "Maletero de 505 litros VDA en la versión eléctrica.",
+      "Autonomía homologada de 441 a 444 km según configuración.",
+      "Carga rápida del 20 al 80 % en 32 minutos, según Peugeot."
+    ],
+    "considerations": [
+      "Mide 4,64 m de largo.",
+      "La capacidad del maletero corresponde a la versión eléctrica y varía en las otras motorizaciones del 308 SW."
+    ],
+    "idealFor": [
+      "Viajes familiares con equipaje",
+      "Quien busca un familiar eléctrico de cinco plazas"
+    ],
+    "trims": [
+      {
+        "name": "Style",
+        "price": "39.440 €",
+        "priceValue": 39440,
+        "battery": "58,3 kWh brutos · 55 kWh útiles",
+        "batteryType": "NMC811",
+        "power": "156 CV (115 kW)",
+        "range": "441–444 km WLTP según configuración",
+        "weightKg": 1783,
+        "accel": "9,5 s",
+        "charging": "100 kW CC · 11 kW CA"
+      },
+      {
+        "name": "Allure Plus",
+        "price": "40.430 €",
+        "priceValue": 40430,
+        "battery": "58,3 kWh brutos · 55 kWh útiles",
+        "batteryType": "NMC811",
+        "power": "156 CV (115 kW)",
+        "range": "441–444 km WLTP según configuración",
+        "weightKg": 1783,
+        "accel": "9,5 s",
+        "charging": "100 kW CC · 11 kW CA"
+      },
+      {
+        "name": "GT Plus",
+        "price": "42.800 €",
+        "priceValue": 42800,
+        "battery": "58,3 kWh brutos · 55 kWh útiles",
+        "batteryType": "NMC811",
+        "power": "156 CV (115 kW)",
+        "range": "441–444 km WLTP según configuración",
+        "weightKg": 1783,
+        "accel": "9,5 s",
+        "charging": "100 kW CC · 11 kW CA"
+      },
+      {
+        "name": "GT Exclusive",
+        "price": "44.900 €",
+        "priceValue": 44900,
+        "battery": "58,3 kWh brutos · 55 kWh útiles",
+        "batteryType": "NMC811",
+        "power": "156 CV (115 kW)",
+        "range": "441–444 km WLTP según configuración",
+        "weightKg": 1783,
+        "accel": "9,5 s",
+        "charging": "100 kW CC · 11 kW CA"
+      }
+    ],
     "images": [
       "img/cars/peugeot-e-308-sw/peugeot-e-308-sw_01.webp",
       "img/cars/peugeot-e-308-sw/peugeot-e-308-sw_02.webp",
@@ -17463,7 +17521,32 @@ const carsData = [
       "img/cars/peugeot-e-308-sw/peugeot-e-308-sw_07.webp",
       "img/cars/peugeot-e-308-sw/peugeot-e-308-sw_08.webp"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Azul Ingaro",
+        "hex": "#31577b"
+      },
+      {
+        "name": "Blanco Okenite",
+        "hex": "#e9e7e1"
+      },
+      {
+        "name": "Gris Artense",
+        "hex": "#9b9fa3"
+      },
+      {
+        "name": "Gris Selenium",
+        "hex": "#777a7b"
+      },
+      {
+        "name": "Negro Perla Nera",
+        "hex": "#232325"
+      },
+      {
+        "name": "Rojo Elixir",
+        "hex": "#aa2839"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -17474,14 +17557,40 @@ const carsData = [
       "logo": "img/brands/peugeot.png",
       "group": "Stellantis"
     },
-    "brandUrl": "https://www.peugeot.es/",
+    "brandUrl": "https://www.peugeot.es/gama/nuevo-peugeot-308-sw/electrico.html",
     "sources": [
-      "https://www.peugeot.es/gama/nuevo-peugeot-308-sw/electrico.html"
+      "https://www.peugeot.es/gama/nuevo-peugeot-308-sw/electrico.html",
+      "https://www.peugeot.es/content/dam/peugeot/spain/pdf/equipamientos-y-caracteristicas/308-y-308-SW-equipamientos-caracteristicas.pdf",
+      "https://www.aramovil.es/coches/nuevos/peugeot/e-308/familiar-5-puertas/2025/?ref_brand=peugeot",
+      "https://www.carwow.es/peugeot/e-308-sw/ofertas",
+      "https://ev-database.org/car/3322/Peugeot-e-308-SW-58-kWh"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
-    }
+      "checkedAt": "30/11/2026",
+      "status": "Ficha de la carrocería familiar eléctrica del año modelo 2026. Peso en orden de marcha y autonomía según configuración."
+    },
+    "launchYear": 2026,
+    "weightKg": 1783,
+    "batteryType": "NMC811",
+    "frunkText": "Sin maletero delantero",
+    "warranty": {
+      "vehicle": "Peugeot Care: cobertura adicional hasta 8 años / 160.000 km, según mantenimiento y condiciones del programa",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de capacidad",
+      "source": "https://www.peugeot.es/gama/nuevo-peugeot-308-sw/electrico.html"
+    },
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP recomendado en España, con IVA, sin ofertas, financiación ni ayudas, según Peugeot Aramovil y Carwow."
+    },
+    "chargingInfo": {
+      "dcMax": "100 kW",
+      "acMax": "11 kW trifásica",
+      "fastChargeText": "20–80 % en 32 min, según Peugeot",
+      "connector": "CCS2"
+    },
+    "colorAvailability": "Colores del catálogo español. Disponibilidad según acabado."
   },
   {
     "id": 107,
