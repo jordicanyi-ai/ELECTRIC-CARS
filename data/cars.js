@@ -17272,25 +17272,83 @@ const carsData = [
     "brand": "Peugeot",
     "model": "E-308",
     "type": "Compacto",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "450 km WLTP",
-    "minRangeVal": 450,
+    "seats": 5,
+    "priceMin": 38540,
+    "priceMax": 44000,
+    "priceText": "38.540–44.000 €",
+    "rangeText": "447–450 km WLTP",
+    "minRangeVal": 447,
     "maxRangeVal": 450,
-    "batteryText": "58 kWh",
+    "batteryText": "58,3 kWh",
     "powerText": "156 CV",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Compacto de cinco puertas. Datos de la generación actualizada.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
+    "trunk": 361,
+    "acceleration": "9,3 s",
+    "dimensions": "4.367 × 1.852 × 1.454 mm",
+    "charging": "100 kW CC · 11 kW CA",
+    "description": "El compacto eléctrico de cinco puertas de Peugeot, diseñado y ensamblado en Francia. La actualización de 2026 combina el motor de 156 CV con una batería de 58,3 kWh y conserva el puesto de conducción i-Cockpit.",
+    "highlights": [
+      "Maletero de 361 litros en la carrocería de cinco puertas.",
+      "447–450 km WLTP, según configuración.",
+      "Carga rápida del 20 al 80 % en 32 minutos, según Peugeot."
+    ],
+    "considerations": [
+      "El volante pequeño puede tapar parte del cuadro según la posición de conducción.",
+      "El Style tuvo un precio promocional al contado de 37.440 € hasta el 30/11/2026."
+    ],
+    "idealFor": [
+      "Trayectos diarios y viajes ocasionales",
+      "Quien busca un compacto eléctrico de cinco puertas"
+    ],
+    "trims": [
+      {
+        "name": "Style",
+        "price": "38.540 €",
+        "priceValue": 38540,
+        "battery": "58,3 kWh brutos · 55 kWh útiles",
+        "batteryType": "NMC811",
+        "power": "156 CV (115 kW)",
+        "range": "447–450 km WLTP según configuración",
+        "weightKg": 1749,
+        "accel": "9,3 s",
+        "charging": "100 kW CC · 11 kW CA"
+      },
+      {
+        "name": "Allure Plus",
+        "price": "39.530 €",
+        "priceValue": 39530,
+        "battery": "58,3 kWh brutos · 55 kWh útiles",
+        "batteryType": "NMC811",
+        "power": "156 CV (115 kW)",
+        "range": "447–450 km WLTP según configuración",
+        "weightKg": 1749,
+        "accel": "9,3 s",
+        "charging": "100 kW CC · 11 kW CA"
+      },
+      {
+        "name": "GT Plus",
+        "price": "41.900 €",
+        "priceValue": 41900,
+        "battery": "58,3 kWh brutos · 55 kWh útiles",
+        "batteryType": "NMC811",
+        "power": "156 CV (115 kW)",
+        "range": "447–450 km WLTP según configuración",
+        "weightKg": 1749,
+        "accel": "9,3 s",
+        "charging": "100 kW CC · 11 kW CA"
+      },
+      {
+        "name": "GT Exclusive",
+        "price": "44.000 €",
+        "priceValue": 44000,
+        "battery": "58,3 kWh brutos · 55 kWh útiles",
+        "batteryType": "NMC811",
+        "power": "156 CV (115 kW)",
+        "range": "447–450 km WLTP según configuración",
+        "weightKg": 1749,
+        "accel": "9,3 s",
+        "charging": "100 kW CC · 11 kW CA"
+      }
+    ],
     "images": [
       "img/cars/peugeot-e-308/peugeot-e-308_01.webp",
       "img/cars/peugeot-e-308/peugeot-e-308_02.webp",
@@ -17301,7 +17359,32 @@ const carsData = [
       "img/cars/peugeot-e-308/peugeot-e-308_07.webp",
       "img/cars/peugeot-e-308/peugeot-e-308_08.webp"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Azul Lagoa",
+        "hex": "#176666"
+      },
+      {
+        "name": "Blanco Okenite",
+        "hex": "#e9e7e1"
+      },
+      {
+        "name": "Gris Artense",
+        "hex": "#9b9fa3"
+      },
+      {
+        "name": "Gris Selenium",
+        "hex": "#777a7b"
+      },
+      {
+        "name": "Negro Perla Nera",
+        "hex": "#232325"
+      },
+      {
+        "name": "Rojo Elixir",
+        "hex": "#aa2839"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -17312,14 +17395,39 @@ const carsData = [
       "logo": "img/brands/peugeot.png",
       "group": "Stellantis"
     },
-    "brandUrl": "https://www.peugeot.es/",
+    "brandUrl": "https://www.peugeot.es/gama/nuevo-peugeot-308/electrico.html",
     "sources": [
-      "https://www.peugeot.es/gama/nuevo-peugeot-308/electrico.html"
+      "https://www.peugeot.es/gama/nuevo-peugeot-308/electrico.html",
+      "https://www.peugeot.es/content/dam/peugeot/spain/pdf/equipamientos-y-caracteristicas/308-y-308-SW-equipamientos-caracteristicas.pdf",
+      "https://www.carwow.es/peugeot/e-308",
+      "https://ev-database.org/car/3321/Peugeot-e-308-58-kWh"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
-    }
+      "checkedAt": "30/11/2026",
+      "status": "Ficha de la berlina de cinco puertas del año modelo 2026. Peso en orden de marcha. Autonomía según configuración."
+    },
+    "launchYear": 2026,
+    "weightKg": 1749,
+    "batteryType": "NMC811",
+    "frunkText": "Sin maletero delantero",
+    "warranty": {
+      "vehicle": "Peugeot Care: cobertura adicional hasta 8 años / 160.000 km, según mantenimiento y condiciones del programa",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de capacidad",
+      "source": "https://www.peugeot.es/gama/nuevo-peugeot-308/electrico.html"
+    },
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP de referencia por acabado en España según Carwow, sin ofertas, financiación ni ayudas. Peugeot publicó 37.440 € al contado para Style en una promoción válida hasta el 30/11/2026."
+    },
+    "chargingInfo": {
+      "dcMax": "100 kW",
+      "acMax": "11 kW trifásica",
+      "fastChargeText": "20–80 % en 32 min, según Peugeot",
+      "connector": "CCS2"
+    },
+    "colorAvailability": "Colores del catálogo español. Disponibilidad según acabado."
   },
   {
     "id": 106,
