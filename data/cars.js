@@ -16428,25 +16428,91 @@ const carsData = [
     "brand": "Citroën",
     "model": "ë-Berlingo Van",
     "type": "Furgoneta de carga",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "Por confirmar",
-    "minRangeVal": null,
-    "maxRangeVal": null,
-    "batteryText": "42 kWh",
-    "powerText": "Por confirmar",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "La ficha técnica desde octubre de 2026 recoge una talla M FIRST de 42 kWh. Confirmar el resto de variantes y sus autonomías combinadas por talla.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
+    "seats": "2–3 (5 en doble cabina)",
+    "priceMin": 27290,
+    "priceMax": 29490,
+    "priceText": "27.290–29.490 €",
+    "rangeText": "269–337 km WLTP",
+    "minRangeVal": 269,
+    "maxRangeVal": 337,
+    "batteryText": "42 / 50 kWh",
+    "powerText": "136 CV",
+    "trunk": 3300,
+    "acceleration": "11,2 s (50 kWh)",
+    "dimensions": "4.403 mm (M) / 4.753 mm (XL) de largo",
+    "charging": "100 kW CC · 11 kW CA con cargador trifásico",
+    "description": "La furgoneta eléctrica compacta de Citroën para reparto y oficios. Se ofrece en dos longitudes, M y XL, y también en XL con doble cabina de cinco plazas. Las versiones First montan 42 kWh y las Plus y Max, 50 kWh.",
+    "highlights": [
+      "Volumen de carga de 3,3 m³ en M y 3,9 m³ en XL. Con Extenso: 3,8 y 4,4 m³, respectivamente.",
+      "El furgón M First ofrece 745 kg de carga útil según la ficha técnica española.",
+      "Las dos baterías admiten carga rápida de 100 kW."
+    ],
+    "considerations": [
+      "La doble cabina XL homologa 325 km WLTP y ofrece menos espacio de carga con la segunda fila en uso.",
+      "La química LFP está documentada para la batería de 50 kWh. La de 42 kWh no está especificada en las fuentes consultadas."
+    ],
+    "idealFor": [
+      "Reparto urbano",
+      "Profesionales que necesitan espacio de carga o cinco plazas"
+    ],
+    "trims": [
+      {
+        "name": "First M",
+        "price": "Consultar por versión",
+        "battery": "42 kWh",
+        "power": "136 CV (100 kW)",
+        "range": "271 km WLTP",
+        "rangeValue": 271,
+        "weightKg": 1685,
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "First XL",
+        "price": "Consultar por versión",
+        "battery": "42 kWh",
+        "power": "136 CV (100 kW)",
+        "range": "269 km WLTP",
+        "rangeValue": 269,
+        "weightKg": 1719,
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "Plus / Max M",
+        "price": "Consultar por versión",
+        "battery": "50 kWh",
+        "batteryType": "LFP",
+        "accel": "11,2 s",
+        "power": "136 CV (100 kW)",
+        "range": "337 km WLTP",
+        "rangeValue": 337,
+        "weightKg": 1782,
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "Plus / Max XL",
+        "price": "Consultar por versión",
+        "battery": "50 kWh",
+        "batteryType": "LFP",
+        "accel": "11,2 s",
+        "power": "136 CV (100 kW)",
+        "range": "332 km WLTP",
+        "rangeValue": 332,
+        "weightKg": 1820,
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "Plus XL · Doble cabina",
+        "price": "Consultar por versión",
+        "battery": "50 kWh",
+        "batteryType": "LFP",
+        "accel": "11,2 s",
+        "power": "136 CV (100 kW)",
+        "range": "325 km WLTP",
+        "rangeValue": 325,
+        "weightKg": 1895,
+        "charging": "100 kW CC"
+      }
+    ],
     "images": [
       "img/cars/citroen-e-berlingo-van/citroen-e-berlingo-van_01.webp",
       "img/cars/citroen-e-berlingo-van/citroen-e-berlingo-van_02.webp",
@@ -16457,7 +16523,24 @@ const carsData = [
       "img/cars/citroen-e-berlingo-van/citroen-e-berlingo-van_07.webp",
       "img/cars/citroen-e-berlingo-van/citroen-e-berlingo-van_08.webp"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Blanco Kaolin",
+        "hex": "#eeeef0"
+      },
+      {
+        "name": "Gris Acero",
+        "hex": "#85888a"
+      },
+      {
+        "name": "Negro Perla",
+        "hex": "#262628"
+      },
+      {
+        "name": "Azul Kiama",
+        "hex": "#53677a"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -16468,14 +16551,39 @@ const carsData = [
       "logo": "img/brands/citroen.png",
       "group": "Stellantis"
     },
-    "brandUrl": "https://www.citroen.es/",
+    "brandUrl": "https://www.citroen.es/vehiculos-citroen/comerciales/e-berlingo-van.html",
     "sources": [
-      "https://www.citroen.es/content/dam/citroen/spain/pdf/caracteristicas-tecnicas/CT_NUEVO_BERLINGO_VAN.pdf"
+      "https://www.citroen.es/content/dam/citroen/spain/pdf/caracteristicas-tecnicas/CT_NUEVO_BERLINGO_VAN.pdf",
+      "https://www.citroen.es/vehiculos-citroen/comerciales/e-berlingo-van.html",
+      "https://www.media.stellantis.com/fr-fr/download-model-document/167#page=32",
+      "https://www.grupoconcesur.es/furgonetas-nuevas/citroen/berlingo/electrico/"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
-    }
+      "checkedAt": "30/11/2026",
+      "status": "Autonomías y pesos de las variantes de referencia del catálogo español de octubre de 2026. Química de la batería de 42 kWh pendiente de confirmar."
+    },
+    "launchYear": 2024,
+    "weightKg": 1685,
+    "batteryType": "LFP (50 kWh) · 42 kWh por confirmar",
+    "frunkText": "Sin maletero delantero",
+    "warranty": {
+      "vehicle": "3 años de garantía legal para consumidores en España. Citroën We Care hasta 8 años / 160.000 km, sujeto al mantenimiento y a las condiciones del programa.",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de capacidad",
+      "source": "https://www.citroen.es/posventa/citroen-we-care.html"
+    },
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Referencias al contado de unidades de stock en Grupo Concesur para Van M, XL y XL doble cabina. Los anuncios no identifican la capacidad de batería de todas las unidades. Consultar disponibilidad y condiciones."
+    },
+    "chargingInfo": {
+      "dcMax": "100 kW",
+      "acMax": "11 kW con cargador trifásico",
+      "fastChargeText": "0–80 % en unos 30 min, según Citroën",
+      "connector": "CCS2"
+    },
+    "colorAvailability": "Disponibilidad según talla y acabado."
   },
   {
     "id": 101,
