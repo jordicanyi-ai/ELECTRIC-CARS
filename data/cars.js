@@ -16792,25 +16792,95 @@ const carsData = [
     "brand": "Citroën",
     "model": "ë-Jumper",
     "type": "Furgoneta de carga",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "424 km WLTP",
-    "minRangeVal": 424,
-    "maxRangeVal": 424,
+    "seats": 3,
+    "priceMin": 64372,
+    "priceMax": 67639,
+    "priceText": "64.372–67.639 €",
+    "rangeText": "356–409 km WLTP",
+    "minRangeVal": 356,
+    "maxRangeVal": 409,
     "batteryText": "110 kWh",
     "powerText": "270 CV",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Furgón grande. Datos de la gama de 110 kWh. Desglosar por longitud, altura y masa máxima.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
+    "trunk": 13000,
+    "acceleration": "Sin dato oficial publicado",
+    "dimensions": "5.998–6.363 × 2.050 × 2.612–2.850 mm",
+    "charging": "150 kW CC · 22 kW CA",
+    "description": "La furgoneta eléctrica más grande de Citroën. El furgón tiene tres plazas y se ofrece en tres tamaños de caja, de 13 a 17 m³, con una batería de 110 kWh y versiones de 3,5 o 4,25 t de masa máxima autorizada.",
+    "highlights": [
+      "El L3H2 ofrece 13 m³, el L3H3 15 m³ y el L4H3 17 m³.",
+      "Los furgones de 4,25 t admiten hasta 1.435 kg de carga útil según la configuración española.",
+      "Carga trifásica de 22 kW en CA y rápida de 150 kW en CC."
+    ],
+    "considerations": [
+      "Las autonomías de esta ficha corresponden a los furgones Max del catálogo técnico español.",
+      "La carga útil varía de 635 a 1.435 kg según la carrocería y la masa máxima autorizada."
+    ],
+    "idealFor": [
+      "Distribución de mercancías voluminosas",
+      "Profesionales que necesitan una caja de hasta 17 m³"
+    ],
+    "trims": [
+      {
+        "name": "Max L3H2 · 3,5 t · 13 m³",
+        "price": "64.372 €",
+        "priceValue": 64372,
+        "battery": "110 kWh",
+        "batteryType": "NMC",
+        "power": "270 CV (200 kW)",
+        "range": "378 km WLTP",
+        "rangeValue": 378,
+        "weightKg": 2865,
+        "charging": "150 kW CC · 22 kW CA"
+      },
+      {
+        "name": "Max L3H3 · 3,5 t · 15 m³",
+        "price": "65.461 €",
+        "priceValue": 65461,
+        "battery": "110 kWh",
+        "batteryType": "NMC",
+        "power": "270 CV (200 kW)",
+        "range": "358 km WLTP",
+        "rangeValue": 358,
+        "weightKg": 2890,
+        "charging": "150 kW CC · 22 kW CA"
+      },
+      {
+        "name": "Max L4H3 · 3,5 t · 17 m³",
+        "price": "66.550 €",
+        "priceValue": 66550,
+        "battery": "110 kWh",
+        "batteryType": "NMC",
+        "power": "270 CV (200 kW)",
+        "range": "356 km WLTP",
+        "rangeValue": 356,
+        "weightKg": 2940,
+        "charging": "150 kW CC · 22 kW CA"
+      },
+      {
+        "name": "Max L3H3 · 4,25 t · 15 m³",
+        "price": "66.550 €",
+        "priceValue": 66550,
+        "battery": "110 kWh",
+        "batteryType": "NMC",
+        "power": "270 CV (200 kW)",
+        "range": "409 km WLTP",
+        "rangeValue": 409,
+        "weightKg": 2890,
+        "charging": "150 kW CC · 22 kW CA"
+      },
+      {
+        "name": "Max L4H3 · 4,25 t · 17 m³",
+        "price": "67.639 €",
+        "priceValue": 67639,
+        "battery": "110 kWh",
+        "batteryType": "NMC",
+        "power": "270 CV (200 kW)",
+        "range": "406 km WLTP",
+        "rangeValue": 406,
+        "weightKg": 2940,
+        "charging": "150 kW CC · 22 kW CA"
+      }
+    ],
     "images": [
       "img/cars/citroen-e-jumper/citroen-e-jumper_01.webp",
       "img/cars/citroen-e-jumper/citroen-e-jumper_02.webp",
@@ -16821,7 +16891,24 @@ const carsData = [
       "img/cars/citroen-e-jumper/citroen-e-jumper_07.webp",
       "img/cars/citroen-e-jumper/citroen-e-jumper_08.webp"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Blanco Kaolin",
+        "hex": "#eeeef0"
+      },
+      {
+        "name": "Gris Iron",
+        "hex": "#656a6f"
+      },
+      {
+        "name": "Gris Steel",
+        "hex": "#a1a5a9"
+      },
+      {
+        "name": "Gris Grafito",
+        "hex": "#45474b"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -16832,14 +16919,38 @@ const carsData = [
       "logo": "img/brands/citroen.png",
       "group": "Stellantis"
     },
-    "brandUrl": "https://www.citroen.es/",
+    "brandUrl": "https://www.citroen.es/vehiculos-citroen/comerciales/e-jumper.html",
     "sources": [
-      "https://www.citroen.es/vehiculos-citroen/comerciales/e-jumper.html"
+      "https://www.citroen.es/vehiculos-citroen/comerciales/e-jumper.html",
+      "https://www.citroen.es/content/dam/citroen/spain/pdf/caracteristicas-tecnicas/CT_Jumper.pdf",
+      "https://www.citroen.de/content/dam/citroen/germany/b2b/pricelist-brochure/Preisliste-Citroen-e-Jumper-Kastenwagen-18.03.2026.pdf",
+      "https://www.coches.net/s/citroen/jumper/"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
-    }
+      "checkedAt": "30/11/2026",
+      "status": "Ficha de los furgones de 200 kW del catálogo español de marzo de 2026. Potencia comercial de Citroën España: 270 CV."
+    },
+    "launchYear": 2024,
+    "weightKg": 2865,
+    "batteryType": "NMC",
+    "frunkText": "Sin maletero delantero",
+    "warranty": {
+      "vehicle": "3 años de garantía legal para consumidores en España. Citroën We Care hasta 8 años / 160.000 km, sujeto al mantenimiento y a las condiciones del programa.",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de capacidad",
+      "source": "https://www.citroen.es/posventa/citroen-we-care.html"
+    },
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP de referencia por carrocería y masa máxima en España según Coches.net, sin aplicar promociones ni ayudas."
+    },
+    "chargingInfo": {
+      "dcMax": "150 kW",
+      "acMax": "22 kW trifásica",
+      "connector": "CCS2"
+    },
+    "colorAvailability": "Colores anunciados por Citroën España. Disponibilidad según carrocería."
   },
   {
     "id": 103,
