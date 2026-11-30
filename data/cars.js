@@ -16621,25 +16621,100 @@ const carsData = [
     "brand": "Citroën",
     "model": "ë-Jumpy",
     "type": "Furgoneta de carga",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "230 / 330 km WLTP",
-    "minRangeVal": 230,
-    "maxRangeVal": 330,
-    "batteryText": "50 / 75 kWh",
-    "powerText": "Por confirmar",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Furgoneta mediana en tallas M y XL. Valores de la ficha profesional enlazada. Contrastar con la gama del año-modelo actual antes de publicar.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
+    "seats": "3 (6 en doble cabina)",
+    "priceMin": 47283,
+    "priceMax": 54241,
+    "priceText": "47.283–54.241 €",
+    "rangeText": "227–360 km WLTP",
+    "minRangeVal": 227,
+    "maxRangeVal": 360,
+    "batteryText": "49 / 75 kWh",
+    "powerText": "136 CV",
+    "trunk": 5300,
+    "acceleration": "10,5–13,6 s",
+    "dimensions": "4.981–5.331 × 1.924 × 1.910 mm",
+    "charging": "100 kW CC · 11 kW CA",
+    "description": "La furgoneta eléctrica mediana de Citroën, entre la ë-Berlingo Van y la ë-Jumper. El furgón tiene tres plazas y se ofrece en tallas M y XL. La doble cabina fija añade una segunda fila y lleva la batería de 75 kWh.",
+    "highlights": [
+      "El furgón M ofrece 5,3 m³ y el XL, 6,1 m³. Con Moduwork, 5,8 y 6,6 m³, respectivamente.",
+      "El furgón M de 75 kWh homologa 360 km WLTP.",
+      "La gama admite carga rápida de 100 kW CC y carga trifásica de 11 kW CA."
+    ],
+    "considerations": [
+      "La dupla de baterías ofrece 42 o 69 kWh útiles.",
+      "La doble cabina fija tiene seis plazas y reduce el espacio de carga.",
+      "Los PVP publicados son referencias de tarifa para los furgones."
+    ],
+    "idealFor": [
+      "Distribución urbana y regional",
+      "Profesionales que necesitan cargar material y llevar un equipo de trabajo"
+    ],
+    "trims": [
+      {
+        "name": "Furgón M · 49 kWh",
+        "price": "47.283 €",
+        "priceValue": 47283,
+        "battery": "49 kWh brutos · 42 kWh útiles",
+        "batteryType": "NMC811",
+        "power": "136 CV (100 kW)",
+        "range": "228 km WLTP",
+        "rangeValue": 228,
+        "weightKg": 1920,
+        "accel": "10,5–12,7 s",
+        "charging": "100 kW CC · 11 kW CA"
+      },
+      {
+        "name": "Furgón XL · 49 kWh",
+        "price": "48.191 €",
+        "priceValue": 48191,
+        "battery": "49 kWh brutos · 42 kWh útiles",
+        "batteryType": "NMC811",
+        "power": "136 CV (100 kW)",
+        "range": "227 km WLTP",
+        "rangeValue": 227,
+        "weightKg": 1942,
+        "accel": "10,5–12,7 s",
+        "charging": "100 kW CC · 11 kW CA"
+      },
+      {
+        "name": "Furgón M · 75 kWh",
+        "price": "53.333 €",
+        "priceValue": 53333,
+        "battery": "75 kWh brutos · 69 kWh útiles",
+        "batteryType": "NMC622",
+        "power": "136 CV (100 kW)",
+        "range": "360 km WLTP",
+        "rangeValue": 360,
+        "weightKg": 2095,
+        "accel": "11,2–13,6 s",
+        "charging": "100 kW CC · 11 kW CA"
+      },
+      {
+        "name": "Furgón XL · 75 kWh",
+        "price": "54.241 €",
+        "priceValue": 54241,
+        "battery": "75 kWh brutos · 69 kWh útiles",
+        "batteryType": "NMC622",
+        "power": "136 CV (100 kW)",
+        "range": "357 km WLTP",
+        "rangeValue": 357,
+        "weightKg": 2127,
+        "accel": "11,2–13,6 s",
+        "charging": "100 kW CC · 11 kW CA"
+      },
+      {
+        "name": "Doble cabina fija M · 75 kWh",
+        "price": "Consultar tarifa",
+        "battery": "75 kWh brutos · 69 kWh útiles",
+        "batteryType": "NMC622",
+        "power": "136 CV (100 kW)",
+        "range": "351 km WLTP",
+        "rangeValue": 351,
+        "weightKg": 2238,
+        "accel": "11,2–13,6 s",
+        "charging": "100 kW CC · 11 kW CA"
+      }
+    ],
     "images": [
       "img/cars/citroen-e-jumpy/citroen-e-jumpy_01.webp",
       "img/cars/citroen-e-jumpy/citroen-e-jumpy_02.webp",
@@ -16650,7 +16725,24 @@ const carsData = [
       "img/cars/citroen-e-jumpy/citroen-e-jumpy_07.webp",
       "img/cars/citroen-e-jumpy/citroen-e-jumpy_08.webp"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Blanco Kaolin",
+        "hex": "#eeeef0"
+      },
+      {
+        "name": "Gris Artense",
+        "hex": "#9b9fa3"
+      },
+      {
+        "name": "Negro Perla Nera",
+        "hex": "#232325"
+      },
+      {
+        "name": "Gris Titanio",
+        "hex": "#5e6263"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -16661,14 +16753,39 @@ const carsData = [
       "logo": "img/brands/citroen.png",
       "group": "Stellantis"
     },
-    "brandUrl": "https://www.citroen.es/",
+    "brandUrl": "https://www.citroen.es/vehiculos-citroen/comerciales/e-jumpy.html",
     "sources": [
-      "https://profesionales.citroen.es/vehiculos-citroen/jumpy-e-jumpy/electrico.html"
+      "https://profesionales.citroen.es/vehiculos-citroen/jumpy-e-jumpy/electrico.html",
+      "https://www.citroen.es/vehiculos-citroen/comerciales/e-jumpy.html",
+      "https://www.citroen.es/content/dam/citroen/spain/pdf/caracteristicas-tecnicas/CT_Jumpy.pdf",
+      "https://www.citroen.de/content/dam/citroen/germany/b2c/pricelists/05-26/Preisliste_Citroen_Jumpy_30-04-2026.pdf",
+      "https://www.carwow.es/citroen/e-jumpy/ofertas"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
-    }
+      "checkedAt": "30/11/2026",
+      "status": "Autonomías de las configuraciones First de la ficha técnica española de noviembre de 2026. Rangos de aceleración y química por batería según documentación técnica Citroën."
+    },
+    "launchYear": 2024,
+    "weightKg": 1920,
+    "batteryType": "NMC",
+    "frunkText": "Sin maletero delantero",
+    "warranty": {
+      "vehicle": "3 años de garantía legal para consumidores en España. Citroën We Care hasta 8 años / 160.000 km, sujeto al mantenimiento y a las condiciones del programa.",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de capacidad",
+      "source": "https://www.citroen.es/posventa/citroen-we-care.html"
+    },
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP de referencia para los furgones en España, sin ofertas, financiación ni ayudas, según Carwow. Precio de la doble cabina pendiente de verificar."
+    },
+    "chargingInfo": {
+      "dcMax": "100 kW",
+      "acMax": "11 kW trifásica",
+      "connector": "CCS2"
+    },
+    "colorAvailability": "Colores anunciados por Citroën España. Disponibilidad según acabado."
   },
   {
     "id": 102,
