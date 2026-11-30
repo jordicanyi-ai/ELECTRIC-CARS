@@ -16957,27 +16957,91 @@ const carsData = [
     "brand": "Citroën",
     "model": "Ami",
     "type": "Cuadriciclo ligero",
-    "underReview": true,
     "seats": 2,
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
+    "priceMin": 7990,
+    "priceMax": 9590,
+    "priceText": "7.990–9.590 €",
     "rangeText": "75 km WMTC",
-    "minRangeVal": null,
-    "maxRangeVal": null,
+    "minRangeVal": 75,
+    "maxRangeVal": 75,
     "batteryText": "5,4 kWh",
-    "powerText": "8 (6 kW)",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Sin carga rápida",
-    "description": "Dos plazas, 45 km/h. Ami Outdoor es un acabado del cuadriciclo.",
-    "highlights": [],
-    "considerations": [
-      "9.090 € Ami Outdoor, tarifa de octubre de 2026. Pendiente de precio vigente."
+    "powerText": "8 CV (6 kW)",
+    "trunk": 63,
+    "acceleration": "10 s (0–45 km/h)",
+    "dimensions": "2.460 × 1.390 × 1.520 mm",
+    "charging": "Toma doméstica de 230 V · 4 h (0–100 %)",
+    "description": "El cuadriciclo eléctrico de Citroën para desplazamientos cortos. Mide 2,46 m, tiene dos plazas y su velocidad máxima es de 45 km/h. Su batería se recarga en una toma doméstica.",
+    "highlights": [
+      "75 km de autonomía homologada en el ciclo WMTC.",
+      "63 litros de almacenamiento delante del asiento del pasajero.",
+      "El Ami Buggy añade un techo de lona practicable y sustituye las puertas por estructuras tubulares."
     ],
-    "idealFor": [],
-    "trims": [],
+    "considerations": [
+      "Velocidad máxima de 45 km/h.",
+      "El vehículo se homologa como cuadriciclo ligero.",
+      "La entrega y la matriculación pueden variar según el acabado y el canal de compra."
+    ],
+    "idealFor": [
+      "Trayectos urbanos cortos",
+      "Aparcar en espacios reducidos"
+    ],
+    "trims": [
+      {
+        "name": "Ami",
+        "price": "7.990 €",
+        "priceValue": 7990,
+        "battery": "5,4 kWh",
+        "batteryType": "LFP",
+        "power": "8 CV (6 kW)",
+        "range": "75 km WMTC",
+        "rangeValue": 75,
+        "charging": "Toma doméstica · 4 h (0–100 %)"
+      },
+      {
+        "name": "Dark Side",
+        "price": "8.890 €",
+        "priceValue": 8890,
+        "battery": "5,4 kWh",
+        "batteryType": "LFP",
+        "power": "8 CV (6 kW)",
+        "range": "75 km WMTC",
+        "rangeValue": 75,
+        "charging": "Toma doméstica · 4 h (0–100 %)"
+      },
+      {
+        "name": "My Ami Peps",
+        "price": "8.990 €",
+        "priceValue": 8990,
+        "battery": "5,4 kWh",
+        "batteryType": "LFP",
+        "power": "8 CV (6 kW)",
+        "range": "75 km WMTC",
+        "rangeValue": 75,
+        "charging": "Toma doméstica · 4 h (0–100 %)"
+      },
+      {
+        "name": "Outdoor",
+        "price": "9.090 €",
+        "priceValue": 9090,
+        "battery": "5,4 kWh",
+        "batteryType": "LFP",
+        "power": "8 CV (6 kW)",
+        "range": "75 km WMTC",
+        "rangeValue": 75,
+        "charging": "Toma doméstica · 4 h (0–100 %)"
+      },
+      {
+        "name": "Buggy",
+        "price": "9.590 €",
+        "priceValue": 9590,
+        "battery": "5,4 kWh",
+        "batteryType": "LFP",
+        "power": "8 CV (6 kW)",
+        "range": "75 km WMTC",
+        "rangeValue": 75,
+        "charging": "Toma doméstica · 4 h (0–100 %)"
+      }
+    ],
     "images": [
       "img/cars/citroen-ami/citroen-ami_01.webp",
       "img/cars/citroen-ami/citroen-ami_02.webp",
@@ -16988,7 +17052,16 @@ const carsData = [
       "img/cars/citroen-ami/citroen-ami_07.webp",
       "img/cars/citroen-ami/citroen-ami_08.webp"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Night Sepia",
+        "hex": "#594b44"
+      },
+      {
+        "name": "Dark Side",
+        "hex": "#303134"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -16999,14 +17072,39 @@ const carsData = [
       "logo": "img/brands/citroen.png",
       "group": "Stellantis"
     },
-    "brandUrl": "https://www.citroen.es/",
+    "brandUrl": "https://www.citroen.es/vehiculos-citroen/ami.html",
     "sources": [
-      "https://www.citroen.es/vehiculos-citroen/ami.html"
+      "https://www.citroen.es/vehiculos-citroen/ami.html",
+      "https://store.citroen.es/ami/night-sepia-collection-ami-ami?journey=cash",
+      "https://store.citroen.es/ami/ami-dark-side?journey=cash",
+      "https://store.citroen.es/ami/night-sepia-collection-my-ami-peps?journey=cash",
+      "https://www.citroen.es/vehiculos-citroen/ami.html?journey=cash",
+      "https://store.citroen.es/ami/pro/ami-buggy?journey=cash",
+      "https://www.citroen.es/content/dam/citroen/spain/pdf/ami/caracteristicas-tecnicas-ami.pdf",
+      "https://service.citroen.com/ACddb/Battery_Report_Citroen.pdf"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
-    }
+      "checkedAt": "30/11/2026",
+      "status": "La autonomía corresponde al ciclo WMTC de cuadriciclos. El tiempo de aceleración corresponde a 0–45 km/h."
+    },
+    "launchYear": 2020,
+    "weightKg": 471,
+    "batteryType": "LFP",
+    "warranty": {
+      "vehicle": "2 años de garantía comercial sin límite de kilometraje, según Citroën",
+      "battery": "3 años / 40.000 km",
+      "source": "https://www.citroen.es/vehiculos-citroen/ami.html"
+    },
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Referencias al contado con IVA sin descontar ayudas en Península y Baleares. Outdoor: oferta de noviembre de 2026. Buggy: referencia de la tienda profesional. Matriculación y entrega según acabado y canal."
+    },
+    "chargingInfo": {
+      "acMax": "Toma doméstica de 230 V",
+      "fastChargeText": "0–100 % en unas 4 h en toma doméstica"
+    },
+    "colorAvailability": "Los colores y la decoración dependen del acabado."
   },
   {
     "id": 104,
