@@ -43,7 +43,7 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
 <div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Francia</strong></div><div class="brand-fact"><small>Fundación</small><strong>1810</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>Peugeot, Inc.</strong></div></div>
 <section class="brand-section"><h2>Sobre Peugeot</h2><p>Peugeot combina una larga historia industrial con diseño y tecnología automovilística. Su gama eléctrica cubre urbanos, compactos, SUV y vehículos comerciales.</p><h2>Grupo y alianzas</h2><p>Pertenece a Stellantis y comparte arquitecturas eléctricas con otras marcas del grupo.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de Peugeot</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de Peugeot" loading="lazy" src="/comparador/?marca=Peugeot&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=Peugeot">Ver y comparar todos los Peugeot</a></section></main>
-<script src="/data/cars.js?v=20261130-e2008-galeria"></script><script>
+<script src="/data/cars.js?v=20261130-e308-galeria"></script><script>
 const name="Peugeot";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";

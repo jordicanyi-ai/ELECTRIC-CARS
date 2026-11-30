@@ -17192,7 +17192,7 @@ const carsData = [
     "images": [
       "img/cars/peugeot-e-2008/peugeot-e-2008_01.webp",
       "img/cars/peugeot-e-2008/peugeot-e-2008_02.webp",
-      "img/cars/peugeot-e-2008/peugeot-e-2008_03.webp?v=maletero",
+      "img/cars/peugeot-e-2008/peugeot-e-2008_03.webp",
       "img/cars/peugeot-e-2008/peugeot-e-2008_04.webp",
       "img/cars/peugeot-e-2008/peugeot-e-2008_05.webp",
       "img/cars/peugeot-e-2008/peugeot-e-2008_06.webp",
@@ -17294,7 +17294,7 @@ const carsData = [
     "images": [
       "img/cars/peugeot-e-308/peugeot-e-308_01.webp",
       "img/cars/peugeot-e-308/peugeot-e-308_02.webp",
-      "img/cars/peugeot-e-308/peugeot-e-308_03.webp",
+      "img/cars/peugeot-e-308/peugeot-e-308_03.webp?v=exterior",
       "img/cars/peugeot-e-308/peugeot-e-308_04.webp",
       "img/cars/peugeot-e-308/peugeot-e-308_05.webp",
       "img/cars/peugeot-e-308/peugeot-e-308_06.webp",
