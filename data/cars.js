@@ -16429,9 +16429,9 @@ const carsData = [
     "model": "ë-Berlingo Van",
     "type": "Furgoneta de carga",
     "seats": "2–3 (5 en doble cabina)",
-    "priceMin": 27290,
-    "priceMax": 29490,
-    "priceText": "27.290–29.490 €",
+    "priceMin": 34329,
+    "priceMax": 42073,
+    "priceText": "34.329–42.073 €",
     "rangeText": "269–337 km WLTP",
     "minRangeVal": 269,
     "maxRangeVal": 337,
@@ -16458,27 +16458,29 @@ const carsData = [
     "trims": [
       {
         "name": "First M",
-        "price": "Consultar por versión",
+        "price": "34.329 €",
         "battery": "42 kWh",
         "power": "136 CV (100 kW)",
         "range": "271 km WLTP",
         "rangeValue": 271,
         "weightKg": 1685,
-        "charging": "100 kW CC"
+        "charging": "100 kW CC",
+        "priceValue": 34329
       },
       {
         "name": "First XL",
-        "price": "Consultar por versión",
+        "price": "35.478 €",
         "battery": "42 kWh",
         "power": "136 CV (100 kW)",
         "range": "269 km WLTP",
         "rangeValue": 269,
         "weightKg": 1719,
-        "charging": "100 kW CC"
+        "charging": "100 kW CC",
+        "priceValue": 35478
       },
       {
-        "name": "Plus / Max M",
-        "price": "Consultar por versión",
+        "name": "Plus M",
+        "price": "37.959 €",
         "battery": "50 kWh",
         "batteryType": "LFP",
         "accel": "11,2 s",
@@ -16486,11 +16488,25 @@ const carsData = [
         "range": "337 km WLTP",
         "rangeValue": 337,
         "weightKg": 1782,
-        "charging": "100 kW CC"
+        "charging": "100 kW CC",
+        "priceValue": 37959
       },
       {
-        "name": "Plus / Max XL",
-        "price": "Consultar por versión",
+        "name": "Max M",
+        "price": "40.923 €",
+        "battery": "50 kWh",
+        "batteryType": "LFP",
+        "accel": "11,2 s",
+        "power": "136 CV (100 kW)",
+        "range": "337 km WLTP",
+        "rangeValue": 337,
+        "weightKg": 1781,
+        "charging": "100 kW CC",
+        "priceValue": 40923
+      },
+      {
+        "name": "Plus XL",
+        "price": "39.108 €",
         "battery": "50 kWh",
         "batteryType": "LFP",
         "accel": "11,2 s",
@@ -16498,11 +16514,25 @@ const carsData = [
         "range": "332 km WLTP",
         "rangeValue": 332,
         "weightKg": 1820,
-        "charging": "100 kW CC"
+        "charging": "100 kW CC",
+        "priceValue": 39108
+      },
+      {
+        "name": "Max XL",
+        "price": "42.073 €",
+        "battery": "50 kWh",
+        "batteryType": "LFP",
+        "accel": "11,2 s",
+        "power": "136 CV (100 kW)",
+        "range": "332 km WLTP",
+        "rangeValue": 332,
+        "weightKg": 1819,
+        "charging": "100 kW CC",
+        "priceValue": 42073
       },
       {
         "name": "Plus XL · Doble cabina",
-        "price": "Consultar por versión",
+        "price": "41.044 €",
         "battery": "50 kWh",
         "batteryType": "LFP",
         "accel": "11,2 s",
@@ -16510,7 +16540,8 @@ const carsData = [
         "range": "325 km WLTP",
         "rangeValue": 325,
         "weightKg": 1895,
-        "charging": "100 kW CC"
+        "charging": "100 kW CC",
+        "priceValue": 41044
       }
     ],
     "images": [
@@ -16556,7 +16587,7 @@ const carsData = [
       "https://www.citroen.es/content/dam/citroen/spain/pdf/caracteristicas-tecnicas/CT_NUEVO_BERLINGO_VAN.pdf",
       "https://www.citroen.es/vehiculos-citroen/comerciales/e-berlingo-van.html",
       "https://www.media.stellantis.com/fr-fr/download-model-document/167#page=32",
-      "https://www.grupoconcesur.es/furgonetas-nuevas/citroen/berlingo/electrico/"
+      "https://www.carwow.es/citroen/e-berlingo-furgon"
     ],
     "dataStatus": {
       "checkedAt": "30/11/2026",
@@ -16575,7 +16606,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Referencias al contado de unidades de stock en Grupo Concesur para Van M, XL y XL doble cabina. Los anuncios no identifican la capacidad de batería de todas las unidades. Consultar disponibilidad y condiciones."
+      "note": "PVP de referencia en España con IVA, sin ofertas, financiación ni ayudas, según Carwow. Los precios de stock pueden variar."
     },
     "chargingInfo": {
       "dcMax": "100 kW",
