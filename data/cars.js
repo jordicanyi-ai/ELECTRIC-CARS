@@ -16290,25 +16290,60 @@ const carsData = [
     "brand": "Citroën",
     "model": "ë-SpaceTourer",
     "type": "Monovolumen",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "Por confirmar",
-    "minRangeVal": null,
-    "maxRangeVal": null,
-    "batteryText": "50 / 75 kWh",
+    "seats": "5–8 (9 en configuración profesional)",
+    "priceMin": 34400,
+    "priceMax": 43981,
+    "priceText": "34.400–43.981 €",
+    "rangeText": "220–348 km WLTP",
+    "minRangeVal": 220,
+    "maxRangeVal": 348,
+    "batteryText": "49 / 75 kWh",
     "powerText": "136 CV",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Transporte de pasajeros. Desglosar talla M/XL, plazas y autonomía homologada por configuración.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
+    "trunk": 507,
+    "acceleration": "13,1–14,3 s",
+    "dimensions": "4.981–5.331 × 1.924 × 1.865–1.955 mm",
+    "charging": "100 kW CC · 11 kW CA",
+    "description": "El monovolumen eléctrico de Citroën para familias numerosas y transporte de pasajeros. Tiene dos puertas laterales correderas y una tercera fila modulable. La talla XL añade 35 cm de longitud y más espacio para el equipaje.",
+    "highlights": [
+      "Configuraciones de 5, 7 u 8 plazas para particulares. Las versiones profesionales pueden llegar a 9.",
+      "Maletero VDA bajo bandeja de 507 litros en talla M y 912 litros en talla XL.",
+      "Motor delantero de 136 CV en las dos opciones de batería."
+    ],
+    "considerations": [
+      "La batería de 75 kWh es la que ofrece mayor autonomía para viajar.",
+      "El espacio para equipaje varía según la carrocería y la configuración de los asientos.",
+      "La talla XL mide 5,33 m."
+    ],
+    "idealFor": [
+      "Familias numerosas",
+      "Transporte de pasajeros"
+    ],
+    "trims": [
+      {
+        "name": "PLUS M · Autonomía estándar",
+        "price": "34.400 €",
+        "priceValue": 34400,
+        "battery": "49 kWh",
+        "power": "136 CV (100 kW)",
+        "range": "220 km WLTP",
+        "rangeValue": 220,
+        "weightKg": 2156,
+        "accel": "13,1 s",
+        "charging": "100 kW CC · 11 kW CA"
+      },
+      {
+        "name": "MAX XL · Autonomía ampliada",
+        "price": "43.981 €",
+        "priceValue": 43981,
+        "battery": "75 kWh",
+        "power": "136 CV (100 kW)",
+        "range": "341 km WLTP",
+        "rangeValue": 341,
+        "weightKg": 2376,
+        "accel": "14,3 s",
+        "charging": "100 kW CC · 11 kW CA"
+      }
+    ],
     "images": [
       "img/cars/citroen-e-spacetourer/citroen-e-spacetourer_01.webp",
       "img/cars/citroen-e-spacetourer/citroen-e-spacetourer_02.webp",
@@ -16319,7 +16354,28 @@ const carsData = [
       "img/cars/citroen-e-spacetourer/citroen-e-spacetourer_07.webp",
       "img/cars/citroen-e-spacetourer/citroen-e-spacetourer_08.webp"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Blanco Hielo",
+        "hex": "#eeeef0"
+      },
+      {
+        "name": "Gris Cúmulo",
+        "hex": "#a0a4a8"
+      },
+      {
+        "name": "Negro Perla Nera",
+        "hex": "#232325"
+      },
+      {
+        "name": "Gris Titanio",
+        "hex": "#5e6263"
+      },
+      {
+        "name": "Verde Kapari",
+        "hex": "#596055"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -16330,14 +16386,37 @@ const carsData = [
       "logo": "img/brands/citroen.png",
       "group": "Stellantis"
     },
-    "brandUrl": "https://www.citroen.es/",
+    "brandUrl": "https://www.citroen.es/vehiculos-citroen/e-spacetourer.html",
     "sources": [
-      "https://www.citroen.es/vehiculos-citroen/e-spacetourer.html"
+      "https://www.citroen.es/vehiculos-citroen/e-spacetourer.html",
+      "https://www.citroen.es/content/dam/citroen/spain/pdf/caracteristicas-tecnicas/CT_SpaceTourer.pdf",
+      "https://business.citroen.be/content/dam/citroen/austria/downloads/preislisten/01_2026/SpaceTourer_Produktblatt_01_2026_new.pdf",
+      "https://www.citroen.de/content/dam/citroen/germany/b2c/pricelists/05-26/Preisliste_Spacetourer_22.04.2026.pdf"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
-    }
+      "checkedAt": "30/11/2026",
+      "status": "Autonomías de referencia de la gama española. Los pesos corresponden a las configuraciones PLUS M y MAX XL del documento técnico. Citroën identifica la batería estándar como 49 kWh en su ficha comercial y 50 kWh en el PVP."
+    },
+    "launchYear": 2024,
+    "weightKg": 2156,
+    "frunkText": "Sin maletero delantero",
+    "warranty": {
+      "vehicle": "3 años de garantía legal para consumidores en España. Citroën We Care hasta 8 años / 160.000 km, sujeto al mantenimiento y a las condiciones del programa.",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de capacidad",
+      "source": "https://www.citroen.es/posventa/citroen-we-care.html"
+    },
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP recomendado al contado de dos configuraciones de referencia de Citroën España (Península y Baleares), con IVA y promoción comercial, válido para pedidos hasta el 30/11/2026. Gastos de preentrega y tasas de matriculación aparte."
+    },
+    "chargingInfo": {
+      "dcMax": "100 kW",
+      "acMax": "11 kW trifásica",
+      "connector": "CCS2"
+    },
+    "colorAvailability": "Colores anunciados por Citroën España, sujetos a disponibilidad."
   },
   {
     "id": 100,
