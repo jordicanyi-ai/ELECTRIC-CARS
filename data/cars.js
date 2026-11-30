@@ -17113,25 +17113,82 @@ const carsData = [
     "brand": "Peugeot",
     "model": "E-2008",
     "type": "SUV pequeño",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "406 km WLTP",
-    "minRangeVal": 406,
+    "seats": 5,
+    "priceMin": 39945,
+    "priceMax": 45575,
+    "priceText": "39.945–45.575 €",
+    "rangeText": "398–406 km WLTP",
+    "minRangeVal": 398,
     "maxRangeVal": 406,
     "batteryText": "54 kWh",
     "powerText": "156 CV",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "SUV compacto. La ficha española actual identifica la versión Electric 156.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
+    "trunk": 434,
+    "acceleration": "9,1 s",
+    "dimensions": "4.304 × 1.775 × 1.523–1.550 mm",
+    "charging": "100 kW CC · 7,4 kW CA (11 kW opcional)",
+    "description": "El SUV eléctrico pequeño de Peugeot, fabricado en Vigo. Tiene cinco plazas y combina el motor de 156 CV con una batería de 54 kWh. La posición de conducción i-Cockpit sitúa el cuadro de instrumentos por encima del volante.",
+    "highlights": [
+      "Maletero de 434 litros bajo la bandeja.",
+      "Batería NMC811 con 50,8 kWh útiles y autonomía homologada de 398 a 406 km, según configuración.",
+      "Admite carga rápida en CC y carga trifásica con el cargador opcional de 11 kW."
+    ],
+    "considerations": [
+      "La ficha técnica española de octubre de 2026 recoge el motor de 156 CV. Peugeot también menciona el anterior motor de 136 CV en su web.",
+      "Comprueba si la posición del volante permite ver cómodamente el cuadro de instrumentos.",
+      "El Style figura con una referencia promocional al contado de 33.745 € válida hasta el 30/11/2026."
+    ],
+    "idealFor": [
+      "Trayectos diarios y viajes ocasionales",
+      "Quien busca un SUV pequeño con maletero de 434 L"
+    ],
+    "trims": [
+      {
+        "name": "Style",
+        "price": "39.945 €",
+        "priceValue": 39945,
+        "battery": "54 kWh brutos · 50,8 kWh útiles",
+        "batteryType": "NMC811",
+        "power": "156 CV (115 kW)",
+        "range": "398–406 km WLTP según configuración",
+        "weightKg": 1623,
+        "accel": "9,1 s",
+        "charging": "100 kW CC · 7,4 / 11 kW CA"
+      },
+      {
+        "name": "Allure Plus",
+        "price": "PVP por confirmar",
+        "battery": "54 kWh brutos · 50,8 kWh útiles",
+        "batteryType": "NMC811",
+        "power": "156 CV (115 kW)",
+        "range": "398–406 km WLTP según configuración",
+        "weightKg": 1623,
+        "accel": "9,1 s",
+        "charging": "100 kW CC · 7,4 / 11 kW CA"
+      },
+      {
+        "name": "GT Plus",
+        "price": "PVP por confirmar",
+        "battery": "54 kWh brutos · 50,8 kWh útiles",
+        "batteryType": "NMC811",
+        "power": "156 CV (115 kW)",
+        "range": "398–406 km WLTP según configuración",
+        "weightKg": 1623,
+        "accel": "9,1 s",
+        "charging": "100 kW CC · 7,4 / 11 kW CA"
+      },
+      {
+        "name": "GT Exclusive",
+        "price": "45.575 €",
+        "priceValue": 45575,
+        "battery": "54 kWh brutos · 50,8 kWh útiles",
+        "batteryType": "NMC811",
+        "power": "156 CV (115 kW)",
+        "range": "398–406 km WLTP según configuración",
+        "weightKg": 1623,
+        "accel": "9,1 s",
+        "charging": "100 kW CC · 7,4 / 11 kW CA"
+      }
+    ],
     "images": [
       "img/cars/peugeot-e-2008/peugeot-e-2008_01.webp",
       "img/cars/peugeot-e-2008/peugeot-e-2008_02.webp",
@@ -17142,7 +17199,28 @@ const carsData = [
       "img/cars/peugeot-e-2008/peugeot-e-2008_07.webp",
       "img/cars/peugeot-e-2008/peugeot-e-2008_08.webp"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Azul Obsession",
+        "hex": "#466d79"
+      },
+      {
+        "name": "Blanco Okenite",
+        "hex": "#e9e7e1"
+      },
+      {
+        "name": "Gris Selenium",
+        "hex": "#777a7b"
+      },
+      {
+        "name": "Negro Perla Nera",
+        "hex": "#232325"
+      },
+      {
+        "name": "Rojo Elixir",
+        "hex": "#aa2839"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -17153,14 +17231,41 @@ const carsData = [
       "logo": "img/brands/peugeot.png",
       "group": "Stellantis"
     },
-    "brandUrl": "https://www.peugeot.es/",
+    "brandUrl": "https://www.peugeot.es/gama/peugeot-2008/electrico.html",
     "sources": [
-      "https://www.peugeot.es/gama/peugeot-2008/electrico.html"
+      "https://www.peugeot.es/gama/peugeot-2008/electrico.html",
+      "https://professional.peugeot.be/content/dam/peugeot/spain/pdf/equipamientos-y-caracteristicas/2008-equipamientos-caracteristicas.pdf",
+      "https://store.peugeot.es/selector/configurable/2008-suv?channel=b2c",
+      "https://www.carwow.es/peugeot/e-2008",
+      "https://www.carwow.es/peugeot/e-2008/colores",
+      "https://ev-database.org/car/1947/Peugeot-e-2008-54-kWh"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
-    }
+      "checkedAt": "30/11/2026",
+      "status": "Acabados del catálogo español de octubre de 2026. Peso en orden de marcha. Autonomía común de referencia del motor, según equipamiento."
+    },
+    "launchYear": 2023,
+    "weightKg": 1623,
+    "batteryType": "NMC811",
+    "frunkText": "Sin maletero delantero",
+    "warranty": {
+      "vehicle": "Peugeot Care: cobertura adicional hasta 8 años / 160.000 km, según mantenimiento y condiciones del programa",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de capacidad",
+      "source": "https://www.peugeot.es/gama/peugeot-2008/electrico.html"
+    },
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP de referencia sin ofertas ni ayudas según Carwow. Los PVP de Allure y GT publicados por Carwow no se han asignado a los acabados Allure Plus y GT Plus."
+    },
+    "chargingInfo": {
+      "dcMax": "100 kW",
+      "acMax": "7,4 kW monofásica de serie / 11 kW trifásica opcional",
+      "fastChargeText": "27 min en carga rápida, según Peugeot",
+      "connector": "CCS2"
+    },
+    "colorAvailability": "Disponibilidad según acabado y configurador."
   },
   {
     "id": 105,
