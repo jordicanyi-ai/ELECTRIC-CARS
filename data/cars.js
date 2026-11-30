@@ -16546,7 +16546,7 @@ const carsData = [
     ],
     "images": [
       "img/cars/citroen-e-berlingo-van/citroen-e-berlingo-van_01.webp",
-      "img/cars/citroen-e-berlingo-van/citroen-e-berlingo-van_02.webp",
+      "img/cars/citroen-e-berlingo-van/citroen-e-berlingo-van_02.webp?v=fc2e4a2",
       "img/cars/citroen-e-berlingo-van/citroen-e-berlingo-van_03.webp",
       "img/cars/citroen-e-berlingo-van/citroen-e-berlingo-van_04.webp",
       "img/cars/citroen-e-berlingo-van/citroen-e-berlingo-van_05.webp",
