@@ -734,6 +734,19 @@ document.addEventListener('DOMContentLoaded',()=>showMotoSales('monthly'));
             });
         });
     </script>
-<script>window.addEventListener("load",function(){if(location.hash==="#ranking")showMotoRanking(true);});</script></body>
+<script>window.addEventListener("load",function(){if(location.hash==="#ranking")showMotoRanking(true);});</script><script>
+const marketMoto = new URLSearchParams(location.search).get('modelo');
+if (marketMoto) {
+    openMotoModal(encodeURIComponent(marketMoto));
+    if (document.referrer === location.origin + '/motos/mercado/') {
+        const closeMarketMoto = closeCarModal;
+        closeCarModal = function () {
+            closeMarketMoto();
+            history.back();
+        };
+    }
+}
+</script>
+</body>
 
 </html>
