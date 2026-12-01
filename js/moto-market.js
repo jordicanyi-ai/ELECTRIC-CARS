@@ -1,7 +1,7 @@
 (function () {
 const cutouts = {"talariakomodo": "talaria-komodo-miniatura.webp", "silences01": "silence-s01-miniatura.webp", "supersococpx": "super-soco-cpx-miniatura.webp", "silences01plus": "silence-s01-plus-miniatura.webp", "vmotociti": "vmoto-citi-miniatura.webp", "seatmo125": "seat-mo-125-miniatura.webp", "niunqix500": "niu-nqix-500-miniatura.webp", "velcaeon": "velca-eon-miniatura.webp", "silences02": "silence-s02-miniatura.webp", "efunlion": "efun-lion-miniatura.webp", "efunpusa90": "efun-pusa90-miniatura.webp", "starkvarg": "stark-varg-miniatura.webp"};
 const sharedBrandLogos = {peugeot:'/img/brands/peugeot.png', citroen:'/img/brands/citroen.png'};
-const brandAliases = {zeromotorcycles:'Zero', starkfuture:'Stark', vmotosoco:'Vmoto'};
+const brandAliases = {zeromotorcycles:'Zero', starkfuture:'Stark', vmotosoco:'Vmoto', nextelectricmotors:'Next', ultravioletteautomotivepriva:'Ultraviolette'};
 const motorcycleBrandLogo = brand => {
   const key = normalize(brand);
   return sharedBrandLogos[key] || motoBrandLogo(brandAliases[key] || brand.trim().replace(/\s+/g,' '));
