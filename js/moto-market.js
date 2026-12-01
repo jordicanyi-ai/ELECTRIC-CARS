@@ -1,6 +1,11 @@
 (function () {
 const cutouts = {"talariakomodo": "talaria-komodo-miniatura.webp", "silences01": "silence-s01-miniatura.webp", "supersococpx": "super-soco-cpx-miniatura.webp", "silences01plus": "silence-s01-plus-miniatura.webp", "vmotociti": "vmoto-citi-miniatura.webp", "seatmo125": "seat-mo-125-miniatura.webp", "niunqix500": "niu-nqix-500-miniatura.webp", "velcaeon": "velca-eon-miniatura.webp", "silences02": "silence-s02-miniatura.webp", "efunlion": "efun-lion-miniatura.webp", "efunpusa90": "efun-pusa90-miniatura.webp", "starkvarg": "stark-varg-miniatura.webp"};
-const motorcycleBrandLogos = {BMW:'bmw.svg', PEUGEOT:'peugeot.png', 'CITROËN':'citroen.png'};
+const sharedBrandLogos = {peugeot:'/img/brands/peugeot.png', citroen:'/img/brands/citroen.png'};
+const brandAliases = {zeromotorcycles:'Zero', starkfuture:'Stark', vmotosoco:'Vmoto'};
+const motorcycleBrandLogo = brand => {
+  const key = normalize(brand);
+  return sharedBrandLogos[key] || motoBrandLogo(brandAliases[key] || brand.trim().replace(/\s+/g,' '));
+};
 const normalize = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9+]/g,'');
 const thumbnail = model => {
   const match = cutouts[normalize(model).replace('+','plus')];
@@ -323,13 +328,20 @@ function renderModels(item, fmt) {
         brandRows.replaceChildren();
         const ranked=[...totals].sort((a,b)=>b[1]-a[1]).slice(0,20);
         const maxCount=ranked[0]?.[1]||1;
-        const brandLogos=motorcycleBrandLogos;
         ranked.forEach(([brand,count],i)=>{
           const line=document.createElement('div');line.className='brand-rank-row';
           const name=document.createElement('span');name.className='brand-rank-name';name.textContent=brand;
-          const logoFile=brandLogos[brand.toUpperCase()];
           const logo=document.createElement('span');logo.className='brand-rank-logo';logo.dataset.brand=brand.toUpperCase();
-          if(logoFile){const img=document.createElement('img');img.src=logoFile.startsWith('https://')?logoFile:'/img/brands/'+logoFile;img.alt=brand+' logo';img.loading='lazy';img.onerror=()=>{img.remove();logo.classList.add('brand-wordmark');logo.textContent=brand};logo.append(img)}else{logo.classList.add('brand-wordmark');logo.textContent=brand}
+          const img=document.createElement('img');
+          img.alt='';
+          img.loading='lazy';
+          img.onerror=()=>{
+            img.remove();
+            logo.classList.add('brand-wordmark');
+            logo.textContent=brand;
+          };
+          img.src=motorcycleBrandLogo(brand);
+          logo.append(img);
           const track=document.createElement('span');track.className='brand-rank-track';
           const fill=document.createElement('span');fill.className='brand-rank-fill';fill.style.width=(count/maxCount*100)+'%';track.append(fill);
           const value=document.createElement('strong');value.className='brand-rank-value';value.textContent=new Intl.NumberFormat('es-ES').format(count);
