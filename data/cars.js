@@ -19041,7 +19041,7 @@ const carsData = [
     "seats": 5,
     "priceMin": 33185.92,
     "priceMax": null,
-    "priceText": "33.185,92 € al contado",
+    "priceText": "33.185,92 €",
     "rangeText": "319–414 km WLTP",
     "minRangeVal": 319,
     "maxRangeVal": 414,
