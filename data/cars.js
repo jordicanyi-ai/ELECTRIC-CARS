@@ -19719,5 +19719,103 @@ const carsData = [
       "source": "https://kwauto.com/charger-daytona/"
     },
     "colorAvailability": "Colores del Scat Pack según el configurador europeo. Disponibilidad según mercado y paquete."
+  },
+  {
+    "id": 139,
+    "brand": "Denza",
+    "model": "Z9GT AWD-EV",
+    "type": "Familiar",
+    "launchYear": 2026,
+    "seats": 5,
+    "priceMin": 118700,
+    "priceMax": 118700,
+    "priceText": "118.700 €",
+    "rangeText": "600 km WLTP",
+    "minRangeVal": 600,
+    "maxRangeVal": 600,
+    "batteryText": "122,49 kWh · Blade LFP",
+    "batteryType": "LFP · Blade de 2.ª generación",
+    "powerText": "1.156 CV (850 kW)",
+    "trunk": 495,
+    "frunkText": "53 L",
+    "acceleration": "2,7 s",
+    "dimensions": "5,180 × 1,990 × 1,490 m",
+    "charging": "FLASH Charging CC · 11 kW CA",
+    "description": "El Z9GT AWD-EV es el gran turismo familiar con el que Denza, la marca premium de BYD, estrena su gama 100 % eléctrica en España. Combina tres motores y tracción total con dirección trasera independiente, suspensión neumática y una batería Blade de segunda generación.",
+    "highlights": [
+      "600 km de autonomía WLTP",
+      "Tres motores, 1.156 CV y 0–100 km/h en 2,7 s",
+      "495 L de maletero, 1.680 L con los asientos abatidos y 53 L delante",
+      "Capacidad de remolque de 2.000 kg según ficha europea"
+    ],
+    "considerations": [
+      "Mide 5,18 m de largo y 1,99 m de ancho, sin retrovisores.",
+      "Los tiempos de FLASH Charging requieren infraestructura compatible. La cifra de 1.500 kW del dossier corresponde al mercado chino."
+    ],
+    "idealFor": [
+      "Viajes largos en un gran turismo eléctrico de cinco plazas"
+    ],
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Precio al contado anunciado por Grupo Concesur para una unidad nueva en España, con IVA deducible. Precio de stock sujeto a disponibilidad.",
+      "source": "https://www.grupoconcesur.es/vehiculo/denza-z9-gt-bev-122kwh-260027/"
+    },
+    "chargingInfo": {
+      "dcMax": "FLASH Charging",
+      "acMax": "11 kW",
+      "fastChargeText": "10–70 % en 5 min y 10–97 % en 9 min con FLASH Charging compatible"
+    },
+    "warranty": {
+      "vehicle": "6 años / 150.000 km (oferta del concesionario)",
+      "battery": "8 años / 150.000 km (oferta del concesionario)",
+      "source": "https://www.grupoconcesur.es/vehiculo/denza-z9-gt-bev-122kwh-260027/"
+    },
+    "trims": [
+      {
+        "name": "AWD-EV · 122,49 kWh",
+        "price": "118.700 €",
+        "priceValue": 118700,
+        "battery": "122,49 kWh · Blade LFP",
+        "power": "1.156 CV / 850 kW",
+        "range": "600 km WLTP",
+        "accel": "2,7 s",
+        "charging": "FLASH Charging CC · 11 kW CA"
+      }
+    ],
+    "images": [
+      "img/cars/denza-z9gt-awd-ev/denza-z9gt-awd-ev_01.webp",
+      "img/cars/denza-z9gt-awd-ev/denza-z9gt-awd-ev_02.webp",
+      "img/cars/denza-z9gt-awd-ev/denza-z9gt-awd-ev_03.webp",
+      "img/cars/denza-z9gt-awd-ev/denza-z9gt-awd-ev_04.webp",
+      "img/cars/denza-z9gt-awd-ev/denza-z9gt-awd-ev_05.webp",
+      "img/cars/denza-z9gt-awd-ev/denza-z9gt-awd-ev_06.webp",
+      "img/cars/denza-z9gt-awd-ev/denza-z9gt-awd-ev_07.webp",
+      "img/cars/denza-z9gt-awd-ev/denza-z9gt-awd-ev_08.webp"
+    ],
+    "videos": [
+      {
+        "title": "Buscar vídeos en YouTube",
+        "url": "https://www.youtube.com/results?search_query=Denza+Z9GT+AWD+EV+Espa%C3%B1a"
+      }
+    ],
+    "brandInfo": {
+      "logo": "img/brands/denza-logo-png.png",
+      "group": "BYD",
+      "origin": "China",
+      "note": "Denza es la marca premium del grupo BYD."
+    },
+    "brandUrl": "https://www.denza.com/es/model-page/z9gt",
+    "sources": [
+      "https://www.denza.com/es/model-page/z9gt",
+      "https://cdn.uc.assets.prezly.com/640dd1ed-dc80-47d8-8fcc-27064417256e/-/inline/no/DENZA%20Z9GT%20product%20release_EN.pdf",
+      "https://www.grupoconcesur.es/vehiculo/denza-z9-gt-bev-122kwh-260027/",
+      "https://www.km77.com/coches/denza/z9gt/2025/estandar/electrico/z9gt-ev/datos",
+      "https://newsroom.flowcube.ch/en/assets/235751/"
+    ],
+    "dataStatus": {
+      "checkedAt": "03/12/2026",
+      "status": "Ficha de la motorización eléctrica AWD comercializada en España. Las medidas y prestaciones corresponden al dossier europeo. Peso y paleta española por confirmar."
+    }
   }
 ];
