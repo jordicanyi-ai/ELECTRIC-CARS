@@ -28,6 +28,7 @@
         'Toyota C-HR+': { image: 'img/ranking/CHR%2B.png' },
         'Skoda Elroq': { image: 'img/ranking/skoda-elroq-miniatura.webp' },
         'Škoda Elroq': { image: 'img/ranking/skoda-elroq-miniatura.webp' },
+        'Leapmotor B05': { image: '/img/ranking/leapmotor-b05-miniatura.webp' },
         'Leapmotor B10': { image: 'img/ranking/leapmotor-b10-miniatura.webp' },
         'Volkswagen ID.4': { image: 'img/ranking/volkswagen-id4-miniatura.webp' },
         'VW ID.4': { image: 'img/ranking/volkswagen-id4-miniatura.webp' }
