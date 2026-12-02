@@ -1,173 +1,173 @@
 window.electricosSalesRanking = {
-  "source": "DGT · Microdatos de matriculaciones",
-  "updatedAt": "2026-12-01",
+  "source": "DGT · Microdatos de matriculaciones mensuales",
+  "updatedAt": "2026-12-02",
   "monthly": {
-    "label": "Noviembre 2026 · DGT provisional · archivos hasta el 27/11",
+    "label": "2026-11 · DGT · Turismos BEV nuevos",
     "models": [
       {
         "model": "TESLA MODEL 3",
-        "units": 2200
+        "units": 2308
       },
       {
         "model": "LEAPMOTOR B05",
-        "units": 843
+        "units": 907
       },
       {
         "model": "TESLA MODEL Y",
-        "units": 821
+        "units": 885
       },
       {
         "model": "GEELY E2",
-        "units": 650
+        "units": 796
       },
       {
         "model": "TOYOTA C-HR",
-        "units": 574
+        "units": 611
       },
       {
         "model": "BYD ATTO 3 EVO",
-        "units": 473
+        "units": 575
       },
       {
         "model": "KIA EV3",
-        "units": 463
+        "units": 507
       },
       {
         "model": "LEAPMOTOR B03X",
-        "units": 438
+        "units": 478
       },
       {
         "model": "DEEPAL S05",
-        "units": 374
-      },
-      {
-        "model": "GEELY E5",
-        "units": 361
+        "units": 449
       },
       {
         "model": "BYD DOLPHIN SURF",
-        "units": 357
+        "units": 427
+      },
+      {
+        "model": "GEELY E5",
+        "units": 402
       },
       {
         "model": "BYD ATTO 2",
-        "units": 298
+        "units": 355
       },
       {
         "model": "CUPRA RAVAL 99KW",
-        "units": 292
+        "units": 321
       },
       {
         "model": "MERCEDES-BENZ GLC 400 4MATIC WITH EQ",
-        "units": 289
+        "units": 314
       },
       {
         "model": "BYD SEAL",
-        "units": 286
+        "units": 307
       },
       {
         "model": "XPENG G6",
-        "units": 248
-      },
-      {
-        "model": "MERCEDES-BENZ CLA 250+",
-        "units": 231
-      },
-      {
-        "model": "LEAPMOTOR B10",
-        "units": 230
+        "units": 292
       },
       {
         "model": "RENAULT 5 E-TECH ELECT",
-        "units": 201
+        "units": 273
       },
       {
-        "model": "CITROEN Ë-C3 ELÉCTRICO MAX CON",
-        "units": 191
+        "model": "LEAPMOTOR B10",
+        "units": 243
+      },
+      {
+        "model": "MERCEDES-BENZ CLA 250+",
+        "units": 243
+      },
+      {
+        "model": "KIA EV2",
+        "units": 212
       }
     ]
   },
   "yearly": {
-    "label": "Enero–noviembre 2026 · DGT provisional · archivos hasta el 27/11",
+    "label": "2026 · Enero–11 · DGT · Turismos BEV nuevos",
     "models": [
       {
         "model": "TESLA MODEL 3",
-        "units": 11811
+        "units": 11919
       },
       {
         "model": "TESLA MODEL Y",
-        "units": 6099
+        "units": 6163
       },
       {
         "model": "KIA EV3",
-        "units": 5008
+        "units": 5052
       },
       {
         "model": "BYD DOLPHIN SURF",
-        "units": 4957
+        "units": 5027
       },
       {
         "model": "TOYOTA C-HR",
-        "units": 4319
+        "units": 4356
       },
       {
         "model": "BYD ATTO 2",
-        "units": 3795
+        "units": 3815
       },
       {
         "model": "DEEPAL S05",
-        "units": 3330
+        "units": 3405
       },
       {
         "model": "RENAULT 5 E-TECH ELECT",
-        "units": 3080
+        "units": 3151
       },
       {
         "model": "LEAPMOTOR B10",
-        "units": 2941
+        "units": 2954
       },
       {
         "model": "BYD ATTO 3 EVO",
-        "units": 2836
+        "units": 2937
       },
       {
         "model": "BYD SEAL",
-        "units": 2361
+        "units": 2382
       },
       {
         "model": "XPENG G6",
-        "units": 2191
+        "units": 2235
       },
       {
         "model": "KIA EV2",
-        "units": 2144
+        "units": 2166
       },
       {
         "model": "MERCEDES-BENZ CLA 250+",
-        "units": 2055
-      },
-      {
-        "model": "VOLVO EX30",
-        "units": 1833
+        "units": 2067
       },
       {
         "model": "GEELY E2",
-        "units": 1772
+        "units": 1918
+      },
+      {
+        "model": "VOLVO EX30",
+        "units": 1859
       },
       {
         "model": "LEAPMOTOR B05",
-        "units": 1718
+        "units": 1782
       },
       {
         "model": "LEAPMOTOR T03",
-        "units": 1607
+        "units": 1620
+      },
+      {
+        "model": "MERCEDES-BENZ GLC 400 4MATIC WITH EQ",
+        "units": 1464
       },
       {
         "model": "MERCEDES-BENZ EQA 250+",
         "units": 1442
-      },
-      {
-        "model": "MERCEDES-BENZ GLC 400 4MATIC WITH EQ",
-        "units": 1439
       }
     ]
   }
