@@ -19038,36 +19038,100 @@ const carsData = [
     "brand": "Alfa Romeo",
     "model": "Junior Elettrica",
     "type": "SUV pequeño",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
+    "seats": 5,
+    "priceMin": 33185.92,
     "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "414 / 319 km WLTP",
+    "priceText": "Desde 33.185,92 € al contado",
+    "rangeText": "319–414 km WLTP",
     "minRangeVal": 319,
     "maxRangeVal": 414,
-    "batteryText": "Por confirmar",
-    "powerText": "156 / 280 CV",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Agrupar la versión de 156 CV y Veloce de 280 CV. Alfa Romeo España publica un rango combinado de gama de 319 a 414 km.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
-    "images": [
-      "img/cars/alfa-romeo-junior-elettrica/alfa-romeo-junior-elettrica_01.webp",
-      "img/cars/alfa-romeo-junior-elettrica/alfa-romeo-junior-elettrica_02.webp",
-      "img/cars/alfa-romeo-junior-elettrica/alfa-romeo-junior-elettrica_03.webp",
-      "img/cars/alfa-romeo-junior-elettrica/alfa-romeo-junior-elettrica_04.webp",
-      "img/cars/alfa-romeo-junior-elettrica/alfa-romeo-junior-elettrica_05.webp",
-      "img/cars/alfa-romeo-junior-elettrica/alfa-romeo-junior-elettrica_06.webp",
-      "img/cars/alfa-romeo-junior-elettrica/alfa-romeo-junior-elettrica_07.webp",
-      "img/cars/alfa-romeo-junior-elettrica/alfa-romeo-junior-elettrica_08.webp"
+    "batteryText": "54 kWh brutos · 51 kWh útiles",
+    "powerText": "156–280 CV",
+    "trunk": 400,
+    "acceleration": "5,9–9,0 s",
+    "dimensions": "4,173 × 1,781 × 1,505–1,532 m",
+    "charging": "100 kW CC · 20–80 % en 27 min",
+    "description": "El Junior Elettrica es el primer Alfa Romeo de serie 100 % eléctrico y su SUV de acceso. La gama de 156 CV prioriza la autonomía. El Veloce de 280 CV añade diferencial autoblocante Torsen, suspensión rebajada 25 mm y frenos delanteros Alcon. Los dos tienen tracción delantera, cinco plazas y 400 litros de maletero.",
+    "highlights": [
+      "400 L de maletero y 1.265 L con los asientos abatidos",
+      "54 kWh brutos y carga rápida de 100 kW en ambas motorizaciones",
+      "Veloce: 280 CV, 345 Nm y 0–100 km/h en 5,9 s"
     ],
-    "colors": [],
+    "considerations": [
+      "La homologación española MY27 indica 319–414 km WLTP para el conjunto de la gama. El Veloce prioriza las prestaciones.",
+      "Cargador de serie de 7,4 kW en Junior, Sprint y Ti. El Veloce incorpora 11 kW.",
+      "El precio de acceso es promocional al contado. Las tarifas al contado de Sprint, Ti y Veloce están pendientes de confirmar."
+    ],
+    "idealFor": [
+      "Quien busca un SUV eléctrico de 4,17 m con cinco plazas",
+      "Quien valora la puesta a punto deportiva del Veloce"
+    ],
+    "trims": [
+      {
+        "name": "Junior · 156 CV",
+        "battery": "54 kWh brutos · 51 kWh útiles",
+        "power": "156 CV / 115 kW",
+        "range": "414 km WLTP (máximo de la gama 156 CV)",
+        "weightKg": 1545,
+        "accel": "9,0 s",
+        "charging": "100 kW CC · 7,4 kW CA",
+        "price": "Precio al contado por confirmar"
+      },
+      {
+        "name": "Sprint · 156 CV",
+        "battery": "54 kWh brutos · 51 kWh útiles",
+        "power": "156 CV / 115 kW",
+        "range": "414 km WLTP (máximo de la gama 156 CV)",
+        "weightKg": 1545,
+        "accel": "9,0 s",
+        "charging": "100 kW CC · 7,4 kW CA",
+        "price": "Precio al contado por confirmar"
+      },
+      {
+        "name": "Ti · 156 CV",
+        "battery": "54 kWh brutos · 51 kWh útiles",
+        "power": "156 CV / 115 kW",
+        "range": "414 km WLTP (máximo de la gama 156 CV)",
+        "weightKg": 1545,
+        "accel": "9,0 s",
+        "charging": "100 kW CC · 7,4 kW CA",
+        "price": "Precio al contado por confirmar"
+      },
+      {
+        "name": "Veloce · 280 CV",
+        "battery": "54 kWh brutos · 51 kWh útiles",
+        "power": "280 CV / 207 kW",
+        "range": "319 km WLTP (extremo inferior de la gama MY27)",
+        "weightKg": 1590,
+        "accel": "5,9 s",
+        "charging": "100 kW CC · 11 kW CA",
+        "price": "Precio al contado por confirmar"
+      }
+    ],
+    "images": [
+      "img/cars/alfa-romeo-junior-elettrica/alfa-romeo-junior-elettrica_01.webp?v=junior-hd",
+      "img/cars/alfa-romeo-junior-elettrica/alfa-romeo-junior-elettrica_02.webp?v=junior-hd",
+      "img/cars/alfa-romeo-junior-elettrica/alfa-romeo-junior-elettrica_03.webp?v=junior-hd",
+      "img/cars/alfa-romeo-junior-elettrica/alfa-romeo-junior-elettrica_04.webp?v=junior-hd",
+      "img/cars/alfa-romeo-junior-elettrica/alfa-romeo-junior-elettrica_05.webp?v=junior-hd",
+      "img/cars/alfa-romeo-junior-elettrica/alfa-romeo-junior-elettrica_06.webp?v=junior-hd",
+      "img/cars/alfa-romeo-junior-elettrica/alfa-romeo-junior-elettrica_07.webp?v=junior-hd",
+      "img/cars/alfa-romeo-junior-elettrica/alfa-romeo-junior-elettrica_08.webp?v=junior-hd"
+    ],
+    "colors": [
+      {
+        "name": "Bianco Sempione",
+        "hex": "#F0EFEA"
+      },
+      {
+        "name": "Nero Tortona",
+        "hex": "#1B1B20"
+      },
+      {
+        "name": "Rosso Brera",
+        "hex": "#A31827"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -19076,11 +19140,40 @@ const carsData = [
     ],
     "brandUrl": "https://www.alfaromeo.es/modelos/junior-elettrica",
     "sources": [
-      "https://www.alfaromeo.es/modelos/junior-elettrica"
+      "https://www.alfaromeo.es/modelos/junior-elettrica",
+      "https://www.alfaromeo.es/promociones/oferta/junior-elettrica-115kw",
+      "https://www.media.stellantis.com/uploads/em/attachment/10365/schedatecnicaalfaromeojunior-668cf4365b25a.pdf",
+      "https://www.alfaromeo.es/electrificacion",
+      "https://www.media.stellantis.com/uploads/it/model-pricelist/alfaromeojuniormy27listinodel19ottobre-6ad63399a87cf.pdf#page=7",
+      "https://ev-database.org/car/2184/Alfa-Romeo-Junior-Elettrica-54-kWh"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "02/12/2026",
+      "status": "Gama española MY27 y autonomía de gama según homologación de octubre de 2026. Pesos en vacío y prestaciones según ficha técnica de Alfa Romeo. Colores de referencia del catálogo europeo, sujetos a disponibilidad en España."
+    },
+    "launchYear": 2024,
+    "batteryType": "NMC811 (156 CV, según EV Database) · ion-litio (Veloce)",
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "33.185,92 € al contado anunciados por Alfa Romeo España para el Junior Elettrica de 156 CV en Península y Baleares. Promoción hasta el 31/12/2026. El fabricante no identifica el acabado en la letra legal.",
+      "source": "https://www.alfaromeo.es/promociones/oferta/junior-elettrica-115kw"
+    },
+    "chargingInfo": {
+      "dcMax": "100 kW",
+      "acMax": "7,4 kW (156 CV) · 11 kW (Veloce)",
+      "fastChargeText": "20–80 % en 27 min",
+      "connector": "Tipo 2 / CCS Combo 2"
+    },
+    "warranty": {
+      "vehicle": "3 años de garantía legal para consumidores en España",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 %",
+      "source": "https://www.alfaromeo.es/electrificacion"
+    },
+    "brandInfo": {
+      "origin": "Italia",
+      "group": "Stellantis"
     }
   },
   {
