@@ -19186,25 +19186,45 @@ const carsData = [
     "brand": "DS",
     "model": "N°4 E-TENSE",
     "type": "Compacto",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
+    "seats": 5,
+    "priceMin": 44609.56,
     "priceMax": null,
-    "priceText": "Por verificar",
+    "priceText": "44.609,56 €",
     "rangeText": "450 km WLTP",
     "minRangeVal": 450,
     "maxRangeVal": 450,
-    "batteryText": "61 kWh",
-    "powerText": "Por confirmar",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Versión eléctrica. Confirmar potencia en la documentación española por diferencias de denominación.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
+    "batteryText": "61 kWh brutos · 58,3 kWh útiles",
+    "powerText": "213 CV",
+    "trunk": 390,
+    "acceleration": "7,1 s",
+    "dimensions": "4,400 × 1,866 × 1,490 m",
+    "charging": "120 kW CC",
+    "description": "El N°4 E-TENSE es la versión eléctrica del compacto premium de DS. Combina un motor delantero de 213 CV con una batería de 58,3 kWh útiles, bomba de calor y un maletero de 390 litros.",
+    "highlights": [
+      "450 km WLTP de referencia",
+      "Bomba de calor de serie",
+      "390 L de maletero y 1.240 L con los asientos abatidos"
+    ],
+    "considerations": [
+      "El peso en vacío sin conductor corresponde a la ficha técnica británica.",
+      "El precio corresponde al Pallas en la oferta española."
+    ],
+    "idealFor": [
+      "Uso mixto en un compacto de cinco plazas"
+    ],
+    "trims": [
+      {
+        "name": "Pallas · 213 CV",
+        "price": "44.609,56 €",
+        "priceValue": 44609.56,
+        "battery": "61 kWh brutos · 58,3 kWh útiles",
+        "power": "213 CV",
+        "range": "450 km WLTP (referencia de gama)",
+        "accel": "7,1 s",
+        "weightKg": 1793,
+        "charging": "120 kW CC"
+      }
+    ],
     "images": [
       "img/cars/ds-n-4-e-tense/ds-n-4-e-tense_01.webp",
       "img/cars/ds-n-4-e-tense/ds-n-4-e-tense_02.webp",
@@ -19223,15 +19243,31 @@ const carsData = [
     ],
     "brandInfo": {
       "logo": "img/brands/ds.svg",
-      "group": "Stellantis"
+      "group": "Stellantis",
+      "origin": "Francia"
     },
-    "brandUrl": "https://www.dsautomobiles.es/",
+    "brandUrl": "https://www.dsautomobiles.es/modelos/dsn4/e-tense.html",
     "sources": [
-      "https://www.dsautomobiles.es/modelos/dsn4/e-tense.html"
+      "https://www.dsautomobiles.es/modelos/dsn4/e-tense.html",
+      "https://www.media.stellantis.com/uploads/uk/model-pricelist/ds_n4_price_guide1-6a27e867bf75c.pdf",
+      "https://www.dsautomobiles.fr/modeles-ds/dsn4/electrique.html"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "03/12/2026",
+      "status": "Precio al contado de DS España. Capacidad útil y peso según documentación técnica de DS. Química específica y tarifas por acabado adicionales pendientes."
+    },
+    "launchYear": 2025,
+    "batteryType": "Iones de litio",
+    "weightKg": 1793,
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Precio al contado anunciado por DS España para el Pallas, válido en Península y Baleares hasta el 31/12/2026.",
+      "source": "https://www.dsautomobiles.es/modelos/dsn4/e-tense.html"
+    },
+    "chargingInfo": {
+      "dcMax": "120 kW",
+      "fastChargeText": "20–80 % en unos 30 min"
     }
   },
   {
@@ -19239,27 +19275,115 @@ const carsData = [
     "brand": "DS",
     "model": "N°7 E-TENSE",
     "type": "SUV",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "543 / 740 / 679 km WLTP",
+    "seats": 5,
+    "priceMin": 49400,
+    "priceMax": 74200,
+    "priceText": "49.400–74.200 €",
+    "rangeText": "543–740 km WLTP",
     "minRangeVal": 543,
     "maxRangeVal": 740,
-    "batteryText": "Por confirmar",
-    "powerText": "230 / 245 / 350 AWD CV",
-    "trunk": null,
+    "batteryText": "73,7–97,2 kWh útiles",
+    "powerText": "230–350 CV",
+    "trunk": 560,
     "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
+    "dimensions": "4,660 × 1,895 × 1,630 m",
     "charging": "160 kW CC",
-    "description": "Tres motorizaciones. Confirmar autonomía por acabado: la página de gama y el configurador muestran cifras distintas.",
-    "highlights": [],
-    "considerations": [
-      "49.400 € Standard Range según km77."
+    "description": "El DS N°7 E-TENSE es el SUV eléctrico de cinco plazas que sucede al DS 7. La gama ofrece tracción delantera con dos tamaños de batería y una variante de tracción total. El 245 Long Range es el de mayor autonomía homologada.",
+    "highlights": [
+      "230 FWD: 73,7 kWh útiles y 543 km WLTP",
+      "245 FWD Long Range: 97,2 kWh útiles y 740 km WLTP",
+      "350 AWD Long Range: 97,2 kWh útiles y 679 km WLTP",
+      "Maletero de 560–1.570 L según la ficha de gama"
     ],
-    "idealFor": [],
-    "trims": [],
+    "considerations": [
+      "La autonomía WLTP indicada es la referencia de cada motorización y varía según la configuración.",
+      "El cargador de CA depende del acabado: 7 kW en el nivel de entrada y 11 kW desde Pallas."
+    ],
+    "idealFor": [
+      "Viajes largos en un SUV premium de cinco plazas"
+    ],
+    "trims": [
+      {
+        "name": "230 · FWD · N°7",
+        "price": "49.400 €",
+        "priceValue": 49400,
+        "battery": "73,7 kWh útiles",
+        "power": "230 CV",
+        "range": "543 km WLTP (referencia de motorización)"
+      },
+      {
+        "name": "230 · FWD · Pallas",
+        "price": "53.200 €",
+        "priceValue": 53200,
+        "battery": "73,7 kWh útiles",
+        "power": "230 CV",
+        "range": "543 km WLTP (referencia de motorización)"
+      },
+      {
+        "name": "230 · FWD · Étoile",
+        "price": "57.400 €",
+        "priceValue": 57400,
+        "battery": "73,7 kWh útiles",
+        "power": "230 CV",
+        "range": "543 km WLTP (referencia de motorización)"
+      },
+      {
+        "name": "230 · FWD · La Première",
+        "price": "62.900 €",
+        "priceValue": 62900,
+        "battery": "73,7 kWh útiles",
+        "power": "230 CV",
+        "range": "543 km WLTP (referencia de motorización)"
+      },
+      {
+        "name": "245 · FWD Long Range · N°7",
+        "price": "55.100 €",
+        "priceValue": 55100,
+        "battery": "97,2 kWh útiles",
+        "power": "245 CV",
+        "range": "740 km WLTP (referencia de motorización)"
+      },
+      {
+        "name": "245 · FWD Long Range · Pallas",
+        "price": "58.900 €",
+        "priceValue": 58900,
+        "battery": "97,2 kWh útiles",
+        "power": "245 CV",
+        "range": "740 km WLTP (referencia de motorización)"
+      },
+      {
+        "name": "245 · FWD Long Range · Étoile",
+        "price": "64.200 €",
+        "priceValue": 64200,
+        "battery": "97,2 kWh útiles",
+        "power": "245 CV",
+        "range": "740 km WLTP (referencia de motorización)"
+      },
+      {
+        "name": "245 · FWD Long Range · La Première",
+        "price": "69.700 €",
+        "priceValue": 69700,
+        "battery": "97,2 kWh útiles",
+        "power": "245 CV",
+        "range": "740 km WLTP (referencia de motorización)"
+      },
+      {
+        "name": "350 · AWD Long Range · Étoile",
+        "price": "68.700 €",
+        "priceValue": 68700,
+        "battery": "97,2 kWh útiles",
+        "power": "350 CV",
+        "range": "679 km WLTP (referencia de motorización)"
+      },
+      {
+        "name": "350 · AWD Long Range · La Première",
+        "price": "74.200 €",
+        "priceValue": 74200,
+        "battery": "97,2 kWh útiles",
+        "power": "350 CV",
+        "range": "679 km WLTP (referencia de motorización)"
+      }
+    ],
     "images": [
       "img/cars/ds-n-7-e-tense/ds-n-7-e-tense_01.webp",
       "img/cars/ds-n-7-e-tense/ds-n-7-e-tense_02.webp",
@@ -19278,15 +19402,29 @@ const carsData = [
     ],
     "brandInfo": {
       "logo": "img/brands/ds.svg",
-      "group": "Stellantis"
+      "group": "Stellantis",
+      "origin": "Francia"
     },
-    "brandUrl": "https://www.dsautomobiles.es/",
+    "brandUrl": "https://www.dsautomobiles.es/modelos/dsn7/e-tense.html",
     "sources": [
-      "https://www.dsautomobiles.es/modelos/dsn7/e-tense.html"
+      "https://www.dsautomobiles.es/modelos/dsn7/e-tense.html",
+      "https://www.media.stellantis.com/es-es/ds/press/nuevo-ds-n07-el-arte-de-viajar-en-primera-clase"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "03/12/2026",
+      "status": "Gama eléctrica y precios de lanzamiento oficiales en España. Química específica, pesos y aceleraciones por motorización pendientes de ficha técnica definitiva."
+    },
+    "launchYear": 2026,
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Precios oficiales de lanzamiento para particulares en España, sin descuentos ni promociones.",
+      "source": "https://www.media.stellantis.com/es-es/ds/press/nuevo-ds-n07-el-arte-de-viajar-en-primera-clase"
+    },
+    "chargingInfo": {
+      "dcMax": "160 kW",
+      "acMax": "7–11 kW según acabado",
+      "fastChargeText": "20–80 %: 30 min (73,7 kWh) y 27 min (245 FWD Long Range)"
     }
   },
   {
