@@ -19041,7 +19041,7 @@ const carsData = [
     "seats": 5,
     "priceMin": 33185.92,
     "priceMax": null,
-    "priceText": "Desde 33.185,92 € al contado",
+    "priceText": "33.185,92 € al contado",
     "rangeText": "319–414 km WLTP",
     "minRangeVal": 319,
     "maxRangeVal": 414,
@@ -19060,7 +19060,7 @@ const carsData = [
     "considerations": [
       "La homologación española MY27 indica 319–414 km WLTP para el conjunto de la gama. El Veloce prioriza las prestaciones.",
       "Cargador de serie de 7,4 kW en Junior, Sprint y Ti. El Veloce incorpora 11 kW.",
-      "El precio de acceso es promocional al contado. Las tarifas al contado de Sprint, Ti y Veloce están pendientes de confirmar."
+      "El precio principal es la oferta oficial al contado del motor de 156 CV. Los importes por acabado son PVP de referencia de junio de 2026, IVA incluido y antes de descuentos, ayudas o CAE."
     ],
     "idealFor": [
       "Quien busca un SUV eléctrico de 4,17 m con cinco plazas",
@@ -19075,7 +19075,7 @@ const carsData = [
         "weightKg": 1545,
         "accel": "9,0 s",
         "charging": "100 kW CC · 7,4 kW CA",
-        "price": "Precio al contado por confirmar"
+        "price": "38.500 € · PVP ref. 06/2026"
       },
       {
         "name": "Sprint · 156 CV",
@@ -19085,7 +19085,7 @@ const carsData = [
         "weightKg": 1545,
         "accel": "9,0 s",
         "charging": "100 kW CC · 7,4 kW CA",
-        "price": "Precio al contado por confirmar"
+        "price": "40.600 € · PVP ref. 06/2026"
       },
       {
         "name": "Ti · 156 CV",
@@ -19095,7 +19095,7 @@ const carsData = [
         "weightKg": 1545,
         "accel": "9,0 s",
         "charging": "100 kW CC · 7,4 kW CA",
-        "price": "Precio al contado por confirmar"
+        "price": "42.100 € · PVP ref. 06/2026"
       },
       {
         "name": "Veloce · 280 CV",
@@ -19105,7 +19105,7 @@ const carsData = [
         "weightKg": 1590,
         "accel": "5,9 s",
         "charging": "100 kW CC · 11 kW CA",
-        "price": "Precio al contado por confirmar"
+        "price": "48.100 € · PVP ref. 06/2026"
       }
     ],
     "images": [
@@ -19145,7 +19145,11 @@ const carsData = [
       "https://www.media.stellantis.com/uploads/em/attachment/10365/schedatecnicaalfaromeojunior-668cf4365b25a.pdf",
       "https://www.alfaromeo.es/electrificacion",
       "https://www.media.stellantis.com/uploads/it/model-pricelist/alfaromeojuniormy27listinodel19ottobre-6ad63399a87cf.pdf#page=7",
-      "https://ev-database.org/car/2184/Alfa-Romeo-Junior-Elettrica-54-kWh"
+      "https://ev-database.org/car/2184/Alfa-Romeo-Junior-Elettrica-54-kWh",
+      "https://www.km77.com/coches/alfa-romeo/junior/2025/estandar/electrico/junior-elettrica-54-kwh-115-kw-156-cv/datos",
+      "https://www.km77.com/coches/alfa-romeo/junior/2025/estandar/electrico/junior-elettrica-115-kw-156-cv-sprint/datos",
+      "https://www.km77.com/coches/alfa-romeo/junior/2025/estandar/electrico/junior-elettrica-115-kw-156-cv-ti/datos",
+      "https://www.km77.com/coches/alfa-romeo/junior/2025/estandar/veloce/junior-elettrica-280-veloce/datos"
     ],
     "dataStatus": {
       "checkedAt": "02/12/2026",
@@ -19156,7 +19160,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "33.185,92 € al contado anunciados por Alfa Romeo España para el Junior Elettrica de 156 CV en Península y Baleares. Promoción hasta el 31/12/2026. El fabricante no identifica el acabado en la letra legal.",
+      "note": "33.185,92 € al contado anunciados por Alfa Romeo España para el Junior Elettrica de 156 CV en Península y Baleares. Promoción hasta el 31/12/2026. El fabricante no identifica el acabado en la letra legal. Los PVP por acabado se han reconstruido sumando el descuento oficial al precio publicado por km77 para la tarifa española de junio de 2026. La tarifa vigente por acabado está pendiente de confirmación.",
       "source": "https://www.alfaromeo.es/promociones/oferta/junior-elettrica-115kw"
     },
     "chargingInfo": {
@@ -19173,7 +19177,8 @@ const carsData = [
     },
     "brandInfo": {
       "origin": "Italia",
-      "group": "Stellantis"
+      "group": "Stellantis",
+      "logo": "img/brands/alfa-romeo.webp"
     }
   },
   {
