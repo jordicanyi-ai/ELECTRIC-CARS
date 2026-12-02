@@ -18982,27 +18982,79 @@ const carsData = [
     "brand": "Jeep",
     "model": "Avenger eléctrico",
     "type": "SUV pequeño",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "400 km WLTP",
-    "minRangeVal": 400,
+    "seats": 5,
+    "priceMin": 38000,
+    "priceMax": 43100,
+    "priceText": "38.000–43.100 €",
+    "rangeText": "389–400 km WLTP",
+    "minRangeVal": 389,
     "maxRangeVal": 400,
-    "batteryText": "Por confirmar",
-    "powerText": "156 CV",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "100 kW CC",
-    "description": "SUV de tracción delantera. Carga del 20 al 80 % en menos de 30 minutos según Jeep.",
-    "highlights": [],
-    "considerations": [
-      "38.000 € desde, tarifa oficial con IVA desde mayo. Revisar vigencia."
+    "batteryText": "54 kWh brutos · 51 kWh útiles",
+    "powerText": "156 CV (115 kW)",
+    "trunk": 355,
+    "acceleration": "9,0 s",
+    "dimensions": "4,084 × 1,776 × 1,527 m",
+    "charging": "100 kW CC · 11 kW CA",
+    "description": "El Avenger es el primer Jeep de serie 100 % eléctrico. Es un SUV urbano con tracción delantera, modos Selec-Terrain y control de descenso. La gama española MY27 comparte el motor de 156 CV y la batería CATL de 51 kWh útiles.",
+    "highlights": [
+      "4,08 m de longitud y 355 L de maletero según método de llenado",
+      "389–400 km WLTP según configuración",
+      "Carga del 10 al 80 % en 30 min a 100 kW CC"
     ],
-    "idealFor": [],
-    "trims": [],
+    "considerations": [
+      "El maletero mide 282 L según el método V210-2 y 355 L según llenado.",
+      "La ficha técnica MY27 indica 0 kg de remolque.",
+      "La autonomía depende del equipamiento y de la configuración."
+    ],
+    "idealFor": [
+      "Uso urbano y trayectos mixtos en un SUV de cinco plazas"
+    ],
+    "trims": [
+      {
+        "name": "Longitude",
+        "price": "38.000 €",
+        "priceValue": 38000,
+        "battery": "54 kWh brutos · 51 kWh útiles",
+        "power": "156 CV (115 kW)",
+        "range": "389–400 km WLTP (gama)",
+        "accel": "9,0 s",
+        "weightKg": 1520,
+        "charging": "100 kW CC · 11 kW CA"
+      },
+      {
+        "name": "Altitude",
+        "price": "40.000 €",
+        "priceValue": 40000,
+        "battery": "54 kWh brutos · 51 kWh útiles",
+        "power": "156 CV (115 kW)",
+        "range": "389–400 km WLTP (gama)",
+        "accel": "9,0 s",
+        "weightKg": 1520,
+        "charging": "100 kW CC · 11 kW CA"
+      },
+      {
+        "name": "85th Anniversary",
+        "price": "41.600 €",
+        "priceValue": 41600,
+        "battery": "54 kWh brutos · 51 kWh útiles",
+        "power": "156 CV (115 kW)",
+        "range": "389–400 km WLTP (gama)",
+        "accel": "9,0 s",
+        "weightKg": 1520,
+        "charging": "100 kW CC · 11 kW CA"
+      },
+      {
+        "name": "Summit",
+        "price": "43.100 €",
+        "priceValue": 43100,
+        "battery": "54 kWh brutos · 51 kWh útiles",
+        "power": "156 CV (115 kW)",
+        "range": "389–400 km WLTP (gama)",
+        "accel": "9,0 s",
+        "weightKg": 1520,
+        "charging": "100 kW CC · 11 kW CA"
+      }
+    ],
     "images": [
       "img/cars/jeep-avenger-electrico/jeep-avenger-electrico_01.webp",
       "img/cars/jeep-avenger-electrico/jeep-avenger-electrico_02.webp",
@@ -19012,7 +19064,36 @@ const carsData = [
       "img/cars/jeep-avenger-electrico/jeep-avenger-electrico_06.webp",
       "img/cars/jeep-avenger-electrico/jeep-avenger-electrico_07.webp"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Ruby",
+        "hex": "#8d242b"
+      },
+      {
+        "name": "Snow",
+        "hex": "#f5f5f2"
+      },
+      {
+        "name": "Volcano",
+        "hex": "#202125"
+      },
+      {
+        "name": "Storm",
+        "hex": "#595e63"
+      },
+      {
+        "name": "Granite",
+        "hex": "#777b80"
+      },
+      {
+        "name": "Forest",
+        "hex": "#586351"
+      },
+      {
+        "name": "Bamboo",
+        "hex": "#b6bd3c"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -19021,17 +19102,41 @@ const carsData = [
     ],
     "brandInfo": {
       "logo": "img/brands/jeep.svg",
-      "group": "Stellantis"
+      "group": "Stellantis",
+      "origin": "Estados Unidos"
     },
     "brandUrl": "https://www.jeep.es/",
     "sources": [
       "https://www.jeep.es/nuevo-jeep-avenger/electrico",
-      "https://www.jeep.es/content/dam/jeep/es/models/pdf/Avenger-MY27.pdf"
+      "https://www.jeep.es/content/dam/jeep/es/models/pdf/Avenger-MY27.pdf",
+      "https://www.jeep.es/nuevo-jeep-avenger/electrico/battery-and-warranty",
+      "https://www.jeep.es/nuevo-jeep-avenger/electrico/garanzia"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
-    }
+      "checkedAt": "03/12/2026",
+      "status": "Tarifa y ficha técnica de Jeep España MY27. Jeep publica dos umbrales de capacidad de batería en páginas españolas; confirmar condiciones de la unidad."
+    },
+    "launchYear": 2023,
+    "batteryType": "Iones de litio (CATL)",
+    "weightKg": 1520,
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP recomendado en España, IVA incluido, tarifa oficial MY27 del 12/05/2026, sin aplicar ayudas, financiación ni CAE.",
+      "source": "https://www.jeep.es/content/dam/jeep/es/models/pdf/Avenger-MY27.pdf"
+    },
+    "chargingInfo": {
+      "dcMax": "100 kW",
+      "acMax": "11 kW",
+      "fastChargeText": "10–80 % en 30 min · 20–80 % en 27 min"
+    },
+    "warranty": {
+      "vehicle": "3 años de garantía legal para consumidores en España",
+      "battery": "8 años / 160.000 km",
+      "capacity": "Consultar condiciones escritas de la unidad",
+      "source": "https://www.jeep.es/nuevo-jeep-avenger/electrico/battery-and-warranty"
+    },
+    "colorAvailability": "Colores del catálogo español MY27. Techo negro según color y acabado. Muestras orientativas."
   },
   {
     "id": 131,
