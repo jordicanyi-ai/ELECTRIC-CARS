@@ -19591,25 +19591,66 @@ const carsData = [
     "brand": "Dodge",
     "model": "Charger Daytona",
     "type": "Coupé / berlina",
-    "underReview": true,
-    "seats": "Por confirmar",
+    "seats": 5,
     "priceMin": null,
     "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "Por confirmar",
+    "priceText": "Consultar precio en España",
+    "rangeText": "WLTP pendiente · 418–510 km EPA",
     "minRangeVal": null,
     "maxRangeVal": null,
-    "batteryText": "Por confirmar",
-    "powerText": "Por confirmar",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Dodge abrió pedidos europeos a través del importador oficial KWA. Preparar carrocerías de dos y cuatro puertas como variantes y verificar motorizaciones eléctricas disponibles y tarifa española.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
+    "batteryText": "100,5 kWh brutos · 93,9 kWh útiles",
+    "powerText": "503–639 CV · 544–680 CV con PowerShot",
+    "trunk": 643,
+    "acceleration": "0–100 km/h pendiente",
+    "dimensions": "5,248 × 2,030 × 1,496 m",
+    "charging": "11 kW CA",
+    "description": "El Charger Daytona lleva el muscle car de Dodge a la era eléctrica. Usa dos motores y tracción total, con un botón PowerShot que añade temporalmente 30 kW. El Scat Pack se puede configurar en Europa como cupé de dos puertas o como berlina de cuatro, con portón trasero en ambos casos.",
+    "highlights": [
+      "93,9 kWh útiles y tracción total de serie",
+      "643 L de maletero, 1.059 L con asientos abatidos y 42 L delante",
+      "Scat Pack de 470 kW, con 500 kW en PowerShot y 850 Nm"
+    ],
+    "considerations": [
+      "Mide 5,25 m de largo y pesa 2.681 kg en vacío según el importador europeo.",
+      "KW Auto publica autonomías EPA de referencia. La homologación WLTP y el 0–100 km/h europeo están pendientes.",
+      "El R/T figura en la ficha técnica del importador. El configurador europeo ofrece el Scat Pack con paquetes Launch y Track."
+    ],
+    "idealFor": [
+      "Quien busca un muscle car eléctrico con tracción total",
+      "Quien quiere un deportivo de cinco plazas con portón y maletero amplio"
+    ],
+    "trims": [
+      {
+        "name": "R/T · disponibilidad por confirmar",
+        "price": "Consultar disponibilidad y precio",
+        "battery": "100,5 kWh brutos · 93,9 kWh útiles",
+        "power": "503 CV / 370 kW · PowerShot 544 CV / 400 kW",
+        "range": "510 km EPA",
+        "accel": "0–100 km/h pendiente",
+        "weightKg": 2681,
+        "charging": "11 kW CA"
+      },
+      {
+        "name": "Scat Pack · 2 puertas",
+        "price": "Consultar precio en España",
+        "battery": "100,5 kWh brutos · 93,9 kWh útiles",
+        "power": "639 CV / 470 kW · PowerShot 680 CV / 500 kW",
+        "range": "418 km EPA",
+        "accel": "0–100 km/h pendiente",
+        "weightKg": 2681,
+        "charging": "11 kW CA"
+      },
+      {
+        "name": "Scat Pack · 4 puertas",
+        "price": "Consultar precio en España",
+        "battery": "100,5 kWh brutos · 93,9 kWh útiles",
+        "power": "639 CV / 470 kW · PowerShot 680 CV / 500 kW",
+        "range": "418 km EPA",
+        "accel": "0–100 km/h pendiente",
+        "weightKg": 2681,
+        "charging": "11 kW CA"
+      }
+    ],
     "images": [
       "img/cars/dodge-charger-daytona/dodge-charger-daytona_01.webp",
       "img/cars/dodge-charger-daytona/dodge-charger-daytona_02.webp",
@@ -19620,7 +19661,28 @@ const carsData = [
       "img/cars/dodge-charger-daytona/dodge-charger-daytona_07.webp",
       "img/cars/dodge-charger-daytona/dodge-charger-daytona_08.webp"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Bludicrous",
+        "hex": "#245787"
+      },
+      {
+        "name": "Diamond Black",
+        "hex": "#19191C"
+      },
+      {
+        "name": "Redeye",
+        "hex": "#B12531"
+      },
+      {
+        "name": "Green Machine",
+        "hex": "#465E42"
+      },
+      {
+        "name": "White Knuckle",
+        "hex": "#F4F4EF"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -19630,11 +19692,32 @@ const carsData = [
     "brandUrl": "https://kwauto.com/es/",
     "sources": [
       "https://www.media.stellantis.com/es-es/dodge/press/dodge-abre-los-pedidos-para-el-charger-de-nueva-generacion-en-europa",
-      "https://kwauto.com/es/"
+      "https://kwauto.com/es/",
+      "https://kwauto.com/charger-daytona/",
+      "https://www.amencars.es/vehiculos-detalle/dodge-charger-daytona-scat-pack",
+      "https://stellantis-wn2025-assetlib.s3.amazonaws.com/resources/2025_DG_Charger_SP.pdf"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
-    }
+      "checkedAt": "03/12/2026",
+      "status": "Especificaciones europeas MY2026 de KW Auto. Capacidad bruta y plazas según ficha Dodge. Autonomías EPA y aceleración 0–60 mph para referencia."
+    },
+    "launchYear": 2026,
+    "batteryType": "Iones de litio",
+    "frunkText": "42 L",
+    "weightKg": 2681,
+    "priceInfo": {
+      "note": "Amencars anuncia un Scat Pack por 85.900 €. Referencia de una unidad de concesionario. IVA, condiciones de pago y tarifa española por carrocería y paquete pendientes de confirmar.",
+      "source": "https://www.amencars.es/vehiculos-detalle/dodge-charger-daytona-scat-pack"
+    },
+    "chargingInfo": {
+      "acMax": "11 kW"
+    },
+    "warranty": {
+      "vehicle": "Consultar condiciones del distribuidor en España",
+      "battery": "8 años / 160.000 km (red oficial KW Auto)",
+      "capacity": "No publicada",
+      "source": "https://kwauto.com/charger-daytona/"
+    },
+    "colorAvailability": "Colores del Scat Pack según el configurador europeo. Disponibilidad según mercado y paquete."
   }
 ];
