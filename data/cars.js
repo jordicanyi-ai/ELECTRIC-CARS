@@ -19234,7 +19234,32 @@ const carsData = [
       "img/cars/ds-n-4-e-tense/ds-n-4-e-tense_06.webp",
       "img/cars/ds-n-4-e-tense/ds-n-4-e-tense_07.webp"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Negro Perla",
+        "hex": "#19191d"
+      },
+      {
+        "name": "Night Flight",
+        "hex": "#23323e"
+      },
+      {
+        "name": "Azul Topacio",
+        "hex": "#295275"
+      },
+      {
+        "name": "Blanco Alabastro",
+        "hex": "#eeede8"
+      },
+      {
+        "name": "Cashmere",
+        "hex": "#ae9d87"
+      },
+      {
+        "name": "Crystal Pearl",
+        "hex": "#bfc1ba"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -19250,7 +19275,9 @@ const carsData = [
     "sources": [
       "https://www.dsautomobiles.es/modelos/dsn4/e-tense.html",
       "https://www.media.stellantis.com/uploads/uk/model-pricelist/ds_n4_price_guide1-6a27e867bf75c.pdf",
-      "https://www.dsautomobiles.fr/modeles-ds/dsn4/electrique.html"
+      "https://www.dsautomobiles.fr/modeles-ds/dsn4/electrique.html",
+      "https://www.dsautomobiles.es/propietarios/garantia-asistencia/ds-serenity.html",
+      "https://www.dsautomobiles.es/universo-ds/electricos-e-hibridos/faq.html"
     ],
     "dataStatus": {
       "checkedAt": "03/12/2026",
@@ -19268,7 +19295,14 @@ const carsData = [
     "chargingInfo": {
       "dcMax": "120 kW",
       "fastChargeText": "20–80 % en unos 30 min"
-    }
+    },
+    "warranty": {
+      "vehicle": "DS Serenity: ampliable a 8 años / 160.000 km con mantenimiento en la red oficial DS",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % según condiciones DS aplicables",
+      "source": "https://www.dsautomobiles.es/propietarios/garantia-asistencia/ds-serenity.html"
+    },
+    "colorAvailability": "Colores de carrocería anunciados para España. Disponibilidad según acabado. Tonos de pantalla orientativos."
   },
   {
     "id": 133,
@@ -19393,7 +19427,32 @@ const carsData = [
       "img/cars/ds-n-7-e-tense/ds-n-7-e-tense_06.webp",
       "img/cars/ds-n-7-e-tense/ds-n-7-e-tense_07.webp"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Verde Seda",
+        "hex": "#465a50"
+      },
+      {
+        "name": "Gris Palladium",
+        "hex": "#77797d"
+      },
+      {
+        "name": "Azul Topacio",
+        "hex": "#295275"
+      },
+      {
+        "name": "Blanco Alabastro",
+        "hex": "#eeede8"
+      },
+      {
+        "name": "Crystal Pearl",
+        "hex": "#bfc1ba"
+      },
+      {
+        "name": "Negro Perla",
+        "hex": "#19191d"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -19408,7 +19467,9 @@ const carsData = [
     "brandUrl": "https://www.dsautomobiles.es/modelos/dsn7/e-tense.html",
     "sources": [
       "https://www.dsautomobiles.es/modelos/dsn7/e-tense.html",
-      "https://www.media.stellantis.com/es-es/ds/press/nuevo-ds-n07-el-arte-de-viajar-en-primera-clase"
+      "https://www.media.stellantis.com/es-es/ds/press/nuevo-ds-n07-el-arte-de-viajar-en-primera-clase",
+      "https://www.dsautomobiles.es/propietarios/garantia-asistencia/ds-serenity.html",
+      "https://www.dsautomobiles.es/universo-ds/electricos-e-hibridos/faq.html"
     ],
     "dataStatus": {
       "checkedAt": "03/12/2026",
@@ -19425,7 +19486,14 @@ const carsData = [
       "dcMax": "160 kW",
       "acMax": "7–11 kW según acabado",
       "fastChargeText": "20–80 %: 30 min (73,7 kWh) y 27 min (245 FWD Long Range)"
-    }
+    },
+    "warranty": {
+      "vehicle": "DS Serenity: ampliable a 8 años / 160.000 km con mantenimiento en la red oficial DS",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % según condiciones DS aplicables",
+      "source": "https://www.dsautomobiles.es/propietarios/garantia-asistencia/ds-serenity.html"
+    },
+    "colorAvailability": "Colores de carrocería anunciados para España. Disponibilidad según acabado. Tonos de pantalla orientativos. Según acabado y color, techo negro bitono o bitono extendido a techo y capó."
   },
   {
     "id": 134,
