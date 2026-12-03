@@ -18989,13 +18989,14 @@ const carsData = [
     "rangeText": "389–400 km WLTP",
     "minRangeVal": 389,
     "maxRangeVal": 400,
-    "batteryText": "54 kWh brutos · 51 kWh útiles",
+    "batteryText": "54 kWh",
+    "batteryType": "NMC",
     "powerText": "156 CV (115 kW)",
     "trunk": 355,
     "acceleration": "9,0 s",
     "dimensions": "4,084 × 1,776 × 1,527 m",
     "charging": "100 kW CC · 11 kW CA",
-    "description": "El Avenger es el primer Jeep de serie 100 % eléctrico. Es un SUV urbano con tracción delantera, modos Selec-Terrain y control de descenso. La gama española MY27 comparte el motor de 156 CV y la batería CATL de 51 kWh útiles.",
+    "description": "El Avenger es el primer Jeep de serie 100 % eléctrico. Es un SUV urbano con tracción delantera, modos Selec-Terrain y control de descenso. La gama española MY27 comparte el motor de 156 CV y la batería de 54 kWh.",
     "highlights": [
       "4,08 m de longitud y 355 L de maletero según método de llenado",
       "389–400 km WLTP según configuración",
@@ -19014,7 +19015,7 @@ const carsData = [
         "name": "Longitude",
         "price": "38.000 €",
         "priceValue": 38000,
-        "battery": "54 kWh brutos · 51 kWh útiles",
+        "battery": "54 kWh",
         "power": "156 CV (115 kW)",
         "range": "389–400 km WLTP (gama)",
         "accel": "9,0 s",
@@ -19025,7 +19026,7 @@ const carsData = [
         "name": "Altitude",
         "price": "40.000 €",
         "priceValue": 40000,
-        "battery": "54 kWh brutos · 51 kWh útiles",
+        "battery": "54 kWh",
         "power": "156 CV (115 kW)",
         "range": "389–400 km WLTP (gama)",
         "accel": "9,0 s",
@@ -19036,7 +19037,7 @@ const carsData = [
         "name": "85th Anniversary",
         "price": "41.600 €",
         "priceValue": 41600,
-        "battery": "54 kWh brutos · 51 kWh útiles",
+        "battery": "54 kWh",
         "power": "156 CV (115 kW)",
         "range": "389–400 km WLTP (gama)",
         "accel": "9,0 s",
@@ -19047,7 +19048,7 @@ const carsData = [
         "name": "Summit",
         "price": "43.100 €",
         "priceValue": 43100,
-        "battery": "54 kWh brutos · 51 kWh útiles",
+        "battery": "54 kWh",
         "power": "156 CV (115 kW)",
         "range": "389–400 km WLTP (gama)",
         "accel": "9,0 s",
@@ -19062,7 +19063,8 @@ const carsData = [
       "img/cars/jeep-avenger-electrico/jeep-avenger-electrico_04.webp",
       "img/cars/jeep-avenger-electrico/jeep-avenger-electrico_05.webp",
       "img/cars/jeep-avenger-electrico/jeep-avenger-electrico_06.webp",
-      "img/cars/jeep-avenger-electrico/jeep-avenger-electrico_07.webp"
+      "img/cars/jeep-avenger-electrico/jeep-avenger-electrico_07.webp",
+      "img/cars/jeep-avenger-electrico/jeep-avenger-electrico_08.webp"
     ],
     "colors": [
       {
@@ -19117,7 +19119,6 @@ const carsData = [
       "status": "Tarifa y ficha técnica de Jeep España MY27. Jeep publica dos umbrales de capacidad de batería en páginas españolas; confirmar condiciones de la unidad."
     },
     "launchYear": 2023,
-    "batteryType": "Iones de litio (CATL)",
     "weightKg": 1520,
     "priceInfo": {
       "includesVat": true,
