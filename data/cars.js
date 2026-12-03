@@ -13183,7 +13183,7 @@ const carsData = [
   {
     "id": 79,
     "brand": "Jeep",
-    "model": "Compass Electric",
+    "model": "Compass",
     "type": "SUV compacto",
     "launchYear": 2025,
     "seats": 5,
@@ -18980,7 +18980,7 @@ const carsData = [
   {
     "id": 130,
     "brand": "Jeep",
-    "model": "Avenger eléctrico",
+    "model": "Avenger",
     "type": "SUV pequeño",
     "seats": 5,
     "priceMin": 38000,
