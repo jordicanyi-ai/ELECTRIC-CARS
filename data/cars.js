@@ -17597,38 +17597,86 @@ const carsData = [
     "brand": "Peugeot",
     "model": "E-408",
     "type": "Fastback",
-    "underReview": true,
-    "seats": "Por confirmar",
+    "seats": 5,
     "priceMin": null,
     "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "456 km WLTP",
-    "minRangeVal": 456,
+    "priceText": "Consultar precio al contado",
+    "rangeText": "450–456 km WLTP",
+    "minRangeVal": 450,
     "maxRangeVal": 456,
-    "batteryText": "58 (útiles) kWh",
+    "batteryText": "58,2 kWh",
     "powerText": "213 CV",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Fastback. Carga del 20 al 80 % en 31 min según la presentación española.",
-    "highlights": [],
-    "considerations": [
-      "41.160 € desde, anunciado en marzo de 2026. Confirmar condiciones."
+    "trunk": 471,
+    "acceleration": "7,2 s",
+    "dimensions": "4,68 × 1,84 × 1,47 m",
+    "charging": "120 kW CC · 11 kW CA",
+    "description": "El E-408 es el fastback eléctrico de cinco plazas de Peugeot. Combina una carrocería más larga que la del E-308 con un maletero de 471 litros y tracción delantera.",
+    "highlights": [
+      "450–456 km WLTP según configuración",
+      "213 CV y 0–100 km/h en 7,2 s",
+      "471 L de maletero"
     ],
-    "idealFor": [],
-    "trims": [],
+    "considerations": [
+      "El peso de 1.806 kg corresponde a la masa en vacío de la ficha técnica.",
+      "El configurador español muestra 41.960 € como referencia promocional del Allure Plus. Las condiciones del precio al contado sin ayudas ni CAE están pendientes de confirmar."
+    ],
+    "idealFor": [
+      "Trayectos mixtos en un fastback de cinco plazas"
+    ],
+    "trims": [
+      {
+        "name": "Allure Plus · Electric 210",
+        "price": "Consultar precio al contado",
+        "battery": "58,2 kWh",
+        "power": "213 CV",
+        "range": "450–456 km WLTP (gama)",
+        "accel": "7,2 s",
+        "weightKg": 1806,
+        "charging": "120 kW CC · 11 kW CA"
+      },
+      {
+        "name": "GT Plus · Electric 210",
+        "price": "Consultar precio al contado",
+        "battery": "58,2 kWh",
+        "power": "213 CV",
+        "range": "450–456 km WLTP (gama)",
+        "accel": "7,2 s",
+        "weightKg": 1806,
+        "charging": "120 kW CC · 11 kW CA"
+      }
+    ],
     "images": [
       "img/cars/peugeot-e-408/peugeot-e-408_01.webp",
       "img/cars/peugeot-e-408/peugeot-e-408_02.webp",
       "img/cars/peugeot-e-408/peugeot-e-408_03.webp",
       "img/cars/peugeot-e-408/peugeot-e-408_04.webp",
       "img/cars/peugeot-e-408/peugeot-e-408_05.webp",
-      "img/cars/peugeot-e-408/peugeot-e-408_06.webp",
+      "img/cars/peugeot-e-408/peugeot-e-408_06.webp?v=20261204",
       "img/cars/peugeot-e-408/peugeot-e-408_07.webp",
       "img/cars/peugeot-e-408/peugeot-e-408_08.webp"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Verde Flare",
+        "hex": "#718658"
+      },
+      {
+        "name": "Negro Perla Nera",
+        "hex": "#19191c"
+      },
+      {
+        "name": "Gris Selenium",
+        "hex": "#777a7b"
+      },
+      {
+        "name": "Blanco Okenite",
+        "hex": "#eeeae4"
+      },
+      {
+        "name": "Rojo Elixir",
+        "hex": "#a02131"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -17639,15 +17687,33 @@ const carsData = [
       "logo": "img/brands/peugeot.png",
       "group": "Stellantis"
     },
-    "brandUrl": "https://www.peugeot.es/",
+    "brandUrl": "https://www.peugeot.es/gama/nuevo-peugeot-408/electrico.html",
     "sources": [
       "https://www.media.stellantis.com/es-es/peugeot/press/nuevo-peugeot-e-408-electrificacion-y-tecnologia-al-servicio-del-placer-de-conducir",
-      "https://www.peugeot.es/content/dam/peugeot/spain/pdf/equipamientos-y-caracteristicas/408-equipamientos-caracteristicas.pdf"
+      "https://www.peugeot.es/content/dam/peugeot/spain/pdf/equipamientos-y-caracteristicas/408-equipamientos-caracteristicas.pdf",
+      "https://www.peugeot.es/gama/nuevo-peugeot-408/electrico.html",
+      "https://store.peugeot.es/selector/configurable/408-berlina?channel=b2c",
+      "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantia-de-bateria.html",
+      "https://www.caranddriver.com/es/coches/novedades/a69955382/peugeot-408-2026/"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
-    }
+      "checkedAt": "04/12/2026",
+      "status": "Datos de la gama española renovada. Precios por acabado al contado pendientes de confirmar."
+    },
+    "batteryType": "NMC",
+    "weightKg": 1806,
+    "chargingInfo": {
+      "dcMax": "120 kW",
+      "acMax": "11 kW",
+      "fastChargeText": "20–80 % en 31 min"
+    },
+    "warranty": {
+      "vehicle": "Peugeot Care ampliable a 8 años / 160.000 km con mantenimiento en la red oficial, según condiciones",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 %",
+      "source": "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantia-de-bateria.html"
+    },
+    "colorAvailability": "Colores del configurador español. Disponibilidad según acabado."
   },
   {
     "id": 108,
