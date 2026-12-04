@@ -17598,9 +17598,9 @@ const carsData = [
     "model": "E-408",
     "type": "Fastback",
     "seats": 5,
-    "priceMin": null,
+    "priceMin": 41960,
     "priceMax": null,
-    "priceText": "Consultar precio al contado",
+    "priceText": "41.960 €",
     "rangeText": "450–456 km WLTP",
     "minRangeVal": 450,
     "maxRangeVal": 456,
@@ -17618,7 +17618,7 @@ const carsData = [
     ],
     "considerations": [
       "El peso de 1.806 kg corresponde a la masa en vacío de la ficha técnica.",
-      "El configurador español muestra 41.960 € como referencia promocional del Allure Plus. Las condiciones del precio al contado sin ayudas ni CAE están pendientes de confirmar."
+      "El precio principal corresponde al Allure Plus eléctrico. La cifra del GT Plus aún no está confirmada."
     ],
     "idealFor": [
       "Trayectos mixtos en un fastback de cinco plazas"
@@ -17626,13 +17626,14 @@ const carsData = [
     "trims": [
       {
         "name": "Allure Plus · Electric 210",
-        "price": "Consultar precio al contado",
+        "price": "41.960 €",
         "battery": "58,2 kWh",
         "power": "213 CV",
         "range": "450–456 km WLTP (gama)",
         "accel": "7,2 s",
         "weightKg": 1806,
-        "charging": "120 kW CC · 11 kW CA"
+        "charging": "120 kW CC · 11 kW CA",
+        "priceValue": 41960
       },
       {
         "name": "GT Plus · Electric 210",
@@ -17698,7 +17699,7 @@ const carsData = [
     ],
     "dataStatus": {
       "checkedAt": "04/12/2026",
-      "status": "Datos de la gama española renovada. Precios por acabado al contado pendientes de confirmar."
+      "status": "Datos de la gama española renovada. Precio al contado del Allure Plus según configurador oficial. GT Plus pendiente."
     },
     "batteryType": "NMC",
     "weightKg": 1806,
@@ -17713,7 +17714,12 @@ const carsData = [
       "capacity": "70 %",
       "source": "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantia-de-bateria.html"
     },
-    "colorAvailability": "Colores del configurador español. Disponibilidad según acabado."
+    "colorAvailability": "Colores del configurador español. Disponibilidad según acabado.",
+    "priceInfo": {
+      "includesVat": true,
+      "note": "Precio promocional al contado del Allure Plus en el configurador español de Peugeot, con IVA. No incluye gastos de matriculación. La tarifa del GT Plus está pendiente de confirmar.",
+      "source": "https://store.peugeot.es/selector/configurable/408-berlina"
+    }
   },
   {
     "id": 108,
