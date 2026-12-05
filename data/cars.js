@@ -19785,38 +19785,149 @@ const carsData = [
     "brand": "Opel",
     "model": "Movano Electric",
     "type": "Furgoneta de carga",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "409 km WLTP (versión de referencia)",
-    "minRangeVal": 409,
+    "seats": 3,
+    "priceMin": 64372,
+    "priceMax": 67639,
+    "priceText": "64.372–67.639 €",
+    "rangeText": "356–409 km WLTP",
+    "minRangeVal": 356,
     "maxRangeVal": 409,
-    "batteryText": "110 kWh",
-    "powerText": "Por confirmar",
+    "batteryText": "110 kWh (97,8 kWh útiles)",
+    "powerText": "272 CV",
     "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Furgón grande. Excluir cifras de la batería anterior al comparar la variante de 110 kWh.",
-    "highlights": [],
+    "acceleration": "—",
+    "dimensions": "5,998–6,363 × 2,050 × 2,612–2,850 m",
+    "charging": "150 kW CC",
+    "description": "Furgón eléctrico de tres plazas con batería de 110 kWh y motor delantero de 200 kW. El catálogo español documenta cinco furgones de 3,5 y 4,25 t de MMA. Comparte plataforma con el Citroën ë-Jumper, el Peugeot E-Boxer y el Fiat E-Ducato.",
+    "highlights": [
+      "L3H2: 13.000 L y 3.705 mm de longitud de carga al suelo.",
+      "L3H3: 15.000 L y 3.705 mm de longitud de carga al suelo.",
+      "L4H3: 17.000 L y 4.070 mm de longitud de carga al suelo.",
+      "Cargador embarcado de 22 kW CA y carga rápida de 150 kW CC."
+    ],
     "considerations": [
-      "65.279 € desde en el concesionario de referencia. Confirmar carrocería y tarifa."
+      "Con el conductor incluido, la carga restante de referencia es de 560–635 kg en 3,5 t y 1.310–1.360 kg en los furgones de 4,25 t documentados.",
+      "Los 409 km WLTP corresponden al L3H3 de 4,25 t. La web general de Opel anuncia un máximo de gama de 430 km sin identificar esa configuración.",
+      "Opel España documenta 200 kW; otros catálogos europeos recogen una evolución de 205 kW."
     ],
-    "idealFor": [],
-    "trims": [],
+    "idealFor": [
+      "Paquetería y rutas regionales",
+      "Profesionales que necesitan una caja de gran volumen"
+    ],
+    "trims": [
+      {
+        "name": "L3H2 Heavy · 3,5 t",
+        "price": "64.372 €",
+        "priceValue": 64372,
+        "battery": "110 kWh",
+        "batteryType": "NMC",
+        "power": "272 CV",
+        "range": "378 km WLTP",
+        "rangeValue": 378,
+        "weightKg": 2865,
+        "accel": "—",
+        "charging": "150 kW CC",
+        "cargoVolumeM3": 13,
+        "cargoVolumeLitres": "13.000 L",
+        "payloadKg": 635
+      },
+      {
+        "name": "L3H3 Heavy · 3,5 t",
+        "price": "65.461 €",
+        "priceValue": 65461,
+        "battery": "110 kWh",
+        "batteryType": "NMC",
+        "power": "272 CV",
+        "range": "358 km WLTP",
+        "rangeValue": 358,
+        "weightKg": 2890,
+        "accel": "—",
+        "charging": "150 kW CC",
+        "cargoVolumeM3": 15,
+        "cargoVolumeLitres": "15.000 L",
+        "payloadKg": 610
+      },
+      {
+        "name": "L4H3 Heavy · 3,5 t",
+        "price": "66.550 €",
+        "priceValue": 66550,
+        "battery": "110 kWh",
+        "batteryType": "NMC",
+        "power": "272 CV",
+        "range": "356 km WLTP",
+        "rangeValue": 356,
+        "weightKg": 2940,
+        "accel": "—",
+        "charging": "150 kW CC",
+        "cargoVolumeM3": 17,
+        "cargoVolumeLitres": "17.000 L",
+        "payloadKg": 560
+      },
+      {
+        "name": "L3H3 Heavy · 4,25 t",
+        "price": "66.550 €",
+        "priceValue": 66550,
+        "battery": "110 kWh",
+        "batteryType": "NMC",
+        "power": "272 CV",
+        "range": "409 km WLTP",
+        "rangeValue": 409,
+        "weightKg": 2890,
+        "accel": "—",
+        "charging": "150 kW CC",
+        "cargoVolumeM3": 15,
+        "cargoVolumeLitres": "15.000 L",
+        "payloadKg": 1360
+      },
+      {
+        "name": "L4H3 Heavy · 4,25 t",
+        "price": "67.639 €",
+        "priceValue": 67639,
+        "battery": "110 kWh",
+        "batteryType": "NMC",
+        "power": "272 CV",
+        "range": "406 km WLTP",
+        "rangeValue": 406,
+        "weightKg": 2940,
+        "accel": "—",
+        "charging": "150 kW CC",
+        "cargoVolumeM3": 17,
+        "cargoVolumeLitres": "17.000 L",
+        "payloadKg": 1310
+      }
+    ],
     "images": [
-      "img/cars/opel-movano-electric/opel-movano-electric_01.webp",
-      "img/cars/opel-movano-electric/opel-movano-electric_02.webp",
-      "img/cars/opel-movano-electric/opel-movano-electric_03.webp",
-      "img/cars/opel-movano-electric/opel-movano-electric_04.webp",
-      "img/cars/opel-movano-electric/opel-movano-electric_05.webp",
-      "img/cars/opel-movano-electric/opel-movano-electric_06.webp",
-      "img/cars/opel-movano-electric/opel-movano-electric_07.webp",
-      "img/cars/opel-movano-electric/opel-movano-electric_08.webp"
+      "img/cars/opel-movano-electric/opel-movano-electric_01.webp?v=movano-20261205",
+      "img/cars/opel-movano-electric/opel-movano-electric_02.webp?v=movano-20261205",
+      "img/cars/opel-movano-electric/opel-movano-electric_03.webp?v=movano-20261205",
+      "img/cars/opel-movano-electric/opel-movano-electric_04.webp?v=movano-20261205",
+      "img/cars/opel-movano-electric/opel-movano-electric_05.webp?v=movano-20261205",
+      "img/cars/opel-movano-electric/opel-movano-electric_06.webp?v=movano-20261205",
+      "img/cars/opel-movano-electric/opel-movano-electric_07.webp?v=movano-20261205",
+      "img/cars/opel-movano-electric/opel-movano-electric_08.webp?v=movano-20261205"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Kaolin White",
+        "hex": "#F2F1EE"
+      },
+      {
+        "name": "Thunder Grey",
+        "hex": "#A3A6A7"
+      },
+      {
+        "name": "Kontrast Grey",
+        "hex": "#717477"
+      },
+      {
+        "name": "Iron Grey",
+        "hex": "#606366"
+      },
+      {
+        "name": "Graphito Grey",
+        "hex": "#3E4245"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -19829,11 +19940,40 @@ const carsData = [
     },
     "brandUrl": "https://www.opel.es/",
     "sources": [
-      "https://www.castromovil.net/vehiculos-comerciales/opel/"
+      "https://www.opel.es/content/dam/opel/spain/descargar-ficha-de-producto/OPEL_Catalogo_MOVANO.pdf",
+      "https://www.opel.es/comerciales/gama-movano/movano-electric/resumen.html",
+      "https://www.espaciofurgo.com/ficha/opel-movano-electric/",
+      "https://www.opel.de/content/dam/opel/germany/pdfs/lcv/2026/04/Preisliste_Opel_Movano_Electric_Pritschenwagen_Kipper_Leichtbaukoffer_Fahrgestelle_08042026.pdf",
+      "https://www.opel.es/mantenimiento-y-servicios/garantias-y-asistencia/garantias-del-fabricante.html",
+      "https://www.opel.es/e-movilidad/coches-electricos.html"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "05/12/2026",
+      "status": "Gama de furgones de 200 kW y 110 kWh del catálogo español. Peso principal de referencia en orden de marcha con conductor. Aceleración no publicada en la ficha española."
+    },
+    "launchYear": 2024,
+    "batteryType": "NMC",
+    "frunkText": "No dispone",
+    "weightKg": 2865,
+    "cargoVolumeLitres": "13.000–17.000 L",
+    "cargoVolumeM3": "13–17",
+    "cargoLengthMm": 4070,
+    "payloadKgMax": 1360,
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Tarifas españolas de referencia de Fleetdata de noviembre de 2026 con el 21 % de IVA añadido. Furgones, sin ayudas públicas ni financiación."
+    },
+    "chargingInfo": {
+      "dcMax": "150 kW",
+      "acMax": "22 kW",
+      "fastChargeText": "5–80 % en unos 55 min",
+      "connector": "CCS2"
+    },
+    "warranty": {
+      "vehicle": "3 años (consultar contrato profesional)",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
     }
   },
   {
