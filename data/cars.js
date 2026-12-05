@@ -18048,35 +18048,126 @@ const carsData = [
   {
     "id": 114,
     "brand": "Opel",
-    "model": "Astra Electric",
+    "model": "Astra",
     "type": "Compacto",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "454 km WLTP",
-    "minRangeVal": 454,
+    "launchYear": 2026,
+    "seats": 5,
+    "priceMin": 35700,
+    "priceMax": 38700,
+    "priceText": "35.700–38.700 €",
+    "rangeText": "453–454 km WLTP",
+    "minRangeVal": 453,
     "maxRangeVal": 454,
-    "batteryText": "Por confirmar",
+    "batteryText": "58 kWh",
+    "batteryType": "NMC",
     "powerText": "156 CV",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Compacto de cinco puertas. El modelo 2026 registra 9,3 s en el 0–100 km/h según ficha de referencia.",
-    "highlights": [],
+    "trunk": 352,
+    "frunkText": "No dispone",
+    "weightKg": 1733,
+    "acceleration": "9,3 s",
+    "dimensions": "4,374 × 1,860 × 1,488 m",
+    "charging": "100 kW CC · 20–80 % en 32 min",
+    "description": "El Astra de cinco puertas 100 % eléctrico combina tracción delantera, 156 CV y 453–454 km WLTP en los acabados GS y Edition. Mide 4,37 m y tiene un maletero de 352 litros. Comparte plataforma EMP2 con el Peugeot E-308.",
+    "highlights": [
+      "454 km WLTP en Edition",
+      "4,37 m de longitud y cinco plazas",
+      "Carga trifásica a 11 kW y función V2L"
+    ],
     "considerations": [
-      "32.900 € anunciados; confirmar condiciones del descuento comercial."
+      "El Sports Tourer ofrece 164 litros más de maletero",
+      "Carga rápida limitada a 100 kW CC",
+      "Sin maletero delantero ni capacidad de remolque homologada"
     ],
-    "idealFor": [],
-    "trims": [],
+    "idealFor": [
+      "Uso mixto de ciudad y carretera",
+      "Quien busca un compacto de cinco plazas"
+    ],
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Precios al contado del configurador de Opel España para Edition y GS, con IVA y sin financiación ni ayudas públicas."
+    },
+    "chargingInfo": {
+      "dcMax": "100 kW",
+      "acMax": "11 kW",
+      "fastChargeText": "20–80 % en 32 min",
+      "connector": "CCS2",
+      "v2l": "Hasta 3,6 kW con adaptador"
+    },
+    "warranty": {
+      "vehicle": "3 años",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
+    },
+    "trims": [
+      {
+        "name": "Edition",
+        "price": "35.700 €",
+        "priceValue": 35700,
+        "battery": "58 kWh",
+        "batteryType": "NMC",
+        "power": "156 CV",
+        "range": "454 km WLTP",
+        "rangeValue": 454,
+        "accel": "9,3 s",
+        "charging": "100 kW CC · 20–80 % en 32 min",
+        "weightKg": 1733
+      },
+      {
+        "name": "GS",
+        "price": "38.700 €",
+        "priceValue": 38700,
+        "battery": "58 kWh",
+        "batteryType": "NMC",
+        "power": "156 CV",
+        "range": "453 km WLTP",
+        "rangeValue": 453,
+        "accel": "9,3 s",
+        "charging": "100 kW CC · 20–80 % en 32 min",
+        "weightKg": 1733
+      }
+    ],
+    "colors": [
+      {
+        "name": "Denim Blue",
+        "hex": "#36516D"
+      },
+      {
+        "name": "Kult Yellow",
+        "hex": "#DFC42D"
+      },
+      {
+        "name": "Kontur White",
+        "hex": "#ECECE8"
+      },
+      {
+        "name": "Kristall Silver",
+        "hex": "#B4B7BA"
+      },
+      {
+        "name": "Karbon Black",
+        "hex": "#161718"
+      },
+      {
+        "name": "Grafik Grey",
+        "hex": "#53565A"
+      },
+      {
+        "name": "Arktis White",
+        "hex": "#F6F5EE"
+      }
+    ],
+    "colorNotes": "Muestras orientativas. La disponibilidad puede variar según el acabado y la configuración.",
     "images": [
-      "img/cars/opel-astra-electric/opel-astra-electric_01.webp",
-      "img/cars/opel-astra-electric/opel-astra-electric_02.webp",
-      "img/cars/opel-astra-electric/opel-astra-electric_03.webp"
+      "img/cars/opel-astra-electric/opel-astra-electric_01.webp?v=astra-my26",
+      "img/cars/opel-astra-electric/opel-astra-electric_02.webp?v=astra-my26",
+      "img/cars/opel-astra-electric/opel-astra-electric_03.webp?v=astra-my26",
+      "img/cars/opel-astra-electric/opel-astra-electric_04.webp?v=astra-my26",
+      "img/cars/opel-astra-electric/opel-astra-electric_05.webp?v=astra-my26",
+      "img/cars/opel-astra-electric/opel-astra-electric_06.webp?v=astra-my26",
+      "img/cars/opel-astra-electric/opel-astra-electric_07.webp?v=astra-my26",
+      "img/cars/opel-astra-electric/opel-astra-electric_08.webp?v=astra-my26"
     ],
-    "colors": [],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -18085,41 +18176,141 @@ const carsData = [
     ],
     "brandInfo": {
       "logo": "img/brands/opel.svg",
-      "group": "Stellantis"
+      "group": "Stellantis",
+      "country": "Alemania"
     },
     "brandUrl": "https://www.opel.es/",
     "sources": [
-      "https://www.media.stellantis.com/es-es/opel/press/mas-elegante-mas-audaz-mas-moderno-el-nuevo-opel-astra-ya-esta-disponible"
+      "https://store.opel.es/selector/configurable/astra-5p-berlina/edition",
+      "https://store.opel.es/selector/configurable/astra-5p-berlina/gs",
+      "https://www.opel.es/hub/datasheet/astra-my26-es.html",
+      "https://www.media.stellantis.com/es-es/opel/press/mas-elegante-mas-audaz-mas-moderno-el-nuevo-opel-astra-ya-esta-disponible",
+      "https://ev-database.org/car/3450/Opel-Astra-Electric-58-kWh",
+      "https://www.opel.es/mantenimiento-y-servicios/garantias-y-asistencia/garantias-del-fabricante.html",
+      "https://www.opel.es/e-movilidad/coches-electricos.html",
+      "https://www.opel.es/coches/gama-astra/astra/5-puertas/resumen.html",
+      "https://www.quattroruote.it/news/nuovi-modelli/2026/01/23/opel__astra_2026.html",
+      "https://www.media.stellantis.com/em-en/opel/press/shines-in-new-light-opel-gives-further-insight-into-new-opel-astra-and-astra-sports-tourer",
+      "https://www.media.stellantis.com/em-en/opel/press/hidden-in-plain-sight-shark-spotting-in-the-new-opel-astra"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "05/12/2026",
+      "status": "Gama eléctrica MY26 en España. Peso de referencia del configurador para la motorización de 58 kWh. La capacidad nominal comercial de Opel es de 58 kWh y la química NMC está documentada por EV Database."
     }
   },
   {
     "id": 115,
     "brand": "Opel",
-    "model": "Astra Sports Tourer Electric",
+    "model": "Astra Sports Tourer",
     "type": "Familiar",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "445 km WLTP",
-    "minRangeVal": 445,
+    "launchYear": 2026,
+    "seats": 5,
+    "priceMin": 36900,
+    "priceMax": 39900,
+    "priceText": "36.900–39.900 €",
+    "rangeText": "444–445 km WLTP",
+    "minRangeVal": 444,
     "maxRangeVal": 445,
-    "batteryText": "Por confirmar",
+    "batteryText": "58 kWh",
+    "batteryType": "NMC",
     "powerText": "156 CV",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Familiar. Mantener carrocería propia y comprobar volumen de maletero de la versión eléctrica.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
+    "trunk": 516,
+    "frunkText": "No dispone",
+    "weightKg": 1765,
+    "acceleration": "9,5 s",
+    "dimensions": "4,642 × 1,860 × 1,499 m",
+    "charging": "100 kW CC · 20–80 % en 32 min",
+    "description": "El Astra Sports Tourer 100 % eléctrico es un familiar de 4,64 m con cinco plazas y 516 litros de maletero. Sus acabados Edition y GS comparten el motor delantero de 156 CV y ofrecen 444–445 km WLTP. Comparte plataforma EMP2 con el Peugeot E-308 SW.",
+    "highlights": [
+      "516 litros de maletero, 164 más que el Astra de cinco puertas",
+      "Respaldo trasero abatible en proporción 40:20:40",
+      "445 km WLTP en Edition y carga trifásica a 11 kW"
+    ],
+    "considerations": [
+      "Mide casi 27 cm más que el Astra de cinco puertas",
+      "Carga rápida limitada a 100 kW CC",
+      "Sin maletero delantero ni capacidad de remolque homologada"
+    ],
+    "idealFor": [
+      "Familias que necesitan espacio para equipaje",
+      "Viajes y uso diario con cinco plazas"
+    ],
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Precios al contado del configurador de Opel España para Edition y GS, con IVA y sin financiación ni ayudas públicas."
+    },
+    "chargingInfo": {
+      "dcMax": "100 kW",
+      "acMax": "11 kW",
+      "fastChargeText": "20–80 % en 32 min",
+      "connector": "CCS2",
+      "v2l": "Hasta 3,6 kW con adaptador"
+    },
+    "warranty": {
+      "vehicle": "3 años",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
+    },
+    "trims": [
+      {
+        "name": "Edition",
+        "price": "36.900 €",
+        "priceValue": 36900,
+        "battery": "58 kWh",
+        "batteryType": "NMC",
+        "power": "156 CV",
+        "range": "445 km WLTP",
+        "rangeValue": 445,
+        "accel": "9,5 s",
+        "charging": "100 kW CC · 20–80 % en 32 min",
+        "weightKg": 1765
+      },
+      {
+        "name": "GS",
+        "price": "39.900 €",
+        "priceValue": 39900,
+        "battery": "58 kWh",
+        "batteryType": "NMC",
+        "power": "156 CV",
+        "range": "444 km WLTP",
+        "rangeValue": 444,
+        "accel": "9,5 s",
+        "charging": "100 kW CC · 20–80 % en 32 min",
+        "weightKg": 1765
+      }
+    ],
+    "colors": [
+      {
+        "name": "Denim Blue",
+        "hex": "#36516D"
+      },
+      {
+        "name": "Klover Green",
+        "hex": "#167445"
+      },
+      {
+        "name": "Kontur White",
+        "hex": "#ECECE8"
+      },
+      {
+        "name": "Kristall Silver",
+        "hex": "#B4B7BA"
+      },
+      {
+        "name": "Karbon Black",
+        "hex": "#161718"
+      },
+      {
+        "name": "Grafik Grey",
+        "hex": "#53565A"
+      },
+      {
+        "name": "Arktis White",
+        "hex": "#F6F5EE"
+      }
+    ],
+    "colorNotes": "Muestras orientativas. La disponibilidad puede variar según el acabado y la configuración.",
     "images": [
       "img/cars/opel-astra-sports-tourer-electric/opel-astra-sports-tourer-electric_01.webp",
       "img/cars/opel-astra-sports-tourer-electric/opel-astra-sports-tourer-electric_02.webp",
@@ -18130,7 +18321,6 @@ const carsData = [
       "img/cars/opel-astra-sports-tourer-electric/opel-astra-sports-tourer-electric_07.webp",
       "img/cars/opel-astra-sports-tourer-electric/opel-astra-sports-tourer-electric_08.webp"
     ],
-    "colors": [],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -18139,15 +18329,23 @@ const carsData = [
     ],
     "brandInfo": {
       "logo": "img/brands/opel.svg",
-      "group": "Stellantis"
+      "group": "Stellantis",
+      "country": "Alemania"
     },
     "brandUrl": "https://www.opel.es/",
     "sources": [
-      "https://www.media.stellantis.com/es-es/opel/press/nuevo-opel-astra-sports-tourer-electric-eficiencia-electrica-en-estado-puro"
+      "https://store.opel.es/selector/configurable/astra-sports-tourer-berlina-familiar/edition",
+      "https://store.opel.es/selector/configurable/astra-sports-tourer-berlina-familiar/gs",
+      "https://www.opel.es/hub/datasheet/astrast-my26-es.html",
+      "https://www.media.stellantis.com/es-es/opel/press/nuevo-opel-astra-sports-tourer-electric-eficiencia-electrica-en-estado-puro",
+      "https://ev-database.org/car/3451/Opel-Astra-Sports-Tourer-Electric-58-kWh",
+      "https://www.opel.es/mantenimiento-y-servicios/garantias-y-asistencia/garantias-del-fabricante.html",
+      "https://www.opel.es/e-movilidad/coches-electricos.html",
+      "https://www.media.stellantis.com/em-en/opel/press/compact-comfort-the-standard-intelli-seats-in-the-new-opel-astra"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "05/12/2026",
+      "status": "Gama eléctrica MY26 en España. Peso de referencia del configurador para la motorización de 58 kWh. La capacidad nominal comercial de Opel es de 58 kWh y la química NMC está documentada por EV Database."
     }
   },
   {
