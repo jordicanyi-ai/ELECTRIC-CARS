@@ -18246,9 +18246,9 @@ const carsData = [
     "charging": "100 kW (50 kWh) CC",
     "description": "Furgón compacto eléctrico en longitudes M y XL, con opción de doble cabina. El catálogo español de diciembre incluye furgones Active de 42 kWh y distingue las variantes de 50 kWh. Comparte plataforma con el Citroën ë-Berlingo Van, el Opel Combo Cargo y el Fiat E-Doblò.",
     "highlights": [
-      "Furgón M: 3,3 m³ de base y 3,8 m³ con Multi-Flex. El suelo de carga mide 1.817 mm y admite objetos de hasta 3.090 mm con el asiento abatido.",
-      "Furgón XL: 3,9 m³ de base y 4,4 m³ con Multi-Flex. El suelo de carga mide 2.167 mm y admite objetos de hasta 3.440 mm con el asiento abatido.",
-      "Doble cabina XL: cinco plazas y 1,8 m³ de carga con la segunda fila en uso.",
+      "Furgón M: 3.300 L de base y 3.800 L con Multi-Flex. El suelo de carga mide 1.817 mm y admite objetos de hasta 3.090 mm con el asiento abatido.",
+      "Furgón XL: 3.900 L de base y 4.400 L con Multi-Flex. El suelo de carga mide 2.167 mm y admite objetos de hasta 3.440 mm con el asiento abatido.",
+      "Doble cabina XL: cinco plazas y 1.800 L de carga con la segunda fila en uso.",
       "Variante de 50 kWh con 327–336 km WLTP en las versiones tabuladas"
     ],
     "considerations": [
