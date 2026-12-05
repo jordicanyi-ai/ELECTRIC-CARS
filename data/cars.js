@@ -19320,34 +19320,120 @@ const carsData = [
     "brand": "Opel",
     "model": "Combo Electric",
     "type": "Monovolumen",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "344 km WLTP",
-    "minRangeVal": 344,
+    "seats": "5–7",
+    "priceMin": 29181.71,
+    "priceMax": 31083.62,
+    "priceText": "29.182–31.084 €",
+    "rangeText": "334–344 km WLTP",
+    "minRangeVal": 334,
     "maxRangeVal": 344,
     "batteryText": "50 kWh",
     "powerText": "136 CV",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Pasajeros. Confirmar plazas y autonomía de cada longitud.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
-    "images": [
-      "img/cars/opel-combo-electric/opel-combo-electric_01.webp",
-      "img/cars/opel-combo-electric/opel-combo-electric_02.webp",
-      "img/cars/opel-combo-electric/opel-combo-electric_03.webp",
-      "img/cars/opel-combo-electric/opel-combo-electric_04.webp",
-      "img/cars/opel-combo-electric/opel-combo-electric_05.webp",
-      "img/cars/opel-combo-electric/opel-combo-electric_06.webp"
+    "trunk": 775,
+    "acceleration": "11,2–11,7 s",
+    "dimensions": "4,410–4,760 × 1,848 × 1,775–1,818 m",
+    "charging": "100 kW CC",
+    "description": "Monovolumen eléctrico de 136 CV con puertas correderas. En carrocería M ofrece cinco plazas y 775 litros de maletero bajo bandeja. La XL admite siete plazas según configuración. Comparte plataforma con el Peugeot E-Rifter y el Citroën ë-Berlingo.",
+    "highlights": [
+      "Combo M: 775 L de maletero bajo bandeja con cinco plazas en uso",
+      "Combo XL: 1.050 L hasta el respaldo de la segunda fila con cinco plazas en uso; 4.000 L de capacidad máxima hasta el techo según Opel",
+      "La versión M de acceso homologa 344 km WLTP"
     ],
-    "colors": [],
+    "considerations": [
+      "Con siete plazas en uso el maletero es menor; consultar el volumen de esa configuración",
+      "Las versiones XL y XL GS están documentadas en la ficha española; tarifa al contado no confirmada",
+      "El peso en vacío depende de la longitud y el acabado"
+    ],
+    "idealFor": [
+      "Familias que necesitan puertas correderas y un maletero amplio",
+      "Uso familiar diario con opción de siete plazas en XL"
+    ],
+    "trims": [
+      {
+        "name": "Combo M",
+        "price": "29.182 €",
+        "priceValue": 29181.71,
+        "battery": "50 kWh",
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "range": "344 km WLTP",
+        "rangeValue": 344,
+        "weightKg": 1736,
+        "accel": "11,2–11,7 s",
+        "charging": "100 kW CC",
+        "trunk": 775
+      },
+      {
+        "name": "GS M",
+        "price": "31.084 €",
+        "priceValue": 31083.62,
+        "battery": "50 kWh",
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "range": "339 km WLTP",
+        "rangeValue": 339,
+        "weightKg": 1736,
+        "accel": "11,2–11,7 s",
+        "charging": "100 kW CC",
+        "trunk": 775
+      },
+      {
+        "name": "Combo XL",
+        "price": "Consultar precio al contado",
+        "priceValue": null,
+        "battery": "50 kWh",
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "range": "337 km WLTP",
+        "rangeValue": 337,
+        "weightKg": 1806,
+        "accel": "11,2–11,7 s",
+        "charging": "100 kW CC",
+        "trunk": 1050
+      },
+      {
+        "name": "GS XL",
+        "price": "Consultar precio al contado",
+        "priceValue": null,
+        "battery": "50 kWh",
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "range": "334 km WLTP",
+        "rangeValue": 334,
+        "weightKg": 1806,
+        "accel": "11,2–11,7 s",
+        "charging": "100 kW CC",
+        "trunk": 1050
+      }
+    ],
+    "images": [
+      "img/cars/opel-combo-electric/opel-combo-electric_01.webp?v=combo-20261205",
+      "img/cars/opel-combo-electric/opel-combo-electric_02.webp?v=combo-20261205",
+      "img/cars/opel-combo-electric/opel-combo-electric_03.webp?v=combo-20261205",
+      "img/cars/opel-combo-electric/opel-combo-electric_04.webp?v=combo-20261205",
+      "img/cars/opel-combo-electric/opel-combo-electric_05.webp?v=combo-20261205",
+      "img/cars/opel-combo-electric/opel-combo-electric_06.webp?v=combo-20261205",
+      "img/cars/opel-combo-electric/opel-combo-electric_07.webp?v=combo-20261205",
+      "img/cars/opel-combo-electric/opel-combo-electric_08.webp?v=combo-20261205"
+    ],
+    "colors": [
+      {
+        "name": "Kaolin White",
+        "hex": "#F2F1EE"
+      },
+      {
+        "name": "Karbon Black",
+        "hex": "#191A1D"
+      },
+      {
+        "name": "Kontrast Grey",
+        "hex": "#717477"
+      },
+      {
+        "name": "Kiama Blue",
+        "hex": "#3D5771"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -19360,11 +19446,38 @@ const carsData = [
     },
     "brandUrl": "https://www.opel.es/",
     "sources": [
-      "https://store.opel.es/trim/configurable/combo-electric-combo"
+      "https://store.opel.es/selector/configurable/combo-electric-combo",
+      "https://store.opel.es/selector/configurable/combo-electric-combo/gs",
+      "https://www.opel.es/content/dam/opel/spain/descargar-ficha-de-producto/OPEL_Catalogo_turismo.pdf",
+      "https://www.opel.es/coches/gama-combo/combo-electric/resumen.html",
+      "https://www.opel.de/content/dam/opel/germany/fahrzeuge/combo-passenger/Combo_Preisliste_23Februar2026-B.pdf",
+      "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/combo/e-facelift/336242/",
+      "https://www.opel.es/mantenimiento-y-servicios/garantias-y-asistencia/garantias-del-fabricante.html",
+      "https://www.opel.es/e-movilidad/coches-electricos.html"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "05/12/2026",
+      "status": "Gama de pasajeros M1 del catálogo Opel España. Opel Store publica precios para las versiones M. Peso en vacío. El maletero XL se documenta con cinco plazas en el catálogo alemán."
+    },
+    "launchYear": 2024,
+    "batteryType": "LFP",
+    "frunkText": "No dispone",
+    "weightKg": 1736,
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Precios al contado publicados para Combo y GS en Opel Store España. Intervalo de las configuraciones M con precio disponible."
+    },
+    "chargingInfo": {
+      "dcMax": "100 kW",
+      "acMax": "11 kW",
+      "fastChargeText": "80 % en unos 30 min",
+      "connector": "CCS2"
+    },
+    "warranty": {
+      "vehicle": "3 años",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
     }
   },
   {
@@ -19372,34 +19485,144 @@ const carsData = [
     "brand": "Opel",
     "model": "Combo Cargo Electric",
     "type": "Furgoneta de carga",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "336 km WLTP (versión de referencia)",
-    "minRangeVal": 336,
+    "seats": "2–5",
+    "priceMin": 34274,
+    "priceMax": 41896,
+    "priceText": "34.274–41.896 €",
+    "rangeText": "270–336 km WLTP",
+    "minRangeVal": 270,
     "maxRangeVal": 336,
-    "batteryText": "50 kWh",
+    "batteryText": "42 / 50 kWh",
     "powerText": "136 CV",
     "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Furgón compacto. La autonomía y la carga útil varían por longitud y configuración.",
-    "highlights": [],
+    "acceleration": "10,5–11,7 s",
+    "dimensions": "4,403–4,753 × 1,848 × 1,880 m",
+    "charging": "100 kW CC (50 kWh)",
+    "description": "Furgón compacto eléctrico disponible en carrocerías M y XL y en doble cabina XL de cinco plazas. Comparte plataforma con el Peugeot E-Partner, el Citroën ë-Berlingo Van y el Fiat E-Doblò. La batería de 50 kWh homologa 325–336 km según la carrocería.",
+    "highlights": [
+      "Furgón M: 3.300 L de base y 3.800 L con FlexCargo. El suelo mide 1.817 mm y admite objetos de hasta 3.090 mm con la trampilla abierta.",
+      "Furgón XL: 3.900 L de base y 4.400 L con FlexCargo. El suelo mide 2.167 mm y admite objetos de hasta 3.440 mm con la trampilla abierta.",
+      "Doble cabina XL: cinco plazas y 325 km WLTP con batería de 50 kWh."
+    ],
     "considerations": [
-      "37.963 € con IVA en la versión de referencia del concesionario."
+      "Los Start de 42 kWh tienen 270 km WLTP provisionales según Opel Italia; química y carga máxima pendientes de confirmación.",
+      "Las cifras de volumen corresponden a los furgones M y XL. El espacio de la doble cabina depende de la posición de la segunda fila.",
+      "Los 336 km WLTP corresponden al furgón M de 50 kWh en el catálogo español."
     ],
-    "idealFor": [],
-    "trims": [],
+    "idealFor": [
+      "Reparto urbano y trabajos de mantenimiento",
+      "Uso profesional con objetos largos en la variante FlexCargo"
+    ],
+    "trims": [
+      {
+        "name": "Start M · 42 kWh",
+        "price": "34.274 €",
+        "priceValue": 34274,
+        "battery": "42 kWh",
+        "batteryType": "Por confirmar",
+        "power": "136 CV",
+        "range": "270 km WLTP (provisional)",
+        "rangeValue": 270,
+        "weightKg": null,
+        "accel": "10,5 s (provisional)",
+        "charging": "Por confirmar",
+        "cargoVolumeLitres": "3.300–3.800 L"
+      },
+      {
+        "name": "Start XL · 42 kWh",
+        "price": "35.423 €",
+        "priceValue": 35423,
+        "battery": "42 kWh",
+        "batteryType": "Por confirmar",
+        "power": "136 CV",
+        "range": "270 km WLTP (provisional)",
+        "rangeValue": 270,
+        "weightKg": null,
+        "accel": "10,5 s (provisional)",
+        "charging": "Por confirmar",
+        "cargoVolumeLitres": "3.900–4.400 L"
+      },
+      {
+        "name": "Furgón M · 50 kWh",
+        "price": "Consultar precio al contado",
+        "priceValue": null,
+        "battery": "50 kWh",
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "range": "336 km WLTP",
+        "rangeValue": 336,
+        "weightKg": 1674,
+        "accel": "11,2–11,7 s",
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "3.300–3.800 L"
+      },
+      {
+        "name": "Advance XL · 50 kWh",
+        "price": "39.113 €",
+        "priceValue": 39113,
+        "battery": "50 kWh",
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "range": "331 km WLTP",
+        "rangeValue": 331,
+        "weightKg": 1741,
+        "accel": "11,2–11,7 s",
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "3.900–4.400 L"
+      },
+      {
+        "name": "Doble Cabina XL · 50 kWh",
+        "price": "41.049 €",
+        "priceValue": 41049,
+        "battery": "50 kWh",
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "range": "325 km WLTP",
+        "rangeValue": 325,
+        "weightKg": 1813,
+        "accel": "11,2–11,7 s",
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "Consultar volumen de doble cabina"
+      },
+      {
+        "name": "Ultra XL · 50 kWh",
+        "price": "41.896 €",
+        "priceValue": 41896,
+        "battery": "50 kWh",
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "range": "331 km WLTP",
+        "rangeValue": 331,
+        "weightKg": 1741,
+        "accel": "11,2–11,7 s",
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "3.900–4.400 L"
+      }
+    ],
     "images": [
-      "img/cars/opel-combo-cargo-electric/opel-combo-cargo-electric_01.webp",
-      "img/cars/opel-combo-cargo-electric/opel-combo-cargo-electric_02.webp",
-      "img/cars/opel-combo-cargo-electric/opel-combo-cargo-electric_03.webp",
-      "img/cars/opel-combo-cargo-electric/opel-combo-cargo-electric_04.webp"
+      "img/cars/opel-combo-cargo-electric/opel-combo-cargo-electric_01.webp?v=combo-20261205",
+      "img/cars/opel-combo-cargo-electric/opel-combo-cargo-electric_02.webp?v=combo-20261205",
+      "img/cars/opel-combo-cargo-electric/opel-combo-cargo-electric_03.webp?v=combo-20261205",
+      "img/cars/opel-combo-cargo-electric/opel-combo-cargo-electric_04.webp?v=combo-20261205",
+      "img/cars/opel-combo-cargo-electric/opel-combo-cargo-electric_05.webp?v=combo-20261205",
+      "img/cars/opel-combo-cargo-electric/opel-combo-cargo-electric_06.webp?v=combo-20261205",
+      "img/cars/opel-combo-cargo-electric/opel-combo-cargo-electric_07.webp?v=combo-20261205",
+      "img/cars/opel-combo-cargo-electric/opel-combo-cargo-electric_08.webp?v=combo-20261205"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Kaolin White",
+        "hex": "#F2F1EE"
+      },
+      {
+        "name": "Karbon Black",
+        "hex": "#191A1D"
+      },
+      {
+        "name": "Kontrast Grey",
+        "hex": "#717477"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -19412,11 +19635,43 @@ const carsData = [
     },
     "brandUrl": "https://www.opel.es/",
     "sources": [
-      "https://www.euroserviciomoreno.es/vehiculos-comerciales/opel/"
+      "https://www.opel.es/content/dam/opel/spain/descargar-ficha-de-producto/OPEL_Catalogo_CARGO.pdf",
+      "https://www.opel.es/comerciales/gama-combo/combo-cargo-electric/resumen.html",
+      "https://vehiculos-comerciales.drivek.es/opel/combo-cargo-electric/versiones/",
+      "https://vehiculos-comerciales.drivek.es/opel/combo-cargo-electric-doble-cabina/versiones/",
+      "https://www.opel.de/content/dam/opel/germany/fahrzeuge/combo-cargo/downloads/PreislisteOpelCombo01042026.pdf",
+      "https://www.media.stellantis.com/uploads/it/attachment/18591/listinoprezziopelcombostart_24_09_26-6aba9084c9761.pdf",
+      "https://www.media.stellantis.com/em-en/opel/press/order-books-open-new-opel-combo-start-available-from-just-22-400-net",
+      "https://www.opel.be/fr/utilitaires/combo-famille/combo-e-cargo/overview-features.html",
+      "https://www.opel.es/mantenimiento-y-servicios/garantias-y-asistencia/garantias-del-fabricante.html",
+      "https://www.opel.es/e-movilidad/coches-electricos.html"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "05/12/2026",
+      "status": "Autonomías de 50 kWh de las variantes españolas. Los Start de 42 kWh figuran en DriveK España y sus prestaciones provisionales proceden de Opel Italia. El peso principal corresponde al Furgón M de 50 kWh."
+    },
+    "launchYear": 2024,
+    "batteryType": "LFP en 50 kWh",
+    "frunkText": "No dispone",
+    "weightKg": 1674,
+    "cargoVolumeLitres": "3.300–4.400 L (furgón)",
+    "cargoVolumeM3": "3,3–4,4",
+    "cargoLengthMm": 3440,
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Precios de lista de referencia en España con IVA en DriveK. La tarifa del Furgón M de 50 kWh queda por confirmar."
+    },
+    "chargingInfo": {
+      "dcMax": "100 kW (50 kWh)",
+      "acMax": "7,4–11 kW según equipamiento",
+      "fastChargeText": "0–80 % en 30 min (50 kWh)",
+      "connector": "CCS2"
+    },
+    "warranty": {
+      "vehicle": "3 años",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
     }
   },
   {
