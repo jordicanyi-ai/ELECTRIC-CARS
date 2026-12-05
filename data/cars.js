@@ -157,7 +157,7 @@ const carsData = [
     "minRangeVal": 327,
     "maxRangeVal": 339,
     "batteryText": "50 kWh",
-    "batteryType": "Química por confirmar",
+    "batteryType": "LFP",
     "powerText": "136 CV",
     "trunk": 775,
     "frunkText": "No disponible",
@@ -205,7 +205,7 @@ const carsData = [
         "range": "Consultar homologación de esta versión",
         "rangeValue": null,
         "accel": "11,2 s",
-        "batteryType": "Química por confirmar"
+        "batteryType": "LFP"
       },
       {
         "name": "ALLURE STANDARD",
@@ -216,7 +216,7 @@ const carsData = [
         "range": "339 km WLTP",
         "rangeValue": 339,
         "accel": "11,2 s",
-        "batteryType": "Química por confirmar"
+        "batteryType": "LFP"
       },
       {
         "name": "ALLURE BUSINESS STANDARD",
@@ -227,7 +227,7 @@ const carsData = [
         "range": "Consultar homologación de esta versión",
         "rangeValue": null,
         "accel": "11,2 s",
-        "batteryType": "Química por confirmar"
+        "batteryType": "LFP"
       },
       {
         "name": "ALLURE LONG",
@@ -238,7 +238,7 @@ const carsData = [
         "range": "333 km WLTP",
         "rangeValue": 333,
         "accel": "11,2 s",
-        "batteryType": "Química por confirmar"
+        "batteryType": "LFP"
       },
       {
         "name": "GT STANDARD",
@@ -249,7 +249,7 @@ const carsData = [
         "range": "331 km WLTP",
         "rangeValue": 331,
         "accel": "11,2 s",
-        "batteryType": "Química por confirmar"
+        "batteryType": "LFP"
       },
       {
         "name": "GT LONG",
@@ -260,7 +260,7 @@ const carsData = [
         "range": "327 km WLTP",
         "rangeValue": 327,
         "accel": "11,2 s",
-        "batteryType": "Química por confirmar"
+        "batteryType": "LFP"
       }
     ],
     "colors": [
@@ -310,14 +310,17 @@ const carsData = [
     },
     "brandUrl": "https://www.peugeot.es",
     "dataStatus": {
-      "status": "",
-      "checkedAt": "03/11/2026"
+      "checkedAt": "05/12/2026",
+      "status": "Química LFP del paquete de tracción del E-Rifter documentada por Peugeot Service Box."
     },
     "warranty": {
       "vehicle": "Garantía Peugeot Care hasta 8 años / 160.000 km en componentes cubiertos, sujeta a condiciones y mantenimiento",
       "battery": "8 años / 160.000 km",
       "capacity": "70 %"
-    }
+    },
+    "sources": [
+      "https://public.servicebox.peugeot.com/APddb/Battery_Report_Peugeot_8.08.2024.pdf"
+    ]
   },
   {
     "id": 65,
@@ -11281,36 +11284,31 @@ const carsData = [
       "battery": "8 años / 160.000 km",
       "capacity": "70 %"
     },
-    "priceMin": 48716,
-    "priceMax": 58496,
-    "priceText": "48.716 - 58.496 €",
-    "rangeText": "477 - 668 km WLTP",
-    "minRangeVal": 477,
-    "maxRangeVal": 668,
-    "batteryText": "73 - 97 kWh",
+    "priceMin": 43540,
+    "priceMax": 56130,
+    "priceText": "43.540–56.130 €",
+    "rangeText": "470–667 km WLTP",
+    "minRangeVal": 470,
+    "maxRangeVal": 667,
+    "batteryText": "73 / 74 / 97 kWh",
     "batteryType": "NMC",
-    "powerText": "210 - 325 CV",
-    "trunk": 348,
+    "powerText": "213–325 CV",
+    "trunk": 259,
     "frunkText": "No disponible",
     "seats": 7,
-    "acceleration": "Según motorización",
+    "acceleration": "6,5–9,7 s",
     "dimensions": "4,79 × 1,90 × 1,69 m",
-    "charging": "Hasta 160 kW · 20-80% en unos 30 min",
-    "description": "SUV familiar eléctrico de siete plazas con tres motorizaciones documentadas: Electric 210, Dual Motor 325 y Long Range 230. Destaca por su habitabilidad, el Peugeot Panoramic i-Cockpit y un maletero de hasta 916 litros con cinco plazas en uso.",
+    "charging": "160 kW CC",
+    "description": "SUV eléctrico de siete plazas basado en la plataforma STLA Medium que también utiliza el E-3008. El Allure Plus Gran Autonomía de 97 kWh homologa 667 km WLTP. La variante Dual Motor ofrece tracción total y 325 CV.",
     "highlights": [
       "Siete plazas de serie",
-      "668 km WLTP en Long Range",
-      "Hasta 916 litros de maletero con cinco plazas",
-      "Panoramic i-Cockpit",
-      "Versiones de tracción delantera y total",
-      "Baterías de 73 y 97 kWh"
+      "667 km WLTP en Allure Plus Gran Autonomía",
+      "Tracción delantera o total según versión"
     ],
     "considerations": [
-      "348 litros de maletero con las siete plazas",
-      "El Long Range está pendiente de confirmar en el configurador español",
-      "La autonomía depende de la motorización y del acabado",
-      "Las dimensiones pueden dificultar el aparcamiento urbano",
-      "Los precios publicados no incluyen posibles opciones"
+      "Con siete plazas en uso, 259 L VDA en las versiones de tracción delantera y 201 L VDA en Dual Motor",
+      "El Dual Motor homologa 470–473 km WLTP",
+      "La longitud de 4,79 m condiciona el aparcamiento urbano"
     ],
     "idealFor": [
       "Familias numerosas",
@@ -11322,82 +11320,140 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de tarifa de referencia publicados para España, con IVA y sin ayudas públicas, financiación ni descuentos promocionales. El intervalo corresponde a las versiones con precio disponible. Long Range pendiente de confirmar."
+      "note": "Precios al contado de Peugeot Store España, con IVA, sin ayudas públicas ni financiación."
     },
     "chargingInfo": {
-      "dcMax": "Hasta 160 kW",
+      "dcMax": "160 kW",
       "acMax": "11 kW",
-      "fastChargeText": "20-80% en unos 30 min",
-      "connector": "CCS2",
-      "v2l": false
+      "fastChargeText": "20–80 % en unos 30 min",
+      "connector": "CCS2"
     },
     "trims": [
       {
-        "name": "Allure Electric 210",
-        "price": "48.716 €",
-        "priceValue": 48716,
+        "name": "Style · 213 · 73 kWh",
+        "price": "43.540 €",
+        "priceValue": 43540,
         "battery": "73 kWh",
+        "range": "496 km WLTP",
+        "rangeValue": 496,
+        "weightKg": 2260,
+        "power": "213 CV",
+        "accel": "9,7 s",
+        "trunk": 259,
         "batteryType": "NMC",
-        "power": "157 kW (210 CV)",
-        "range": "504 km WLTP",
-        "rangeValue": 504,
-        "accel": "Pendiente de confirmar"
+        "charging": "160 kW CC"
       },
       {
-        "name": "GT Electric 210",
-        "price": "53.316 €",
-        "priceValue": 53316,
+        "name": "Allure Plus · 213 · 73 kWh",
+        "price": "45.740 €",
+        "priceValue": 45740,
         "battery": "73 kWh",
+        "range": "496 km WLTP",
+        "rangeValue": 496,
+        "weightKg": 2260,
+        "power": "213 CV",
+        "accel": "9,7 s",
+        "trunk": 259,
         "batteryType": "NMC",
-        "power": "157 kW (210 CV)",
-        "range": "504 km WLTP",
-        "rangeValue": 504,
-        "accel": "Pendiente de confirmar"
+        "charging": "160 kW CC"
       },
       {
-        "name": "GT Dual Motor 325",
-        "price": "55.316 €",
-        "priceValue": 55316,
-        "battery": "73 kWh",
-        "batteryType": "NMC",
-        "power": "239 kW (325 CV)",
-        "range": "477 km WLTP",
-        "rangeValue": 477,
-        "accel": "Pendiente de confirmar"
-      },
-      {
-        "name": "GT Exclusive Electric 210",
-        "price": "56.496 €",
-        "priceValue": 56496,
-        "battery": "73 kWh",
-        "batteryType": "NMC",
-        "power": "157 kW (210 CV)",
-        "range": "504 km WLTP",
-        "rangeValue": 504,
-        "accel": "Pendiente de confirmar"
-      },
-      {
-        "name": "GT Exclusive Dual Motor 325",
-        "price": "58.496 €",
-        "priceValue": 58496,
-        "battery": "73 kWh",
-        "batteryType": "NMC",
-        "power": "239 kW (325 CV)",
-        "range": "477 km WLTP",
-        "rangeValue": 477,
-        "accel": "Pendiente de confirmar"
-      },
-      {
-        "name": "Electric 230 Long Range",
-        "status": "Disponibilidad por confirmar",
-        "price": "Precio por confirmar",
-        "priceValue": null,
+        "name": "Allure Plus · 230 Gran Autonomía",
+        "price": "49.040 €",
+        "priceValue": 49040,
         "battery": "97 kWh",
+        "range": "667 km WLTP",
+        "rangeValue": 667,
+        "weightKg": 2316,
+        "power": "231 CV",
+        "accel": "9,6 s",
+        "trunk": 259,
         "batteryType": "NMC",
-        "power": "170 kW (230 CV)",
-        "range": "668 km WLTP",
-        "rangeValue": 668,
-        "accel": "Pendiente de confirmar"
+        "charging": "160 kW CC"
+      },
+      {
+        "name": "GT Plus · 213 · 74 kWh",
+        "price": "49.600 €",
+        "priceValue": 49600,
+        "battery": "74 kWh",
+        "range": "500 km WLTP",
+        "rangeValue": 500,
+        "weightKg": 2225,
+        "power": "213 CV",
+        "accel": "9,7 s",
+        "trunk": 259,
+        "batteryType": "NMC",
+        "charging": "160 kW CC"
+      },
+      {
+        "name": "GT Plus · 325 Dual Motor",
+        "price": "51.600 €",
+        "priceValue": 51600,
+        "battery": "73 kWh",
+        "range": "473 km WLTP",
+        "rangeValue": 473,
+        "weightKg": 2344,
+        "power": "325 CV",
+        "accel": "6,5 s",
+        "trunk": 201,
+        "batteryType": "NMC",
+        "charging": "160 kW CC"
+      },
+      {
+        "name": "GT Exclusive · 213 · 74 kWh",
+        "price": "52.130 €",
+        "priceValue": 52130,
+        "battery": "74 kWh",
+        "range": "496 km WLTP",
+        "rangeValue": 496,
+        "weightKg": 2225,
+        "power": "213 CV",
+        "accel": "9,7 s",
+        "trunk": 259,
+        "batteryType": "NMC",
+        "charging": "160 kW CC"
+      },
+      {
+        "name": "GT Plus · 230 Gran Autonomía",
+        "price": "53.600 €",
+        "priceValue": 53600,
+        "battery": "97 kWh",
+        "range": "665 km WLTP",
+        "rangeValue": 665,
+        "weightKg": 2316,
+        "power": "231 CV",
+        "accel": "9,6 s",
+        "trunk": 259,
+        "batteryType": "NMC",
+        "charging": "160 kW CC"
+      },
+      {
+        "name": "GT Exclusive · 325 Dual Motor",
+        "price": "54.130 €",
+        "priceValue": 54130,
+        "battery": "73 kWh",
+        "range": "470 km WLTP",
+        "rangeValue": 470,
+        "weightKg": 2344,
+        "power": "325 CV",
+        "accel": "6,5 s",
+        "trunk": 201,
+        "batteryType": "NMC",
+        "charging": "160 kW CC"
+      },
+      {
+        "name": "GT Exclusive · 230 Gran Autonomía",
+        "price": "56.130 €",
+        "priceValue": 56130,
+        "battery": "97 kWh",
+        "range": "646 km WLTP",
+        "rangeValue": 646,
+        "weightKg": 2316,
+        "power": "231 CV",
+        "accel": "9,6 s",
+        "trunk": 259,
+        "batteryType": "NMC",
+        "charging": "160 kW CC"
       }
     ],
     "colors": [
@@ -11448,9 +11504,18 @@ const carsData = [
     },
     "brandUrl": "https://www.peugeot.es",
     "dataStatus": {
-      "status": "Revisión parcial",
-      "checkedAt": "08/10/2026"
-    }
+      "checkedAt": "05/12/2026",
+      "status": "Acabados eléctricos configurables en España. Autonomía y tara según Peugeot Store. Maletero medido por el método VDA con las siete plazas en uso."
+    },
+    "weightKg": 2260,
+    "sources": [
+      "https://www.peugeot.es/content/dam/peugeot/spain/pdf/equipamientos-y-caracteristicas/5008-equipamientos-caracteristicas.pdf",
+      "https://store.peugeot.es/selector/configurable/5008-suv/style",
+      "https://store.peugeot.es/selector/configurable/5008-suv/allure-plus",
+      "https://store.peugeot.es/selector/configurable/5008-suv/gt-plus",
+      "https://store.peugeot.es/selector/configurable/5008-suv/gt-exclusive",
+      "https://public.servicebox.peugeot.com/APddb/Battery_Report_Peugeot_8.08.2024.pdf"
+    ]
   },
   {
     "id": 12,
@@ -17695,11 +17760,12 @@ const carsData = [
       "https://www.peugeot.es/gama/nuevo-peugeot-408/electrico.html",
       "https://store.peugeot.es/selector/configurable/408-berlina?channel=b2c",
       "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantia-de-bateria.html",
-      "https://www.caranddriver.com/es/coches/novedades/a69955382/peugeot-408-2026/"
+      "https://www.caranddriver.com/es/coches/novedades/a69955382/peugeot-408-2026/",
+      "https://store.peugeot.es/selector/configurable/408-berlina/gt-plus"
     ],
     "dataStatus": {
-      "checkedAt": "04/12/2026",
-      "status": "Datos de la gama española renovada. Precio al contado del Allure Plus según configurador oficial. GT Plus pendiente."
+      "checkedAt": "05/12/2026",
+      "status": "Allure Plus conserva el último precio español eléctrico documentado. Peugeot Store no ofrece la motorización eléctrica para GT Plus en la consulta del 05/12/2026; precio y disponibilidad de ese acabado pendientes."
     },
     "batteryType": "NMC",
     "weightKg": 1806,
@@ -17726,36 +17792,218 @@ const carsData = [
     "brand": "Peugeot",
     "model": "E-3008",
     "type": "SUV",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "513–529 / 668–701 / 485–499 km WLTP",
-    "minRangeVal": 485,
+    "launchYear": 2024,
+    "seats": 5,
+    "priceMin": 41690,
+    "priceMax": 54130,
+    "priceText": "41.690–54.130 €",
+    "rangeText": "494–701 km WLTP",
+    "minRangeVal": 494,
     "maxRangeVal": 701,
-    "batteryText": "Por confirmar",
-    "powerText": "Por confirmar",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Gama de cinco plazas. La ficha técnica distingue autonomía estándar, Long Range y Dual Motor. Revisar las cifras por acabado.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
-    "images": [
-      "img/cars/peugeot-e-3008/peugeot-e-3008_01.webp",
-      "img/cars/peugeot-e-3008/peugeot-e-3008_02.webp",
-      "img/cars/peugeot-e-3008/peugeot-e-3008_03.webp",
-      "img/cars/peugeot-e-3008/peugeot-e-3008_04.webp",
-      "img/cars/peugeot-e-3008/peugeot-e-3008_05.webp",
-      "img/cars/peugeot-e-3008/peugeot-e-3008_06.webp",
-      "img/cars/peugeot-e-3008/peugeot-e-3008_07.webp",
-      "img/cars/peugeot-e-3008/peugeot-e-3008_08.webp"
+    "batteryText": "73 / 74 / 97 kWh",
+    "batteryType": "NMC",
+    "powerText": "213–325 CV",
+    "trunk": 520,
+    "frunkText": "No dispone",
+    "weightKg": 2183,
+    "acceleration": "6,0–8,8 s",
+    "dimensions": "4,542 × 1,895 × 1,641 m",
+    "charging": "160 kW CC",
+    "description": "SUV eléctrico de cinco plazas sobre la plataforma STLA Medium que también utiliza el E-5008. Ofrece tres capacidades de batería y versiones con tracción delantera o total. El Gran Autonomía de 97 kWh alcanza 701 km WLTP en Allure Plus. El Dual Motor entrega 325 CV y baja de 520 a 470 litros de maletero.",
+    "highlights": [
+      "701 km WLTP en Allure Plus Gran Autonomía",
+      "520 litros VDA en versiones de tracción delantera",
+      "Tracción total disponible en el Dual Motor de 325 CV"
     ],
-    "colors": [],
+    "considerations": [
+      "El Dual Motor homologa 494–497 km WLTP y ofrece 470 litros de maletero",
+      "La autonomía del Gran Autonomía varía con el acabado",
+      "Sin maletero delantero"
+    ],
+    "idealFor": [
+      "Viajes largos con la batería de 97 kWh",
+      "Uso familiar de cinco plazas"
+    ],
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Precios al contado de Peugeot Store España, con IVA, sin ayudas públicas ni financiación."
+    },
+    "chargingInfo": {
+      "dcMax": "160 kW",
+      "acMax": "11 kW",
+      "fastChargeText": null,
+      "connector": "CCS2"
+    },
+    "warranty": {
+      "vehicle": "3 años",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
+    },
+    "trims": [
+      {
+        "batteryType": "NMC",
+        "power": "213 CV",
+        "accel": "8,8 s",
+        "charging": "160 kW CC",
+        "name": "Style · 213 · 73 kWh",
+        "price": "41.690 €",
+        "priceValue": 41690,
+        "battery": "73 kWh",
+        "range": "517 km WLTP",
+        "rangeValue": 517,
+        "weightKg": 2183,
+        "trunk": 520
+      },
+      {
+        "batteryType": "NMC",
+        "power": "213 CV",
+        "accel": "8,8 s",
+        "charging": "160 kW CC",
+        "name": "Allure Plus · 213 · 73 kWh",
+        "price": "43.890 €",
+        "priceValue": 43890,
+        "battery": "73 kWh",
+        "range": "517 km WLTP",
+        "rangeValue": 517,
+        "weightKg": 2183,
+        "trunk": 520
+      },
+      {
+        "batteryType": "NMC",
+        "power": "231 CV",
+        "accel": "8,7 s",
+        "charging": "160 kW CC",
+        "name": "Allure Plus · 230 Gran Autonomía",
+        "price": "47.190 €",
+        "priceValue": 47190,
+        "battery": "97 kWh",
+        "range": "701 km WLTP",
+        "rangeValue": 701,
+        "weightKg": 2241,
+        "trunk": 520
+      },
+      {
+        "batteryType": "NMC",
+        "power": "213 CV",
+        "accel": "8,8 s",
+        "charging": "160 kW CC",
+        "name": "GT Plus · 213 · 74 kWh",
+        "price": "47.520 €",
+        "priceValue": 47520,
+        "battery": "74 kWh",
+        "range": "526 km WLTP",
+        "rangeValue": 526,
+        "weightKg": 2148,
+        "trunk": 520
+      },
+      {
+        "batteryType": "NMC",
+        "power": "325 CV",
+        "accel": "6,0 s",
+        "charging": "160 kW CC",
+        "name": "GT Plus · 325 Dual Motor",
+        "price": "49.520 €",
+        "priceValue": 49520,
+        "battery": "73 kWh",
+        "range": "497 km WLTP",
+        "rangeValue": 497,
+        "weightKg": 2266,
+        "trunk": 470
+      },
+      {
+        "batteryType": "NMC",
+        "power": "213 CV",
+        "accel": "8,8 s",
+        "charging": "160 kW CC",
+        "name": "GT Exclusive · 213 · 74 kWh",
+        "price": "50.130 €",
+        "priceValue": 50130,
+        "battery": "74 kWh",
+        "range": "522 km WLTP",
+        "rangeValue": 522,
+        "weightKg": 2148,
+        "trunk": 520
+      },
+      {
+        "batteryType": "NMC",
+        "power": "231 CV",
+        "accel": "8,7 s",
+        "charging": "160 kW CC",
+        "name": "GT Plus · 230 Gran Autonomía",
+        "price": "51.520 €",
+        "priceValue": 51520,
+        "battery": "97 kWh",
+        "range": "698 km WLTP",
+        "rangeValue": 698,
+        "weightKg": 2241,
+        "trunk": 520
+      },
+      {
+        "batteryType": "NMC",
+        "power": "325 CV",
+        "accel": "6,0 s",
+        "charging": "160 kW CC",
+        "name": "GT Exclusive · 325 Dual Motor",
+        "price": "52.130 €",
+        "priceValue": 52130,
+        "battery": "73 kWh",
+        "range": "494 km WLTP",
+        "rangeValue": 494,
+        "weightKg": 2266,
+        "trunk": 470
+      },
+      {
+        "batteryType": "NMC",
+        "power": "231 CV",
+        "accel": "8,7 s",
+        "charging": "160 kW CC",
+        "name": "GT Exclusive · 230 Gran Autonomía",
+        "price": "54.130 €",
+        "priceValue": 54130,
+        "battery": "97 kWh",
+        "range": "679 km WLTP",
+        "rangeValue": 679,
+        "weightKg": 2241,
+        "trunk": 520
+      }
+    ],
+    "colors": [
+      {
+        "name": "Azul Obsession",
+        "hex": "#08748B"
+      },
+      {
+        "name": "Azul Ingaro",
+        "hex": "#31465C"
+      },
+      {
+        "name": "Gris Artense",
+        "hex": "#A0A3A6"
+      },
+      {
+        "name": "Blanco Okenite",
+        "hex": "#F1F1E9"
+      },
+      {
+        "name": "Negro Perla Nera",
+        "hex": "#202125"
+      },
+      {
+        "name": "Verde Tyresta",
+        "hex": "#6E745E"
+      }
+    ],
+    "images": [
+      "img/cars/peugeot-e-3008/peugeot-e-3008_01.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-3008/peugeot-e-3008_02.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-3008/peugeot-e-3008_03.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-3008/peugeot-e-3008_04.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-3008/peugeot-e-3008_05.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-3008/peugeot-e-3008_06.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-3008/peugeot-e-3008_07.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-3008/peugeot-e-3008_08.webp?v=peugeot-20261205"
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -17768,11 +18016,20 @@ const carsData = [
     },
     "brandUrl": "https://www.peugeot.es/",
     "sources": [
-      "https://www.peugeot.es/content/dam/peugeot/spain/pdf/equipamientos-y-caracteristicas/3008-equipamientos-caracteristicas.pdf"
+      "https://www.peugeot.es/content/dam/peugeot/spain/pdf/equipamientos-y-caracteristicas/3008-equipamientos-caracteristicas.pdf",
+      "https://store.peugeot.es/selector/configurable/3008-suv/style",
+      "https://store.peugeot.es/selector/configurable/3008-suv/allure-plus",
+      "https://store.peugeot.es/selector/configurable/3008-suv/gt-plus",
+      "https://store.peugeot.es/selector/configurable/3008-suv/gt-exclusive",
+      "https://www.peugeot.es/gama/peugeot-3008/electrico.html",
+      "https://ev-database.org/car/2004/Peugeot-e-3008-73-kWh-Dual-Motor",
+      "https://public.servicebox.peugeot.com/APddb/Battery_Report_Peugeot_8.08.2024.pdf",
+      "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantia-de-bateria.html",
+      "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantias.html"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "05/12/2026",
+      "status": "Autonomía y tara de cada combinación disponible en Peugeot Store. Maletero en litros VDA. Peso principal de la versión Style."
     }
   },
   {
@@ -17780,36 +18037,164 @@ const carsData = [
     "brand": "Peugeot",
     "model": "E-Traveller",
     "type": "Monovolumen",
-    "underReview": true,
+    "launchYear": 2020,
     "seats": "5–9",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "220 / 348 km WLTP",
-    "minRangeVal": 220,
-    "maxRangeVal": 348,
-    "batteryText": "50 / 75 kWh",
+    "priceMin": 34499.99,
+    "priceMax": 48800,
+    "priceText": "34.500–48.800 €",
+    "rangeText": "217–345 km WLTP",
+    "minRangeVal": 217,
+    "maxRangeVal": 345,
+    "batteryText": "49 / 75 kWh",
+    "batteryType": "NMC",
     "powerText": "136 CV",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Con 50 kWh, de 5 a 9 plazas. La cifra de 348 km corresponde a la configuración de 5 a 7 plazas con 75 kWh.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
-    "images": [
-      "img/cars/peugeot-e-traveller/peugeot-e-traveller_01.webp",
-      "img/cars/peugeot-e-traveller/peugeot-e-traveller_02.webp",
-      "img/cars/peugeot-e-traveller/peugeot-e-traveller_03.webp",
-      "img/cars/peugeot-e-traveller/peugeot-e-traveller_04.webp",
-      "img/cars/peugeot-e-traveller/peugeot-e-traveller_05.webp",
-      "img/cars/peugeot-e-traveller/peugeot-e-traveller_06.webp",
-      "img/cars/peugeot-e-traveller/peugeot-e-traveller_07.webp",
-      "img/cars/peugeot-e-traveller/peugeot-e-traveller_08.webp"
+    "trunk": 699,
+    "frunkText": "No dispone",
+    "weightKg": 2027,
+    "acceleration": "—",
+    "dimensions": "4,981–5,331 × 1,920 × 1,890–1,940 m",
+    "charging": "100 kW CC",
+    "description": "Monovolumen eléctrico con dos longitudes, puertas correderas y hasta nueve plazas según configuración. Con ocho o nueve plazas, la ficha técnica publica 699 L VDA en Standard y 1.384 L VDA en Long. Comparte plataforma con el Citroën ë-SpaceTourer y el Opel Zafira.",
+    "highlights": [
+      "Dos longitudes de carrocería",
+      "Batería de 75 kWh con 342–345 km WLTP en el configurador",
+      "1.384 L VDA en carrocería Long con 8–9 plazas según ficha"
     ],
-    "colors": [],
+    "considerations": [
+      "Con 49 kWh la autonomía publicada es de 217–219 km WLTP",
+      "Confirmar distribución de plazas y equipamiento para cada pedido",
+      "El peso depende de la batería y la longitud"
+    ],
+    "idealFor": [
+      "Traslados de grupos y familias numerosas",
+      "Uso profesional de pasajeros"
+    ],
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Precios al contado de Peugeot Store España, con IVA, sin ayudas públicas ni financiación."
+    },
+    "chargingInfo": {
+      "dcMax": "100 kW",
+      "acMax": "7,4 kW de serie · 11 kW según equipamiento",
+      "fastChargeText": "30–45 min para recuperar el 80 %",
+      "connector": "CCS2"
+    },
+    "warranty": {
+      "vehicle": "3 años",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
+    },
+    "trims": [
+      {
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "accel": "—",
+        "charging": "100 kW CC",
+        "name": "Business Standard · 49 kWh",
+        "price": "34.500 €",
+        "priceValue": 34499.99,
+        "battery": "49 kWh",
+        "range": "219 km WLTP",
+        "rangeValue": 219,
+        "weightKg": 2027,
+        "trunk": 699
+      },
+      {
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "accel": "—",
+        "charging": "100 kW CC",
+        "name": "Business Long · 49 kWh",
+        "price": "35.500 €",
+        "priceValue": 35500,
+        "battery": "49 kWh",
+        "range": "217 km WLTP",
+        "rangeValue": 217,
+        "weightKg": 2056,
+        "trunk": 1384
+      },
+      {
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "accel": "—",
+        "charging": "100 kW CC",
+        "name": "Business Standard · 75 kWh",
+        "price": "40.500 €",
+        "priceValue": 40500,
+        "battery": "75 kWh",
+        "range": "345 km WLTP",
+        "rangeValue": 345,
+        "weightKg": 2211,
+        "trunk": 699
+      },
+      {
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "accel": "—",
+        "charging": "100 kW CC",
+        "name": "Business Long · 75 kWh",
+        "price": "41.500 €",
+        "priceValue": 41500,
+        "battery": "75 kWh",
+        "range": "342 km WLTP",
+        "rangeValue": 342,
+        "weightKg": 2240,
+        "trunk": 1384
+      },
+      {
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "accel": "—",
+        "charging": "100 kW CC",
+        "name": "Business VIP Standard · 75 kWh",
+        "price": "47.800 €",
+        "priceValue": 47800,
+        "battery": "75 kWh",
+        "range": "345 km WLTP",
+        "rangeValue": 345,
+        "weightKg": 2211,
+        "trunk": 699
+      },
+      {
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "accel": "—",
+        "charging": "100 kW CC",
+        "name": "Business VIP Long · 75 kWh",
+        "price": "48.800 €",
+        "priceValue": 48800,
+        "battery": "75 kWh",
+        "range": "342 km WLTP",
+        "rangeValue": 342,
+        "weightKg": 2240,
+        "trunk": 1384
+      }
+    ],
+    "colors": [
+      {
+        "name": "Blanco Banquise",
+        "hex": "#EFEFEA"
+      },
+      {
+        "name": "Gris Artense",
+        "hex": "#A0A3A6"
+      },
+      {
+        "name": "Negro Perla Nera",
+        "hex": "#202125"
+      }
+    ],
+    "images": [
+      "img/cars/peugeot-e-traveller/peugeot-e-traveller_01.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-traveller/peugeot-e-traveller_02.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-traveller/peugeot-e-traveller_03.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-traveller/peugeot-e-traveller_04.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-traveller/peugeot-e-traveller_05.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-traveller/peugeot-e-traveller_06.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-traveller/peugeot-e-traveller_07.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-traveller/peugeot-e-traveller_08.webp?v=peugeot-20261205"
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -17822,11 +18207,19 @@ const carsData = [
     },
     "brandUrl": "https://www.peugeot.es/",
     "sources": [
-      "https://www.peugeot.es/gama/peugeot-e-traveller.html"
+      "https://www.peugeot.es/content/dam/peugeot/spain/pdf/equipamientos-y-caracteristicas/Traveller-equipamientos-caracteristicas.pdf",
+      "https://www.peugeot.es/gama/peugeot-e-traveller.html",
+      "https://store.peugeot.es/selector/configurable/traveller-standard/business-standard",
+      "https://store.peugeot.es/selector/configurable/traveller-standard/business-vip-standard",
+      "https://store.peugeot.es/selector/configurable/traveller-long/business-long",
+      "https://store.peugeot.es/selector/configurable/traveller-long/business-vip-long",
+      "https://public.servicebox.peugeot.com/APddb/Battery_Report_Peugeot_8.08.2024.pdf",
+      "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantia-de-bateria.html",
+      "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantias.html"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "05/12/2026",
+      "status": "Peugeot Store denomina 49 kWh a la batería pequeña, que figura como 50 kWh en el catálogo técnico. Se muestran autonomía y tara del configurador. El catálogo confirma 100 kW en las dos baterías."
     }
   },
   {
@@ -17834,36 +18227,145 @@ const carsData = [
     "brand": "Peugeot",
     "model": "E-Partner",
     "type": "Furgoneta de carga",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "343 km WLTP",
-    "minRangeVal": 343,
-    "maxRangeVal": 343,
-    "batteryText": "50 kWh",
-    "powerText": "136 CV",
+    "launchYear": 2021,
+    "seats": "2–5",
+    "priceMin": 37267,
+    "priceMax": 40352,
+    "priceText": "37.267–40.352 €",
+    "rangeText": "269–336 km WLTP",
+    "minRangeVal": 269,
+    "maxRangeVal": 336,
+    "batteryText": "42 / 50 kWh",
+    "batteryType": "LFP en 50 kWh",
+    "powerText": "136 CV (50 kWh)",
     "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "100 kW CC",
-    "description": "Furgón compacto. Revisar carga útil por carrocería y distinguirlo del E-Rifter de pasajeros.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
-    "images": [
-      "img/cars/peugeot-e-partner/peugeot-e-partner_01.webp",
-      "img/cars/peugeot-e-partner/peugeot-e-partner_02.webp",
-      "img/cars/peugeot-e-partner/peugeot-e-partner_03.webp",
-      "img/cars/peugeot-e-partner/peugeot-e-partner_04.webp",
-      "img/cars/peugeot-e-partner/peugeot-e-partner_05.webp",
-      "img/cars/peugeot-e-partner/peugeot-e-partner_06.webp",
-      "img/cars/peugeot-e-partner/peugeot-e-partner_07.webp",
-      "img/cars/peugeot-e-partner/peugeot-e-partner_08.webp"
+    "frunkText": "No dispone",
+    "weightKg": 1788,
+    "acceleration": "—",
+    "dimensions": "4,401–4,751 × 1,848 × 1,796–1,860 m",
+    "charging": "100 kW (50 kWh) CC",
+    "description": "Furgón compacto eléctrico en longitudes M y XL, con opción de doble cabina. El catálogo español de diciembre incluye furgones Active de 42 kWh y distingue las variantes de 50 kWh. Comparte plataforma con el Citroën ë-Berlingo Van, el Opel Combo Cargo y el Fiat E-Doblò.",
+    "highlights": [
+      "Hasta 4,4 m³ de carga en XL con configuración modular",
+      "Variante de 50 kWh con 327–336 km WLTP en las versiones tabuladas",
+      "Longitud de carga de 3.440 mm en XL con trampilla y banqueta compatible"
     ],
-    "colors": [],
+    "considerations": [
+      "El Active de 42 kWh homologa 269–271 km WLTP; su tarifa no figura en la referencia disponible",
+      "La doble cabina resta espacio y carga útil respecto al furgón",
+      "La química LFP está documentada para el paquete comercializado como 50 kWh"
+    ],
+    "idealFor": [
+      "Reparto urbano y oficios con carga de tamaño medio",
+      "Equipos que necesitan doble cabina"
+    ],
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Tarifa de referencia en España publicada por Fleetdata, con el 21 % de IVA añadido, sin ayudas ni financiación."
+    },
+    "chargingInfo": {
+      "dcMax": "100 kW (50 kWh)",
+      "acMax": "7,4 kW de serie · 11 kW según equipamiento",
+      "fastChargeText": "0–80 % en 30 min (50 kWh)",
+      "connector": "CCS2"
+    },
+    "warranty": {
+      "vehicle": "3 años según Peugeot España; consultar contrato profesional",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
+    },
+    "trims": [
+      {
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "accel": "—",
+        "charging": "100 kW (50 kWh) CC",
+        "name": "Furgón M · 50 kWh",
+        "price": "37.267 €",
+        "priceValue": 37267,
+        "battery": "50 kWh",
+        "range": "336 km WLTP",
+        "rangeValue": 336,
+        "weightKg": 1788
+      },
+      {
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "accel": "—",
+        "charging": "100 kW (50 kWh) CC",
+        "name": "Furgón XL · 50 kWh",
+        "price": "38.416 €",
+        "priceValue": 38416,
+        "battery": "50 kWh",
+        "range": "333 km WLTP",
+        "rangeValue": 333,
+        "weightKg": 1826
+      },
+      {
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "accel": "—",
+        "charging": "100 kW (50 kWh) CC",
+        "name": "Doble Cabina XL · 50 kWh",
+        "price": "40.352 €",
+        "priceValue": 40352,
+        "battery": "50 kWh",
+        "range": "327 km WLTP",
+        "rangeValue": 327,
+        "weightKg": 1894
+      },
+      {
+        "batteryType": "Por confirmar",
+        "power": "—",
+        "accel": "—",
+        "charging": "—",
+        "name": "Active M · 42 kWh",
+        "price": "Consultar precio al contado",
+        "priceValue": null,
+        "battery": "42 kWh",
+        "range": "271 km WLTP",
+        "rangeValue": 271,
+        "weightKg": 1685
+      },
+      {
+        "batteryType": "Por confirmar",
+        "power": "—",
+        "accel": "—",
+        "charging": "—",
+        "name": "Active XL · 42 kWh",
+        "price": "Consultar precio al contado",
+        "priceValue": null,
+        "battery": "42 kWh",
+        "range": "269 km WLTP",
+        "rangeValue": 269,
+        "weightKg": 1719
+      }
+    ],
+    "colors": [
+      {
+        "name": "Blanco Banquise",
+        "hex": "#EFEFEA"
+      },
+      {
+        "name": "Gris Artense",
+        "hex": "#A0A3A6"
+      },
+      {
+        "name": "Negro Perla Nera",
+        "hex": "#202125"
+      }
+    ],
+    "images": [
+      "img/cars/peugeot-e-partner/peugeot-e-partner_01.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-partner/peugeot-e-partner_02.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-partner/peugeot-e-partner_03.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-partner/peugeot-e-partner_04.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-partner/peugeot-e-partner_05.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-partner/peugeot-e-partner_06.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-partner/peugeot-e-partner_07.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-partner/peugeot-e-partner_08.webp?v=peugeot-20261205"
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -17876,48 +18378,169 @@ const carsData = [
     },
     "brandUrl": "https://www.peugeot.es/",
     "sources": [
-      "https://www.peugeot.es/gama/peugeot-partner/electrico.html"
+      "https://www.peugeot.es/content/dam/peugeot/spain/pdf/equipamientos-y-caracteristicas/Partner-equipamientos-caracteristicas.pdf",
+      "https://www.peugeot.es/gama/peugeot-partner/electrico.html",
+      "https://www.espaciofurgo.com/ficha/peugeot-e-partner/",
+      "https://public.servicebox.peugeot.com/APddb/Battery_Report_Peugeot_8.08.2024.pdf",
+      "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantia-de-bateria.html",
+      "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantias.html"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
-    }
+      "checkedAt": "05/12/2026",
+      "status": "Tarifas de referencia de las variantes de 50 kWh. La tarifa y la química de 42 kWh siguen pendientes de confirmación. Peso con conductor en orden de marcha para Furgón M de referencia."
+    },
+    "cargoVolumeM3": "3,3–4,4",
+    "payloadKgMax": 745,
+    "cargoLengthMm": 3440
   },
   {
     "id": 111,
     "brand": "Peugeot",
     "model": "E-Expert",
     "type": "Furgoneta de carga",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "221–223 / 347–352 km WLTP",
-    "minRangeVal": 221,
-    "maxRangeVal": 352,
-    "batteryText": "50 / 75 kWh",
+    "launchYear": 2020,
+    "seats": "3–6",
+    "priceMin": 46584,
+    "priceMax": 56264,
+    "priceText": "46.584–56.264 €",
+    "rangeText": "224–356 km WLTP",
+    "minRangeVal": 224,
+    "maxRangeVal": 356,
+    "batteryText": "49 / 75 kWh",
+    "batteryType": "NMC",
     "powerText": "136 CV",
     "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
+    "frunkText": "No dispone",
+    "weightKg": 1920,
+    "acceleration": "—",
+    "dimensions": "4,981–5,331 × 1,920 × 1,890–1,940 m",
     "charging": "100 kW CC",
-    "description": "Furgón mediano con volumen de carga de 6,6 m³ en la configuración de mayor capacidad.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
-    "images": [
-      "img/cars/peugeot-e-expert/peugeot-e-expert_01.webp",
-      "img/cars/peugeot-e-expert/peugeot-e-expert_02.webp",
-      "img/cars/peugeot-e-expert/peugeot-e-expert_03.webp",
-      "img/cars/peugeot-e-expert/peugeot-e-expert_04.webp",
-      "img/cars/peugeot-e-expert/peugeot-e-expert_05.webp",
-      "img/cars/peugeot-e-expert/peugeot-e-expert_06.webp",
-      "img/cars/peugeot-e-expert/peugeot-e-expert_07.webp",
-      "img/cars/peugeot-e-expert/peugeot-e-expert_08.webp"
+    "description": "Furgón mediano 100 % eléctrico con motor de 136 CV, carrocerías M y XL y dos baterías. La ficha española desde producción de febrero de 2026 homologa de 224 a 356 km WLTP en los furgones recogidos aquí. Comparte plataforma con el Citroën ë-Jumpy, el Opel Vivaro y el Fiat E-Scudo.",
+    "highlights": [
+      "5,3 m³ en M y hasta 6,6 m³ en XL con Moduwork",
+      "Furgón M de 75 kWh con 356 km WLTP",
+      "Hasta 4 m de longitud de carga en XL con trampilla"
     ],
-    "colors": [],
+    "considerations": [
+      "El furgón de 49 kWh homologa 224–226 km WLTP",
+      "La versión XL y la batería de 75 kWh aumentan la tara",
+      "La doble cabina reduce el espacio disponible detrás de los asientos"
+    ],
+    "idealFor": [
+      "Reparto y servicios técnicos",
+      "Carga larga con una carrocería de menos de 5,4 m"
+    ],
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Tarifa de referencia en España publicada por Fleetdata, con el 21 % de IVA añadido, sin ayudas ni financiación."
+    },
+    "chargingInfo": {
+      "dcMax": "100 kW",
+      "acMax": "7,4 kW de serie · 11 kW según equipamiento",
+      "fastChargeText": "0–80 % en 30–45 min",
+      "connector": "CCS2"
+    },
+    "warranty": {
+      "vehicle": "3 años según Peugeot España; consultar contrato profesional",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
+    },
+    "trims": [
+      {
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "accel": "—",
+        "charging": "100 kW CC",
+        "name": "Furgón M · 49 kWh",
+        "price": "46.584 €",
+        "priceValue": 46584,
+        "battery": "49 kWh",
+        "range": "226 km WLTP",
+        "rangeValue": 226,
+        "weightKg": 1920
+      },
+      {
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "accel": "—",
+        "charging": "100 kW CC",
+        "name": "Furgón XL Premium · 49 kWh",
+        "price": "47.491 €",
+        "priceValue": 47491,
+        "battery": "49 kWh",
+        "range": "224 km WLTP",
+        "rangeValue": 224,
+        "weightKg": 1942
+      },
+      {
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "accel": "—",
+        "charging": "100 kW CC",
+        "name": "Furgón M · 75 kWh",
+        "price": "52.634 €",
+        "priceValue": 52634,
+        "battery": "75 kWh",
+        "range": "356 km WLTP",
+        "rangeValue": 356,
+        "weightKg": 2095
+      },
+      {
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "accel": "—",
+        "charging": "100 kW CC",
+        "name": "Furgón XL Premium · 75 kWh",
+        "price": "53.541 €",
+        "priceValue": 53541,
+        "battery": "75 kWh",
+        "range": "352 km WLTP",
+        "rangeValue": 352,
+        "weightKg": 2127
+      },
+      {
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "accel": "—",
+        "charging": "100 kW CC",
+        "name": "Doble Cabina Fija M · 75 kWh",
+        "price": "56.264 €",
+        "priceValue": 56264,
+        "battery": "75 kWh",
+        "range": "346 km WLTP",
+        "rangeValue": 346,
+        "weightKg": null
+      }
+    ],
+    "colors": [
+      {
+        "name": "Blanco Banquise",
+        "hex": "#EFEFEA"
+      },
+      {
+        "name": "Gris Artense",
+        "hex": "#A0A3A6"
+      },
+      {
+        "name": "Negro Perla Nera",
+        "hex": "#202125"
+      },
+      {
+        "name": "Gris Titanium",
+        "hex": "#646A70"
+      }
+    ],
+    "images": [
+      "img/cars/peugeot-e-expert/peugeot-e-expert_01.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-expert/peugeot-e-expert_02.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-expert/peugeot-e-expert_03.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-expert/peugeot-e-expert_04.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-expert/peugeot-e-expert_05.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-expert/peugeot-e-expert_06.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-expert/peugeot-e-expert_07.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-expert/peugeot-e-expert_08.webp?v=peugeot-20261205"
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -17930,48 +18553,172 @@ const carsData = [
     },
     "brandUrl": "https://www.peugeot.es/",
     "sources": [
-      "https://www.peugeot.es/gama/peugeot-expert/electrico.html"
+      "https://www.peugeot.es/content/dam/peugeot/spain/pdf/equipamientos-y-caracteristicas/Expert-equipamientos-caracteristicas.pdf",
+      "https://www.peugeot.es/gama/peugeot-expert/electrico.html",
+      "https://www.peugeot.es/gama/peugeot-expert/faq.html",
+      "https://www.espaciofurgo.com/ficha/peugeot-e-expert/",
+      "https://public.servicebox.peugeot.com/APddb/Battery_Report_Peugeot_8.08.2024.pdf",
+      "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantia-de-bateria.html",
+      "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantias.html"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
-    }
+      "checkedAt": "05/12/2026",
+      "status": "Furgones y doble cabina eléctricos. Versión M de referencia para la tara. Tarifas de noviembre de Fleetdata con IVA añadido; las autonomías proceden de la ficha técnica española."
+    },
+    "cargoVolumeM3": "5,3–6,6",
+    "payloadKgMax": 903,
+    "cargoLengthMm": 4000
   },
   {
     "id": 112,
     "brand": "Peugeot",
     "model": "E-Boxer",
     "type": "Furgoneta de carga",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "424 km WLTP",
-    "minRangeVal": 424,
-    "maxRangeVal": 424,
+    "launchYear": 2024,
+    "seats": 3,
+    "priceMin": 64371,
+    "priceMax": 67638,
+    "priceText": "64.371–67.638 €",
+    "rangeText": "356–409 km WLTP",
+    "minRangeVal": 356,
+    "maxRangeVal": 409,
     "batteryText": "110 kWh",
-    "powerText": "Por confirmar",
+    "batteryType": "NMC",
+    "powerText": "270 CV",
     "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Furgón de gran volumen. Especificar longitud, altura, MMA y volumen de la versión concreta.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
-    "images": [
-      "img/cars/peugeot-e-boxer/peugeot-e-boxer_01.webp",
-      "img/cars/peugeot-e-boxer/peugeot-e-boxer_02.webp",
-      "img/cars/peugeot-e-boxer/peugeot-e-boxer_03.webp",
-      "img/cars/peugeot-e-boxer/peugeot-e-boxer_04.webp",
-      "img/cars/peugeot-e-boxer/peugeot-e-boxer_05.webp",
-      "img/cars/peugeot-e-boxer/peugeot-e-boxer_06.webp",
-      "img/cars/peugeot-e-boxer/peugeot-e-boxer_07.webp",
-      "img/cars/peugeot-e-boxer/peugeot-e-boxer_08.webp"
+    "frunkText": "No dispone",
+    "weightKg": 2865,
+    "acceleration": "—",
+    "dimensions": "5,998–6,363 × 2,050 × 2,612–2,850 m",
+    "charging": "150 kW CC",
+    "description": "Furgón eléctrico grande con batería de 110 kWh y motor delantero de 200 kW. La gama de furgones documentada incluye contenedores de 13 a 17 m³ y configuraciones de 3,5 y 4,25 t. Comparte base con el Citroën ë-Jumper, el Fiat E-Ducato y el Opel Movano.",
+    "highlights": [
+      "De 13 a 17 m³ de volumen útil",
+      "Carga rápida de 150 kW",
+      "Hasta 1.435 kg de carga útil en L3H3 de 4,25 t"
     ],
-    "colors": [],
+    "considerations": [
+      "Las versiones de 3,5 t ofrecen 635–710 kg de carga útil",
+      "Los 424 km publicitados corresponden a otra configuración L3H2 de 4,25 t limitada a 90 km/h",
+      "Las versiones de mayor altura llegan a 2,85 m"
+    ],
+    "idealFor": [
+      "Paquetería de gran volumen",
+      "Carrocerías de trabajo y distribución profesional"
+    ],
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Tarifa de referencia en España publicada por Fleetdata, con el 21 % de IVA añadido, sin ayudas ni financiación."
+    },
+    "chargingInfo": {
+      "dcMax": "150 kW",
+      "acMax": "11 kW",
+      "fastChargeText": "0–80 % en menos de 55 min",
+      "connector": "CCS2"
+    },
+    "warranty": {
+      "vehicle": "3 años según Peugeot España; consultar contrato profesional",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
+    },
+    "trims": [
+      {
+        "batteryType": "NMC",
+        "power": "270 CV",
+        "accel": "—",
+        "charging": "150 kW CC",
+        "name": "Furgón L3H2 Max · 3,5 t",
+        "price": "64.371 €",
+        "priceValue": 64371,
+        "battery": "110 kWh",
+        "range": "378 km WLTP",
+        "rangeValue": 378,
+        "weightKg": 2865,
+        "cargoVolumeM3": 13,
+        "payloadKg": 710
+      },
+      {
+        "batteryType": "NMC",
+        "power": "270 CV",
+        "accel": "—",
+        "charging": "150 kW CC",
+        "name": "Furgón L3H3 Max · 3,5 t",
+        "price": "65.460 €",
+        "priceValue": 65460,
+        "battery": "110 kWh",
+        "range": "358 km WLTP",
+        "rangeValue": 358,
+        "weightKg": 2890,
+        "cargoVolumeM3": 15,
+        "payloadKg": 685
+      },
+      {
+        "batteryType": "NMC",
+        "power": "270 CV",
+        "accel": "—",
+        "charging": "150 kW CC",
+        "name": "Furgón L4H3 Max · 3,5 t",
+        "price": "66.549 €",
+        "priceValue": 66549,
+        "battery": "110 kWh",
+        "range": "356 km WLTP",
+        "rangeValue": 356,
+        "weightKg": 2940,
+        "cargoVolumeM3": 17,
+        "payloadKg": 635
+      },
+      {
+        "batteryType": "NMC",
+        "power": "270 CV",
+        "accel": "—",
+        "charging": "150 kW CC",
+        "name": "Furgón L3H3 Max · 4,25 t",
+        "price": "66.549 €",
+        "priceValue": 66549,
+        "battery": "110 kWh",
+        "range": "409 km WLTP",
+        "rangeValue": 409,
+        "weightKg": null,
+        "cargoVolumeM3": 15,
+        "payloadKg": 1435
+      },
+      {
+        "batteryType": "NMC",
+        "power": "270 CV",
+        "accel": "—",
+        "charging": "150 kW CC",
+        "name": "Furgón L4H3 Max · 4,25 t",
+        "price": "67.638 €",
+        "priceValue": 67638,
+        "battery": "110 kWh",
+        "range": "406 km WLTP",
+        "rangeValue": 406,
+        "weightKg": null,
+        "cargoVolumeM3": 17,
+        "payloadKg": 1385
+      }
+    ],
+    "colors": [
+      {
+        "name": "Blanco Banquise",
+        "hex": "#EFEFEA"
+      },
+      {
+        "name": "Gris Expedition",
+        "hex": "#777875"
+      }
+    ],
+    "images": [
+      "img/cars/peugeot-e-boxer/peugeot-e-boxer_01.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-boxer/peugeot-e-boxer_02.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-boxer/peugeot-e-boxer_03.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-boxer/peugeot-e-boxer_04.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-boxer/peugeot-e-boxer_05.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-boxer/peugeot-e-boxer_06.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-boxer/peugeot-e-boxer_07.webp?v=peugeot-20261205",
+      "img/cars/peugeot-e-boxer/peugeot-e-boxer_08.webp?v=peugeot-20261205"
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -17984,12 +18731,20 @@ const carsData = [
     },
     "brandUrl": "https://www.peugeot.es/",
     "sources": [
-      "https://www.peugeot.es/gama/peugeot-boxer/electrico.html"
+      "https://www.peugeot.es/content/dam/peugeot/spain/pdf/equipamientos-y-caracteristicas/Boxer-equipamientos-caracteristicas.pdf",
+      "https://www.peugeot.es/gama/peugeot-boxer/electrico.html",
+      "https://www.espaciofurgo.com/ficha/peugeot-e-boxer/",
+      "https://public.servicebox.peugeot.com/APddb/Battery_Report_Peugeot_8.08.2024.pdf",
+      "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantia-de-bateria.html",
+      "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantias.html"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
-    }
+      "checkedAt": "05/12/2026",
+      "status": "La gama principal recoge los furgones españoles documentados. Masa en orden de marcha de referencia del L3H2 de 3,5 t. Tarifa Fleetdata de diciembre con IVA añadido."
+    },
+    "cargoVolumeM3": "13–17",
+    "payloadKgMax": 1435,
+    "cargoLengthMm": 4070
   },
   {
     "id": 113,
