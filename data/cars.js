@@ -18123,7 +18123,12 @@ const carsData = [
     "images": [
       "img/cars/opel-astra-sports-tourer-electric/opel-astra-sports-tourer-electric_01.webp",
       "img/cars/opel-astra-sports-tourer-electric/opel-astra-sports-tourer-electric_02.webp",
-      "img/cars/opel-astra-sports-tourer-electric/opel-astra-sports-tourer-electric_03.webp"
+      "img/cars/opel-astra-sports-tourer-electric/opel-astra-sports-tourer-electric_03.webp",
+      "img/cars/opel-astra-sports-tourer-electric/opel-astra-sports-tourer-electric_04.webp",
+      "img/cars/opel-astra-sports-tourer-electric/opel-astra-sports-tourer-electric_05.webp",
+      "img/cars/opel-astra-sports-tourer-electric/opel-astra-sports-tourer-electric_06.webp",
+      "img/cars/opel-astra-sports-tourer-electric/opel-astra-sports-tourer-electric_07.webp",
+      "img/cars/opel-astra-sports-tourer-electric/opel-astra-sports-tourer-electric_08.webp"
     ],
     "colors": [],
     "videos": [
