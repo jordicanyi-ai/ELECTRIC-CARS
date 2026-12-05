@@ -18418,14 +18418,14 @@ const carsData = [
     "charging": "100 kW CC",
     "description": "Furgón mediano 100 % eléctrico con motor de 136 CV, carrocerías M y XL y dos baterías. La ficha española desde producción de febrero de 2026 homologa de 224 a 356 km WLTP en los furgones recogidos aquí. Comparte plataforma con el Citroën ë-Jumpy, el Opel Vivaro y el Fiat E-Scudo.",
     "highlights": [
-      "5,3 m³ en M y hasta 6,6 m³ en XL con Moduwork",
-      "Furgón M de 75 kWh con 356 km WLTP",
-      "Hasta 4 m de longitud de carga en XL con trampilla"
+      "Furgón M: 5.300 L de base y 5.800 L con Moduwork. Longitud útil de 2.512 mm, ampliable a 3.674 mm.",
+      "Furgón XL: 6.100 L de base y 6.600 L con Moduwork. Longitud útil de 2.862 mm, ampliable a 4.024 mm.",
+      "Doble cabina fija M: 3.200 L de carga con seis plazas, según el catálogo técnico de Peugeot Francia.",
+      "Furgón M de 75 kWh con 356 km WLTP"
     ],
     "considerations": [
       "El furgón de 49 kWh homologa 224–226 km WLTP",
-      "La versión XL y la batería de 75 kWh aumentan la tara",
-      "La doble cabina reduce el espacio disponible detrás de los asientos"
+      "La versión XL y la batería de 75 kWh aumentan la tara"
     ],
     "idealFor": [
       "Reparto y servicios técnicos",
@@ -18560,7 +18560,8 @@ const carsData = [
       "https://www.espaciofurgo.com/ficha/peugeot-e-expert/",
       "https://public.servicebox.peugeot.com/APddb/Battery_Report_Peugeot_8.08.2024.pdf",
       "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantia-de-bateria.html",
-      "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantias.html"
+      "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantias.html",
+      "https://www.peugeot.fr/content/dam/peugeot/france/b2c/documentation/catalogues/brochure/novembre-26/TARIF_NOVEMBRE_2026_PEUGEOT_EXPERT_ET_PEUGEOT_E-EXPERT.pdf#page=8"
     ],
     "dataStatus": {
       "checkedAt": "05/12/2026",
@@ -18568,7 +18569,7 @@ const carsData = [
     },
     "cargoVolumeM3": "5,3–6,6",
     "payloadKgMax": 903,
-    "cargoLengthMm": 4000
+    "cargoLengthMm": 4024
   },
   {
     "id": 112,
@@ -18592,9 +18593,11 @@ const carsData = [
     "acceleration": "—",
     "dimensions": "5,998–6,363 × 2,050 × 2,612–2,850 m",
     "charging": "150 kW CC",
-    "description": "Furgón eléctrico grande con batería de 110 kWh y motor delantero de 200 kW. La gama de furgones documentada incluye contenedores de 13 a 17 m³ y configuraciones de 3,5 y 4,25 t. Comparte base con el Citroën ë-Jumper, el Fiat E-Ducato y el Opel Movano.",
+    "description": "Furgón eléctrico grande con batería de 110 kWh y motor delantero de 200 kW. La gama de furgones documentada incluye volúmenes de carga de 13.000 a 17.000 L y configuraciones de 3,5 y 4,25 t. Comparte base con el Citroën ë-Jumper, el Fiat E-Ducato y el Opel Movano.",
     "highlights": [
-      "De 13 a 17 m³ de volumen útil",
+      "L3H2: 13.000 L de carga y 3.705 mm de longitud útil.",
+      "L3H3: 15.000 L de carga y 3.705 mm de longitud útil.",
+      "L4H3: 17.000 L de carga y 4.070 mm de longitud útil.",
       "Carga rápida de 150 kW",
       "Hasta 1.435 kg de carga útil en L3H3 de 4,25 t"
     ],
