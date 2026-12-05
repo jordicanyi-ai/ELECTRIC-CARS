@@ -18246,13 +18246,13 @@ const carsData = [
     "charging": "100 kW (50 kWh) CC",
     "description": "Furgón compacto eléctrico en longitudes M y XL, con opción de doble cabina. El catálogo español de diciembre incluye furgones Active de 42 kWh y distingue las variantes de 50 kWh. Comparte plataforma con el Citroën ë-Berlingo Van, el Opel Combo Cargo y el Fiat E-Doblò.",
     "highlights": [
-      "Hasta 4,4 m³ de carga en XL con configuración modular",
-      "Variante de 50 kWh con 327–336 km WLTP en las versiones tabuladas",
-      "Longitud de carga de 3.440 mm en XL con trampilla y banqueta compatible"
+      "Furgón M: 3,3 m³ de base y 3,8 m³ con Multi-Flex. El suelo de carga mide 1.817 mm y admite objetos de hasta 3.090 mm con el asiento abatido.",
+      "Furgón XL: 3,9 m³ de base y 4,4 m³ con Multi-Flex. El suelo de carga mide 2.167 mm y admite objetos de hasta 3.440 mm con el asiento abatido.",
+      "Doble cabina XL: cinco plazas y 1,8 m³ de carga con la segunda fila en uso.",
+      "Variante de 50 kWh con 327–336 km WLTP en las versiones tabuladas"
     ],
     "considerations": [
       "El Active de 42 kWh homologa 269–271 km WLTP; su tarifa no figura en la referencia disponible",
-      "La doble cabina resta espacio y carga útil respecto al furgón",
       "La química LFP está documentada para el paquete comercializado como 50 kWh"
     ],
     "idealFor": [
@@ -18383,7 +18383,8 @@ const carsData = [
       "https://www.espaciofurgo.com/ficha/peugeot-e-partner/",
       "https://public.servicebox.peugeot.com/APddb/Battery_Report_Peugeot_8.08.2024.pdf",
       "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantia-de-bateria.html",
-      "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantias.html"
+      "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantias.html",
+      "https://empresas.peugeot.es/content/peugeot/worldwide/spain/es-business/index/gama-profesional/nuevo-peugeot-e-partner.html"
     ],
     "dataStatus": {
       "checkedAt": "05/12/2026",
