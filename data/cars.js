@@ -18773,35 +18773,113 @@ const carsData = [
     "brand": "Opel",
     "model": "Mokka Electric",
     "type": "SUV pequeño",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": 37850,
-    "priceMax": 47450,
-    "priceText": "37.850–47.450 €",
-    "rangeText": "402 / 324 km WLTP",
+    "seats": 5,
+    "priceMin": 33550,
+    "priceMax": 42250,
+    "priceText": "33.550–42.250 €",
+    "rangeText": "324–402 km WLTP",
     "minRangeVal": 324,
     "maxRangeVal": 402,
-    "batteryText": "54 kWh",
-    "powerText": "156 / 280 CV",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Agrupar la versión de 156 CV y el GSE de 280 CV en la misma ficha. El GSE hace el 0–100 km/h en 5,9 s.",
-    "highlights": [],
+    "batteryText": "54 / 54,4 kWh",
+    "powerText": "156–281 CV",
+    "trunk": 310,
+    "acceleration": "5,9–9,0 s",
+    "dimensions": "4,150 × 1,791 × 1,506–1,515 m",
+    "charging": "100 kW CC",
+    "description": "SUV urbano de cinco plazas. Edition y GS tienen 156 CV. El GSE entrega 281 CV y acelera de 0 a 100 km/h en 5,9 s. Comparte plataforma e-CMP con el Peugeot E-2008 y el DS 3 E-TENSE.",
+    "highlights": [
+      "Edition: 402 km WLTP y 33.550 € al contado",
+      "GSE: 281 CV y 0–100 km/h en 5,9 s",
+      "Carga a 11 kW en CA y 100 kW en CC"
+    ],
     "considerations": [
-      "37.850 € Edition / 39.200 € GS / 47.450 € GSE, tabla MY26."
+      "El GSE homologa 324 km WLTP frente a 402 km del Edition",
+      "310 L de maletero y sin compartimento delantero"
     ],
-    "idealFor": [],
-    "trims": [],
+    "idealFor": [
+      "Uso urbano y trayectos interurbanos",
+      "Quien busca un SUV compacto con opción deportiva"
+    ],
+    "trims": [
+      {
+        "name": "Edition",
+        "price": "33.550 €",
+        "priceValue": 33550,
+        "battery": "54 kWh",
+        "batteryType": "NMC",
+        "range": "402 km WLTP",
+        "rangeValue": 402,
+        "power": "156 CV",
+        "accel": "9,0 s",
+        "weightKg": 1615,
+        "trunk": 310,
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "GS",
+        "price": "34.900 €",
+        "priceValue": 34900,
+        "battery": "54 kWh",
+        "batteryType": "NMC",
+        "range": "398 km WLTP",
+        "rangeValue": 398,
+        "power": "156 CV",
+        "accel": "9,0 s",
+        "weightKg": 1615,
+        "trunk": 310,
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "GSE",
+        "price": "42.250 €",
+        "priceValue": 42250,
+        "battery": "54,4 kWh",
+        "batteryType": "NMC",
+        "range": "324 km WLTP",
+        "rangeValue": 324,
+        "power": "281 CV",
+        "accel": "5,9 s",
+        "weightKg": 1672,
+        "trunk": 310,
+        "charging": "100 kW CC"
+      }
+    ],
     "images": [
-      "img/cars/opel-mokka-electric/opel-mokka-electric_01.webp",
-      "img/cars/opel-mokka-electric/opel-mokka-electric_02.webp",
-      "img/cars/opel-mokka-electric/opel-mokka-electric_03.webp",
-      "img/cars/opel-mokka-electric/opel-mokka-electric_04.webp",
-      "img/cars/opel-mokka-electric/opel-mokka-electric_05.webp"
+      "img/cars/opel-mokka-electric/opel-mokka-electric_01.webp?v=opel-20261205",
+      "img/cars/opel-mokka-electric/opel-mokka-electric_02.webp?v=opel-20261205",
+      "img/cars/opel-mokka-electric/opel-mokka-electric_03.webp?v=opel-20261205",
+      "img/cars/opel-mokka-electric/opel-mokka-electric_04.webp?v=opel-20261205",
+      "img/cars/opel-mokka-electric/opel-mokka-electric_05.webp?v=opel-20261205",
+      "img/cars/opel-mokka-electric/opel-mokka-electric_06.webp?v=opel-20261205",
+      "img/cars/opel-mokka-electric/opel-mokka-electric_07.webp?v=opel-20261205",
+      "img/cars/opel-mokka-electric/opel-mokka-electric_08.webp?v=opel-20261205"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Kolibri Blue",
+        "hex": "#325C92"
+      },
+      {
+        "name": "Kontrast Grey",
+        "hex": "#717477"
+      },
+      {
+        "name": "Tropical Green",
+        "hex": "#157D7D"
+      },
+      {
+        "name": "Karbon Black",
+        "hex": "#191A1D"
+      },
+      {
+        "name": "Grafik Grey",
+        "hex": "#52575C"
+      },
+      {
+        "name": "Arktis White",
+        "hex": "#F2F1EE"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -18815,11 +18893,39 @@ const carsData = [
     "brandUrl": "https://www.opel.es/",
     "sources": [
       "https://www.opel.es/hub/datasheet/mokka-my26-es.html",
-      "https://store.opel.es/selector/configurable/mokka-suv?fuel=El%C3%A9ctrico"
+      "https://store.opel.es/selector/configurable/mokka-suv/edition",
+      "https://store.opel.es/selector/configurable/mokka-suv/gs",
+      "https://store.opel.es/selector/configurable/mokka-suv/gse",
+      "https://www.opel.ie/content/dam/opel/ireland/brochure-library/brochures/passenger-cars/WebMokkaPriceSpecGuide.pdf",
+      "https://sit-www.opel.de/content/dam/opel/germany/tools/preislisten/mokka-preisliste.pdf",
+      "https://ev-database.org/car/2051/Opel-Mokka-e-54-kWh",
+      "https://elbilradar.com/ev_model/es/2204_opel_mokka_electric_gse",
+      "https://www.opel.es/mantenimiento-y-servicios/garantias-y-asistencia/garantias-del-fabricante.html",
+      "https://www.opel.es/e-movilidad/coches-electricos.html"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "05/12/2026",
+      "status": "Edition, GS y GSE disponibles en el configurador español. Peso en orden de marcha. Capacidad de batería comercial anunciada por Opel España."
+    },
+    "batteryType": "NMC",
+    "frunkText": "No dispone",
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Precios al contado del configurador de Opel España, con IVA y sin ayudas públicas ni financiación."
+    },
+    "warranty": {
+      "vehicle": "3 años",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
+    },
+    "launchYear": 2021,
+    "weightKg": 1615,
+    "chargingInfo": {
+      "dcMax": "100 kW",
+      "acMax": "11 kW",
+      "fastChargeText": "20–80 % en unos 27 min",
+      "connector": "CCS2"
     }
   },
   {
@@ -19265,37 +19371,152 @@ const carsData = [
     "brand": "Opel",
     "model": "Grandland Electric",
     "type": "SUV",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "521 km WLTP (73 kWh)",
-    "minRangeVal": 521,
-    "maxRangeVal": 521,
-    "batteryText": "73 / 97 (según versión) kWh",
-    "powerText": "213 / 325 AWD CV",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "SUV familiar. Completar el Long Range y distinguirlo del AWD en la ficha.",
-    "highlights": [],
+    "seats": 5,
+    "priceMin": 41100,
+    "priceMax": 52500,
+    "priceText": "41.100–52.500 €",
+    "rangeText": "492–694 km WLTP",
+    "minRangeVal": 492,
+    "maxRangeVal": 694,
+    "batteryText": "73 / 97 kWh útiles",
+    "powerText": "213–325 CV",
+    "trunk": 550,
+    "acceleration": "6,1–9,0 s",
+    "dimensions": "4,650 × 1,905 × 1,665–1,667 m",
+    "charging": "150–160 kW CC",
+    "description": "SUV familiar de cinco plazas sobre la plataforma STLA Medium que también utiliza el Peugeot E-3008. Ofrece 213 CV con 73 kWh útiles, 231 CV con 97 kWh útiles y AWD de 325 CV con 73 kWh útiles.",
+    "highlights": [
+      "Edition Long Range: 694 km WLTP y 45.300 € al contado",
+      "550 L de maletero en tracción delantera",
+      "AWD de 325 CV con 0–100 km/h en 6,1 s"
+    ],
     "considerations": [
-      "47.450 € Electric 213 de referencia; AWD desde 56.400 €, tabla MY26."
+      "El AWD ofrece 485 L de maletero y 492–493 km WLTP",
+      "El configurador indica la capacidad bruta de la batería; la ficha muestra 73 o 97 kWh útiles",
+      "El Electric 213 admite 150 kW CC; Long Range y AWD, 160 kW CC"
     ],
-    "idealFor": [],
-    "trims": [],
+    "idealFor": [
+      "Familias que necesitan un SUV de cinco plazas",
+      "Viajes largos en Long Range"
+    ],
+    "trims": [
+      {
+        "name": "Edition · 213 CV",
+        "price": "41.100 €",
+        "priceValue": 41100,
+        "battery": "73 kWh útiles",
+        "batteryType": "NMC",
+        "range": "521 km WLTP",
+        "rangeValue": 521,
+        "power": "213 CV",
+        "accel": "9,0 s",
+        "weightKg": 2207,
+        "trunk": 550,
+        "charging": "150 kW CC"
+      },
+      {
+        "name": "GS · 213 CV",
+        "price": "44.800 €",
+        "priceValue": 44800,
+        "battery": "73 kWh útiles",
+        "batteryType": "NMC",
+        "range": "519 km WLTP",
+        "rangeValue": 519,
+        "power": "213 CV",
+        "accel": "9,0 s",
+        "weightKg": 2207,
+        "trunk": 550,
+        "charging": "150 kW CC"
+      },
+      {
+        "name": "Edition Long Range",
+        "price": "45.300 €",
+        "priceValue": 45300,
+        "battery": "97 kWh útiles",
+        "batteryType": "NMC",
+        "range": "694 km WLTP",
+        "rangeValue": 694,
+        "power": "231 CV",
+        "accel": "8,8 s",
+        "weightKg": 2255,
+        "trunk": 550,
+        "charging": "160 kW CC"
+      },
+      {
+        "name": "GS Long Range",
+        "price": "49.000 €",
+        "priceValue": 49000,
+        "battery": "97 kWh útiles",
+        "batteryType": "NMC",
+        "range": "691 km WLTP",
+        "rangeValue": 691,
+        "power": "231 CV",
+        "accel": "8,8 s",
+        "weightKg": 2255,
+        "trunk": 550,
+        "charging": "160 kW CC"
+      },
+      {
+        "name": "GS AWD",
+        "price": "50.100 €",
+        "priceValue": 50100,
+        "battery": "73 kWh útiles",
+        "batteryType": "NMC",
+        "range": "493 km WLTP",
+        "rangeValue": 493,
+        "power": "325 CV",
+        "accel": "6,1 s",
+        "weightKg": 2290,
+        "trunk": 485,
+        "charging": "160 kW CC"
+      },
+      {
+        "name": "Ultimate AWD",
+        "price": "52.500 €",
+        "priceValue": 52500,
+        "battery": "73 kWh útiles",
+        "batteryType": "NMC",
+        "range": "492 km WLTP",
+        "rangeValue": 492,
+        "power": "325 CV",
+        "accel": "6,1 s",
+        "weightKg": 2290,
+        "trunk": 485,
+        "charging": "160 kW CC"
+      }
+    ],
     "images": [
-      "img/cars/opel-grandland-electric/opel-grandland-electric_01.webp",
-      "img/cars/opel-grandland-electric/opel-grandland-electric_02.webp",
-      "img/cars/opel-grandland-electric/opel-grandland-electric_03.webp",
-      "img/cars/opel-grandland-electric/opel-grandland-electric_04.webp",
-      "img/cars/opel-grandland-electric/opel-grandland-electric_05.webp",
-      "img/cars/opel-grandland-electric/opel-grandland-electric_06.webp",
-      "img/cars/opel-grandland-electric/opel-grandland-electric_07.webp"
+      "img/cars/opel-grandland-electric/opel-grandland-electric_01.webp?v=opel-20261205",
+      "img/cars/opel-grandland-electric/opel-grandland-electric_02.webp?v=opel-20261205",
+      "img/cars/opel-grandland-electric/opel-grandland-electric_03.webp?v=opel-20261205",
+      "img/cars/opel-grandland-electric/opel-grandland-electric_04.webp?v=opel-20261205",
+      "img/cars/opel-grandland-electric/opel-grandland-electric_05.webp?v=opel-20261205",
+      "img/cars/opel-grandland-electric/opel-grandland-electric_06.webp?v=opel-20261205",
+      "img/cars/opel-grandland-electric/opel-grandland-electric_07.webp?v=opel-20261205",
+      "img/cars/opel-grandland-electric/opel-grandland-electric_08.webp?v=opel-20261205"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Spektrum Blue",
+        "hex": "#3D5A78"
+      },
+      {
+        "name": "Impakt Copper",
+        "hex": "#A66C4F"
+      },
+      {
+        "name": "Karbon Black",
+        "hex": "#191A1D"
+      },
+      {
+        "name": "Grafik Grey",
+        "hex": "#52575C"
+      },
+      {
+        "name": "Arktis White",
+        "hex": "#F2F1EE"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -19308,11 +19529,40 @@ const carsData = [
     },
     "brandUrl": "https://www.opel.es/",
     "sources": [
-      "https://www.opel.es/hub/datasheet/grandland-my26-es.html"
+      "https://www.opel.es/hub/datasheet/grandland-my26-es.html",
+      "https://store.opel.es/selector/configurable/nuevo-grandland-suv/edition",
+      "https://store.opel.es/selector/configurable/nuevo-grandland-suv/gs",
+      "https://store.opel.es/selector/configurable/nuevo-grandland-suv/ultimate",
+      "https://www.opel.de/content/dam/opel/germany/fahrzeuge/grandland/downloads/2026/05/Grandland_Preisliste-26Februar2026-neu.pdf",
+      "https://www.opel.de/content/dam/opel/germany/fahrzeuge/grandland/downloads/GrandlandElectric_and_HybridPreisliste26-072025.pdf",
+      "https://ev-database.org/car/3037/Opel-Grandland-Electric-73-kWh",
+      "https://public.servicebox.peugeot.com/APddb/Battery_Report_Peugeot_8.08.2024.pdf",
+      "https://www.opel.es/mantenimiento-y-servicios/garantias-y-asistencia/garantias-del-fabricante.html",
+      "https://www.opel.es/e-movilidad/coches-electricos.html"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "05/12/2026",
+      "status": "Precios, autonomías y tara del configurador español. Capacidades útiles y carga por motor según Opel. Configuración de maletero diferenciada por tracción."
+    },
+    "batteryType": "NMC",
+    "frunkText": "No dispone",
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Precios al contado del configurador de Opel España, con IVA y sin ayudas públicas ni financiación."
+    },
+    "warranty": {
+      "vehicle": "3 años",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
+    },
+    "launchYear": 2024,
+    "weightKg": 2207,
+    "chargingInfo": {
+      "dcMax": "150–160 kW",
+      "acMax": "11 kW",
+      "fastChargeText": "20–80 % en 29 min en el Electric 213",
+      "connector": "CCS2"
     }
   },
   {
