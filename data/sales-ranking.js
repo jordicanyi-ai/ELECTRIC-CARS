@@ -1,6 +1,6 @@
 window.electricosSalesRanking = {
   "source": "DGT · Microdatos de matriculaciones mensuales",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "monthly": {
     "label": "2026-11 · DGT · Turismos BEV nuevos",
     "models": [
