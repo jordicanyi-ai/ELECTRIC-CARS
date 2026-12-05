@@ -177,7 +177,7 @@ let currentImageIndexes = {};
                     price: car.priceText || '—', range: car.rangeText || '—',
                     battery: car.batteryText || '—', batteryType: car.batteryType || '—',
                     power: car.powerText || '—', accel: car.acceleration || '—',
-                    trunk: car.trunk != null ? `${car.trunk} L` : '—',
+                    trunk: car.cargoVolumeLitres || (car.trunk != null ? `${car.trunk} L` : '—'),
                     seats: car.seats != null ? `${car.seats}` : '—',
                     charging: compactCompareCharging(car.chargingInfo?.dcMax || car.charging || '—'),
                     dimensions: car.dimensions || '—', weight: compareVehicleWeight(car),
@@ -192,7 +192,7 @@ let currentImageIndexes = {};
                 price: trim.price || '—', range: trim.range || '—',
                 battery: trim.battery || '—', batteryType: trim.batteryType || car.batteryType || '—',
                 power: trim.power || '—', accel: trim.accel || '—',
-                trunk: car.trunk != null ? `${car.trunk} L` : '—',
+                trunk: trim.cargoVolumeLitres || car.cargoVolumeLitres || (car.trunk != null ? `${car.trunk} L` : '—'),
                 seats: car.seats != null ? `${car.seats}` : '—',
                 charging: compactCompareCharging(trim.charging || car.chargingInfo?.dcMax || car.charging || '—'),
                 dimensions: car.dimensions || '—', weight: compareVehicleWeight(car, trim),
@@ -278,8 +278,9 @@ let currentImageIndexes = {};
                 return { car, value, data: getCompareSelection(car, value) };
             });
 
+            const hasCargoVan = selections.some(({ car }) => car.cargoVolumeLitres);
             const bestCompareValues = {};
-            ['price', 'range', 'trunk'].forEach(key => {
+            (hasCargoVan ? ['price', 'range'] : ['price', 'range', 'trunk']).forEach(key => {
                 const values = selections
                     .map(({ data }) => compareMetricValue(data, key))
                     .filter(value => value !== null && Number.isFinite(value));
@@ -295,7 +296,7 @@ let currentImageIndexes = {};
                 ['Precio', 'price', 'fa-tag'], ['Autonomía WLTP', 'range', 'fa-road'],
                 ['Batería', 'battery', 'fa-battery-full'], ['Química', 'batteryType', 'fa-flask'],
                 ['Potencia', 'power', 'fa-bolt'], ['0-100 km/h', 'accel', 'fa-gauge-high'],
-                ['Maletero', 'trunk', 'fa-suitcase'], ['Plazas', 'seats', 'fa-user-group'],
+                [hasCargoVan ? 'Maletero / carga' : 'Maletero', 'trunk', 'fa-suitcase'], ['Plazas', 'seats', 'fa-user-group'],
                 ['Carga rápida', 'charging', 'fa-bolt-lightning'], ['Dimensiones', 'dimensions', 'fa-ruler-combined'],
                 ['Peso en vacío', 'weight', 'fa-weight-hanging'],
                 ['Garantía del vehículo', 'warrantyVehicle', 'fa-shield-halved'], ['Garantía de batería', 'warrantyBattery', 'fa-battery-full'],
@@ -470,9 +471,9 @@ let currentImageIndexes = {};
                 const name = `${car.brand.toLocaleUpperCase('es-ES')} ${car.model.toLocaleUpperCase('es-ES')}`;
                 const priceText = car.priceMin == null ? car.priceText : car.priceText.replace(/€/g, '').trim().replace(/\s*[-–]\s*/g, '–').replace(/\s+/g, ' ') + ' €';
                 const rangeText = car.rangeText.replace(/\s*WLTP/gi, '').replace(/\s*[-–]\s*/g, '–');
-                const trunk = car.trunk != null && Number.isFinite(Number(car.trunk)) && car.frunkText && /\d/.test(car.frunkText) && !/^(no|sin|pendiente)/i.test(car.frunkText.trim())
+                const trunk = car.cargoVolumeLitres || (car.trunk != null && Number.isFinite(Number(car.trunk)) && car.frunkText && /\d/.test(car.frunkText) && !/^(no|sin|pendiente)/i.test(car.frunkText.trim())
                     ? `${car.trunk} + ${car.frunkText.match(/\d+(?:\s*-\s*\d+)?/)?.[0] || ''} L`
-                    : (car.trunk == null || !Number.isFinite(Number(car.trunk)) ? 'Pendiente de confirmar' : `${car.trunk} L`);
+                    : (car.trunk == null || !Number.isFinite(Number(car.trunk)) ? 'Pendiente de confirmar' : `${car.trunk} L`));
                 return `<article class="car-card${car.discontinued ? ' is-discontinued' : ''}">
                     <div class="car-photo">
                         <button type="button" class="car-photo-link" onclick="openCarModal(${car.id})" aria-label="Ver ficha de ${name}"><img id="car-img-${car.id}" src="${car.images[currentImageIndexes[car.id]]}" alt="${name}" ${index < 3 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></button>
@@ -490,7 +491,7 @@ let currentImageIndexes = {};
                         </div>
                         <div class="car-secondary-specs">
                             <div><i class="fa-solid fa-bolt" aria-hidden="true"></i><strong>${car.powerText}</strong><small>Potencia</small></div>
-                            <div><i class="fa-solid fa-suitcase" aria-hidden="true"></i><strong>${trunk}</strong><small>Maletero${trunk.includes('+') ? ' + frunk' : ''}${/opcional/i.test(car.frunkText || '') ? ' opcional' : ''}</small></div>
+                            <div><i class="fa-solid fa-suitcase" aria-hidden="true"></i><strong>${trunk}</strong><small>${car.cargoVolumeLitres ? 'Volumen de carga' : 'Maletero'}${trunk.includes('+') ? ' + frunk' : ''}${/opcional/i.test(car.frunkText || '') ? ' opcional' : ''}</small></div>
                             <div><i class="fa-solid fa-user-group" aria-hidden="true"></i><strong>${car.seats}</strong><small>Plazas</small></div>
                         </div>
                         <div class="car-actions"><button type="button" class="car-open" onclick="openCarModal(${car.id})">Ver ficha <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button><button type="button" class="car-compare${selected ? ' compare-selected' : ''}" onclick="toggleCompare(${car.id},event)" aria-pressed="${selected}" aria-label="${selected ? 'Quitar' : 'Añadir'} ${name} ${selected ? 'del' : 'al'} comparador"><i class="fa-solid ${selected ? 'fa-check' : 'fa-code-compare'}" aria-hidden="true"></i> ${selected ? 'Añadido' : 'Comparar'}</button></div>
@@ -942,13 +943,13 @@ let currentImageIndexes = {};
                                 <i class="fa-solid fa-suitcase text-blue-600"></i>
 
                                 <div class="text-xl font-black mt-2">
-                                    ${car.trunk != null && Number.isFinite(Number(car.trunk)) && car.frunkText && /\d/.test(car.frunkText) && !/^(no|sin|no disponible|pendiente)/i.test(car.frunkText.trim())
+                                    ${car.cargoVolumeLitres || (car.trunk != null && Number.isFinite(Number(car.trunk)) && car.frunkText && /\d/.test(car.frunkText) && !/^(no|sin|no disponible|pendiente)/i.test(car.frunkText.trim())
     ? `${car.trunk} + ${car.frunkText}`
-    : (car.trunk == null || !Number.isFinite(Number(car.trunk)) ? 'Pendiente de confirmar' : `${car.trunk} L`)}
+    : (car.trunk == null || !Number.isFinite(Number(car.trunk)) ? 'Pendiente de confirmar' : `${car.trunk} L`))}
                                 </div>
 
                                 <div class="text-xs text-slate-400">
-                                    Maletero
+                                    ${car.cargoVolumeLitres ? 'Volumen de carga' : 'Maletero'}
                                 </div>
 
                             </div>

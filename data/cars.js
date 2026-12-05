@@ -18287,7 +18287,8 @@ const carsData = [
         "battery": "50 kWh",
         "range": "336 km WLTP",
         "rangeValue": 336,
-        "weightKg": 1788
+        "weightKg": 1788,
+        "cargoVolumeLitres": "3.300–3.800 L"
       },
       {
         "batteryType": "LFP",
@@ -18300,7 +18301,8 @@ const carsData = [
         "battery": "50 kWh",
         "range": "333 km WLTP",
         "rangeValue": 333,
-        "weightKg": 1826
+        "weightKg": 1826,
+        "cargoVolumeLitres": "3.900–4.400 L"
       },
       {
         "batteryType": "LFP",
@@ -18313,7 +18315,8 @@ const carsData = [
         "battery": "50 kWh",
         "range": "327 km WLTP",
         "rangeValue": 327,
-        "weightKg": 1894
+        "weightKg": 1894,
+        "cargoVolumeLitres": "1.800 L"
       },
       {
         "batteryType": "Por confirmar",
@@ -18326,7 +18329,8 @@ const carsData = [
         "battery": "42 kWh",
         "range": "271 km WLTP",
         "rangeValue": 271,
-        "weightKg": 1685
+        "weightKg": 1685,
+        "cargoVolumeLitres": "3.300–3.800 L"
       },
       {
         "batteryType": "Por confirmar",
@@ -18339,7 +18343,8 @@ const carsData = [
         "battery": "42 kWh",
         "range": "269 km WLTP",
         "rangeValue": 269,
-        "weightKg": 1719
+        "weightKg": 1719,
+        "cargoVolumeLitres": "3.900–4.400 L"
       }
     ],
     "colors": [
@@ -18392,7 +18397,8 @@ const carsData = [
     },
     "cargoVolumeM3": "3,3–4,4",
     "payloadKgMax": 745,
-    "cargoLengthMm": 3440
+    "cargoLengthMm": 3440,
+    "cargoVolumeLitres": "1.800–4.400 L"
   },
   {
     "id": 111,
@@ -18459,7 +18465,8 @@ const carsData = [
         "battery": "49 kWh",
         "range": "226 km WLTP",
         "rangeValue": 226,
-        "weightKg": 1920
+        "weightKg": 1920,
+        "cargoVolumeLitres": "5.300–5.800 L"
       },
       {
         "batteryType": "NMC",
@@ -18472,7 +18479,8 @@ const carsData = [
         "battery": "49 kWh",
         "range": "224 km WLTP",
         "rangeValue": 224,
-        "weightKg": 1942
+        "weightKg": 1942,
+        "cargoVolumeLitres": "6.100–6.600 L"
       },
       {
         "batteryType": "NMC",
@@ -18485,7 +18493,8 @@ const carsData = [
         "battery": "75 kWh",
         "range": "356 km WLTP",
         "rangeValue": 356,
-        "weightKg": 2095
+        "weightKg": 2095,
+        "cargoVolumeLitres": "5.300–5.800 L"
       },
       {
         "batteryType": "NMC",
@@ -18498,7 +18507,8 @@ const carsData = [
         "battery": "75 kWh",
         "range": "352 km WLTP",
         "rangeValue": 352,
-        "weightKg": 2127
+        "weightKg": 2127,
+        "cargoVolumeLitres": "6.100–6.600 L"
       },
       {
         "batteryType": "NMC",
@@ -18511,7 +18521,8 @@ const carsData = [
         "battery": "75 kWh",
         "range": "346 km WLTP",
         "rangeValue": 346,
-        "weightKg": null
+        "weightKg": null,
+        "cargoVolumeLitres": "3.200 L"
       }
     ],
     "colors": [
@@ -18569,7 +18580,8 @@ const carsData = [
     },
     "cargoVolumeM3": "5,3–6,6",
     "payloadKgMax": 903,
-    "cargoLengthMm": 4024
+    "cargoLengthMm": 4024,
+    "cargoVolumeLitres": "3.200–6.600 L"
   },
   {
     "id": 112,
@@ -18640,7 +18652,8 @@ const carsData = [
         "rangeValue": 378,
         "weightKg": 2865,
         "cargoVolumeM3": 13,
-        "payloadKg": 710
+        "payloadKg": 710,
+        "cargoVolumeLitres": "13.000 L"
       },
       {
         "batteryType": "NMC",
@@ -18655,7 +18668,8 @@ const carsData = [
         "rangeValue": 358,
         "weightKg": 2890,
         "cargoVolumeM3": 15,
-        "payloadKg": 685
+        "payloadKg": 685,
+        "cargoVolumeLitres": "15.000 L"
       },
       {
         "batteryType": "NMC",
@@ -18670,7 +18684,8 @@ const carsData = [
         "rangeValue": 356,
         "weightKg": 2940,
         "cargoVolumeM3": 17,
-        "payloadKg": 635
+        "payloadKg": 635,
+        "cargoVolumeLitres": "17.000 L"
       },
       {
         "batteryType": "NMC",
@@ -18685,7 +18700,8 @@ const carsData = [
         "rangeValue": 409,
         "weightKg": null,
         "cargoVolumeM3": 15,
-        "payloadKg": 1435
+        "payloadKg": 1435,
+        "cargoVolumeLitres": "15.000 L"
       },
       {
         "batteryType": "NMC",
@@ -18700,7 +18716,8 @@ const carsData = [
         "rangeValue": 406,
         "weightKg": null,
         "cargoVolumeM3": 17,
-        "payloadKg": 1385
+        "payloadKg": 1385,
+        "cargoVolumeLitres": "17.000 L"
       }
     ],
     "colors": [
@@ -18748,7 +18765,8 @@ const carsData = [
     },
     "cargoVolumeM3": "13–17",
     "payloadKgMax": 1435,
-    "cargoLengthMm": 4070
+    "cargoLengthMm": 4070,
+    "cargoVolumeLitres": "13.000–17.000 L"
   },
   {
     "id": 113,
