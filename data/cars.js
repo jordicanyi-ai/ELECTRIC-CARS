@@ -20976,7 +20976,7 @@ const carsData = [
     "acceleration": "11,0–14,2 s",
     "dimensions": "4,983–5,333 × 1,920 × 1,910 m",
     "charging": "100 kW CC / 11 kW CA",
-    "description": "Monovolumen eléctrico de 136 CV, carrocerías M y XL y siete u ocho plazas según configuración. Comparte plataforma con Peugeot e-Traveller, Citroën ë-SpaceTourer, Opel Zafira Electric y Toyota Proace Verso Electric.",
+    "description": "El E-Ulysse es el modelo de Fiat pensado para llevar a siete u ocho personas con comodidad, tanto en viajes familiares como en servicios de traslado. Ofrece más plazas que el E-Doblò de pasajeros y un interior modulable en dos longitudes. Dentro de la gama, el E-Scudo y el E-Ducato se orientan al transporte de carga.",
     "highlights": [
       "Dos longitudes: 4,98 m (M) y 5,33 m (XL)",
       "603 L de maletero hasta la línea de las ventanillas con los asientos montados en la configuración de referencia de Carwow",
