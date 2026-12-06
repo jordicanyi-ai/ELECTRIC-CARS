@@ -20082,25 +20082,118 @@ const carsData = [
     "brand": "Opel",
     "model": "Vivaro Electric",
     "type": "Furgoneta de carga",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "Por confirmar",
-    "minRangeVal": null,
-    "maxRangeVal": null,
-    "batteryText": "50 / 75 kWh",
+    "seats": "3–6",
+    "priceMin": 49096,
+    "priceMax": 56053,
+    "priceText": "49.096–56.053 € (PVP)",
+    "rangeText": "210–351 km WLTP",
+    "minRangeVal": 210,
+    "maxRangeVal": 351,
+    "batteryText": "50–75 kWh",
     "powerText": "136 CV",
     "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Furgón mediano. Volumen de carga de 6,6 m³ con FlexCargo. Confirmar WLTP español para furgón y doble cabina.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
+    "acceleration": "10,5–13,6 s",
+    "dimensions": "4,981–5,331 × 1,924 × 1,955 m (furgón)",
+    "charging": "100 kW CC / 7,4–11 kW CA",
+    "description": "Furgoneta eléctrica de 136 CV con carrocerías Furgón M y XL, doble cabina fija y piso cabina. El furgón tiene tres plazas y la doble cabina seis. Comparte plataforma con el Peugeot e-Expert y el Citroën ë-Jumpy.",
+    "highlights": [
+      "Furgón M: 5,3 m³, o 5,8 m³ con FlexCargo",
+      "Furgón XL: 6,1 m³, o 6,6 m³ con FlexCargo",
+      "Furgón de 75 kWh: 348–351 km WLTP. Doble cabina fija: 341 km WLTP"
+    ],
+    "considerations": [
+      "La versión de 50 kWh figura como 49 kWh brutos en las tablas técnicas y 50 kWh en la denominación comercial",
+      "El piso cabina de 75 kWh tiene 210 km WLTP en la configuración de referencia española",
+      "Los precios son PVP de referencia para las configuraciones que tienen tarifa publicada"
+    ],
+    "idealFor": [
+      "Reparto urbano y trabajos que requieren una zona de carga cerrada",
+      "Cuadrillas que necesitan seis plazas en la doble cabina"
+    ],
+    "trims": [
+      {
+        "name": "Furgón M 50 kWh",
+        "price": "49.096 € (PVP)",
+        "priceValue": 49096,
+        "battery": "50 kWh (42 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "223 km WLTP",
+        "rangeValue": 223,
+        "weightKg": 1920,
+        "accel": "10,5–12,7 s",
+        "charging": "100 kW CC",
+        "trunk": "5,3 m³ (5,8 m³ con FlexCargo)"
+      },
+      {
+        "name": "Furgón XL 50 kWh",
+        "price": "50.003 € (PVP)",
+        "priceValue": 50003,
+        "battery": "50 kWh (42 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "221 km WLTP",
+        "rangeValue": 221,
+        "weightKg": 1942,
+        "accel": "10,5–12,7 s",
+        "charging": "100 kW CC",
+        "trunk": "6,1 m³ (6,6 m³ con FlexCargo)"
+      },
+      {
+        "name": "Furgón M 75 kWh",
+        "price": "55.146 € (PVP)",
+        "priceValue": 55146,
+        "battery": "75 kWh (69 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "351 km WLTP",
+        "rangeValue": 351,
+        "weightKg": 2095,
+        "accel": "11,2–13,6 s",
+        "charging": "100 kW CC",
+        "trunk": "5,3 m³ (5,8 m³ con FlexCargo)"
+      },
+      {
+        "name": "Furgón XL 75 kWh",
+        "price": "56.053 € (PVP)",
+        "priceValue": 56053,
+        "battery": "75 kWh (69 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "348 km WLTP",
+        "rangeValue": 348,
+        "weightKg": 2127,
+        "accel": "11,2–13,6 s",
+        "charging": "100 kW CC",
+        "trunk": "6,1 m³ (6,6 m³ con FlexCargo)"
+      },
+      {
+        "name": "Doble cabina fija 75 kWh",
+        "price": "Consultar PVP",
+        "priceValue": null,
+        "battery": "75 kWh (69 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "341 km WLTP",
+        "rangeValue": 341,
+        "weightKg": 2238,
+        "accel": "11,2–13,6 s",
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "Piso cabina 75 kWh",
+        "price": "Consultar PVP",
+        "priceValue": null,
+        "battery": "75 kWh (69 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "210 km WLTP",
+        "rangeValue": 210,
+        "weightKg": 1883,
+        "accel": "11,2–13,6 s",
+        "charging": "100 kW CC"
+      }
+    ],
     "images": [
       "img/cars/opel-vivaro-electric/opel-vivaro-electric_01.webp",
       "img/cars/opel-vivaro-electric/opel-vivaro-electric_02.webp",
@@ -20111,7 +20204,24 @@ const carsData = [
       "img/cars/opel-vivaro-electric/opel-vivaro-electric_07.webp",
       "img/cars/opel-vivaro-electric/opel-vivaro-electric_08.webp"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Kaolin White",
+        "hex": "#F2F1EE"
+      },
+      {
+        "name": "Karbon Black",
+        "hex": "#191A1D"
+      },
+      {
+        "name": "Kontrast Grey",
+        "hex": "#717477"
+      },
+      {
+        "name": "Titanium Grey",
+        "hex": "#64686B"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -20124,11 +20234,36 @@ const carsData = [
     },
     "brandUrl": "https://www.opel.es/",
     "sources": [
-      "https://www.opel.es/comerciales/gama-vivaro/furgon/resumen.html"
+      "https://www.opel.es/comerciales/gama-vivaro/furgon/resumen.html",
+      "https://www.opel.es/content/dam/opel/spain/descargar-ficha-de-producto/OPEL_Catalogo_VIVARO_FURGON.pdf",
+      "https://www.opel.de/content/dam/opel/germany/pdfs/lcv/Preisliste_Opel_Vivaro01052025-v2.pdf#page=22",
+      "https://www.carwow.es/opel/vivaro-e-furgon/ofertas",
+      "https://www.opel.es/e-movilidad/carga-y-autonomia.html",
+      "https://www.opel.es/mantenimiento-y-servicios/garantias-y-asistencia/garantias-del-fabricante.html"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "06/12/2026",
+      "status": "Autonomías de referencia, tara, carga y dimensiones según catálogo español de Opel. Aceleración, capacidad útil y química según ficha técnica alemana. PVP de referencia publicado por Carwow España."
+    },
+    "launchYear": 2024,
+    "batteryType": "NMC",
+    "frunkText": "No dispone",
+    "weightKg": 1920,
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP de referencia publicado por Carwow España para los furgones M y XL antes de los descuentos de oferta. Oferta al contado final y condiciones a confirmar con el concesionario."
+    },
+    "chargingInfo": {
+      "dcMax": "100 kW",
+      "acMax": "7,4 kW de serie / 11 kW opcional",
+      "fastChargeText": "0–80 % en 32 min (50 kWh) o 45 min (75 kWh), según Opel",
+      "connector": "CCS2"
+    },
+    "warranty": {
+      "vehicle": "3 años",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
     }
   },
   {
