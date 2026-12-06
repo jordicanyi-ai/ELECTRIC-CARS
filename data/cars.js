@@ -22328,36 +22328,93 @@ const carsData = [
     "brand": "Maserati",
     "model": "Grecale Folgore",
     "type": "SUV",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
+    "seats": 5,
+    "priceMin": 99100,
+    "priceMax": 99100,
+    "priceText": "99.100 €",
     "rangeText": "572 km WLTP",
     "minRangeVal": 572,
     "maxRangeVal": 572,
-    "batteryText": "Por confirmar",
-    "powerText": "Por confirmar",
-    "trunk": null,
+    "batteryText": "105 kWh",
+    "powerText": "550 CV",
+    "trunk": 535,
     "acceleration": "4,1 s",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "SUV eléctrico. Cifra de la versión actualizada recogida por km77. Acelera de 0 a 100 km/h en 4,1 s.",
-    "highlights": [],
-    "considerations": [
-      "99.100 €, referencia km77 sin descuento."
+    "dimensions": "4,874 × 1,979 × 1,663 m",
+    "charging": "150 kW CC / 22 kW CA",
+    "description": "El Grecale Folgore es el SUV eléctrico de Maserati. Combina cinco plazas y 535 L de maletero con 550 CV y tracción total. La actualización MY27 puede desacoplar el motor delantero cuando no necesita tracción total para reducir el consumo.",
+    "highlights": [
+      "572 km WLTP en la actualización MY27",
+      "0–100 km/h en 4,1 s y 820 Nm de par máximo",
+      "Cargador de corriente alterna de 22 kW"
     ],
-    "idealFor": [],
-    "trims": [],
+    "considerations": [
+      "El peso de referencia de la ficha española es de 2.480 kg",
+      "Los 535 L corresponden al maletero trasero",
+      "La potencia máxima de carga rápida es de 150 kW"
+    ],
+    "idealFor": [
+      "Viajes en un SUV de cinco plazas con prestaciones deportivas"
+    ],
+    "trims": [
+      {
+        "name": "Grecale Folgore AWD MY27",
+        "price": "99.100 €",
+        "priceValue": 99100,
+        "battery": "105 kWh",
+        "batteryType": "NMC",
+        "power": "550 CV",
+        "range": "572 km WLTP",
+        "rangeValue": 572,
+        "weightKg": 2480,
+        "accel": "4,1 s",
+        "charging": "150 kW CC / 22 kW CA",
+        "trunk": 535
+      }
+    ],
     "images": [
       "img/cars/maserati-grecale-folgore/maserati-grecale-folgore_01.webp",
       "img/cars/maserati-grecale-folgore/maserati-grecale-folgore_02.webp",
+      "img/cars/maserati-grecale-folgore/maserati-grecale-folgore_06.webp",
       "img/cars/maserati-grecale-folgore/maserati-grecale-folgore_03.webp",
       "img/cars/maserati-grecale-folgore/maserati-grecale-folgore_04.webp",
-      "img/cars/maserati-grecale-folgore/maserati-grecale-folgore_05.webp",
-      "img/cars/maserati-grecale-folgore/maserati-grecale-folgore_06.webp"
+      "img/cars/maserati-grecale-folgore/maserati-grecale-folgore_05.webp?v=20261206",
+      "img/cars/maserati-grecale-folgore/maserati-grecale-folgore_07.webp?v=20261206",
+      "img/cars/maserati-grecale-folgore/maserati-grecale-folgore_08.webp?v=20261206"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Bianco",
+        "hex": "#F1F0EA"
+      },
+      {
+        "name": "Bianco Astro",
+        "hex": "#DDE1E4"
+      },
+      {
+        "name": "Grigio Lava",
+        "hex": "#686B6D"
+      },
+      {
+        "name": "Nero Tempesta",
+        "hex": "#181A1D"
+      },
+      {
+        "name": "Blu Intenso",
+        "hex": "#24466C"
+      },
+      {
+        "name": "Devil Orange",
+        "hex": "#C2572A"
+      },
+      {
+        "name": "Grigio Lava Opaco",
+        "hex": "#737578"
+      },
+      {
+        "name": "Rame Folgore",
+        "hex": "#B18D7E"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -22366,11 +22423,35 @@ const carsData = [
     ],
     "brandUrl": "https://www.maserati.com/es/es/",
     "sources": [
-      "https://www.km77.com/coches/maserati/grecale/2027/estandar/folgore/grecale-folgore/datos"
+      "https://www.km77.com/coches/maserati/grecale/2027/estandar/folgore/grecale-folgore/datos",
+      "https://www.maserati.com/es/es/modelos/grecale/grecale-folgore",
+      "https://ev-database.org/car/3721/Maserati-Grecale-Folgore",
+      "https://whitebookaftersales.maserati.com/enlarged-europe-and-meia/es/whitebook/gestion-de-la-garantia/garantia-contractual-del-vehiculo-nuevo/periodo-de-validez.html",
+      "https://www.coches.net/fichas_tecnicas/maserati/grecale/4x4/5-puertas/folgore_550cv_awd_558cv_electrico/110489/839798020260618/"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "06/12/2026",
+      "status": "Grecale Folgore MY27. PVP, autonomía, maletero y dimensiones según km77. Motor, carga rápida y sistema AWD según Maserati. Química NMC según EV Database. Pinturas de serie y opcionales de la ficha española, sin el catálogo de personalización Fuoriserie."
+    },
+    "launchYear": 2026,
+    "batteryType": "NMC",
+    "frunkText": "No dispone",
+    "weightKg": 2480,
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Tarifa española MY27 de julio de 2026 publicada por km77, con IVA y sin descuento."
+    },
+    "chargingInfo": {
+      "dcMax": "150 kW",
+      "acMax": "22 kW",
+      "fastChargeText": "20–80 % en unos 29 min, según Maserati",
+      "connector": "CCS2"
+    },
+    "warranty": {
+      "vehicle": "3 años / kilometraje ilimitado",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
     }
   },
   {
