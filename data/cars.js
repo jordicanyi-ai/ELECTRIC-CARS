@@ -19258,7 +19258,7 @@ const carsData = [
     "considerations": [
       "Los precios al contado y autonomías se refieren a las configuraciones consultadas en Opel Store España",
       "La ficha española de concesionario para el Extended Range MY26 C2 indica 14,2 s de 0 a 100 km/h",
-      "La química de la batería de 54 kWh presenta discrepancias entre fuentes y queda por confirmar para las unidades españolas"
+      "La batería de 44,2 kWh es LFP. Las fuentes atribuyen químicas distintas a la de 54 kWh, que queda pendiente de confirmar para las unidades españolas."
     ],
     "idealFor": [
       "Familias de hasta cinco personas",
@@ -19301,7 +19301,8 @@ const carsData = [
         "rangeValue": 395,
         "accel": "14,2 s",
         "charging": "100 kW CC · 7,4 kW CA",
-        "weightKg": 1610
+        "weightKg": 1610,
+        "batteryType": "Por confirmar"
       },
       {
         "name": "GS Extended Range · 54 kWh",
@@ -19313,7 +19314,8 @@ const carsData = [
         "rangeValue": 401,
         "accel": "14,2 s",
         "charging": "100 kW CC · 7,4 kW CA",
-        "weightKg": 1610
+        "weightKg": 1610,
+        "batteryType": "Por confirmar"
       }
     ],
     "images": [
@@ -19372,7 +19374,8 @@ const carsData = [
       "https://ev-database.org/car/2238/Opel-Frontera-Electric-44-kWh",
       "https://www.opel.de/content/dam/opel/germany/fahrzeuge/frontera/2026/05/Preisliste_Frontera-C2-260211-neu.pdf#page=17",
       "https://www.opel.es/e-movilidad/carga-y-autonomia.html",
-      "https://www.opel.es/mantenimiento-y-servicios/garantias-y-asistencia/garantias-del-fabricante.html"
+      "https://www.opel.es/mantenimiento-y-servicios/garantias-y-asistencia/garantias-del-fabricante.html",
+      "https://testcoches.es/noticias/esta-es-la-autonomia-real-del-opel-frontera-enormes-diferencias-entre-versiones/"
     ],
     "dataStatus": {
       "checkedAt": "06/12/2026",
@@ -19396,7 +19399,8 @@ const carsData = [
       "vehicle": "3 años",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
-    }
+    },
+    "batteryType": "LFP (44,2 kWh)"
   },
   {
     "id": 117,
@@ -22512,8 +22516,7 @@ const carsData = [
     ],
     "considerations": [
       "Los 542 km anunciados por Maserati están pendientes de homologación definitiva",
-      "El configurador de Maserati España ofrece 11 pinturas de gama, además de la personalización Fuoriserie",
-      "Química exacta de la batería MY27 pendiente de confirmación"
+      "El configurador de Maserati España ofrece 11 pinturas de gama, además de la personalización Fuoriserie"
     ],
     "idealFor": [
       "Viajes en un gran turismo eléctrico de cuatro plazas"
@@ -22529,7 +22532,8 @@ const carsData = [
         "weightKg": 2370,
         "accel": "2,7 s",
         "charging": "270 kW CC / 22 kW CA",
-        "trunk": 270
+        "trunk": 270,
+        "batteryType": "NMC"
       }
     ],
     "images": [
@@ -22600,11 +22604,13 @@ const carsData = [
       "https://www.km77.com/coches/maserati/granturismo/2027/estandar/folgore/granturismo-folgore/datos",
       "https://www.maserati.com/es/es/shopping-tools/configurator?modelCode=8398830",
       "https://ev-database.org/car/3719/Maserati-GranTurismo-Folgore",
-      "https://whitebookaftersales.maserati.com/enlarged-europe-and-meia/es/whitebook/gestion-de-la-garantia/garantia-contractual-del-vehiculo-nuevo/periodo-de-validez.html"
+      "https://whitebookaftersales.maserati.com/enlarged-europe-and-meia/es/whitebook/gestion-de-la-garantia/garantia-contractual-del-vehiculo-nuevo/periodo-de-validez.html",
+      "https://evkx.net/es/models/maserati/granturismo/granturismo_folgore/specifications/",
+      "https://static.nhtsa.gov/odi/tsbs/2026/MC-11037774-0001.pdf"
     ],
     "dataStatus": {
       "checkedAt": "06/12/2026",
-      "status": "Gama MY27. Precio según Maserati España y km77. Peso y maletero de la ficha española de km77. Potencia, aceleración y carga rápida según Maserati. Autonomía provisional y química MY27 pendiente. Once pinturas de gama verificadas en el configurador de Maserati España."
+      "status": "Gama MY27. Precio según Maserati España y km77. Peso y maletero de la ficha española de km77. Potencia, aceleración y carga rápida según Maserati. Autonomía provisional. Química NMC según EVKX y boletín de continuidad técnica MY27 de Maserati. Once pinturas de gama verificadas en el configurador de Maserati España."
     },
     "launchYear": 2026,
     "frunkText": "No dispone",
@@ -22623,7 +22629,8 @@ const carsData = [
       "vehicle": "3 años / kilometraje ilimitado",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
-    }
+    },
+    "batteryType": "NMC"
   },
   {
     "id": 136,
@@ -22651,8 +22658,7 @@ const carsData = [
     ],
     "considerations": [
       "Los 509 km anunciados por Maserati están pendientes de homologación definitiva",
-      "El maletero ofrece 151 L con la capota puesta y 114 L con la capota recogida",
-      "Química exacta de la batería MY27 pendiente de confirmación"
+      "El maletero ofrece 151 L con la capota puesta y 114 L con la capota recogida"
     ],
     "idealFor": [
       "Viajes a cielo abierto en un gran turismo eléctrico de cuatro plazas"
@@ -22668,7 +22674,8 @@ const carsData = [
         "weightKg": 2415,
         "accel": "2,8 s",
         "charging": "270 kW CC / 22 kW CA",
-        "trunk": 151
+        "trunk": 151,
+        "batteryType": "NMC"
       }
     ],
     "images": [
@@ -22738,11 +22745,13 @@ const carsData = [
       "https://www.km77.com/coches/maserati/grancabrio/2027/estandar/folgore/grancabrio-folgore/datos",
       "https://www.maserati.com/es/es/modelos/grancabrio/grancabrio-folgore",
       "https://www.maserati.com/es/es/shopping-tools/configurator?modelCode=8392610",
-      "https://whitebookaftersales.maserati.com/enlarged-europe-and-meia/es/whitebook/gestion-de-la-garantia/garantia-contractual-del-vehiculo-nuevo/periodo-de-validez.html"
+      "https://whitebookaftersales.maserati.com/enlarged-europe-and-meia/es/whitebook/gestion-de-la-garantia/garantia-contractual-del-vehiculo-nuevo/periodo-de-validez.html",
+      "https://evkx.net/es/models/maserati/grancabrio/grancabrio_folgore/specifications/",
+      "https://static.nhtsa.gov/odi/tsbs/2026/MC-11037774-0001.pdf"
     ],
     "dataStatus": {
       "checkedAt": "06/12/2026",
-      "status": "Gama MY27. PVP y once pinturas de gama verificados en el configurador español de Maserati. Peso, dimensiones, maletero y carga según km77. Autonomía provisional según Maserati y química MY27 pendiente."
+      "status": "Gama MY27. PVP y once pinturas de gama verificados en el configurador español de Maserati. Peso, dimensiones, maletero y carga según km77. Autonomía provisional según Maserati. Química NMC según EVKX y boletín de continuidad técnica MY27 de Maserati."
     },
     "launchYear": 2026,
     "frunkText": "No dispone",
@@ -22761,7 +22770,8 @@ const carsData = [
       "vehicle": "3 años / kilometraje ilimitado",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
-    }
+    },
+    "batteryType": "NMC"
   },
   {
     "id": 137,
