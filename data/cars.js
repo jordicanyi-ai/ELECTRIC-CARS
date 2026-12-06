@@ -20963,33 +20963,118 @@ const carsData = [
     "brand": "Fiat",
     "model": "E-Ulysse",
     "type": "Monovolumen",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "Por confirmar",
-    "minRangeVal": null,
-    "maxRangeVal": null,
-    "batteryText": "50 / 75 kWh",
-    "powerText": "Por confirmar",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "100 kW CC",
-    "description": "Monovolumen eléctrico. La página comercial actual y la ficha de características muestran autonomías distintas. Confirmar por batería y plazas.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
+    "seats": "7–8",
+    "priceMin": 51050,
+    "priceMax": 64300,
+    "priceText": "51.050–64.300 €",
+    "rangeText": "234–370 km WLTP",
+    "minRangeVal": 234,
+    "maxRangeVal": 370,
+    "batteryText": "49–75 kWh",
+    "powerText": "136 CV",
+    "trunk": 603,
+    "acceleration": "11,0–14,2 s",
+    "dimensions": "4,983–5,333 × 1,920 × 1,910 m",
+    "charging": "100 kW CC / 11 kW CA",
+    "description": "Monovolumen eléctrico de 136 CV, carrocerías M y XL y siete u ocho plazas según configuración. Comparte plataforma con Peugeot e-Traveller, Citroën ë-SpaceTourer, Opel Zafira Electric y Toyota Proace Verso Electric.",
+    "highlights": [
+      "Dos longitudes: 4,98 m (M) y 5,33 m (XL)",
+      "603 L de maletero hasta la línea de las ventanillas con los asientos montados en la configuración de referencia de Carwow",
+      "La Prima incorpora puertas correderas eléctricas y un interior con asientos traseros modulables"
+    ],
+    "considerations": [
+      "Carwow publica 234 y 370 km WLTP en sus fichas españolas. En la web de Fiat figuran 230 y 330 km en la ficha que identifica la batería menor como 50 kWh. La autonomía final se debe comprobar en la homologación de la unidad",
+      "El maletero varía con la carrocería y la configuración de asientos",
+      "Los importes publicados son PVP sin oferta. El precio final al contado varía por concesionario"
+    ],
+    "idealFor": [
+      "Familias numerosas que necesitan puertas correderas y una tercera fila",
+      "Traslados de grupos y servicios lanzadera"
+    ],
+    "trims": [
+      {
+        "name": "Pop M 49 kWh",
+        "price": "51.050 €",
+        "priceValue": 51050,
+        "battery": "49 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "234 km WLTP",
+        "rangeValue": 234,
+        "accel": "11,0 s",
+        "charging": "100 kW CC / 11 kW CA",
+        "weightKg": 2025,
+        "trunk": 603
+      },
+      {
+        "name": "Pop XL 49 kWh",
+        "price": "52.050 €",
+        "priceValue": 52050,
+        "battery": "49 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "234 km WLTP",
+        "rangeValue": 234,
+        "accel": "13,3 s",
+        "charging": "100 kW CC / 11 kW CA"
+      },
+      {
+        "name": "Pop M 75 kWh",
+        "price": "57.050 €",
+        "priceValue": 57050,
+        "battery": "75 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "370 km WLTP",
+        "rangeValue": 370,
+        "accel": "11,9 s",
+        "charging": "100 kW CC / 11 kW CA"
+      },
+      {
+        "name": "Pop XL 75 kWh",
+        "price": "58.050 €",
+        "priceValue": 58050,
+        "battery": "75 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "370 km WLTP",
+        "rangeValue": 370,
+        "accel": "14,2 s",
+        "charging": "100 kW CC / 11 kW CA"
+      },
+      {
+        "name": "La Prima M 75 kWh",
+        "price": "63.300 €",
+        "priceValue": 63300,
+        "battery": "75 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "370 km WLTP",
+        "rangeValue": 370,
+        "accel": "11,9 s",
+        "charging": "100 kW CC / 11 kW CA"
+      },
+      {
+        "name": "La Prima XL 75 kWh",
+        "price": "64.300 €",
+        "priceValue": 64300,
+        "battery": "75 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "370 km WLTP",
+        "rangeValue": 370,
+        "accel": "14,2 s",
+        "charging": "100 kW CC / 11 kW CA"
+      }
+    ],
     "images": [
       "img/cars/fiat-e-ulysse/fiat-e-ulysse_01.webp",
-      "img/cars/fiat-e-ulysse/fiat-e-ulysse_02.webp",
+      "img/cars/fiat-e-ulysse/fiat-e-ulysse_02.webp?v=20261206",
+      "img/cars/fiat-e-ulysse/fiat-e-ulysse_07.webp",
       "img/cars/fiat-e-ulysse/fiat-e-ulysse_03.webp",
       "img/cars/fiat-e-ulysse/fiat-e-ulysse_04.webp",
       "img/cars/fiat-e-ulysse/fiat-e-ulysse_05.webp",
       "img/cars/fiat-e-ulysse/fiat-e-ulysse_06.webp",
-      "img/cars/fiat-e-ulysse/fiat-e-ulysse_07.webp",
       "img/cars/fiat-e-ulysse/fiat-e-ulysse_08.webp"
     ],
     "colors": [],
@@ -21005,11 +21090,34 @@ const carsData = [
     },
     "brandUrl": "https://www.fiat.es/",
     "sources": [
-      "https://www.fiat.es/professional/modelo/ulysse-electrico/features"
+      "https://www.fiat.es/professional/modelo/ulysse-electrico/features",
+      "https://www.carwow.es/fiat/e-ulysse",
+      "https://www.carwow.es/fiat/e-ulysse/caracteristicas-tecnicas",
+      "https://www.fiat.hu/content/dam/fiat2023/hu/katalogus-arlista/2026/10/FP_Ulysse_MY27_arlista_20261026.pdf"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "06/12/2026",
+      "status": "Gama M1, PVP, química NMC, autonomías y peso de referencia según Carwow España. Aceleración orientativa, carga y garantía de capacidad según catálogo europeo MY27 de Fiat. Pendientes precio final al contado, colores españoles y maletero por configuración."
+    },
+    "launchYear": 2024,
+    "batteryType": "NMC",
+    "frunkText": "No dispone",
+    "weightKg": 2025,
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP sin oferta de Carwow España. Consultar precio al contado sin ayudas."
+    },
+    "chargingInfo": {
+      "dcMax": "100 kW",
+      "acMax": "11 kW",
+      "fastChargeText": "5–80 % en unos 32 min (49 kWh) o 45 min (75 kWh), según Carwow",
+      "connector": "CCS2"
+    },
+    "warranty": {
+      "vehicle": "3 años",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
     }
   },
   {
