@@ -12354,8 +12354,8 @@ const carsData = [
       "v2l": null
     },
     "warranty": {
-      "vehicle": "Consultar garantía oficial Subaru España",
-      "battery": "Consultar garantía oficial de batería",
+      "vehicle": "3 años / kilometraje ilimitado",
+      "battery": "8 años / 160.000 km",
       "capacity": "Por confirmar"
     },
     "trims": [
@@ -12414,8 +12414,9 @@ const carsData = [
       "note": "Subaru es una marca japonesa conocida por sus vehículos de tracción total."
     },
     "brandUrl": "https://www.subaru.es/",
+    "sources": ["https://www.subaru.es/propietarios/garantia", "https://www.subaru.es/upload/Propietarios/guia-subaru-2022.pdf"],
     "dataStatus": {
-      "status": "Precios anunciados con campaña comercial; colores del catálogo estadounidense, disponibilidad en España pendiente de confirmar; garantías pendientes de verificar",
+      "status": "Precios anunciados con campaña comercial; colores del catálogo estadounidense, disponibilidad en España pendiente de confirmar; garantías según documentación oficial Subaru España; capacidad mínima pendiente de confirmar",
       "checkedAt": "06/12/2026"
     }
   },
