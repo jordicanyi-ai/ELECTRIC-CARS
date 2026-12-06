@@ -3176,7 +3176,7 @@ const carsData = [
     "minRangeVal": 399,
     "maxRangeVal": 401,
     "batteryText": "54 kWh",
-    "batteryType": "LFP",
+    "batteryType": "LFP / NMC",
     "powerText": "113 CV",
     "trunk": 460,
     "frunkText": "No disponible",
@@ -3218,7 +3218,7 @@ const carsData = [
         "price": "28.740 €",
         "priceValue": 28740,
         "battery": "54 kWh",
-        "batteryType": "LFP",
+        "batteryType": "NMC",
         "power": "113 CV",
         "range": "399 km WLTP",
         "rangeValue": 399,
@@ -3229,7 +3229,7 @@ const carsData = [
         "price": "30.940 €",
         "priceValue": 30940,
         "battery": "54 kWh",
-        "batteryType": "LFP",
+        "batteryType": "NMC",
         "power": "113 CV",
         "range": "399 km WLTP",
         "rangeValue": 399,
@@ -3240,7 +3240,7 @@ const carsData = [
         "price": "31.540 €",
         "priceValue": 31540,
         "battery": "54 kWh",
-        "batteryType": "LFP",
+        "batteryType": "NMC",
         "power": "113 CV",
         "range": "399 km WLTP",
         "rangeValue": 399,
@@ -3251,7 +3251,7 @@ const carsData = [
         "price": "31.840 €",
         "priceValue": 31840,
         "battery": "54 kWh",
-        "batteryType": "LFP",
+        "batteryType": "NMC",
         "power": "113 CV",
         "range": "399 km WLTP",
         "rangeValue": 399,
@@ -3262,7 +3262,7 @@ const carsData = [
         "price": "33.140 €",
         "priceValue": 33140,
         "battery": "54 kWh",
-        "batteryType": "LFP",
+        "batteryType": "NMC",
         "power": "113 CV",
         "range": "401 km WLTP",
         "rangeValue": 401,
@@ -19258,7 +19258,7 @@ const carsData = [
     "considerations": [
       "Los precios al contado y autonomías se refieren a las configuraciones consultadas en Opel Store España",
       "La ficha española de concesionario para el Extended Range MY26 C2 indica 14,2 s de 0 a 100 km/h",
-      "La versión Extended Range utiliza una batería LFP de 54 kWh, como el Citroën ë-C3 Aircross de autonomía extendida."
+      "La versión Extended Range utiliza una batería NMC de 54 kWh, como el Citroën ë-C3 Aircross de autonomía extendida."
     ],
     "idealFor": [
       "Familias de hasta cinco personas",
@@ -19379,7 +19379,7 @@ const carsData = [
     ],
     "dataStatus": {
       "checkedAt": "06/12/2026",
-      "status": "Precios al contado, autonomías y tara de las configuraciones Edition y GS consultadas en Opel Store España. Química LFP en ambas baterías según EV Database y TestCoches."
+      "status": "Precios al contado, autonomías y tara de las configuraciones Edition y GS consultadas en Opel Store España. Química LFP en 44,2 kWh y NMC en 54 kWh."
     },
     "launchYear": 2024,
     "frunkText": "No dispone",
@@ -19400,7 +19400,7 @@ const carsData = [
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
     },
-    "batteryType": "LFP"
+    "batteryType": "LFP / NMC"
   },
   {
     "id": 117,
