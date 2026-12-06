@@ -20205,8 +20205,8 @@ const carsData = [
       "img/cars/opel-vivaro-electric/opel-vivaro-electric_04.webp",
       "img/cars/opel-vivaro-electric/opel-vivaro-electric_05.webp",
       "img/cars/opel-vivaro-electric/opel-vivaro-electric_06.webp",
-      "img/cars/opel-vivaro-electric/opel-vivaro-electric_07.webp",
-      "img/cars/opel-vivaro-electric/opel-vivaro-electric_08.webp"
+      "img/cars/opel-vivaro-electric/opel-vivaro-electric_07.webp?v=20261206",
+      "img/cars/opel-vivaro-electric/opel-vivaro-electric_08.webp?v=20261206"
     ],
     "colors": [
       {
