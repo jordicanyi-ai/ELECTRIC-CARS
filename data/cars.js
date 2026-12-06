@@ -20710,33 +20710,134 @@ const carsData = [
     "brand": "Fiat",
     "model": "E-Doblò Cargo",
     "type": "Furgoneta de carga",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "334 km WLTP",
-    "minRangeVal": 334,
-    "maxRangeVal": 334,
-    "batteryText": "Por confirmar",
-    "powerText": "Por confirmar",
+    "seats": "2–5",
+    "priceMin": 34377,
+    "priceMax": 42121,
+    "priceText": "34.377–42.121 €",
+    "rangeText": "265–326 km WLTP",
+    "minRangeVal": 265,
+    "maxRangeVal": 326,
+    "batteryText": "42–50 kWh",
+    "powerText": "136 CV",
     "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Volumen de carga de 4,4 m³ y carga útil de 780 kg según configuración. Revisar Easy Pro como acabado.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
+    "acceleration": "11,2 s",
+    "dimensions": "4,401–4,751 × 1,848 × 1,796–1,812 m (furgón)",
+    "charging": "100 kW CC",
+    "description": "Furgoneta eléctrica de 136 CV en tallas M y XL, con opción de doble cabina. Comparte plataforma con Peugeot e-Partner, Citroën ë-Berlingo Van, Opel Combo Cargo Electric y Toyota Proace City Electric.",
+    "highlights": [
+      "Furgón M: 3.300 L de carga de serie",
+      "Furgón XL: 3.900 L de serie y 4.400 L con Magic Cargo",
+      "Fiat anuncia una carga útil máxima de 780 kg según configuración"
+    ],
+    "considerations": [
+      "La versión Easy Pro de 42 kWh homologa 265–267 km WLTP",
+      "El acceso a 4.400 L requiere la mampara y el asiento modular Magic Cargo",
+      "Los importes publicados son PVP de referencia antes de ofertas"
+    ],
+    "idealFor": [
+      "Reparto urbano y trabajos con necesidad de un furgón compacto",
+      "Transporte de cuadrillas con la versión de doble cabina"
+    ],
+    "trims": [
+      {
+        "name": "Furgón Easy Pro M",
+        "price": "34.377 €",
+        "priceValue": 34377,
+        "battery": "42 kWh",
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "range": "267 km WLTP",
+        "rangeValue": 267,
+        "accel": "11,2 s",
+        "weightKg": 1749,
+        "cargoVolumeLitres": "3.300 L"
+      },
+      {
+        "name": "Furgón Easy Pro XL",
+        "price": "35.526 €",
+        "priceValue": 35526,
+        "battery": "42 kWh",
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "range": "265 km WLTP",
+        "rangeValue": 265,
+        "accel": "11,2 s",
+        "weightKg": 1813,
+        "cargoVolumeLitres": "3.900 L"
+      },
+      {
+        "name": "Furgón City Pro M",
+        "price": "38.007 €",
+        "priceValue": 38007,
+        "battery": "50 kWh",
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "range": "326 km WLTP",
+        "rangeValue": 326,
+        "accel": "11,2 s",
+        "weightKg": 1749,
+        "cargoVolumeLitres": "3.300 L"
+      },
+      {
+        "name": "Furgón City Pro XL",
+        "price": "39.156 €",
+        "priceValue": 39156,
+        "battery": "50 kWh",
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "range": "322 km WLTP",
+        "rangeValue": 322,
+        "accel": "11,2 s",
+        "weightKg": 1813,
+        "cargoVolumeLitres": "3.900 L"
+      },
+      {
+        "name": "Furgón Business Pro M",
+        "price": "40.971 €",
+        "priceValue": 40971,
+        "battery": "50 kWh",
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "range": "325 km WLTP",
+        "rangeValue": 325,
+        "accel": "11,2 s",
+        "weightKg": 1749,
+        "cargoVolumeLitres": "3.300 L"
+      },
+      {
+        "name": "Furgón Business Pro XL",
+        "price": "42.121 €",
+        "priceValue": 42121,
+        "battery": "50 kWh",
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "range": "320 km WLTP",
+        "rangeValue": 320,
+        "accel": "11,2 s",
+        "weightKg": 1813,
+        "cargoVolumeLitres": "3.900 L"
+      },
+      {
+        "name": "Doble Cabina XL",
+        "price": "41.092 €",
+        "priceValue": 41092,
+        "battery": "50 kWh",
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "range": "313 km WLTP",
+        "rangeValue": 313,
+        "accel": "11,2 s"
+      }
+    ],
     "images": [
       "img/cars/fiat-e-doblo-cargo/fiat-e-doblo-cargo_01.webp",
       "img/cars/fiat-e-doblo-cargo/fiat-e-doblo-cargo_02.webp",
+      "img/cars/fiat-e-doblo-cargo/fiat-e-doblo-cargo_07.webp",
       "img/cars/fiat-e-doblo-cargo/fiat-e-doblo-cargo_03.webp",
       "img/cars/fiat-e-doblo-cargo/fiat-e-doblo-cargo_04.webp",
       "img/cars/fiat-e-doblo-cargo/fiat-e-doblo-cargo_05.webp",
       "img/cars/fiat-e-doblo-cargo/fiat-e-doblo-cargo_06.webp",
-      "img/cars/fiat-e-doblo-cargo/fiat-e-doblo-cargo_07.webp"
+      "img/cars/fiat-e-doblo-cargo/fiat-e-doblo-cargo_08.webp"
     ],
     "colors": [],
     "videos": [
@@ -20751,11 +20852,34 @@ const carsData = [
     },
     "brandUrl": "https://www.fiat.es/",
     "sources": [
-      "https://www.fiat.es/professional/modelo/doblo-electrico"
+      "https://www.fiat.es/professional/modelo/doblo-electrico",
+      "https://www.carwow.es/fiat/e-doblo-furgon",
+      "https://www.carwow.es/fiat/e-doblo-furgon/caracteristicas-tecnicas"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "06/12/2026",
+      "status": "Gama de furgones y doble cabina en España. PVP, química, aceleración y autonomía WLTP por acabado según Carwow. Carga de 50 kWh y capacidad máxima según Fiat Professional."
+    },
+    "launchYear": 2024,
+    "batteryType": "LFP",
+    "cargoVolumeLitres": "3.300–3.900 L",
+    "frunkText": "No dispone",
+    "weightKg": 1749,
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP sin oferta publicado por Carwow España. El precio final al contado y sus condiciones dependen del concesionario."
+    },
+    "chargingInfo": {
+      "dcMax": "100 kW",
+      "acMax": "7,4 kW / 11 kW opcional",
+      "fastChargeText": "0–80 % en 30 min (50 kWh, según Fiat)",
+      "connector": "CCS2"
+    },
+    "warranty": {
+      "vehicle": "3 años",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
     }
   },
   {
