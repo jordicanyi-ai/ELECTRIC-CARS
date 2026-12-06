@@ -6566,10 +6566,10 @@ const carsData = [
       "v2l": false
     },
     "warranty": {
-      "vehicle": "3 años, según condiciones de Fiat",
-      "battery": "Consultar condiciones de garantía Fiat para la batería de tracción",
-      "capacity": "Consultar condiciones",
-      "source": "https://www.fiat.es/mopar/garantia"
+      "vehicle": "3 años (garantía legal para consumidores)",
+      "battery": "8 años / 100.000 km (23,8 kWh) · 8 años / 160.000 km (42 kWh)",
+      "capacity": "72 % (consumidores, compras nuevas desde el 18/04/2026); 70 % según condiciones anteriores",
+      "source": "https://www.fiat.es/modelos/fiat-500-electrico/pasate-al-electrico"
     },
     "trims": [
       {
@@ -6694,12 +6694,14 @@ const carsData = [
     },
     "brandUrl": "https://www.fiat.es/modelos/fiat-500-electrico",
     "dataStatus": {
-      "status": "Revisado",
-      "checkedAt": "30/10/2026"
+      "checkedAt": "06/12/2026",
+      "status": "Garantía de batería verificada por capacidad y fecha de compra en Fiat España. Química específica de ambas baterías pendiente de confirmación."
     },
     "sources": [
       "https://www.fiat.es/omni/configurador",
-      "https://www.fiat.es/content/dam/fiat2023/es/pdf/pricelist/500e/AF_CATALOGO-FIAT-500-ELECTRICO-297X210_Oct25.pdf"
+      "https://www.fiat.es/content/dam/fiat2023/es/pdf/pricelist/500e/AF_CATALOGO-FIAT-500-ELECTRICO-297X210_Oct25.pdf",
+      "https://www.fiat.es/modelos/fiat-500-electrico/pasate-al-electrico",
+      "https://aftersales.fiat.com/eLumData/ES/00/150_500/00_150_500_530.10.488_ES_01_01.23_SG_GA/00_150_500_530.10.488_ES_01_01.23_SG_GA.pdf"
     ]
   },
   {
