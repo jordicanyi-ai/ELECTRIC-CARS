@@ -1514,8 +1514,8 @@ let currentImageIndexes = {};
                 const rangeMatch =
                     range === 0 || (car.maxRangeVal != null && car.maxRangeVal >= range);
 
-                const priceMatch =
-                    (car.priceMin ?? car.estimatedPrice) == null ? price >= 90000 : (car.priceMin ?? car.estimatedPrice) <= price;
+                const carPrice = car.priceMin ?? car.estimatedPrice;
+                const priceMatch = price >= 90000 || (carPrice != null && carPrice <= price);
 
                 return searchMatch &&
                     bodyMatch &&
