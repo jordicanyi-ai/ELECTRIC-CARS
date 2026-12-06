@@ -19258,7 +19258,7 @@ const carsData = [
     "considerations": [
       "Los precios al contado y autonomías se refieren a las configuraciones consultadas en Opel Store España",
       "La ficha española de concesionario para el Extended Range MY26 C2 indica 14,2 s de 0 a 100 km/h",
-      "La batería de 44,2 kWh es LFP. Las fuentes atribuyen químicas distintas a la de 54 kWh, que queda pendiente de confirmar para las unidades españolas."
+      "La versión Extended Range utiliza una batería LFP de 54 kWh, como el Citroën ë-C3 Aircross de autonomía extendida."
     ],
     "idealFor": [
       "Familias de hasta cinco personas",
@@ -19302,7 +19302,7 @@ const carsData = [
         "accel": "14,2 s",
         "charging": "100 kW CC · 7,4 kW CA",
         "weightKg": 1610,
-        "batteryType": "Por confirmar"
+        "batteryType": "LFP"
       },
       {
         "name": "GS Extended Range · 54 kWh",
@@ -19315,7 +19315,7 @@ const carsData = [
         "accel": "14,2 s",
         "charging": "100 kW CC · 7,4 kW CA",
         "weightKg": 1610,
-        "batteryType": "Por confirmar"
+        "batteryType": "LFP"
       }
     ],
     "images": [
@@ -19379,7 +19379,7 @@ const carsData = [
     ],
     "dataStatus": {
       "checkedAt": "06/12/2026",
-      "status": "Precios al contado, autonomías y tara de las configuraciones Edition y GS consultadas en Opel Store España. Química LFP corroborada para 44,2 kWh. Pendiente confirmar la química de 54 kWh en España."
+      "status": "Precios al contado, autonomías y tara de las configuraciones Edition y GS consultadas en Opel Store España. Química LFP en ambas baterías según EV Database y TestCoches."
     },
     "launchYear": 2024,
     "frunkText": "No dispone",
@@ -19400,7 +19400,7 @@ const carsData = [
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
     },
-    "batteryType": "LFP (44,2 kWh)"
+    "batteryType": "LFP"
   },
   {
     "id": 117,
