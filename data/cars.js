@@ -20715,11 +20715,11 @@ const carsData = [
       "img/cars/fiat-e-doblo/fiat-e-doblo_01.webp",
       "img/cars/fiat-e-doblo/fiat-e-doblo_02.webp",
       "img/cars/fiat-e-doblo/fiat-e-doblo_03.webp",
-      "img/cars/fiat-e-doblo/fiat-e-doblo_04.webp",
-      "img/cars/fiat-e-doblo/fiat-e-doblo_05.webp",
-      "img/cars/fiat-e-doblo/fiat-e-doblo_06.webp",
-      "img/cars/fiat-e-doblo/fiat-e-doblo_07.webp",
-      "img/cars/fiat-e-doblo/fiat-e-doblo_08.webp"
+      "img/cars/fiat-e-doblo/fiat-e-doblo_04.webp?v=20261206",
+      "img/cars/fiat-e-doblo/fiat-e-doblo_05.webp?v=20261206",
+      "img/cars/fiat-e-doblo/fiat-e-doblo_06.webp?v=20261206",
+      "img/cars/fiat-e-doblo/fiat-e-doblo_07.webp?v=20261206",
+      "img/cars/fiat-e-doblo/fiat-e-doblo_08.webp?v=20261206"
     ],
     "colors": [
       {
