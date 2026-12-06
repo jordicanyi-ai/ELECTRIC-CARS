@@ -12313,7 +12313,7 @@ const carsData = [
     "seats": 5,
     "priceMin": 41000,
     "priceMax": 41000,
-    "priceText": "Desde 41.000 € (PVP de gama por confirmar)",
+    "priceText": "41.000 € (PVP de gama por confirmar)",
     "rangeText": "509–550 km",
     "minRangeVal": 509,
     "maxRangeVal": 550,
