@@ -13138,8 +13138,9 @@ const carsData = [
     },
     "warranty": {
       "vehicle": "3 años de garantía contractual. DS Serenity: hasta 8 años o 160.000 km para componentes cubiertos, realizando las revisiones prescritas en la red oficial.",
-      "battery": "8 años",
-      "capacity": "Kilometraje y umbral de capacidad pendientes de confirmación documental"
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % según condiciones generales DS; consultar contrato específico",
+      "source": "https://www.dsautomobiles.es/electricos-hibridos/100-electricos.html"
     },
     "trims": [
       {
@@ -13251,14 +13252,18 @@ const carsData = [
     },
     "brandUrl": "https://www.dsautomobiles.es/",
     "dataStatus": {
-      "status": "Cinco versiones con PVP de referencia de septiembre de 2026; tarifa vigente del fabricante y condiciones completas de garantía de batería pendientes de confirmar.",
+      "status": "Garantía de batería según condiciones generales oficiales DS España; confirmar contrato específico. Tarifa vigente pendiente de confirmar.",
       "checkedAt": "24/11/2026"
     },
     "idealFor": [
       "Viajes de larga distancia",
       "Conductores que buscan confort y autonomía"
     ],
-    "priceMax": 74710
+    "priceMax": 74710,
+    "sources": [
+      "https://www.dsautomobiles.es/electricos-hibridos/100-electricos.html",
+      "https://www.dsautomobiles.es/universo-ds/electricos-e-hibridos/faq.html"
+    ]
   },
   {
     "id": 79,
