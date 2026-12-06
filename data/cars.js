@@ -21371,31 +21371,157 @@ const carsData = [
     "brand": "Fiat",
     "model": "E-Ducato",
     "type": "Furgoneta de carga",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "420 km WLTP",
-    "minRangeVal": 420,
-    "maxRangeVal": 420,
+    "seats": 3,
+    "priceMin": 65273.45,
+    "priceMax": 65273.45,
+    "priceText": "65.273 €",
+    "rangeText": "356–424 km WLTP",
+    "minRangeVal": 356,
+    "maxRangeVal": 424,
     "batteryText": "110 kWh",
-    "powerText": "270 CV",
+    "powerText": "279 CV (205 kW)",
     "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Furgón grande. La gama anuncia volumen de carga de 17 m³ para la mayor carrocería.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
+    "acceleration": "Sin dato publicado",
+    "dimensions": "5,998–6,363 × 2,050 × 2,612–2,850 m",
+    "charging": "150 kW CC / 22 kW CA",
+    "description": "Furgón eléctrico de 110 kWh con carrocerías L3 y L4. Comparte plataforma con Peugeot e-Boxer, Citroën ë-Jumper, Opel Movano Electric y Toyota Proace Max Electric.",
+    "highlights": [
+      "13.000 L en L3H2, 15.000 L en L3H3 y L4H2, y 17.000 L en L4H3",
+      "Recarga de 0 a 80 % en 55 min con un cargador de 150 kW, según Fiat",
+      "Longitud útil de carga de 3,705 m en L3 y 4,070 m en L4"
+    ],
+    "considerations": [
+      "El volumen y la carga útil dependen de la carrocería y de si la masa máxima autorizada es de 3,5 o 4,25 t",
+      "Las autonomías por variante corresponden al catálogo europeo MY26",
+      "El precio publicado es una referencia española para el furgón L3H2 de 3,5 t"
+    ],
+    "idealFor": [
+      "Reparto de mercancía voluminosa",
+      "Profesionales que necesitan una zona de carga larga o alta"
+    ],
+    "trims": [
+      {
+        "name": "L3H2 · 3,5 t",
+        "price": "65.273 €",
+        "priceValue": 65273.45,
+        "battery": "110 kWh (97,8 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "279 CV (205 kW)",
+        "range": "378 km WLTP",
+        "rangeValue": 378,
+        "weightKg": 2865,
+        "charging": "150 kW CC / 22 kW CA",
+        "cargoVolumeLitres": "13.000 L",
+        "payloadKg": 635
+      },
+      {
+        "name": "L3H3 · 3,5 t",
+        "price": "Consultar precio",
+        "priceValue": null,
+        "battery": "110 kWh (97,8 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "279 CV (205 kW)",
+        "range": "358 km WLTP",
+        "rangeValue": 358,
+        "weightKg": 2890,
+        "charging": "150 kW CC / 22 kW CA",
+        "cargoVolumeLitres": "15.000 L",
+        "payloadKg": 610
+      },
+      {
+        "name": "L4H2 · 3,5 t",
+        "price": "Consultar precio",
+        "priceValue": null,
+        "battery": "110 kWh (97,8 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "279 CV (205 kW)",
+        "range": "376 km WLTP",
+        "rangeValue": 376,
+        "weightKg": 2910,
+        "charging": "150 kW CC / 22 kW CA",
+        "cargoVolumeLitres": "15.000 L",
+        "payloadKg": 590
+      },
+      {
+        "name": "L4H3 · 3,5 t",
+        "price": "Consultar precio",
+        "priceValue": null,
+        "battery": "110 kWh (97,8 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "279 CV (205 kW)",
+        "range": "356 km WLTP",
+        "rangeValue": 356,
+        "weightKg": 2940,
+        "charging": "150 kW CC / 22 kW CA",
+        "cargoVolumeLitres": "17.000 L",
+        "payloadKg": 560
+      },
+      {
+        "name": "L3H2 · 4,25 t",
+        "price": "Consultar precio",
+        "priceValue": null,
+        "battery": "110 kWh (97,8 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "279 CV (205 kW)",
+        "range": "424 km WLTP",
+        "rangeValue": 424,
+        "weightKg": 2865,
+        "charging": "150 kW CC / 22 kW CA",
+        "cargoVolumeLitres": "13.000 L",
+        "payloadKg": 1385
+      },
+      {
+        "name": "L3H3 · 4,25 t",
+        "price": "Consultar precio",
+        "priceValue": null,
+        "battery": "110 kWh (97,8 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "279 CV (205 kW)",
+        "range": "409 km WLTP",
+        "rangeValue": 409,
+        "weightKg": 2890,
+        "charging": "150 kW CC / 22 kW CA",
+        "cargoVolumeLitres": "15.000 L",
+        "payloadKg": 1360
+      },
+      {
+        "name": "L4H2 · 4,25 t",
+        "price": "Consultar precio",
+        "priceValue": null,
+        "battery": "110 kWh (97,8 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "279 CV (205 kW)",
+        "range": "422 km WLTP",
+        "rangeValue": 422,
+        "weightKg": 2910,
+        "charging": "150 kW CC / 22 kW CA",
+        "cargoVolumeLitres": "15.000 L",
+        "payloadKg": 1340
+      },
+      {
+        "name": "L4H3 · 4,25 t",
+        "price": "Consultar precio",
+        "priceValue": null,
+        "battery": "110 kWh (97,8 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "279 CV (205 kW)",
+        "range": "406 km WLTP",
+        "rangeValue": 406,
+        "weightKg": 2940,
+        "charging": "150 kW CC / 22 kW CA",
+        "cargoVolumeLitres": "17.000 L",
+        "payloadKg": 1310
+      }
+    ],
     "images": [
       "img/cars/fiat-e-ducato/fiat-e-ducato_01.webp",
-      "img/cars/fiat-e-ducato/fiat-e-ducato_02.webp",
-      "img/cars/fiat-e-ducato/fiat-e-ducato_03.webp",
-      "img/cars/fiat-e-ducato/fiat-e-ducato_04.webp",
-      "img/cars/fiat-e-ducato/fiat-e-ducato_05.webp"
+      "img/cars/fiat-e-ducato/fiat-e-ducato_02.webp?v=20261206",
+      "img/cars/fiat-e-ducato/fiat-e-ducato_03.webp?v=20261206",
+      "img/cars/fiat-e-ducato/fiat-e-ducato_04.webp?v=20261206",
+      "img/cars/fiat-e-ducato/fiat-e-ducato_05.webp?v=20261206",
+      "img/cars/fiat-e-ducato/fiat-e-ducato_06.webp?v=20261206",
+      "img/cars/fiat-e-ducato/fiat-e-ducato_07.webp?v=20261206",
+      "img/cars/fiat-e-ducato/fiat-e-ducato_08.webp?v=20261206"
     ],
     "colors": [],
     "videos": [
@@ -21410,11 +21536,37 @@ const carsData = [
     },
     "brandUrl": "https://www.fiat.es/",
     "sources": [
-      "https://www.fiat.es/professional/modelo/ducato-electrico"
+      "https://www.fiat.es/professional/modelo/ducato-electrico",
+      "https://www.fiat.nl/content/dam/fiat2023/nl/professional/prijslijsten/e-ducato/prijslijst-fiat-e-ducato-my26-per-1-april-2026.pdf",
+      "https://www.unelectrico.es/cambios-de-precio/",
+      "https://www.parkers.co.uk/vans-pickups/news/2023/fiat-e-ducato-shown-at-solutrans/",
+      "https://www.autoscout24.ch/it/d/fiat-e-ducato-maxi-425-110kwh-l3h2-20163658",
+      "https://vision-mobility.de/en/news/test-drive-of-the-fiat-e-ducato-much-better-with-electric-power-314671.html"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "06/12/2026",
+      "status": "Gama de furgones de 110 kWh según catálogo europeo MY26. Potencia, autonomía máxima y carga según Fiat Professional España. Precio de referencia español del L3H2. Pendientes tarifa al contado sin ayudas, disponibilidad por versión, paleta española y aceleración."
+    },
+    "launchYear": 2024,
+    "batteryType": "NMC",
+    "cargoVolumeLitres": "13.000–17.000 L",
+    "frunkText": "No dispone",
+    "weightKg": 2865,
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Referencia para el L3H2. Importe resultante de aplicar el 21 % de IVA a los 53.945 € sin IVA publicados por UnEléctrico en noviembre de 2026. Consultar precio final al contado."
+    },
+    "chargingInfo": {
+      "dcMax": "150 kW",
+      "acMax": "22 kW",
+      "fastChargeText": "0–80 % en 55 min, según Fiat",
+      "connector": "CCS2"
+    },
+    "warranty": {
+      "vehicle": "3 años (garantía legal para particulares)",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
     }
   },
   {
