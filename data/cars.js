@@ -21011,7 +21011,28 @@ const carsData = [
       "img/cars/fiat-e-doblo-cargo/fiat-e-doblo-cargo_06.webp",
       "img/cars/fiat-e-doblo-cargo/fiat-e-doblo-cargo_08.webp"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Blanco Helado",
+        "hex": "#F2F2EF"
+      },
+      {
+        "name": "Azul Volare",
+        "hex": "#7795AC"
+      },
+      {
+        "name": "Gris Maestro",
+        "hex": "#62676B"
+      },
+      {
+        "name": "Negro Cinema",
+        "hex": "#202124"
+      },
+      {
+        "name": "Verde Toscana",
+        "hex": "#52665A"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -21026,11 +21047,12 @@ const carsData = [
     "sources": [
       "https://www.fiat.es/professional/modelo/doblo-electrico",
       "https://www.carwow.es/fiat/e-doblo-furgon",
-      "https://www.carwow.es/fiat/e-doblo-furgon/caracteristicas-tecnicas"
+      "https://www.carwow.es/fiat/e-doblo-furgon/caracteristicas-tecnicas",
+      "https://www.carwow.es/fiat/e-doblo-furgon/colores"
     ],
     "dataStatus": {
       "checkedAt": "06/12/2026",
-      "status": "Gama de furgones y doble cabina en España. PVP, química, aceleración y autonomía WLTP por acabado según Carwow. Carga de 50 kWh y capacidad máxima según Fiat Professional."
+      "status": "Gama de furgones y doble cabina en España. PVP, química, aceleración y autonomía WLTP por acabado según Carwow. Carga de 50 kWh y capacidad máxima según Fiat Professional. Cinco colores según Carwow España; tonos gráficos aproximados y disponibilidad según acabado."
     },
     "launchYear": 2024,
     "batteryType": "LFP",
