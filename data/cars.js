@@ -6536,7 +6536,7 @@ const carsData = [
     "acceleration": "9,0–9,5 s",
     "dimensions": "3,632 × 1,683 × 1,527 m",
     "charging": "50 / 85 kW CC · 0–80 % en 30 / 35 min",
-    "description": "Utilitario eléctrico de cuatro plazas disponible como Berlina de techo fijo, Cabrio con capota de lona y 3+1 con una pequeña puerta trasera adicional en el lado del acompañante. Dos baterías y potencias de 95 o 118 CV; precios y autonomía dependen de la carrocería y el acabado.",
+    "description": "Utilitario eléctrico de cuatro plazas disponible como Berlina de techo fijo, Cabrio con capota de lona y 3+1 con una pequeña puerta trasera adicional en el lado del acompañante. Dos baterías y potencias de 95 o 118 CV; precios y autonomía dependen de la carrocería y el acabado. Su silueta compacta, sus formas redondeadas y sus faros de inspiración clásica reinterpretan el diseño del Fiat 500 de 1957.",
     "highlights": [
       "Solo 3,63 metros de longitud",
       "Dos baterías para distintos usos y presupuestos",
@@ -20533,7 +20533,7 @@ const carsData = [
     "acceleration": "9,0 s",
     "dimensions": "4.178 × 1.779 × 1.525 mm",
     "charging": "100 kW CC · 11 kW CA",
-    "description": "SUV eléctrico de cinco plazas con tracción delantera, motor de 156 CV y batería de 54 kWh.",
+    "description": "SUV eléctrico de cinco plazas con tracción delantera, motor de 156 CV y batería de 54 kWh. Su diseño reinterpreta el Fiat 600 de 1955 con formas redondeadas, faros de inspiración clásica y una carrocería de cinco puertas más amplia que la del 500e.",
     "highlights": [
       "Maletero de 360 litros.",
       "Carga rápida de 100 kW y cargador trifásico de 11 kW."
