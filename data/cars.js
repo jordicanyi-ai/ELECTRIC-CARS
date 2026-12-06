@@ -22598,37 +22598,103 @@ const carsData = [
     "brand": "Maserati",
     "model": "GranCabrio Folgore",
     "type": "Cabrio",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "509 km WLTP",
-    "minRangeVal": 509,
-    "maxRangeVal": 509,
-    "batteryText": "Por confirmar",
-    "powerText": "Por confirmar",
-    "trunk": null,
+    "seats": 4,
+    "priceMin": 169800,
+    "priceMax": 169800,
+    "priceText": "169.800 €",
+    "rangeText": "509 km WLTP (provisional)",
+    "minRangeVal": null,
+    "maxRangeVal": null,
+    "batteryText": "92,5 kWh (83 kWh útiles)",
+    "powerText": "761 CV",
+    "trunk": 151,
     "acceleration": "2,8 s",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Cabrio eléctrico. Distinguir la versión actualizada de la de 425 km de 2024–2026. Acelera de 0 a 100 km/h en 2,8 s.",
-    "highlights": [],
-    "considerations": [
-      "169.800 €, referencia km77 sin descuento."
+    "dimensions": "4,969 × 1,957 × 1,363 m",
+    "charging": "270 kW CC / 22 kW CA",
+    "description": "El GranCabrio Folgore es el descapotable eléctrico de cuatro plazas de Maserati. Combina una capota de lona con tres motores y 761 CV. Frente al GranTurismo coupé, permite viajar a cielo abierto y conserva 114 L de maletero con la capota recogida.",
+    "highlights": [
+      "Tres motores eléctricos, tracción total y 1.350 Nm de par máximo",
+      "0–100 km/h en 2,8 s y calentador de cuello de serie en el MY27",
+      "Arquitectura de 800 V y carga rápida de 270 kW"
     ],
-    "idealFor": [],
-    "trims": [],
+    "considerations": [
+      "Los 509 km anunciados por Maserati están pendientes de homologación definitiva",
+      "El maletero ofrece 151 L con la capota puesta y 114 L con la capota recogida",
+      "Química exacta de la batería MY27 pendiente de confirmación"
+    ],
+    "idealFor": [
+      "Viajes a cielo abierto en un gran turismo eléctrico de cuatro plazas"
+    ],
+    "trims": [
+      {
+        "name": "GranCabrio Folgore AWD MY27",
+        "price": "169.800 €",
+        "priceValue": 169800,
+        "battery": "92,5 kWh (83 kWh útiles)",
+        "power": "761 CV",
+        "range": "509 km WLTP (provisional)",
+        "weightKg": 2415,
+        "accel": "2,8 s",
+        "charging": "270 kW CC / 22 kW CA",
+        "trunk": 151
+      }
+    ],
     "images": [
       "img/cars/maserati-grancabrio-folgore/maserati-grancabrio-folgore_01.webp",
       "img/cars/maserati-grancabrio-folgore/maserati-grancabrio-folgore_02.webp",
-      "img/cars/maserati-grancabrio-folgore/maserati-grancabrio-folgore_03.webp",
+      "img/cars/maserati-grancabrio-folgore/maserati-grancabrio-folgore_06.webp",
+      "img/cars/maserati-grancabrio-folgore/maserati-grancabrio-folgore_03.webp?v=20261206",
       "img/cars/maserati-grancabrio-folgore/maserati-grancabrio-folgore_04.webp",
       "img/cars/maserati-grancabrio-folgore/maserati-grancabrio-folgore_05.webp",
-      "img/cars/maserati-grancabrio-folgore/maserati-grancabrio-folgore_06.webp",
-      "img/cars/maserati-grancabrio-folgore/maserati-grancabrio-folgore_07.webp"
+      "img/cars/maserati-grancabrio-folgore/maserati-grancabrio-folgore_07.webp",
+      "img/cars/maserati-grancabrio-folgore/maserati-grancabrio-folgore_08.webp?v=20261206"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Giallo Modenese",
+        "hex": "#E8BC32"
+      },
+      {
+        "name": "Bianco Astro",
+        "hex": "#E1E3E5"
+      },
+      {
+        "name": "Blu Modena",
+        "hex": "#23476C"
+      },
+      {
+        "name": "Verde Giada",
+        "hex": "#637365"
+      },
+      {
+        "name": "Night Interaction",
+        "hex": "#282D38"
+      },
+      {
+        "name": "Nero Assoluto",
+        "hex": "#1C1C1D"
+      },
+      {
+        "name": "Grigio Maratea",
+        "hex": "#767470"
+      },
+      {
+        "name": "Blu Emozione",
+        "hex": "#284F81"
+      },
+      {
+        "name": "Devil Orange",
+        "hex": "#C65A32"
+      },
+      {
+        "name": "Rame Folgore",
+        "hex": "#B18D7E"
+      },
+      {
+        "name": "Grigio Maratea Matt",
+        "hex": "#777674"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -22637,11 +22703,32 @@ const carsData = [
     ],
     "brandUrl": "https://www.maserati.com/es/es/",
     "sources": [
-      "https://www.km77.com/coches/maserati/grancabrio/2027/estandar/folgore/grancabrio-folgore/datos"
+      "https://www.km77.com/coches/maserati/grancabrio/2027/estandar/folgore/grancabrio-folgore/datos",
+      "https://www.maserati.com/es/es/modelos/grancabrio/grancabrio-folgore",
+      "https://www.maserati.com/es/es/shopping-tools/configurator?modelCode=8392610",
+      "https://whitebookaftersales.maserati.com/enlarged-europe-and-meia/es/whitebook/gestion-de-la-garantia/garantia-contractual-del-vehiculo-nuevo/periodo-de-validez.html"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "06/12/2026",
+      "status": "Gama MY27. PVP y once pinturas de gama verificados en el configurador español de Maserati. Peso, dimensiones, maletero y carga según km77. Autonomía provisional según Maserati y química MY27 pendiente."
+    },
+    "launchYear": 2026,
+    "frunkText": "No dispone",
+    "weightKg": 2415,
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Tarifa española MY27 de julio de 2026 publicada por km77, con IVA y sin descuento. Coincide con el configurador de Maserati España."
+    },
+    "chargingInfo": {
+      "dcMax": "270 kW",
+      "acMax": "22 kW",
+      "connector": "CCS2"
+    },
+    "warranty": {
+      "vehicle": "3 años / kilometraje ilimitado",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
     }
   },
   {
