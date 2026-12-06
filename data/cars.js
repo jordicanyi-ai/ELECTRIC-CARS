@@ -21017,32 +21017,309 @@ const carsData = [
     "brand": "Fiat",
     "model": "E-Scudo",
     "type": "Furgoneta de carga",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "352 km WLTP (75 kWh)",
-    "minRangeVal": 352,
-    "maxRangeVal": 352,
-    "batteryText": "50 / 75 kWh",
-    "powerText": "Por confirmar",
+    "seats": "3–6",
+    "priceMin": 48231,
+    "priceMax": 62933,
+    "priceText": "48.231–62.933 €",
+    "rangeText": "221–360 km WLTP",
+    "minRangeVal": 221,
+    "maxRangeVal": 360,
+    "batteryText": "49–75 kWh",
+    "powerText": "136 CV",
     "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
+    "acceleration": "Sin dato publicado",
+    "dimensions": "4,959–5,330 × 1,920 × 1,881–1,935 m (furgón)",
     "charging": "100 kW CC",
-    "description": "Furgón mediano. Volumen de carga de 6,6 m³ según carrocería.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
+    "description": "Furgoneta eléctrica mediana de 136 CV, en carrocerías M y XL y con opción de doble cabina. Comparte plataforma con Peugeot e-Expert, Citroën ë-Jumpy, Opel Vivaro Electric y Toyota Proace Electric.",
+    "highlights": [
+      "Furgón M: 5.300 L de carga de serie",
+      "Furgón XL: 6.100 L de serie y 6.600 L con la trampilla de carga",
+      "Tres plazas en el furgón y hasta seis en la doble cabina"
+    ],
+    "considerations": [
+      "Fiat Professional anuncia 352 km WLTP para la gama. Las fichas españolas de Carwow publican 357–360 km en furgones de 75 kWh según acabado y longitud",
+      "Los 5.300–6.100 L corresponden al furgón de tres plazas. La doble cabina tiene una zona de carga más corta",
+      "PVP de referencia sin oferta. El precio final al contado depende del concesionario"
+    ],
+    "idealFor": [
+      "Reparto urbano y transporte de material en una zona cerrada de carga",
+      "Equipos de trabajo que necesitan la versión de doble cabina"
+    ],
+    "trims": [
+      {
+        "name": "Furgón Easy Pro XL 49 kWh",
+        "price": "48.231 €",
+        "priceValue": 48231,
+        "battery": "49 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "221 km WLTP",
+        "rangeValue": 221,
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "6.100 L"
+      },
+      {
+        "name": "Furgón City Pro M 49 kWh",
+        "price": "49.139 €",
+        "priceValue": 49139,
+        "battery": "49 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "228 km WLTP",
+        "rangeValue": 228,
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "5.300 L",
+        "weightKg": 1920
+      },
+      {
+        "name": "Furgón City Pro XL 49 kWh",
+        "price": "50.046 €",
+        "priceValue": 50046,
+        "battery": "49 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "227 km WLTP",
+        "rangeValue": 227,
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "6.100 L"
+      },
+      {
+        "name": "Furgón City Pro M 75 kWh",
+        "price": "55.189 €",
+        "priceValue": 55189,
+        "battery": "75 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "360 km WLTP",
+        "rangeValue": 360,
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "5.300 L"
+      },
+      {
+        "name": "Furgón City Pro XL 75 kWh",
+        "price": "56.096 €",
+        "priceValue": 56096,
+        "battery": "75 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "357 km WLTP",
+        "rangeValue": 357,
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "6.100 L"
+      },
+      {
+        "name": "Furgón Business Pro M 49 kWh",
+        "price": "51.438 €",
+        "priceValue": 51438,
+        "battery": "49 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "228 km WLTP",
+        "rangeValue": 228,
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "5.300 L"
+      },
+      {
+        "name": "Furgón Business Pro XL 49 kWh",
+        "price": "52.345 €",
+        "priceValue": 52345,
+        "battery": "49 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "227 km WLTP",
+        "rangeValue": 227,
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "6.100 L"
+      },
+      {
+        "name": "Furgón Business Pro M 75 kWh",
+        "price": "57.488 €",
+        "priceValue": 57488,
+        "battery": "75 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "360 km WLTP",
+        "rangeValue": 360,
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "5.300 L"
+      },
+      {
+        "name": "Furgón Business Pro XL 75 kWh",
+        "price": "58.395 €",
+        "priceValue": 58395,
+        "battery": "75 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "357 km WLTP",
+        "rangeValue": 357,
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "6.100 L"
+      },
+      {
+        "name": "Furgón S-Design M 75 kWh",
+        "price": "58.214 €",
+        "priceValue": 58214,
+        "battery": "75 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "356 km WLTP",
+        "rangeValue": 356,
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "5.300 L"
+      },
+      {
+        "name": "Doble cabina Easy Pro M 49 kWh",
+        "price": "50.954 €",
+        "priceValue": 50954,
+        "battery": "49 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "221 km WLTP",
+        "rangeValue": 221,
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "Doble cabina Easy Pro XL 49 kWh",
+        "price": "52.769 €",
+        "priceValue": 52769,
+        "battery": "49 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "221 km WLTP",
+        "rangeValue": 221,
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "Doble cabina Easy Pro M 75 kWh",
+        "price": "57.004 €",
+        "priceValue": 57004,
+        "battery": "75 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "348 km WLTP",
+        "rangeValue": 348,
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "Doble cabina Easy Pro XL 75 kWh",
+        "price": "58.819 €",
+        "priceValue": 58819,
+        "battery": "75 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "344 km WLTP",
+        "rangeValue": 344,
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "Doble cabina City Pro M 49 kWh",
+        "price": "52.769 €",
+        "priceValue": 52769,
+        "battery": "49 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "221 km WLTP",
+        "rangeValue": 221,
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "Doble cabina City Pro XL 49 kWh",
+        "price": "54.584 €",
+        "priceValue": 54584,
+        "battery": "49 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "221 km WLTP",
+        "rangeValue": 221,
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "Doble cabina City Pro M 75 kWh",
+        "price": "58.819 €",
+        "priceValue": 58819,
+        "battery": "75 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "348 km WLTP",
+        "rangeValue": 348,
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "Doble cabina City Pro XL 75 kWh",
+        "price": "60.634 €",
+        "priceValue": 60634,
+        "battery": "75 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "344 km WLTP",
+        "rangeValue": 344,
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "Doble cabina Business Pro M 49 kWh",
+        "price": "55.068 €",
+        "priceValue": 55068,
+        "battery": "49 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "221 km WLTP",
+        "rangeValue": 221,
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "Doble cabina Business Pro XL 49 kWh",
+        "price": "56.883 €",
+        "priceValue": 56883,
+        "battery": "49 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "221 km WLTP",
+        "rangeValue": 221,
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "Doble cabina Business Pro M 75 kWh",
+        "price": "61.118 €",
+        "priceValue": 61118,
+        "battery": "75 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "348 km WLTP",
+        "rangeValue": 348,
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "Doble cabina Business Pro XL 75 kWh",
+        "price": "62.933 €",
+        "priceValue": 62933,
+        "battery": "75 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "344 km WLTP",
+        "rangeValue": 344,
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "Doble cabina S-Design M 75 kWh",
+        "price": "61.844 €",
+        "priceValue": 61844,
+        "battery": "75 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "348 km WLTP",
+        "rangeValue": 348,
+        "charging": "100 kW CC"
+      }
+    ],
     "images": [
       "img/cars/fiat-e-scudo/fiat-e-scudo_01.webp",
-      "img/cars/fiat-e-scudo/fiat-e-scudo_02.webp",
-      "img/cars/fiat-e-scudo/fiat-e-scudo_03.webp",
-      "img/cars/fiat-e-scudo/fiat-e-scudo_04.webp",
-      "img/cars/fiat-e-scudo/fiat-e-scudo_05.webp",
-      "img/cars/fiat-e-scudo/fiat-e-scudo_06.webp"
+      "img/cars/fiat-e-scudo/fiat-e-scudo_02.webp?v=20261206",
+      "img/cars/fiat-e-scudo/fiat-e-scudo_03.webp?v=20261206",
+      "img/cars/fiat-e-scudo/fiat-e-scudo_04.webp?v=20261206",
+      "img/cars/fiat-e-scudo/fiat-e-scudo_05.webp?v=20261206",
+      "img/cars/fiat-e-scudo/fiat-e-scudo_06.webp?v=20261206",
+      "img/cars/fiat-e-scudo/fiat-e-scudo_07.webp?v=20261206",
+      "img/cars/fiat-e-scudo/fiat-e-scudo_08.webp?v=20261206"
     ],
     "colors": [],
     "videos": [
@@ -21057,11 +21334,36 @@ const carsData = [
     },
     "brandUrl": "https://www.fiat.es/",
     "sources": [
-      "https://www.fiat.es/professional/modelo/scudo-electrico"
+      "https://www.fiat.es/professional/modelo/scudo-electrico",
+      "https://www.carwow.es/fiat/e-scudo",
+      "https://www.carwow.es/fiat/e-scudo/caracteristicas-tecnicas",
+      "https://www.fiat.fr/content/dam/fiat2023/professional/fr/tarifs/scudo/TARIF_AVRIL_2026-FIAT_PROFESSIONAL_SCUDO-E-SCUDO_SERIE_4_MY26.pdf",
+      "https://www.spoticar.fr/voitures-occasion/fiat-scudo-m-100-kw-batterie-75-kwh-pack-premium-connect-savoie-la-ravoire-1203709006"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "06/12/2026",
+      "status": "Gama de furgones y dobles cabinas. PVP, química NMC, autonomías y peso de referencia según Carwow España. Carga rápida y volumen máximo según Fiat Professional. Pendientes aceleración, colores de España y precio final al contado sin ayudas."
+    },
+    "launchYear": 2024,
+    "batteryType": "NMC",
+    "cargoVolumeLitres": "5.300–6.100 L",
+    "frunkText": "No dispone",
+    "weightKg": 1920,
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP sin oferta de furgones y dobles cabinas publicado por Carwow España. Consultar el precio al contado sin ayudas."
+    },
+    "chargingInfo": {
+      "dcMax": "100 kW",
+      "acMax": "7,4–11 kW según equipamiento",
+      "fastChargeText": "5–80 % en 45 min (75 kWh), según Fiat",
+      "connector": "CCS2"
+    },
+    "warranty": {
+      "vehicle": "3 años (garantía legal para particulares)",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
     }
   },
   {
