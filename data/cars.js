@@ -20555,7 +20555,8 @@ const carsData = [
         "range": "400 km WLTP",
         "rangeValue": 400,
         "accel": "9,0 s",
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 11 kW CA",
+        "batteryType": "NMC"
       },
       {
         "name": "La Prima · tarifa de referencia",
@@ -20566,7 +20567,8 @@ const carsData = [
         "range": "400 km WLTP",
         "rangeValue": 400,
         "accel": "9,0 s",
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 11 kW CA",
+        "batteryType": "NMC"
       }
     ],
     "images": [
@@ -20579,7 +20581,36 @@ const carsData = [
       "img/cars/fiat-600e/fiat-600e_07.webp",
       "img/cars/fiat-600e/fiat-600e_08.webp"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Rojo",
+        "hex": "#b51d30"
+      },
+      {
+        "name": "Blanco",
+        "hex": "#f4f4ef"
+      },
+      {
+        "name": "Negro",
+        "hex": "#202020"
+      },
+      {
+        "name": "Naranja Sol",
+        "hex": "#ed862c"
+      },
+      {
+        "name": "Azul Cielo",
+        "hex": "#80c9d5"
+      },
+      {
+        "name": "Verde Mar",
+        "hex": "#386e68"
+      },
+      {
+        "name": "Arena",
+        "hex": "#b8ad94"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -20595,11 +20626,21 @@ const carsData = [
       "https://www.fiat.es/content/dam/fiat2023/es/pdf/pricelist/600/nov-25/CATALOGO-FIAT-600e-297X210_Oct25.pdf",
       "https://www.fiat.es/modelos/fiat-600-electrico/caracteristicas-tecnicas",
       "https://www.fiat.es/content/dam/fiat2023/es/pdf/pricelist/600/giu-25/CATALOGO-FIAT-600e-297X210_Jun25.pdf",
-      "https://www.media.stellantis.com/es-es/fiat/press/nuevo-fiat-600e-el-regreso-electrico-de-fiat-al-segmento-b"
+      "https://www.media.stellantis.com/es-es/fiat/press/nuevo-fiat-600e-el-regreso-electrico-de-fiat-al-segmento-b",
+      "https://www.fiat.es/content/dam/fiat2023/es/pdf/600/new-may25/FIAT_600e_Comparativa-Acabados.pdf",
+      "https://www.carwow.es/fiat/600-e/caracteristicas-tecnicas",
+      "https://autoselectricos.com/es/coches/fiat-600e/"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Dimensiones, maletero, potencia, aceleración y carga verificados. Precios orientativos pendientes de contrastar por acabado MY26."
+      "checkedAt": "06/12/2026",
+      "status": "Química NMC y garantía según fuentes técnicas secundarias. Colores del catálogo español de 2025, disponibilidad por acabado actual pendiente. Precios por acabado MY26 pendientes de contrastar."
+    },
+    "batteryType": "NMC",
+    "warranty": {
+      "vehicle": "3 años",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 %",
+      "source": "https://www.carwow.es/fiat/600-e/caracteristicas-tecnicas"
     }
   },
   {
