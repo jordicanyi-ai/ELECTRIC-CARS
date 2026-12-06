@@ -20566,7 +20566,7 @@ const carsData = [
     "seats": 2,
     "priceMin": 8506,
     "priceMax": null,
-    "priceText": "Desde 8.506 € al contado",
+    "priceText": "8.506 €",
     "rangeText": "75 km WMTC",
     "minRangeVal": null,
     "maxRangeVal": null,
