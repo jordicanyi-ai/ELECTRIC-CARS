@@ -12311,29 +12311,29 @@ const carsData = [
     "type": "SUV",
     "launchYear": 2026,
     "seats": 5,
-    "priceMin": 41000,
-    "priceMax": 41000,
-    "priceText": "41.000 € (PVP de gama por confirmar)",
+    "priceMin": 42000,
+    "priceMax": 43500,
+    "priceText": "42.000–43.500 €",
     "rangeText": "509–550 km",
     "minRangeVal": 509,
     "maxRangeVal": 550,
-    "batteryText": "73 kWh",
+    "batteryText": "73,1 kWh",
     "batteryType": "NMC",
-    "powerText": "227–343 CV",
+    "powerText": "241–343 CV",
     "trunk": 452,
     "frunkText": "No confirmado",
     "acceleration": "5,1–7,4 s",
     "dimensions": "4,690 × 1,860 × 1,650 m",
     "charging": "150 kW CC · 10–80 % en 28 min",
-    "description": "El Subaru Solterra 2026 es un SUV eléctrico de cinco plazas con opciones de tracción delantera y total AWD, batería de iones de litio NMC de 73 kWh con celdas prismáticas y refrigeración y calefacción líquidas y potencias de 227 a 343 CV. Su autonomía homologada WLTP es de 509 a 550 km según versión. Las especificaciones y precios definitivos por acabado en España están pendientes de contrastar.",
+    "description": "El Subaru Solterra 2026 es un SUV eléctrico de cinco plazas con opciones de tracción delantera y total AWD, batería de iones de litio NMC de 73,1 kWh con celdas prismáticas y refrigeración y calefacción líquidas y potencias de 241 a 343 CV. Su autonomía homologada WLTP es de 509 a 550 km según versión. La versión de tracción delantera está prevista para mediados de 2027.",
     "highlights": [
       "Autonomía WLTP de 509 a 550 km según versión",
       "Versiones con tracción total AWD",
-      "Batería de 73 kWh",
+      "Batería de 73,1 kWh",
       "Carga rápida CC de 150 kW"
     ],
     "considerations": [
-      "Los precios de tarifa de cada acabado aún deben verificarse",
+      "Precios con campaña comercial, sin ayudas públicas",
       "Autonomía y potencia varían según versión"
     ],
     "idealFor": [
@@ -12344,7 +12344,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precio de acceso anunciado en España, pendiente de comprobar como PVP al contado sin descuentos ni ayudas. No se atribuye precio individual a los acabados."
+      "note": "Precios anunciados con campaña comercial, IVA incluido y sin ayudas públicas ni CAE."
     },
     "chargingInfo": {
       "dcMax": "150 kW",
@@ -12360,27 +12360,36 @@ const carsData = [
     },
     "trims": [
       {
-        "name": "Tracción delantera",
-        "price": "Por confirmar",
-        "battery": "73 kWh",
-        "power": "227 CV",
-        "range": "Hasta 550 km WLTP",
+        "name": "Field 4x2",
+        "price": "42.000 €",
+        "priceValue": 42000,
+        "battery": "73,1 kWh",
+        "power": "241 CV",
+        "range": "550 km WLTP",
         "rangeValue": 550,
         "accel": "7,4 s",
         "charging": "150 kW CC"
       },
       {
-        "name": "AWD",
-        "price": "Por confirmar",
-        "battery": "73 kWh",
+        "name": "Field AWD",
+        "price": "43.500 €",
+        "priceValue": 43500,
+        "battery": "73,1 kWh",
         "power": "343 CV",
-        "range": "Desde 509 km WLTP según acabado",
+        "range": "509 km WLTP según acabado",
         "rangeValue": 509,
         "accel": "5,1 s",
         "charging": "150 kW CC"
       }
     ],
-    "colors": [],
+    "colors": [
+      {"name":"Astro Black Mica","hex":"#202124"},
+      {"name":"Cosmic White Pearl","hex":"#f1f0eb"},
+      {"name":"Elemental Red Pearl","hex":"#a32530"},
+      {"name":"Harbor Mist Gray Pearl","hex":"#77858e"},
+      {"name":"Midnight Tide Mica","hex":"#23394e"},
+      {"name":"Smoked Carbon","hex":"#626569"}
+    ],
     "images": [
       "img/cars/Subaru-Solterra/Subaru-Solterra_01.webp",
       "img/cars/Subaru-Solterra/Subaru-Solterra_02.webp",
@@ -12406,8 +12415,8 @@ const carsData = [
     },
     "brandUrl": "https://www.subaru.es/",
     "dataStatus": {
-      "status": "Química NMC, celdas prismáticas y gestión térmica líquida actualizadas; precios, colores y garantías pendientes de verificar",
-      "checkedAt": "23/11/2026"
+      "status": "Precios anunciados con campaña comercial; colores del catálogo estadounidense, disponibilidad en España pendiente de confirmar; garantías pendientes de verificar",
+      "checkedAt": "06/12/2026"
     }
   },
   {
