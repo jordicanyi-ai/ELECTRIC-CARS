@@ -21790,7 +21790,32 @@ const carsData = [
       "img/cars/fiat-e-ducato/fiat-e-ducato_07.webp?v=20261206",
       "img/cars/fiat-e-ducato/fiat-e-ducato_08.webp?v=20261206"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Blanco (549)",
+        "hex": "#F2F2EF"
+      },
+      {
+        "name": "Gris Thunder (385)",
+        "hex": "#62686B"
+      },
+      {
+        "name": "Gris Campovolo (676)",
+        "hex": "#B8B5AC"
+      },
+      {
+        "name": "Negro metalizado (632)",
+        "hex": "#252629"
+      },
+      {
+        "name": "Gris Artense (113)",
+        "hex": "#A8AAAD"
+      },
+      {
+        "name": "Gris Ferro (691)",
+        "hex": "#68747E"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -21808,11 +21833,12 @@ const carsData = [
       "https://www.unelectrico.es/cambios-de-precio/",
       "https://www.parkers.co.uk/vans-pickups/news/2023/fiat-e-ducato-shown-at-solutrans/",
       "https://www.autoscout24.ch/it/d/fiat-e-ducato-maxi-425-110kwh-l3h2-20163658",
-      "https://vision-mobility.de/en/news/test-drive-of-the-fiat-e-ducato-much-better-with-electric-power-314671.html"
+      "https://vision-mobility.de/en/news/test-drive-of-the-fiat-e-ducato-much-better-with-electric-power-314671.html",
+      "https://www.fiat.nl/content/dam/fiat2023/nl/professional/prijslijsten/e-ducato/Prijslijst_eDucato_12_januari_2026.pdf"
     ],
     "dataStatus": {
       "checkedAt": "06/12/2026",
-      "status": "Gama de furgones de 110 kWh según catálogo europeo MY26. Potencia, autonomía máxima y carga según Fiat Professional España. Precio de referencia español del L3H2. Pendientes tarifa al contado sin ayudas, disponibilidad por versión, paleta española y aceleración."
+      "status": "Gama de furgones de 110 kWh según catálogo europeo MY26. Potencia, autonomía máxima y carga según Fiat Professional España. Precio de referencia español del L3H2. Pendientes tarifa al contado sin ayudas, disponibilidad por versión, paleta española y aceleración. Seis colores de gama del catálogo oficial neerlandés MY26; disponibilidad en España pendiente, tonos aproximados."
     },
     "launchYear": 2024,
     "batteryType": "NMC",
