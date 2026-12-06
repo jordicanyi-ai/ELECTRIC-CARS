@@ -21569,7 +21569,24 @@ const carsData = [
       "img/cars/fiat-e-scudo/fiat-e-scudo_07.webp?v=20261206",
       "img/cars/fiat-e-scudo/fiat-e-scudo_08.webp?v=20261206"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Blanco Helado / ICE",
+        "hex": "#F2F2EF"
+      },
+      {
+        "name": "Gris Maestro",
+        "hex": "#62676B"
+      },
+      {
+        "name": "Gris Titanio",
+        "hex": "#A5A8AB"
+      },
+      {
+        "name": "Negro Perla / Cinema",
+        "hex": "#202124"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -21586,11 +21603,13 @@ const carsData = [
       "https://www.carwow.es/fiat/e-scudo",
       "https://www.carwow.es/fiat/e-scudo/caracteristicas-tecnicas",
       "https://www.fiat.fr/content/dam/fiat2023/professional/fr/tarifs/scudo/TARIF_AVRIL_2026-FIAT_PROFESSIONAL_SCUDO-E-SCUDO_SERIE_4_MY26.pdf",
-      "https://www.spoticar.fr/voitures-occasion/fiat-scudo-m-100-kw-batterie-75-kwh-pack-premium-connect-savoie-la-ravoire-1203709006"
+      "https://www.spoticar.fr/voitures-occasion/fiat-scudo-m-100-kw-batterie-75-kwh-pack-premium-connect-savoie-la-ravoire-1203709006",
+      "https://www.carwow.es/fiat/e-scudo/colores",
+      "https://www.quadis.es/precios-furgonetas/fiat-professional/e-scudo/502360"
     ],
     "dataStatus": {
       "checkedAt": "06/12/2026",
-      "status": "Gama de furgones y dobles cabinas. PVP, química NMC, autonomías y peso de referencia según Carwow España. Carga rápida y volumen máximo según Fiat Professional. Pendientes aceleración, colores de España y precio final al contado sin ayudas."
+      "status": "PVP de referencia con IVA según Carwow España, gama de furgones y doble cabina. Colores según Carwow, tonos aproximados. Quadis publica 10,8 s para una versión de referencia de 50 kWh; aceleración por versión y precio oficial vigente pendientes."
     },
     "launchYear": 2024,
     "batteryType": "NMC",
