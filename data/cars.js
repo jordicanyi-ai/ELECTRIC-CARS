@@ -22354,7 +22354,7 @@ const carsData = [
     "batteryText": "73,7–97,2 kWh útiles",
     "powerText": "230–350 CV",
     "trunk": 560,
-    "acceleration": "Por confirmar",
+    "acceleration": "5,4–7,8 s",
     "dimensions": "4,660 × 1,895 × 1,630 m",
     "charging": "160 kW CC",
     "description": "El DS N°7 E-TENSE es el SUV eléctrico de cinco plazas que sucede al DS 7. La gama ofrece tracción delantera con dos tamaños de batería y una variante de tracción total. El 245 Long Range es el de mayor autonomía homologada.",
@@ -22378,7 +22378,9 @@ const carsData = [
         "priceValue": 49400,
         "battery": "73,7 kWh útiles",
         "power": "230 CV",
-        "range": "543 km WLTP (referencia de motorización)"
+        "range": "543 km WLTP (referencia de motorización)",
+        "batteryType": "NMC",
+        "accel": "7,7 s"
       },
       {
         "name": "230 · FWD · Pallas",
@@ -22386,7 +22388,9 @@ const carsData = [
         "priceValue": 53200,
         "battery": "73,7 kWh útiles",
         "power": "230 CV",
-        "range": "543 km WLTP (referencia de motorización)"
+        "range": "543 km WLTP (referencia de motorización)",
+        "batteryType": "NMC",
+        "accel": "7,7 s"
       },
       {
         "name": "230 · FWD · Étoile",
@@ -22394,7 +22398,9 @@ const carsData = [
         "priceValue": 57400,
         "battery": "73,7 kWh útiles",
         "power": "230 CV",
-        "range": "543 km WLTP (referencia de motorización)"
+        "range": "543 km WLTP (referencia de motorización)",
+        "batteryType": "NMC",
+        "accel": "7,7 s"
       },
       {
         "name": "230 · FWD · La Première",
@@ -22402,7 +22408,9 @@ const carsData = [
         "priceValue": 62900,
         "battery": "73,7 kWh útiles",
         "power": "230 CV",
-        "range": "543 km WLTP (referencia de motorización)"
+        "range": "543 km WLTP (referencia de motorización)",
+        "batteryType": "NMC",
+        "accel": "7,7 s"
       },
       {
         "name": "245 · FWD Long Range · N°7",
@@ -22410,7 +22418,9 @@ const carsData = [
         "priceValue": 55100,
         "battery": "97,2 kWh útiles",
         "power": "245 CV",
-        "range": "740 km WLTP (referencia de motorización)"
+        "range": "740 km WLTP (referencia de motorización)",
+        "batteryType": "NMC",
+        "accel": "7,8 s"
       },
       {
         "name": "245 · FWD Long Range · Pallas",
@@ -22418,7 +22428,9 @@ const carsData = [
         "priceValue": 58900,
         "battery": "97,2 kWh útiles",
         "power": "245 CV",
-        "range": "740 km WLTP (referencia de motorización)"
+        "range": "740 km WLTP (referencia de motorización)",
+        "batteryType": "NMC",
+        "accel": "7,8 s"
       },
       {
         "name": "245 · FWD Long Range · Étoile",
@@ -22426,7 +22438,9 @@ const carsData = [
         "priceValue": 64200,
         "battery": "97,2 kWh útiles",
         "power": "245 CV",
-        "range": "740 km WLTP (referencia de motorización)"
+        "range": "740 km WLTP (referencia de motorización)",
+        "batteryType": "NMC",
+        "accel": "7,8 s"
       },
       {
         "name": "245 · FWD Long Range · La Première",
@@ -22434,7 +22448,9 @@ const carsData = [
         "priceValue": 69700,
         "battery": "97,2 kWh útiles",
         "power": "245 CV",
-        "range": "740 km WLTP (referencia de motorización)"
+        "range": "740 km WLTP (referencia de motorización)",
+        "batteryType": "NMC",
+        "accel": "7,8 s"
       },
       {
         "name": "350 · AWD Long Range · Étoile",
@@ -22442,7 +22458,9 @@ const carsData = [
         "priceValue": 68700,
         "battery": "97,2 kWh útiles",
         "power": "350 CV",
-        "range": "679 km WLTP (referencia de motorización)"
+        "range": "679 km WLTP (referencia de motorización)",
+        "batteryType": "NMC",
+        "accel": "5,4 s"
       },
       {
         "name": "350 · AWD Long Range · La Première",
@@ -22450,7 +22468,9 @@ const carsData = [
         "priceValue": 74200,
         "battery": "97,2 kWh útiles",
         "power": "350 CV",
-        "range": "679 km WLTP (referencia de motorización)"
+        "range": "679 km WLTP (referencia de motorización)",
+        "batteryType": "NMC",
+        "accel": "5,4 s"
       }
     ],
     "images": [
@@ -22504,11 +22524,13 @@ const carsData = [
       "https://www.dsautomobiles.es/modelos/dsn7/e-tense.html",
       "https://www.media.stellantis.com/es-es/ds/press/nuevo-ds-n07-el-arte-de-viajar-en-primera-clase",
       "https://www.dsautomobiles.es/propietarios/garantia-asistencia/ds-serenity.html",
-      "https://www.dsautomobiles.es/universo-ds/electricos-e-hibridos/faq.html"
+      "https://www.dsautomobiles.es/universo-ds/electricos-e-hibridos/faq.html",
+      "https://www.nedey.com/upload/vehicle_brochure/dsautomobilesn7-27052026-6a171514eb4a6082215081.pdf",
+      "https://www.km77.com/coches/ds/n7/2026/estandar/electrico/n7-e-tense-pallas-fwd-standard-range-230-cv/datos"
     ],
     "dataStatus": {
       "checkedAt": "03/12/2026",
-      "status": "Gama eléctrica y precios de lanzamiento oficiales en España. Química específica, pesos y aceleraciones por motorización pendientes de ficha técnica definitiva."
+      "status": "Química NMC en las tres motorizaciones según catálogo francés DS. Aceleraciones oficiales DS España. Peso de referencia Pallas FWD 230 CV según km77; pesos restantes pendientes."
     },
     "launchYear": 2026,
     "priceInfo": {
@@ -22528,7 +22550,9 @@ const carsData = [
       "capacity": "70 % según condiciones DS aplicables",
       "source": "https://www.dsautomobiles.es/propietarios/garantia-asistencia/ds-serenity.html"
     },
-    "colorAvailability": "Colores de carrocería anunciados para España. Disponibilidad según acabado. Tonos de pantalla orientativos. Según acabado y color, techo negro bitono o bitono extendido a techo y capó."
+    "colorAvailability": "Colores de carrocería anunciados para España. Disponibilidad según acabado. Tonos de pantalla orientativos. Según acabado y color, techo negro bitono o bitono extendido a techo y capó.",
+    "batteryType": "NMC",
+    "weightKg": 2166
   },
   {
     "id": 134,
