@@ -6528,7 +6528,7 @@ const carsData = [
     "minRangeVal": 190,
     "maxRangeVal": 326,
     "batteryText": "23,8 / 42 kWh",
-    "batteryType": "Ion-litio",
+    "batteryType": "NMC",
     "powerText": "95–118 CV",
     "trunk": 185,
     "frunkText": "No disponible",
@@ -6577,7 +6577,7 @@ const carsData = [
         "price": "22.400 €",
         "priceValue": 22400,
         "battery": "23,8 kWh",
-        "batteryType": "Ion-litio",
+        "batteryType": "NMC",
         "power": "95 CV",
         "range": "190 km WLTP",
         "rangeValue": 190,
@@ -6588,7 +6588,7 @@ const carsData = [
         "price": "23.900 €",
         "priceValue": 23900,
         "battery": "23,8 kWh",
-        "batteryType": "Ion-litio",
+        "batteryType": "NMC",
         "power": "95 CV",
         "range": "190 km WLTP",
         "rangeValue": 190,
@@ -6599,7 +6599,7 @@ const carsData = [
         "price": "26.900 €",
         "priceValue": 26900,
         "battery": "42 kWh",
-        "batteryType": "Ion-litio",
+        "batteryType": "NMC",
         "power": "118 CV",
         "range": "326 km WLTP",
         "rangeValue": 326,
@@ -6610,7 +6610,7 @@ const carsData = [
         "price": "29.901 €",
         "priceValue": 29901,
         "battery": "42 kWh",
-        "batteryType": "Ion-litio",
+        "batteryType": "NMC",
         "power": "118 CV",
         "range": "319 km WLTP",
         "rangeValue": 319,
@@ -6621,7 +6621,7 @@ const carsData = [
         "price": "31.400 €",
         "priceValue": 31400,
         "battery": "42 kWh",
-        "batteryType": "Ion-litio",
+        "batteryType": "NMC",
         "power": "118 CV",
         "range": "310 km WLTP",
         "rangeValue": 310,
@@ -6632,7 +6632,7 @@ const carsData = [
         "price": "32.900 €",
         "priceValue": 32900,
         "battery": "42 kWh",
-        "batteryType": "Ion-litio",
+        "batteryType": "NMC",
         "power": "118 CV",
         "range": "300 km WLTP",
         "rangeValue": 300,
@@ -6695,13 +6695,16 @@ const carsData = [
     "brandUrl": "https://www.fiat.es/modelos/fiat-500-electrico",
     "dataStatus": {
       "checkedAt": "06/12/2026",
-      "status": "Garantía de batería verificada por capacidad y fecha de compra en Fiat España. Química específica de ambas baterías pendiente de confirmación."
+      "status": "Garantía de batería verificada por capacidad y fecha de compra en Fiat España. Química NMC en ambas capacidades según fuentes técnicas aportadas."
     },
     "sources": [
       "https://www.fiat.es/omni/configurador",
       "https://www.fiat.es/content/dam/fiat2023/es/pdf/pricelist/500e/AF_CATALOGO-FIAT-500-ELECTRICO-297X210_Oct25.pdf",
       "https://www.fiat.es/modelos/fiat-500-electrico/pasate-al-electrico",
-      "https://aftersales.fiat.com/eLumData/ES/00/150_500/00_150_500_530.10.488_ES_01_01.23_SG_GA/00_150_500_530.10.488_ES_01_01.23_SG_GA.pdf"
+      "https://aftersales.fiat.com/eLumData/ES/00/150_500/00_150_500_530.10.488_ES_01_01.23_SG_GA/00_150_500_530.10.488_ES_01_01.23_SG_GA.pdf",
+      "https://www.carwow.es/fiat/500-electrico/caracteristicas-tecnicas",
+      "https://www.electrifying.com/reviews/fiat/500e/range",
+      "https://evkx.net/es/models/fiat/500e/500e_24_kwh/"
     ]
   },
   {
