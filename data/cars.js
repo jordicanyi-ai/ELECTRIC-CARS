@@ -19236,28 +19236,29 @@ const carsData = [
     "brand": "Opel",
     "model": "Frontera Electric",
     "type": "SUV pequeño",
-    "underReview": true,
     "seats": 5,
-    "priceMin": 30700,
-    "priceMax": 34500,
-    "priceText": "30.700–34.500 €",
-    "rangeText": "305–405 km WLTP",
-    "minRangeVal": 305,
-    "maxRangeVal": 405,
+    "priceMin": 27000,
+    "priceMax": 30800,
+    "priceText": "27.000–30.800 €",
+    "rangeText": "307–401 km WLTP",
+    "minRangeVal": 307,
+    "maxRangeVal": 401,
     "batteryText": "44,2 / 54 kWh",
     "powerText": "113 CV",
     "trunk": 460,
-    "acceleration": "12,1 s (44,2 kWh)",
+    "acceleration": "12,1–14,2 s",
     "dimensions": "4.385 × 1.795 × 1.635–1.655 mm",
     "charging": "100 kW CC · 7,4 kW CA",
-    "description": "SUV eléctrico de cinco plazas y 113 CV. Puede elegirse con la batería de 44,2 kWh o en versión Extended Range de 54 kWh, ambas en acabados Edition y GS.",
+    "description": "SUV familiar de cinco plazas con 460 L de maletero. Se ofrece en acabados Edition y GS, con batería estándar de 44,2 kWh o una Extended Range de 54 kWh para quienes necesitan más autonomía.",
     "highlights": [
-      "Maletero de 460 litros, ampliable a 1.600 litros.",
-      "Las dos baterías admiten 100 kW de carga rápida en corriente continua."
+      "460 L de maletero y 1.600 L con los asientos traseros plegados",
+      "Las dos baterías admiten 100 kW de carga en corriente continua",
+      "La versión GS Extended Range anuncia 401 km WLTP en Opel Store España"
     ],
     "considerations": [
-      "Precios de tarifa MY26 publicados por Opel España.",
-      "La aceleración de 12,1 s corresponde a la versión de 44,2 kWh."
+      "Los precios al contado y autonomías se refieren a las configuraciones consultadas en Opel Store España",
+      "La ficha española de concesionario para el Extended Range MY26 C2 indica 14,2 s de 0 a 100 km/h",
+      "La química de la batería de 54 kWh presenta discrepancias entre fuentes y queda por confirmar para las unidades españolas"
     ],
     "idealFor": [
       "Familias de hasta cinco personas",
@@ -19266,47 +19267,53 @@ const carsData = [
     "trims": [
       {
         "name": "Edition · 44,2 kWh",
-        "price": "30.700 €",
-        "priceValue": 30700,
+        "price": "27.000 €",
+        "priceValue": 27000,
         "battery": "44,2 kWh",
         "power": "113 CV",
-        "range": "305 km WLTP",
-        "rangeValue": 305,
+        "range": "308 km WLTP",
+        "rangeValue": 308,
         "accel": "12,1 s",
-        "charging": "100 kW CC · 7,4 kW CA"
+        "charging": "100 kW CC · 7,4 kW CA",
+        "weightKg": 1573,
+        "batteryType": "LFP"
       },
       {
         "name": "GS · 44,2 kWh",
-        "price": "32.400 €",
-        "priceValue": 32400,
+        "price": "28.700 €",
+        "priceValue": 28700,
         "battery": "44,2 kWh",
         "power": "113 CV",
-        "range": "305 km WLTP",
-        "rangeValue": 305,
+        "range": "307 km WLTP",
+        "rangeValue": 307,
         "accel": "12,1 s",
-        "charging": "100 kW CC · 7,4 kW CA"
+        "charging": "100 kW CC · 7,4 kW CA",
+        "weightKg": 1573,
+        "batteryType": "LFP"
       },
       {
         "name": "Edition Extended Range · 54 kWh",
-        "price": "32.800 €",
-        "priceValue": 32800,
+        "price": "29.100 €",
+        "priceValue": 29100,
         "battery": "54 kWh",
         "power": "113 CV",
-        "range": "405 km WLTP",
-        "rangeValue": 405,
-        "accel": "Por verificar",
-        "charging": "100 kW CC · 7,4 kW CA"
+        "range": "395 km WLTP",
+        "rangeValue": 395,
+        "accel": "14,2 s",
+        "charging": "100 kW CC · 7,4 kW CA",
+        "weightKg": 1610
       },
       {
         "name": "GS Extended Range · 54 kWh",
-        "price": "34.500 €",
-        "priceValue": 34500,
+        "price": "30.800 €",
+        "priceValue": 30800,
         "battery": "54 kWh",
         "power": "113 CV",
-        "range": "405 km WLTP",
-        "rangeValue": 405,
-        "accel": "Por verificar",
-        "charging": "100 kW CC · 7,4 kW CA"
+        "range": "401 km WLTP",
+        "rangeValue": 401,
+        "accel": "14,2 s",
+        "charging": "100 kW CC · 7,4 kW CA",
+        "weightKg": 1610
       }
     ],
     "images": [
@@ -19359,11 +19366,36 @@ const carsData = [
     "sources": [
       "https://www.opel.es/hub/datasheet/frontera-my26-es.html",
       "https://www.media.stellantis.com/em-en/opel/press/opel-is-electric-dealership-debut-for-new-opel-grandland-electric",
-      "https://www.media.stellantis.com/em-en/opel/press/press-kit-new-opel-frontera"
+      "https://www.media.stellantis.com/em-en/opel/press/press-kit-new-opel-frontera",
+      "https://store.opel.es/selector/configurable/frontera-suv",
+      "https://automares.es/vehiculos-detalle/opel-frontera-electric-54kwh-edition-extended-range-260721/",
+      "https://ev-database.org/car/2238/Opel-Frontera-Electric-44-kWh",
+      "https://www.opel.de/content/dam/opel/germany/fahrzeuge/frontera/2026/05/Preisliste_Frontera-C2-260211-neu.pdf#page=17",
+      "https://www.opel.es/e-movilidad/carga-y-autonomia.html",
+      "https://www.opel.es/mantenimiento-y-servicios/garantias-y-asistencia/garantias-del-fabricante.html"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Tarifa MY26, medidas, capacidad de carga y autonomías verificadas. Aceleración de la versión Extended Range pendiente de confirmar."
+      "checkedAt": "06/12/2026",
+      "status": "Precios al contado, autonomías y tara de las configuraciones Edition y GS consultadas en Opel Store España. Química LFP corroborada para 44,2 kWh. Pendiente confirmar la química de 54 kWh en España."
+    },
+    "launchYear": 2024,
+    "frunkText": "No dispone",
+    "weightKg": 1573,
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Precios al contado de Opel Store España con IVA, sin ecobonificación aplicada en las configuraciones consultadas."
+    },
+    "chargingInfo": {
+      "dcMax": "100 kW",
+      "acMax": "7,4 kW",
+      "fastChargeText": "20–80 % en 26 min (44,2 kWh) o 28 min (54 kWh)",
+      "connector": "CCS2"
+    },
+    "warranty": {
+      "vehicle": "3 años",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
     }
   },
   {
