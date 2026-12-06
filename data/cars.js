@@ -19930,9 +19930,9 @@ const carsData = [
     "model": "Zafira Electric",
     "type": "Monovolumen",
     "seats": "Hasta 9",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Consultar precio sin ayudas",
+    "priceMin": 34429.75,
+    "priceMax": 43340.75,
+    "priceText": "34.430–43.341 €",
     "rangeText": "221–346 km WLTP",
     "minRangeVal": 221,
     "maxRangeVal": 346,
@@ -19951,7 +19951,7 @@ const carsData = [
     "considerations": [
       "La versión de 50 kWh anuncia 221 km WLTP en el configurador español",
       "Los 603 L de maletero son la referencia de EV Database para la carrocería M de 75 kWh. El espacio cambia con la longitud y la disposición de los asientos",
-      "El precio sin Plan Auto+ ni CAE está pendiente de confirmación"
+      "La tarifa al contado de la carrocería XL está pendiente de confirmación"
     ],
     "idealFor": [
       "Familias numerosas que necesitan puertas correderas",
@@ -19959,21 +19959,22 @@ const carsData = [
     ],
     "trims": [
       {
-        "name": "Electric 50 kWh",
-        "price": "Consultar precio sin ayudas",
-        "priceValue": null,
+        "name": "Zafira 50 kWh",
+        "price": "34.430 €",
+        "priceValue": 34429.75,
         "battery": "50 kWh (42 kWh útiles)",
         "batteryType": "NMC",
         "power": "136 CV",
         "range": "221 km WLTP",
         "rangeValue": 221,
         "accel": "13,3 s",
-        "charging": "100 kW CC / 11 kW CA"
+        "charging": "100 kW CC / 11 kW CA",
+        "weightKg": 2027
       },
       {
-        "name": "Electric 75 kWh",
-        "price": "Consultar precio sin ayudas",
-        "priceValue": null,
+        "name": "Zafira 75 kWh",
+        "price": "38.450 €",
+        "priceValue": 38449.75,
         "battery": "75 kWh (69 kWh útiles)",
         "batteryType": "NMC",
         "power": "136 CV",
@@ -19982,15 +19983,30 @@ const carsData = [
         "weightKg": 2211,
         "accel": "14,2 s",
         "charging": "100 kW CC / 11 kW CA"
+      },
+      {
+        "name": "Zafira GS 75 kWh",
+        "price": "43.341 €",
+        "priceValue": 43340.75,
+        "battery": "75 kWh (69 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "345 km WLTP",
+        "rangeValue": 345,
+        "weightKg": 2211,
+        "accel": "14,2 s",
+        "charging": "100 kW CC / 11 kW CA"
       }
     ],
     "images": [
       "img/cars/opel-zafira-electric/opel-zafira-electric_01.webp",
       "img/cars/opel-zafira-electric/opel-zafira-electric_02.webp",
+      "img/cars/opel-zafira-electric/opel-zafira-electric_06.webp",
       "img/cars/opel-zafira-electric/opel-zafira-electric_03.webp",
       "img/cars/opel-zafira-electric/opel-zafira-electric_04.webp",
       "img/cars/opel-zafira-electric/opel-zafira-electric_05.webp",
-      "img/cars/opel-zafira-electric/opel-zafira-electric_06.webp"
+      "img/cars/opel-zafira-electric/opel-zafira-electric_07.webp",
+      "img/cars/opel-zafira-electric/opel-zafira-electric_08.webp"
     ],
     "colors": [
       {
@@ -20032,11 +20048,13 @@ const carsData = [
       "https://ev-database.org/car/2260/Opel-Zafira-Electric-50-kWh",
       "https://ev-database.org/car/2262/Opel-Zafira-Electric-75-kWh",
       "https://www.opel.es/ofertas/promociones-particulares/opel-zafira-electric.html",
-      "https://www.opel.es/e-movilidad/carga-y-autonomia.html"
+      "https://www.opel.es/e-movilidad/carga-y-autonomia.html",
+      "https://store.opel.es/selector/configurable/zafira-electric-zafira/gs",
+      "https://greencarscompare.com/car/opel-zafira-electric-life-l2-75-kwh-2024/"
     ],
     "dataStatus": {
       "checkedAt": "06/12/2026",
-      "status": "Baterías y autonomías de las configuraciones consultadas en Opel Store España. Aceleración, carga y capacidad útil según ficha técnica europea de Opel. Química y maletero M de referencia según EV Database. Tara de 2.211 kg correspondiente a la configuración española de 75 kWh documentada. Pendiente el precio al contado sin ayudas y el maletero por configuración."
+      "status": "Baterías y autonomías de las configuraciones consultadas en Opel Store España. Aceleración, carga y capacidad útil según ficha técnica europea de Opel. Química y maletero M de referencia según EV Database. Tara de 2.211 kg correspondiente a la configuración española de 75 kWh documentada. Precios al contado con IVA de Opel Store España. Pendientes el precio XL y el maletero por configuración."
     },
     "launchYear": 2024,
     "batteryType": "NMC",
@@ -20052,6 +20070,11 @@ const carsData = [
       "vehicle": "3 años",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
+    },
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Precios al contado de las configuraciones con tarifa visible en Opel Store España. El configurador muestra las ayudas por separado y sin ecobonificación aplicada. Precio de la carrocería XL por confirmar."
     }
   },
   {
