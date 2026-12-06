@@ -22255,7 +22255,8 @@ const carsData = [
         "range": "450 km WLTP (referencia de gama)",
         "accel": "7,1 s",
         "weightKg": 1793,
-        "charging": "120 kW CC"
+        "charging": "120 kW CC",
+        "batteryType": "NMC811"
       }
     ],
     "images": [
@@ -22310,14 +22311,15 @@ const carsData = [
       "https://www.media.stellantis.com/uploads/uk/model-pricelist/ds_n4_price_guide1-6a27e867bf75c.pdf",
       "https://www.dsautomobiles.fr/modeles-ds/dsn4/electrique.html",
       "https://www.dsautomobiles.es/propietarios/garantia-asistencia/ds-serenity.html",
-      "https://www.dsautomobiles.es/universo-ds/electricos-e-hibridos/faq.html"
+      "https://www.dsautomobiles.es/universo-ds/electricos-e-hibridos/faq.html",
+      "https://elbilradar.com/ev_model/es/2100_ds_automobiles_n4_e_tense"
     ],
     "dataStatus": {
       "checkedAt": "03/12/2026",
-      "status": "Precio al contado de DS España. Capacidad útil y peso según documentación técnica de DS. Química específica y tarifas por acabado adicionales pendientes."
+      "status": "Química NMC811 según Elbil RADAR. Garantía de batería de 8 años / 160.000 km confirmada por DS España. Pendiente verificar precios actuales sin ayudas por acabado."
     },
     "launchYear": 2025,
-    "batteryType": "Iones de litio",
+    "batteryType": "NMC811",
     "weightKg": 1793,
     "priceInfo": {
       "includesVat": true,
