@@ -20656,25 +20656,61 @@ const carsData = [
     "brand": "Fiat",
     "model": "E-Doblò",
     "type": "Monovolumen",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "Por confirmar",
-    "minRangeVal": null,
-    "maxRangeVal": null,
-    "batteryText": "Por confirmar",
+    "seats": 5,
+    "priceMin": 37000,
+    "priceMax": 38000,
+    "priceText": "37.000–38.000 €",
+    "rangeText": "338–346 km WLTP",
+    "minRangeVal": 338,
+    "maxRangeVal": 346,
+    "batteryText": "50 kWh",
     "powerText": "136 CV",
     "trunk": 775,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "Versión MPV. La ficha española indica 775 L de maletero en la configuración de referencia.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
+    "acceleration": "11,2 s",
+    "dimensions": "4,403–4,756 × 1,848 × 1,775–1,812 m",
+    "charging": "100 kW CC",
+    "description": "Monovolumen eléctrico de 136 CV con puertas correderas, cinco plazas y dos longitudes de carrocería. Comparte plataforma con Opel Combo Electric, Citroën ë-Berlingo y Peugeot e-Rifter.",
+    "highlights": [
+      "775 L de maletero en la configuración M de referencia publicada por Fiat España",
+      "Hasta 3.000 L en talla M y 3.500 L en talla L con los asientos traseros plegados, según el catálogo",
+      "La talla M mide unos 4,40 m; la L, 4,76 m"
+    ],
+    "considerations": [
+      "Las cifras WLTP son los máximos homologados para cada talla en el catálogo oficial",
+      "Precios de referencia de la tarifa Fiat España del 16/01/2025. Pendiente confirmar la tarifa vigente y la disponibilidad de la talla L",
+      "Química exacta de la batería pendiente de confirmación"
+    ],
+    "idealFor": [
+      "Familias que necesitan puertas correderas y un maletero grande",
+      "Viajes con equipaje voluminoso y uso diario familiar"
+    ],
+    "trims": [
+      {
+        "name": "E-Doblò talla M",
+        "price": "37.000 €",
+        "priceValue": 37000,
+        "battery": "50 kWh",
+        "power": "136 CV",
+        "range": "346 km WLTP",
+        "rangeValue": 346,
+        "weightKg": 1755,
+        "accel": "11,2 s",
+        "charging": "100 kW CC",
+        "trunk": 775
+      },
+      {
+        "name": "E-Doblò talla L",
+        "price": "38.000 €",
+        "priceValue": 38000,
+        "battery": "50 kWh",
+        "power": "136 CV",
+        "range": "338 km WLTP",
+        "rangeValue": 338,
+        "weightKg": 1806,
+        "accel": "11,2 s",
+        "charging": "100 kW CC"
+      }
+    ],
     "images": [
       "img/cars/fiat-e-doblo/fiat-e-doblo_01.webp",
       "img/cars/fiat-e-doblo/fiat-e-doblo_02.webp",
@@ -20685,7 +20721,24 @@ const carsData = [
       "img/cars/fiat-e-doblo/fiat-e-doblo_07.webp",
       "img/cars/fiat-e-doblo/fiat-e-doblo_08.webp"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Blanco Gelato",
+        "hex": "#F3F0EA"
+      },
+      {
+        "name": "Negro Cinema",
+        "hex": "#191919"
+      },
+      {
+        "name": "Azul Metal",
+        "hex": "#344A5E"
+      },
+      {
+        "name": "Verde",
+        "hex": "#4D5C51"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -20698,11 +20751,34 @@ const carsData = [
     },
     "brandUrl": "https://www.fiat.es/",
     "sources": [
-      "https://www.fiat.es/modelos/e-doblo/technical-data"
+      "https://www.fiat.es/modelos/e-doblo/technical-data",
+      "https://www.fiat.es/content/dam/fiat2023/es/pdf/pricelist/doblo-ice/CATALOGO-FIAT-DOBLO-297X210.pdf",
+      "https://www.fiat.es/modelos/e-doblo",
+      "https://www.km77.com/coches/fiat/doblo/2024/estandar/electrico/e-doblo-100-kw-136-cv-top/datos",
+      "https://aftersales.fiat.com/eLumData/ES/00/150_500/00_150_500_530.10.488_ES_01_01.23_SG_GA/00_150_500_530.10.488_ES_01_01.23_SG_GA.pdf"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "06/12/2026",
+      "status": "Gama de pasajeros según catálogo español de Fiat. PVP de referencia de enero de 2025. Pendientes tarifa vigente, química, y maletero habitual de la talla L."
+    },
+    "launchYear": 2024,
+    "frunkText": "No dispone",
+    "weightKg": 1755,
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP de referencia con IVA de la tarifa oficial Fiat España del 16/01/2025. Consultar tarifa vigente."
+    },
+    "chargingInfo": {
+      "dcMax": "100 kW",
+      "acMax": "7,4–11 kW",
+      "fastChargeText": "80 % en unos 30 min, según Fiat",
+      "connector": "CCS2"
+    },
+    "warranty": {
+      "vehicle": "3 años (garantía legal para particulares)",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
     }
   },
   {
