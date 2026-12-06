@@ -20085,7 +20085,7 @@ const carsData = [
     "seats": "3–6",
     "priceMin": 49096,
     "priceMax": 56053,
-    "priceText": "49.096–56.053 € (PVP)",
+    "priceText": "49.096–56.053 €",
     "rangeText": "210–351 km WLTP",
     "minRangeVal": 210,
     "maxRangeVal": 351,
@@ -20123,7 +20123,8 @@ const carsData = [
         "weightKg": 1920,
         "accel": "10,5–12,7 s",
         "charging": "100 kW CC",
-        "trunk": "5,3 m³ (5,8 m³ con FlexCargo)"
+        "cargoVolumeM3": 5.3,
+        "cargoVolumeLitres": "5,3 m³ (5,8 m³ con FlexCargo)"
       },
       {
         "name": "Furgón XL 50 kWh",
@@ -20137,7 +20138,8 @@ const carsData = [
         "weightKg": 1942,
         "accel": "10,5–12,7 s",
         "charging": "100 kW CC",
-        "trunk": "6,1 m³ (6,6 m³ con FlexCargo)"
+        "cargoVolumeM3": 6.1,
+        "cargoVolumeLitres": "6,1 m³ (6,6 m³ con FlexCargo)"
       },
       {
         "name": "Furgón M 75 kWh",
@@ -20151,7 +20153,8 @@ const carsData = [
         "weightKg": 2095,
         "accel": "11,2–13,6 s",
         "charging": "100 kW CC",
-        "trunk": "5,3 m³ (5,8 m³ con FlexCargo)"
+        "cargoVolumeM3": 5.3,
+        "cargoVolumeLitres": "5,3 m³ (5,8 m³ con FlexCargo)"
       },
       {
         "name": "Furgón XL 75 kWh",
@@ -20165,7 +20168,8 @@ const carsData = [
         "weightKg": 2127,
         "accel": "11,2–13,6 s",
         "charging": "100 kW CC",
-        "trunk": "6,1 m³ (6,6 m³ con FlexCargo)"
+        "cargoVolumeM3": 6.1,
+        "cargoVolumeLitres": "6,1 m³ (6,6 m³ con FlexCargo)"
       },
       {
         "name": "Doble cabina fija 75 kWh",
@@ -20264,7 +20268,8 @@ const carsData = [
       "vehicle": "3 años",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
-    }
+    },
+    "cargoVolumeLitres": "5,3–6,1 m³"
   },
   {
     "id": 122,
