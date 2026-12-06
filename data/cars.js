@@ -22459,38 +22459,95 @@ const carsData = [
     "brand": "Maserati",
     "model": "GranTurismo Folgore",
     "type": "Coupé",
-    "underReview": true,
-    "seats": "Por confirmar",
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Por verificar",
+    "seats": 4,
+    "priceMin": 159500,
+    "priceMax": 159500,
+    "priceText": "159.500 €",
     "rangeText": "542 km WLTP (provisional)",
     "minRangeVal": null,
     "maxRangeVal": null,
-    "batteryText": "92,5 brutos / 83 útiles kWh",
-    "powerText": "Por confirmar",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "270 kW CC",
-    "description": "Coupé de 800 V. Maserati marca la autonomía del modelo 2027 como pendiente de homologación definitiva.",
-    "highlights": [],
-    "considerations": [
-      "159.500 €, referencia km77 sin descuento."
+    "batteryText": "92,5 kWh (83 kWh útiles)",
+    "powerText": "761 CV",
+    "trunk": 270,
+    "acceleration": "2,7 s",
+    "dimensions": "4,969 × 1,957 × 1,358 m",
+    "charging": "270 kW CC / 22 kW CA",
+    "description": "El GranTurismo Folgore es el gran turismo eléctrico de Maserati con carrocería coupé y cuatro plazas. Tiene tres motores, tracción total y 761 CV. Su arquitectura de 800 V admite hasta 270 kW de carga rápida.",
+    "highlights": [
+      "Tres motores eléctricos y 1.350 Nm de par máximo",
+      "0–100 km/h en 2,7 s según Maserati",
+      "Cuatro plazas y 270 L de maletero"
     ],
-    "idealFor": [],
-    "trims": [],
+    "considerations": [
+      "Los 542 km anunciados por Maserati están pendientes de homologación definitiva",
+      "La disponibilidad de las pinturas puede variar por mercado y acabado",
+      "Química exacta de la batería MY27 pendiente de confirmación"
+    ],
+    "idealFor": [
+      "Viajes en un gran turismo eléctrico de cuatro plazas"
+    ],
+    "trims": [
+      {
+        "name": "GranTurismo Folgore AWD MY27",
+        "price": "159.500 €",
+        "priceValue": 159500,
+        "battery": "92,5 kWh (83 kWh útiles)",
+        "power": "761 CV",
+        "range": "542 km WLTP (provisional)",
+        "weightKg": 2370,
+        "accel": "2,7 s",
+        "charging": "270 kW CC / 22 kW CA",
+        "trunk": 270
+      }
+    ],
     "images": [
       "img/cars/maserati-granturismo-folgore/maserati-granturismo-folgore_01.webp",
       "img/cars/maserati-granturismo-folgore/maserati-granturismo-folgore_02.webp",
       "img/cars/maserati-granturismo-folgore/maserati-granturismo-folgore_03.webp",
       "img/cars/maserati-granturismo-folgore/maserati-granturismo-folgore_04.webp",
       "img/cars/maserati-granturismo-folgore/maserati-granturismo-folgore_05.webp",
-      "img/cars/maserati-granturismo-folgore/maserati-granturismo-folgore_06.webp",
+      "img/cars/maserati-granturismo-folgore/maserati-granturismo-folgore_06.webp?v=20261206",
       "img/cars/maserati-granturismo-folgore/maserati-granturismo-folgore_07.webp",
       "img/cars/maserati-granturismo-folgore/maserati-granturismo-folgore_08.webp"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Bianco Astro",
+        "hex": "#E1E3E5"
+      },
+      {
+        "name": "Blu Modena",
+        "hex": "#23476C"
+      },
+      {
+        "name": "Verde Giada",
+        "hex": "#637365"
+      },
+      {
+        "name": "Nero Assoluto",
+        "hex": "#1C1C1D"
+      },
+      {
+        "name": "Grigio Maratea",
+        "hex": "#767470"
+      },
+      {
+        "name": "Blu Emozione",
+        "hex": "#284F81"
+      },
+      {
+        "name": "Devil Orange",
+        "hex": "#C65A32"
+      },
+      {
+        "name": "Rame Folgore",
+        "hex": "#B18D7E"
+      },
+      {
+        "name": "Grigio Maratea Matt",
+        "hex": "#777674"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -22499,11 +22556,34 @@ const carsData = [
     ],
     "brandUrl": "https://www.maserati.com/es/es/",
     "sources": [
-      "https://www.maserati.com/es/es/modelos/granturismo/granturismo-folgore"
+      "https://www.maserati.com/es/es/modelos/granturismo/granturismo-folgore",
+      "https://www.km77.com/coches/maserati/granturismo/2027/estandar/folgore/granturismo-folgore/datos",
+      "https://www.maserati.com/es/es/shopping-tools/configurator?modelCode=8398830",
+      "https://www.maserati.com/py/es/shopping-tools/configurator?modelCode=8398830",
+      "https://ev-database.org/car/3719/Maserati-GranTurismo-Folgore",
+      "https://whitebookaftersales.maserati.com/enlarged-europe-and-meia/es/whitebook/gestion-de-la-garantia/garantia-contractual-del-vehiculo-nuevo/periodo-de-validez.html"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "06/12/2026",
+      "status": "Gama MY27. Precio según Maserati España y km77. Peso y maletero de la ficha española de km77. Potencia, aceleración y carga rápida según Maserati. Autonomía provisional y química MY27 pendiente. Pinturas de referencia del configurador de Maserati, disponibilidad española pendiente de confirmar."
+    },
+    "launchYear": 2026,
+    "frunkText": "No dispone",
+    "weightKg": 2370,
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Tarifa española MY27 de julio de 2026 publicada por km77, con IVA y sin descuento. Coincide con el configurador de Maserati España."
+    },
+    "chargingInfo": {
+      "dcMax": "270 kW",
+      "acMax": "22 kW",
+      "connector": "CCS2"
+    },
+    "warranty": {
+      "vehicle": "3 años / kilometraje ilimitado",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
     }
   },
   {
