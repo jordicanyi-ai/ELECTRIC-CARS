@@ -19929,25 +19929,61 @@ const carsData = [
     "brand": "Opel",
     "model": "Zafira Electric",
     "type": "Monovolumen",
-    "underReview": true,
-    "seats": "Por confirmar",
+    "seats": "Hasta 9",
     "priceMin": null,
     "priceMax": null,
-    "priceText": "Por verificar",
-    "rangeText": "343 km WLTP",
-    "minRangeVal": 343,
-    "maxRangeVal": 343,
-    "batteryText": "75 kWh",
+    "priceText": "Consultar precio sin ayudas",
+    "rangeText": "221–346 km WLTP",
+    "minRangeVal": 221,
+    "maxRangeVal": 346,
+    "batteryText": "50–75 kWh",
     "powerText": "136 CV",
-    "trunk": null,
-    "acceleration": "Por confirmar",
-    "dimensions": "Por confirmar",
-    "charging": "Por confirmar",
-    "description": "La oferta oficial revisada corresponde a la variante de 75 kWh. Revisar plazas y si se admite pedido de la batería de 50 kWh.",
-    "highlights": [],
-    "considerations": [],
-    "idealFor": [],
-    "trims": [],
+    "trunk": 603,
+    "acceleration": "13,3–14,2 s",
+    "dimensions": "4,98–5,33 m de largo × 1,92 m de ancho",
+    "charging": "100 kW CC / 11 kW CA",
+    "description": "Monovolumen eléctrico de 136 CV con puertas correderas, carrocerías M y XL y baterías de 50 y 75 kWh. Puede llevar hasta nueve plazas según configuración. Comparte plataforma con el Peugeot e-Traveller y el Citroën ë-SpaceTourer.",
+    "highlights": [
+      "Dos longitudes: 4,98 m (M) y 5,33 m (XL)",
+      "Configuraciones de hasta nueve plazas y puertas correderas",
+      "La batería de 75 kWh alcanza 346 km WLTP en la configuración española consultada"
+    ],
+    "considerations": [
+      "La versión de 50 kWh anuncia 221 km WLTP en el configurador español",
+      "Los 603 L de maletero son la referencia de EV Database para la carrocería M de 75 kWh. El espacio cambia con la longitud y la disposición de los asientos",
+      "El precio sin Plan Auto+ ni CAE está pendiente de confirmación"
+    ],
+    "idealFor": [
+      "Familias numerosas que necesitan puertas correderas",
+      "Traslados de grupos y servicios lanzadera"
+    ],
+    "trims": [
+      {
+        "name": "Electric 50 kWh",
+        "price": "Consultar precio sin ayudas",
+        "priceValue": null,
+        "battery": "50 kWh (42 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "221 km WLTP",
+        "rangeValue": 221,
+        "accel": "13,3 s",
+        "charging": "100 kW CC / 11 kW CA"
+      },
+      {
+        "name": "Electric 75 kWh",
+        "price": "Consultar precio sin ayudas",
+        "priceValue": null,
+        "battery": "75 kWh (69 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "346 km WLTP",
+        "rangeValue": 346,
+        "weightKg": 2211,
+        "accel": "14,2 s",
+        "charging": "100 kW CC / 11 kW CA"
+      }
+    ],
     "images": [
       "img/cars/opel-zafira-electric/opel-zafira-electric_01.webp",
       "img/cars/opel-zafira-electric/opel-zafira-electric_02.webp",
@@ -19956,7 +19992,28 @@ const carsData = [
       "img/cars/opel-zafira-electric/opel-zafira-electric_05.webp",
       "img/cars/opel-zafira-electric/opel-zafira-electric_06.webp"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Kaolin White",
+        "hex": "#F2F1EE"
+      },
+      {
+        "name": "Titanium Grey",
+        "hex": "#64686B"
+      },
+      {
+        "name": "Karbon Black",
+        "hex": "#191A1D"
+      },
+      {
+        "name": "Green Kapari",
+        "hex": "#62695B"
+      },
+      {
+        "name": "Kontrast Grey",
+        "hex": "#717477"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -19969,11 +20026,32 @@ const carsData = [
     },
     "brandUrl": "https://www.opel.es/",
     "sources": [
-      "https://store.opel.es/selector/configurable/zafira-electric-zafira"
+      "https://store.opel.es/selector/configurable/zafira-electric-zafira",
+      "https://www.media.stellantis.com/em-en/opel/press/ready-to-go-new-opel-zafira-electric-available-to-order-now",
+      "https://www.opel.de/content/dam/opel/germany/fahrzeuge/zafira-electric/2026/05/Zafira_Preisliste-Preislistendatum_10Februar2026.pdf#page=18",
+      "https://ev-database.org/car/2260/Opel-Zafira-Electric-50-kWh",
+      "https://ev-database.org/car/2262/Opel-Zafira-Electric-75-kWh",
+      "https://www.opel.es/ofertas/promociones-particulares/opel-zafira-electric.html",
+      "https://www.opel.es/e-movilidad/carga-y-autonomia.html"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha en revisión. Los datos pendientes y las referencias de precio se indican en la ficha."
+      "checkedAt": "06/12/2026",
+      "status": "Baterías y autonomías de las configuraciones consultadas en Opel Store España. Aceleración, carga y capacidad útil según ficha técnica europea de Opel. Química y maletero M de referencia según EV Database. Tara de 2.211 kg correspondiente a la configuración española de 75 kWh documentada. Pendiente el precio al contado sin ayudas y el maletero por configuración."
+    },
+    "launchYear": 2024,
+    "batteryType": "NMC",
+    "frunkText": "No dispone",
+    "weightKg": 2211,
+    "chargingInfo": {
+      "dcMax": "100 kW",
+      "acMax": "11 kW",
+      "fastChargeText": "5–80 % en 38 min (50 kWh) o 45 min (75 kWh)",
+      "connector": "CCS2"
+    },
+    "warranty": {
+      "vehicle": "3 años",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original"
     }
   },
   {
