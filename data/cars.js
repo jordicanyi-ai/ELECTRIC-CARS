@@ -20097,8 +20097,8 @@ const carsData = [
     "charging": "100 kW CC / 7,4–11 kW CA",
     "description": "Furgoneta eléctrica de 136 CV con carrocerías Furgón M y XL, doble cabina fija y piso cabina. El furgón tiene tres plazas y la doble cabina seis. Comparte plataforma con el Peugeot e-Expert y el Citroën ë-Jumpy.",
     "highlights": [
-      "Furgón M: 5,3 m³, o 5,8 m³ con FlexCargo",
-      "Furgón XL: 6,1 m³, o 6,6 m³ con FlexCargo",
+      "Furgón M: 5.300 L, o 5.800 L con FlexCargo",
+      "Furgón XL: 6.100 L, o 6.600 L con FlexCargo",
       "Furgón de 75 kWh: 348–351 km WLTP. Doble cabina fija: 341 km WLTP"
     ],
     "considerations": [
@@ -20124,7 +20124,7 @@ const carsData = [
         "accel": "10,5–12,7 s",
         "charging": "100 kW CC",
         "cargoVolumeM3": 5.3,
-        "cargoVolumeLitres": "5,3 m³ (5,8 m³ con FlexCargo)"
+        "cargoVolumeLitres": "5.300 L (5.800 L con FlexCargo)"
       },
       {
         "name": "Furgón XL 50 kWh",
@@ -20139,7 +20139,7 @@ const carsData = [
         "accel": "10,5–12,7 s",
         "charging": "100 kW CC",
         "cargoVolumeM3": 6.1,
-        "cargoVolumeLitres": "6,1 m³ (6,6 m³ con FlexCargo)"
+        "cargoVolumeLitres": "6.100 L (6.600 L con FlexCargo)"
       },
       {
         "name": "Furgón M 75 kWh",
@@ -20154,7 +20154,7 @@ const carsData = [
         "accel": "11,2–13,6 s",
         "charging": "100 kW CC",
         "cargoVolumeM3": 5.3,
-        "cargoVolumeLitres": "5,3 m³ (5,8 m³ con FlexCargo)"
+        "cargoVolumeLitres": "5.300 L (5.800 L con FlexCargo)"
       },
       {
         "name": "Furgón XL 75 kWh",
@@ -20169,7 +20169,7 @@ const carsData = [
         "accel": "11,2–13,6 s",
         "charging": "100 kW CC",
         "cargoVolumeM3": 6.1,
-        "cargoVolumeLitres": "6,1 m³ (6,6 m³ con FlexCargo)"
+        "cargoVolumeLitres": "6.100 L (6.600 L con FlexCargo)"
       },
       {
         "name": "Doble cabina fija 75 kWh",
@@ -20269,7 +20269,7 @@ const carsData = [
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
     },
-    "cargoVolumeLitres": "5,3–6,1 m³"
+    "cargoVolumeLitres": "5.300–6.100 L"
   },
   {
     "id": 122,
