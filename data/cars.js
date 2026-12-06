@@ -21077,7 +21077,28 @@ const carsData = [
       "img/cars/fiat-e-ulysse/fiat-e-ulysse_06.webp",
       "img/cars/fiat-e-ulysse/fiat-e-ulysse_08.webp"
     ],
-    "colors": [],
+    "colors": [
+      {
+        "name": "Blanco Helado",
+        "hex": "#F2F1EE"
+      },
+      {
+        "name": "Gris Maestro",
+        "hex": "#A4A7A8"
+      },
+      {
+        "name": "Gris Titanio",
+        "hex": "#62666B"
+      },
+      {
+        "name": "Negro Perla",
+        "hex": "#191A1D"
+      },
+      {
+        "name": "Verde Lago",
+        "hex": "#626F63"
+      }
+    ],
     "videos": [
       {
         "title": "Buscar vídeos en YouTube",
@@ -21093,11 +21114,12 @@ const carsData = [
       "https://www.fiat.es/professional/modelo/ulysse-electrico/features",
       "https://www.carwow.es/fiat/e-ulysse",
       "https://www.carwow.es/fiat/e-ulysse/caracteristicas-tecnicas",
-      "https://www.fiat.hu/content/dam/fiat2023/hu/katalogus-arlista/2026/10/FP_Ulysse_MY27_arlista_20261026.pdf"
+      "https://www.fiat.hu/content/dam/fiat2023/hu/katalogus-arlista/2026/10/FP_Ulysse_MY27_arlista_20261026.pdf",
+      "https://www.carwow.es/fiat/e-ulysse/colores"
     ],
     "dataStatus": {
       "checkedAt": "06/12/2026",
-      "status": "Gama M1, PVP, química NMC, autonomías y peso de referencia según Carwow España. Aceleración orientativa, carga y garantía de capacidad según catálogo europeo MY27 de Fiat. Pendientes precio final al contado, colores españoles y maletero por configuración."
+      "status": "Gama M1, PVP, química NMC, autonomías y peso de referencia según Carwow España. Aceleración orientativa, carga y garantía de capacidad según catálogo europeo MY27 de Fiat. Pendientes precio final al contado y maletero por configuración."
     },
     "launchYear": 2024,
     "batteryType": "NMC",
