@@ -13938,7 +13938,7 @@ const carsData = [
       "connector": "CCS2"
     },
     "warranty": {
-      "vehicle": "Pendiente de confirmar",
+      "vehicle": "3 años (garantía legal para consumidores en España)",
       "battery": "8 años o 160.000 km",
       "capacity": "Pendiente de confirmar"
     },
@@ -13967,8 +13967,8 @@ const carsData = [
     },
     "brandUrl": "https://www.abarth.es/",
     "dataStatus": {
-      "status": "Precio, disponibilidad comercial y autonomía por acabado pendientes de verificación actual.",
-      "source": "https://www.abarth.es/"
+      "checkedAt": "06/12/2026",
+      "status": "Precio recomendado de acceso y disponibilidad según configurador Abarth España. Cuatro colores del catálogo oficial de 2024, disponibilidad actual por acabado pendiente. Garantía legal de consumidores; umbral de capacidad de batería y precios de otros acabados pendientes."
     },
     "trims": [
       {
@@ -13984,7 +13984,28 @@ const carsData = [
         "charging": "85 kW CC · 11 kW CA"
       }
     ],
-    "colors": []
+    "colors": [
+      {
+        "name": "Blanco",
+        "hex": "#F2F2EF"
+      },
+      {
+        "name": "Negro",
+        "hex": "#202124"
+      },
+      {
+        "name": "Verde ácido",
+        "hex": "#C9E82B"
+      },
+      {
+        "name": "Rojo",
+        "hex": "#C32432"
+      }
+    ],
+    "sources": [
+      "https://www.abarth.es/omni/configurador",
+      "https://www.abarth.es/content/dam/abarth/ES/catalogos/catalogo-abarth-500-electrico-297X210_v4.pdf"
+    ]
   },
   {
     "id": 84,
@@ -14033,7 +14054,7 @@ const carsData = [
       "connector": "CCS2"
     },
     "warranty": {
-      "vehicle": "Pendiente de confirmar",
+      "vehicle": "3 años (garantía legal para consumidores en España)",
       "battery": "8 años o 160.000 km",
       "capacity": "Pendiente de confirmar"
     },
@@ -14062,8 +14083,8 @@ const carsData = [
     },
     "brandUrl": "https://www.abarth.es/",
     "dataStatus": {
-      "status": "Precio, disponibilidad comercial y autonomía por acabado pendientes de verificación actual.",
-      "source": "https://www.abarth.es/"
+      "checkedAt": "06/12/2026",
+      "status": "Precio recomendado de acceso y disponibilidad según configurador Abarth España. Cuatro colores del catálogo oficial de 2024, disponibilidad actual por acabado pendiente. Garantía legal de consumidores; umbral de capacidad de batería y precios de otros acabados pendientes."
     },
     "trims": [
       {
@@ -14079,7 +14100,28 @@ const carsData = [
         "charging": "85 kW CC · 11 kW CA"
       }
     ],
-    "colors": []
+    "colors": [
+      {
+        "name": "Blanco",
+        "hex": "#F2F2EF"
+      },
+      {
+        "name": "Negro",
+        "hex": "#202124"
+      },
+      {
+        "name": "Verde ácido",
+        "hex": "#C9E82B"
+      },
+      {
+        "name": "Rojo",
+        "hex": "#C32432"
+      }
+    ],
+    "sources": [
+      "https://www.abarth.es/omni/configurador",
+      "https://www.abarth.es/content/dam/abarth/ES/catalogos/catalogo-abarth-500-electrico-297X210_v4.pdf"
+    ]
   },
   {
     "id": 85,
