@@ -22480,7 +22480,7 @@ const carsData = [
     ],
     "considerations": [
       "Los 542 km anunciados por Maserati están pendientes de homologación definitiva",
-      "La disponibilidad de las pinturas puede variar por mercado y acabado",
+      "El configurador de Maserati España ofrece 11 pinturas de gama, además de la personalización Fuoriserie",
       "Química exacta de la batería MY27 pendiente de confirmación"
     ],
     "idealFor": [
@@ -22512,6 +22512,10 @@ const carsData = [
     ],
     "colors": [
       {
+        "name": "Giallo Modenese",
+        "hex": "#E8BC32"
+      },
+      {
         "name": "Bianco Astro",
         "hex": "#E1E3E5"
       },
@@ -22522,6 +22526,10 @@ const carsData = [
       {
         "name": "Verde Giada",
         "hex": "#637365"
+      },
+      {
+        "name": "Night Interaction",
+        "hex": "#282D38"
       },
       {
         "name": "Nero Assoluto",
@@ -22559,13 +22567,12 @@ const carsData = [
       "https://www.maserati.com/es/es/modelos/granturismo/granturismo-folgore",
       "https://www.km77.com/coches/maserati/granturismo/2027/estandar/folgore/granturismo-folgore/datos",
       "https://www.maserati.com/es/es/shopping-tools/configurator?modelCode=8398830",
-      "https://www.maserati.com/py/es/shopping-tools/configurator?modelCode=8398830",
       "https://ev-database.org/car/3719/Maserati-GranTurismo-Folgore",
       "https://whitebookaftersales.maserati.com/enlarged-europe-and-meia/es/whitebook/gestion-de-la-garantia/garantia-contractual-del-vehiculo-nuevo/periodo-de-validez.html"
     ],
     "dataStatus": {
       "checkedAt": "06/12/2026",
-      "status": "Gama MY27. Precio según Maserati España y km77. Peso y maletero de la ficha española de km77. Potencia, aceleración y carga rápida según Maserati. Autonomía provisional y química MY27 pendiente. Pinturas de referencia del configurador de Maserati, disponibilidad española pendiente de confirmar."
+      "status": "Gama MY27. Precio según Maserati España y km77. Peso y maletero de la ficha española de km77. Potencia, aceleración y carga rápida según Maserati. Autonomía provisional y química MY27 pendiente. Once pinturas de gama verificadas en el configurador de Maserati España."
     },
     "launchYear": 2026,
     "frunkText": "No dispone",
