@@ -137,27 +137,48 @@ if (m.versions) {
 }
 
 if(m.warranty)car.warranty=m.warranty;
-const equivalence = m.equivalence || m.homologation?.match(/equivalente a?\s*(\d+\s*cc)/i)?.[1];
+const minimumLicense = minimumMotoLicense(m);
+const equivalence = m.equivalence ||
+    (m.category === 'Cuadriciclo ligero' ? 'No aplica' :
+     minimumLicense.startsWith('AM o A1') ? '50 o 125 cc, según versión' :
+     minimumLicense.startsWith('AM') ? '50 cc · categoría equivalente' :
+     minimumLicense === 'A1' ? '125 cc · categoría equivalente' :
+     ['A2', 'A'].includes(minimumLicense) ? 'Sin equivalencia fija en cc' : null);
 const homologation = m.homologation?.replace(/\s*\(equivalente[^)]*\)/i, '') ||
     m.variant?.match(/\bL(?:1|3|6)e(?:-[A-Z0-9]+)?\b/)?.[0];
 const removableBattery = m.removableBattery == null ? null : m.removableBattery ? 'Sí' : 'No';
 const isS01 = m.brand === 'Silence' && m.model === 'S01';
+const technicalValue = (field, unit, fallback = 'No publicado') => {
+    const value = motoStat(m, field, unit, '');
+    const note = m.technicalNotes?.[field];
+    return value && note ? value + ' · ' + note : value || note || fallback;
+};
+const acceleration = (speed, field) => {
+    const value = technicalValue(field, 's', '');
+    if (value) return value;
+    const maximumSpeed = Math.max(m.topSpeedKmh ?? -1, motoMax(m, 'topSpeedKmh'));
+    return maximumSpeed > 0 && maximumSpeed < speed ? 'No alcanza ' + speed + ' km/h' : null;
+};
 car.tech = [
     ['Dimensiones', m.dimensions, 'ruler-combined'],
-    ['Altura del asiento', motoStat(m, 'seatHeightMm', 'mm'), 'ruler'],
-    ['Peso con batería', motoStat(m, 'weightKg', 'kg'), 'weight-hanging'],
-    ['Peso de la batería', m.removableBattery === false ? 'No aplica' : motoStat(m, 'batteryWeightKg', 'kg'), 'weight-hanging'],
+    ['Altura del asiento', technicalValue('seatHeightMm', 'mm'), 'ruler'],
+    ['Peso con batería', technicalValue('weightKg', 'kg'), 'weight-hanging'],
+    ['Peso de la batería', technicalValue('batteryWeightKg', 'kg', m.removableBattery === false ? 'Batería fija · peso no publicado por separado' : 'No publicado'), 'weight-hanging'],
     ['Batería extraíble', isS01 ? 'Sí · trolley' : removableBattery, 'battery-full'],
     ['Carga', m.chargeText, 'plug'],
-    ['Potencia máxima', motoStat(m, 'peakPowerKw', 'kW'), 'bolt'],
-    ['Velocidad máxima', motoStat(m, 'topSpeedKmh', 'km/h'), 'gauge-high'],
-    ['0–50 km/h', m.accelerationText?.replace(/^0[–-]50 km\/h en /, '') || motoStat(m, 'accel0050Sec', 's'), 'gauge-high'],
-    ['0–100 km/h', m.brand === 'Zero' && m.accel0100Sec != null ? motoStat(m, 'accel0100Sec', 's') + ' (prueba independiente)' : motoStat(m, 'accel0100Sec', 's'), 'stopwatch'],
+    ['Potencia máxima', technicalValue('peakPowerKw', 'kW'), 'bolt'],
+    ['Velocidad máxima', technicalValue('topSpeedKmh', 'km/h'), 'gauge-high'],
+    ['0–50 km/h', m.accelerationText?.replace(/^0[–-]50 km\/h en /, '') || acceleration(50, 'accel0050Sec'), 'gauge-high'],
+    ['0–100 km/h', m.brand === 'Zero' && m.accel0100Sec != null ? acceleration(100, 'accel0100Sec') + ' (prueba independiente)' : acceleration(100, 'accel0100Sec'), 'stopwatch'],
     ['Homologación', homologation, 'motorcycle'],
-    ['Equivalencia', m.category === 'Cuadriciclo ligero' ? 'No aplica' : equivalence, 'motorcycle'],
-    ['Carnet mínimo', minimumMotoLicense(m), 'id-card'],
+    ['Equivalencia', equivalence, 'motorcycle'],
+    ['Carnet mínimo', minimumLicense, 'id-card'],
     ['También con carnet B', motoCarLicense(m) || (m.licenses?.length ? 'No' : null), 'id-card']
 ].map(([label, value, icon]) => [label, value || 'No publicado', icon]);
+const technicalSources = (m.technicalSources || []).map(url =>
+    '<a class="text-blue-600 hover:underline" href="' + url + '" target="_blank" rel="noopener noreferrer">' +
+    new URL(url).hostname.replace(/^www\./, '') + ' ↗</a>'
+).join(' · ');
 const trimsHtml=car.trims.map(trim=>`<div class="border border-slate-200 rounded-2xl p-5 bg-white"><div class="text-xs text-blue-600 font-extrabold uppercase">${trim.name}</div><div class="text-xl font-black mt-1">${trim.price}</div><div class="text-[10px] text-slate-400">IVA incluido · Sin ayudas</div><div class="grid grid-cols-2 gap-3 mt-5 text-sm">${[['Batería',trim.battery],['Autonomía',trim.range],['Potencia',trim.power],['Velocidad máxima',trim.speed],['Carnet mínimo',trim.license],['También con carnet B',trim.carLicense],['0–50 km/h',trim.accel]].filter(([, value]) => value).map(([k,v])=>'<div><span class="text-slate-400 text-xs block">'+k+'</span><strong>'+v+'</strong></div>').join('')}</div>${trim.source ? `<a class="text-xs font-bold text-blue-600 mt-4 inline-block" href="${trim.source}" target="_blank" rel="noopener noreferrer">Ver fuente oficial ↗</a>` : ''}</div>`).join('');
 const colorsHtml=(m.colorSwatches||(m.brand==='Silence'&&m.model==='S01'?[['Blanco','#f5f5f3'],['Negro','#181818'],['Rojo','#a41f35']]:m.brand==='BMW'?[['Light White','#f5f5f3'],['Gravity Blue','#54637a'],['Spacesilver','#a9adb3']]:[['Limited Edition','#444444']])).map(([name,hex])=>`<span class="inline-flex items-center gap-3 text-sm font-medium text-slate-700"><span class="w-8 h-8 rounded-full border border-slate-300 shadow-sm" style="background:${hex}"></span>${name}</span>`).join('');
 const galleryHtml=car.images.map((img,index)=>`<button type="button" onclick="openMotoLightbox(${index})" aria-label="Ampliar fotografía ${index+1}" class="block w-full min-w-0 text-left rounded-2xl overflow-hidden bg-slate-100 aspect-[4/3] cursor-zoom-in group"><img src="${img}" alt="${car.brand} ${car.model}" class="w-full h-full ${index<3?'object-contain':'object-cover'} group-hover:scale-105 transition duration-500"></button>`).join('');
@@ -309,7 +330,7 @@ const modal=document.getElementById('modal-content');modal.innerHTML=`
 
                     <!-- PUBLICIDAD --><section><div class="text-center text-xs text-slate-400 border border-dashed border-slate-200 rounded-xl p-4">Publicidad</div></section>
 
-                    <!-- TECH --><section><div class="mb-5"><span class="text-blue-600 text-xs font-extrabold uppercase tracking-wider">Ficha técnica</span><h3 class="text-2xl font-black mt-1">Datos principales</h3></div><div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">${car.tech.map(([label,value,icon])=>'<div class="border border-slate-200 rounded-2xl p-5"><i class="fa-solid fa-'+icon+' text-blue-600 mb-3"></i><span class="text-xs text-slate-400 block">'+label+'</span><div class="font-bold mt-1">'+value+'</div></div>').join('')}</div></section>
+                    <!-- TECH --><section><div class="mb-5"><span class="text-blue-600 text-xs font-extrabold uppercase tracking-wider">Ficha técnica</span><h3 class="text-2xl font-black mt-1">Datos principales</h3></div><div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">${car.tech.map(([label,value,icon])=>'<div class="border border-slate-200 rounded-2xl p-5"><i class="fa-solid fa-'+icon+' text-blue-600 mb-3"></i><span class="text-xs text-slate-400 block">'+label+'</span><div class="font-bold mt-1">'+value+'</div></div>').join('')}</div>${technicalSources ? '<p class="mt-4 text-xs text-slate-500">Fuentes de la ficha técnica · ' + technicalSources + '</p>' : ''}</section>
 
                     <!-- WARRANTY -->
                     <section>
