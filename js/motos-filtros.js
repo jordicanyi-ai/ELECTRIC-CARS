@@ -88,8 +88,8 @@ function changeMotoSlide(i,delta,event){event?.stopPropagation();const list=wind
 
 function openMotoModal(model){
 const parts=decodeURIComponent(model).split('|');const m=motorcycles.find(x=>x.brand===parts[0]&&(x.model===parts[1]||x.versions?.some(version=>version.model===parts[1])))||motorcycles.find(x=>x.model===model);if(!m)return;window.activeMoto=m;
-const car={id:0,brand:m.brand,model:m.model,type:'Scooter',images:m.images,priceText:m.priceEur?.toLocaleString('es-ES')+' €',rangeText:m.rangeKm+' km',batteryText:m.batteryKwh+' kWh',powerText:m.powerKw+' kW',topSpeed:m.topSpeedKmh+' km/h',seats:m.seats||2,description:'Scooter eléctrico urbano equivalente a 125 cc, con batería extraíble tipo trolley. Dispone de soluciones de carga doméstica e intercambio de batería en estaciones compatibles.',idealFor:['Movilidad urbana','Batería extraíble','Carnet A1 o B con más de 3 años'],trims:[{name:'S01 · batería en propiedad',price:m.priceEur?.toLocaleString('es-ES')+' €',battery:m.batteryKwh+' kWh',range:m.rangeKm+' km WMTC',power:m.powerKw+' kW',accel:m.accel0050Sec+' s'}],warranty:{vehicle:'3 años (España)',battery:'3 años o 360 ciclos, lo que ocurra primero',capacity:'No especificada por el fabricante'},colors:[],highlights:['Batería extraíble con ruedas para facilitar el transporte.','Autonomía homologada de 133 km WMTC.','Disponible el intercambio de batería donde exista una estación compatible.'],considerations:['La batería pesa aproximadamente 41 kg.','La carga doméstica puede requerir entre 7 y 9 horas.','Las condiciones de compra y suscripción de batería son diferentes.'],dataStatus:{status:'Datos técnicos pendientes de revisión final',checkedAt:'18/11/2026'},brandUrl:'https://www.silence.eco/es',tech:[['Dimensiones',m.dimensions,'ruler-combined'],['Carga doméstica',m.chargeText,'plug'],['0–50 km/h',m.accelerationText,'gauge-high'],['Carnet','A1 / A / B (+3 años)','id-card'],['Batería extraíble','Sí · trolley','battery-full'],['Peso de la batería',m.batteryWeightKg+' kg','weight-hanging'],['Peso con batería',m.weightKg+' kg','motorcycle'],['Velocidad máxima',m.topSpeedKmh+' km/h','gauge-high'],['Homologación','L3e · equivalente 125 cc','motorcycle']]};
-if(!m.description&&m.brand!=='Silence'){car.type=m.category;car.images=m.images||[];car.description=m.brand==='BMW'?'El BMW CE 04 es un scooter eléctrico de diseño futurista pensado para desplazamientos urbanos y metropolitanos. Combina una potencia nominal de 15 kW con picos de 31 kW, alcanza los 120 km/h y anuncia hasta 130 km de autonomía. Su batería integrada de 8,9 kWh no es extraíble: se recarga conectando la moto a la corriente, con una opción de carga AC de 6,9 kW. Ofrece aceleraciones ágiles, equipamiento tecnológico y un enfoque práctico para el día a día, aunque su precio y la necesidad de disponer de un punto de carga son aspectos a valorar.':'La Zero SR/F es una moto eléctrica naked orientada a quienes buscan prestaciones y sensaciones deportivas sin renunciar a la movilidad eléctrica. Su motor entrega hasta 83 kW de potencia máxima y permite alcanzar los 200 km/h. Equipa una batería integrada de 17,3 kWh, no extraíble, y declara hasta 283 km de autonomía en ciudad; fuera de ella, especialmente a velocidades de autopista, la autonomía es inferior. Admite carga en corriente alterna y destaca por su respuesta inmediata al acelerador. Antes de elegirla conviene valorar el precio, el tipo de trayectos habituales y el acceso a un punto de carga.';car.idealFor=m.brand==='BMW'?['Ciudad','Scooter premium','Carnet A2 o A']:['Conducción deportiva','Moto naked','Carnet A'];car.trims=[{name:m.brand+' '+m.model,price:m.priceEur?.toLocaleString('es-ES')+' €',battery:m.batteryKwh+' kWh',range:m.rangeKm+' km',power:m.powerKw+' kW',accel:m.accel0050Sec?m.accel0050Sec+' s':'No disponible'}];car.warranty=m.brand==='BMW'?{vehicle:'5 años, km ilimitados',battery:'5 años o 40.000 km',capacity:'Consultar condiciones'}:{vehicle:'5 años, km ilimitados',battery:'5 años sin límite de kilometraje',capacity:'Consultar condiciones'};car.highlights=m.brand==='BMW'?['Potencia máxima de 31 kW.','Carga AC de hasta 6,9 kW opcional.']:['Potencia máxima de 83 kW.','Autonomía urbana declarada de 283 km.'];car.considerations=m.brand==='BMW'?['La batería no es extraíble.','La carga rápida AC es opcional.']:['La autonomía declarada corresponde a uso urbano.','La autonomía real depende del recorrido.'];car.brandUrl=m.source;car.tech=[...(m.brand==='Zero'?[['0–50 km/h',m.accel0050Sec+' s','gauge-high'],['0–100 km/h',m.accel0100Sec+' s (prueba independiente)','stopwatch']]:[]),['Carga',m.chargeText||'Consultar','plug'],['Velocidad máxima',m.topSpeedKmh+' km/h','gauge-high'],['Carnet',m.licenses?.join(' / ')||'Consultar','id-card'],['Batería extraíble','No','battery-full'],['Peso',m.weightKg?m.weightKg+' kg':'No disponible','weight-hanging']];}
+const car={id:0,brand:m.brand,model:m.model,type:'Scooter',images:m.images,priceText:m.priceEur?.toLocaleString('es-ES')+' €',rangeText:m.rangeKm+' km',batteryText:m.batteryKwh+' kWh',powerText:m.powerKw+' kW',topSpeed:m.topSpeedKmh+' km/h',seats:m.seats||2,description:'Scooter eléctrico urbano equivalente a 125 cc, con batería extraíble tipo trolley. Dispone de soluciones de carga doméstica e intercambio de batería en estaciones compatibles.',idealFor:['Movilidad urbana','Batería extraíble','Carnet A1 o B con más de 3 años'],trims:[{name:'S01 · batería en propiedad',price:m.priceEur?.toLocaleString('es-ES')+' €',battery:m.batteryKwh+' kWh',range:m.rangeKm+' km WMTC',power:m.powerKw+' kW',accel:m.accel0050Sec+' s'}],warranty:{vehicle:'3 años (España)',battery:'3 años o 360 ciclos, lo que ocurra primero',capacity:'No especificada por el fabricante'},colors:[],highlights:['Batería extraíble con ruedas para facilitar el transporte.','Autonomía homologada de 133 km WMTC.','Disponible el intercambio de batería donde exista una estación compatible.'],considerations:['La batería pesa aproximadamente 41 kg.','La carga doméstica puede requerir entre 7 y 9 horas.','Las condiciones de compra y suscripción de batería son diferentes.'],dataStatus:{status:'Datos técnicos pendientes de revisión final',checkedAt:'18/11/2026'},brandUrl:'https://www.silence.eco/es'};
+if(!m.description&&m.brand!=='Silence'){car.type=m.category;car.images=m.images||[];car.description=m.brand==='BMW'?'El BMW CE 04 es un scooter eléctrico de diseño futurista pensado para desplazamientos urbanos y metropolitanos. Combina una potencia nominal de 15 kW con picos de 31 kW, alcanza los 120 km/h y anuncia hasta 130 km de autonomía. Su batería integrada de 8,9 kWh no es extraíble: se recarga conectando la moto a la corriente, con una opción de carga AC de 6,9 kW. Ofrece aceleraciones ágiles, equipamiento tecnológico y un enfoque práctico para el día a día, aunque su precio y la necesidad de disponer de un punto de carga son aspectos a valorar.':'La Zero SR/F es una moto eléctrica naked orientada a quienes buscan prestaciones y sensaciones deportivas sin renunciar a la movilidad eléctrica. Su motor entrega hasta 83 kW de potencia máxima y permite alcanzar los 200 km/h. Equipa una batería integrada de 17,3 kWh, no extraíble, y declara hasta 283 km de autonomía en ciudad; fuera de ella, especialmente a velocidades de autopista, la autonomía es inferior. Admite carga en corriente alterna y destaca por su respuesta inmediata al acelerador. Antes de elegirla conviene valorar el precio, el tipo de trayectos habituales y el acceso a un punto de carga.';car.idealFor=m.brand==='BMW'?['Ciudad','Scooter premium','Carnet A2 o A']:['Conducción deportiva','Moto naked','Carnet A'];car.trims=[{name:m.brand+' '+m.model,price:m.priceEur?.toLocaleString('es-ES')+' €',battery:m.batteryKwh+' kWh',range:m.rangeKm+' km',power:m.powerKw+' kW',accel:m.accel0050Sec?m.accel0050Sec+' s':'No disponible'}];car.warranty=m.brand==='BMW'?{vehicle:'5 años, km ilimitados',battery:'5 años o 40.000 km',capacity:'Consultar condiciones'}:{vehicle:'5 años, km ilimitados',battery:'5 años sin límite de kilometraje',capacity:'Consultar condiciones'};car.highlights=m.brand==='BMW'?['Potencia máxima de 31 kW.','Carga AC de hasta 6,9 kW opcional.']:['Potencia máxima de 83 kW.','Autonomía urbana declarada de 283 km.'];car.considerations=m.brand==='BMW'?['La batería no es extraíble.','La carga rápida AC es opcional.']:['La autonomía declarada corresponde a uso urbano.','La autonomía real depende del recorrido.'];car.brandUrl=m.source;}
 if(m.brand==='BMW'&&m.model==='CE 02'){
  car.description='El BMW CE 02 es un eléctrico urbano con asiento a 750 mm y marcha atrás eléctrica. Esta ficha corresponde a la versión A1, con 6 kW nominales, 11 kW de pico y dos módulos de batería extraíbles.';
  car.idealFor=['Trayectos urbanos','Carga en enchufe doméstico','Carnet A1'];
@@ -97,8 +97,6 @@ if(m.brand==='BMW'&&m.model==='CE 02'){
  car.warranty={vehicle:'Consultar condiciones de la unidad',battery:'Consultar condiciones de la unidad',capacity:'Consultar condiciones'};
  car.highlights=['Acelera de 0 a 50 km/h en 3 segundos.','Asiento a 750 mm y marcha atrás eléctrica.'];
  car.considerations=['La variante AM tiene otras prestaciones.','El cargador de 1,5 kW es opcional.'];
- car.tech=car.tech.map(row=>row[0]==='Batería extraíble'?[row[0],'Sí, dos módulos',row[2]]:row);
- car.tech.push(['Autonomía WMTC',m.rangeKm+' km','road'],['Altura del asiento',m.seatHeightMm+' mm','ruler'],['Dimensiones',m.dimensions,'ruler-combined']);
 }
 
 if(m.description){
@@ -117,17 +115,6 @@ if(m.description){
  car.considerations=m.considerations||[];
  car.brandUrl=m.source;
  car.dataStatus={status:'Fuente oficial del fabricante o distribuidor',checkedAt:'25/11/2026'};
- car.tech=[
-  ['Homologación',m.homologation||m.variant,'motorcycle'],
-  ['Carnet',m.licenses?.join(' / '),'id-card'],
-  ['Velocidad máxima',unit(m.topSpeedKmh,'km/h'),'gauge-high'],
-  ['Potencia máxima',unit(m.peakPowerKw,'kW'),'bolt'],
-  ['Batería extraíble',m.removableBattery==null?null:m.removableBattery?'Sí':'No','battery-full'],
-  ['Carga',m.chargeText,'plug'],
-  ['Peso',unit(m.weightKg,'kg'),'weight-hanging'],
-  ['Altura del asiento',unit(m.seatHeightMm,'mm'),'ruler'],
-  ['Dimensiones',m.dimensions,'ruler-combined']
- ].filter(([,value])=>value&&value!=='No publicado');
 }
 
 if (m.versions) {
@@ -136,7 +123,6 @@ if (m.versions) {
     car.batteryText = motoStat(m, 'batteryKwh', 'kWh');
     car.powerText = motoStat(m, 'powerKw', 'kW');
     car.topSpeed = motoStat(m, 'topSpeedKmh', 'km/h');
-    car.tech = car.tech.map(row => row[0] === 'Velocidad máxima' ? [row[0], car.topSpeed, row[2]] : row);
     car.trims = m.versions.map(version => ({
         name: version.name,
         price: motoStat(version, 'priceEur', '€'),
@@ -151,12 +137,27 @@ if (m.versions) {
 }
 
 if(m.warranty)car.warranty=m.warranty;
-car.tech=car.tech.map(row=>row[0]==='Carnet'?['Carnet mínimo',minimumMotoLicense(m),'id-card']:row);
-const carLicense = motoCarLicense(m);
-if (carLicense) {
-    const licenseIndex = car.tech.findIndex(([label]) => label === 'Carnet mínimo');
-    car.tech.splice(licenseIndex + 1, 0, ['También con carnet B', carLicense, 'id-card']);
-}
+const equivalence = m.equivalence || m.homologation?.match(/equivalente a?\s*(\d+\s*cc)/i)?.[1];
+const homologation = m.homologation?.replace(/\s*\(equivalente[^)]*\)/i, '') ||
+    m.variant?.match(/\bL(?:1|3|6)e(?:-[A-Z0-9]+)?\b/)?.[0];
+const removableBattery = m.removableBattery == null ? null : m.removableBattery ? 'Sí' : 'No';
+const isS01 = m.brand === 'Silence' && m.model === 'S01';
+car.tech = [
+    ['Dimensiones', m.dimensions, 'ruler-combined'],
+    ['Altura del asiento', motoStat(m, 'seatHeightMm', 'mm'), 'ruler'],
+    ['Peso con batería', motoStat(m, 'weightKg', 'kg'), 'weight-hanging'],
+    ['Peso de la batería', m.removableBattery === false ? 'No aplica' : motoStat(m, 'batteryWeightKg', 'kg'), 'weight-hanging'],
+    ['Batería extraíble', isS01 ? 'Sí · trolley' : removableBattery, 'battery-full'],
+    ['Carga', m.chargeText, 'plug'],
+    ['Potencia máxima', motoStat(m, 'peakPowerKw', 'kW'), 'bolt'],
+    ['Velocidad máxima', motoStat(m, 'topSpeedKmh', 'km/h'), 'gauge-high'],
+    ['0–50 km/h', m.accelerationText?.replace(/^0[–-]50 km\/h en /, '') || motoStat(m, 'accel0050Sec', 's'), 'gauge-high'],
+    ['0–100 km/h', m.brand === 'Zero' && m.accel0100Sec != null ? motoStat(m, 'accel0100Sec', 's') + ' (prueba independiente)' : motoStat(m, 'accel0100Sec', 's'), 'stopwatch'],
+    ['Homologación', homologation, 'motorcycle'],
+    ['Equivalencia', m.category === 'Cuadriciclo ligero' ? 'No aplica' : equivalence, 'motorcycle'],
+    ['Carnet mínimo', minimumMotoLicense(m), 'id-card'],
+    ['También con carnet B', motoCarLicense(m) || (m.licenses?.length ? 'No' : null), 'id-card']
+].map(([label, value, icon]) => [label, value || 'No publicado', icon]);
 const trimsHtml=car.trims.map(trim=>`<div class="border border-slate-200 rounded-2xl p-5 bg-white"><div class="text-xs text-blue-600 font-extrabold uppercase">${trim.name}</div><div class="text-xl font-black mt-1">${trim.price}</div><div class="text-[10px] text-slate-400">IVA incluido · Sin ayudas</div><div class="grid grid-cols-2 gap-3 mt-5 text-sm">${[['Batería',trim.battery],['Autonomía',trim.range],['Potencia',trim.power],['Velocidad máxima',trim.speed],['Carnet mínimo',trim.license],['También con carnet B',trim.carLicense],['0–50 km/h',trim.accel]].filter(([, value]) => value).map(([k,v])=>'<div><span class="text-slate-400 text-xs block">'+k+'</span><strong>'+v+'</strong></div>').join('')}</div>${trim.source ? `<a class="text-xs font-bold text-blue-600 mt-4 inline-block" href="${trim.source}" target="_blank" rel="noopener noreferrer">Ver fuente oficial ↗</a>` : ''}</div>`).join('');
 const colorsHtml=(m.colorSwatches||(m.brand==='Silence'&&m.model==='S01'?[['Blanco','#f5f5f3'],['Negro','#181818'],['Rojo','#a41f35']]:m.brand==='BMW'?[['Light White','#f5f5f3'],['Gravity Blue','#54637a'],['Spacesilver','#a9adb3']]:[['Limited Edition','#444444']])).map(([name,hex])=>`<span class="inline-flex items-center gap-3 text-sm font-medium text-slate-700"><span class="w-8 h-8 rounded-full border border-slate-300 shadow-sm" style="background:${hex}"></span>${name}</span>`).join('');
 const galleryHtml=car.images.map((img,index)=>`<button type="button" onclick="openMotoLightbox(${index})" aria-label="Ampliar fotografía ${index+1}" class="block w-full min-w-0 text-left rounded-2xl overflow-hidden bg-slate-100 aspect-[4/3] cursor-zoom-in group"><img src="${img}" alt="${car.brand} ${car.model}" class="w-full h-full ${index<3?'object-contain':'object-cover'} group-hover:scale-105 transition duration-500"></button>`).join('');
