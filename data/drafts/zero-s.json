@@ -1,0 +1,43 @@
+{
+  "brand": "Zero",
+  "model": "S",
+  "category": "Naked",
+  "variant": "ZF14.4 · 11 kW",
+  "homologation": null,
+  "equivalence": "125 cc · categoría equivalente",
+  "licenses": [
+    "A1",
+    "A2",
+    "A",
+    "B"
+  ],
+  "priceEur": null,
+  "rangeKm": 248,
+  "rangeCycle": "Ciudad; 162 km combinados con autopista a 113 km/h",
+  "batteryKwh": 14.4,
+  "batteryChemistry": null,
+  "batteryWeightKg": null,
+  "removableBattery": false,
+  "powerKw": 11,
+  "peakPowerKw": 45,
+  "topSpeedKmh": 139,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "weightKg": null,
+  "seatHeightMm": 787,
+  "dimensions": null,
+  "chargeText": null,
+  "warranty": null,
+  "colors": [],
+  "description": "Naked A1 con batería fija y una referencia de autonomía para ciudad y autopista.",
+  "source": "https://zeromotorcycles.com/es-es/model/zero-s-2025",
+  "gallerySource": "https://zeromotorcycles.com/es-es/model/zero-s-2025",
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Confirmar PVP español al contado con IVA y sin ayudas.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

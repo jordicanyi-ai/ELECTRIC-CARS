@@ -1,0 +1,42 @@
+{
+  "brand": "Vmoto",
+  "model": "CPX Explorer",
+  "category": "Scooter",
+  "variant": null,
+  "homologation": null,
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": 5475,
+  "rangeKm": null,
+  "rangeCycle": null,
+  "batteryKwh": 6.6,
+  "batteryChemistry": null,
+  "batteryWeightKg": null,
+  "removableBattery": true,
+  "powerKw": 7,
+  "peakPowerKw": 8,
+  "topSpeedKmh": null,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "weightKg": null,
+  "seatHeightMm": 760,
+  "dimensions": "2.125 × 750 × 1.520 mm",
+  "chargeText": "5 h por módulo de serie; opción de 6,6 kW.",
+  "warranty": null,
+  "colors": [],
+  "description": "Escúter con carrocería específica y doble batería extraíble.",
+  "source": "https://vmoto.com/es/models/cpx-explorer",
+  "gallerySource": "https://vmoto.com/es/models/cpx-explorer",
+  "technicalNotes": {
+    "weightKg": "112 kg sin baterías."
+  },
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Vmoto muestra 105 y 115 km/h en versiones de su web. Confirmar el dato de la unidad española.",
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "brand": "Talaria",
+  "model": "Sting R",
+  "category": "Enduro",
+  "variant": "L3e · verificar tarifa de variante",
+  "homologation": "L3e",
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": 5590,
+  "rangeKm": 85,
+  "rangeCycle": "Declarada por Talaria Iberia en su ficha de prensa",
+  "batteryKwh": 2.7,
+  "batteryChemistry": null,
+  "batteryWeightKg": null,
+  "removableBattery": true,
+  "powerKw": null,
+  "peakPowerKw": 9,
+  "topSpeedKmh": 85,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "weightKg": 68,
+  "seatHeightMm": null,
+  "dimensions": null,
+  "chargeText": null,
+  "warranty": null,
+  "colors": [],
+  "description": "Enduro ligera para uso mixto en la variante L3e matriculable.",
+  "source": "https://talariaiberia.eu/products/talaria-sting-r-version-l1e-49cc-version-l3e-125cc",
+  "gallerySource": "https://talariaiberia.eu/products/talaria-sting-r-version-l1e-49cc-version-l3e-125cc",
+  "technicalSources": [
+    "https://talariaiberia.eu/pages/press-media"
+  ],
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "brand": "Zero",
+  "model": "XE",
+  "category": "Enduro",
+  "variant": "MY2026",
+  "homologation": null,
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": 6715,
+  "rangeKm": 100,
+  "rangeCycle": "Declarada por Zero; confirmar ciclo europeo",
+  "batteryKwh": 4.3,
+  "batteryChemistry": null,
+  "batteryWeightKg": null,
+  "removableBattery": true,
+  "powerKw": null,
+  "peakPowerKw": 15.5,
+  "topSpeedKmh": 85,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "weightKg": null,
+  "seatHeightMm": null,
+  "dimensions": null,
+  "chargeText": "5 h del 0 al 95 % en enchufe",
+  "warranty": null,
+  "colors": [],
+  "description": "Enduro eléctrica de asiento alto y batería extraíble para cargar fuera de la moto.",
+  "source": "https://zeromotorcycles.com/es-es/model/zero-xe-2026",
+  "gallerySource": "https://zeromotorcycles.com/es-es/model/zero-xe-2026",
+  "technicalSources": [
+    "https://zeromotorcycles.com/model/zero-xe-2026"
+  ],
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

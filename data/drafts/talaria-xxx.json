@@ -1,0 +1,41 @@
+{
+  "brand": "Talaria",
+  "model": "xXx",
+  "category": "Enduro",
+  "variant": "TL2500 · L3e",
+  "homologation": "L3e",
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": 4490,
+  "rangeKm": null,
+  "rangeCycle": null,
+  "batteryKwh": 2.4,
+  "batteryChemistry": null,
+  "batteryWeightKg": null,
+  "removableBattery": true,
+  "powerKw": null,
+  "peakPowerKw": null,
+  "topSpeedKmh": 70,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "weightKg": 58,
+  "seatHeightMm": 805,
+  "dimensions": "1.850 × 770 × 1.080 mm",
+  "chargeText": null,
+  "warranty": null,
+  "colors": [],
+  "description": "Moto eléctrica ligera con configuración L3e para carretera y uso urbano.",
+  "source": "https://talariaiberia.eu/products/talaria-xxx-l3e",
+  "gallerySource": "https://talariaiberia.eu/products/talaria-xxx-l3e",
+  "technicalSources": [
+    "https://electriko.es/wp-content/uploads/2025/06/Talaria-XXX-L3e.pdf#page=1"
+  ],
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

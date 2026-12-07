@@ -1,0 +1,41 @@
+{
+  "brand": "Velca",
+  "model": "Calima S",
+  "category": "Scooter",
+  "variant": null,
+  "homologation": null,
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": 3690,
+  "rangeKm": 130,
+  "rangeCycle": "Declarada por Velca",
+  "batteryKwh": 4.32,
+  "batteryChemistry": null,
+  "batteryWeightKg": 22,
+  "removableBattery": true,
+  "powerKw": null,
+  "peakPowerKw": null,
+  "topSpeedKmh": 95,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "weightKg": 84,
+  "seatHeightMm": null,
+  "dimensions": "1.902 × 680 × 1.140 mm",
+  "chargeText": null,
+  "warranty": null,
+  "colors": [],
+  "description": "Escúter urbano con batería CATL extraíble y frenos ABS.",
+  "source": "https://www.velcamotor.com/velca-calima-s",
+  "gallerySource": "https://www.velcamotor.com/velca-calima-s",
+  "technicalNotes": {
+    "topSpeedKmh": "95 km/h GPS; 99 km/h de marcador."
+  },
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

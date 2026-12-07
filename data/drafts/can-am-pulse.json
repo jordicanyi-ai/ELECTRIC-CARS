@@ -1,0 +1,42 @@
+{
+  "brand": "Can-Am",
+  "model": "Pulse",
+  "category": "Naked",
+  "variant": "MY26 · versión de 35 kW",
+  "homologation": null,
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": 13199,
+  "rangeKm": 130,
+  "rangeCycle": "WMTC combinado",
+  "batteryKwh": 8.9,
+  "batteryChemistry": null,
+  "batteryWeightKg": null,
+  "removableBattery": false,
+  "powerKw": 20,
+  "peakPowerKw": 35,
+  "topSpeedKmh": 129,
+  "accel0050Sec": null,
+  "accel0100Sec": 3.8,
+  "weightKg": null,
+  "seatHeightMm": null,
+  "dimensions": null,
+  "chargeText": "CA hasta 6,6 kW",
+  "warranty": null,
+  "colors": [],
+  "description": "Naked urbana con regeneración activa y cargador a bordo de 6,6 kW.",
+  "source": "https://can-am.brp.com/on-road/es/es/modelos.html",
+  "gallerySource": "https://can-am.brp.com/on-road/es/es/modelos.html",
+  "technicalSources": [
+    "https://can-am.brp.com/content/dam/global/emea/can-am-on-road/my26/spec-books/ONRD-2WV-MY26-SpecBook-EN-LR.pdf#page=10"
+  ],
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Existe una variante de 11 kW. El precio de acceso y la ficha de 35 kW requieren cotejo por versión.",
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "brand": "Nerva",
+  "model": "Spark",
+  "category": "Scooter",
+  "variant": "L3e · precio de esta versión",
+  "homologation": null,
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": 2595,
+  "rangeKm": 100,
+  "rangeCycle": "Modo ECO, versión L3e",
+  "batteryKwh": 3.5,
+  "batteryChemistry": "LFP",
+  "batteryWeightKg": null,
+  "removableBattery": true,
+  "powerKw": 5,
+  "peakPowerKw": 7.6,
+  "topSpeedKmh": 95,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "weightKg": null,
+  "seatHeightMm": null,
+  "dimensions": null,
+  "chargeText": null,
+  "warranty": {
+    "vehicle": null,
+    "battery": "5 años anunciados por Nerva; confirmar condiciones de la versión."
+  },
+  "colors": [],
+  "description": "Escúter urbano compacto con batería extraíble BYD Blade. La gama también incluye una versión L1e de 45 km/h.",
+  "source": "https://nerva.eco/nerva-spark",
+  "gallerySource": "https://nerva.eco/nerva-spark",
+  "technicalSources": [
+    "https://nerva.eco/modelos"
+  ],
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "La versión L1e parte de 2.095 €, con 80 km declarados. Confirmar capacidad exacta por versión antes de publicar la tabla de gama.",
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

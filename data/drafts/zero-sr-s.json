@@ -1,0 +1,40 @@
+{
+  "brand": "Zero",
+  "model": "SR/S",
+  "category": "Sport turismo",
+  "variant": null,
+  "homologation": null,
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": null,
+  "rangeKm": 251,
+  "rangeCycle": "Ciudad; 166 km combinados con autopista a 113 km/h",
+  "batteryKwh": null,
+  "batteryChemistry": null,
+  "batteryWeightKg": null,
+  "removableBattery": false,
+  "powerKw": null,
+  "peakPowerKw": 82,
+  "topSpeedKmh": 200,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "weightKg": null,
+  "seatHeightMm": null,
+  "dimensions": null,
+  "chargeText": null,
+  "warranty": null,
+  "colors": [],
+  "description": "Sport turismo carenada para desplazamientos rápidos y carretera.",
+  "source": "https://zeromotorcycle.eu/en/motorcycle/srs/",
+  "gallerySource": "https://zeromotorcycle.eu/en/motorcycle/srs/",
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Confirmar año, batería exacta, tarifa y disponibilidad de la versión española.",
+      "Confirmar PVP español al contado con IVA y sin ayudas.",
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

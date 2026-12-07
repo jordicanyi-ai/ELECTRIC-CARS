@@ -1,0 +1,42 @@
+{
+  "brand": "Velca",
+  "model": "One",
+  "category": "Scooter",
+  "variant": null,
+  "homologation": null,
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": 6290,
+  "rangeKm": 220,
+  "rangeCycle": "Declarada a 65 km/h de media según manual",
+  "batteryKwh": 8.2,
+  "batteryChemistry": "NMC",
+  "batteryWeightKg": 46.9,
+  "removableBattery": false,
+  "powerKw": null,
+  "peakPowerKw": null,
+  "topSpeedKmh": 125,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "weightKg": null,
+  "seatHeightMm": null,
+  "dimensions": "1.950 × 790 × 1.075 mm",
+  "chargeText": null,
+  "warranty": null,
+  "colors": [],
+  "description": "Maxiescúter A1 con batería CATL y autonomía comunicada para una velocidad media concreta.",
+  "source": "https://www.velcamotor.com/one",
+  "gallerySource": "https://www.velcamotor.com/one",
+  "technicalSources": [
+    "https://www.velcamotor.com/web/content/7356?download=true&unique=b85c38dd31f9d6b0cb88ee33b972014bff533885#page=23"
+  ],
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "125 km/h por GPS; confirmar potencia pico y peso total de la versión MY25.",
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

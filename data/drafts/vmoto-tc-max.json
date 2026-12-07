@@ -1,0 +1,44 @@
+{
+  "brand": "Vmoto",
+  "model": "TC Max",
+  "category": "Naked",
+  "variant": null,
+  "homologation": null,
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": 3950,
+  "rangeKm": 92,
+  "rangeCycle": "Declarada por Vmoto; confirmar configuración de baterías",
+  "batteryKwh": 3.24,
+  "batteryChemistry": null,
+  "batteryWeightKg": null,
+  "removableBattery": true,
+  "powerKw": 3.9,
+  "peakPowerKw": 5.1,
+  "topSpeedKmh": 95,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "weightKg": null,
+  "seatHeightMm": 805,
+  "dimensions": "1.982 × 744 × 1.044 mm",
+  "chargeText": null,
+  "warranty": null,
+  "colors": [],
+  "description": "Naked de estilo café racer, con batería extraíble y transmisión por correa.",
+  "source": "https://vmoto.com/es/models/tcmax",
+  "gallerySource": "https://vmoto.com/es/models/tcmax",
+  "technicalNotes": {
+    "weightKg": "79 kg sin batería."
+  },
+  "technicalSources": [
+    "https://vmoto.com/models/tcmax-2"
+  ],
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

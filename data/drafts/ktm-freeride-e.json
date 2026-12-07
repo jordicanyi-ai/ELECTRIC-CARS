@@ -1,0 +1,42 @@
+{
+  "brand": "KTM",
+  "model": "Freeride E",
+  "category": "Enduro",
+  "variant": "MY2027",
+  "homologation": null,
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": 10595,
+  "rangeKm": null,
+  "rangeCycle": null,
+  "batteryKwh": 5.5,
+  "batteryChemistry": null,
+  "batteryWeightKg": null,
+  "removableBattery": true,
+  "powerKw": 8.3,
+  "peakPowerKw": 19.2,
+  "topSpeedKmh": 95,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "weightKg": 112,
+  "seatHeightMm": 910,
+  "dimensions": null,
+  "chargeText": null,
+  "warranty": null,
+  "colors": [],
+  "description": "Enduro eléctrica ligera, con asiento alto y entrega de potencia ajustable.",
+  "source": "https://www.ktm.com/es-es/models/electric/freeride/2027-ktm-freeridee.html",
+  "gallerySource": "https://www.ktm.com/es-es/models/electric/freeride/2027-ktm-freeridee.html",
+  "technicalSources": [
+    "https://www.ktm.com/es-es/models/electric/freeride/2027-ktm-freeridee/especificaciones-tecnicas.html",
+    "https://enduro21.com/es/news/la-ktm-freeride-e-2027-ya-tiene-precio-en-espana-10-595-euros"
+  ],
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "brand": "Zero",
+  "model": "DSR/X",
+  "category": "Trail",
+  "variant": null,
+  "homologation": null,
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": null,
+  "rangeKm": 288,
+  "rangeCycle": "Ciudad; 172 km con uso combinado a mayor velocidad según comparador oficial",
+  "batteryKwh": 17.3,
+  "batteryChemistry": null,
+  "batteryWeightKg": null,
+  "removableBattery": false,
+  "powerKw": null,
+  "peakPowerKw": 75,
+  "topSpeedKmh": 180,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "weightKg": 247,
+  "seatHeightMm": null,
+  "dimensions": null,
+  "chargeText": "CA 6,6 kW integrada",
+  "warranty": null,
+  "colors": [],
+  "description": "Trail de gran batería con cargador integrado de 6,6 kW.",
+  "source": "https://zeromotorcycles.com/model/zero-dsrx",
+  "gallerySource": "https://zeromotorcycles.com/model/zero-dsrx",
+  "technicalSources": [
+    "https://zeromotorcycles.com/model-comparison"
+  ],
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Confirmar PVP español al contado con IVA y sin ayudas.",
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

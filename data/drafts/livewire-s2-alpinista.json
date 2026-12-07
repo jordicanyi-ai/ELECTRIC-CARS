@@ -1,0 +1,38 @@
+{
+  "brand": "LiveWire",
+  "model": "S2 Alpinista",
+  "category": "Naked",
+  "variant": null,
+  "homologation": null,
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": 13500,
+  "rangeKm": 194,
+  "rangeCycle": "Ciudad, declarado por LiveWire",
+  "batteryKwh": 10.5,
+  "batteryChemistry": null,
+  "batteryWeightKg": null,
+  "removableBattery": false,
+  "powerKw": null,
+  "peakPowerKw": 63,
+  "topSpeedKmh": 158,
+  "accel0050Sec": null,
+  "accel0100Sec": 3,
+  "weightKg": 197,
+  "seatHeightMm": null,
+  "dimensions": null,
+  "chargeText": "Admite recarga CA de nivel 1 y 2.",
+  "warranty": null,
+  "colors": [],
+  "description": "Naked de asfalto con ruedas de 17 pulgadas y posición de conducción erguida.",
+  "source": "https://www.livewire.com/es-es/s2-alpinista-electric-motorcycle",
+  "gallerySource": "https://www.livewire.com/es-es/s2-alpinista-electric-motorcycle",
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

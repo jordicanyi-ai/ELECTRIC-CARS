@@ -1,0 +1,46 @@
+{
+  "brand": "Nerva",
+  "model": "Exe",
+  "category": "Scooter",
+  "variant": null,
+  "homologation": null,
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": 5990,
+  "rangeKm": 105,
+  "rangeCycle": "WMTC fase 3; 150 km declarados en ECO",
+  "batteryKwh": 5.76,
+  "batteryChemistry": "LFP",
+  "batteryWeightKg": null,
+  "removableBattery": false,
+  "powerKw": 9,
+  "peakPowerKw": 12,
+  "topSpeedKmh": 125,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "weightKg": 202,
+  "seatHeightMm": 800,
+  "dimensions": "2.227 × 786 × 1.291 mm",
+  "chargeText": null,
+  "warranty": {
+    "vehicle": null,
+    "battery": "5 años anunciados por Nerva; confirmar condiciones de la versión."
+  },
+  "colors": [],
+  "description": "Maxiescúter de enfoque interurbano con batería BYD de química LFP.",
+  "source": "https://nerva.eco/modeloExe",
+  "gallerySource": "https://nerva.eco/modeloExe",
+  "technicalSources": [
+    "https://nerva.eco/modelos",
+    "https://nerva.eco/click-and-collect"
+  ],
+  "priceNote": "PVP web sin los 230 € de matriculación indicados por Nerva.",
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

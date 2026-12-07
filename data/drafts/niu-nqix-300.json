@@ -1,0 +1,44 @@
+{
+  "brand": "NIU",
+  "model": "NQiX 300",
+  "category": "Scooter",
+  "variant": null,
+  "homologation": "L3e",
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": 3599,
+  "rangeKm": 120,
+  "rangeCycle": "110–120 km declarados para la configuración española consultada",
+  "batteryKwh": 4.032,
+  "batteryChemistry": null,
+  "batteryWeightKg": 30.8,
+  "removableBattery": true,
+  "powerKw": null,
+  "peakPowerKw": 3.6,
+  "topSpeedKmh": 80,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "weightKg": null,
+  "seatHeightMm": null,
+  "dimensions": null,
+  "chargeText": null,
+  "warranty": null,
+  "colors": [],
+  "description": "Escúter A1 con dos módulos extraíbles y enfoque urbano.",
+  "source": "https://global.niu.com/es/product/NQiX-300",
+  "gallerySource": "https://global.niu.com/es/product/NQiX-300",
+  "technicalNotes": {
+    "batteryWeightKg": "15,4 kg por módulo"
+  },
+  "technicalSources": [
+    "https://global.niu.com/es/blog/riding-smart-how-to-get-the-most-range-from-your-niu-nqix-series"
+  ],
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

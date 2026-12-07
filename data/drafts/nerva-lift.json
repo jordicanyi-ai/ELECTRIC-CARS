@@ -1,0 +1,46 @@
+{
+  "brand": "Nerva",
+  "model": "Lift",
+  "category": "Scooter",
+  "variant": null,
+  "homologation": null,
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": 4690,
+  "rangeKm": 130,
+  "rangeCycle": "Modo ECO; 90 km Normal y 70 km Sport",
+  "batteryKwh": 4.15,
+  "batteryChemistry": "LFP",
+  "batteryWeightKg": null,
+  "removableBattery": false,
+  "powerKw": 6,
+  "peakPowerKw": 9.1,
+  "topSpeedKmh": 100,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "weightKg": 170,
+  "seatHeightMm": 800,
+  "dimensions": "1.990 × 810 × 1.165 mm",
+  "chargeText": null,
+  "warranty": {
+    "vehicle": null,
+    "battery": "5 años anunciados por Nerva; confirmar condiciones de la versión."
+  },
+  "colors": [],
+  "description": "Escúter urbano con batería BYD Blade y hasta 100 km/h declarados.",
+  "source": "https://nerva.eco/nerva-lift",
+  "gallerySource": "https://nerva.eco/nerva-lift",
+  "technicalSources": [
+    "https://nerva.eco/modelos",
+    "https://nerva.eco/click-and-collect"
+  ],
+  "priceNote": "PVP web sin los 230 € de matriculación indicados por Nerva.",
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

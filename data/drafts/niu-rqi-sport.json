@@ -33,7 +33,8 @@
   "batteryChemistry": null,
   "technicalNotes": {
     "batteryWeightKg": "23 kg por módulo",
-    "accel0050Sec": "Con modo Ultraboost"
+    "accel0050Sec": "Con modo Ultraboost",
+    "batteryChemistry": "Iones de litio; familia química de las celdas no especificada."
   },
   "description": "La RQi Sport es una naked eléctrica para quien prefiere la postura y el tacto de una moto a los de un escúter. Su motor central alcanza 8,7 kW de pico y la moto llega a 110 km/h. Lleva dos baterías extraíbles, frenos Brembo, ABS de doble canal y control de tracción. Cada batería pesa 23 kg, un dato a tener en cuenta si hay que subirlas por escaleras.",
   "highlights": [
@@ -68,8 +69,13 @@
     "status": "Borrador",
     "checkedAt": "2026-12-07",
     "pending": [
-      "Seleccionar, descargar y verificar ocho fotos de la galería oficial.",
-      "Confirmar química de las celdas, condiciones detalladas de garantía y tiempo de 0–100 km/h."
+      "Faltan cinco imágenes para una galería de ocho. Hay tres candidatas oficiales accesibles.",
+      "Confirmar química de celdas, condiciones detalladas de garantía y tiempo de 0–100 km/h."
     ]
-  }
+  },
+  "photoCandidates": [
+    "https://cdn.sanity.io/images/cd9iwvgl/production/859a2c21d3a0cef76e24663da7bb13edc2978e1b-3840x3840.png?w=1200",
+    "https://cdn.sanity.io/images/cd9iwvgl/production/b842e1485c5ebe378c1e53ee10ba7d3f9caa1dde-8612x8612.png?w=1200",
+    "https://cdn.sanity.io/images/cd9iwvgl/production/5a3ac45473ccb7defbb6c0f314f97b3a25d406aa-8000x8000.png?w=1200"
+  ]
 }

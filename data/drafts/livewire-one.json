@@ -1,0 +1,41 @@
+{
+  "brand": "LiveWire",
+  "model": "ONE",
+  "category": "Naked",
+  "variant": null,
+  "homologation": null,
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": 15090,
+  "rangeKm": 235,
+  "rangeCycle": "Ciudad; 153 km combinados a 88 km/h",
+  "batteryKwh": 15.4,
+  "batteryChemistry": null,
+  "batteryWeightKg": null,
+  "removableBattery": false,
+  "powerKw": null,
+  "peakPowerKw": 75,
+  "topSpeedKmh": 177,
+  "accel0050Sec": null,
+  "accel0100Sec": 3,
+  "weightKg": 255,
+  "seatHeightMm": null,
+  "dimensions": null,
+  "chargeText": "CA y carga rápida CC",
+  "warranty": null,
+  "colors": [],
+  "description": "Naked de mayor batería que la familia S2 y con carga rápida en corriente continua.",
+  "source": "https://www.livewire.com/es-es/livewire-one-electric-motorcycle",
+  "gallerySource": "https://www.livewire.com/es-es/livewire-one-electric-motorcycle",
+  "technicalSources": [
+    "https://www.livewire.com/es-es/locations/livewire-barcelona"
+  ],
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

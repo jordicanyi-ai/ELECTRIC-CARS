@@ -1,0 +1,49 @@
+{
+  "brand": "Nerva",
+  "model": "Cargo",
+  "category": "Scooter",
+  "variant": null,
+  "homologation": null,
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": 5590,
+  "rangeKm": 140,
+  "rangeCycle": "Modo ECO; 105 km Normal y 70 km Sport",
+  "batteryKwh": 5.22,
+  "batteryChemistry": "LFP",
+  "batteryWeightKg": null,
+  "removableBattery": false,
+  "powerKw": 6,
+  "peakPowerKw": 10,
+  "topSpeedKmh": 110,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "weightKg": null,
+  "seatHeightMm": null,
+  "dimensions": null,
+  "chargeText": null,
+  "warranty": {
+    "vehicle": null,
+    "battery": "5 años anunciados por Nerva; confirmar condiciones de la versión."
+  },
+  "colors": [],
+  "description": "Escúter de trabajo con configuración de carga y velocidad configurable.",
+  "source": "https://nerva.eco/modeloCargo",
+  "gallerySource": "https://nerva.eco/modeloCargo",
+  "technicalNotes": {
+    "topSpeedKmh": "Configurable según versión."
+  },
+  "technicalSources": [
+    "https://nerva.eco/modelos",
+    "https://nerva.eco/click-and-collect"
+  ],
+  "priceNote": "PVP web sin los 230 € de matriculación indicados por Nerva.",
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

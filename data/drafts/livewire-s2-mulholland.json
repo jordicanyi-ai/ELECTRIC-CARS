@@ -1,0 +1,38 @@
+{
+  "brand": "LiveWire",
+  "model": "S2 Mulholland",
+  "category": "Cruiser",
+  "variant": null,
+  "homologation": null,
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": 12490,
+  "rangeKm": 194,
+  "rangeCycle": "Ciudad; 146 km combinados a 88 km/h según ficha de producto",
+  "batteryKwh": 10.5,
+  "batteryChemistry": null,
+  "batteryWeightKg": null,
+  "removableBattery": false,
+  "powerKw": null,
+  "peakPowerKw": 63,
+  "topSpeedKmh": 159,
+  "accel0050Sec": null,
+  "accel0100Sec": 3.3,
+  "weightKg": 196,
+  "seatHeightMm": 806,
+  "dimensions": null,
+  "chargeText": "Admite recarga CA de nivel 1 y 2.",
+  "warranty": null,
+  "colors": [],
+  "description": "Cruiser eléctrica con asiento bajo y motor de 63 kW.",
+  "source": "https://www.livewire.com/es-es/s2-mulholland-electric-motorcycle",
+  "gallerySource": "https://www.livewire.com/es-es/s2-mulholland-electric-motorcycle",
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

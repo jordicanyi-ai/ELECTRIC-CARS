@@ -31,7 +31,10 @@
   "weightKg": null,
   "chargeText": "4 h 45 min según la ficha comercial de NEXT.",
   "technicalNotes": {
-    "weightKg": "Por confirmar. La ficha comercial indica 118 kg como MRO; el registro suizo de la V5 NX2 indica 248 kg en orden de marcha."
+    "weightKg": "Por confirmar. La ficha comercial indica 118 kg como MRO; el registro suizo de la V5 NX2 indica 248 kg en orden de marcha.",
+    "batteryChemistry": "Iones de litio. NEXT identifica a SVOLT como proveedor; la química exacta queda pendiente.",
+    "accel0100Sec": "El manual indica 7,5 s en una medición rotulada 1–100 km/h.",
+    "chargeText": "Conector tipo 2 según NEXT."
   },
   "description": "La NX² es el maxiescúter eléctrico de NEXT para combinar ciudad y rondas. Su motor entrega 10 kW nominales y 15 kW de pico, con una velocidad máxima declarada de 130 km/h. La batería fija de 8,64 kWh se carga conectando la moto, una diferencia importante si se aparca lejos de un punto de carga.",
   "highlights": [
@@ -56,17 +59,19 @@
   ],
   "gallerySource": "https://wearenextmotors.com/products/nx2",
   "photoCandidates": [
-    "https://cdn.shopify.com/s/files/1/0692/9678/3603/files/NX2ELECTRICA.png?v=1753954365",
     "https://cdn.shopify.com/s/files/1/0692/9678/3603/files/NEXT_NX2_3_4_DCH_1.png?v=1744894689",
-    "https://cdn.shopify.com/s/files/1/0692/9678/3603/files/NEXTNX2Detalleconectorcargando.png?v=1744894689"
+    "https://wearenextmotors.com/cdn/shop/files/NEXT_NX2_3.4FRONTNEGRA_2025_Negras.png?v=1741871658",
+    "https://wearenextmotors.com/cdn/shop/files/NX2C_2431e27a-8181-4ce9-8757-23835b5977d8.jpg?v=1729502340",
+    "https://cdn.shopify.com/s/files/1/0692/9678/3603/files/NEXTNX2Detalleconectorcargando.png?v=1744894689",
+    "https://wearenextmotors.com/cdn/shop/files/baner_NX2.jpg?v=1726476199"
   ],
   "rankingThumbnail": "/img/ranking/motos/next-v5-miniatura.webp",
   "review": {
     "status": "Borrador",
     "checkedAt": "2026-12-07",
     "pending": [
-      "Confirmar peso, colores disponibles, química de la batería y cifras de aceleración para la versión comercial española.",
-      "Completar ocho fotos oficiales con exteriores y detalles de puesto de conducción."
+      "Confirmar peso para la unidad española, colores y química específica.",
+      "Completar la galería de ocho fotos. Hay cinco candidatas oficiales accesibles."
     ]
   }
 }

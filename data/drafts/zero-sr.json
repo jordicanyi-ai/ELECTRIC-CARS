@@ -1,0 +1,40 @@
+{
+  "brand": "Zero",
+  "model": "SR",
+  "category": "Naked",
+  "variant": "Ficha europea ZF14.4",
+  "homologation": null,
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": null,
+  "rangeKm": 251,
+  "rangeCycle": "Ciudad; 166 km combinados con autopista a 113 km/h",
+  "batteryKwh": 14.4,
+  "batteryChemistry": null,
+  "batteryWeightKg": null,
+  "removableBattery": false,
+  "powerKw": null,
+  "peakPowerKw": 55,
+  "topSpeedKmh": 167,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "weightKg": null,
+  "seatHeightMm": null,
+  "dimensions": null,
+  "chargeText": null,
+  "warranty": null,
+  "colors": [],
+  "description": "Naked eléctrica que amplía las prestaciones de la Zero S.",
+  "source": "https://www.zeromotorcycle.eu/en/motorcycle/sr/",
+  "gallerySource": "https://www.zeromotorcycle.eu/en/motorcycle/sr/",
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Confirmar año y tarifa vigentes en la red española.",
+      "Confirmar PVP español al contado con IVA y sin ayudas.",
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "brand": "Zero",
+  "model": "FXE",
+  "category": "Supermotard",
+  "variant": null,
+  "homologation": null,
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": null,
+  "rangeKm": 169,
+  "rangeCycle": "Ciudad; 95 km a velocidad alta según ficha",
+  "batteryKwh": 7.2,
+  "batteryChemistry": null,
+  "batteryWeightKg": null,
+  "removableBattery": false,
+  "powerKw": null,
+  "peakPowerKw": 34,
+  "topSpeedKmh": 137,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "weightKg": 140,
+  "seatHeightMm": null,
+  "dimensions": null,
+  "chargeText": null,
+  "warranty": null,
+  "colors": [],
+  "description": "Supermotard compacta de uso urbano, con transmisión por correa.",
+  "source": "https://zeromotorcycles.com/model/zero-fxe",
+  "gallerySource": "https://zeromotorcycles.com/model/zero-fxe",
+  "technicalSources": [
+    "https://zeromotorcycles.com/es-es/licences"
+  ],
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Confirmar valores específicos de la variante A1 de 11 kW en España.",
+      "Confirmar PVP español al contado con IVA y sin ayudas.",
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

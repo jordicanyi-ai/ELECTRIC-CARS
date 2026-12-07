@@ -1,0 +1,44 @@
+{
+  "brand": "NIU",
+  "model": "FQi 500",
+  "category": "Scooter",
+  "variant": null,
+  "homologation": null,
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": 3799,
+  "rangeKm": 105,
+  "rangeCycle": "95–105 km declarados con dos baterías",
+  "batteryKwh": null,
+  "batteryChemistry": null,
+  "batteryWeightKg": null,
+  "removableBattery": true,
+  "powerKw": null,
+  "peakPowerKw": null,
+  "topSpeedKmh": 95,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "weightKg": null,
+  "seatHeightMm": null,
+  "dimensions": null,
+  "chargeText": null,
+  "warranty": null,
+  "colors": [],
+  "description": "Escúter de estética aventurera. La gama prevé configuraciones con dos o tres baterías.",
+  "source": "https://global.niu.com/product/FQi",
+  "gallerySource": "https://global.niu.com/product/FQi",
+  "technicalSources": [
+    "https://global.niu.com/es/product-overview",
+    "https://www.amperbikes.es/producto/velca-one-copia/"
+  ],
+  "priceNote": "PVP de referencia. Confirmar precio al contado y disponibilidad.",
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Confirmar potencia, capacidad y química correspondientes a la unidad española.",
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

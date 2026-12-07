@@ -1,0 +1,42 @@
+{
+  "brand": "Vmoto",
+  "model": "CPX Pro",
+  "category": "Scooter",
+  "variant": null,
+  "homologation": null,
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": null,
+  "rangeKm": 106,
+  "rangeCycle": "WMTC fase 3 con dos baterías",
+  "batteryKwh": 6.66,
+  "batteryChemistry": null,
+  "batteryWeightKg": null,
+  "removableBattery": true,
+  "powerKw": 7,
+  "peakPowerKw": 8,
+  "topSpeedKmh": 105,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "weightKg": null,
+  "seatHeightMm": 780,
+  "dimensions": "2.049 × 757 × 1.450 mm",
+  "chargeText": "5 h por módulo con cargador de serie; opciones de 1,44 y 6,6 kW.",
+  "warranty": null,
+  "colors": [],
+  "description": "Versión más potente del CPX, con dos alojamientos de batería y carga opcional de mayor potencia.",
+  "source": "https://vmoto.com/models/cpx-pro",
+  "gallerySource": "https://vmoto.com/models/cpx-pro",
+  "technicalNotes": {
+    "weightKg": "107 kg sin baterías."
+  },
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Confirmar PVP español al contado con IVA y sin ayudas.",
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}

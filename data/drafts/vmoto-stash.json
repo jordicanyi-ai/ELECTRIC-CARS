@@ -1,0 +1,39 @@
+{
+  "brand": "Vmoto",
+  "model": "Stash",
+  "category": "Naked",
+  "variant": null,
+  "homologation": null,
+  "equivalence": null,
+  "licenses": [],
+  "priceEur": 7200,
+  "rangeKm": 180,
+  "rangeCycle": "Ensayo a 45 km/h",
+  "batteryKwh": 7.2,
+  "batteryChemistry": null,
+  "batteryWeightKg": null,
+  "removableBattery": false,
+  "powerKw": 9,
+  "peakPowerKw": null,
+  "topSpeedKmh": null,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "weightKg": 153,
+  "seatHeightMm": null,
+  "dimensions": "2.030 × 810 × 1.100 mm",
+  "chargeText": null,
+  "warranty": null,
+  "colors": [],
+  "description": "Moto de aspecto deportivo, con batería fija y hueco de almacenamiento.",
+  "source": "https://vmoto.com/es/models/stash",
+  "gallerySource": "https://vmoto.com/es/models/stash",
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "La cabecera y la tabla técnica de Vmoto difieren en potencia máxima (14,4 frente a 15 kW). Verificar versión.",
+      "Confirmar la homologación y el permiso mínimo de la versión.",
+      "Completar los campos técnicos sin fuente específica y verificar garantías, colores y galería de ocho fotos."
+    ]
+  }
+}
