@@ -1,0 +1,72 @@
+{
+  "brand": "NEXT",
+  "model": "NX²",
+  "rankingName": "NEXT V5",
+  "category": "Scooter",
+  "variant": "NX² eléctrica · 10 kW nominales",
+  "licenses": [
+    "A1",
+    "A2",
+    "A",
+    "B"
+  ],
+  "homologation": "L3e-A1",
+  "equivalence": "125 cc · categoría equivalente",
+  "priceEur": 6499,
+  "priceNote": "PVP publicado de 6.499 € sin matriculación ni baúl. La opción con matrícula española sin baúl figura a 6.749 €.",
+  "rangeKm": 125,
+  "rangeCycle": "Manual de NEXT: 125 km en modo D a 65 km/h de media.",
+  "rangeNote": "La página comercial anuncia 200 km sin detallar el ciclo. Mantener ambas cifras identificadas y usar el dato del manual como referencia de ficha.",
+  "batteryKwh": 8.64,
+  "batteryWeightKg": 55,
+  "removableBattery": false,
+  "batteryChemistry": null,
+  "powerKw": 10,
+  "peakPowerKw": 15,
+  "topSpeedKmh": 130,
+  "accel0050Sec": null,
+  "accel0100Sec": null,
+  "seatHeightMm": 845,
+  "dimensions": "2.060 × 900 × 1.285 mm",
+  "weightKg": null,
+  "chargeText": "4 h 45 min según la ficha comercial de NEXT.",
+  "technicalNotes": {
+    "weightKg": "Por confirmar. La ficha comercial indica 118 kg como MRO; el registro suizo de la V5 NX2 indica 248 kg en orden de marcha."
+  },
+  "description": "La NX² es el maxiescúter eléctrico de NEXT para combinar ciudad y rondas. Su motor entrega 10 kW nominales y 15 kW de pico, con una velocidad máxima declarada de 130 km/h. La batería fija de 8,64 kWh se carga conectando la moto, una diferencia importante si se aparca lejos de un punto de carga.",
+  "highlights": [
+    "130 km/h de velocidad máxima declarada.",
+    "ABS y discos de freno de 260 mm delante y 240 mm detrás.",
+    "El manual publica una referencia de autonomía con condiciones de ensayo."
+  ],
+  "considerations": [
+    "La batería es fija y requiere cargar donde se aparca la moto.",
+    "Los 200 km comerciales carecen de condiciones de ensayo publicadas en la ficha comercial.",
+    "El peso necesita confirmación documental para la unidad española."
+  ],
+  "warranty": {
+    "vehicle": "3 años según las FAQ de NEXT.",
+    "battery": "Las FAQ de NEXT indican 3 años o 20.000 km para la batería. Confirmar condiciones y umbral de capacidad."
+  },
+  "source": "https://wearenextmotors.com/products/nx2",
+  "technicalSources": [
+    "https://nextelectricmotors.com/wp-content/uploads/2024/02/Manuales-de-usuario-NX2-2.1.pdf#page=36",
+    "https://www.dauto.ch/en/typenscheine/6na704-next-v5-nx2",
+    "https://wearenextmotors.com/pages/faqs-pc"
+  ],
+  "gallerySource": "https://wearenextmotors.com/products/nx2",
+  "photoCandidates": [
+    "https://cdn.shopify.com/s/files/1/0692/9678/3603/files/NX2ELECTRICA.png?v=1753954365",
+    "https://cdn.shopify.com/s/files/1/0692/9678/3603/files/NEXT_NX2_3_4_DCH_1.png?v=1744894689",
+    "https://cdn.shopify.com/s/files/1/0692/9678/3603/files/NEXTNX2Detalleconectorcargando.png?v=1744894689"
+  ],
+  "rankingThumbnail": "/img/ranking/motos/next-v5-miniatura.webp",
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Confirmar peso, colores disponibles, química de la batería y cifras de aceleración para la versión comercial española.",
+      "Completar ocho fotos oficiales con exteriores y detalles de puesto de conducción."
+    ]
+  }
+}

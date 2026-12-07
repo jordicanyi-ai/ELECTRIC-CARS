@@ -1,0 +1,75 @@
+{
+  "brand": "NIU",
+  "model": "RQi Sport",
+  "rankingName": "NIU RQI SPORT",
+  "category": "Naked",
+  "variant": "RQi Sport · 2 baterías · ABS y TCS",
+  "licenses": [
+    "A1",
+    "A2",
+    "A",
+    "B"
+  ],
+  "homologation": "Motocicleta eléctrica · A1",
+  "equivalence": "125 cc · categoría equivalente",
+  "priceEur": 3999,
+  "priceNote": "Desde 3.999 € IVA incluido. Oferta de unidades limitadas hasta fin de existencias. Confirmar precio al contado disponible en el concesionario.",
+  "rangeKm": 105,
+  "rangeMinKm": 95,
+  "rangeCycle": "Declarada por NIU (95–105 km).",
+  "batteryKwh": 5.184,
+  "batteryWeightKg": 46,
+  "removableBattery": true,
+  "powerKw": 5,
+  "peakPowerKw": 8.7,
+  "topSpeedKmh": 110,
+  "accel0050Sec": 2.9,
+  "accel0100Sec": null,
+  "weightKg": 186,
+  "seatHeightMm": 825,
+  "dimensions": "2.080 × 835 × 1.108 mm",
+  "seats": 2,
+  "chargeText": "Cargador de CA. 4 h con una batería o 7 h con las dos.",
+  "batteryChemistry": null,
+  "technicalNotes": {
+    "batteryWeightKg": "23 kg por módulo",
+    "accel0050Sec": "Con modo Ultraboost"
+  },
+  "description": "La RQi Sport es una naked eléctrica para quien prefiere la postura y el tacto de una moto a los de un escúter. Su motor central alcanza 8,7 kW de pico y la moto llega a 110 km/h. Lleva dos baterías extraíbles, frenos Brembo, ABS de doble canal y control de tracción. Cada batería pesa 23 kg, un dato a tener en cuenta si hay que subirlas por escaleras.",
+  "highlights": [
+    "Motor central y respuesta rápida desde parado.",
+    "Dos baterías extraíbles que se pueden cargar en un enchufe doméstico.",
+    "Frenos Brembo, ABS de doble canal y control de tracción."
+  ],
+  "considerations": [
+    "Cada módulo pesa 23 kg.",
+    "NIU anuncia una disponibilidad limitada en España.",
+    "Los 95–105 km son una cifra declarada por NIU."
+  ],
+  "warranty": {
+    "vehicle": "3 años según NIU España. Confirmar condiciones de la unidad.",
+    "battery": "3 años según NIU España. Confirmar kilometraje y umbral de capacidad."
+  },
+  "colors": [
+    "Rojo",
+    "Azul",
+    "Verde",
+    "Plata"
+  ],
+  "colorsNote": "Colores de la galería del fabricante. Disponibilidad por confirmar.",
+  "source": "https://global.niu.com/es/product/rqi-sport",
+  "technicalSources": [
+    "https://global.niu.com/es/product/RQi-Sport",
+    "https://global.niu.com/es/product/RQi-Sport-new"
+  ],
+  "gallerySource": "https://global.niu.com/es/product/RQi-Sport-new",
+  "rankingThumbnail": "/img/ranking/motos/niu-rqi-sport-miniatura.webp",
+  "review": {
+    "status": "Borrador",
+    "checkedAt": "2026-12-07",
+    "pending": [
+      "Seleccionar, descargar y verificar ocho fotos de la galería oficial.",
+      "Confirmar química de las celdas, condiciones detalladas de garantía y tiempo de 0–100 km/h."
+    ]
+  }
+}
