@@ -1,5 +1,7 @@
 const motoBrands = {
     'Can-Am': {
+        founded: '1973 (Can-Am)',
+        alliances: 'Can-Am es una marca de BRP. Pulse y Origin comparten el sistema de propulsión eléctrico Rotax E-Power.',
         origin: 'Canadá', group: 'BRP',
         about: 'La gama eléctrica de carretera de Can-Am incluye la naked Pulse y la trail Origin.',
         source: 'https://can-am.brp.com/on-road/es/es/modelos.html'
@@ -10,17 +12,28 @@ const motoBrands = {
         source: 'https://www.ktm.com/es-es/models/electric.html'
     },
     LiveWire: {
+        group: 'Harley-Davidson',
+        alliances: 'LiveWire forma parte del grupo Harley-Davidson y colabora con KYMCO en el desarrollo de su gama eléctrica.',
         origin: 'Estados Unidos',
         about: 'LiveWire fabrica motocicletas eléctricas de carretera. Su catálogo agrupa la familia S2 y la LiveWire ONE.',
         source: 'https://www.livewire.com/es-es'
     },
     Nerva: {
+        alliances: 'Nerva equipa varios de sus modelos eléctricos con baterías BYD Blade de química LFP.',
         about: 'Nerva comercializa escúteres eléctricos para ciudad, trayectos interurbanos y reparto.',
         source: 'https://nerva.eco/modelos'
     },
     NEXT: {
+        founded: '2017',
+        alliances: 'NEXT identifica a SVOLT como proveedor de la batería de la NX².',
         about: 'NEXT Motors comercializa escúteres eléctricos. Su NX² corresponde a la denominación de tipo V5.',
         source: 'https://wearenextmotors.com/products/nx2'
+    },
+    'Citroën': {
+        origin: 'Francia', founded: '1919', group: 'Stellantis',
+        about: 'Citroën fabrica automóviles y vehículos ligeros. El Ami es un cuadriciclo eléctrico urbano.',
+        alliances: 'Citroën es una marca de Stellantis.',
+        source: 'https://www.citroen.es/vehiculos-citroen/ami.html'
     },
     BMW: {
         origin: 'Alemania', founded: '1923 (primera moto BMW)', group: 'BMW Group',
@@ -43,11 +56,13 @@ const motoBrands = {
         source: 'https://global.kawasaki.com/en/corp/profile/division/motorcycle_engine/history.html'
     },
     Piaggio: {
+        alliances: 'Piaggio 1 forma parte de la oferta eléctrica del Grupo Piaggio, que también comercializa la Vespa Primavera Elettrica.',
         origin: 'Italia', founded: '1884', group: 'Grupo Piaggio',
         about: 'Piaggio nació en Génova y fabrica scooters y vehículos ligeros. La gama eléctrica Piaggio 1 incluye ciclomotores y una versión Active.',
         source: 'https://www.piaggiogroup.com/en/group/history'
     },
     Vespa: {
+        alliances: 'Vespa es una marca del Grupo Piaggio, que también comercializa los scooters eléctricos Piaggio 1.',
         origin: 'Italia', founded: '1946', group: 'Grupo Piaggio',
         about: 'Vespa nació en Pontedera. Su gama eléctrica urbana incluye la Primavera Elettrica 70.',
         source: 'https://www.vespa.com/en_EN/vespa-world/news/vespa-80-years-of-an-icon/'
@@ -58,11 +73,13 @@ const motoBrands = {
         source: 'https://global.niu.com/en-us/about'
     },
     SEAT: {
+        alliances: 'SEAT pertenece al Grupo Volkswagen y desarrolló el SEAT MÓ 125 en colaboración con Silence.',
         origin: 'España', founded: '1950 (SEAT)', group: 'Grupo Volkswagen',
         about: 'SEAT lanzó la línea de movilidad urbana SEAT MÓ en 2020. El MÓ 125 se desarrolló en colaboración con Silence.',
         source: 'https://www.seat.com/company/history/1950'
     },
     Silence: {
+        alliances: 'Silence forma parte de ACCIONA y colaboró con SEAT en el desarrollo del MÓ 125.',
         origin: 'España', founded: '2012', group: 'ACCIONA',
         about: 'Con sede en Barcelona, Silence desarrolla vehículos eléctricos ligeros. Sus scooters utilizan baterías extraíbles con ruedas para facilitar su transporte.',
         source: 'https://www.silence.eco/es'
@@ -73,6 +90,7 @@ const motoBrands = {
         source: 'https://startupshub.catalonia.com/startup/barcelona/starkfuture/6603'
     },
     'Super Soco': {
+        alliances: 'Vmoto unificó bajo su propia marca la oferta comercial que incluía a Super Soco.',
         origin: 'China', founded: '2015', group: 'Alianza comercial con Vmoto',
         about: 'Super Soco nació en Shanghái y se especializó en ciclomotores y motos eléctricas urbanas. En 2024, Vmoto unificó su gama comercial bajo la marca Vmoto.',
         source: 'https://vmoto.com/es/news/vmoto-soco-pasa-a-ser-vmoto-una-marca-unificada'
@@ -88,6 +106,7 @@ const motoBrands = {
         source: 'https://www.velcamotor.com/'
     },
     Vmoto: {
+        alliances: 'Vmoto unificó bajo su propia marca la oferta comercial de Vmoto y Super Soco.',
         origin: 'Australia', founded: '2002', group: 'Vmoto Group',
         about: 'Fundada en Perth, Vmoto desarrolla ciclomotores y motocicletas eléctricas para movilidad urbana. Su catálogo incluye modelos como el Citi.',
         source: 'https://vmoto.com/es/news/vmoto-soco-pasa-a-ser-vmoto-una-marca-unificada'
@@ -110,6 +129,7 @@ function motoBrandUrl(name) {
 }
 
 function motoBrandLogo(name) {
+    if (name === 'Can-Am') return '/img/logos/motos/can-am.svg';
     const logo = '/img/logos/motos/' + encodeURIComponent(name.toLowerCase().replaceAll(' ', '-')) + '.webp';
     return name === 'Yamaha' ? logo + '?v=yamaha-motor-2025' : logo;
 }

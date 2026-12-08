@@ -19,21 +19,43 @@ function motoMax(moto, field) {
 function renderMotoBrandProfile() {
     if (!selectedMotoBrand || document.documentElement.classList.contains('brand-embed-root')) return;
     const brand = Object.hasOwn(motoBrands, selectedMotoBrand) ? motoBrands[selectedMotoBrand] : {};
+    const name = selectedMotoBrand.toLocaleUpperCase('es');
+    const models = motorcycles.filter(m => m.brand === selectedMotoBrand);
+    const vehicleLabel = models.every(m => m.category === 'Cuadriciclo ligero')
+        ? 'Cuadriciclos eléctricos'
+        : 'Motos eléctricas';
+    const facts = [
+        ['País de origen', brand.origin],
+        ['Fundación', brand.founded],
+        ['Grupo o fabricante', brand.group]
+    ];
+    const about = [brand.about, brand.profileDetail].filter(Boolean).join(' ');
+    const alliances = brand.alliances || (brand.group ? 'Grupo o fabricante: ' + brand.group + '.' : '');
     const intro = document.querySelector('.catalogue-intro');
     intro.classList.add('moto-brand-profile');
+    document.body.classList.add('moto-brand-page');
     intro.innerHTML = `
         <a class="moto-brand-link" href="/motos/marcas/">← Todas las marcas</a>
         <div class="moto-brand-hero">
             <img src="${motoBrandLogo(selectedMotoBrand)}" alt="" width="140" height="95" onerror="this.hidden=true">
-            <h1 id="page-title"></h1>
+            <div>
+                <h1 id="page-title">${name}</h1>
+                <p class="moto-brand-subtitle">${vehicleLabel}${brand.origin ? ' · ' + brand.origin : ''}</p>
+            </div>
         </div>
-        <dl class="moto-brand-facts">${motoBrandFacts(brand).map(([label, value]) =>
-            `<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</dl>
-        ${brand.about ? `<h2>Sobre la marca</h2><p>${[brand.about, brand.profileDetail].filter(Boolean).join(' ')}</p>
-            <a class="moto-brand-link" href="${brand.source}" target="_blank" rel="noopener noreferrer">Fuente de la marca ↗</a>` : ''}
-        <h2 id="moto-brand-models">Modelos eléctricos</h2>`;
-    intro.querySelector('h1').textContent = selectedMotoBrand.toLocaleUpperCase('es');
-    document.title = selectedMotoBrand + ' | Motos eléctricas y origen | electricos.eu';
+        <dl class="moto-brand-facts">${facts.map(([label, value]) =>
+            `<div><dt>${label}</dt><dd>${value || 'Por confirmar'}</dd></div>`).join('')}</dl>
+        <section class="moto-brand-copy">
+            <h2>Sobre ${name}</h2>
+            <p>${about || 'Información de la marca pendiente de confirmar.'}</p>
+            <h2>Grupo y alianzas</h2>
+            <p>${alliances || 'Información sobre el grupo y sus alianzas pendiente de confirmar.'}</p>
+        </section>
+        <div class="moto-brand-models">
+            <h2 id="moto-brand-models">Modelos eléctricos de ${name}</h2>
+            <p>${models.length} ${models.length === 1 ? 'modelo' : 'modelos'} en nuestro catálogo</p>
+        </div>`;
+    document.title = selectedMotoBrand + ' | ' + vehicleLabel + ' | electricos.eu';
     document.getElementById('catalogue-results').setAttribute('aria-labelledby', 'moto-brand-models');
 }
 

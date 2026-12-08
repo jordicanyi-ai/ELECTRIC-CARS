@@ -1,49 +1,63 @@
 .catalogue-intro.moto-brand-profile {
     display: block;
+    padding-block: 12px 0;
     text-align: left;
     color: #20313d;
-    padding-block: 12px 0;
 }
 
 .moto-brand-profile .moto-brand-link {
     color: #2356d6;
     font-size: .875rem;
     font-weight: 700;
+    text-decoration: none;
+}
+
+.moto-brand-profile .moto-brand-link:hover {
+    text-decoration: underline;
 }
 
 .moto-brand-profile .moto-brand-hero {
     display: flex;
     align-items: center;
-    gap: clamp(16px, 4vw, 30px);
-    margin-block: 20px;
+    gap: 26px;
+    padding: 24px 0 32px;
+    margin-bottom: 28px;
+    border-bottom: 1px solid #dce5f0;
 }
 
 .moto-brand-profile .moto-brand-hero img {
-    width: clamp(82px, 18vw, 140px);
-    height: auto;
-    max-height: 95px;
+    width: clamp(75px, 18vw, 140px);
+    height: clamp(58px, 13vw, 95px);
     object-fit: contain;
+    flex-shrink: 0;
 }
 
-.moto-brand-profile .moto-brand-hero h1 {
+.moto-brand-profile .moto-brand-hero #page-title {
     margin: 0;
-    font-size: clamp(2rem, 5vw, 3.5rem);
-    line-height: 1.1;
+    font-size: clamp(2.15rem, 5.6vw, 4.5rem);
+    font-weight: 800;
+    line-height: 1.05;
     text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.moto-brand-profile .moto-brand-subtitle {
+    margin: 10px 0 0;
+    color: #607186;
 }
 
 .moto-brand-facts {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 14px;
-    margin-block: 20px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin: 0 0 32px;
 }
 
 .moto-brand-facts div {
-    background: #f7faff;
-    border: 1px solid #dce5f0;
+    padding: 19px 20px;
+    background: #f4f7fc;
+    border: 1px solid #d7e2f0;
     border-radius: 15px;
-    padding: 16px 20px;
 }
 
 .moto-brand-facts dt {
@@ -56,13 +70,49 @@
     font-weight: 800;
 }
 
-.moto-brand-profile h2 {
-    font-size: 1.35rem;
-    font-weight: 800;
-    margin-block: 22px 6px;
+.moto-brand-copy {
+    max-width: 880px;
 }
 
-.moto-brand-profile p {
-    margin: 0 0 6px;
-    line-height: 1.6;
+.moto-brand-profile h2 {
+    margin: 0 0 14px;
+    font-size: clamp(1.3rem, 2.4vw, 1.6rem);
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.moto-brand-copy p {
+    margin: 0 0 22px;
+    line-height: 1.75;
+}
+
+.moto-brand-models {
+    margin-top: 30px;
+}
+
+.moto-brand-models p {
+    margin: 0;
+}
+
+.moto-brand-page #ventas-electricos,
+.moto-brand-page #vehicle-sales {
+    display: none;
+}
+
+@media (max-width: 650px) {
+    .moto-brand-profile .moto-brand-hero {
+        gap: 15px;
+        padding-bottom: 24px;
+        margin-bottom: 20px;
+    }
+
+    .moto-brand-facts {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin-bottom: 24px;
+    }
+
+    .moto-brand-facts div {
+        padding: 14px;
+    }
 }
