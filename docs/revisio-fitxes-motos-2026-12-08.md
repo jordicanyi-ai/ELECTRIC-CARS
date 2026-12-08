@@ -4,7 +4,7 @@ Cada enllaç obre la fitxa al catàleg d’electricos.eu. Marca-la quan l’hagi
 
 - [ ] [Can-Am Pulse](https://electricos.eu/motos/comparador/?modelo=Can-Am%7CPulse) · 8/8 fotos
 - [ ] [Can-Am Origin](https://electricos.eu/motos/comparador/?modelo=Can-Am%7COrigin) · 8/8 fotos
-- [ ] [KTM Freeride E](https://electricos.eu/motos/comparador/?modelo=KTM%7CFreeride%20E) · 4/8 fotos
+- [ ] [KTM Freeride E](https://electricos.eu/motos/comparador/?modelo=KTM%7CFreeride%20E) · 8/8 fotos
 - [ ] [LiveWire S2 Alpinista](https://electricos.eu/motos/comparador/?modelo=LiveWire%7CS2%20Alpinista) · 8/8 fotos
 - [ ] [LiveWire S2 Mulholland](https://electricos.eu/motos/comparador/?modelo=LiveWire%7CS2%20Mulholland) · 8/8 fotos
 - [ ] [LiveWire S2 Del Mar](https://electricos.eu/motos/comparador/?modelo=LiveWire%7CS2%20Del%20Mar) · 4/8 fotos
