@@ -7,7 +7,7 @@ Cada enllaç obre la fitxa al catàleg d’electricos.eu. Marca-la quan l’hagi
 - [ ] [KTM Freeride E](https://electricos.eu/motos/comparador/?modelo=KTM%7CFreeride%20E) · 8/8 fotos
 - [ ] [LiveWire S2 Alpinista](https://electricos.eu/motos/comparador/?modelo=LiveWire%7CS2%20Alpinista) · 8/8 fotos
 - [ ] [LiveWire S2 Mulholland](https://electricos.eu/motos/comparador/?modelo=LiveWire%7CS2%20Mulholland) · 8/8 fotos
-- [ ] [LiveWire S2 Del Mar](https://electricos.eu/motos/comparador/?modelo=LiveWire%7CS2%20Del%20Mar) · 4/8 fotos
+- [ ] [LiveWire S2 Del Mar](https://electricos.eu/motos/comparador/?modelo=LiveWire%7CS2%20Del%20Mar) · 8/8 fotos
 - [ ] [LiveWire ONE](https://electricos.eu/motos/comparador/?modelo=LiveWire%7CONE) · 8/8 fotos
 - [ ] [Zero S](https://electricos.eu/motos/comparador/?modelo=Zero%7CS) · 6/8 fotos
 - [ ] [Zero DS](https://electricos.eu/motos/comparador/?modelo=Zero%7CDS) · 6/8 fotos · PVP pendent
