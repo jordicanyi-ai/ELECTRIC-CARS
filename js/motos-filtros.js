@@ -1,4 +1,6 @@
-const requestedMotoBrand = new URLSearchParams(location.search).get('marca')?.trim().toLocaleLowerCase('es');
+const motoQuery = new URLSearchParams(location.search);
+const requestedMotoBrand = motoQuery.get('marca')?.trim().toLocaleLowerCase('es');
+const requestedMotoModel = motoQuery.get('modelo');
 const selectedMotoBrand = motorcycles.find(m => m.brand.toLocaleLowerCase('es') === requestedMotoBrand)?.brand;
 
 function motoStat(moto, field, unit, fallback = 'No publicado') {
@@ -82,7 +84,7 @@ function filterCars(){
  }).join('')+'</div>':'<div class="empty-results"><p>No encontramos motos con estos filtros</p><button type="button" onclick="resetFilters()">Limpiar filtros</button></div>';
 }
 function applyMotoQuick(k){const pressed=document.querySelector('[data-moto-quick="'+k+'"]')?.getAttribute('aria-pressed')==='true';resetFilters();if(!pressed){if(k==='price')motoEl('price-filter').value='5000';else if(k==='range')motoEl('range-filter').value='100';else if(k==='scooter')motoEl('moto-type').value='Scooter';else if(k==='removable')motoEl('moto-removable').value='yes';else if(['AM','A1','A2','A','B'].includes(k))motoEl('moto-license').value=k;}filterCars();}
-document.addEventListener('DOMContentLoaded',()=>{renderMotoBrandProfile();motoFields.forEach(id=>motoEl(id)?.addEventListener(id.includes('filter')&&['range-filter','price-filter'].includes(id)?'input':'change',filterCars));motoEl('hero-search')?.addEventListener('input',filterCars);motoEl('sort-filter')?.addEventListener('change',filterCars);motoEl('moto-reset')?.addEventListener('click',resetFilters);document.querySelectorAll('[data-moto-quick]').forEach(b=>b.addEventListener('click',()=>applyMotoQuick(b.dataset.motoQuick)));const sort=motoEl('sort-filter');if(sort){sort.innerHTML='<option value="random">Aleatorio</option><option value="priceAsc">Precio: menor primero</option><option value="rangeDesc">Autonomía: mayor primero</option><option value="brandAsc">Marca: A–Z</option>';}filterCars();});
+document.addEventListener('DOMContentLoaded',()=>{renderMotoBrandProfile();motoFields.forEach(id=>motoEl(id)?.addEventListener(id.includes('filter')&&['range-filter','price-filter'].includes(id)?'input':'change',filterCars));motoEl('hero-search')?.addEventListener('input',filterCars);motoEl('sort-filter')?.addEventListener('change',filterCars);motoEl('moto-reset')?.addEventListener('click',resetFilters);document.querySelectorAll('[data-moto-quick]').forEach(b=>b.addEventListener('click',()=>applyMotoQuick(b.dataset.motoQuick)));const sort=motoEl('sort-filter');if(sort){sort.innerHTML='<option value="random">Aleatorio</option><option value="priceAsc">Precio: menor primero</option><option value="rangeDesc">Autonomía: mayor primero</option><option value="brandAsc">Marca: A–Z</option>';}filterCars();if(requestedMotoModel)openMotoModal(encodeURIComponent(requestedMotoModel));});
 
 function changeMotoSlide(i,delta,event){event?.stopPropagation();const list=window.motoVisibleList||[];const m=list[i];if(!m?.images?.length)return;const indexes=window.motoImageIndexes||(window.motoImageIndexes={});const n=indexes[i]=((indexes[i]||0)+delta+m.images.length)%m.images.length;const img=motoEl('moto-img-'+i);if(img)img.src=m.images[n];motoEl('moto-dots-'+i)?.querySelectorAll('span').forEach((dot,j)=>dot.classList.toggle('current',j===n));}
 
@@ -101,20 +103,21 @@ if(m.brand==='BMW'&&m.model==='CE 02'){
 
 if(m.description){
  const unit=(value,label)=>value==null?'No publicado':value+' '+label;
- car.priceText=m.priceEur==null?'No publicado':m.priceEur.toLocaleString('es-ES')+' €';
- car.rangeText=unit(m.rangeKm,'km');
+ car.priceText=motoStat(m, 'priceEur', '€');
+ car.rangeText=m.rangeMinKm == null ? unit(m.rangeKm,'km') : m.rangeMinKm+'–'+m.rangeKm+' km';
+ car.seats=m.seats??'No publicado';
  car.powerText=unit(m.powerKw,'kW');
- car.topSpeedText=unit(m.topSpeedKmh,'km/h');
+ car.topSpeed=unit(m.topSpeedKmh,'km/h');
  car.batteryText=unit(m.batteryKwh,'kWh');
  car.type=m.category;
  car.description=m.description;
  car.idealFor=[];
- car.trims=[{name:m.variant||m.model,price:car.priceText,battery:car.batteryText,range:unit(m.rangeKm,'km')+(m.rangeCycle?' · '+m.rangeCycle:''),power:car.powerText,accel:unit(m.accel0050Sec,'s'),source:m.priceSource}];
+ car.trims=[{name:m.variant||m.model,price:car.priceText,battery:car.batteryText,range:car.rangeText+(m.rangeCycle?' · '+m.rangeCycle:''),power:car.powerText,accel:unit(m.accel0050Sec,'s'),source:m.priceSource}];
  car.warranty={vehicle:'Consultar condiciones del distribuidor',battery:'Consultar condiciones del distribuidor',capacity:'Consultar condiciones del distribuidor',...m.warranty};
  car.highlights=m.highlights||[];
  car.considerations=m.considerations||[];
  car.brandUrl=m.source;
- car.dataStatus={status:'Fuente oficial del fabricante o distribuidor',checkedAt:'25/11/2026'};
+ car.dataStatus={status:'Datos técnicos contrastados con las fuentes indicadas',checkedAt:m.checkedAt||'25/11/2026'};
 }
 
 if (m.versions) {
@@ -166,6 +169,7 @@ car.tech = [
     ['Peso de la batería', technicalValue('batteryWeightKg', 'kg', m.removableBattery === false ? 'Batería fija · peso no publicado por separado' : 'No publicado'), 'weight-hanging'],
     ['Batería extraíble', isS01 ? 'Sí · trolley' : removableBattery, 'battery-full'],
     ['Carga', m.chargeText, 'plug'],
+    ['Química de la batería', m.batteryChemistry, 'battery-full'],
     ['Potencia máxima', technicalValue('peakPowerKw', 'kW'), 'bolt'],
     ['Velocidad máxima', technicalValue('topSpeedKmh', 'km/h'), 'gauge-high'],
     ['0–50 km/h', m.accelerationText?.replace(/^0[–-]50 km\/h en /, '') || acceleration(50, 'accel0050Sec'), 'gauge-high'],
@@ -175,12 +179,12 @@ car.tech = [
     ['Carnet mínimo', minimumLicense, 'id-card'],
     ['También con carnet B', motoCarLicense(m) || (m.licenses?.length ? 'No' : null), 'id-card']
 ].map(([label, value, icon]) => [label, value || 'No publicado', icon]);
-const technicalSources = (m.technicalSources || []).map(url =>
+const technicalSources = [...new Set(m.checkedAt ? [m.source,...(m.technicalSources||[])] : (m.technicalSources||[]))].map(url =>
     '<a class="text-blue-600 hover:underline" href="' + url + '" target="_blank" rel="noopener noreferrer">' +
     new URL(url).hostname.replace(/^www\./, '') + ' ↗</a>'
 ).join(' · ');
-const trimsHtml=car.trims.map(trim=>`<div class="border border-slate-200 rounded-2xl p-5 bg-white"><div class="text-xs text-blue-600 font-extrabold uppercase">${trim.name}</div><div class="text-xl font-black mt-1">${trim.price}</div><div class="text-[10px] text-slate-400">IVA incluido · Sin ayudas</div><div class="grid grid-cols-2 gap-3 mt-5 text-sm">${[['Batería',trim.battery],['Autonomía',trim.range],['Potencia',trim.power],['Velocidad máxima',trim.speed],['Carnet mínimo',trim.license],['También con carnet B',trim.carLicense],['0–50 km/h',trim.accel]].filter(([, value]) => value).map(([k,v])=>'<div><span class="text-slate-400 text-xs block">'+k+'</span><strong>'+v+'</strong></div>').join('')}</div>${trim.source ? `<a class="text-xs font-bold text-blue-600 mt-4 inline-block" href="${trim.source}" target="_blank" rel="noopener noreferrer">Ver fuente oficial ↗</a>` : ''}</div>`).join('');
-const colorsHtml=(m.colorSwatches||(m.brand==='Silence'&&m.model==='S01'?[['Blanco','#f5f5f3'],['Negro','#181818'],['Rojo','#a41f35']]:m.brand==='BMW'?[['Light White','#f5f5f3'],['Gravity Blue','#54637a'],['Spacesilver','#a9adb3']]:[['Limited Edition','#444444']])).map(([name,hex])=>`<span class="inline-flex items-center gap-3 text-sm font-medium text-slate-700"><span class="w-8 h-8 rounded-full border border-slate-300 shadow-sm" style="background:${hex}"></span>${name}</span>`).join('');
+const trimsHtml=car.trims.map(trim=>`<div class="border border-slate-200 rounded-2xl p-5 bg-white"><div class="text-xs text-blue-600 font-extrabold uppercase">${trim.name}</div><div class="text-xl font-black mt-1">${trim.price}</div><div class="text-[10px] text-slate-500">${m.priceNote || (m.priceEur == null ? 'Consultar precio al contado' : 'IVA incluido · Sin ayudas')}</div><div class="grid grid-cols-2 gap-3 mt-5 text-sm">${[['Batería',trim.battery],['Autonomía',trim.range],['Potencia',trim.power],['Velocidad máxima',trim.speed],['Carnet mínimo',trim.license],['También con carnet B',trim.carLicense],['0–50 km/h',trim.accel]].filter(([, value]) => value).map(([k,v])=>'<div><span class="text-slate-400 text-xs block">'+k+'</span><strong>'+v+'</strong></div>').join('')}</div>${trim.source ? `<a class="text-xs font-bold text-blue-600 mt-4 inline-block" href="${trim.source}" target="_blank" rel="noopener noreferrer">Ver fuente oficial ↗</a>` : ''}</div>`).join('');
+const colorsHtml=(m.checkedAt&&!m.colorSwatches ? (m.colors?.join(' · ') || '<span class="text-sm text-slate-500">Colores por confirmar</span>') : (m.colorSwatches||(m.brand==='Silence'&&m.model==='S01'?[['Blanco','#f5f5f3'],['Negro','#181818'],['Rojo','#a41f35']]:m.brand==='BMW'?[['Light White','#f5f5f3'],['Gravity Blue','#54637a'],['Spacesilver','#a9adb3']]:[['Limited Edition','#444444']])).map(([name,hex])=>`<span class="inline-flex items-center gap-3 text-sm font-medium text-slate-700"><span class="w-8 h-8 rounded-full border border-slate-300 shadow-sm" style="background:${hex}"></span>${name}</span>`).join(''));
 const galleryHtml=car.images.map((img,index)=>`<button type="button" onclick="openMotoLightbox(${index})" aria-label="Ampliar fotografía ${index+1}" class="block w-full min-w-0 text-left rounded-2xl overflow-hidden bg-slate-100 aspect-[4/3] cursor-zoom-in group"><img src="${img}" alt="${car.brand} ${car.model}" class="w-full h-full ${index<3?'object-contain':'object-cover'} group-hover:scale-105 transition duration-500"></button>`).join('');
 const positives=car.highlights.map(item=>'<li class="flex gap-3"><span class="text-blue-600 font-black text-base leading-5">+</span><span>'+item+'</span></li>').join('');
 const considerations=car.considerations.map(item=>'<li class="flex gap-3"><span class="text-slate-400 font-black text-base leading-5">−</span><span>'+item+'</span></li>').join('');
@@ -207,9 +211,9 @@ const modal=document.getElementById('modal-content');modal.innerHTML=`
 
                     <div class="h-[285px] sm:h-[355px] detail-hero-image">
 
-                        <img src="${car.images[0]}"
+                        ${car.images[0] ? `<img src="${car.images[0]}"
                             alt="${car.brand.toLocaleUpperCase('es-ES')} ${car.model.toLocaleUpperCase('es-ES')}"
-                            class="w-full h-full object-cover" style="object-fit:cover;object-position:center">
+                            class="w-full h-full object-cover" style="object-fit:cover;object-position:center">` : '<div class="h-full grid place-items-center text-slate-500">Fotografías pendientes</div>'}
 
                     </div>
 
@@ -256,7 +260,7 @@ const modal=document.getElementById('modal-content');modal.innerHTML=`
                                 </div>
 
                                 <div class="text-xs text-slate-300 mt-1">
-                                    IVA incluido · Sin ayudas públicas
+                                    ${m.priceNote || (m.priceEur == null ? 'Consultar precio al contado' : 'IVA incluido · Sin ayudas públicas')}
                                 </div>
 
                             </div>
@@ -270,7 +274,7 @@ const modal=document.getElementById('modal-content');modal.innerHTML=`
                 <div class="p-5 sm:p-8 space-y-12">
 
                     <!-- MAIN DATA --><section><div class="grid grid-cols-2 lg:grid-cols-5 gap-3">
-<div class="detail-range-stat col-span-2 lg:col-span-1 bg-blue-600 text-white rounded-2xl p-5"><i class="fa-solid fa-road opacity-70"></i><div class="text-2xl font-black mt-2">${car.rangeText}</div><div class="text-xs opacity-80">Autonomía WMTC</div></div>
+<div class="detail-range-stat col-span-2 lg:col-span-1 bg-blue-600 text-white rounded-2xl p-5"><i class="fa-solid fa-road opacity-70"></i><div class="text-2xl font-black mt-2">${car.rangeText}</div><div class="text-xs opacity-80">${m.rangeCycle ? 'Autonomía · '+m.rangeCycle : 'Autonomía declarada'}</div></div>
 <div class="bg-slate-50 rounded-2xl p-5"><i class="fa-solid fa-battery-full text-blue-600"></i><div class="text-xl font-black mt-2">${car.batteryText}</div><div class="text-xs text-slate-400">Capacidad de batería</div></div>
 <div class="bg-slate-50 rounded-2xl p-5"><i class="fa-solid fa-bolt text-blue-600"></i><div class="text-xl font-black mt-2">${car.powerText}</div><div class="text-xs text-slate-400">Potencia</div></div>
 <div class="bg-slate-50 rounded-2xl p-5"><i class="fa-solid fa-gauge-high text-blue-600"></i><div class="text-xl font-black mt-2">${car.topSpeed}</div><div class="text-xs text-slate-400">Velocidad máxima</div></div>
@@ -295,6 +299,7 @@ const modal=document.getElementById('modal-content');modal.innerHTML=`
                         <p class="text-slate-600 leading-relaxed max-w-4xl">
                             ${car.description}
                         </p>
+                        ${m.rangeNote ? '<p class="mt-3 text-sm text-slate-500">' + m.rangeNote + '</p>' : ''}
 
                         <div class="flex flex-wrap gap-2 mt-5">
                             ${idealFor}
@@ -382,7 +387,7 @@ const modal=document.getElementById('modal-content');modal.innerHTML=`
 
                         
                         <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
-                            ${galleryHtml}
+                            ${galleryHtml || '<p class="text-sm text-slate-500">Galería pendiente</p>'}
                         </div>
 
                     </section>
@@ -425,7 +430,7 @@ const modal=document.getElementById('modal-content');modal.innerHTML=`
                                 </div>
 
                                 <ul class="space-y-4 text-sm text-slate-700">
-                                    ${positives}
+                                    ${positives || '<li>Información por ampliar</li>'}
                                 </ul>
 
                             </div>
@@ -448,7 +453,7 @@ const modal=document.getElementById('modal-content');modal.innerHTML=`
                                 </div>
 
                                 <ul class="space-y-4 text-sm text-slate-700">
-                                    ${considerations}
+                                    ${considerations || '<li>Información por ampliar</li>'}
                                 </ul>
 
                             </div>

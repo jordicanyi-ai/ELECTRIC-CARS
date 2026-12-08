@@ -1,4 +1,27 @@
 const motoBrands = {
+    'Can-Am': {
+        origin: 'Canadá', group: 'BRP',
+        about: 'La gama eléctrica de carretera de Can-Am incluye la naked Pulse y la trail Origin.',
+        source: 'https://can-am.brp.com/on-road/es/es/modelos.html'
+    },
+    KTM: {
+        origin: 'Austria',
+        about: 'KTM desarrolla motos de carretera y offroad. La Freeride E es su propuesta eléctrica de enduro.',
+        source: 'https://www.ktm.com/es-es/models/electric.html'
+    },
+    LiveWire: {
+        origin: 'Estados Unidos',
+        about: 'LiveWire fabrica motocicletas eléctricas de carretera. Su catálogo agrupa la familia S2 y la LiveWire ONE.',
+        source: 'https://www.livewire.com/es-es'
+    },
+    Nerva: {
+        about: 'Nerva comercializa escúteres eléctricos para ciudad, trayectos interurbanos y reparto.',
+        source: 'https://nerva.eco/modelos'
+    },
+    NEXT: {
+        about: 'NEXT Motors comercializa escúteres eléctricos. Su NX² corresponde a la denominación de tipo V5.',
+        source: 'https://wearenextmotors.com/products/nx2'
+    },
     BMW: {
         origin: 'Alemania', founded: '1923 (primera moto BMW)', group: 'BMW Group',
         about: 'BMW Motorrad presentó su primera motocicleta, la R 32, en 1923. Su gama eléctrica urbana incluye los BMW CE 02 y CE 04.',
