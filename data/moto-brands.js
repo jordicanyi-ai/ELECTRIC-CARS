@@ -7,9 +7,10 @@ const motoBrands = {
         source: 'https://can-am.brp.com/on-road/es/es/modelos.html'
     },
     KTM: {
-        origin: 'Austria',
-        about: 'KTM desarrolla motos de carretera y offroad. La Freeride E es su propuesta eléctrica de enduro.',
-        source: 'https://www.ktm.com/es-es/models/electric.html'
+        origin: 'Austria', founded: '1934 (origen de la empresa)', group: 'Bajaj Mobility AG',
+        alliances: 'KTM AG forma parte de Bajaj Mobility AG y reúne las marcas KTM, Husqvarna Motorcycles y GASGAS.',
+        about: 'KTM tiene su origen en el taller que Hans Trunkenpolz abrió en Mattighofen en 1934. La producción industrial de motocicletas comenzó en 1953. La Freeride E es su modelo eléctrico de enduro.',
+        source: 'https://www.bajajmobility.com/en/die-gruppe/unsere-geschichte'
     },
     LiveWire: {
         group: 'Harley-Davidson',
@@ -129,6 +130,7 @@ function motoBrandUrl(name) {
 }
 
 function motoBrandLogo(name) {
+    if (name === 'KTM') return '/img/logos/motos/ktm.webp?v=perfil-20261208';
     if (name === 'Can-Am') return '/img/logos/motos/can-am.svg';
     const logo = '/img/logos/motos/' + encodeURIComponent(name.toLowerCase().replaceAll(' ', '-')) + '.webp';
     return name === 'Yamaha' ? logo + '?v=yamaha-motor-2025' : logo;
