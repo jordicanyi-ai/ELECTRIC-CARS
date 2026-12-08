@@ -13,6 +13,7 @@ const motoBrands = {
         source: 'https://www.bajajmobility.com/en/die-gruppe/unsere-geschichte'
     },
     LiveWire: {
+        founded: '2021 (lanzamiento de la marca)',
         group: 'Harley-Davidson',
         alliances: 'LiveWire forma parte del grupo Harley-Davidson y colabora con KYMCO en el desarrollo de su gama eléctrica.',
         origin: 'Estados Unidos',
@@ -131,6 +132,7 @@ function motoBrandUrl(name) {
 
 function motoBrandLogo(name) {
     if (name === 'KTM') return '/img/logos/motos/ktm.webp?v=perfil-20261208';
+    if (name === 'LiveWire') return '/img/logos/motos/livewire-oficial.webp';
     if (name === 'Can-Am') return '/img/logos/motos/can-am.svg';
     const logo = '/img/logos/motos/' + encodeURIComponent(name.toLowerCase().replaceAll(' ', '-')) + '.webp';
     return name === 'Yamaha' ? logo + '?v=yamaha-motor-2025' : logo;
