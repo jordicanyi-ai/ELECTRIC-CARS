@@ -1,5 +1,5 @@
 (function () {
-const cutouts = {"talariakomodo": "talaria-komodo-miniatura.webp", "silences01": "silence-s01-miniatura.webp", "supersococpx": "super-soco-cpx-miniatura.webp", "silences01plus": "silence-s01-plus-miniatura.webp", "vmotociti": "vmoto-citi-miniatura.webp", "seatmo125": "seat-mo-125-miniatura.webp", "niunqix500": "niu-nqix-500-miniatura.webp", "velcaeon": "velca-eon-miniatura.webp", "silences02": "silence-s02-miniatura.webp", "efunlion": "efun-lion-miniatura.webp", "efunpusa90": "efun-pusa90-miniatura.webp", "starkvarg": "stark-varg-miniatura.webp", "bmwce04": "bmw-ce04-miniatura.webp", "nervaspark": "nerva-spark-miniatura.webp", "nextv5": "next-v5-miniatura.webp", "niufqi500": "niu-fqi-500-miniatura.webp", "niurqisport": "niu-rqi-sport-miniatura.webp", "velcacalimas": "velca-calima-s-miniatura.webp", "velcaone": "velca-one-miniatura.webp", "silenceseatmoescooter125": "seat-mo-125-miniatura.webp"};
+const cutouts = {"segway": "segway-e300se-miniatura.webp", "segwaye300se": "segway-e300se-miniatura.webp", "segwayescootere300se": "segway-e300se-miniatura.webp", "talariakomodo": "talaria-komodo-miniatura.webp", "silences01": "silence-s01-miniatura.webp", "supersococpx": "super-soco-cpx-miniatura.webp", "silences01plus": "silence-s01-plus-miniatura.webp", "vmotociti": "vmoto-citi-miniatura.webp", "seatmo125": "seat-mo-125-miniatura.webp", "niunqix500": "niu-nqix-500-miniatura.webp", "velcaeon": "velca-eon-miniatura.webp", "silences02": "silence-s02-miniatura.webp", "efunlion": "efun-lion-miniatura.webp", "efunpusa90": "efun-pusa90-miniatura.webp", "starkvarg": "stark-varg-miniatura.webp", "bmwce04": "bmw-ce04-miniatura.webp", "nervaspark": "nerva-spark-miniatura.webp", "nextv5": "next-v5-miniatura.webp", "niufqi500": "niu-fqi-500-miniatura.webp", "niurqisport": "niu-rqi-sport-miniatura.webp", "velcacalimas": "velca-calima-s-miniatura.webp", "velcaone": "velca-one-miniatura.webp", "silenceseatmoescooter125": "seat-mo-125-miniatura.webp"};
 const sharedBrandLogos = {peugeot:'/img/brands/peugeot.png', citroen:'/img/brands/citroen.png'};
 const brandAliases = {zeromotorcycles:'Zero', starkfuture:'Stark', vmotosoco:'Vmoto', nextelectricmotors:'Next', ultravioletteautomotivepriva:'Ultraviolette'};
 const motorcycleBrandLogo = brand => {
@@ -19,6 +19,7 @@ function renderModels(item, fmt) {
   const leaderSource = thumbnail(leader?.model);
   leaderImage.hidden = !leaderSource;
   if (leaderSource) leaderImage.src = leaderSource;
+  leaderImage.alt = normalize(leader?.model) === 'segway' ? 'Segway E300SE · imagen ilustrativa' : '';
   document.getElementById('leader').textContent = leader?.model || '—';
   document.getElementById('leader-units').textContent = leader ? fmt.format(leader.units) + ' matriculaciones' : '—';
   document.getElementById('period-label').textContent = item?.label || '';
@@ -48,7 +49,8 @@ function renderModels(item, fmt) {
     if (src) {
       const img = document.createElement('img');
       img.src = src;
-      img.alt = '';
+      img.alt = normalize(row.model) === 'segway' ? 'Segway E300SE · imagen ilustrativa' : '';
+      if (img.alt) img.title = img.alt;
       img.loading = 'lazy';
       photo.append(img);
     } else photo.classList.add('no-photo');
