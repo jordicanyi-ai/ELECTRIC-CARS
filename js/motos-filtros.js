@@ -200,7 +200,6 @@ car.tech = [
     ['Peso de la batería', technicalValue('batteryWeightKg', 'kg', m.removableBattery === false ? 'Batería fija · peso no publicado por separado' : 'No publicado'), 'weight-hanging'],
     ['Batería extraíble', isS01 ? 'Sí · trolley' : removableBattery, 'battery-full'],
     ['Carga', m.chargeText, 'plug'],
-    ['Química de la batería', m.batteryChemistry, 'battery-full'],
     ['Potencia máxima', technicalValue('peakPowerKw', 'kW'), 'bolt'],
     ['Velocidad máxima', technicalValue('topSpeedKmh', 'km/h'), 'gauge-high'],
     ['0–50 km/h', m.accelerationText?.replace(/^0[–-]50 km\/h en /, '') || acceleration(50, 'accel0050Sec'), 'gauge-high'],
