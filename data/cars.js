@@ -7398,13 +7398,12 @@ const carsData = [
     "model": "Spring (2027)",
     "type": "Utilitario / Compacto",
     "launchYear": 2027,
-    "upcoming": true,
-    "priceMin": null,
-    "estimatedPrice": 20000,
-    "priceMax": null,
-    "priceText": "−20.000 € previsto",
-    "rangeText": "250 km WLTP",
-    "minRangeVal": 250,
+    "upcoming": false,
+    "priceMin": 17900,
+    "priceMax": 19400,
+    "priceText": "17.900–19.400 €",
+    "rangeText": "246–250 km WLTP",
+    "minRangeVal": 246,
     "maxRangeVal": 250,
     "batteryText": "27,5 kWh útiles",
     "batteryType": "LFP",
@@ -7413,19 +7412,19 @@ const carsData = [
     "frunkText": "18 L opcional",
     "seats": 4,
     "acceleration": "12,1 s",
-    "dimensions": "3,85 × 1,74 × 1,49 m",
-    "charging": "CC opcional: 50 kW · 15–80 % en 28 min",
-    "description": "Segunda generación del Dacia Spring, completamente nueva y fabricada en Novo Mesto (Eslovenia) sobre la plataforma RGEV small. Ofrece cuatro plazas, batería LFP de 27,5 kWh útiles y 250 km WLTP. Primeras entregas previstas a principios de 2027; tarifas españolas definitivas pendientes.",
+    "dimensions": "3,85 × 1,74 × 1,52 m",
+    "charging": "CA 6,6 kW de serie · CC 50 kW opcional · 15–80 % en 28 min",
+    "description": "Segunda generación del Dacia Spring, fabricada en Novo Mesto (Eslovenia) sobre la plataforma RGEV small. Cuatro plazas, batería LFP de 27,5 kWh útiles y 246–250 km WLTP. Pedidos abiertos en España desde el 14/12/2026; primeras entregas previstas a principios de 2027.",
     "highlights": [
-      "337 litros de maletero; frunk opcional de 18 litros",
+      "337 L de volumen anunciado por Dacia; frunk opcional de 18 L",
       "Carrocería más ancha y banqueta trasera abatible 50/50",
-      "Consumo anunciado de 12,7 kWh/100 km WLTP"
+      "Consumo de 12,7–12,9 kWh/100 km WLTP"
     ],
     "considerations": [
       "Autonomía orientada a ciudad y desplazamientos diarios",
-      "La carga rápida y la función V2L requieren equipamiento opcional",
-      "Dacia anuncia la gama por debajo de 20.000 € sin ayudas; no es una tarifa definitiva",
-      "Garantías específicas de la nueva generación pendientes de publicación en España"
+      "De serie, carga CA de 6,6 kW; recarga rápida CC de 50 kW con paquete opcional",
+      "El configurador indica 233 L (dm³) de maletero mínimo; la nota de prensa declara 337 L de capacidad por otra medición",
+      "La oferta de 15.890 € anunciada incluye condiciones de financiación y CAE; no se utiliza aquí"
     ],
     "idealFor": [
       "Ciudad y trayectos diarios",
@@ -7434,7 +7433,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precio definitivo para España pendiente. Dacia anuncia toda la gama por debajo de 20.000 € sin ayudas públicas."
+      "note": "PVP al contado sin promociones ni CAE, con impuestos, del configurador Dacia España consultado el 23/12/2026: Expression 17.900 €; Journey +1.500 €, 19.400 €. No se descuentan ayudas públicas ni se utilizan cuotas financiadas."
     },
     "chargingInfo": {
       "dcMax": "50 kW (opcional)",
@@ -7444,49 +7443,52 @@ const carsData = [
       "v2l": "Opcional con Pack Charge"
     },
     "warranty": {
-      "vehicle": "Pendiente de condiciones para España",
-      "battery": "Pendiente de condiciones de la nueva generación",
-      "capacity": "Pendiente de confirmar"
+      "vehicle": "3 años; ampliación renovable Dacia ZEN hasta 7 años / 150.000 km con revisión oficial y condiciones",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 %",
+      "source": "https://www.dacia.es/preguntas-frecuentes-vehiculos/spring/vida-util-bateria.html"
     },
     "trims": [
       {
         "name": "Expression",
-        "price": "Precio pendiente",
-        "priceValue": null,
+        "price": "17.900 €",
+        "priceValue": 17900,
         "battery": "27,5 kWh útiles",
         "batteryType": "LFP",
         "power": "60 kW (82 CV)",
-        "range": "250 km WLTP",
-        "rangeValue": 250,
-        "accel": "12,1 s"
+        "range": "246 km WLTP",
+        "rangeValue": 246,
+        "accel": "12,1 s",
+        "charging": "6,6 kW CA; consultar paquete de recarga opcional"
       },
       {
         "name": "Journey",
-        "price": "Precio pendiente",
-        "priceValue": null,
+        "price": "19.400 €",
+        "priceValue": 19400,
         "battery": "27,5 kWh útiles",
         "batteryType": "LFP",
         "power": "60 kW (82 CV)",
         "range": "250 km WLTP",
         "rangeValue": 250,
-        "accel": "12,1 s"
+        "accel": "12,1 s",
+        "charging": "6,6 kW CA; consultar paquete de recarga opcional"
       }
     ],
     "colors": [
       {
-        "name": "Agave",
+        "name": "Verde Agave",
         "hex": "#8AABAC"
       },
       {
-        "name": "Schist Grey",
+        "name": "Gris Pizarra",
         "hex": "#777C7C"
       },
       {
-        "name": "Diamond Black",
+        "name": "Negro Brillante",
         "hex": "#202322"
       },
       {
-        "name": "Glacier White",
+        "name": "Blanco Glaciar",
         "hex": "#F1F2EF"
       }
     ],
@@ -7515,13 +7517,19 @@ const carsData = [
     },
     "brandUrl": "https://www.dacia.es",
     "dataStatus": {
-      "status": "Próximo lanzamiento · datos anunciados por Dacia",
-      "checkedAt": "30/10/2026"
+      "checkedAt": "23/12/2026",
+      "status": "Precios de los dos acabados, apertura de pedidos, garantía de batería y gama de colores contrastados con Dacia España. Peso mínimo anunciado de 1.212 kg. Galería pendiente de comprobación visual."
     },
     "sources": [
       "https://prensa.dacia.es/nuevo-dacia-spring-100-electrico-100-dacia/?lang=spa",
-      "https://www.km77.com/coches/dacia/spring/2027/estandar/informacion/listado-completo"
-    ]
+      "https://www.km77.com/coches/dacia/spring/2027/estandar/informacion/listado-completo",
+      "https://prensa.dacia.es/nuevo-dacia-spring-apertura-de-pedidos/?lang=spa",
+      "https://www.dacia.es/modelos-hibridos-electricos/spring/configurador.html",
+      "https://www.dacia.es/modelos-hibridos-electricos/spring/ficha-tecnica.html",
+      "https://www.dacia.es/preguntas-frecuentes-vehiculos/spring/vida-util-bateria.html",
+      "https://www.dacia.es/servicios-posventa/garantia.html"
+    ],
+    "weightKg": 1212
   },
   {
     "id": 26,
@@ -9199,12 +9207,12 @@ const carsData = [
       "battery": "8 años / 160.000 km",
       "capacity": "70 %"
     },
-    "priceMin": 19900,
-    "priceMax": 21500,
-    "priceText": "19.900 - 21.500 €",
-    "rangeText": "263 km",
+    "priceMin": 19630,
+    "priceMax": 21230,
+    "priceText": "19.630–21.230 €",
+    "rangeText": "263–264 km WLTP (Evolution, según publicación)",
     "minRangeVal": 263,
-    "maxRangeVal": 263,
+    "maxRangeVal": 264,
     "batteryText": "27,5 kWh",
     "batteryType": "LFP",
     "powerText": "82 CV",
@@ -9213,10 +9221,10 @@ const carsData = [
     "seats": 4,
     "acceleration": "12,1 s",
     "dimensions": "3,79 × 1,72 × 1,49 m",
-    "charging": "Hasta 50 kW CC (según equipamiento)",
-    "description": "El Renault Twingo E-Tech eléctrico recupera el concepto de coche urbano compacto con cinco puertas, cuatro plazas y un interior modular. La batería de 27,5 kWh ofrece 263 km de autonomía WLTP según la versión y la configuración.",
+    "charging": "CA 6,6 kW de serie · CC 50 kW opcional",
+    "description": "Urbano eléctrico de cinco puertas y cuatro plazas, con asientos traseros deslizantes e interior modular. Batería LFP de 27,5 kWh, con 264 km WLTP según el configurador actual de la versión Evolution.",
     "highlights": [
-      "263 km WLTP",
+      "264 km WLTP en Evolution según configurador Renault",
       "Cinco puertas en menos de 3,8 metros",
       "Asientos traseros deslizantes",
       "Hasta 360 litros de maletero"
@@ -9224,7 +9232,8 @@ const carsData = [
     "considerations": [
       "Cuatro plazas",
       "Autonomía orientada a ciudad y trayectos cortos",
-      "La carga rápida depende del equipamiento"
+      "La carga rápida depende del equipamiento",
+      "Maletero de 360 L (305 dm³) según Renault; peso en vacío en orden de marcha 1.200–1.219 kg en ficha de Evolution"
     ],
     "idealFor": [
       "Ciudad",
@@ -9235,37 +9244,39 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios de tarifa orientativos con IVA y sin ayudas públicas. Pueden variar según acabado, equipamiento y condiciones comerciales."
+      "note": "Evolution: PVP contado 19.630 € sin promociones ni Auto+, impuestos incluidos, configurador Renault España consultado el 23/12/2026. Techno: 21.230 € al contado según consulta del configurador español recogida el 16/11/2026; pendiente de volver a contrastar tarifa de ese acabado. No se descuentan ayudas ni se usan cuotas financiadas."
     },
     "chargingInfo": {
       "dcMax": "Hasta 50 kW (según equipamiento)",
-      "acMax": "Hasta 11 kW (según equipamiento)",
-      "fastChargeText": "Consultar equipamiento y ficha oficial de la versión",
+      "acMax": "6,6 kW de serie / 11 kW opcional",
+      "fastChargeText": "CC 50 kW con paquete opcional",
       "connector": "CCS2 (si equipa carga CC)",
       "v2l": null
     },
     "trims": [
       {
         "name": "Evolution",
-        "price": "19.900 €",
-        "priceValue": 19900,
+        "price": "19.630 €",
+        "priceValue": 19630,
         "battery": "27,5 kWh",
         "batteryType": "LFP",
         "power": "82 CV",
-        "range": "263 km WLTP",
-        "rangeValue": 263,
-        "accel": "12,1 s"
+        "range": "264 km WLTP (configurador)",
+        "rangeValue": 264,
+        "accel": "12,1 s",
+        "charging": "CA 6,6 kW; CC 50 kW opcional"
       },
       {
         "name": "Techno",
-        "price": "21.500 €",
-        "priceValue": 21500,
+        "price": "21.230 € (referencia noviembre)",
+        "priceValue": 21230,
         "battery": "27,5 kWh",
         "batteryType": "LFP",
         "power": "82 CV",
-        "range": "263 km WLTP",
-        "rangeValue": 263,
-        "accel": "12,1 s"
+        "range": "Autonomía exacta por confirmar",
+        "rangeValue": null,
+        "accel": "12,1 s",
+        "charging": "CA 6,6 kW; CC 50 kW opcional"
       }
     ],
     "colors": [
@@ -9316,9 +9327,16 @@ const carsData = [
     },
     "brandUrl": "https://www.renault.es/electricos/twingo-e-tech-electrico.html",
     "dataStatus": {
-      "status": "Revisado parcialmente",
-      "checkedAt": "15/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Evolution: precio y autonomía actuales, peso, carga y garantía de batería contrastados con Renault España. Techno: precio de referencia noviembre pendiente de confirmación actual y autonomía exacta pendiente. Galería y colores por revisar."
+    },
+    "weightKg": 1200,
+    "sources": [
+      "https://www.renault.es/electricos/twingo-e-tech-electrico/configurador.html",
+      "https://www.renault.es/electricos/twingo-e-tech-electrico/ficha-tecnica.html",
+      "https://www.renault.es/preguntas-frecuentes-vehiculos/twingo/garantia-bateria.html",
+      "https://encuarta.com/analisis/renault-twingo-e-tech-analisis/"
+    ]
   },
   {
     "id": 14,
