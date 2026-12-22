@@ -7183,22 +7183,22 @@ const carsData = [
     "model": "E-208",
     "type": "Utilitario",
     "launchYear": 2023,
-    "priceMin": 29270,
+    "priceMin": 29470,
     "priceMax": 41800,
-    "priceText": "29.270–41.800 €",
-    "rangeText": "363–433 km WLTP",
-    "minRangeVal": 363,
+    "priceText": "29.470–41.800 €",
+    "rangeText": "352–433 km WLTP",
+    "minRangeVal": 352,
     "maxRangeVal": 433,
-    "batteryText": "46,3–48,1 kWh útiles",
+    "batteryText": "46,3–51 kWh útiles",
     "batteryType": "Iones de litio",
     "powerText": "136–281 CV",
     "trunk": 309,
     "frunkText": "No disponible",
     "seats": 5,
     "acceleration": "5,5 s (GTi) · 8,2–9,0 s",
-    "dimensions": "4,055 × 1,745 × 1,430 m",
+    "dimensions": "4,055 × 1,745 × 1,430 m · GTi: 4,100 × 1,771 × 1,405 m",
     "charging": "100 kW CC · 20–80 % en 25–27 min",
-    "description": "Utilitario eléctrico de cinco plazas con dos motores, de 136 y 156 CV, y autonomía de 363 a 433 km WLTP según versión. El diseño renovado incorpora la firma luminosa de tres garras y el i-Cockpit con volante compacto. La gama incluye el GTi de 281 CV, con 375 km WLTP y un 0–100 km/h en 5,5 s.",
+    "description": "Utilitario eléctrico de cinco plazas con motores de 136, 156 y 281 CV. Las versiones convencionales ofrecen 363–433 km WLTP. El GTi acelera de 0 a 100 km/h en 5,5 s y declara 352–375 km WLTP según neumáticos.",
     "highlights": [
       "433 km WLTP en el Style de 156 CV",
       "Carga rápida de 100 kW y 20–80 % en 25–27 minutos",
@@ -7208,7 +7208,8 @@ const carsData = [
       "Comprueba la postura de conducción y la visibilidad del cuadro sobre el volante",
       "La autonomía cambia con el motor, el acabado y las llantas",
       "Maletero: 309 litros según Peugeot; 265 litros según medición VDA publicada por km77",
-      "El cargador de 11 kW es opcional; de serie incorpora 7,4 kW"
+      "En las versiones convencionales el cargador de 11 kW es opcional; de serie incorpora 7,4 kW. GTi: 11 kW CA.",
+      "GTi: 352 km con neumáticos de serie y 375 km con neumáticos opcionales según Peugeot; ficha técnica indica datos WLTP en proceso de homologación."
     ],
     "idealFor": [
       "Ciudad y desplazamientos diarios",
@@ -7217,12 +7218,12 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios al contado del configurador oficial español, consultados el 30/10/2026. Incluyen impuestos y posibles descuentos comerciales; no se utilizan precios financiados ni se descuentan ayudas públicas."
+      "note": "Precios al contado del configurador de Peugeot España consultados el 23/12/2026, IVA incluido, sin financiación ni ayudas públicas. Pueden incluir descuentos comerciales."
     },
     "chargingInfo": {
       "dcMax": "100 kW",
-      "acMax": "7,4 kW de serie / 11 kW opcional",
-      "fastChargeText": "20–80 % en 25 min (136 CV) / 27 min (156 CV)",
+      "acMax": "7,4 kW de serie / 11 kW opcional en versiones convencionales; 11 kW GTi",
+      "fastChargeText": "20–80 % en 25 min (136 CV) / 27 min (156 CV y GTi)",
       "connector": "CCS2 / Tipo 2",
       "v2l": true,
       "note": "V2L solo en 156 CV con adaptador accesorio"
@@ -7236,8 +7237,8 @@ const carsData = [
     "trims": [
       {
         "name": "Style 136",
-        "price": "29.270 €",
-        "priceValue": 29270,
+        "price": "29.470 €",
+        "priceValue": 29470,
         "battery": "46,3 kWh útiles",
         "batteryType": "Iones de litio",
         "power": "136 CV",
@@ -7248,8 +7249,8 @@ const carsData = [
       },
       {
         "name": "Style 156",
-        "price": "30.270 €",
-        "priceValue": 30270,
+        "price": "30.470 €",
+        "priceValue": 30470,
         "battery": "48,1 kWh útiles",
         "batteryType": "Iones de litio",
         "power": "156 CV",
@@ -7260,8 +7261,8 @@ const carsData = [
       },
       {
         "name": "Allure Plus 136",
-        "price": "30.570 €",
-        "priceValue": 30570,
+        "price": "30.770 €",
+        "priceValue": 30770,
         "battery": "46,3 kWh útiles",
         "batteryType": "Iones de litio",
         "power": "136 CV",
@@ -7272,8 +7273,8 @@ const carsData = [
       },
       {
         "name": "Allure Plus 156",
-        "price": "31.570 €",
-        "priceValue": 31570,
+        "price": "31.770 €",
+        "priceValue": 31770,
         "battery": "48,1 kWh útiles",
         "batteryType": "Iones de litio",
         "power": "156 CV",
@@ -7284,8 +7285,8 @@ const carsData = [
       },
       {
         "name": "GT Plus 156",
-        "price": "33.620 €",
-        "priceValue": 33620,
+        "price": "33.820 €",
+        "priceValue": 33820,
         "battery": "48,1 kWh útiles",
         "batteryType": "Iones de litio",
         "power": "156 CV",
@@ -7296,8 +7297,8 @@ const carsData = [
       },
       {
         "name": "GT Exclusive 156",
-        "price": "35.900 €",
-        "priceValue": 35900,
+        "price": "36.100 €",
+        "priceValue": 36100,
         "battery": "48,1 kWh útiles",
         "batteryType": "Iones de litio",
         "power": "156 CV",
@@ -7310,11 +7311,14 @@ const carsData = [
         "name": "GTi",
         "price": "41.800 €",
         "priceValue": 41800,
-        "battery": "Por confirmar",
-        "range": "375 km WLTP",
-        "rangeValue": 375,
+        "battery": "51 kWh útiles (54 kWh brutos)",
+        "range": "352–375 km WLTP según neumáticos",
+        "rangeValue": 352,
         "power": "281 CV",
-        "accel": "5,5 s"
+        "accel": "5,5 s",
+        "batteryType": "Iones de litio",
+        "charging": "100 kW CC",
+        "weightKg": 1610
       }
     ],
     "colors": [
@@ -7372,14 +7376,20 @@ const carsData = [
     },
     "brandUrl": "https://www.peugeot.es/gama/peugeot-208/electrico.html",
     "dataStatus": {
-      "status": "Gama actualizada con la versión GTi",
-      "checkedAt": "26/11/2026"
+      "checkedAt": "23/12/2026",
+      "status": "Precios de los siete acabados verificados con Peugeot Store. Batería, carga y prestaciones GTi según ficha oficial; datos WLTP GTi declarados y en proceso de homologación según PDF. Química exacta, galería y colores por acabado pendientes de revisión."
     },
     "sources": [
       "https://store.peugeot.es/selector/configurable/208-5-puertas",
       "https://www.peugeot.es/content/dam/peugeot/spain/pdf/equipamientos-y-caracteristicas/208-equipamientos-caracteristicas.pdf",
       "https://www.caranddriver.com/es/coches/novedades/a65074612/peugeot-208-gti-2026/",
-      "https://www.media.stellantis.com/es-es/peugeot/press/peugeot-e-208-gti-nace-una-leyenda?trk=article-ssr-frontend-pulse_little-text-block"
+      "https://www.media.stellantis.com/es-es/peugeot/press/peugeot-e-208-gti-nace-una-leyenda?trk=article-ssr-frontend-pulse_little-text-block",
+      "https://store.peugeot.es/selector/configurable/208-5-puertas/style",
+      "https://store.peugeot.es/selector/configurable/208-5-puertas/allure-plus",
+      "https://store.peugeot.es/selector/configurable/208-5-puertas/gt-plus",
+      "https://store.peugeot.es/selector/configurable/208-5-puertas/gt-exclusive",
+      "https://www.peugeot.es/gama/nuevo-E-208-GTi/especificaciones.html",
+      "https://www.peugeot.es/marca/universo-peugeot/noticias-peugeot/2026/prueba-de-conduccion-peugeot-e-208-GTi.html"
     ]
   },
   {
@@ -11325,7 +11335,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios al contado de Peugeot Store España, con IVA, sin ayudas públicas ni financiación."
+      "note": "Precios al contado de Peugeot Store España, con IVA, sin ayudas públicas ni financiación, consultados el 23/12/2026. Oferta de acceso 43.540 € válida hasta el 31/12/2026."
     },
     "chargingInfo": {
       "dcMax": "160 kW",
@@ -11509,8 +11519,8 @@ const carsData = [
     },
     "brandUrl": "https://www.peugeot.es",
     "dataStatus": {
-      "checkedAt": "05/12/2026",
-      "status": "Acabados eléctricos configurables en España. Autonomía y tara según Peugeot Store. Maletero medido por el método VDA con las siete plazas en uso."
+      "checkedAt": "23/12/2026",
+      "status": "Precios y autonomías de nueve versiones contrastados con Peugeot Store España. Maletero VDA y demás datos técnicos de la revisión del 05/12/2026."
     },
     "weightKg": 2260,
     "sources": [
@@ -11519,7 +11529,8 @@ const carsData = [
       "https://store.peugeot.es/selector/configurable/5008-suv/allure-plus",
       "https://store.peugeot.es/selector/configurable/5008-suv/gt-plus",
       "https://store.peugeot.es/selector/configurable/5008-suv/gt-exclusive",
-      "https://public.servicebox.peugeot.com/APddb/Battery_Report_Peugeot_8.08.2024.pdf"
+      "https://public.servicebox.peugeot.com/APddb/Battery_Report_Peugeot_8.08.2024.pdf",
+      "https://www.peugeot.es/comprar/ofertas-del-momento/e-5008.html"
     ]
   },
   {
