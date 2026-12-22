@@ -20703,9 +20703,9 @@ const carsData = [
     "type": "Cuadriciclo ligero",
     "underReview": true,
     "seats": 2,
-    "priceMin": 8506,
+    "priceMin": 8706,
     "priceMax": null,
-    "priceText": "8.506 €",
+    "priceText": "8.706 €",
     "rangeText": "75 km WMTC",
     "minRangeVal": null,
     "maxRangeVal": null,
@@ -20722,7 +20722,7 @@ const carsData = [
     ],
     "considerations": [
       "Los 63 litros corresponden al espacio de almacenamiento en la zona de los pies del acompañante.",
-      "Oferta al contado de Stellantis & You para el Topolino, válida hasta el 30/11/2026.",
+      "Oferta al contado de Fiat España válida hasta el 31/12/2026.",
       "La galería incluye imágenes del Topolino y del Topolino Dolcevita."
     ],
     "idealFor": [
@@ -20731,8 +20731,8 @@ const carsData = [
     "trims": [
       {
         "name": "Topolino",
-        "price": "8.506 €",
-        "priceValue": 8506,
+        "price": "8.706 €",
+        "priceValue": 8706,
         "battery": "5,4 kWh",
         "power": "8,2 CV (6 kW)",
         "range": "75 km WMTC",
@@ -20766,6 +20766,10 @@ const carsData = [
       {
         "name": "Verde Vita",
         "hex": "#a8c6b3"
+      },
+      {
+        "name": "Corallo",
+        "hex": "#df6f63"
       }
     ],
     "videos": [
@@ -20783,11 +20787,27 @@ const carsData = [
       "https://store.fiat.es/media/pdf/Manual_de_uso_y_de_mantenimiento.pdf",
       "https://www.stellantisandyou.com/es/nuestras-ofertas/202611-topolino",
       "https://www.media.stellantis.com/es-es/fiat/press/llega-el-topolino-el-simpatico-y-100-electrico-de-fiat",
-      "https://www.media.stellantis.com/uploads/nl/attachment/3019/consumentenprijslijstfiattopolinoserie3413februari2026-698f20fceeb70.pdf"
+      "https://www.media.stellantis.com/uploads/nl/attachment/3019/consumentenprijslijstfiattopolinoserie3413februari2026-698f20fceeb70.pdf",
+      "https://www.fiat.es/promociones/fiat-topolino",
+      "https://www.fiat.es/mundo-fiat/noticias-y-eventos/nuevo-fiat-topolino-corallo",
+      "https://store.fiat.es/media/pdf/Topolino_Condiciones_Generales_Venta_Al_Contado.pdf",
+      "https://www.fiat.es/modelos/fiat-topolino"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Dimensiones, prestaciones y precio al contado del Topolino verificados. Precio del Dolcevita pendiente de confirmar."
+      "checkedAt": "23/12/2026",
+      "status": "Oferta al contado, garantía comercial y nuevo color Corallo (muestra de color orientativa) contrastados con Fiat España. Química exacta, precio Dolcevita y galería pendiente de revisión."
+    },
+    "batteryType": "Iones de litio (química exacta por confirmar)",
+    "warranty": {
+      "vehicle": "3 años sin límite de kilometraje, según las condiciones de venta al contado en España",
+      "battery": "3 años o 40.000 km",
+      "capacity": "Umbral de capacidad no publicado en las condiciones consultadas",
+      "source": "https://store.fiat.es/media/pdf/Topolino_Condiciones_Generales_Venta_Al_Contado.pdf"
+    },
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Precio al contado anunciado por Fiat España, oferta válida hasta el 31/12/2026. El precio del Dolcevita está pendiente de confirmación."
     }
   },
   {
