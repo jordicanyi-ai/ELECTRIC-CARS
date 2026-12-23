@@ -5451,12 +5451,12 @@ const carsData = [
     "model": "4 E-Tech eléctrico",
     "type": "Utilitario / Crossover",
     "launchYear": 2025,
-    "priceMin": 30737,
-    "priceMax": 38850,
-    "priceText": "30.737 - 38.850 €",
-    "rangeText": "308 - 409 km",
-    "minRangeVal": 308,
-    "maxRangeVal": 409,
+    "priceMin": 30305,
+    "priceMax": 40105,
+    "priceText": "30.305–40.105 €",
+    "rangeText": "314–412 km",
+    "minRangeVal": 314,
+    "maxRangeVal": 412,
     "batteryText": "40 - 52 kWh",
     "batteryType": "NMC",
     "powerText": "120 - 150 CV",
@@ -5466,17 +5466,17 @@ const carsData = [
     "acceleration": "8,2 - 9,2 s",
     "dimensions": "4,14 × 1,80 × 1,55 m",
     "charging": "80 / 100 kW CC · 15-80 % en 30 min",
-    "description": "El Renault 4 E-Tech eléctrico recupera el espíritu práctico del R4 con cinco puertas, 420 litros de maletero, diseño crossover y dos baterías de 40 y 52 kWh. La gama ofrece techo fijo o versiones plein sud con techo de lona corredizo.",
+    "description": "El Renault 4 E-Tech eléctrico recupera el espíritu práctico del R4 con cinco puertas, 420 litros de maletero, diseño crossover y dos baterías de 40 y 52 kWh. La gama ofrece techo fijo o versiones plein sud con techo de lona corredizo. La gama vigente también incluye la edición Roland-Garros plein sud.",
     "highlights": [
       "420 litros de maletero",
-      "308 - 409 km WLTP",
+      "314–412 km WLTP",
       "Carga rápida 15-80 % en 30 minutos",
       "Techo de lona eléctrico disponible en plein sud"
     ],
     "considerations": [
       "La versión de 40 kWh ofrece menos autonomía para viajes largos",
       "El techo de lona plein sud incrementa el precio",
-      "La cifra WLTP de 409 km corresponde a una configuración concreta"
+      "La autonomía anunciada general de 415 km puede variar; las cifras de la tabla son del configurador por acabado."
     ],
     "idealFor": [
       "Ciudad",
@@ -5487,7 +5487,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios de tarifa con IVA, sin ayudas públicas ni descuentos CAE, promocionales o por financiación. Referencia de fichasyprecios.motor.elpais.com; comprobar tarifa comercial vigente."
+      "note": "PVP al contado sin promociones, financiación, CAE ni Auto+, impuestos incluidos, según configurador Renault España consultado el 23/12/2026.",
+      "source": "https://www.renault.es/electricos/r4-e-tech-electrico/configurador.html"
     },
     "chargingInfo": {
       "dcMax": "80 / 100 kW",
@@ -5505,68 +5506,79 @@ const carsData = [
     "trims": [
       {
         "name": "evolution · autonomía urbana",
-        "price": "30.737 €",
-        "priceValue": 30737,
+        "price": "30.305 €",
+        "priceValue": 30305,
         "battery": "40 kWh",
         "batteryType": "NMC",
         "power": "120 CV",
-        "range": "308 km WLTP",
-        "rangeValue": 308,
+        "range": "314 km WLTP",
+        "rangeValue": 314,
         "accel": "9,2 s"
       },
       {
         "name": "evolution · autonomía confort",
-        "price": "32.371 €",
-        "priceValue": 32371,
+        "price": "33.305 €",
+        "priceValue": 33305,
         "battery": "52 kWh",
         "batteryType": "NMC",
         "power": "150 CV",
-        "range": "409 km WLTP",
-        "rangeValue": 409,
+        "range": "412 km WLTP",
+        "rangeValue": 412,
         "accel": "8,2 s"
       },
       {
         "name": "techno · autonomía confort",
-        "price": "34.281 €",
-        "priceValue": 34281,
+        "price": "35.305 €",
+        "priceValue": 35305,
         "battery": "52 kWh",
         "batteryType": "NMC",
         "power": "150 CV",
-        "range": "409 km WLTP",
-        "rangeValue": 409,
+        "range": "402 km WLTP",
+        "rangeValue": 402,
         "accel": "8,2 s"
       },
       {
         "name": "iconic · autonomía confort",
-        "price": "37.737 €",
-        "priceValue": 37737,
+        "price": "37.305 €",
+        "priceValue": 37305,
         "battery": "52 kWh",
         "batteryType": "NMC",
         "power": "150 CV",
-        "range": "409 km WLTP",
-        "rangeValue": 409,
+        "range": "402 km WLTP",
+        "rangeValue": 402,
         "accel": "8,2 s"
       },
       {
         "name": "techno plein sud · autonomía confort",
-        "price": "36.850 €",
-        "priceValue": 36850,
+        "price": "37.105 €",
+        "priceValue": 37105,
         "battery": "52 kWh",
         "batteryType": "NMC",
         "power": "150 CV",
-        "range": "392 km WLTP",
-        "rangeValue": 392,
+        "range": "400 km WLTP",
+        "rangeValue": 400,
         "accel": "8,2 s"
       },
       {
         "name": "iconic plein sud · autonomía confort",
-        "price": "38.850 €",
-        "priceValue": 38850,
+        "price": "39.105 €",
+        "priceValue": 39105,
         "battery": "52 kWh",
         "batteryType": "NMC",
         "power": "150 CV",
-        "range": "392 km WLTP (referencia Plein Sud)",
-        "rangeValue": 392,
+        "range": "400 km WLTP",
+        "rangeValue": 400,
+        "accel": "8,2 s"
+      },
+      {
+        "name": "Roland-Garros plein sud · autonomía confort",
+        "price": "40.105 €",
+        "priceValue": 40105,
+        "battery": "52 kWh",
+        "batteryType": "NMC",
+        "power": "150 CV",
+        "range": "401 km WLTP",
+        "rangeValue": 401,
         "accel": "8,2 s"
       }
     ],
@@ -5629,11 +5641,13 @@ const carsData = [
       "https://www.renault.es/electricos/r4-e-tech-electrico/motores.html",
       "https://fichasyprecios.motor.elpais.com/renault/4-e-tech-electric/",
       "https://prensa.renault.es/renault-4-e-tech-electrico-plein-sud-la-version-descapotable-de-renault-4-disponible-para-su-pedido-desde-xx-xxx-euros/?lang=spa",
-      "https://www.renault.es/electricos/r4-e-tech-electrico/preconfigurador.html"
+      "https://www.renault.es/electricos/r4-e-tech-electrico/preconfigurador.html",
+      "https://www.renault.es/electricos/r4-e-tech-electrico/configurador.html",
+      "https://prensa.renault.es/renault-4-e-tech-electrico-aumenta-su-autonomia-hasta-415-km-y-estrena-la-edicion-roland-garros/?lang=spa"
     ],
     "dataStatus": {
-      "status": "Revisado; precios de tarifa de referencia",
-      "checkedAt": "30/10/2026"
+      "checkedAt": "23/12/2026",
+      "status": "Precios al contado y autonomías de siete versiones comprobados en directo, incluida nueva Roland-Garros plein sud. Potencia de carga de 40 kWh, peso, colores por acabado y galería pendientes de revisión."
     }
   },
   {
@@ -9210,21 +9224,21 @@ const carsData = [
     "priceMin": 19630,
     "priceMax": 21230,
     "priceText": "19.630–21.230 €",
-    "rangeText": "263–264 km WLTP (Evolution, según publicación)",
-    "minRangeVal": 263,
+    "rangeText": "262–264 km",
+    "minRangeVal": 262,
     "maxRangeVal": 264,
     "batteryText": "27,5 kWh",
     "batteryType": "LFP",
-    "powerText": "82 CV",
+    "powerText": "80 CV (60 kW)",
     "trunk": 360,
     "frunkText": "No disponible",
     "seats": 4,
     "acceleration": "12,1 s",
     "dimensions": "3,79 × 1,72 × 1,49 m",
     "charging": "CA 6,6 kW de serie · CC 50 kW opcional",
-    "description": "Urbano eléctrico de cinco puertas y cuatro plazas, con asientos traseros deslizantes e interior modular. Batería LFP de 27,5 kWh, con 264 km WLTP según el configurador actual de la versión Evolution.",
+    "description": "Urbano eléctrico de cinco puertas y cuatro plazas, con asientos traseros deslizantes e interior modular. Batería LFP de 27,5 kWh y autonomía WLTP de 262–264 km según acabado.",
     "highlights": [
-      "264 km WLTP en Evolution según configurador Renault",
+      "262–264 km de autonomía WLTP",
       "Cinco puertas en menos de 3,8 metros",
       "Asientos traseros deslizantes",
       "Hasta 360 litros de maletero"
@@ -9244,7 +9258,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Evolution: PVP contado 19.630 € sin promociones ni Auto+, impuestos incluidos, configurador Renault España consultado el 23/12/2026. Techno: 21.230 € al contado según consulta del configurador español recogida el 16/11/2026; pendiente de volver a contrastar tarifa de ese acabado. No se descuentan ayudas ni se usan cuotas financiadas."
+      "note": "PVP al contado sin promociones, financiación, CAE ni Auto+, impuestos incluidos, según configurador Renault España consultado el 23/12/2026.",
+      "source": "https://www.renault.es/electricos/twingo-e-tech-electrico/configurador.html"
     },
     "chargingInfo": {
       "dcMax": "Hasta 50 kW (según equipamiento)",
@@ -9260,21 +9275,21 @@ const carsData = [
         "priceValue": 19630,
         "battery": "27,5 kWh",
         "batteryType": "LFP",
-        "power": "82 CV",
-        "range": "264 km WLTP (configurador)",
+        "power": "80 CV (60 kW)",
+        "range": "264 km WLTP",
         "rangeValue": 264,
         "accel": "12,1 s",
         "charging": "CA 6,6 kW; CC 50 kW opcional"
       },
       {
         "name": "Techno",
-        "price": "21.230 € (referencia noviembre)",
+        "price": "21.230 €",
         "priceValue": 21230,
         "battery": "27,5 kWh",
         "batteryType": "LFP",
-        "power": "82 CV",
-        "range": "Autonomía exacta por confirmar",
-        "rangeValue": null,
+        "power": "80 CV (60 kW)",
+        "range": "262 km WLTP",
+        "rangeValue": 262,
         "accel": "12,1 s",
         "charging": "CA 6,6 kW; CC 50 kW opcional"
       }
@@ -9293,13 +9308,17 @@ const carsData = [
         "hex": "#4b8b67"
       },
       {
-        "name": "Negro",
+        "name": "Negro Brillante",
         "hex": "#191919"
       },
       {
-        "name": "Blanco",
+        "name": "Blanco Glaciar",
         "hex": "#f5f5f2",
         "border": "#cbd5e1"
+      },
+      {
+        "name": "Gris Pizarra",
+        "hex": "#62676a"
       }
     ],
     "images": [
@@ -9328,7 +9347,7 @@ const carsData = [
     "brandUrl": "https://www.renault.es/electricos/twingo-e-tech-electrico.html",
     "dataStatus": {
       "checkedAt": "23/12/2026",
-      "status": "Evolution: precio y autonomía actuales, peso, carga y garantía de batería contrastados con Renault España. Techno: precio de referencia noviembre pendiente de confirmación actual y autonomía exacta pendiente. Galería y colores por revisar."
+      "status": "PVP y autonomía de Evolution y Techno contrastados en el configurador oficial; paleta Evolution de seis colores comprobada (muestras aproximadas). Peso y carga de Evolution verificados. Galería y disponibilidad de colores por acabado pendientes."
     },
     "weightKg": 1200,
     "sources": [
@@ -9946,32 +9965,32 @@ const carsData = [
       "battery": "8 años / 160.000 km",
       "capacity": "70 %"
     },
-    "priceMin": 23056,
-    "priceMax": 36585,
-    "priceText": "23.056 - 36.585 €",
-    "rangeText": "310 - 430 km",
-    "minRangeVal": 310,
-    "maxRangeVal": 430,
+    "priceMin": 28305,
+    "priceMax": 36805,
+    "priceText": "28.305–36.805 €",
+    "rangeText": "317–431 km",
+    "minRangeVal": 317,
+    "maxRangeVal": 431,
     "batteryText": "40 - 52 kWh",
     "batteryType": "NMC",
-    "powerText": "95 - 150 CV",
+    "powerText": "120–150 CV",
     "trunk": 326,
     "frunkText": "No disponible",
     "seats": 5,
-    "acceleration": "8,0 - 12,0 s",
+    "acceleration": "8,0–9,0 s",
     "dimensions": "3,92 × 1,77 × 1,50 m",
-    "charging": "Hasta 100 kW (excepto Five) · 15-80% en 30 min",
-    "description": "El Renault 5 E-Tech eléctrico combina formato urbano, diseño distintivo y una gama amplia de acabados. El five de 95 CV y 40 kWh es actualmente la puerta de entrada, mientras que evolution, techno, iconic cinq y Roland-Garros amplían autonomía, potencia y equipamiento.",
+    "charging": "80 / 100 kW CC · 15–80 % en unos 30 min",
+    "description": "El Renault 5 E-Tech eléctrico combina formato urbano y diseño inspirado en el original. La gama configurable actual ofrece baterías de 40 y 52 kWh, con 120 o 150 CV. El nuevo five de 37 kWh LFP y 110 CV está anunciado pero todavía no admite pedidos en el configurador español.",
     "highlights": [
-      "Cinco acabados",
-      "430 km WLTP",
-      "Desde 23.056 € sin ayudas públicas",
+      "Cuatro acabados disponibles para pedidos",
+      "317–431 km WLTP según configuración",
+      "Desde 28.305 € al contado sin ayudas",
       "V2L disponible según versión"
     ],
     "considerations": [
-      "El five actual de 95 CV convive temporalmente con una nueva versión de 110 CV anunciada para finales de 2026",
-      "La carga rápida y algunas funciones dependen de la versión",
-      "Los colores y opciones de personalización dependen del acabado"
+      "El five de 40 kWh anterior ya no aparece en el configurador; confirmar posibles unidades en stock",
+      "El nuevo five de 37 kWh LFP y 110 CV está anunciado, sin PVP confirmado",
+      "Los colores y la carga dependen del acabado"
     ],
     "idealFor": [
       "Ciudad",
@@ -9982,7 +10001,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de referencia con IVA y sin Auto+, CAE ni otras ayudas públicas. La gama está en transición durante 2026."
+      "note": "PVP al contado sin promociones, financiación, CAE ni Auto+, impuestos incluidos, según configurador Renault España consultado el 23/12/2026. El rango excluye el five anterior (sin pedido de fábrica confirmado) y el nuevo five aún no disponible.",
+      "source": "https://www.renault.es/electricos/r5-e-tech-electrico/configurador.html"
     },
     "chargingInfo": {
       "dcMax": "100 kW según versión",
@@ -9994,9 +10014,9 @@ const carsData = [
     "trims": [
       {
         "name": "five · 40 kWh",
-        "status": "Actual",
-        "price": "23.056 €",
-        "priceValue": 23056,
+        "status": "No configurable actualmente; consultar stock",
+        "price": "23.056 € (referencia histórica)",
+        "priceValue": null,
         "battery": "40 kWh",
         "batteryType": "NMC",
         "power": "70 kW (95 CV)",
@@ -10006,87 +10026,87 @@ const carsData = [
       },
       {
         "name": "five · 37 kWh",
-        "status": "Próximamente",
+        "status": "Anunciado; pedidos aún no abiertos",
         "price": "Pendiente",
         "priceValue": null,
         "battery": "37 kWh",
-        "batteryType": "Pendiente confirmar",
+        "batteryType": "LFP",
         "power": "80 kW (110 CV)",
-        "range": "Pendiente confirmar",
-        "rangeValue": null,
+        "range": "305 km WLTP anunciados",
+        "rangeValue": 305,
         "accel": "Pendiente"
       },
       {
         "name": "evolution · 40 kWh",
-        "status": "Actual",
-        "price": "28.085 €",
-        "priceValue": 28085,
+        "status": "Disponible para pedidos",
+        "price": "28.305 €",
+        "priceValue": 28305,
         "battery": "40 kWh",
         "batteryType": "NMC",
         "power": "90 kW (120 CV)",
-        "range": "315 km WLTP",
-        "rangeValue": 315,
-        "accel": "≈9,0 s"
+        "range": "321 km WLTP",
+        "rangeValue": 321,
+        "accel": "9,0 s"
       },
       {
         "name": "techno · 40 kWh",
-        "status": "Actual",
-        "price": "30.085 €",
-        "priceValue": 30085,
+        "status": "Disponible para pedidos",
+        "price": "30.305 €",
+        "priceValue": 30305,
         "battery": "40 kWh",
         "batteryType": "NMC",
         "power": "90 kW (120 CV)",
-        "range": "315 km WLTP",
-        "rangeValue": 315,
-        "accel": "≈9,0 s"
+        "range": "317 km WLTP",
+        "rangeValue": 317,
+        "accel": "9,0 s"
       },
       {
         "name": "evolution · 52 kWh",
-        "status": "Actual",
-        "price": "31.085 €",
-        "priceValue": 31085,
+        "status": "Disponible para pedidos",
+        "price": "31.305 €",
+        "priceValue": 31305,
         "battery": "52 kWh",
         "batteryType": "NMC",
         "power": "110 kW (150 CV)",
-        "range": "430 km WLTP",
-        "rangeValue": 430,
-        "accel": "≈8,0 s"
+        "range": "431 km WLTP",
+        "rangeValue": 431,
+        "accel": "8,0 s"
       },
       {
         "name": "techno · 52 kWh",
-        "status": "Actual",
-        "price": "33.085 €",
-        "priceValue": 33085,
+        "status": "Disponible para pedidos",
+        "price": "33.305 €",
+        "priceValue": 33305,
         "battery": "52 kWh",
         "batteryType": "NMC",
         "power": "110 kW (150 CV)",
-        "range": "430 km WLTP",
-        "rangeValue": 430,
-        "accel": "≈8,0 s"
+        "range": "425 km WLTP",
+        "rangeValue": 425,
+        "accel": "8,0 s"
       },
       {
         "name": "iconic cinq · 52 kWh",
-        "status": "Actual",
-        "price": "35.085 €",
-        "priceValue": 35085,
+        "status": "Disponible para pedidos",
+        "price": "35.305 €",
+        "priceValue": 35305,
         "battery": "52 kWh",
         "batteryType": "NMC",
         "power": "110 kW (150 CV)",
-        "range": "430 km WLTP",
-        "rangeValue": 430,
-        "accel": "≈8,0 s"
+        "range": "422 km WLTP",
+        "rangeValue": 422,
+        "accel": "8,0 s"
       },
       {
         "name": "Roland-Garros · 52 kWh",
-        "status": "Actual",
-        "price": "36.585 €",
-        "priceValue": 36585,
+        "status": "Disponible para pedidos",
+        "price": "36.805 €",
+        "priceValue": 36805,
         "battery": "52 kWh",
         "batteryType": "NMC",
         "power": "110 kW (150 CV)",
-        "range": "430 km WLTP",
-        "rangeValue": 430,
-        "accel": "≈8,0 s"
+        "range": "424 km WLTP",
+        "rangeValue": 424,
+        "accel": "8,0 s"
       }
     ],
     "colors": [
@@ -10181,9 +10201,15 @@ const carsData = [
     },
     "brandUrl": "https://www.renault.es",
     "dataStatus": {
-      "status": "Revisado",
-      "checkedAt": "07/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Seis versiones actualmente configurables: PVP y autonomías WLTP verificados en directo. Five 40 kWh anterior no configurable, disponibilidad en stock por confirmar. Five LFP 37 kWh anunciado (305 km), sin precio ni apertura de pedidos aún. Galería, pesos y colores por acabado pendientes."
+    },
+    "sources": [
+      "https://www.renault.es/electricos/r5-e-tech-electrico/configurador.html",
+      "https://www.renault.es/electricos/r5-e-tech-electrico/preconfigurador.html",
+      "https://prensa.renault.es/renault-presenta-e-space-concept-y-desvela-todas-sus-novedades-electricas-e-hibridas-para-el-salon-de-paris-2026/?lang=spa",
+      "https://prensa.renault.es/renault-5-e-tech-electrico-amplia-su-oferta-con-mas-autonomia-nuevos-colores-y-un-precio-desde-20170-eur/?lang=spa"
+    ]
   },
   {
     "id": 4,
