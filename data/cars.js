@@ -14925,11 +14925,11 @@ const carsData = [
     "launchYear": 2024,
     "seats": 5,
     "priceMin": 46950,
-    "priceMax": 56800,
-    "priceText": "46.950–56.800 €",
-    "rangeText": "477–575 km",
-    "minRangeVal": 477,
-    "maxRangeVal": 575,
+    "priceMax": 61656,
+    "priceText": "46.950–61.656 €",
+    "rangeText": "467–576 km",
+    "minRangeVal": 467,
+    "maxRangeVal": 576,
     "batteryText": "70–82 kWh",
     "batteryType": "NMC",
     "powerText": "238–408 CV",
@@ -14938,10 +14938,10 @@ const carsData = [
     "acceleration": "4,8–7,3 s",
     "dimensions": "4.440 × 1.873 × 1.647 mm",
     "charging": "180–205 kW CC · 11 kW CA",
-    "description": "El Volvo EX40 combina la elegancia de las líneas escandinavas con la robustez de un SUV compacto. Su diseño limpio, equilibrado y sofisticado transmite personalidad sin estridencias. Con 4,44 metros de longitud y cinco plazas, ofrece baterías de entre 70 y 82 kWh, potencias de 238 a 408 CV y una autonomía WLTP de hasta 575 kilómetros. Disponible con tracción trasera o integral, cuenta con un maletero delantero de 31 litros y carga rápida de hasta 205 kW. Su precio de referencia parte de 46.950 euros.",
+    "description": "El Volvo EX40 es un SUV compacto de cinco plazas y 4,44 m de longitud. La gama MY2027.5 tiene baterías de 70 y 82 kWh, motores de 238 a 408 CV y autonomías combinadas WLTP de 467 a 576 km según acabado. Las versiones P5 y P5 Long Range son de tracción trasera y P8 AWD de tracción total. Ofrece mayor capacidad de carga que el EC40. El volumen máximo trasero declarado es de 536 L (410 L en la otra medición de capacidad de carga de Volvo), además de 31 L delante.",
     "highlights": [
       "Diseño escandinavo elegante y carrocería SUV de líneas equilibradas",
-      "Autonomía WLTP de hasta 575 km en la versión Extended Range",
+      "576 km WLTP en la versión Core P5 Long Range",
       "Hasta 408 CV y opción de tracción integral",
       "Carga rápida del 10 al 80 % en 26–28 minutos",
       "Garantía de batería de 8 años o 160.000 km",
@@ -14950,7 +14950,8 @@ const carsData = [
     "considerations": [
       "Precio de acceso elevado frente a alternativas generalistas",
       "La versión Twin Motor prioriza prestaciones frente a autonomía",
-      "La potencia máxima de carga depende de la temperatura de la batería y del cargador"
+      "La potencia máxima de carga depende de la temperatura de la batería y del cargador",
+      "El maletero de 536 L es el volumen máximo con la segunda fila levantada; Volvo también publica 410 L de capacidad de carga con esa fila en uso."
     ],
     "idealFor": [
       "Uso familiar",
@@ -14959,7 +14960,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios de referencia; confirmar tarifa vigente y año modelo.",
+      "note": "Precios al contado del configurador Volvo España MY2027.5 con IVA, color base y sin opciones, ayudas ni financiación, consultados el 23/12/2026.",
       "source": "https://www.volvocars.com/es/cars/ex40-electric/"
     },
     "chargingInfo": {
@@ -14976,40 +14977,173 @@ const carsData = [
     },
     "trims": [
       {
-        "name": "Single Motor",
+        "name": "P5 Essential",
         "price": "46.950 €",
         "priceValue": 46950,
+        "battery": "70 kWh",
+        "batteryType": "NMC",
+        "power": "238 CV",
+        "range": "478 km WLTP",
+        "rangeValue": 478,
+        "accel": "7,3 s",
+        "charging": "180 kW CC · 11 kW CA",
+        "weightKg": 2040
+      },
+      {
+        "name": "P5 Core",
+        "price": "48.705 €",
+        "priceValue": 48705,
+        "battery": "70 kWh",
+        "batteryType": "NMC",
+        "power": "238 CV",
+        "range": "478 km WLTP",
+        "rangeValue": 478,
+        "accel": "7,3 s",
+        "charging": "180 kW CC · 11 kW CA",
+        "weightKg": 2040
+      },
+      {
+        "name": "P5 Long Range Core",
+        "price": "51.000 €",
+        "priceValue": 51000,
+        "battery": "82 kWh",
+        "batteryType": "NMC",
+        "power": "252 CV",
+        "range": "576 km WLTP",
+        "rangeValue": 576,
+        "accel": "7,3 s",
+        "charging": "205 kW CC · 11 kW CA",
+        "weightKg": 2075
+      },
+      {
+        "name": "P5 Plus",
+        "price": "51.911 €",
+        "priceValue": 51911,
         "battery": "70 kWh",
         "batteryType": "NMC",
         "power": "238 CV",
         "range": "477 km WLTP",
         "rangeValue": 477,
         "accel": "7,3 s",
-        "charging": "180 kW CC · 11 kW CA"
+        "charging": "180 kW CC · 11 kW CA",
+        "weightKg": 2040
       },
       {
-        "name": "Single Motor Extended Range",
-        "price": "51.000 €",
-        "priceValue": 51000,
+        "name": "P5 Plus Black Edition",
+        "price": "53.121 €",
+        "priceValue": 53121,
+        "battery": "70 kWh",
+        "batteryType": "NMC",
+        "power": "238 CV",
+        "range": "467 km WLTP",
+        "rangeValue": 467,
+        "accel": "7,3 s",
+        "charging": "180 kW CC · 11 kW CA",
+        "weightKg": 2040
+      },
+      {
+        "name": "P5 Long Range Plus",
+        "price": "54.207 €",
+        "priceValue": 54207,
         "battery": "82 kWh",
         "batteryType": "NMC",
         "power": "252 CV",
-        "range": "575 km WLTP",
-        "rangeValue": 575,
+        "range": "573 km WLTP",
+        "rangeValue": 573,
         "accel": "7,3 s",
-        "charging": "205 kW CC · 11 kW CA"
+        "charging": "205 kW CC · 11 kW CA",
+        "weightKg": 2075
       },
       {
-        "name": "Twin Motor",
-        "price": "56.800 €",
-        "priceValue": 56800,
+        "name": "P5 Long Range Plus Black Edition",
+        "price": "55.417 €",
+        "priceValue": 55417,
+        "battery": "82 kWh",
+        "batteryType": "NMC",
+        "power": "252 CV",
+        "range": "562 km WLTP",
+        "rangeValue": 562,
+        "accel": "7,3 s",
+        "charging": "205 kW CC · 11 kW CA",
+        "weightKg": 2075
+      },
+      {
+        "name": "P8 AWD Plus",
+        "price": "57.300 €",
+        "priceValue": 57300,
         "battery": "82 kWh",
         "batteryType": "NMC",
         "power": "408 CV",
         "range": "538 km WLTP",
         "accel": "4,8 s",
         "charging": "205 kW CC · 11 kW CA",
-        "rangeValue": 538
+        "rangeValue": 538,
+        "weightKg": 2170
+      },
+      {
+        "name": "P5 Long Range Ultra",
+        "price": "57.353 €",
+        "priceValue": 57353,
+        "battery": "82 kWh",
+        "batteryType": "NMC",
+        "power": "252 CV",
+        "range": "569 km WLTP",
+        "rangeValue": 569,
+        "accel": "7,3 s",
+        "charging": "205 kW CC · 11 kW CA",
+        "weightKg": 2075
+      },
+      {
+        "name": "P8 AWD Plus Black Edition",
+        "price": "58.510 €",
+        "priceValue": 58510,
+        "battery": "82 kWh",
+        "batteryType": "NMC",
+        "power": "408 CV",
+        "range": "527 km WLTP",
+        "accel": "4,8 s",
+        "charging": "205 kW CC · 11 kW CA",
+        "rangeValue": 527,
+        "weightKg": 2170
+      },
+      {
+        "name": "P5 Long Range Ultra Black Edition",
+        "price": "58.563 €",
+        "priceValue": 58563,
+        "battery": "82 kWh",
+        "batteryType": "NMC",
+        "power": "252 CV",
+        "range": "558 km WLTP",
+        "rangeValue": 558,
+        "accel": "7,3 s",
+        "charging": "205 kW CC · 11 kW CA",
+        "weightKg": 2075
+      },
+      {
+        "name": "P8 AWD Ultra",
+        "price": "60.446 €",
+        "priceValue": 60446,
+        "battery": "82 kWh",
+        "batteryType": "NMC",
+        "power": "408 CV",
+        "range": "535 km WLTP",
+        "accel": "4,8 s",
+        "charging": "205 kW CC · 11 kW CA",
+        "rangeValue": 535,
+        "weightKg": 2170
+      },
+      {
+        "name": "P8 AWD Ultra Black Edition",
+        "price": "61.656 €",
+        "priceValue": 61656,
+        "battery": "82 kWh",
+        "batteryType": "NMC",
+        "power": "408 CV",
+        "range": "523 km WLTP",
+        "accel": "4,8 s",
+        "charging": "205 kW CC · 11 kW CA",
+        "rangeValue": 523,
+        "weightKg": 2170
       }
     ],
     "colors": [
@@ -15071,10 +15205,18 @@ const carsData = [
     },
     "brandUrl": "https://www.volvocars.com/es/cars/ex40-electric/",
     "dataStatus": {
-      "checkedAt": "25/11/2026",
-      "status": "Autonomía según tabla de motores Volvo España, no estimaciones preliminares MY2027.5. Potencia CC según documentación europea Volvo MY2027; química NMC según EV Database. Colores oficiales con muestras aproximadas.",
+      "checkedAt": "23/12/2026",
+      "status": "Precios y autonomías WLTP de las 13 configuraciones actuales, incluidas Black Edition, verificados en el configurador español MY2027.5. Pesos por motor y dimensiones según ficha técnica de Volvo España. Potencia pico CC y química NMC conservadas de la documentación previa; galería pendiente.",
       "source": "https://www.volvocars.com/es/cars/ex40-electric/"
-    }
+    },
+    "weightKg": 2040,
+    "weightText": "2040–2170 kg",
+    "sources": [
+      "https://www.volvocars.com/es/cars/ex40-electric/",
+      "https://www.volvocars.com/es/build/ex40-electric/",
+      "https://www.volvocars.com/es/cars/ex40-electric/specifications/",
+      "https://www.volvocars.com/es/l/servicios/mantenimiento/talleres-oficiales/garantia-piezas-volvo/"
+    ]
   },
   {
     "id": 88,
@@ -15084,11 +15226,11 @@ const carsData = [
     "launchYear": 2024,
     "seats": 5,
     "priceMin": 50450,
-    "priceMax": 58700,
-    "priceText": "50.450–58.700 €",
-    "rangeText": "486–585 km",
-    "minRangeVal": 486,
-    "maxRangeVal": 585,
+    "priceMax": 62528,
+    "priceText": "50.450–62.528 €",
+    "rangeText": "478–584 km",
+    "minRangeVal": 478,
+    "maxRangeVal": 584,
     "batteryText": "70–82 kWh",
     "batteryType": "NMC",
     "powerText": "238–408 CV",
@@ -15097,10 +15239,10 @@ const carsData = [
     "acceleration": "4,7–7,3 s",
     "dimensions": "4.440 × 1.873 × 1.591 mm",
     "charging": "180–205 kW CC · 11 kW CA",
-    "description": "Elegante, deportivo y con una marcada personalidad escandinava. El Volvo EC40 destaca por sus líneas fluidas y una silueta coupé que le aporta dinamismo y sofisticación. Con 4,44 metros de longitud y cinco plazas, ofrece baterías de entre 70 y 82 kWh, potencias de 238 a 408 CV y una autonomía WLTP de hasta 585 kilómetros. Su carrocería de techo descendente lo diferencia del EX40, con el que comparte tecnología y opciones de tracción trasera o integral. Admite carga rápida de hasta 205 kW y su precio de referencia parte de 50.450 euros.",
+    "description": "El Volvo EC40 es un SUV coupé eléctrico de cinco plazas y 4,44 m de longitud. La gama MY2027.5 tiene baterías de 70 y 82 kWh, motores de 238 a 408 CV y autonomías combinadas WLTP de 478 a 584 km según acabado. Las versiones P5 y P5 Long Range son de tracción trasera y P8 AWD de tracción total. Comparte la tecnología del EX40 con una silueta de techo descendente. El volumen máximo trasero declarado es de 480 L (404 L en la otra medición de capacidad de carga de Volvo), además de 31 L delante.",
     "highlights": [
       "Diseño escandinavo elegante con silueta coupé deportiva",
-      "Autonomía WLTP de hasta 585 km en la versión Extended Range",
+      "584 km WLTP en la versión Core P5 Long Range",
       "Hasta 408 CV y opción de tracción integral",
       "Carga rápida del 10 al 80 % en 26–28 minutos",
       "Garantía de batería de 8 años o 160.000 km",
@@ -15110,7 +15252,8 @@ const carsData = [
       "La caída del techo limita la altura disponible detrás y la capacidad de carga respecto al EX40",
       "La versión Twin Motor prioriza prestaciones frente a autonomía",
       "La potencia máxima de carga depende de la temperatura de la batería y del cargador",
-      "Precio de acceso superior al EX40"
+      "Precio de acceso superior al EX40",
+      "El maletero de 480 L es el volumen máximo con la segunda fila levantada; Volvo también publica 404 L de capacidad de carga con esa fila en uso."
     ],
     "idealFor": [
       "Uso familiar",
@@ -15119,7 +15262,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios de referencia; confirmar tarifa vigente y año modelo.",
+      "note": "Precios al contado del configurador Volvo España MY2027.5 con IVA, color base y sin opciones, ayudas ni financiación, consultados el 23/12/2026.",
       "source": "https://www.volvocars.com/es/cars/ec40-electric/"
     },
     "chargingInfo": {
@@ -15136,40 +15279,160 @@ const carsData = [
     },
     "trims": [
       {
-        "name": "Single Motor",
+        "name": "P5 Core",
         "price": "50.450 €",
         "priceValue": 50450,
         "battery": "70 kWh",
         "batteryType": "NMC",
         "power": "238 CV",
-        "range": "486 km WLTP",
-        "rangeValue": 486,
+        "range": "487 km WLTP",
+        "rangeValue": 487,
         "accel": "7,3 s",
-        "charging": "180 kW CC · 11 kW CA"
+        "charging": "180 kW CC · 11 kW CA",
+        "weightKg": 2065
       },
       {
-        "name": "Single Motor Extended Range",
+        "name": "P5 Long Range Core",
         "price": "52.900 €",
         "priceValue": 52900,
         "battery": "82 kWh",
         "batteryType": "NMC",
         "power": "252 CV",
-        "range": "585 km WLTP",
-        "rangeValue": 585,
+        "range": "584 km WLTP",
+        "rangeValue": 584,
         "accel": "7,3 s",
-        "charging": "205 kW CC · 11 kW CA"
+        "charging": "205 kW CC · 11 kW CA",
+        "weightKg": 2095
       },
       {
-        "name": "Twin Motor",
-        "price": "58.700 €",
-        "priceValue": 58700,
+        "name": "P5 Plus",
+        "price": "53.656 €",
+        "priceValue": 53656,
+        "battery": "70 kWh",
+        "batteryType": "NMC",
+        "power": "238 CV",
+        "range": "487 km WLTP",
+        "rangeValue": 487,
+        "accel": "7,3 s",
+        "charging": "180 kW CC · 11 kW CA",
+        "weightKg": 2065
+      },
+      {
+        "name": "P5 Plus Black Edition",
+        "price": "54.866 €",
+        "priceValue": 54866,
+        "battery": "70 kWh",
+        "batteryType": "NMC",
+        "power": "238 CV",
+        "range": "478 km WLTP",
+        "rangeValue": 478,
+        "accel": "7,3 s",
+        "charging": "180 kW CC · 11 kW CA",
+        "weightKg": 2065
+      },
+      {
+        "name": "P5 Long Range Plus",
+        "price": "56.107 €",
+        "priceValue": 56107,
+        "battery": "82 kWh",
+        "batteryType": "NMC",
+        "power": "252 CV",
+        "range": "581 km WLTP",
+        "rangeValue": 581,
+        "accel": "7,3 s",
+        "charging": "205 kW CC · 11 kW CA",
+        "weightKg": 2095
+      },
+      {
+        "name": "P5 Long Range Plus Black Edition",
+        "price": "57.317 €",
+        "priceValue": 57317,
+        "battery": "82 kWh",
+        "batteryType": "NMC",
+        "power": "252 CV",
+        "range": "572 km WLTP",
+        "rangeValue": 572,
+        "accel": "7,3 s",
+        "charging": "205 kW CC · 11 kW CA",
+        "weightKg": 2095
+      },
+      {
+        "name": "P5 Long Range Ultra",
+        "price": "58.224 €",
+        "priceValue": 58224,
+        "battery": "82 kWh",
+        "batteryType": "NMC",
+        "power": "252 CV",
+        "range": "581 km WLTP",
+        "rangeValue": 581,
+        "accel": "7,3 s",
+        "charging": "205 kW CC · 11 kW CA",
+        "weightKg": 2095
+      },
+      {
+        "name": "P8 AWD Plus",
+        "price": "59.200 €",
+        "priceValue": 59200,
         "battery": "82 kWh",
         "batteryType": "NMC",
         "power": "408 CV",
         "range": "551 km WLTP",
         "accel": "4,7 s",
         "charging": "205 kW CC · 11 kW CA",
-        "rangeValue": 551
+        "rangeValue": 551,
+        "weightKg": 2185
+      },
+      {
+        "name": "P5 Long Range Ultra Black Edition",
+        "price": "59.434 €",
+        "priceValue": 59434,
+        "battery": "82 kWh",
+        "batteryType": "NMC",
+        "power": "252 CV",
+        "range": "572 km WLTP",
+        "rangeValue": 572,
+        "accel": "7,3 s",
+        "charging": "205 kW CC · 11 kW CA",
+        "weightKg": 2095
+      },
+      {
+        "name": "P8 AWD Plus Black Edition",
+        "price": "60.410 €",
+        "priceValue": 60410,
+        "battery": "82 kWh",
+        "batteryType": "NMC",
+        "power": "408 CV",
+        "range": "541 km WLTP",
+        "accel": "4,7 s",
+        "charging": "205 kW CC · 11 kW CA",
+        "rangeValue": 541,
+        "weightKg": 2185
+      },
+      {
+        "name": "P8 AWD Ultra",
+        "price": "61.318 €",
+        "priceValue": 61318,
+        "battery": "82 kWh",
+        "batteryType": "NMC",
+        "power": "408 CV",
+        "range": "550 km WLTP",
+        "accel": "4,7 s",
+        "charging": "205 kW CC · 11 kW CA",
+        "rangeValue": 550,
+        "weightKg": 2185
+      },
+      {
+        "name": "P8 AWD Ultra Black Edition",
+        "price": "62.528 €",
+        "priceValue": 62528,
+        "battery": "82 kWh",
+        "batteryType": "NMC",
+        "power": "408 CV",
+        "range": "541 km WLTP",
+        "accel": "4,7 s",
+        "charging": "205 kW CC · 11 kW CA",
+        "rangeValue": 541,
+        "weightKg": 2185
       }
     ],
     "colors": [
@@ -15231,10 +15494,18 @@ const carsData = [
     },
     "brandUrl": "https://www.volvocars.com/es/cars/ec40-electric/",
     "dataStatus": {
-      "checkedAt": "25/11/2026",
-      "status": "Autonomía según tabla de motores Volvo España, no estimaciones preliminares MY2027.5. Potencia CC según documentación europea Volvo MY2027; química NMC según EV Database. Colores oficiales con muestras aproximadas.",
+      "checkedAt": "23/12/2026",
+      "status": "Precios y autonomías WLTP de las 12 configuraciones actuales, incluidas Black Edition, verificados en el configurador español MY2027.5. Pesos por motor y dimensiones según ficha técnica de Volvo España. Potencia pico CC y química NMC conservadas de la documentación previa; galería pendiente.",
       "source": "https://www.volvocars.com/es/cars/ec40-electric/"
-    }
+    },
+    "weightKg": 2065,
+    "weightText": "2065–2185 kg",
+    "sources": [
+      "https://www.volvocars.com/es/cars/ec40-electric/",
+      "https://www.volvocars.com/es/build/ec40-electric/",
+      "https://www.volvocars.com/es/cars/ec40-electric/specifications/",
+      "https://www.volvocars.com/es/l/servicios/mantenimiento/talleres-oficiales/garantia-piezas-volvo/"
+    ]
   },
   {
     "id": 89,
