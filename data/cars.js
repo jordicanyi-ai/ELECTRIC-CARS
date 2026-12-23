@@ -6623,9 +6623,9 @@ const carsData = [
     "model": "500e",
     "type": "Utilitario urbano",
     "launchYear": 2020,
-    "priceMin": 22400,
-    "priceMax": 32900,
-    "priceText": "22.400–32.900 €",
+    "priceMin": 24850,
+    "priceMax": 36350,
+    "priceText": "24.850–36.350 €",
     "rangeText": "190–326 km WLTP",
     "minRangeVal": 190,
     "maxRangeVal": 326,
@@ -6647,7 +6647,7 @@ const carsData = [
     ],
     "considerations": [
       "Cuatro plazas y maletero de 185 litros; 550 litros con asientos abatidos",
-      "Pop e Icon de 95 CV: 190 km WLTP y carga rápida de 50 kW",
+      "Las versiones Pop de 95 CV homologan 190 km WLTP y admiten carga rápida de 50 kW.",
       "Cabrio y 3+1 cuestan más y ofrecen menor autonomía que el Berlina equivalente",
       "El Hybrid y el Abarth no están incluidos en esta ficha"
     ],
@@ -6658,7 +6658,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios con promoción del configurador Fiat España observados el 30/10/2026, sin restar ayudas ni utilizar cuotas financiadas. Incluyen IVA, transporte y descuentos comerciales; gastos de matriculación no incluidos. Promoción hasta fin de mes y sujeta a disponibilidad. La oferta específica al contado de la web puede diferir del configurador."
+      "note": "Precios de catálogo en Fiat España para nueve configuraciones al 23/12/2026, IVA incluido, sin ayudas, CAE ni financiación. No incluyen gastos de matriculación ni opciones.",
+      "source": "https://www.fiat.es/omni/configurador"
     },
     "chargingInfo": {
       "dcMax": "50 kW (23,8 kWh) / 85 kW (42 kWh)",
@@ -6676,69 +6677,111 @@ const carsData = [
     "trims": [
       {
         "name": "Berlina · Pop 95 CV",
-        "price": "22.400 €",
-        "priceValue": 22400,
+        "priceValue": 24850,
+        "price": "24.850 €",
         "battery": "23,8 kWh",
         "batteryType": "NMC",
         "power": "95 CV",
-        "range": "190 km WLTP",
         "rangeValue": 190,
-        "accel": "9,5 s"
-      },
-      {
-        "name": "Berlina · Icon 95 CV",
-        "price": "23.900 €",
-        "priceValue": 23900,
-        "battery": "23,8 kWh",
-        "batteryType": "NMC",
-        "power": "95 CV",
         "range": "190 km WLTP",
-        "rangeValue": 190,
-        "accel": "9,5 s"
+        "accel": "9,5 s",
+        "charging": "50 kW CC · 11 kW CA"
       },
       {
         "name": "Berlina · Icon 118 CV",
-        "price": "26.900 €",
-        "priceValue": 26900,
+        "priceValue": 29350,
+        "price": "29.350 €",
         "battery": "42 kWh",
         "batteryType": "NMC",
         "power": "118 CV",
-        "range": "326 km WLTP",
         "rangeValue": 326,
-        "accel": "9,0 s"
+        "range": "326 km WLTP",
+        "accel": "9,0 s",
+        "charging": "85 kW CC · 11 kW CA"
       },
       {
         "name": "Berlina · La Prima 118 CV",
-        "price": "29.901 €",
-        "priceValue": 29901,
+        "priceValue": 32351,
+        "price": "32.351 €",
         "battery": "42 kWh",
         "batteryType": "NMC",
         "power": "118 CV",
-        "range": "319 km WLTP",
         "rangeValue": 319,
-        "accel": "9,0 s"
+        "range": "319 km WLTP",
+        "accel": "9,0 s",
+        "charging": "85 kW CC · 11 kW CA"
+      },
+      {
+        "name": "3+1 · Pop 95 CV",
+        "priceValue": 26350,
+        "price": "26.350 €",
+        "battery": "23,8 kWh",
+        "batteryType": "NMC",
+        "power": "95 CV",
+        "rangeValue": 190,
+        "range": "190 km WLTP",
+        "accel": "9,5 s",
+        "charging": "50 kW CC · 11 kW CA"
+      },
+      {
+        "name": "3+1 · Pop 118 CV",
+        "priceValue": 29350,
+        "price": "29.350 €",
+        "battery": "42 kWh",
+        "batteryType": "NMC",
+        "power": "118 CV",
+        "rangeValue": 323,
+        "range": "323 km WLTP",
+        "accel": "9,0 s",
+        "charging": "85 kW CC · 11 kW CA"
+      },
+      {
+        "name": "3+1 · Icon 118 CV",
+        "priceValue": 30850,
+        "price": "30.850 €",
+        "battery": "42 kWh",
+        "batteryType": "NMC",
+        "power": "118 CV",
+        "rangeValue": 314,
+        "range": "314 km WLTP",
+        "accel": "9,0 s",
+        "charging": "85 kW CC · 11 kW CA"
       },
       {
         "name": "3+1 · La Prima 118 CV",
-        "price": "31.400 €",
-        "priceValue": 31400,
+        "priceValue": 33850,
+        "price": "33.850 €",
         "battery": "42 kWh",
         "batteryType": "NMC",
         "power": "118 CV",
-        "range": "310 km WLTP",
         "rangeValue": 310,
-        "accel": "9,0 s"
+        "range": "310 km WLTP",
+        "accel": "9,0 s",
+        "charging": "85 kW CC · 11 kW CA"
+      },
+      {
+        "name": "Cabrio · Pop 95 CV",
+        "priceValue": 28850,
+        "price": "28.850 €",
+        "battery": "23,8 kWh",
+        "batteryType": "NMC",
+        "power": "95 CV",
+        "rangeValue": 190,
+        "range": "190 km WLTP",
+        "accel": "9,5 s",
+        "charging": "50 kW CC · 11 kW CA"
       },
       {
         "name": "Cabrio · La Prima 118 CV",
-        "price": "32.900 €",
-        "priceValue": 32900,
+        "priceValue": 36350,
+        "price": "36.350 €",
         "battery": "42 kWh",
         "batteryType": "NMC",
         "power": "118 CV",
-        "range": "300 km WLTP",
         "rangeValue": 300,
-        "accel": "9,0 s"
+        "range": "300 km WLTP",
+        "accel": "9,0 s",
+        "charging": "85 kW CC · 11 kW CA"
       }
     ],
     "colors": [
@@ -6796,8 +6839,8 @@ const carsData = [
     },
     "brandUrl": "https://www.fiat.es/modelos/fiat-500-electrico",
     "dataStatus": {
-      "checkedAt": "06/12/2026",
-      "status": "Garantía de batería verificada por capacidad y fecha de compra en Fiat España. Química NMC en ambas capacidades según fuentes técnicas aportadas."
+      "checkedAt": "23/12/2026",
+      "status": "Nueve configuraciones de Berlina, Cabrio y 3+1 con precios de catálogo y autonomía WLTP verificados en Fiat España. Icon Berlina 95 CV no configurable actualmente. Garantía de batería verificada previamente por fecha y capacidad; NMC según fuentes técnicas. Colores por acabado, peso y galería pendientes."
     },
     "sources": [
       "https://www.fiat.es/omni/configurador",
@@ -6815,33 +6858,34 @@ const carsData = [
     "model": "Grande Panda Eléctrico",
     "type": "Utilitario",
     "launchYear": 2025,
-    "priceMin": 22950,
-    "priceMax": 27450,
-    "priceText": "22.950–27.450 €",
-    "rangeText": "320 km WLTP",
-    "minRangeVal": 320,
-    "maxRangeVal": 320,
-    "batteryText": "44 kWh",
+    "priceMin": 25900,
+    "priceMax": 32400,
+    "priceText": "25.900–32.400 €",
+    "rangeText": "318–397 km WLTP",
+    "minRangeVal": 318,
+    "maxRangeVal": 397,
+    "batteryText": "44–54 kWh brutos",
     "batteryType": "LFP",
     "powerText": "113 CV",
     "trunk": 361,
     "frunkText": "No disponible",
     "seats": 5,
-    "acceleration": "11,0 s",
+    "acceleration": "11,5–12,0 s (La Prima)",
     "dimensions": "3,999 × 1,763 × 1,576 m",
-    "charging": "100 kW CC · 20–80 % en 27 min",
-    "description": "Utilitario eléctrico de cinco plazas con batería LFP de 44 kWh, motor de 113 CV y 320 km WLTP. Ofrece 361 litros de maletero en una carrocería de cuatro metros, con un diseño inspirado en el Panda original. La gama española se organiza en los acabados Pop, Icon y La Prima.",
+    "charging": "100 kW CC · 20–80 % en 27–28 min",
+    "description": "Utilitario eléctrico de cinco plazas con motor de 113 CV y baterías LFP de 44 y 54 kWh brutos. Homologa 318–397 km WLTP según versión y ofrece 361 litros de maletero en una carrocería de cuatro metros. La gama española incluye Pop, Icon, Business y La Prima; esta última permite elegir la batería de mayor autonomía.",
     "highlights": [
       "361 litros de maletero y cinco plazas en cuatro metros",
       "Carga rápida de 100 kW",
       "Diseño reconocible y siete colores de carrocería",
-      "Cable de carga retráctil integrado según configuración"
+      "Cable de carga retráctil integrado según configuración",
+      "Batería de 54 kWh con 397 km WLTP en La Prima"
     ],
     "considerations": [
       "Los 412 litros de otras versiones corresponden al híbrido; el eléctrico ofrece 361",
       "La carga en alterna de 11 kW y el cable retráctil dependen de la configuración",
       "La pantalla central y el equipamiento de confort cambian con el acabado",
-      "Autonomía más apropiada para uso diario que para viajes largos frecuentes"
+      "La batería de 54 kWh solo está disponible en La Prima según el configurador actual."
     ],
     "idealFor": [
       "Ciudad y desplazamientos diarios",
@@ -6850,12 +6894,13 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios con promoción del configurador oficial Fiat España observados el 30/10/2026: Pop 22.950 €, Icon 24.450 €, La Prima 27.450 €. Incluyen IVA, transporte y descuentos comerciales; no se restan ayudas ni se emplean cuotas o precios financiados. Gastos de matriculación no incluidos."
+      "note": "Precios de catálogo de cinco configuraciones en Fiat España, con IVA y transporte, sin ayudas, CAE ni financiación; comprobados el 23/12/2026. Gastos de matriculación y opciones no incluidos.",
+      "source": "https://www.fiat.es/omni/configurador"
     },
     "chargingInfo": {
       "dcMax": "100 kW",
       "acMax": "7 kW / 11 kW según configuración",
-      "fastChargeText": "20–80 % en 27 min",
+      "fastChargeText": "20–80 % en 27 min (44 kWh) / 28 min (54 kWh)",
       "connector": "CCS2 / Tipo 2",
       "v2l": false
     },
@@ -6868,36 +6913,63 @@ const carsData = [
     "trims": [
       {
         "name": "Pop",
-        "price": "22.950 €",
-        "priceValue": 22950,
-        "battery": "44 kWh",
+        "priceValue": 25900,
+        "price": "25.900 €",
+        "battery": "44 kWh brutos / 43,8 kWh útiles",
         "batteryType": "LFP",
         "power": "113 CV",
-        "range": "320 km WLTP",
-        "rangeValue": 320,
-        "accel": "11,0 s"
+        "rangeValue": 318,
+        "range": "318 km WLTP",
+        "accel": "11,5 s (referencia 44 kWh)",
+        "charging": "100 kW CC · 20–80 % en 27 min"
       },
       {
         "name": "Icon",
-        "price": "24.450 €",
-        "priceValue": 24450,
-        "battery": "44 kWh",
+        "priceValue": 27399,
+        "price": "27.399 €",
+        "battery": "44 kWh brutos / 43,8 kWh útiles",
         "batteryType": "LFP",
         "power": "113 CV",
-        "range": "320 km WLTP",
-        "rangeValue": 320,
-        "accel": "11,0 s"
+        "rangeValue": 326,
+        "range": "326 km WLTP",
+        "accel": "11,5 s (referencia 44 kWh)",
+        "charging": "100 kW CC · 20–80 % en 27 min"
       },
       {
-        "name": "La Prima",
-        "price": "27.450 €",
-        "priceValue": 27450,
-        "battery": "44 kWh",
+        "name": "Business",
+        "priceValue": 29900,
+        "price": "29.900 €",
+        "battery": "44 kWh brutos / 43,8 kWh útiles",
         "batteryType": "LFP",
         "power": "113 CV",
-        "range": "320 km WLTP",
-        "rangeValue": 320,
-        "accel": "11,0 s"
+        "rangeValue": 326,
+        "range": "326 km WLTP",
+        "accel": "11,5 s (referencia 44 kWh)",
+        "charging": "100 kW CC · 20–80 % en 27 min"
+      },
+      {
+        "name": "La Prima · 44 kWh",
+        "priceValue": 30400,
+        "price": "30.400 €",
+        "battery": "44 kWh brutos / 43,8 kWh útiles",
+        "batteryType": "LFP",
+        "power": "113 CV",
+        "rangeValue": 324,
+        "range": "324 km WLTP",
+        "accel": "11,5 s",
+        "charging": "100 kW CC · 20–80 % en 27 min"
+      },
+      {
+        "name": "La Prima · 54 kWh",
+        "priceValue": 32400,
+        "price": "32.400 €",
+        "battery": "54 kWh brutos / 52,8 kWh útiles",
+        "batteryType": "LFP",
+        "power": "113 CV",
+        "rangeValue": 397,
+        "range": "397 km WLTP",
+        "accel": "12,0 s",
+        "charging": "100 kW CC · 20–80 % en 28 min"
       }
     ],
     "colors": [
@@ -6955,8 +7027,8 @@ const carsData = [
     },
     "brandUrl": "https://www.fiat.es/modelos/grande-panda-electrico",
     "dataStatus": {
-      "status": "Revisado",
-      "checkedAt": "30/10/2026"
+      "checkedAt": "23/12/2026",
+      "status": "Precios y autonomía WLTP de las cinco configuraciones verificados. Nueva batería de 54 kWh brutos/52,8 útiles en La Prima, LFP según ficha técnica oficial; 44 kWh brutos/43,8 útiles también LFP. Prestaciones y tiempos de carga consultados en La Prima. Peso por acabado, garantía específica 54 kWh, colores y galería pendientes."
     },
     "sources": [
       "https://www.fiat.es/omni/configurador",
@@ -13047,18 +13119,18 @@ const carsData = [
     "powerText": "280 CV",
     "trunk": 360,
     "acceleration": "5,85 s",
-    "dimensions": "4,187 × 1,808 × 1,502 m",
+    "dimensions": "4,187 × 1,808 × 1,557 m",
     "charging": "100 kW CC · 11 kW CA",
-    "description": "El Abarth 600e es un crossover eléctrico deportivo de tracción delantera, con batería de 54 kWh brutos, hasta 280 CV y diferencial autoblocante mecánico. El configurador español anuncia un precio recomendado desde 45.600 € para la gama actual. Turismo y Scorpionissima son versiones de lanzamiento anteriores.",
+    "description": "El Abarth 600e es un crossover eléctrico deportivo de tracción delantera, con batería de 54 kWh brutos, 280 CV y diferencial autoblocante mecánico. Competizione es la versión disponible en el configurador español: 45.600 € de catálogo y 319 km WLTP. Turismo y Scorpionissima son versiones de lanzamiento anteriores.",
     "highlights": [
-      "240–280 CV según versión",
+      "280 CV en Competizione",
       "Diferencial autoblocante y puesta a punto deportiva",
       "Carga rápida de 100 kW",
       "Maletero de 360 litros"
     ],
     "considerations": [
       "Autonomía de 319 km WLTP en el acabado actual de referencia",
-      "El precio oficial anunciado puede estar sujeto a condiciones comerciales; confirmar PVP sin promociones",
+      "La tarifa de catálogo no incluye posibles descuentos comerciales adicionales.",
       "Turismo y Scorpionissima corresponden a versiones de lanzamiento anteriores"
     ],
     "idealFor": [
@@ -13069,12 +13141,13 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precio recomendado anunciado en el configurador oficial Abarth España, IVA incluido. La web indica una oferta válida hasta fin de mes; comprobar si se aplican condiciones o descuentos antes de considerarlo PVP incondicional. No se restan ayudas públicas."
+      "note": "Precio de catálogo de Competizione verificado en el desglose del configurador Abarth España el 23/12/2026: 45.600 €, IVA incluido, sin promoción, financiación ni ayudas.",
+      "source": "https://www.abarth.es/omni/configurador"
     },
     "chargingInfo": {
       "dcMax": "100 kW",
       "acMax": "11 kW",
-      "fastChargeText": "0–80 % en 27 min (ficha oficial)",
+      "fastChargeText": "0–80 % en 27 min con cargador CC de 85 kW (ficha oficial)",
       "connector": "CCS2",
       "v2l": null
     },
@@ -13144,9 +13217,13 @@ const carsData = [
     },
     "brandUrl": "https://www.abarth.es/",
     "dataStatus": {
-      "status": "Configurador Abarth España: precio recomendado desde 45.600 €, un acabado actual. Precio sujeto a condiciones de oferta mensual; verificar PVP incondicional.",
-      "checkedAt": "23/11/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Precio de catálogo, autonomía, aceleración, peso en vacío (1.625 kg), altura, maletero y batería neta contrastados en Abarth España. La tabla confirma la recarga 0–80 % en 27 min con 85 kW; se conserva potencia máxima CC de referencia 100 kW pendiente de reconfirmar. Química NMC811, garantía y colores por acabado pendientes de verificación adicional."
+    },
+    "weightKg": 1625,
+    "sources": [
+      "https://www.abarth.es/omni/configurador"
+    ]
   },
   {
     "id": 77,
@@ -14154,28 +14231,28 @@ const carsData = [
     "launchYear": 2023,
     "seats": 4,
     "priceMin": 39350,
-    "priceMax": 39350,
-    "priceText": "39.350 €",
-    "rangeText": "253–264 km",
-    "minRangeVal": 253,
-    "maxRangeVal": 264,
+    "priceMax": 43349,
+    "priceText": "39.350–43.349 €",
+    "rangeText": "266 km",
+    "minRangeVal": 266,
+    "maxRangeVal": 266,
     "batteryText": "42 kWh",
     "batteryType": "NMC",
-    "powerText": "154 CV",
+    "powerText": "155 CV",
     "trunk": 185,
     "acceleration": "7 s",
     "dimensions": "3,673 × 1,682 × 1,518 m",
     "charging": "85 kW CC · 11 kW CA",
-    "description": "El Abarth 500e es un eléctrico deportivo compacto de tracción delantera, con 154 CV y batería de 42 kWh.",
+    "description": "El Abarth 500e es un eléctrico deportivo compacto de tracción delantera, con 155 CV y batería de 42 kWh. El configurador actual ofrece tres acabados: 500e, Turismo Light y Turismo.",
     "highlights": [
-      "Motor de 154 CV",
+      "Motor de 155 CV según el configurador actual",
       "Aceleración de 0 a 100 km/h en 7 s",
       "Tamaño compacto"
     ],
     "considerations": [
       "Autonomía limitada para viajes largos",
       "Cuatro plazas",
-      "Precio y disponibilidad actuales pendientes de confirmación"
+      "La tarifa de catálogo no incluye el descuento promocional de 5.620 €, cuyas condiciones deben verificarse."
     ],
     "idealFor": [
       "Uso urbano e interurbano",
@@ -14184,8 +14261,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precio de referencia orientativo; tarifa vigente sin descuentos pendiente de confirmar.",
-      "source": "https://www.abarth.es/"
+      "note": "Tarifas de catálogo de los tres acabados en Abarth España, IVA incluido, sin aplicar la promoción BEV de 5.620 € ni otras ayudas o financiación. Verificadas el 23/12/2026 en el desglose de precio.",
+      "source": "https://www.abarth.es/omni/configurador"
     },
     "chargingInfo": {
       "dcMax": "85 kW",
@@ -14222,19 +14299,43 @@ const carsData = [
     },
     "brandUrl": "https://www.abarth.es/",
     "dataStatus": {
-      "checkedAt": "06/12/2026",
-      "status": "Precio recomendado de acceso y disponibilidad según configurador Abarth España. Cuatro colores del catálogo oficial de 2024, disponibilidad actual por acabado pendiente. Garantía legal de consumidores; umbral de capacidad de batería y precios de otros acabados pendientes."
+      "checkedAt": "23/12/2026",
+      "status": "Tres precios de catálogo, acabados disponibles y autonomía WLTP contrastados en el configurador Abarth España. Potencia de 155 CV según denominación de motor actual (113,7 kW); referencias anteriores 154 CV. Colores, peso, umbral garantía batería y galería pendientes."
     },
     "trims": [
       {
-        "name": "Gama de referencia",
+        "name": "500e",
         "price": "39.350 €",
         "priceValue": 39350,
         "battery": "42 kWh",
         "batteryType": "NMC",
-        "power": "154 CV",
-        "range": "253–264 km WLTP",
-        "rangeValue": 264,
+        "power": "155 CV",
+        "range": "266 km WLTP",
+        "rangeValue": 266,
+        "accel": "7 s",
+        "charging": "85 kW CC · 11 kW CA"
+      },
+      {
+        "name": "Turismo Light",
+        "price": "42.850 €",
+        "priceValue": 42850,
+        "battery": "42 kWh",
+        "batteryType": "NMC",
+        "power": "155 CV",
+        "range": "266 km WLTP",
+        "rangeValue": 266,
+        "accel": "7 s",
+        "charging": "85 kW CC · 11 kW CA"
+      },
+      {
+        "name": "Turismo",
+        "price": "43.349 €",
+        "priceValue": 43349,
+        "battery": "42 kWh",
+        "batteryType": "NMC",
+        "power": "155 CV",
+        "range": "266 km WLTP",
+        "rangeValue": 266,
         "accel": "7 s",
         "charging": "85 kW CC · 11 kW CA"
       }
@@ -14270,28 +14371,28 @@ const carsData = [
     "launchYear": 2023,
     "seats": 4,
     "priceMin": 42350,
-    "priceMax": 42350,
-    "priceText": "42.350 €",
-    "rangeText": "242–254 km",
-    "minRangeVal": 242,
-    "maxRangeVal": 254,
+    "priceMax": 46350,
+    "priceText": "42.350–46.350 €",
+    "rangeText": "255 km",
+    "minRangeVal": 255,
+    "maxRangeVal": 255,
     "batteryText": "42 kWh",
     "batteryType": "NMC",
-    "powerText": "154 CV",
+    "powerText": "155 CV",
     "trunk": 185,
     "acceleration": "7 s",
     "dimensions": "3,673 × 1,682 × 1,518 m",
     "charging": "85 kW CC · 11 kW CA",
-    "description": "El Abarth 500e Cabrio es un eléctrico deportivo compacto de tracción delantera, con 154 CV y batería de 42 kWh. Cuenta con techo de lona practicable.",
+    "description": "El Abarth 500e Cabrio es un eléctrico deportivo compacto de tracción delantera, con 155 CV y batería de 42 kWh. Cuenta con techo de lona practicable. El configurador actual ofrece tres acabados: 500e, Turismo Light y Turismo.",
     "highlights": [
-      "Motor de 154 CV",
+      "Motor de 155 CV según el configurador actual",
       "Aceleración de 0 a 100 km/h en 7 s",
       "Tamaño compacto"
     ],
     "considerations": [
       "Autonomía limitada para viajes largos",
       "Cuatro plazas",
-      "Precio y disponibilidad actuales pendientes de confirmación"
+      "La tarifa de catálogo no incluye el descuento promocional de 5.620 €, cuyas condiciones deben verificarse."
     ],
     "idealFor": [
       "Uso urbano e interurbano",
@@ -14300,8 +14401,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precio de referencia orientativo; tarifa vigente sin descuentos pendiente de confirmar.",
-      "source": "https://www.abarth.es/"
+      "note": "Tarifas de catálogo de los tres acabados en Abarth España, IVA incluido, sin aplicar la promoción BEV de 5.620 € ni otras ayudas o financiación. Verificadas el 23/12/2026 en el desglose de precio.",
+      "source": "https://www.abarth.es/omni/configurador"
     },
     "chargingInfo": {
       "dcMax": "85 kW",
@@ -14338,19 +14439,43 @@ const carsData = [
     },
     "brandUrl": "https://www.abarth.es/",
     "dataStatus": {
-      "checkedAt": "06/12/2026",
-      "status": "Precio recomendado de acceso y disponibilidad según configurador Abarth España. Cuatro colores del catálogo oficial de 2024, disponibilidad actual por acabado pendiente. Garantía legal de consumidores; umbral de capacidad de batería y precios de otros acabados pendientes."
+      "checkedAt": "23/12/2026",
+      "status": "Tres precios de catálogo, acabados disponibles y autonomía WLTP contrastados en el configurador Abarth España. Potencia de 155 CV según denominación de motor actual (113,7 kW); referencias anteriores 154 CV. Colores, peso, umbral garantía batería y galería pendientes."
     },
     "trims": [
       {
-        "name": "Gama de referencia",
+        "name": "500e",
         "price": "42.350 €",
         "priceValue": 42350,
         "battery": "42 kWh",
         "batteryType": "NMC",
-        "power": "154 CV",
-        "range": "242–254 km WLTP",
-        "rangeValue": 254,
+        "power": "155 CV",
+        "range": "255 km WLTP",
+        "rangeValue": 255,
+        "accel": "7 s",
+        "charging": "85 kW CC · 11 kW CA"
+      },
+      {
+        "name": "Turismo Light",
+        "price": "45.851 €",
+        "priceValue": 45851,
+        "battery": "42 kWh",
+        "batteryType": "NMC",
+        "power": "155 CV",
+        "range": "255 km WLTP",
+        "rangeValue": 255,
+        "accel": "7 s",
+        "charging": "85 kW CC · 11 kW CA"
+      },
+      {
+        "name": "Turismo",
+        "price": "46.350 €",
+        "priceValue": 46350,
+        "battery": "42 kWh",
+        "batteryType": "NMC",
+        "power": "155 CV",
+        "range": "255 km WLTP",
+        "rangeValue": 255,
         "accel": "7 s",
         "charging": "85 kW CC · 11 kW CA"
       }
