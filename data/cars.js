@@ -2900,9 +2900,10 @@ const carsData = [
     "type": "SUV / Crossover",
     "launchYear": 2026,
     "warranty": {
-      "vehicle": "8 años / 200.000 km",
+      "vehicle": "Hasta 8 años / 200.000 km (según condiciones Geely España)",
       "battery": "8 años / 200.000 km",
-      "capacity": "Capacidad mínima garantizada: consultar condiciones oficiales"
+      "capacity": "70 % mínimo de estado de salud (SoH) según garantía de Geely España",
+      "source": "https://www.geelyauto.es/propietarios"
     },
     "priceMin": 37490,
     "priceMax": 41990,
@@ -2917,7 +2918,7 @@ const carsData = [
     "frunkText": "No disponible",
     "seats": 5,
     "acceleration": "≈7,4 s",
-    "dimensions": "4,62 × 1,90 × 1,67 m",
+    "dimensions": "4,615 × 1,901 × 1,670 m",
     "charging": "120–135 kW CC · 30–80 % en unos 20 min",
     "description": "El Geely E5 es un SUV eléctrico familiar de cinco plazas, 218 CV y tracción delantera. Ofrece baterías LFP Short Blade de 60,2 y 68,4 kWh, un habitáculo muy espacioso y hasta 475 km de autonomía WLTP combinada. Destaca por el equipamiento de confort y la garantía de ocho años.",
     "highlights": [
@@ -2931,7 +2932,8 @@ const carsData = [
       "No tiene maletero delantero (frunk)",
       "El MAX+ homologa 455 km, menos que los 475 km del PRO+",
       "El maletero de 461 litros no es de los mayores entre los SUV de su tamaño",
-      "La red comercial y de posventa de Geely en España está en fase de expansión"
+      "La red comercial y de posventa de Geely en España está en fase de expansión",
+      "El precio promocional de 32.490 € tiene condiciones contradictorias entre páginas de la marca; se conserva la referencia de tarifa sin ayudas."
     ],
     "idealFor": [
       "Familias",
@@ -2942,7 +2944,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de tarifa recomendados en España con IVA, sin Plan Auto+, descuentos comerciales ni condiciones de financiación. Tarifas anunciadas por Geely en 2026."
+      "note": "Precios de tarifa de referencia anunciados en 2026; no se ha podido reconfirmar una tarifa incondicional actual de las tres versiones. Geely anuncia 32.490 € para PRO con descuentos comerciales; la página de oferta menciona también CAE y Auto+, por lo que no se aplica como importe sin ayudas.",
+      "source": "https://www.geelyauto.es/models/geely-e5-electric-suv"
     },
     "chargingInfo": {
       "dcMax": "120 kW (60,2 kWh) / 135 kW (68,4 kWh)",
@@ -3033,8 +3036,14 @@ const carsData = [
     },
     "brandUrl": "https://www.geelyauto.es/models/geely-e5-electric-suv",
     "dataStatus": {
-      "status": "Ficha completa; galería de 8 fotografías verificada",
-      "checkedAt": "31/10/2026"
+      "checkedAt": "23/12/2026",
+      "status": "Tres acabados, autonomía combinada 430/475/455 km, capacidad de batería y garantía de 70 % confirmadas por Geely España. El catálogo español enlazado devuelve 404. Pesos de referencia 1.766/1.815 kg (batería de 68,39 kWh, folleto de Geely Francia), no asignados como peso español; potencia de carga y aceleración exacta por versión española pendientes de reconfirmar. Tarifa de referencia anterior.",
+      "sources": [
+        "https://www.geelyauto.es/models/geely-e5-electric-suv",
+        "https://www.geelyauto.es/propietarios",
+        "https://www.datocms-assets.com/185491/1770213883-geely-auto-france-geely-e5-flyer.pdf#page=2",
+        "https://www.geelyauto.es/offers/precio-e5"
+      ]
     }
   },
   {
@@ -3044,9 +3053,10 @@ const carsData = [
     "type": "Utilitario / Compacto",
     "launchYear": 2026,
     "warranty": {
-      "vehicle": "8 años / 200.000 km",
+      "vehicle": "Hasta 8 años / 200.000 km (según condiciones Geely España)",
       "battery": "8 años / 200.000 km",
-      "capacity": "70 % mínimo"
+      "capacity": "70 % mínimo de estado de salud (SoH) según garantía de Geely España",
+      "source": "https://www.geelyauto.es/propietarios"
     },
     "priceMin": 20990,
     "priceMax": 27490,
@@ -3056,12 +3066,12 @@ const carsData = [
     "maxRangeVal": 345,
     "batteryText": "35–47 kWh",
     "batteryType": "LFP",
-    "powerText": "82–116 CV",
+    "powerText": "80–115 CV (60–85 kW)",
     "trunk": 375,
     "frunkText": "70 L",
     "seats": 5,
     "acceleration": "11,5–14,2 s",
-    "dimensions": "4,14 × 1,80 × 1,58 m",
+    "dimensions": "4,135 × 1,805 × 1,580 m",
     "charging": "60–80 kW CC · 30–80 % en unos 25 min",
     "description": "El Geely E2 es un compacto eléctrico de cinco plazas con propulsión trasera, suspensión trasera multibrazo y dos baterías LFP. Destaca por su espacio interior y un maletero delantero de 70 litros.",
     "highlights": [
@@ -3084,7 +3094,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios PVP de tarifa en España, con IVA y sin descuentos, ayudas públicas ni financiación. Fuente: motor.es y Carwow, octubre de 2026."
+      "note": "Precios de referencia de las tres versiones publicados en la tabla del concesionario oficial Grupo M. Gallego, consultada el 23/12/2026. Geely España también indica 20.990 € al contado para PRO; la nota de financiación menciona CAE y no se usa el precio promocional de 16.990 €. Confirmar condiciones de precio de cada acabado con el concesionario.",
+      "source": "https://grupomgallego.com/coche-nuevo/geely-e2/"
     },
     "chargingInfo": {
       "dcMax": "60 kW (35 kWh) / 80 kW (47 kWh)",
@@ -3100,10 +3111,12 @@ const carsData = [
         "priceValue": 20990,
         "battery": "35 kWh",
         "batteryType": "LFP",
-        "power": "82 CV",
+        "power": "80 CV (60 kW)",
         "range": "252 km WLTP",
         "rangeValue": 252,
-        "accel": "14,2 s"
+        "accel": "14,2 s",
+        "weightKg": 1290,
+        "charging": "60 kW CC · 6,6 kW CA"
       },
       {
         "name": "PRO+",
@@ -3111,10 +3124,12 @@ const carsData = [
         "priceValue": 24990,
         "battery": "47 kWh",
         "batteryType": "LFP",
-        "power": "116 CV",
+        "power": "115 CV (85 kW)",
         "range": "345 km WLTP",
         "rangeValue": 345,
-        "accel": "11,5 s"
+        "accel": "11,5 s",
+        "weightKg": 1365,
+        "charging": "80 kW CC · 6,6 kW CA"
       },
       {
         "name": "MAX+",
@@ -3122,10 +3137,12 @@ const carsData = [
         "priceValue": 27490,
         "battery": "47 kWh",
         "batteryType": "LFP",
-        "power": "116 CV",
+        "power": "115 CV (85 kW)",
         "range": "345 km WLTP",
         "rangeValue": 345,
-        "accel": "11,5 s"
+        "accel": "11,5 s",
+        "weightKg": 1365,
+        "charging": "80 kW CC · 6,6 kW CA"
       }
     ],
     "colors": [
@@ -3177,11 +3194,18 @@ const carsData = [
       "relation": "Marca del grupo",
       "note": "Geely Auto es una marca del grupo automovilístico chino Geely Holding."
     },
-    "brandUrl": "https://www.geelyauto.es/",
+    "brandUrl": "https://www.geelyauto.es/models/geely-e2",
     "dataStatus": {
-      "status": "Ficha y galería fotográfica enlazadas; logo enlazado",
-      "checkedAt": "31/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Gama y especificaciones verificadas en catálogo español: 60/85 kW, potencias 80/115 CV tal como publica Geely, peso en vacío 1.290/1.365 kg; tres tarifas de referencia contrastadas en concesionario oficial. Condiciones específicas de precio final pendientes.",
+      "sources": [
+        "https://www.datocms-assets.com/223776/1798030219-catalogo-geely-e2.pdf#page=2",
+        "https://www.geelyauto.es/propietarios",
+        "https://www.geelyauto.es/models/geely-e2",
+        "https://grupomgallego.com/coche-nuevo/geely-e2/"
+      ]
+    },
+    "weightKg": 1290
   },
   {
     "id": 52,
@@ -4236,9 +4260,9 @@ const carsData = [
     "seats": 5,
     "priceMin": 37080,
     "priceMax": 48880,
-    "priceText": "37.080 - 48.880 €",
-    "rangeText": "445 - 623 km",
-    "minRangeVal": 445,
+    "priceText": "37.080–48.880 €",
+    "rangeText": "440–623 km (referencia por versión)",
+    "minRangeVal": 440,
     "maxRangeVal": 623,
     "batteryText": "52 - 75 kWh",
     "batteryType": "NMC",
@@ -4248,17 +4272,17 @@ const carsData = [
     "acceleration": "7,6 - 8,6 s",
     "dimensions": "4,35 × 1,81 × 1,55 m",
     "charging": "105 - 150 kW CC; 20-80 % en unos 30 min",
-    "description": "La tercera generación del Nissan LEAF estrena carrocería crossover de 4,35 metros, cinco plazas y 437 litros de maletero. Ofrece baterías de 52 y 75 kWh con motores de 177 y 218 CV, respectivamente. La batería grande homologa hasta 623 km WLTP en la versión más eficiente. Incorpora conector CCS, carga rápida de 105 o 150 kW, función V2L y tecnologías de asistencia como ProPILOT. Es una opción interesante para uso familiar y viajes, aunque la autonomía varía mucho según batería y acabado.",
+    "description": "La tercera generación del Nissan LEAF estrena carrocería crossover de 4,35 metros, cinco plazas y 437 litros de maletero. Ofrece baterías de 52 y 75 kWh con motores de 177 y 218 CV, respectivamente. La batería grande homologa 623 km WLTP en la versión más eficiente. Incorpora conector CCS, carga rápida de 105 o 150 kW, función V2L y tecnologías de asistencia como ProPILOT. Es una opción interesante para uso familiar y viajes, aunque la autonomía varía mucho según batería y acabado.",
     "highlights": [
       "437 litros de maletero",
-      "Hasta 623 km WLTP en versión 75 kWh",
+      "623 km WLTP en versión 75 kWh Engage; el acabado Evolve homologa menos.",
       "Carga rápida CCS de 105 o 150 kW",
       "Tecnología V2L y ProPILOT"
     ],
     "considerations": [
       "No tiene frunk",
-      "Autonomía y equipamiento dependen de la versión",
-      "Precios de tarifa sin ayudas, promociones ni financiación"
+      "Autonomía y equipamiento dependen de la versión; referencias de Francia cuando no hay dato español específico.",
+      "La web Nissan muestra campaña condicionada a financiación, entrega de usado y CAE hasta 31/12/2026; se conserva la tarifa orientativa de concesionario sin aplicar campaña."
     ],
     "idealFor": [
       "Familias",
@@ -4271,105 +4295,122 @@ const carsData = [
         "battery": "52 kWh",
         "batteryType": "NMC",
         "power": "177 CV",
-        "range": "445 km WLTP (según acabado; pendiente de homologación)",
+        "range": "450 km indicativos WLTP (Nissan ES)",
         "priceValue": 37080,
         "price": "37.080 €",
-        "rangeValue": 445,
-        "accel": "8,6 s"
+        "rangeValue": 450,
+        "accel": "8,6 s",
+        "weightKg": 1864,
+        "charging": "105 kW CC · 11 kW CA"
       },
       {
         "name": "Engage+ 52 kWh",
         "battery": "52 kWh",
         "batteryType": "NMC",
         "power": "177 CV",
-        "range": "445 km WLTP (según acabado; pendiente de homologación)",
+        "range": "440 km WLTP (ficha Nissan Francia)",
         "priceValue": 38580,
         "price": "38.580 €",
-        "rangeValue": 445,
-        "accel": "8,6 s"
+        "rangeValue": 440,
+        "accel": "8,6 s",
+        "weightKg": 1864,
+        "charging": "105 kW CC · 11 kW CA"
       },
       {
         "name": "Advance 52 kWh",
         "battery": "52 kWh",
         "batteryType": "NMC",
         "power": "177 CV",
-        "range": "445 km WLTP (según acabado; pendiente de homologación)",
+        "range": "Pendiente de dato WLTP específico",
         "priceValue": 42560,
         "price": "42.560 €",
-        "rangeValue": 445,
-        "accel": "8,6 s"
+        "rangeValue": null,
+        "accel": "8,6 s",
+        "charging": "105 kW CC · 11 kW CA"
       },
       {
         "name": "Evolve 52 kWh",
         "battery": "52 kWh",
         "batteryType": "NMC",
         "power": "177 CV",
-        "range": "445 km WLTP (según acabado; pendiente de homologación)",
+        "range": "Pendiente de dato WLTP específico",
         "priceValue": 44480,
         "price": "44.480 €",
-        "rangeValue": 445,
-        "accel": "8,6 s"
+        "rangeValue": null,
+        "accel": "8,6 s",
+        "charging": "105 kW CC · 11 kW CA"
       },
       {
         "name": "Engage 75 kWh",
         "battery": "75 kWh",
         "batteryType": "NMC",
         "power": "218 CV",
-        "range": "623 km WLTP (según acabado)",
+        "range": "623 km WLTP (Nissan ES)",
         "priceValue": 42080,
         "price": "42.080 €",
         "rangeValue": 623,
-        "accel": "7,6 s"
+        "accel": "7,6 s",
+        "weightKg": 1956,
+        "charging": "150 kW CC · 11 kW CA"
       },
       {
         "name": "Engage+ 75 kWh",
         "battery": "75 kWh",
         "batteryType": "NMC",
         "power": "218 CV",
-        "range": "623 km WLTP (según acabado)",
+        "range": "605 km WLTP (ficha Nissan Francia)",
         "priceValue": 43580,
         "price": "43.580 €",
-        "rangeValue": 623,
-        "accel": "7,6 s"
+        "rangeValue": 605,
+        "accel": "7,6 s",
+        "weightKg": 1957,
+        "charging": "150 kW CC · 11 kW CA"
       },
       {
         "name": "Advance 75 kWh",
         "battery": "75 kWh",
         "batteryType": "NMC",
         "power": "218 CV",
-        "range": "623 km WLTP (según acabado)",
+        "range": "596 km WLTP (ficha Nissan Francia)",
         "priceValue": 46960,
         "price": "46.960 €",
-        "rangeValue": 623,
-        "accel": "7,6 s"
+        "rangeValue": 596,
+        "accel": "7,6 s",
+        "weightKg": 1994,
+        "charging": "150 kW CC · 11 kW CA"
       },
       {
         "name": "Evolve 75 kWh",
         "battery": "75 kWh",
         "batteryType": "NMC",
         "power": "218 CV",
-        "range": "623 km WLTP (según acabado)",
+        "range": "585 km WLTP (ficha Nissan Francia)",
         "priceValue": 48880,
         "price": "48.880 €",
-        "rangeValue": 623,
-        "accel": "7,6 s"
+        "rangeValue": 585,
+        "accel": "7,6 s",
+        "weightKg": 2012,
+        "charging": "150 kW CC · 11 kW CA"
       }
     ],
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de tarifa en España con IVA, sin ayudas ni financiación. No confundir con ofertas Nissan que descuentan CAE, Plan Auto+ o exigen financiar."
+      "note": "Tarifas orientativas de catálogo de QUADIS, red oficial Nissan, contrastadas con la tabla de 8 versiones el 23/12/2026. Nissan España anuncia 31.375 € para Engage con CAE y condiciones de financiación y entrega de usado, no se usa como precio sin ayudas. Confirmar precio definitivo con el concesionario.",
+      "source": "https://www.quadis.es/precios/nissan/leaf/513080"
     },
     "chargingInfo": {
       "dcMax": "105 kW (52 kWh) / 150 kW (75 kWh)",
       "acMax": "11 kW",
       "fastChargeText": "20-80 % en unos 30 minutos",
-      "connector": "CCS2"
+      "connector": "CCS2",
+      "v2l": true
     },
     "warranty": {
-      "vehicle": "3 años (consultar programa Nissan+)",
-      "battery": "8 años / 160.000 km (confirmar condiciones)",
-      "source": "https://www.nissan.es/"
+      "vehicle": "3 años / 100.000 km; Nissan+ renovable hasta 10 años / 200.000 km para componentes cubiertos, con mantenimiento en red y condiciones",
+      "battery": "8 años / 160.000 km para pérdida gradual de capacidad de la batería de alto voltaje",
+      "capacity": "Umbral específico de capacidad no publicado en las condiciones españolas consultadas",
+      "source": "https://www.nissan.es/electrificacion/coches-electricos.html"
     },
     "colors": [
       {
@@ -4426,13 +4467,27 @@ const carsData = [
       "https://www.nissan.es/vehiculos/nuevos-vehiculos/leaf/precios-y-versiones.html",
       "https://www.coches.com/coches-nuevos/Nissan-Leaf/",
       "https://www.km77.com/coches/nissan/leaf/2026/datos",
-      "https://leaf.nissan.es/"
+      "https://leaf.nissan.es/",
+      "https://www.quadis.es/precios/nissan/leaf/513080",
+      "https://www-europe.nissan-cdn.net/content/dam/Nissan/fr/brochures/fiches_techniques/fiche_technique_leaf.pdf#page=12",
+      "https://www.nissan.es/electrificacion/coches-electricos.html",
+      "https://www.nissan.es/propietarios/garantia-10-nissan.html",
+      "https://spain.nissannews.com/es-ES/releases/nissan-leaf-autonomia-de-record-de-623-km-y-el-consumo-mas-bajo-de-su-segmento"
     ],
     "dataStatus": {
-      "status": "Publicado con 8 fotos, colores y tarifas de catálogo contrastadas",
-      "checkedAt": "30/10/2026"
+      "checkedAt": "23/12/2026",
+      "status": "Ocho tarifas orientativas de catálogo confirmadas; Nissan España anuncia 450 km indicativos (52 kWh Engage) y 623 km homologados (75 kWh Engage). Referencias WLTP de ficha francesa actual: Engage+ 52 440 km; Engage+/Advance/Evolve 75: 605/596/585 km. 52 Advance/Evolve sin dato específico reconfirmado. Peso en orden de marcha desde 1.864 kg (ficha francesa, no masa española exacta); garantía de capacidad española 8 años/160.000 km confirmada.",
+      "sources": [
+        "https://www.nissan.es/vehiculos/nuevos-vehiculos/leaf/precios-y-versiones.html",
+        "https://www.quadis.es/precios/nissan/leaf/513080",
+        "https://www-europe.nissan-cdn.net/content/dam/Nissan/fr/brochures/fiches_techniques/fiche_technique_leaf.pdf#page=12",
+        "https://www.nissan.es/electrificacion/coches-electricos.html",
+        "https://www.nissan.es/propietarios/garantia-10-nissan.html",
+        "https://spain.nissannews.com/es-ES/releases/nissan-leaf-autonomia-de-record-de-623-km-y-el-consumo-mas-bajo-de-su-segmento"
+      ]
     },
-    "colorNotes": "Colores mostrados en la web oficial española de Nissan; varias configuraciones con techo negro. Disponibilidad por acabado."
+    "colorNotes": "Colores mostrados en la web oficial española de Nissan; varias configuraciones con techo negro. Disponibilidad por acabado.",
+    "weightKg": 1864
   },
   {
     "brand": "smart",
@@ -6459,14 +6514,14 @@ const carsData = [
     "model": "Micra",
     "type": "Utilitario urbano",
     "launchYear": 2025,
-    "priceMin": 26000,
-    "priceMax": 34050,
-    "priceText": "26.000–34.050 €",
+    "priceMin": 29100,
+    "priceMax": 37150,
+    "priceText": "29.100–37.150 €",
     "rangeText": "317–415 km WLTP",
     "minRangeVal": 317,
     "maxRangeVal": 415,
     "batteryText": "40 / 52 kWh",
-    "batteryType": "Ion-litio",
+    "batteryType": "NMC",
     "powerText": "120–150 CV",
     "trunk": 326,
     "frunkText": "No disponible",
@@ -6483,7 +6538,7 @@ const carsData = [
     ],
     "considerations": [
       "Los 439–574 km anunciados en portada son urbanos, no WLTP combinados",
-      "Precios de campaña sin ayudas, condicionados a entregar un vehículo usado; preentrega y matriculación no incluidas",
+      "Precios de catálogo de concesionario oficial; las ofertas de Nissan con financiación, entrega de usado, Auto+ y CAE no se aplican.",
       "Google integrado y ProPILOT no son de serie en toda la gama"
     ],
     "idealFor": [
@@ -6493,7 +6548,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios de campaña al contado calculados a partir de la oferta oficial de octubre de 2026, sumando los 4.500 € de Auto+ y 900 € de CAE que la marca ya descuenta: 26.000 / 28.100 / 31.050 / 34.050 €. Con IVA y descuentos comerciales; sin financiación ni ayudas descontadas. La campaña exige entrega de vehículo usado y excluye preentrega y matriculación. No son tarifas incondicionales: consulta el precio sin entrega en concesionario."
+      "note": "Tarifas orientativas de catálogo de QUADIS, red oficial Nissan, consultadas el 23/12/2026: 29.100/31.200/34.150/37.150 €. No se descuentan financiación, Auto+ ni CAE; confirmar precio final y gastos de entrega. Sustituyen la referencia de campaña condicionada de octubre.",
+      "source": "https://www.quadis.es/precios/nissan/micra/502400"
     },
     "chargingInfo": {
       "dcMax": "80 kW (40 kWh) / 100 kW (52 kWh)",
@@ -6503,55 +6559,59 @@ const carsData = [
       "v2l": true
     },
     "warranty": {
-      "vehicle": "3 años de fábrica; Nissan+ hasta 10 años / 200.000 km con mantenimiento en red y condiciones",
-      "battery": "Consultar condiciones específicas de batería de tracción",
-      "capacity": "Consultar condiciones",
-      "source": "https://micra.nissan.es/"
+      "vehicle": "3 años / 100.000 km; Nissan+ renovable hasta 10 años / 200.000 km para componentes cubiertos, con mantenimiento en red y condiciones",
+      "battery": "8 años / 160.000 km para pérdida gradual de capacidad de la batería de alto voltaje",
+      "capacity": "Umbral específico de capacidad no publicado en las condiciones españolas consultadas",
+      "source": "https://www.nissan.es/electrificacion/coches-electricos.html"
     },
     "trims": [
       {
         "name": "Acenta 40 kWh",
-        "price": "26.000 €",
-        "priceValue": 26000,
+        "price": "29.100 €",
+        "priceValue": 29100,
         "battery": "40 kWh",
-        "batteryType": "Ion-litio",
+        "batteryType": "NMC",
         "power": "120 CV",
-        "range": "317 km WLTP",
+        "range": "317 km WLTP (máximo según batería; catálogo ES)",
         "rangeValue": 317,
-        "accel": "9,0 s"
+        "accel": "9,0 s",
+        "charging": "80 kW CC · 11 kW CA"
       },
       {
         "name": "N-Connecta 40 kWh",
-        "price": "28.100 €",
-        "priceValue": 28100,
+        "price": "31.200 €",
+        "priceValue": 31200,
         "battery": "40 kWh",
-        "batteryType": "Ion-litio",
+        "batteryType": "NMC",
         "power": "120 CV",
-        "range": "317 km WLTP",
+        "range": "317 km WLTP (máximo según batería; catálogo ES)",
         "rangeValue": 317,
-        "accel": "9,0 s"
+        "accel": "9,0 s",
+        "charging": "80 kW CC · 11 kW CA"
       },
       {
         "name": "N-Connecta 52 kWh",
-        "price": "31.050 €",
-        "priceValue": 31050,
+        "price": "34.150 €",
+        "priceValue": 34150,
         "battery": "52 kWh",
-        "batteryType": "Ion-litio",
+        "batteryType": "NMC",
         "power": "150 CV",
-        "range": "415 km WLTP",
+        "range": "415 km WLTP (máximo según batería; catálogo ES)",
         "rangeValue": 415,
-        "accel": "8,0 s"
+        "accel": "8,0 s",
+        "charging": "100 kW CC · 11 kW CA"
       },
       {
         "name": "Tekna 52 kWh",
-        "price": "34.050 €",
-        "priceValue": 34050,
+        "price": "37.150 €",
+        "priceValue": 37150,
         "battery": "52 kWh",
-        "batteryType": "Ion-litio",
+        "batteryType": "NMC",
         "power": "150 CV",
-        "range": "415 km WLTP",
+        "range": "415 km WLTP (máximo según batería; catálogo ES)",
         "rangeValue": 415,
-        "accel": "8,0 s"
+        "accel": "8,0 s",
+        "charging": "100 kW CC · 11 kW CA"
       }
     ],
     "colors": [
@@ -6645,13 +6705,26 @@ const carsData = [
     },
     "brandUrl": "https://micra.nissan.es/",
     "dataStatus": {
-      "status": "Revisado; precio de campaña condicionado a entrega de usado",
-      "checkedAt": "30/10/2026"
+      "checkedAt": "23/12/2026",
+      "status": "Cuatro tarifas orientativas de concesionario, química NMC verificada en ficha oficial europea Nissan y garantía de capacidad española. Catálogo español: 317/415 km máximos según batería; QUADIS publica 319/419 y unidades españolas de stock muestran 316/317 km en 40 kWh. Se conserva el dato de catálogo español sin atribuirlo a cada unidad. Peso en vacío 1.377–1.412 kg (40 kWh), 1.452–1.481 kg (52 kWh).",
+      "sources": [
+        "https://www.nissan.es/content/dam/Nissan/es/catalogos/catalogo-nissan-micra.pdf#page=11",
+        "https://www-europe.nissan-cdn.net/content/dam/Nissan/nissan_europe/vehicles/micra/Micra2025/PDFTechSpecs/CPL_SE_MICRA_K15_2026-04-01.pdf#page=8",
+        "https://www.quadis.es/precios/nissan/micra/502400",
+        "https://www.nissan.es/electrificacion/coches-electricos.html",
+        "https://www.nissan.es/propietarios/garantia-10-nissan.html"
+      ]
     },
     "sources": [
       "https://micra.nissan.es/",
-      "https://www-europe.nissan-cdn.net/content/dam/Nissan/es/brochures/E-Catalogo_Nissan_Micra_ES.pdf"
-    ]
+      "https://www-europe.nissan-cdn.net/content/dam/Nissan/es/brochures/E-Catalogo_Nissan_Micra_ES.pdf",
+      "https://www.nissan.es/content/dam/Nissan/es/catalogos/catalogo-nissan-micra.pdf#page=11",
+      "https://www-europe.nissan-cdn.net/content/dam/Nissan/nissan_europe/vehicles/micra/Micra2025/PDFTechSpecs/CPL_SE_MICRA_K15_2026-04-01.pdf#page=8",
+      "https://www.quadis.es/precios/nissan/micra/502400",
+      "https://www.nissan.es/electrificacion/coches-electricos.html",
+      "https://www.nissan.es/propietarios/garantia-10-nissan.html"
+    ],
+    "weightKg": 1377
   },
   {
     "id": 33,
