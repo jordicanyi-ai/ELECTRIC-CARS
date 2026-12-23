@@ -4029,9 +4029,9 @@ const carsData = [
     "type": "Furgoneta / Monovolumen",
     "launchYear": 2024,
     "seats": 7,
-    "priceMin": 37230,
-    "priceMax": 40880,
-    "priceText": "37.230 - 40.880 €",
+    "priceMin": 28826,
+    "priceMax": 31360,
+    "priceText": "28.826–31.360 €",
     "rangeText": "335 - 343 km",
     "minRangeVal": 335,
     "maxRangeVal": 343,
@@ -4047,14 +4047,14 @@ const carsData = [
     "highlights": [
       "Carrocerías M y XL y posibilidad de siete plazas",
       "Puertas correderas y habitáculo versátil",
-      "Hasta 343 km WLTP según homologación",
+      "335–343 km WLTP según configuración",
       "Carga rápida CC de 100 kW"
     ],
     "considerations": [
       "Batería NMC hasta 2024; LFP desde 2024",
       "Las siete plazas dependen de la configuración y longitud elegidas",
       "La autonomía en autopista puede ser notablemente inferior a la WLTP",
-      "Precios de referencia sin ayudas ni financiación; confirmar tarifa y promociones vigentes"
+      "Los precios al contado del configurador pueden variar con campañas comerciales."
     ],
     "idealFor": [
       "Familias numerosas",
@@ -4065,7 +4065,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios de tarifa orientativos para las versiones M1 de pasajeros, IVA incluido, sin ayudas públicas ni descuentos condicionados. Verificar precio final en configurador y concesionario."
+      "note": "Precios al contado de Citroën Store España con IVA, para las cuatro configuraciones eléctricas PLUS y MAX de pasajeros. No incluyen ayudas públicas ni financiación; pueden variar con campañas de marca. Consulta del 23/12/2026."
     },
     "chargingInfo": {
       "dcMax": "100 kW",
@@ -4077,8 +4077,8 @@ const carsData = [
     "trims": [
       {
         "name": "PLUS M",
-        "price": "37.230 €",
-        "priceValue": 37230,
+        "price": "28.825,91 €",
+        "priceValue": 28825.91,
         "battery": "54 kWh",
         "power": "100 kW (136 CV)",
         "range": "343 km WLTP",
@@ -4088,8 +4088,8 @@ const carsData = [
       },
       {
         "name": "PLUS XL",
-        "price": "38.230 €",
-        "priceValue": 38230,
+        "price": "29.595,91 €",
+        "priceValue": 29595.91,
         "battery": "54 kWh",
         "power": "100 kW (136 CV)",
         "range": "337 km WLTP",
@@ -4099,8 +4099,8 @@ const carsData = [
       },
       {
         "name": "MAX M",
-        "price": "39.880 €",
-        "priceValue": 39880,
+        "price": "30.590,41 €",
+        "priceValue": 30590.41,
         "battery": "54 kWh",
         "power": "100 kW (136 CV)",
         "range": "339 km WLTP",
@@ -4110,8 +4110,8 @@ const carsData = [
       },
       {
         "name": "MAX XL",
-        "price": "40.880 €",
-        "priceValue": 40880,
+        "price": "31.360,41 €",
+        "priceValue": 31360.41,
         "battery": "54 kWh",
         "power": "100 kW (136 CV)",
         "range": "335 km WLTP",
@@ -4168,8 +4168,13 @@ const carsData = [
     },
     "brandUrl": "https://www.citroen.es",
     "dataStatus": {
-      "status": "Química LFP verificada; precios y fotografías pendientes de comprobación",
-      "checkedAt": "31/10/2026"
+      "status": "Precios al contado y autonomías de las cuatro configuraciones M/XL PLUS/MAX verificados en Citroën Store España. Colores de PLUS contrastados. Galería, peso y colores por acabado pendientes.",
+      "checkedAt": "23/12/2026",
+      "sources": [
+        "https://store.citroen.es/selector/configurable/berlingo-m-talla-m",
+        "https://store.citroen.es/selector/configurable/berlingo-xl-talla-xl",
+        "https://www.citroen.es/vehiculos-citroen/e-berlingo.html"
+      ]
     },
     "warranty": {
       "vehicle": "3 años de garantía del fabricante; Citroën We Care hasta 8 años / 160.000 km para componentes esenciales, sujeto a mantenimiento oficial y condiciones del programa",
