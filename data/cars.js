@@ -20491,7 +20491,7 @@ const carsData = [
     "trunk": 550,
     "acceleration": "6,1–9,0 s",
     "dimensions": "4,650 × 1,905 × 1,665–1,667 m",
-    "charging": "150–160 kW CC",
+    "charging": "11 kW CA / 150–160 kW CC",
     "description": "SUV familiar de cinco plazas sobre la plataforma STLA Medium que también utiliza el Peugeot E-3008. Ofrece 213 CV con 73 kWh útiles, 231 CV con 97 kWh útiles y AWD de 325 CV con 73 kWh útiles.",
     "highlights": [
       "Edition Long Range: 694 km WLTP y 45.300 € al contado",
@@ -20512,7 +20512,7 @@ const carsData = [
         "name": "Edition · 213 CV",
         "price": "41.100 €",
         "priceValue": 41100,
-        "battery": "73 kWh útiles",
+        "battery": "73 kWh útiles / 78,3 brutos",
         "batteryType": "NMC",
         "range": "521 km WLTP",
         "rangeValue": 521,
@@ -20520,13 +20520,13 @@ const carsData = [
         "accel": "9,0 s",
         "weightKg": 2207,
         "trunk": 550,
-        "charging": "150 kW CC"
+        "charging": "11 kW CA / 150 kW CC · 20–80 % en 29 min"
       },
       {
         "name": "GS · 213 CV",
         "price": "44.800 €",
         "priceValue": 44800,
-        "battery": "73 kWh útiles",
+        "battery": "73 kWh útiles / 78,3 brutos",
         "batteryType": "NMC",
         "range": "519 km WLTP",
         "rangeValue": 519,
@@ -20534,13 +20534,13 @@ const carsData = [
         "accel": "9,0 s",
         "weightKg": 2207,
         "trunk": 550,
-        "charging": "150 kW CC"
+        "charging": "11 kW CA / 150 kW CC · 20–80 % en 29 min"
       },
       {
         "name": "Edition Long Range",
         "price": "45.300 €",
         "priceValue": 45300,
-        "battery": "97 kWh útiles",
+        "battery": "97 kWh útiles / 100,7 brutos",
         "batteryType": "NMC",
         "range": "694 km WLTP",
         "rangeValue": 694,
@@ -20548,13 +20548,13 @@ const carsData = [
         "accel": "8,8 s",
         "weightKg": 2255,
         "trunk": 550,
-        "charging": "160 kW CC"
+        "charging": "11 kW CA / 160 kW CC"
       },
       {
         "name": "GS Long Range",
         "price": "49.000 €",
         "priceValue": 49000,
-        "battery": "97 kWh útiles",
+        "battery": "97 kWh útiles / 100,7 brutos",
         "batteryType": "NMC",
         "range": "691 km WLTP",
         "rangeValue": 691,
@@ -20562,13 +20562,13 @@ const carsData = [
         "accel": "8,8 s",
         "weightKg": 2255,
         "trunk": 550,
-        "charging": "160 kW CC"
+        "charging": "11 kW CA / 160 kW CC"
       },
       {
         "name": "GS AWD",
         "price": "50.100 €",
         "priceValue": 50100,
-        "battery": "73 kWh útiles",
+        "battery": "73 kWh útiles / 79,9 brutos",
         "batteryType": "NMC",
         "range": "493 km WLTP",
         "rangeValue": 493,
@@ -20576,13 +20576,13 @@ const carsData = [
         "accel": "6,1 s",
         "weightKg": 2290,
         "trunk": 485,
-        "charging": "160 kW CC"
+        "charging": "11 kW CA / 160 kW CC"
       },
       {
         "name": "Ultimate AWD",
         "price": "52.500 €",
         "priceValue": 52500,
-        "battery": "73 kWh útiles",
+        "battery": "73 kWh útiles / 79,9 brutos",
         "batteryType": "NMC",
         "range": "492 km WLTP",
         "rangeValue": 492,
@@ -20590,7 +20590,7 @@ const carsData = [
         "accel": "6,1 s",
         "weightKg": 2290,
         "trunk": 485,
-        "charging": "160 kW CC"
+        "charging": "11 kW CA / 160 kW CC"
       }
     ],
     "images": [
@@ -20646,21 +20646,22 @@ const carsData = [
       "https://ev-database.org/car/3037/Opel-Grandland-Electric-73-kWh",
       "https://public.servicebox.peugeot.com/APddb/Battery_Report_Peugeot_8.08.2024.pdf",
       "https://www.opel.es/mantenimiento-y-servicios/garantias-y-asistencia/garantias-del-fabricante.html",
-      "https://www.opel.es/e-movilidad/coches-electricos.html"
+      "https://www.opel.es/e-movilidad/coches-electricos.html",
+      "https://store.opel.es/selector/configurable/nuevo-grandland-suv"
     ],
     "dataStatus": {
-      "checkedAt": "05/12/2026",
-      "status": "Precios, autonomías y tara del configurador español. Capacidades útiles y carga por motor según Opel. Configuración de maletero diferenciada por tracción."
+      "checkedAt": "23/12/2026",
+      "status": "Seis versiones, precio, autonomía y capacidad bruta contrastados en el configurador español. Capacidades útiles y carga según ficha MY26. Se conserva el peso de referencia anterior del configurador; la ficha MY26 presenta pesos distintos según código de motor. Autonomías según equipamiento seleccionado."
     },
     "batteryType": "NMC",
     "frunkText": "No dispone",
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios al contado del configurador de Opel España, con IVA y sin ayudas públicas ni financiación."
+      "note": "Seis configuraciones seleccionadas en Opel Store España el 23/12/2026, precios al contado con IVA sin ayudas ni financiación."
     },
     "warranty": {
-      "vehicle": "3 años",
+      "vehicle": "3 años; cobertura especial Opel hasta 8 años / 160.000 km sujeta a condiciones de mantenimiento",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
     },
