@@ -8038,7 +8038,7 @@ const carsData = [
       "https://www.quadis.es/precios/kia/ev4/version/electric-long-range-fastback-204-814kwh-earth-launch-edition-4p-aut/92839",
       "https://www.ebrogarte.com/coches/nuevos/kia/",
       "https://www.kia.com/content/dam/kwcms/kme/at/de/assets/contents/utility/Pricelist/aktuell/Kia-Pricelist-EV4_MY27.pdf#page=10",
-      "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/battery_info/battery_info.pdf#page=1"
+      "https://kwp2.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/battery_info/battery_info.pdf#page=1"
     ],
     "weightKg": 1736
   },
@@ -8200,7 +8200,7 @@ const carsData = [
       "https://www.quadis.es/precios/kia/ev4/version/electric-long-range-fastback-204-814kwh-earth-launch-edition-4p-aut/92839",
       "https://www.ebrogarte.com/coches/nuevos/kia/",
       "https://www.kia.com/content/dam/kwcms/kme/at/de/assets/contents/utility/Pricelist/aktuell/Kia-Pricelist-EV4_MY27.pdf#page=10",
-      "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/battery_info/battery_info.pdf#page=1"
+      "https://kwp2.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/battery_info/battery_info.pdf#page=1"
     ],
     "weightKg": 1740
   },
