@@ -11015,11 +11015,11 @@ const carsData = [
       "battery": "8 años / 160.000 km",
       "capacity": "70 %"
     },
-    "priceMin": 35412,
-    "priceMax": 53043,
-    "priceText": "35.412 - 53.043 €",
-    "rangeText": "337 - 475 km WLTP",
-    "minRangeVal": 337,
+    "priceMin": 35800,
+    "priceMax": 52014,
+    "priceText": "35.800–52.014 €",
+    "rangeText": "335–475 km WLTP",
+    "minRangeVal": 335,
     "maxRangeVal": 475,
     "batteryText": "51 - 69 kWh",
     "batteryType": "LFP / NMC",
@@ -11030,7 +11030,7 @@ const carsData = [
     "acceleration": "3,6 - 5,7 s",
     "dimensions": "4,23 × 1,84 × 1,55 m",
     "charging": "Hasta 175 kW · 10-80% en 26-27 min",
-    "description": "SUV eléctrico compacto de diseño escandinavo, con tracción trasera o total, prestaciones destacadas y una versión Long Range especialmente interesante para combinar ciudad y viajes.",
+    "description": "SUV eléctrico compacto de diseño escandinavo, con tracción trasera o total, prestaciones destacadas y una versión Long Range especialmente interesante para combinar ciudad y viajes. La gama MY27 añade las variantes Black Edition y Cross Country, disponibles con diferentes niveles de acabado.",
     "highlights": [
       "475 km de autonomía WLTP",
       "Hasta 428 CV y 0-100 km/h en 3,6 s",
@@ -11053,7 +11053,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios de partida publicados por Volvo España para cada motorización. No representan todos los acabados ni opciones. Sin ayudas públicas ni ofertas condicionadas a financiación."
+      "note": "PVP al contado con IVA del configurador Volvo España (MY27). El intervalo incluye únicamente los precios comprobados el 23/12/2026; el Cross Country Ultra AWD queda pendiente. Cross Country Plus AWD calculado sumando el suplemento publicado de 2.608 €."
     },
     "chargingInfo": {
       "dcMax": "Hasta 175 kW",
@@ -11065,140 +11065,173 @@ const carsData = [
     "trims": [
       {
         "name": "P5 Essential",
-        "price": "35.413 €",
-        "priceValue": 35413,
+        "price": "35.800 €",
+        "priceValue": 35800,
         "battery": "51 kWh",
         "batteryType": "LFP",
         "power": "272 CV",
         "range": "335 km WLTP",
         "rangeValue": 335,
-        "accel": "5,7 s"
+        "accel": "5,7 s",
+        "weightKg": 1840,
+        "charging": "150 kW CC · 10–80 % en 26 min"
       },
       {
         "name": "P5 Core",
-        "price": "36.562 €",
-        "priceValue": 36562,
+        "price": "36.950 €",
+        "priceValue": 36950,
         "battery": "51 kWh",
         "batteryType": "LFP",
         "power": "272 CV",
         "range": "337 km WLTP",
         "rangeValue": 337,
-        "accel": "5,7 s"
+        "accel": "5,7 s",
+        "weightKg": 1840,
+        "charging": "150 kW CC · 10–80 % en 26 min"
       },
       {
         "name": "P5 Plus",
-        "price": "39.466 €",
-        "priceValue": 39466,
+        "price": "39.854 €",
+        "priceValue": 39854,
         "battery": "51 kWh",
         "batteryType": "LFP",
         "power": "272 CV",
         "range": "337 km WLTP",
         "rangeValue": 337,
-        "accel": "5,7 s"
+        "accel": "5,7 s",
+        "weightKg": 1840,
+        "charging": "150 kW CC · 10–80 % en 26 min"
       },
       {
         "name": "P5 Plus Black Edition",
-        "price": "40.918 €",
-        "priceValue": 40918,
+        "price": "41.306 €",
+        "priceValue": 41306,
         "battery": "51 kWh",
         "batteryType": "LFP",
         "power": "272 CV",
         "range": "337 km WLTP",
         "rangeValue": 337,
-        "accel": "5,7 s"
+        "accel": "5,7 s",
+        "weightKg": 1840,
+        "charging": "150 kW CC · 10–80 % en 26 min"
       },
       {
         "name": "P5 Long Range Core",
-        "price": "41.402 €",
-        "priceValue": 41402,
+        "price": "41.790 €",
+        "priceValue": 41790,
         "battery": "69 kWh",
         "batteryType": "NMC",
         "power": "272 CV",
         "range": "474 km WLTP",
         "rangeValue": 474,
-        "accel": "5,3 s"
+        "accel": "5,3 s",
+        "weightKg": 1850,
+        "charging": "175 kW CC · 10–80 % en 27 min"
       },
       {
         "name": "P5 Long Range Plus",
-        "price": "44.306 €",
-        "priceValue": 44306,
+        "price": "44.694 €",
+        "priceValue": 44694,
         "battery": "69 kWh",
         "batteryType": "NMC",
         "power": "272 CV",
         "range": "475 km WLTP",
         "rangeValue": 475,
-        "accel": "5,3 s"
+        "accel": "5,3 s",
+        "weightKg": 1850,
+        "charging": "175 kW CC · 10–80 % en 27 min"
       },
       {
         "name": "P5 Long Range Plus Black Edition",
-        "price": "45.940 €",
-        "priceValue": 45940,
-        "battery": "69 kWh",
-        "batteryType": "NMC",
-        "power": "272 CV",
-        "range": "475 km WLTP",
-        "rangeValue": 475,
-        "accel": "5,3 s"
-      },
-      {
-        "name": "P8 AWD Plus",
-        "price": "47.573 €",
-        "priceValue": 47573,
-        "battery": "69 kWh",
-        "batteryType": "NMC",
-        "power": "428 CV",
-        "range": "450 km WLTP",
-        "rangeValue": 450,
-        "accel": "3,6 s"
-      },
-      {
-        "name": "P5 Long Range Ultra",
-        "price": "48.299 €",
-        "priceValue": 48299,
-        "battery": "69 kWh",
-        "batteryType": "NMC",
-        "power": "272 CV",
-        "range": "475 km WLTP",
-        "rangeValue": 475,
-        "accel": "5,3 s"
-      },
-      {
-        "name": "P5 Long Range Ultra Black Edition",
-        "price": "48.965 €",
-        "priceValue": 48965,
+        "price": "46.327 €",
+        "priceValue": 46327,
         "battery": "69 kWh",
         "batteryType": "NMC",
         "power": "272 CV",
         "range": "474 km WLTP",
         "rangeValue": 474,
-        "accel": "5,3 s"
+        "accel": "5,3 s",
+        "weightKg": 1850,
+        "charging": "175 kW CC · 10–80 % en 27 min"
       },
       {
-        "name": "P8 AWD Ultra",
-        "price": "52.014 €",
-        "priceValue": 52014,
+        "name": "P5 Long Range Cross Country Plus",
+        "price": "47.410 €",
+        "priceValue": 47410,
+        "battery": "69 kWh",
+        "batteryType": "NMC",
+        "power": "272 CV",
+        "range": "463 km WLTP",
+        "rangeValue": 463,
+        "accel": "5,4 s"
+      },
+      {
+        "name": "P8 AWD Plus",
+        "price": "47.961 €",
+        "priceValue": 47961,
         "battery": "69 kWh",
         "batteryType": "NMC",
         "power": "428 CV",
         "range": "450 km WLTP",
         "rangeValue": 450,
-        "accel": "3,6 s"
+        "accel": "3,6 s",
+        "weightKg": 1960,
+        "charging": "175 kW CC · 10–80 % en 27 min"
       },
       {
-        "name": "P8 AWD Ultra Black Edition",
-        "price": "51.627 €",
-        "priceValue": 51627,
+        "name": "P5 Long Range Ultra",
+        "price": "48.687 €",
+        "priceValue": 48687,
+        "battery": "69 kWh",
+        "batteryType": "NMC",
+        "power": "272 CV",
+        "range": "475 km WLTP",
+        "rangeValue": 475,
+        "accel": "5,3 s",
+        "weightKg": 1850,
+        "charging": "175 kW CC · 10–80 % en 27 min"
+      },
+      {
+        "name": "P8 AWD Plus Black Edition",
+        "price": "48.989 €",
+        "priceValue": 48989,
         "battery": "69 kWh",
         "batteryType": "NMC",
         "power": "428 CV",
         "range": "449 km WLTP",
         "rangeValue": 449,
-        "accel": "3,6 s"
+        "accel": "3,6 s",
+        "weightKg": 1960,
+        "charging": "175 kW CC · 10–80 % en 27 min"
+      },
+      {
+        "name": "P5 Long Range Ultra Black Edition",
+        "price": "49.352 €",
+        "priceValue": 49352,
+        "battery": "69 kWh",
+        "batteryType": "NMC",
+        "power": "272 CV",
+        "range": "474 km WLTP",
+        "rangeValue": 474,
+        "accel": "5,3 s",
+        "weightKg": 1850,
+        "charging": "175 kW CC · 10–80 % en 27 min"
+      },
+      {
+        "name": "P8 AWD Cross Country Plus",
+        "price": "50.018 €",
+        "priceValue": 50018,
+        "battery": "69 kWh",
+        "batteryType": "NMC",
+        "power": "428 CV",
+        "range": "Pendiente de confirmar",
+        "rangeValue": null,
+        "accel": "Pendiente de confirmar"
       },
       {
         "name": "P5 Long Range Cross Country Ultra",
-        "price": "51.439 €",
-        "priceValue": 51439,
+        "price": "50.381 €",
+        "priceValue": 50381,
         "battery": "69 kWh",
         "batteryType": "NMC",
         "power": "272 CV",
@@ -11207,9 +11240,35 @@ const carsData = [
         "accel": "Pendiente de confirmar"
       },
       {
+        "name": "P8 AWD Ultra",
+        "price": "51.349 €",
+        "priceValue": 51349,
+        "battery": "69 kWh",
+        "batteryType": "NMC",
+        "power": "428 CV",
+        "range": "450 km WLTP",
+        "rangeValue": 450,
+        "accel": "3,6 s",
+        "weightKg": 1960,
+        "charging": "175 kW CC · 10–80 % en 27 min"
+      },
+      {
+        "name": "P8 AWD Ultra Black Edition",
+        "price": "52.014 €",
+        "priceValue": 52014,
+        "battery": "69 kWh",
+        "batteryType": "NMC",
+        "power": "428 CV",
+        "range": "449 km WLTP",
+        "rangeValue": 449,
+        "accel": "3,6 s",
+        "weightKg": 1960,
+        "charging": "175 kW CC · 10–80 % en 27 min"
+      },
+      {
         "name": "P8 AWD Cross Country Ultra",
-        "price": "53.043 €",
-        "priceValue": 53043,
+        "price": "Pendiente (último PVP: 53.043 €)",
+        "priceValue": null,
         "battery": "69 kWh",
         "batteryType": "NMC",
         "power": "428 CV",
@@ -11269,9 +11328,16 @@ const carsData = [
     },
     "brandUrl": "https://www.volvocars.com/es/",
     "dataStatus": {
-      "status": "Revisado",
-      "checkedAt": "08/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Precios y WLTP de 13 configuraciones normales y Black Edition y del Cross Country Plus Long Range contrastados en el configurador. Precio de Cross Country Ultra Long Range publicado y Plus AWD calculado con su suplemento; autonomía individual de estos y tarifa Ultra AWD pendientes. Pesos oficiales por motor salvo Cross Country. Galería pendiente."
+    },
+    "weightKg": 1840,
+    "weightText": "1.840–1.960 kg (EX30 estándar; Cross Country pendiente)",
+    "sources": [
+      "https://www.volvocars.com/es/cars/ex30-electric/",
+      "https://www.volvocars.com/es/build/ex30-electric/",
+      "https://www.volvocars.com/es/cars/ex30-electric/specifications/"
+    ]
   },
   {
     "id": 9,
