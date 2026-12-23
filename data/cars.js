@@ -16137,12 +16137,12 @@ const carsData = [
     "type": "Familiar",
     "launchYear": 2024,
     "seats": 5,
-    "priceMin": 52124,
-    "priceMax": 61852,
-    "priceText": "52.124–61.852 €",
-    "rangeText": "577–689 km",
-    "minRangeVal": 577,
-    "maxRangeVal": 689,
+    "priceMin": 55860,
+    "priceMax": 69200,
+    "priceText": "55.860–69.200 €",
+    "rangeText": "584–683 km",
+    "minRangeVal": 584,
+    "maxRangeVal": 683,
     "batteryText": "77–86 kWh útiles",
     "batteryType": "NMC",
     "powerText": "286–340 CV",
@@ -16151,10 +16151,10 @@ const carsData = [
     "acceleration": "5,5–6,7 s",
     "dimensions": "4.961 × 1.862 × 1.536–1.551 mm",
     "charging": "175–200 kW CC · 11 kW CA",
-    "description": "El Volkswagen ID.7 Tourer traslada las cualidades de la berlina eléctrica a una carrocería familiar de líneas elegantes. Su amplio portón facilita el acceso a un maletero de 605 litros según Volkswagen, ampliable a 1.714 litros. Las versiones de referencia Business y Style ofrecen 286 CV y tracción trasera, mientras que el GTX incorpora tracción integral y 340 CV. Con baterías de 77 y 86 kWh útiles, combina espacio, confort y una autonomía de hasta 689 kilómetros WLTP. La carga rápida alcanza 200 kW en las variantes de mayor batería.",
+    "description": "El Volkswagen ID.7 Tourer traslada las cualidades de la berlina eléctrica a una carrocería familiar de líneas elegantes. Su amplio portón facilita el acceso a un maletero de 605 litros según Volkswagen, ampliable a 1.714 litros. Las versiones Business y Style ofrecen 286 CV y tracción trasera, mientras que el GTX incorpora tracción integral y 340 CV. Con baterías de 77 y 86 kWh útiles, combina espacio, confort y una autonomía de 584 a 683 kilómetros WLTP. La carga rápida alcanza 200 kW en las variantes de mayor batería.",
     "highlights": [
       "Maletero familiar de 605 litros según Volkswagen",
-      "Autonomía de hasta 689 km WLTP",
+      "584–683 km de autonomía WLTP",
       "Baterías de 77 y 86 kWh útiles",
       "Carga rápida de hasta 200 kW",
       "Amplia distancia entre ejes de 2.971 mm",
@@ -16162,7 +16162,7 @@ const carsData = [
     ],
     "considerations": [
       "Longitud cercana a cinco metros",
-      "Precios de oferta comercial; condiciones y PVP al contado pendientes de confirmar",
+      "El precio de tarifa no aplica campañas de financiación, CAE ni adelantos de ayudas.",
       "Sin maletero delantero",
       "El GTX sacrifica autonomía frente al Style de 86 kWh"
     ],
@@ -16172,10 +16172,10 @@ const carsData = [
       "Uso diario"
     ],
     "priceInfo": {
-      "includesVat": null,
-      "includesAid": null,
-      "note": "Ofertas comerciales de referencia de Unoauto, noviembre de 2026. No son PVP oficiales al contado verificados; condiciones de financiación, impuestos y ayudas pendientes de confirmar.",
-      "source": "https://www.unoauto.com/"
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Tarifas sin campañas de cuatro configuraciones base en Volkswagen España al 23/12/2026. Se usan el precio antes de impuestos y el IVA del desglose (GTX sin 225 € de equipamiento opcional). Style 77 y 86 kWh muestran el mismo precio en la consulta. Sin financiación, CAE, adelanto de Plan Auto+ ni campañas condicionadas.",
+      "source": "https://www.volkswagen.es/es/configurador.html/__app/id7-tourer.app"
     },
     "chargingInfo": {
       "dcMax": "175–200 kW",
@@ -16193,10 +16193,10 @@ const carsData = [
     "trims": [
       {
         "name": "Business",
-        "priceValue": 53442,
-        "price": "53.442 €",
-        "rangeValue": 602,
-        "range": "602 km WLTP",
+        "priceValue": 55860,
+        "price": "55.860 €",
+        "rangeValue": 588,
+        "range": "588 km WLTP",
         "battery": "77 kWh útiles",
         "batteryType": "NMC",
         "power": "286 CV",
@@ -16205,10 +16205,10 @@ const carsData = [
       },
       {
         "name": "Style 77 kWh",
-        "priceValue": 56822,
-        "price": "56.822 €",
-        "rangeValue": 602,
-        "range": "602 km WLTP",
+        "priceValue": 59255,
+        "price": "59.255 €",
+        "rangeValue": 584,
+        "range": "584 km WLTP",
         "battery": "77 kWh útiles",
         "batteryType": "NMC",
         "power": "286 CV",
@@ -16217,10 +16217,10 @@ const carsData = [
       },
       {
         "name": "Style 86 kWh",
-        "priceValue": 61852,
-        "price": "61.852 €",
-        "rangeValue": 689,
-        "range": "689 km WLTP",
+        "priceValue": 59255,
+        "price": "59.255 €",
+        "rangeValue": 683,
+        "range": "683 km WLTP",
         "battery": "86 kWh útiles",
         "batteryType": "NMC",
         "power": "286 CV",
@@ -16229,10 +16229,10 @@ const carsData = [
       },
       {
         "name": "GTX",
-        "priceValue": 52124,
-        "price": "52.124 €",
-        "rangeValue": 577,
-        "range": "577 km WLTP",
+        "priceValue": 69200,
+        "price": "69.200 €",
+        "rangeValue": 590,
+        "range": "590 km WLTP",
         "battery": "86 kWh útiles",
         "batteryType": "NMC",
         "power": "340 CV",
@@ -16300,11 +16300,12 @@ const carsData = [
       "https://www.volkswagen.es/es/modelos/id7-tourer.html",
       "https://www.volkswagen-newsroom.com/en/the-new-id7-pro-s-and-id7-tourer-pro-s-international-media-drive-18617/exterior-18624",
       "https://www.carwow.es/volkswagen/id-7/colores",
-      "https://www.unoauto.com/"
+      "https://www.unoauto.com/",
+      "https://www.volkswagen.es/es/configurador.html/__app/id7-tourer.app"
     ],
     "dataStatus": {
-      "checkedAt": "25/11/2026",
-      "status": "Ofertas comerciales de referencia aportadas en la revisión de noviembre de 2026; condiciones no verificadas. Autonomía y prestaciones heredadas de las motorizaciones equivalentes, pendientes de confirmar por acabado. Garantía específica pendiente."
+      "checkedAt": "23/12/2026",
+      "status": "Precios base sin campañas y autonomías de cuatro configuraciones verificados en directo en Volkswagen España; ambas baterías Style muestran la misma tarifa. Garantía específica, peso, carga por versión, colores y galería pendientes de contrastar."
     }
   },
   {
