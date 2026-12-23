@@ -150,10 +150,10 @@ const carsData = [
     "type": "Furgoneta / Monovolumen",
     "launchYear": 2024,
     "seats": 7,
-    "priceMin": 36338,
-    "priceMax": 42138,
-    "priceText": "36.338 - 42.138 €",
-    "rangeText": "327 - 339 km",
+    "priceMin": 30230,
+    "priceMax": 34230,
+    "priceText": "30.230–34.230 €",
+    "rangeText": "327–339 km WLTP",
     "minRangeVal": 327,
     "maxRangeVal": 339,
     "batteryText": "50 kWh",
@@ -173,9 +173,9 @@ const carsData = [
     ],
     "considerations": [
       "Cinco plazas o siete plazas en carrocería Long, según configuración",
-      "La química de la batería no está confirmada en la documentación consultada",
+      "La química LFP del paquete de tracción consta en Peugeot Service Box.",
       "La autonomía depende del acabado y la carrocería; comprobar homologación concreta",
-      "Precios de tarifa de referencia sin ayudas ni descuentos; confirmar vigencia"
+      "Los acabados Business de la tarifa anterior no figuran en el configurador particular actual."
     ],
     "idealFor": [
       "Familias numerosas",
@@ -186,7 +186,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de tarifa de referencia (septiembre de 2026), IVA incluido, sin ayudas públicas ni descuentos de concesionario o financiación. Versiones Business pueden estar destinadas a uso profesional."
+      "note": "Precios promocionales al contado de Peugeot Store España, con IVA y transporte, sin financiación ni ayudas públicas. Pueden incluir descuentos comerciales. El coste de gestión de matriculación no incluido. Consulta 23/12/2026.",
+      "source": "https://store.peugeot.es/selector/configurable/rifter-standard?fuel=El%C3%A9ctrico"
     },
     "chargingInfo": {
       "dcMax": "100 kW",
@@ -197,20 +198,9 @@ const carsData = [
     },
     "trims": [
       {
-        "name": "ACTIVE BUSINESS STANDARD",
-        "price": "36.338 €",
-        "priceValue": 36338,
-        "battery": "50 kWh",
-        "power": "100 kW (136 CV)",
-        "range": "Consultar homologación de esta versión",
-        "rangeValue": null,
-        "accel": "11,2 s",
-        "batteryType": "LFP"
-      },
-      {
         "name": "ALLURE STANDARD",
-        "price": "38.138 €",
-        "priceValue": 38138,
+        "price": "30.230,00 €",
+        "priceValue": 30230,
         "battery": "50 kWh",
         "power": "100 kW (136 CV)",
         "range": "339 km WLTP",
@@ -219,20 +209,9 @@ const carsData = [
         "batteryType": "LFP"
       },
       {
-        "name": "ALLURE BUSINESS STANDARD",
-        "price": "38.238 €",
-        "priceValue": 38238,
-        "battery": "50 kWh",
-        "power": "100 kW (136 CV)",
-        "range": "Consultar homologación de esta versión",
-        "rangeValue": null,
-        "accel": "11,2 s",
-        "batteryType": "LFP"
-      },
-      {
         "name": "ALLURE LONG",
-        "price": "39.138 €",
-        "priceValue": 39138,
+        "price": "31.230,01 €",
+        "priceValue": 31230.01,
         "battery": "50 kWh",
         "power": "100 kW (136 CV)",
         "range": "333 km WLTP",
@@ -242,8 +221,8 @@ const carsData = [
       },
       {
         "name": "GT STANDARD",
-        "price": "41.138 €",
-        "priceValue": 41138,
+        "price": "33.230,00 €",
+        "priceValue": 33230,
         "battery": "50 kWh",
         "power": "100 kW (136 CV)",
         "range": "331 km WLTP",
@@ -253,8 +232,8 @@ const carsData = [
       },
       {
         "name": "GT LONG",
-        "price": "42.138 €",
-        "priceValue": 42138,
+        "price": "34.229,99 €",
+        "priceValue": 34229.99,
         "battery": "50 kWh",
         "power": "100 kW (136 CV)",
         "range": "327 km WLTP",
@@ -310,8 +289,12 @@ const carsData = [
     },
     "brandUrl": "https://www.peugeot.es",
     "dataStatus": {
-      "checkedAt": "05/12/2026",
-      "status": "Química LFP del paquete de tracción del E-Rifter documentada por Peugeot Service Box."
+      "checkedAt": "23/12/2026",
+      "status": "Precios al contado y autonomías de cuatro configuraciones contrastados en directo en Peugeot Store España. Peso de referencia conservado cuando disponible; galería, pesos por acabado y colores pendientes de revisión.",
+      "sources": [
+        "https://store.peugeot.es/selector/configurable/rifter-standard?fuel=El%C3%A9ctrico",
+        "https://store.peugeot.es/selector/configurable/rifter-long"
+      ]
     },
     "warranty": {
       "vehicle": "Garantía Peugeot Care hasta 8 años / 160.000 km en componentes cubiertos, sujeta a condiciones y mantenimiento",
@@ -320,6 +303,32 @@ const carsData = [
     },
     "sources": [
       "https://public.servicebox.peugeot.com/APddb/Battery_Report_Peugeot_8.08.2024.pdf"
+    ],
+    "historicalTrims": [
+      {
+        "name": "ACTIVE BUSINESS STANDARD",
+        "price": "36.338 €",
+        "priceValue": 36338,
+        "battery": "50 kWh",
+        "power": "100 kW (136 CV)",
+        "range": "Consultar homologación de esta versión",
+        "rangeValue": null,
+        "accel": "11,2 s",
+        "batteryType": "LFP",
+        "note": "Tarifa de referencia 09/2026; no visible en el configurador particular consultado 23/12/2026."
+      },
+      {
+        "name": "ALLURE BUSINESS STANDARD",
+        "price": "38.238 €",
+        "priceValue": 38238,
+        "battery": "50 kWh",
+        "power": "100 kW (136 CV)",
+        "range": "Consultar homologación de esta versión",
+        "rangeValue": null,
+        "accel": "11,2 s",
+        "batteryType": "LFP",
+        "note": "Tarifa de referencia 09/2026; no visible en el configurador particular consultado 23/12/2026."
+      }
     ]
   },
   {
@@ -17573,12 +17582,12 @@ const carsData = [
     "model": "E-2008",
     "type": "SUV pequeño",
     "seats": 5,
-    "priceMin": 39945,
-    "priceMax": 45575,
-    "priceText": "39.945–45.575 €",
-    "rangeText": "398–406 km WLTP",
+    "priceMin": 33745,
+    "priceMax": 39505,
+    "priceText": "33.745–39.505 €",
+    "rangeText": "398–405 km WLTP",
     "minRangeVal": 398,
-    "maxRangeVal": 406,
+    "maxRangeVal": 405,
     "batteryText": "54 kWh",
     "powerText": "156 CV",
     "trunk": 434,
@@ -17588,13 +17597,13 @@ const carsData = [
     "description": "El SUV eléctrico pequeño de Peugeot, fabricado en Vigo. Tiene cinco plazas y combina el motor de 156 CV con una batería de 54 kWh. La posición de conducción i-Cockpit sitúa el cuadro de instrumentos por encima del volante.",
     "highlights": [
       "Maletero de 434 litros bajo la bandeja.",
-      "Batería NMC811 con 50,8 kWh útiles y autonomía homologada de 398 a 406 km, según configuración.",
+      "Batería NMC811 con 50,8 kWh útiles y autonomía homologada de 398 a 405 km en configuraciones consultadas.",
       "Admite carga rápida en CC y carga trifásica con el cargador opcional de 11 kW."
     ],
     "considerations": [
       "La ficha técnica española de octubre de 2026 recoge el motor de 156 CV. Peugeot también menciona el anterior motor de 136 CV en su web.",
       "Comprueba si la posición del volante permite ver cómodamente el cuadro de instrumentos.",
-      "El Style figura con una referencia promocional al contado de 33.745 € válida hasta el 30/11/2026."
+      "El precio al contado depende del acabado y las campañas comerciales del fabricante."
     ],
     "idealFor": [
       "Trayectos diarios y viajes ocasionales",
@@ -17603,49 +17612,55 @@ const carsData = [
     "trims": [
       {
         "name": "Style",
-        "price": "39.945 €",
-        "priceValue": 39945,
+        "price": "33.745,00 €",
+        "priceValue": 33745,
         "battery": "54 kWh brutos · 50,8 kWh útiles",
         "batteryType": "NMC811",
         "power": "156 CV (115 kW)",
-        "range": "398–406 km WLTP según configuración",
+        "range": "405 km WLTP",
         "weightKg": 1623,
         "accel": "9,1 s",
-        "charging": "100 kW CC · 7,4 / 11 kW CA"
+        "charging": "100 kW CC · 7,4 / 11 kW CA",
+        "rangeValue": 405
       },
       {
         "name": "Allure Plus",
-        "price": "PVP por confirmar",
+        "price": "35.015,00 €",
         "battery": "54 kWh brutos · 50,8 kWh útiles",
         "batteryType": "NMC811",
         "power": "156 CV (115 kW)",
-        "range": "398–406 km WLTP según configuración",
+        "range": "398 km WLTP",
         "weightKg": 1623,
         "accel": "9,1 s",
-        "charging": "100 kW CC · 7,4 / 11 kW CA"
+        "charging": "100 kW CC · 7,4 / 11 kW CA",
+        "priceValue": 35015,
+        "rangeValue": 398
       },
       {
         "name": "GT Plus",
-        "price": "PVP por confirmar",
+        "price": "37.549,99 €",
         "battery": "54 kWh brutos · 50,8 kWh útiles",
         "batteryType": "NMC811",
         "power": "156 CV (115 kW)",
-        "range": "398–406 km WLTP según configuración",
+        "range": "398 km WLTP",
         "weightKg": 1623,
         "accel": "9,1 s",
-        "charging": "100 kW CC · 7,4 / 11 kW CA"
+        "charging": "100 kW CC · 7,4 / 11 kW CA",
+        "priceValue": 37549.99,
+        "rangeValue": 398
       },
       {
         "name": "GT Exclusive",
-        "price": "45.575 €",
-        "priceValue": 45575,
+        "price": "39.505,00 €",
+        "priceValue": 39505,
         "battery": "54 kWh brutos · 50,8 kWh útiles",
         "batteryType": "NMC811",
         "power": "156 CV (115 kW)",
-        "range": "398–406 km WLTP según configuración",
+        "range": "400 km WLTP",
         "weightKg": 1623,
         "accel": "9,1 s",
-        "charging": "100 kW CC · 7,4 / 11 kW CA"
+        "charging": "100 kW CC · 7,4 / 11 kW CA",
+        "rangeValue": 400
       }
     ],
     "images": [
@@ -17700,8 +17715,11 @@ const carsData = [
       "https://ev-database.org/car/1947/Peugeot-e-2008-54-kWh"
     ],
     "dataStatus": {
-      "checkedAt": "30/11/2026",
-      "status": "Acabados del catálogo español de octubre de 2026. Peso en orden de marcha. Autonomía común de referencia del motor, según equipamiento."
+      "checkedAt": "23/12/2026",
+      "status": "Precios al contado y autonomías de cuatro configuraciones contrastados en directo en Peugeot Store España. Peso de referencia conservado cuando disponible; galería, pesos por acabado y colores pendientes de revisión.",
+      "sources": [
+        "https://store.peugeot.es/selector/configurable/2008-suv?channel=b2c"
+      ]
     },
     "launchYear": 2023,
     "weightKg": 1623,
@@ -17716,7 +17734,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de referencia sin ofertas ni ayudas según Carwow. Los PVP de Allure y GT publicados por Carwow no se han asignado a los acabados Allure Plus y GT Plus."
+      "note": "Precios promocionales al contado de Peugeot Store España, con IVA y transporte, sin financiación ni ayudas públicas. Pueden incluir descuentos comerciales. El coste de gestión de matriculación no incluido. Consulta 23/12/2026.",
+      "source": "https://store.peugeot.es/selector/configurable/2008-suv?channel=b2c"
     },
     "chargingInfo": {
       "dcMax": "100 kW",
@@ -17732,9 +17751,9 @@ const carsData = [
     "model": "E-308",
     "type": "Compacto",
     "seats": 5,
-    "priceMin": 38540,
-    "priceMax": 44000,
-    "priceText": "38.540–44.000 €",
+    "priceMin": 37440,
+    "priceMax": 42900,
+    "priceText": "37.440–42.900 €",
     "rangeText": "447–450 km WLTP",
     "minRangeVal": 447,
     "maxRangeVal": 450,
@@ -17752,7 +17771,7 @@ const carsData = [
     ],
     "considerations": [
       "El volante pequeño puede tapar parte del cuadro según la posición de conducción.",
-      "El Style tuvo un precio promocional al contado de 37.440 € hasta el 30/11/2026."
+      "El precio al contado depende del acabado y las campañas comerciales del fabricante."
     ],
     "idealFor": [
       "Trayectos diarios y viajes ocasionales",
@@ -17761,51 +17780,55 @@ const carsData = [
     "trims": [
       {
         "name": "Style",
-        "price": "38.540 €",
-        "priceValue": 38540,
+        "price": "37.440,00 €",
+        "priceValue": 37440,
         "battery": "58,3 kWh brutos · 55 kWh útiles",
         "batteryType": "NMC811",
         "power": "156 CV (115 kW)",
-        "range": "447–450 km WLTP según configuración",
+        "range": "450 km WLTP",
         "weightKg": 1749,
         "accel": "9,3 s",
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 11 kW CA",
+        "rangeValue": 450
       },
       {
         "name": "Allure Plus",
-        "price": "39.530 €",
-        "priceValue": 39530,
+        "price": "38.430,00 €",
+        "priceValue": 38430,
         "battery": "58,3 kWh brutos · 55 kWh útiles",
         "batteryType": "NMC811",
         "power": "156 CV (115 kW)",
-        "range": "447–450 km WLTP según configuración",
+        "range": "449 km WLTP",
         "weightKg": 1749,
         "accel": "9,3 s",
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 11 kW CA",
+        "rangeValue": 449
       },
       {
         "name": "GT Plus",
-        "price": "41.900 €",
-        "priceValue": 41900,
+        "price": "40.800,00 €",
+        "priceValue": 40800,
         "battery": "58,3 kWh brutos · 55 kWh útiles",
         "batteryType": "NMC811",
         "power": "156 CV (115 kW)",
-        "range": "447–450 km WLTP según configuración",
+        "range": "448 km WLTP",
         "weightKg": 1749,
         "accel": "9,3 s",
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 11 kW CA",
+        "rangeValue": 448
       },
       {
         "name": "GT Exclusive",
-        "price": "44.000 €",
-        "priceValue": 44000,
+        "price": "42.900,00 €",
+        "priceValue": 42900,
         "battery": "58,3 kWh brutos · 55 kWh útiles",
         "batteryType": "NMC811",
         "power": "156 CV (115 kW)",
-        "range": "447–450 km WLTP según configuración",
+        "range": "447 km WLTP",
         "weightKg": 1749,
         "accel": "9,3 s",
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 11 kW CA",
+        "rangeValue": 447
       }
     ],
     "images": [
@@ -17862,8 +17885,11 @@ const carsData = [
       "https://ev-database.org/car/3321/Peugeot-e-308-58-kWh"
     ],
     "dataStatus": {
-      "checkedAt": "30/11/2026",
-      "status": "Ficha de la berlina de cinco puertas del año modelo 2026. Peso en orden de marcha. Autonomía según configuración."
+      "checkedAt": "23/12/2026",
+      "status": "Precios al contado y autonomías de cuatro configuraciones contrastados en directo en Peugeot Store España. Peso de referencia conservado cuando disponible; galería, pesos por acabado y colores pendientes de revisión.",
+      "sources": [
+        "https://store.peugeot.es/selector/configurable/308-5p-5-puertas?channel=b2c"
+      ]
     },
     "launchYear": 2026,
     "weightKg": 1749,
@@ -17878,7 +17904,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de referencia por acabado en España según Carwow, sin ofertas, financiación ni ayudas. Peugeot publicó 37.440 € al contado para Style en una promoción válida hasta el 30/11/2026."
+      "note": "Precios promocionales al contado de Peugeot Store España, con IVA y transporte, sin financiación ni ayudas públicas. Pueden incluir descuentos comerciales. El coste de gestión de matriculación no incluido. Consulta 23/12/2026.",
+      "source": "https://store.peugeot.es/selector/configurable/308-5p-5-puertas?channel=b2c"
     },
     "chargingInfo": {
       "dcMax": "100 kW",
@@ -17894,9 +17921,9 @@ const carsData = [
     "model": "E-308 SW",
     "type": "Familiar",
     "seats": 5,
-    "priceMin": 39440,
-    "priceMax": 44900,
-    "priceText": "39.440–44.900 €",
+    "priceMin": 38340,
+    "priceMax": 43800,
+    "priceText": "38.340–43.800 €",
     "rangeText": "441–444 km WLTP",
     "minRangeVal": 441,
     "maxRangeVal": 444,
@@ -17923,51 +17950,55 @@ const carsData = [
     "trims": [
       {
         "name": "Style",
-        "price": "39.440 €",
-        "priceValue": 39440,
+        "price": "38.340,00 €",
+        "priceValue": 38340,
         "battery": "58,3 kWh brutos · 55 kWh útiles",
         "batteryType": "NMC811",
         "power": "156 CV (115 kW)",
-        "range": "441–444 km WLTP según configuración",
+        "range": "444 km WLTP",
         "weightKg": 1783,
         "accel": "9,5 s",
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 11 kW CA",
+        "rangeValue": 444
       },
       {
         "name": "Allure Plus",
-        "price": "40.430 €",
-        "priceValue": 40430,
+        "price": "39.330,00 €",
+        "priceValue": 39330,
         "battery": "58,3 kWh brutos · 55 kWh útiles",
         "batteryType": "NMC811",
         "power": "156 CV (115 kW)",
-        "range": "441–444 km WLTP según configuración",
+        "range": "443 km WLTP",
         "weightKg": 1783,
         "accel": "9,5 s",
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 11 kW CA",
+        "rangeValue": 443
       },
       {
         "name": "GT Plus",
-        "price": "42.800 €",
-        "priceValue": 42800,
+        "price": "41.700,00 €",
+        "priceValue": 41700,
         "battery": "58,3 kWh brutos · 55 kWh útiles",
         "batteryType": "NMC811",
         "power": "156 CV (115 kW)",
-        "range": "441–444 km WLTP según configuración",
+        "range": "442 km WLTP",
         "weightKg": 1783,
         "accel": "9,5 s",
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 11 kW CA",
+        "rangeValue": 442
       },
       {
         "name": "GT Exclusive",
-        "price": "44.900 €",
-        "priceValue": 44900,
+        "price": "43.800,00 €",
+        "priceValue": 43800,
         "battery": "58,3 kWh brutos · 55 kWh útiles",
         "batteryType": "NMC811",
         "power": "156 CV (115 kW)",
-        "range": "441–444 km WLTP según configuración",
+        "range": "441 km WLTP",
         "weightKg": 1783,
         "accel": "9,5 s",
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 11 kW CA",
+        "rangeValue": 441
       }
     ],
     "images": [
@@ -18025,8 +18056,11 @@ const carsData = [
       "https://ev-database.org/car/3322/Peugeot-e-308-SW-58-kWh"
     ],
     "dataStatus": {
-      "checkedAt": "30/11/2026",
-      "status": "Ficha de la carrocería familiar eléctrica del año modelo 2026. Peso en orden de marcha y autonomía según configuración."
+      "checkedAt": "23/12/2026",
+      "status": "Precios al contado y autonomías de cuatro configuraciones contrastados en directo en Peugeot Store España. Peso de referencia conservado cuando disponible; galería, pesos por acabado y colores pendientes de revisión.",
+      "sources": [
+        "https://store.peugeot.es/selector/configurable/308-sw-sw?channel=b2c"
+      ]
     },
     "launchYear": 2026,
     "weightKg": 1783,
@@ -18041,7 +18075,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP recomendado en España, con IVA, sin ofertas, financiación ni ayudas, según Peugeot Aramovil y Carwow."
+      "note": "Precios promocionales al contado de Peugeot Store España, con IVA y transporte, sin financiación ni ayudas públicas. Pueden incluir descuentos comerciales. El coste de gestión de matriculación no incluido. Consulta 23/12/2026.",
+      "source": "https://store.peugeot.es/selector/configurable/308-sw-sw?channel=b2c"
     },
     "chargingInfo": {
       "dcMax": "100 kW",
@@ -18059,7 +18094,7 @@ const carsData = [
     "seats": 5,
     "priceMin": 41960,
     "priceMax": null,
-    "priceText": "41.960 €",
+    "priceText": "41.960 € (último precio)",
     "rangeText": "450–456 km WLTP",
     "minRangeVal": 450,
     "maxRangeVal": 456,
@@ -18077,7 +18112,7 @@ const carsData = [
     ],
     "considerations": [
       "El peso de 1.806 kg corresponde a la masa en vacío de la ficha técnica.",
-      "El precio principal corresponde al Allure Plus eléctrico. La cifra del GT Plus aún no está confirmada."
+      "Peugeot Store no permite configurar el E-408 en la consulta del 23/12/2026. Posibles unidades de stock y sus precios pendientes de confirmar."
     ],
     "idealFor": [
       "Trayectos mixtos en un fastback de cinco plazas"
@@ -18085,7 +18120,7 @@ const carsData = [
     "trims": [
       {
         "name": "Allure Plus · Electric 210",
-        "price": "41.960 €",
+        "price": "41.960 € (último precio)",
         "battery": "58,2 kWh",
         "power": "213 CV",
         "range": "450–456 km WLTP (gama)",
@@ -18158,8 +18193,11 @@ const carsData = [
       "https://store.peugeot.es/selector/configurable/408-berlina/gt-plus"
     ],
     "dataStatus": {
-      "checkedAt": "05/12/2026",
-      "status": "Allure Plus conserva el último precio español eléctrico documentado. Peugeot Store no ofrece la motorización eléctrica para GT Plus en la consulta del 05/12/2026; precio y disponibilidad de ese acabado pendientes."
+      "checkedAt": "23/12/2026",
+      "status": "En Allure Plus, GT Plus y GT Exclusive solo aparecen híbridos en el configurador actual. Se conserva el último precio eléctrico como dato histórico, sin declarar el modelo descatalogado; stock pendiente de comprobar.",
+      "sources": [
+        "https://store.peugeot.es/selector/configurable/408-berlina?channel=b2c"
+      ]
     },
     "batteryType": "NMC",
     "weightKg": 1806,
@@ -18177,8 +18215,9 @@ const carsData = [
     "colorAvailability": "Colores del configurador español. Disponibilidad según acabado.",
     "priceInfo": {
       "includesVat": true,
-      "note": "Precio promocional al contado del Allure Plus en el configurador español de Peugeot, con IVA. No incluye gastos de matriculación. La tarifa del GT Plus está pendiente de confirmar.",
-      "source": "https://store.peugeot.es/selector/configurable/408-berlina"
+      "note": "Último precio al contado documentado para Allure Plus eléctrico, no una tarifa vigente. Peugeot Store no ofrece la motorización eléctrica para ninguno de los tres acabados a 23/12/2026; disponibilidad en stock por confirmar.",
+      "source": "https://store.peugeot.es/selector/configurable/408-berlina",
+      "includesAid": false
     }
   },
   {
