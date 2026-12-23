@@ -8536,7 +8536,7 @@ const carsData = [
     "considerations": [
       "Maletero de 364 litros y sin maletero delantero",
       "El Design mejora el equipamiento, pero no la autonomía",
-      "Precios de tarifa orientativos sin ayudas; comprobar la tarifa vigente"
+      "PVP de catálogo antes de campañas y ayudas; la promoción puede incluir CAE."
     ],
     "idealFor": [
       "Desplazamientos diarios y viajes de media distancia",
@@ -8545,12 +8545,12 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP recomendado en España con IVA, sin ayudas públicas ni descuentos condicionados. Confirmar tarifa vigente antes de contratar."
+      "note": "PVP recomendado de las versiones en el configurador oficial de BYD España, comprobado el 23/12/2026, IVA incluido, antes de ayudas, CAE, financiación y descuentos. No es el precio promocional que muestra el resumen; la tarifa final depende del concesionario."
     },
     "chargingInfo": {
       "dcMax": "110 kW",
       "acMax": "11 kW",
-      "fastChargeText": "10-80 % en aprox. 36 min",
+      "fastChargeText": "10–80 % en 36 min; 30–80 % en 26 min; CA 0–100 % en 6 h 12 min",
       "connector": "CCS2",
       "v2l": true
     },
@@ -8564,7 +8564,9 @@ const carsData = [
         "power": "204 CV",
         "range": "427 km WLTP",
         "rangeValue": 427,
-        "accel": "7,0 s"
+        "accel": "7,0 s",
+        "weightKg": 1658,
+        "charging": "110 kW CC; 11 kW CA"
       },
       {
         "name": "Design",
@@ -8575,7 +8577,9 @@ const carsData = [
         "power": "204 CV",
         "range": "427 km WLTP",
         "rangeValue": 427,
-        "accel": "7,0 s"
+        "accel": "7,0 s",
+        "weightKg": 1658,
+        "charging": "110 kW CC; 11 kW CA"
       }
     ],
     "colors": [
@@ -8623,9 +8627,17 @@ const carsData = [
     },
     "brandUrl": "https://www.byd.com/es-es/coches-electricos/dolphin",
     "dataStatus": {
-      "status": "Datos técnicos y colores 2025 contrastados con BYD España; precios de tarifa sujetos a actualización",
-      "checkedAt": "29/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "PVP de las dos versiones confirmado en configurador español. Peso, batería, carga y maletero según catálogo europeo MY25. Galería pendiente.",
+      "sources": [
+        "https://www.byd.com/es-es/configurador/dolphin",
+        "https://www.byd.com/material/byd-site/eu/pdfs/dolphin/DOLPHIN%202025-0625-BPS-EN-V2.pdf#page=1",
+        "https://www.byd.com/es-es/coches-electricos/dolphin",
+        "https://www.byd.com/es-es/news-list/byd-blade-battery-amplia-su-garantia"
+      ]
+    },
+    "weightKg": 1658,
+    "weightText": "1658 kg (en vacío)"
   },
   {
     "id": 17,
@@ -8662,7 +8674,7 @@ const carsData = [
     "considerations": [
       "Active y Boost cargan a 65 kW CC y ofrecen 400 litros de maletero",
       "La versión Comfort tiene un precio superior, pero mucha más autonomía",
-      "Precios PVP de referencia sin ayudas ni descuentos condicionados"
+      "El PVP de catálogo no incluye campañas, Plan Auto+ ni CAE."
     ],
     "idealFor": [
       "Uso diario y desplazamientos urbanos",
@@ -8671,12 +8683,12 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP recomendado en España con IVA, sin ayudas públicas ni descuentos condicionados. Confirmar tarifa vigente antes de contratar."
+      "note": "PVP recomendado de las versiones en el configurador oficial de BYD España, comprobado el 23/12/2026, IVA incluido, antes de ayudas, CAE, financiación y descuentos. No es el precio promocional que muestra el resumen; la tarifa final depende del concesionario."
     },
     "chargingInfo": {
       "dcMax": "65–155 kW",
       "acMax": "11 kW",
-      "fastChargeText": "10–80 % en 37 min (Active/Boost) o 25 min (Comfort)",
+      "fastChargeText": "10–80 %: 37 min Active/Boost, 25 min Comfort; 0–100 % CA: 5,5 h / 7 h",
       "connector": "CCS2",
       "v2l": true
     },
@@ -8690,7 +8702,9 @@ const carsData = [
         "power": "177 CV",
         "range": "312 km WLTP",
         "rangeValue": 312,
-        "accel": "7,9 s"
+        "accel": "7,9 s",
+        "weightKg": 1570,
+        "charging": "65 kW CC · 11 kW CA"
       },
       {
         "name": "Boost",
@@ -8701,7 +8715,9 @@ const carsData = [
         "power": "177 CV",
         "range": "312 km WLTP",
         "rangeValue": 312,
-        "accel": "7,9 s"
+        "accel": "7,9 s",
+        "weightKg": 1570,
+        "charging": "65 kW CC · 11 kW CA"
       },
       {
         "name": "Comfort",
@@ -8712,7 +8728,9 @@ const carsData = [
         "power": "204 CV",
         "range": "430 km WLTP",
         "rangeValue": 430,
-        "accel": "7,9 s"
+        "accel": "7,9 s",
+        "weightKg": 1720,
+        "charging": "155 kW CC · 11 kW CA"
       }
     ],
     "colors": [
@@ -8759,9 +8777,17 @@ const carsData = [
     },
     "brandUrl": "https://www.byd.com/es-es/coches-electricos/atto-2",
     "dataStatus": {
-      "status": "Especificaciones y PVP recomendados contrastados con BYD España; verificar tarifa vigente al comprar",
-      "checkedAt": "29/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "PVP de las tres versiones y especificaciones contrastados con configurador y catálogo oficial español. Galería y colores por acabado pendientes.",
+      "sources": [
+        "https://www.byd.com/es-es/configurador/atto-2",
+        "https://www.byd.com/material/byd-site/es-es/pdfs/atto-2/ATTO%202%20Comfort_ES_1125_V2-web.pdf#page=7",
+        "https://www.byd.com/es-es/news-list/byd-amplia-gama-atto-2-con-version-comfort",
+        "https://www.byd.com/es-es/news-list/byd-blade-battery-amplia-su-garantia"
+      ]
+    },
+    "weightKg": 1570,
+    "weightText": "1570–1720 kg (en vacío)"
   },
   {
     "id": 18,
@@ -8776,7 +8802,7 @@ const carsData = [
     },
     "priceMin": 38990,
     "priceMax": 38990,
-    "priceText": "38.990 €",
+    "priceText": "38.990 € (histórico)",
     "rangeText": "420 km WLTP",
     "minRangeVal": 420,
     "maxRangeVal": 420,
@@ -8788,8 +8814,8 @@ const carsData = [
     "seats": 5,
     "acceleration": "7,3 s",
     "dimensions": "4,46 × 1,88 × 1,62 m",
-    "charging": "88 kW CC · 10-80 % en aprox. 44 min",
-    "description": "El BYD ATTO 3 es un SUV compacto eléctrico de cinco plazas con tracción delantera, motor de 204 CV y batería Blade LFP de 60,4 kWh. Homologa 420 km WLTP y ofrece un maletero de 440 litros. Se comercializó en España en acabados Comfort y Design; no debe confundirse con el posterior ATTO 3 EVO.",
+    "charging": "110 kW CC · 10–80 % en 35 min (MY25)",
+    "description": "El BYD ATTO 3 es un SUV compacto eléctrico de cinco plazas con tracción delantera, motor de 204 CV y batería Blade LFP de 60,4 kWh. Homologa 420 km WLTP y ofrece un maletero de 440 litros. Se comercializó en España en acabados Comfort y Design; no debe confundirse con el posterior ATTO 3 EVO. El MY25 admite 110 kW CC (antes 88 kW) y pesa 1.750 kg en vacío.",
     "highlights": [
       "420 km de autonomía WLTP y batería Blade LFP de 60,4 kWh",
       "204 CV y aceleración de 0 a 100 km/h en 7,3 s",
@@ -8797,7 +8823,7 @@ const carsData = [
     ],
     "considerations": [
       "No dispone de maletero delantero (frunk)",
-      "La carga rápida se limita a 88 kW CC",
+      "El MY25 subió la carga de 88 a 110 kW CC; comprobar el año de la unidad.",
       "Precio de referencia histórico: confirmar disponibilidad y precio actual, especialmente tras la llegada del ATTO 3 EVO"
     ],
     "idealFor": [
@@ -8810,9 +8836,9 @@ const carsData = [
       "note": "38.990 € como referencia de tarifa histórica; no se ha confirmado el precio actual de unidades disponibles. No incluye ayudas ni descuentos condicionados."
     },
     "chargingInfo": {
-      "dcMax": "88 kW",
+      "dcMax": "110 kW (MY25), 88 kW anteriores",
       "acMax": "11 kW",
-      "fastChargeText": "10-80 % en aproximadamente 44 min",
+      "fastChargeText": "10–80 % en 35 min (MY25); CA 0–100 % en 6 h 20 min",
       "connector": "CCS2",
       "v2l": true
     },
@@ -8826,7 +8852,9 @@ const carsData = [
         "power": "204 CV",
         "range": "420 km WLTP",
         "rangeValue": 420,
-        "accel": "7,3 s"
+        "accel": "7,3 s",
+        "weightKg": 1750,
+        "charging": "110 kW CC · 11 kW CA (MY25)"
       },
       {
         "name": "Design",
@@ -8837,7 +8865,9 @@ const carsData = [
         "power": "204 CV",
         "range": "420 km WLTP",
         "rangeValue": 420,
-        "accel": "7,3 s"
+        "accel": "7,3 s",
+        "weightKg": 1750,
+        "charging": "110 kW CC · 11 kW CA (MY25)"
       }
     ],
     "colors": [
@@ -8892,10 +8922,18 @@ const carsData = [
     },
     "brandUrl": "https://www.byd.com/es-es",
     "dataStatus": {
-      "status": "Especificaciones contrastadas; precio histórico pendiente de actualización",
-      "checkedAt": "29/10/2026"
+      "checkedAt": "23/12/2026",
+      "status": "Datos del ATTO 3 MY25 contrastados con catálogo español. Sustituido en la gama actual por ATTO 3 EVO; precio histórico, stock no confirmado. Galería pendiente.",
+      "sources": [
+        "https://www.byd.com/material/byd-site/es-es/pdfs/atto-3/ATTO3-2025-BPS-ES-V1-web.pdf#page=5",
+        "https://www.byd.com/es-es/news-list/el-byd-atto-3--ahora-mas-atractivo--nuevo-diseno--mas-equipamien",
+        "https://www.byd.com/es-es/news-list/byd-atto-3-evo-lanzamiento-espana",
+        "https://www.byd.com/es-es/news-list/byd-blade-battery-amplia-su-garantia"
+      ]
     },
-    "discontinued": true
+    "discontinued": true,
+    "weightKg": 1750,
+    "weightText": "1750 kg (en vacío)"
   },
   {
     "id": 19,
@@ -8918,16 +8956,16 @@ const carsData = [
     "batteryType": "LFP (BYD Blade Battery)",
     "powerText": "313 - 449 CV",
     "trunk": 490,
-    "frunkText": "101 L",
+    "frunkText": "101 L (catálogo; configurador: 95 L)",
     "seats": 5,
     "acceleration": "3,9 - 5,5 s",
     "dimensions": "4,46 × 1,88 × 1,62 m",
     "charging": "220 kW CC · 10-80 % en 25 min",
-    "description": "El BYD ATTO 3 EVO es un SUV compacto eléctrico de 2026 con arquitectura de 800 V, batería Blade LFP de 74,8 kWh y carga rápida de 220 kW. El Design tiene tracción trasera, 313 CV y 510 km WLTP; el Excellence ofrece tracción total, 449 CV y 470 km WLTP. Cuenta con 490 litros de maletero y 101 litros de espacio delantero.",
+    "description": "El BYD ATTO 3 EVO es un SUV compacto eléctrico de 2026 con arquitectura de 800 V, batería Blade LFP de 74,8 kWh y carga rápida de 220 kW. El Design tiene tracción trasera, 313 CV y 510 km WLTP; el Excellence ofrece tracción total, 449 CV y 470 km WLTP. Cuenta con 490 litros de maletero y 101 litros de espacio delantero según ficha técnica (95 L en el configurador).",
     "highlights": [
       "Batería Blade de 74,8 kWh y 510 km WLTP",
       "Carga rápida de 220 kW: del 10 al 80 % en 25 minutos",
-      "Maletero de 490 L más frunk de 101 L"
+      "Maletero de 490 L y compartimento delantero de 95–101 L según la fuente oficial"
     ],
     "considerations": [
       "La versión Excellence AWD homologa 470 km, frente a los 510 km del Design",
@@ -8941,12 +8979,12 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP recomendado en España con IVA, sin ayudas públicas ni descuentos condicionados. Confirmar tarifa vigente antes de contratar."
+      "note": "PVP recomendado de las versiones en el configurador oficial de BYD España, comprobado el 23/12/2026, IVA incluido, antes de ayudas, CAE, financiación y descuentos. No es el precio promocional que muestra el resumen; la tarifa final depende del concesionario."
     },
     "chargingInfo": {
       "dcMax": "220 kW",
       "acMax": "11 kW",
-      "fastChargeText": "10-80 % en 25 min",
+      "fastChargeText": "10–80 % en 25 min; 0–100 % CA en 8 h",
       "connector": "CCS2",
       "v2l": true
     },
@@ -8960,7 +8998,9 @@ const carsData = [
         "power": "313 CV",
         "range": "510 km WLTP",
         "rangeValue": 510,
-        "accel": "5,5 s"
+        "accel": "5,5 s",
+        "weightKg": 1880,
+        "charging": "220 kW CC; 11 kW CA"
       },
       {
         "name": "Excellence AWD",
@@ -8971,7 +9011,9 @@ const carsData = [
         "power": "449 CV",
         "range": "470 km WLTP",
         "rangeValue": 470,
-        "accel": "3,9 s"
+        "accel": "3,9 s",
+        "weightKg": 1990,
+        "charging": "220 kW CC; 11 kW CA"
       }
     ],
     "colors": [
@@ -9026,9 +9068,18 @@ const carsData = [
     },
     "brandUrl": "https://www.byd.com/es-es/car/atto3.html",
     "dataStatus": {
-      "status": "Especificaciones y PVPR verificados con ficha oficial BYD España",
-      "checkedAt": "29/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "PVP de ambas versiones confirmado en configurador español. Peso y datos técnicos según catálogo; frunk 101 L según catálogo, mientras el configurador y comunicado posterior citan 95 L. Galería pendiente.",
+      "sources": [
+        "https://www.byd.com/es-es/configurador/atto-3-evo",
+        "https://www.byd.com/material/byd-site/es-es/pdfs/atto-3-evo/ATTO%203%20EVO-0126-BPS-ES-V3-web.pdf#page=7",
+        "https://www.byd.com/es-es/news-list/byd-atto-3-evo-lanzamiento-espana",
+        "https://www.byd.com/es-es/news-list/byd-atto-3-evo-e-platform-3",
+        "https://www.byd.com/es-es/news-list/byd-blade-battery-amplia-su-garantia"
+      ]
+    },
+    "weightKg": 1880,
+    "weightText": "1880–1990 kg (en vacío)"
   },
   {
     "id": 20,
@@ -9074,7 +9125,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP recomendado en España con IVA, sin ayudas públicas ni descuentos condicionados. Confirmar tarifa vigente antes de contratar."
+      "note": "PVP recomendado de las versiones en el configurador oficial de BYD España, comprobado el 23/12/2026, IVA incluido, antes de ayudas, CAE, financiación y descuentos. No es el precio promocional que muestra el resumen; la tarifa final depende del concesionario."
     },
     "chargingInfo": {
       "dcMax": "110 - 150 kW",
@@ -9104,7 +9155,8 @@ const carsData = [
         "power": "313 CV",
         "range": "570 km WLTP",
         "rangeValue": 570,
-        "accel": "5,9 s"
+        "accel": "5,9 s",
+        "weightKg": 2055
       },
       {
         "name": "Excellence AWD",
@@ -9115,7 +9167,8 @@ const carsData = [
         "power": "530 CV",
         "range": "520 km WLTP",
         "rangeValue": 520,
-        "accel": "3,8 s"
+        "accel": "3,8 s",
+        "weightKg": 2185
       }
     ],
     "colors": [
@@ -9170,9 +9223,16 @@ const carsData = [
     },
     "brandUrl": "https://www.byd.com/es-es/coches-electricos/seal",
     "dataStatus": {
-      "status": "Gama y PVP recomendados contrastados con BYD España (actualización 2026)",
-      "checkedAt": "29/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "PVP de tres versiones y autonomías contrastados con configurador español y comunicado MY26. Pesos Design y Excellence orientativos del catálogo británico; Comfort y pesos exactos españoles pendientes. Galería pendiente.",
+      "sources": [
+        "https://www.byd.com/es-es/configurador/seal",
+        "https://www.byd.com/es-es/news-list/byd-renueva-seal-mas-espacio-y-tecnologia",
+        "https://www.byd.com/material/byd-site/byd-uk/specifications/SEAL%20MY26%20UK%20Leaflet.pdf#page=7",
+        "https://www.byd.com/es-es/news-list/byd-blade-battery-amplia-su-garantia"
+      ]
+    },
+    "weightText": "2.055–2.185 kg (Design/AWD, ref. UK; Comfort pendiente)"
   },
   {
     "id": 21,
@@ -9199,7 +9259,7 @@ const carsData = [
     "seats": 5,
     "acceleration": "9,3–9,6 s",
     "dimensions": "4,79 × 1,89 × 1,67 m",
-    "charging": "115–140 kW CC · 30–80 % en aprox. 28 min",
+    "charging": "115–140 kW CC · 10–80 % en 42–43 min",
     "description": "El BYD SEAL U EV es un SUV familiar 100 % eléctrico de cinco plazas, diferente del híbrido enchufable SEAL U DM-i. Se ofrece en las versiones Comfort, con batería Blade LFP de 71,8 kWh y 420 km WLTP, y Design, con 87 kWh y 500 km WLTP. Ambas desarrollan 218 CV y disponen de 425 litros de maletero.",
     "highlights": [
       "500 km WLTP en la versión Design",
@@ -9218,12 +9278,12 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP recomendado en España con IVA, sin ayudas públicas ni descuentos condicionados. Confirmar tarifa vigente antes de contratar."
+      "note": "PVP recomendado de las versiones en el configurador oficial de BYD España, comprobado el 23/12/2026, IVA incluido, antes de ayudas, CAE, financiación y descuentos. No es el precio promocional que muestra el resumen; la tarifa final depende del concesionario."
     },
     "chargingInfo": {
       "dcMax": "115 kW (Comfort) / 140 kW (Design)",
       "acMax": "11 kW",
-      "fastChargeText": "30-80 % en 28 min (según versión)",
+      "fastChargeText": "10–80 %: 42/43 min; 30–80 %: 27/28 min; CA 0–100 %: 7,5/9,3 h",
       "connector": "CCS2",
       "v2l": true
     },
@@ -9237,7 +9297,9 @@ const carsData = [
         "power": "218 CV",
         "range": "420 km WLTP",
         "rangeValue": 420,
-        "accel": "9,3 s"
+        "accel": "9,3 s",
+        "weightKg": 2020,
+        "charging": "115 kW CC; 11 kW CA"
       },
       {
         "name": "Design",
@@ -9248,7 +9310,9 @@ const carsData = [
         "power": "218 CV",
         "range": "500 km WLTP",
         "rangeValue": 500,
-        "accel": "9,6 s"
+        "accel": "9,6 s",
+        "weightKg": 2147,
+        "charging": "140 kW CC; 11 kW CA"
       }
     ],
     "colors": [
@@ -9303,9 +9367,16 @@ const carsData = [
     },
     "brandUrl": "https://www.byd.com/es-es/car/seal-u",
     "dataStatus": {
-      "status": "Especificaciones contrastadas; PVP recomendado sin ayudas, sujeto a actualización",
-      "checkedAt": "29/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "PVP de ambas versiones confirmado en configurador español; carga, pesos, maletero y autonomía contrastados con catálogo español. Galería pendiente.",
+      "sources": [
+        "https://www.byd.com/es-es/configurador/seal-u",
+        "https://www.byd.com/material/byd-site/es-es/product/seal-u/SEAL-U-0524-BPS-ES-V3-web-110425.pdf#page=5",
+        "https://www.byd.com/es-es/news-list/byd-blade-battery-amplia-su-garantia"
+      ]
+    },
+    "weightKg": 2020,
+    "weightText": "2020–2147 kg (en vacío)"
   },
   {
     "id": 22,
@@ -9351,12 +9422,12 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP recomendado en España con IVA, sin ayudas públicas ni descuentos condicionados. Confirmar tarifa vigente antes de contratar."
+      "note": "PVP recomendado de las versiones en el configurador oficial de BYD España, comprobado el 23/12/2026, IVA incluido, antes de ayudas, CAE, financiación y descuentos. No es el precio promocional que muestra el resumen; la tarifa final depende del concesionario."
     },
     "chargingInfo": {
       "dcMax": "150 - 230 kW",
       "acMax": "11 kW",
-      "fastChargeText": "10-80 % en 32 min (Comfort/Design) o 24 min (Excellence)",
+      "fastChargeText": "10–80 %: 32 min Comfort/Design, 24 min Excellence; CA 0–100 %: 8,6/9,6 h",
       "connector": "CCS2",
       "v2l": true
     },
@@ -9370,7 +9441,9 @@ const carsData = [
         "power": "313 CV",
         "range": "482 km WLTP",
         "rangeValue": 482,
-        "accel": "6,7 s"
+        "accel": "6,7 s",
+        "weightKg": 2225,
+        "charging": "150 kW CC; 11 kW CA"
       },
       {
         "name": "Design AWD",
@@ -9381,7 +9454,9 @@ const carsData = [
         "power": "530 CV",
         "range": "456 km WLTP",
         "rangeValue": 456,
-        "accel": "4,5 s"
+        "accel": "4,5 s",
+        "weightKg": 2340,
+        "charging": "150 kW CC; 11 kW CA"
       },
       {
         "name": "Excellence AWD",
@@ -9392,7 +9467,9 @@ const carsData = [
         "power": "530 CV",
         "range": "502 km WLTP",
         "rangeValue": 502,
-        "accel": "4,5 s"
+        "accel": "4,5 s",
+        "weightKg": 2435,
+        "charging": "230 kW CC; 11 kW CA"
       }
     ],
     "colors": [
@@ -9439,9 +9516,16 @@ const carsData = [
     },
     "brandUrl": "https://www.byd.com/es-es/coches-electricos/sealion-7",
     "dataStatus": {
-      "status": "Datos contrastados con ficha técnica y precios publicados por BYD España",
-      "checkedAt": "29/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "PVP de tres versiones, peso, autonomía, maletero y carga confirmados con configurador y catálogo oficial español. Galería pendiente.",
+      "sources": [
+        "https://www.byd.com/es-es/configurador/sealion-7",
+        "https://www.byd.com/material/byd-site/es-es/pdfs/sealion-7/SEALION%207-1124-BPS-ES-8P-V4-WEB-0825.pdf#page=7",
+        "https://www.byd.com/es-es/news-list/byd-blade-battery-amplia-su-garantia"
+      ]
+    },
+    "weightKg": 2225,
+    "weightText": "2225–2435 kg (en vacío)"
   },
   {
     "id": 23,
@@ -9456,7 +9540,7 @@ const carsData = [
     },
     "priceMin": 72000,
     "priceMax": 72000,
-    "priceText": "72.000 €",
+    "priceText": "72.000 € (histórico)",
     "rangeText": "530 km WLTP",
     "minRangeVal": 530,
     "maxRangeVal": 530,
@@ -9469,15 +9553,15 @@ const carsData = [
     "acceleration": "4,9 s",
     "dimensions": "4,97 × 1,96 × 1,75 m",
     "charging": "170 kW DC · 11 kW AC · 10–80 % en 46 min",
-    "description": "El BYD TANG Flagship AWD es un SUV eléctrico de siete plazas con tracción total, batería Blade LFP de 108,8 kWh y 530 km de autonomía WLTP. Ofrece 517 CV, una aceleración de 0 a 100 km/h en 4,9 segundos y un habitáculo amplio para viajar en familia.",
+    "description": "El BYD TANG Flagship AWD es un SUV eléctrico de siete plazas con tracción total, batería Blade LFP de 108,8 kWh y 530 km de autonomía WLTP. Ofrece 517 CV, una aceleración de 0 a 100 km/h en 4,9 segundos y un habitáculo amplio para viajar en familia. BYD España confirma el fin de comercialización como vehículo nuevo.",
     "highlights": [
       "Siete plazas y tracción total AWD",
       "Batería Blade LFP de 108,8 kWh",
       "517 CV y 530 km de autonomía WLTP"
     ],
     "considerations": [
-      "Precio elevado frente a otros SUV familiares eléctricos",
-      "Maletero de 235 L con las siete plazas en uso"
+      "Descatalogado en España; los 72.000 € son una referencia histórica, no precio vigente.",
+      "Maletero de 235 L con siete plazas según ficha técnica (comunicado de abril: 335 L); 940 L con tercera fila abatida y hasta 1.655 L con ambas filas abatidas."
     ],
     "idealFor": [
       "Familias numerosas",
@@ -9486,26 +9570,28 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP recomendado en España con IVA, sin ayudas públicas ni descuentos condicionados. Confirmar tarifa vigente antes de contratar."
+      "note": "PVP histórico con IVA publicado por BYD España; la marca confirma que ya no se comercializa como vehículo nuevo. No constituye una oferta actual."
     },
     "chargingInfo": {
       "dcMax": "170 kW",
       "acMax": "11 kW",
-      "fastChargeText": "10–80 % en 46 min · 30–80 % en 30 min",
+      "fastChargeText": "10–80 % en 46 min; 30–80 % en 30 min; CA 0–100 % en 11 h",
       "connector": "CCS2",
-      "v2l": null
+      "v2l": true
     },
     "trims": [
       {
         "name": "Flagship AWD",
-        "price": "72.000 €",
+        "price": "72.000 € (histórico)",
         "priceValue": 72000,
         "battery": "108,8 kWh",
         "batteryType": "LFP Blade",
         "power": "517 CV",
         "range": "530 km WLTP",
         "rangeValue": 530,
-        "accel": "4,9 s"
+        "accel": "4,9 s",
+        "weightKg": 2630,
+        "charging": "170 kW CC; 11 kW CA"
       }
     ],
     "colors": [
@@ -9548,10 +9634,19 @@ const carsData = [
     },
     "brandUrl": "https://www.byd.com/es-es",
     "dataStatus": {
-      "status": "Ficha técnica completada con datos del fabricante; precio PVP de referencia",
-      "checkedAt": "29/10/2026"
+      "checkedAt": "23/12/2026",
+      "status": "BYD España confirma que TANG ya no se vende como vehículo nuevo. PVP histórico de 72.000 € en tabla oficial de agosto 2026. Datos MY25 y peso contrastados con catálogo español; discrepancia de maletero con comunicado de abril. Galería pendiente.",
+      "sources": [
+        "https://www.byd.com/es-es/coches-electricos/tang",
+        "https://www.byd.com/material/byd-site/es-es/pdfs/tang/TANG-0924-BPS-ES-V7-web-110425.pdf#page=5",
+        "https://www.byd.com/es-es/news-list/ayudas-plan-auto-byd-2026",
+        "https://www.byd.com/es-es/news-list/byd-tang-electrico-7-plazas-desde-50125",
+        "https://www.byd.com/es-es/news-list/byd-blade-battery-amplia-su-garantia"
+      ]
     },
-    "discontinued": false
+    "discontinued": true,
+    "weightKg": 2630,
+    "weightText": "2630 kg (en vacío)"
   },
   {
     "id": 24,
@@ -9566,7 +9661,7 @@ const carsData = [
     },
     "priceMin": 69990,
     "priceMax": 73620,
-    "priceText": "69.990 - 73.620 €",
+    "priceText": "69.990–73.620 € (histórico)",
     "rangeText": "521 km WLTP",
     "minRangeVal": 521,
     "maxRangeVal": 521,
@@ -9616,7 +9711,8 @@ const carsData = [
         "power": "517 CV",
         "range": "521 km WLTP",
         "rangeValue": 521,
-        "accel": "3,9 s"
+        "accel": "3,9 s",
+        "weightKg": 2250
       },
       {
         "name": "HAN AWD Emerald Edition",
@@ -9627,7 +9723,8 @@ const carsData = [
         "power": "517 CV",
         "range": "521 km WLTP",
         "rangeValue": 521,
-        "accel": "3,9 s"
+        "accel": "3,9 s",
+        "weightKg": 2250
       }
     ],
     "colors": [
@@ -9682,10 +9779,17 @@ const carsData = [
     },
     "brandUrl": "https://www.byd.com/es-es/car/han",
     "dataStatus": {
-      "status": "Ficha técnica contrastada; modelo descatalogado y precios históricos",
-      "checkedAt": "29/10/2026"
+      "checkedAt": "23/12/2026",
+      "status": "BYD España confirma fin de comercialización como nuevo. Datos históricos y 2.250 kg en vacío contrastados con catálogo oficial; precios históricos no reconfirmados como oferta. Galería pendiente.",
+      "sources": [
+        "https://www.byd.com/es-es/coches-electricos/han",
+        "https://www.byd.com/material/byd-site/es-es/product/han/es-han.pdf#page=5",
+        "https://www.byd.com/es-es/news-list/byd-blade-battery-amplia-su-garantia"
+      ]
     },
-    "discontinued": true
+    "discontinued": true,
+    "weightKg": 2250,
+    "weightText": "2250 kg (en vacío)"
   },
   {
     "id": 15,
