@@ -6,29 +6,29 @@ const carsData = [
     "type": "SUV",
     "launchYear": 2025,
     "seats": 5,
-    "priceMin": 29900,
-    "priceMax": 33400,
-    "priceText": "29.900–33.400 €",
-    "rangeText": "361–434 km",
-    "minRangeVal": 361,
-    "maxRangeVal": 434,
-    "batteryText": "56,2–67,1 kWh",
+    "priceMin": 31400,
+    "priceMax": 35400,
+    "priceText": "31.400–35.400 €",
+    "rangeText": "400–450 km WLTP (gama nueva)",
+    "minRangeVal": 400,
+    "maxRangeVal": 450,
+    "batteryText": "60,8–68,7 kWh (gama nueva)",
     "batteryType": "LFP",
     "powerText": "218 CV",
     "trunk": 430,
     "frunkText": "25 L",
-    "acceleration": "8,0 s",
+    "acceleration": "7,5 s",
     "dimensions": "4,515 × 1,885 × 1,655 m",
     "charging": "140–168 kW CC · 30–80 % en 19 min",
-    "description": "SUV compacto 100 % eléctrico de cinco plazas y propulsión trasera. El Leapmotor B10 combina 218 CV con dos baterías LFP de 56,2 y 67,1 kWh, autonomías homologadas de 361 a 434 km WLTP y un maletero de 430 litros ampliable a 1.700 litros. Incluye pantalla central de 14,6 pulgadas, techo panorámico y ayudas a la conducción. No se incluye la versión híbrida de autonomía extendida.",
+    "description": "SUV compacto BEV de cinco plazas. Las versiones nuevas de 60,8/68,7 kWh ofrecen 400/450 km WLTP y 218 CV; las anteriores de 56,2/67,1 kWh, con 361/434 km, figuran como referencia sin PVP actual confirmado. No incluye el híbrido de autonomía extendida.",
     "highlights": [
-      "361–434 km de autonomía WLTP",
+      "400–450 km WLTP en gama nueva",
       "218 CV y propulsión trasera",
       "Carga rápida de 140–168 kW CC",
       "430 L de maletero y 25 L de maletero delantero"
     ],
     "considerations": [
-      "La autonomía de 434 km corresponde a la batería de 67,1 kWh",
+      "La versión anterior de 67,1 kWh homologaba 434 km; comprobar batería exacta de cada unidad.",
       "La versión Design añade asientos calefactados y ventilados y portón eléctrico",
       "Precios de tarifa orientativos; las promociones con financiación y ayudas no se incluyen"
     ],
@@ -40,25 +40,51 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios de tarifa de referencia en España, IVA incluido, sin ayudas públicas ni financiación. Versiones y tarifas a confirmar en configurador oficial; las ofertas de Leapmotor pueden incluir ayudas y descuentos."
+      "note": "PVP recomendado con IVA sin opciones, publicado por concesionario oficial Leapmotor Aramóvil, comprobado el 23/12/2026. Sin campañas condicionadas, Plan Auto+, CAE ni financiación.",
+      "source": "https://www.aramovil.es/coches/nuevos/leapmotor/b10/electrico/bev-60-8kwh-lifepro/2025/1000474133/"
     },
     "chargingInfo": {
       "dcMax": "140 / 168 kW",
       "acMax": "11 kW",
-      "fastChargeText": "30–80 % en 19 min",
+      "fastChargeText": "10–80 % en 25 min (Pro, comunicado de marca); anteriores 30–80 % en 19 min",
       "connector": "CCS2",
       "v2l": null
     },
     "warranty": {
-      "vehicle": "4 años / 100.000 km (ver condiciones)",
-      "battery": "8 años / 160.000 km (ver condiciones)",
-      "capacity": "Consultar condiciones oficiales"
+      "vehicle": "4 años / 100.000 km (primeros 36 meses sin límite; consultar condiciones)",
+      "battery": "8 años / 160.000 km",
+      "capacity": "80 % (según folleto de garantía)",
+      "source": "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/legal-docs/garantia.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=10"
     },
     "trims": [
       {
-        "name": "Life Pro",
-        "price": "29.900 €",
-        "priceValue": 29900,
+        "name": "Life Pro 60,8 kWh",
+        "price": "31.400 €",
+        "priceValue": 31400,
+        "battery": "60,8 kWh",
+        "batteryType": "Por confirmar",
+        "power": "218 CV",
+        "range": "400 km WLTP",
+        "rangeValue": 400,
+        "accel": "7,5 s",
+        "charging": "140 kW CC; 11 kW CA"
+      },
+      {
+        "name": "Design ProMax 68,7 kWh",
+        "price": "35.400 €",
+        "priceValue": 35400,
+        "battery": "68,7 kWh",
+        "batteryType": "Por confirmar",
+        "power": "218 CV",
+        "range": "450 km WLTP",
+        "rangeValue": 450,
+        "accel": "7,5 s",
+        "charging": "168 kW CC; 11 kW CA"
+      },
+      {
+        "name": "Life Pro (gama anterior)",
+        "price": "Referencia anterior: 29.900 €",
+        "priceValue": null,
         "battery": "56,2 kWh",
         "batteryType": "LFP",
         "power": "218 CV",
@@ -68,9 +94,9 @@ const carsData = [
         "charging": "140 kW CC · 30–80 % en 19 min"
       },
       {
-        "name": "Life ProMax",
-        "price": "31.900 €",
-        "priceValue": 31900,
+        "name": "Life ProMax (gama anterior)",
+        "price": "Referencia anterior: 31.900 €",
+        "priceValue": null,
         "battery": "67,1 kWh",
         "batteryType": "LFP",
         "power": "218 CV",
@@ -80,9 +106,9 @@ const carsData = [
         "charging": "168 kW CC · 30–80 % en 19 min"
       },
       {
-        "name": "Design ProMax",
-        "price": "33.400 €",
-        "priceValue": 33400,
+        "name": "Design ProMax (gama anterior)",
+        "price": "Referencia anterior: 33.400 €",
+        "priceValue": null,
         "battery": "67,1 kWh",
         "batteryType": "LFP",
         "power": "218 CV",
@@ -136,12 +162,22 @@ const carsData = [
     "brandUrl": "https://www.leapmotor.net/es-es/modelos/b10",
     "sources": [
       "https://www.leapmotor.net/es-es/modelos/b10",
-      "https://www.ahorrove.es/modelos/leapmotor-b10/"
+      "https://www.ahorrove.es/modelos/leapmotor-b10/",
+      "https://www.aramovil.es/coches/nuevos/leapmotor/b10/electrico/bev-60-8kwh-lifepro/2025/1000474133/",
+      "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/legal-docs/garantia.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=10",
+      "https://www.media.stellantis.com/es-es/leapmotor/press/con-el-leapmotor-b10-quien-necesita-tener-cargador-en-casa"
     ],
     "dataStatus": {
-      "status": "Datos técnicos revisados; galería de 8 fotos enlazada",
-      "checkedAt": "12/11/2026"
-    }
+      "status": "PVP de dos versiones 60,8/68,7 kWh confirmado en concesionario oficial y autonomía 400/450 km en tabla actual de Leapmotor. Versiones anteriores conservadas como referencia sin PVP vigente reconfirmado. Química exacta, pesos por variante y galería pendientes.",
+      "checkedAt": "23/12/2026",
+      "sources": [
+        "https://www.aramovil.es/coches/nuevos/leapmotor/b10/electrico/bev-60-8kwh-lifepro/2025/1000474133/",
+        "https://www.leapmotor.net/es-es/modelos/b10",
+        "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/legal-docs/garantia.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=10",
+        "https://www.media.stellantis.com/es-es/leapmotor/press/con-el-leapmotor-b10-quien-necesita-tener-cargador-en-casa"
+      ]
+    },
+    "weightText": "1.705–1.770 kg (concesionario; por versión pendiente)"
   },
   {
     "id": 66,
@@ -5955,13 +5991,13 @@ const carsData = [
     "model": "B05",
     "type": "Compacto",
     "launchYear": 2026,
-    "priceMin": 26900,
-    "priceMax": 30900,
-    "priceText": "26.900–30.900 €",
+    "priceMin": 27900,
+    "priceMax": 31900,
+    "priceText": "27.900–31.900 €",
     "rangeText": "401–482 km",
     "minRangeVal": 401,
     "maxRangeVal": 482,
-    "batteryText": "56,2–67,1 kWh",
+    "batteryText": "56,2–68,7 kWh",
     "batteryType": "LFP",
     "powerText": "218 CV",
     "trunk": 345,
@@ -5970,7 +6006,7 @@ const carsData = [
     "acceleration": "6,6–7,5 s",
     "dimensions": "4,43 × 1,88 × 1,52 m",
     "charging": "156–174 kW CC · 30–80 % en 16–18 min",
-    "description": "Compacto eléctrico de cinco plazas con carrocería de inspiración coupé, puertas sin marco y propulsión trasera. Dos versiones de 218 CV con baterías LFP de 56,2 y 67,1 kWh, pantalla central de 14,6 pulgadas y maletero de 345 litros.",
+    "description": "Compacto eléctrico de cinco plazas con carrocería de inspiración coupé, puertas sin marco y propulsión trasera. Dos versiones de 218 CV con baterías LFP de 56,2 y 67,1 kWh, pantalla central de 14,6 pulgadas y maletero de 345 litros. La marca también anuncia baterías de 60,8 y 68,7 kWh, con 420 y 482 km; precios específicos pendientes.",
     "highlights": [
       "401–482 km WLTP",
       "Carga rápida del 30 al 80 % en 16–18 minutos",
@@ -5980,7 +6016,8 @@ const carsData = [
     "considerations": [
       "345 litros de maletero",
       "El acabado Design añade techo panorámico y más equipamiento",
-      "El precio de tarifa puede diferir de promociones comerciales y ofertas de concesionarios"
+      "El precio de tarifa puede diferir de promociones comerciales y ofertas de concesionarios",
+      "Leapmotor anuncia baterías de 60,8 y 68,7 kWh (420 y 482 km); no se ha confirmado PVP específico."
     ],
     "idealFor": [
       "Uso diario",
@@ -5990,7 +6027,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de tarifa 06/2026, IVA incluido, sin ayudas, promociones ni financiación, según km77. El precio anunciado por Leapmotor incluye descuentos y ayudas y no es comparable con esta tarifa."
+      "note": "PVP recomendado con IVA sin opciones, publicado por concesionario oficial Leapmotor Aramóvil, comprobado el 23/12/2026. Sin campañas condicionadas, Plan Auto+, CAE ni financiación.",
+      "source": "https://www.aramovil.es/coches/nuevos/leapmotor/b05/electrico/bev-56-2kwh-auto-look-pro/2026/1000512006/"
     },
     "chargingInfo": {
       "dcMax": "156 / 174 kW",
@@ -6000,15 +6038,16 @@ const carsData = [
       "v2l": null
     },
     "warranty": {
-      "vehicle": "Hasta 4 años / 120.000 km",
+      "vehicle": "4 años / 100.000 km (primeros 36 meses sin límite; consultar condiciones)",
       "battery": "8 años / 160.000 km",
-      "capacity": "70 %"
+      "capacity": "80 % (según folleto de garantía)",
+      "source": "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/legal-docs/garantia.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=10"
     },
     "trims": [
       {
-        "name": "Life Pro",
-        "price": "26.900 €",
-        "priceValue": 26900,
+        "name": "Look Pro 56,2 kWh",
+        "price": "27.900 €",
+        "priceValue": 27900,
         "battery": "56,2 kWh",
         "batteryType": "LFP",
         "power": "218 CV",
@@ -6018,9 +6057,9 @@ const carsData = [
         "charging": "156 kW CC · 30–80 % en 16 min"
       },
       {
-        "name": "Design ProMax",
-        "price": "30.900 €",
-        "priceValue": 30900,
+        "name": "Design ProMax 67,1 kWh",
+        "price": "31.900 €",
+        "priceValue": 31900,
         "battery": "67,1 kWh",
         "batteryType": "LFP",
         "power": "218 CV",
@@ -6028,6 +6067,30 @@ const carsData = [
         "rangeValue": 482,
         "accel": "6,6 s",
         "charging": "174 kW CC · 30–80 % en 18 min"
+      },
+      {
+        "name": "Pro 60,8 kWh (gama anunciada)",
+        "price": "PVP pendiente",
+        "priceValue": null,
+        "battery": "60,8 kWh",
+        "batteryType": "Por confirmar",
+        "power": "218 CV",
+        "range": "420 km WLTP",
+        "rangeValue": 420,
+        "accel": "≤8 s",
+        "charging": "140 kW CC"
+      },
+      {
+        "name": "ProMax 68,7 kWh (gama anunciada)",
+        "price": "PVP pendiente",
+        "priceValue": null,
+        "battery": "68,7 kWh",
+        "batteryType": "Por confirmar",
+        "power": "218 CV",
+        "range": "482 km WLTP",
+        "rangeValue": 482,
+        "accel": "≤8 s",
+        "charging": "168 kW CC"
       }
     ],
     "colors": [
@@ -6081,11 +6144,18 @@ const carsData = [
       "https://www.carwow.es/leapmotor/b05",
       "https://www.carwow.es/leapmotor/b05/caracteristicas-tecnicas",
       "https://www.km77.com/coches/leapmotor/b05/2026/estandar/estandar/b05-bev-562-kwh-lifepro/datos",
-      "https://www.km77.com/coches/leapmotor/b05/2026/estandar/estandar/b05-bev-671-kwh-promax/datos"
+      "https://www.km77.com/coches/leapmotor/b05/2026/estandar/estandar/b05-bev-671-kwh-promax/datos",
+      "https://www.aramovil.es/coches/nuevos/leapmotor/b05/electrico/bev-56-2kwh-auto-look-pro/2026/1000512006/",
+      "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/legal-docs/garantia.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=10"
     ],
     "dataStatus": {
-      "status": "Revisado",
-      "checkedAt": "30/10/2026"
+      "status": "PVP 56,2/67,1 kWh confirmado en concesionario; web oficial anuncia 60,8/68,7 kWh, separadas sin atribuirles PVP anterior. Concesionario indica 420 km para 56,2 frente a 401 en comunicado de marca; se conserva dato fabricante. Garantía corregida. Peso, química de nuevas baterías y galería pendientes.",
+      "checkedAt": "23/12/2026",
+      "sources": [
+        "https://www.aramovil.es/coches/nuevos/leapmotor/b05/electrico/bev-56-2kwh-auto-look-pro/2026/1000512006/",
+        "https://www.leapmotor.net/es-es/modelos/b05",
+        "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/legal-docs/garantia.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=10"
+      ]
     }
   },
   {
@@ -9945,20 +10015,21 @@ const carsData = [
     "type": "Urbano",
     "launchYear": 2024,
     "warranty": {
-      "vehicle": "4 años / 120.000 km",
+      "vehicle": "3 años / sin límite de km",
       "battery": "8 años / 160.000 km",
-      "capacity": "80 %"
+      "capacity": "80 % (según folleto de garantía)",
+      "source": "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/legal-docs/garantia.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=10"
     },
-    "priceMin": 19475,
-    "priceMax": 19475,
-    "priceText": "19.475 €",
+    "priceMin": 20410,
+    "priceMax": 20410,
+    "priceText": "20.410 €",
     "rangeText": "265 km",
     "minRangeVal": 265,
     "maxRangeVal": 265,
     "batteryText": "37,3 kWh",
     "batteryType": "LFP",
     "powerText": "95 CV",
-    "trunk": 210,
+    "trunk": 240,
     "frunkText": "No disponible",
     "seats": 4,
     "acceleration": "12,7 s",
@@ -9975,7 +10046,7 @@ const carsData = [
       "Cuatro plazas",
       "Maletero reducido",
       "Autonomía principalmente urbana",
-      "Confirmar precio al contado actualizado antes de contratar"
+      "PVP de tarifa MY27 del concesionario. Anuncio de stock MY26 incluye Plan Auto+ y CAE."
     ],
     "idealFor": [
       "Ciudad",
@@ -9986,7 +10057,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precio de referencia pendiente de confirmación actualizada. No se descuentan ayudas públicas; comprobar PVP al contado sin financiación ni CAE."
+      "note": "PVP recomendado con IVA sin opciones, publicado por concesionario oficial Leapmotor Aramóvil, comprobado el 23/12/2026. Sin campañas condicionadas, Plan Auto+, CAE ni financiación.",
+      "source": "https://www.aramovil.es/coches/nuevos/leapmotor/?submodelCommercialName=Nuevo+T03"
     },
     "chargingInfo": {
       "dcMax": "45 kW",
@@ -9997,9 +10069,9 @@ const carsData = [
     },
     "trims": [
       {
-        "name": "T03 37,3 kWh",
-        "price": "19.475 €",
-        "priceValue": 19475,
+        "name": "Design 37,3 kWh",
+        "price": "20.410 €",
+        "priceValue": 20410,
         "battery": "37,3 kWh",
         "batteryType": "LFP",
         "power": "95 CV",
@@ -10048,9 +10120,19 @@ const carsData = [
     },
     "brandUrl": "https://www.leapmotor.net/es-es/modelos/t03",
     "dataStatus": {
-      "status": "Pendiente de revisar precio",
-      "checkedAt": "15/10/2026"
-    }
+      "status": "PVP MY27 confirmado por concesionario oficial. Autonomía 265 km del fabricante para MY26, concesionario lista 275 km MY27 sin ficha específica; no se mezclan. Maletero 240 L según marca. Garantía corregida; peso y galería pendientes.",
+      "checkedAt": "23/12/2026",
+      "sources": [
+        "https://www.aramovil.es/coches/nuevos/leapmotor/?submodelCommercialName=Nuevo+T03",
+        "https://www.leapmotor.net/es-es/modelos/t03",
+        "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/legal-docs/garantia.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=10"
+      ]
+    },
+    "sources": [
+      "https://www.aramovil.es/coches/nuevos/leapmotor/?submodelCommercialName=Nuevo+T03",
+      "https://www.leapmotor.net/es-es/modelos/t03",
+      "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/legal-docs/garantia.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=10"
+    ]
   },
   {
     "id": 13,
@@ -10214,29 +10296,30 @@ const carsData = [
     "type": "SUV",
     "launchYear": 2026,
     "warranty": {
-      "vehicle": "Hasta 4 años / 120.000 km",
+      "vehicle": "4 años / 100.000 km (primeros 36 meses sin límite; consultar condiciones)",
       "battery": "8 años / 160.000 km",
-      "capacity": "70 %"
+      "capacity": "80 % (según folleto de garantía)",
+      "source": "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/legal-docs/garantia.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=10"
     },
-    "priceMin": 22900,
-    "priceMax": 27900,
-    "priceText": "22.900 - 27.900 €",
+    "priceMin": 25900,
+    "priceMax": 29900,
+    "priceText": "25.900–29.900 €",
     "rangeText": "292 - 382 km",
     "minRangeVal": 292,
     "maxRangeVal": 382,
     "batteryText": "39,8 - 53 kWh",
     "batteryType": "LFP",
     "powerText": "177 - 197 CV",
-    "trunk": 510,
+    "trunk": 405,
     "frunkText": "No disponible",
     "seats": 5,
     "acceleration": "8,6 s",
-    "dimensions": "4,32 × 1,81 × 1,62 m",
+    "dimensions": "4,27 × 1,81 × 1,62 m",
     "charging": "100 / 133 kW · 30-80% en 16 min",
-    "description": "SUV eléctrico compacto con dos opciones de batería, buen espacio interior y un posicionamiento de precio contenido.",
+    "description": "SUV compacto de 4,27 m con dos baterías LFP de 39,8 y 53 kWh, tracción delantera, 292–382 km WLTP. Maletero de 405 L, ampliable a 510 L con Giga Box.",
     "highlights": [
       "Relación precio/equipamiento",
-      "510 litros de maletero",
+      "405 L de maletero; 510 L con Giga Box",
       "Dos tamaños de batería",
       "Formato SUV compacto"
     ],
@@ -10254,7 +10337,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios mostrados con IVA y sin ayudas públicas."
+      "note": "PVP recomendado con IVA sin opciones, publicado por concesionario oficial Leapmotor Aramóvil, comprobado el 23/12/2026. Sin campañas condicionadas, Plan Auto+, CAE ni financiación.",
+      "source": "https://www.aramovil.es/coches/nuevos/leapmotor/b03x/electrico/bev-39-8kwh-auto-look-pro/2026/1000521473/"
     },
     "chargingInfo": {
       "dcMax": "100 / 133 kW",
@@ -10265,26 +10349,28 @@ const carsData = [
     },
     "trims": [
       {
-        "name": "Pro",
-        "price": "22.900 €",
-        "priceValue": 22900,
+        "name": "Look Pro",
+        "price": "25.900 €",
+        "priceValue": 25900,
         "battery": "39,8 kWh",
         "batteryType": "LFP",
         "power": "130 kW (177 CV)",
         "range": "292 km WLTP",
         "rangeValue": 292,
-        "accel": "8,6 s"
+        "accel": "8,6 s",
+        "charging": "100 kW CC; 11 kW CA"
       },
       {
-        "name": "ProMax",
-        "price": "27.900 €",
-        "priceValue": 27900,
+        "name": "Design ProMax",
+        "price": "29.900 €",
+        "priceValue": 29900,
         "battery": "53 kWh",
         "batteryType": "LFP",
         "power": "145 kW (197 CV)",
         "range": "382 km WLTP",
         "rangeValue": 382,
-        "accel": "8,6 s"
+        "accel": "8,6 s",
+        "charging": "133 kW CC; 11 kW CA"
       }
     ],
     "colors": [
@@ -10340,9 +10426,21 @@ const carsData = [
     },
     "brandUrl": "https://www.leapmotor.com",
     "dataStatus": {
-      "status": "Revisado",
-      "checkedAt": "07/10/2026"
-    }
+      "status": "PVP MY27 de Look Pro y Design ProMax confirmado en concesionario oficial. WLTP 292/382 km según tabla técnica y comunicado de Stellantis; FAQ de marca cita 301/401, no se usan por discrepancia. Garantía corregida. Peso exacto y galería pendientes.",
+      "checkedAt": "23/12/2026",
+      "sources": [
+        "https://www.aramovil.es/coches/nuevos/leapmotor/b03x/electrico/bev-39-8kwh-auto-look-pro/2026/1000521473/",
+        "https://www.leapmotor.net/es-es/modelos/b03x",
+        "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/legal-docs/garantia.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=10",
+        "https://www.media.stellantis.com/es-es/leapmotor/press/leapmotor-anuncia-la-apertura-de-pedidos-del-b03x-en-europa-un-nuevo-referente-en-el-segmento-de-los-crossover-urbanos"
+      ]
+    },
+    "sources": [
+      "https://www.aramovil.es/coches/nuevos/leapmotor/b03x/electrico/bev-39-8kwh-auto-look-pro/2026/1000521473/",
+      "https://www.leapmotor.net/es-es/modelos/b03x",
+      "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/legal-docs/garantia.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=10",
+      "https://www.media.stellantis.com/es-es/leapmotor/press/leapmotor-anuncia-la-apertura-de-pedidos-del-b03x-en-europa-un-nuevo-referente-en-el-segmento-de-los-crossover-urbanos"
+    ]
   },
   {
     "id": 2,
@@ -13146,30 +13244,30 @@ const carsData = [
     "type": "SUV",
     "launchYear": 2026,
     "seats": 5,
-    "priceMin": 42000,
+    "priceMin": 41000,
     "priceMax": 43500,
-    "priceText": "42.000–43.500 €",
+    "priceText": "Desde 41.000 €",
     "rangeText": "509–550 km",
     "minRangeVal": 509,
     "maxRangeVal": 550,
     "batteryText": "73,1 kWh",
     "batteryType": "NMC",
-    "powerText": "241–343 CV",
+    "powerText": "227–343 CV",
     "trunk": 452,
     "frunkText": "No confirmado",
     "acceleration": "5,1–7,4 s",
     "dimensions": "4,690 × 1,860 × 1,650 m",
     "charging": "150 kW CC · 10–80 % en 28 min",
-    "description": "El Subaru Solterra 2026 es un SUV eléctrico de cinco plazas con opciones de tracción delantera y total AWD, batería de iones de litio NMC de 73,1 kWh con celdas prismáticas y refrigeración y calefacción líquidas y potencias de 241 a 343 CV. Su autonomía homologada WLTP es de 509 a 550 km según versión. La versión de tracción delantera está prevista para mediados de 2027.",
+    "description": "El Solterra renovado es un SUV eléctrico de 4,69 m y cinco plazas. Subaru España anuncia potencias de 227 a 343 CV y una autonomía máxima de 550 km combinados. Las cifras exactas por configuración española, incluida la variante de tracción delantera, siguen pendientes.",
     "highlights": [
-      "Autonomía WLTP de 509 a 550 km según versión",
-      "Versiones con tracción total AWD",
-      "Batería de 73,1 kWh",
+      "550 km de autonomía combinada máxima anunciada",
+      "Versiones de tracción total AWD",
+      "Batería de 73,1 kWh según Subaru Europa",
       "Carga rápida CC de 150 kW"
     ],
     "considerations": [
-      "Precios con campaña comercial, sin ayudas públicas",
-      "Autonomía y potencia varían según versión"
+      "Precio de acceso de 41.000 € anunciado antes de ayudas y deducciones; acabado exacto pendiente.",
+      "Field 4x4: 43.500 € al contado según oferta de diciembre. Precio y ficha definitiva del 4x2 pendientes."
     ],
     "idealFor": [
       "Familias que necesitan un SUV",
@@ -13179,7 +13277,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios anunciados con campaña comercial, IVA incluido y sin ayudas públicas ni CAE."
+      "note": "Desde 41.000 € anunciado por Subaru España el 22/12/2026 antes de ayudas estatales y deducciones, sin atribuir a acabado concreto. Field 4x4: 43.500 € al contado hasta 31/12/2026; no precio financiado con Auto+.",
+      "source": "https://www.subaru.es/blog/nuestra-marca/subaru-presenta-la-nueva-gama-electrica-uncharted-solterra-y-e-outback/"
     },
     "chargingInfo": {
       "dcMax": "150 kW",
@@ -13196,18 +13295,18 @@ const carsData = [
     "trims": [
       {
         "name": "Field 4x2",
-        "price": "42.000 €",
-        "priceValue": 42000,
+        "price": "Pendiente (ref. anterior 42.000 €)",
+        "priceValue": null,
         "battery": "73,1 kWh",
-        "power": "241 CV",
-        "range": "550 km WLTP",
+        "power": "227 CV anunciados (versión exacta pendiente)",
+        "range": "550 km (máximo anunciado de gama)",
         "rangeValue": 550,
-        "accel": "7,4 s",
+        "accel": "Por confirmar",
         "charging": "150 kW CC"
       },
       {
         "name": "Field AWD",
-        "price": "43.500 €",
+        "price": "43.500 € (contado diciembre)",
         "priceValue": 43500,
         "battery": "73,1 kWh",
         "power": "343 CV",
@@ -13218,12 +13317,30 @@ const carsData = [
       }
     ],
     "colors": [
-      {"name":"Astro Black Mica","hex":"#202124"},
-      {"name":"Cosmic White Pearl","hex":"#f1f0eb"},
-      {"name":"Elemental Red Pearl","hex":"#a32530"},
-      {"name":"Harbor Mist Gray Pearl","hex":"#77858e"},
-      {"name":"Midnight Tide Mica","hex":"#23394e"},
-      {"name":"Smoked Carbon","hex":"#626569"}
+      {
+        "name": "Astro Black Mica",
+        "hex": "#202124"
+      },
+      {
+        "name": "Cosmic White Pearl",
+        "hex": "#f1f0eb"
+      },
+      {
+        "name": "Elemental Red Pearl",
+        "hex": "#a32530"
+      },
+      {
+        "name": "Harbor Mist Gray Pearl",
+        "hex": "#77858e"
+      },
+      {
+        "name": "Midnight Tide Mica",
+        "hex": "#23394e"
+      },
+      {
+        "name": "Smoked Carbon",
+        "hex": "#626569"
+      }
     ],
     "images": [
       "img/cars/Subaru-Solterra/Subaru-Solterra_01.webp",
@@ -13249,10 +13366,21 @@ const carsData = [
       "note": "Subaru es una marca japonesa conocida por sus vehículos de tracción total."
     },
     "brandUrl": "https://www.subaru.es/",
-    "sources": ["https://www.subaru.es/propietarios/garantia", "https://www.subaru.es/upload/Propietarios/guia-subaru-2022.pdf"],
+    "sources": [
+      "https://www.subaru.es/propietarios/garantia",
+      "https://www.subaru.es/upload/Propietarios/guia-subaru-2022.pdf",
+      "https://www.subaru.es/blog/nuestra-marca/subaru-presenta-la-nueva-gama-electrica-uncharted-solterra-y-e-outback/",
+      "https://www.subaru.es/finance/multiopcion",
+      "https://www.subaru.eu/docs/default-source/media-documents-gallery/26my-bev-press-release_final.pdf#page=2"
+    ],
     "dataStatus": {
-      "status": "Precios anunciados con campaña comercial; colores del catálogo estadounidense, disponibilidad en España pendiente de confirmar; garantías según documentación oficial Subaru España; capacidad mínima pendiente de confirmar",
-      "checkedAt": "06/12/2026"
+      "status": "Precio de acceso y potencia de gama contrastados con anuncio de Subaru España; Field 4x4 al contado confirmado. Solterra ausente del configurador actual; marca anuncia preventa. Acceso por versión, homologación definitiva española, capacidad residual, colores y galería pendientes.",
+      "checkedAt": "23/12/2026",
+      "sources": [
+        "https://www.subaru.es/blog/nuestra-marca/subaru-presenta-la-nueva-gama-electrica-uncharted-solterra-y-e-outback/",
+        "https://www.subaru.es/finance/multiopcion",
+        "https://www.subaru.eu/docs/default-source/media-documents-gallery/26my-bev-press-release_final.pdf#page=2"
+      ]
     }
   },
   {
@@ -14108,27 +14236,28 @@ const carsData = [
     "type": "SUV compacto",
     "launchYear": 2025,
     "seats": 5,
-    "priceMin": 50600,
-    "priceText": "Desde 50.600 €",
-    "rangeText": "458–674 km",
-    "minRangeVal": 458,
-    "maxRangeVal": 674,
+    "priceMin": 51050,
+    "priceText": "51.050–60.800 €",
+    "rangeText": "478–676 km WLTP",
+    "minRangeVal": 478,
+    "maxRangeVal": 676,
     "batteryText": "74–96 kWh",
     "batteryType": "NMC",
-    "powerText": "213–231 CV",
+    "powerText": "213–375 CV",
     "trunk": 550,
-    "acceleration": "Por confirmar",
+    "acceleration": "5,4–8,5 s",
     "dimensions": "4,55 × 1,90 × 1,70 m",
-    "charging": "160 kW CC · 11 kW CA",
-    "description": "SUV compacto eléctrico de nueva generación sobre la plataforma STLA Medium, fabricado en Europa.",
+    "charging": "160 kW CC · 11 kW CA (22 kW disponible según versión)",
+    "description": "SUV compacto eléctrico de nueva generación sobre plataforma STLA Medium. La gama incluye cuatro combinaciones de tracción delantera Standard/Long Range y dos 4xe 100 % eléctricas de tracción total, con 375 CV. No confundir con el 4xe híbrido.",
     "highlights": [
-      "Maletero de 550 litros",
-      "Versión Long Range con 674 km WLTP",
-      "Altura libre al suelo de 200 mm"
+      "Maletero de 550 L",
+      "Altitude Long Range: 676 km WLTP según configurador",
+      "4xe de 375 CV y tracción total"
     ],
     "considerations": [
-      "Tracción delantera en las versiones FWD",
-      "Precios de catálogo superiores a las ofertas comerciales"
+      "Los precios son de catálogo antes de descuentos; la autonomía depende de la configuración.",
+      "La web general anuncia 674 km y el configurador 676 km para Altitude Long Range.",
+      "Química y pesos exactos por versión pendientes."
     ],
     "idealFor": [
       "Familias",
@@ -14137,13 +14266,13 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de catálogo oficial desde 50.600 € para Altitude y 57.400 € para Summit; precios específicos Long Range pendientes.",
-      "source": "https://www.jeep.es/nuevo-jeep-compass/full-electric"
+      "note": "PVP de catálogo IVA incluido de seis versiones del resumen del configurador Jeep, comprobado el 23/12/2026. Antes de descuentos y ayudas; matriculación aparte.",
+      "source": "https://www.jeep.es/omni/configurador"
     },
     "chargingInfo": {
       "dcMax": "160 kW",
-      "acMax": "11 kW",
-      "fastChargeText": "20–80 % en menos de 32–35 min",
+      "acMax": "11 kW; 22 kW disponible según configuración",
+      "fastChargeText": "20–80 %: 31 min Standard, 27 min Long Range/4xe según web general",
       "connector": "CCS2"
     },
     "warranty": {
@@ -14154,26 +14283,26 @@ const carsData = [
     "trims": [
       {
         "name": "Altitude Standard Range",
-        "price": "50.600 €",
-        "priceValue": 50600,
+        "price": "51.050 €",
+        "priceValue": 51050,
         "battery": "74 kWh",
         "batteryType": "NMC",
         "power": "213 CV",
         "range": "500 km WLTP",
         "rangeValue": 500,
-        "accel": "—",
+        "accel": "8,5 s",
         "charging": "160 kW CC · 11 kW CA"
       },
       {
         "name": "Summit Standard Range",
-        "price": "57.400 €",
-        "priceValue": 57400,
+        "price": "54.550 €",
+        "priceValue": 54550,
         "battery": "74 kWh",
         "batteryType": "NMC",
         "power": "213 CV",
-        "range": "458–500 km WLTP",
-        "rangeValue": 458,
-        "accel": "—",
+        "range": "478 km WLTP",
+        "rangeValue": 478,
+        "accel": "8,5 s",
         "charging": "160 kW CC · 11 kW CA"
       },
       {
@@ -14181,20 +14310,48 @@ const carsData = [
         "battery": "96 kWh",
         "batteryType": "NMC",
         "power": "231 CV",
-        "range": "674 km WLTP",
-        "rangeValue": 674,
-        "accel": "—",
-        "charging": "160 kW CC · 11 kW CA"
+        "range": "676 km WLTP",
+        "rangeValue": 676,
+        "accel": "8,3 s",
+        "charging": "160 kW CC · 11 kW CA",
+        "price": "54.300 €",
+        "priceValue": 54300
       },
       {
         "name": "Summit Long Range",
         "battery": "96 kWh",
         "batteryType": "NMC",
         "power": "231 CV",
-        "range": "674 km (máximo de gama)",
-        "rangeValue": 674,
-        "accel": "—",
-        "charging": "160 kW CC · 11 kW CA"
+        "range": "651 km WLTP",
+        "rangeValue": 651,
+        "accel": "8,3 s",
+        "charging": "160 kW CC · 11 kW CA",
+        "price": "57.800 €",
+        "priceValue": 57800
+      },
+      {
+        "name": "Upland 4xe Full Electric",
+        "price": "57.300 €",
+        "priceValue": 57300,
+        "battery": "96 kWh",
+        "batteryType": "Por confirmar",
+        "power": "375 CV (275 kW)",
+        "range": "590 km WLTP",
+        "rangeValue": 590,
+        "accel": "5,4 s",
+        "charging": "160 kW CC · 11 kW CA (22 kW disponible)"
+      },
+      {
+        "name": "Overland 4xe Full Electric",
+        "price": "60.800 €",
+        "priceValue": 60800,
+        "battery": "96 kWh",
+        "batteryType": "Por confirmar",
+        "power": "375 CV (275 kW)",
+        "range": "585 km WLTP",
+        "rangeValue": 585,
+        "accel": "5,4 s",
+        "charging": "160 kW CC · 11 kW CA (22 kW disponible)"
       }
     ],
     "colors": [
@@ -14273,16 +14430,31 @@ const carsData = [
     },
     "brandUrl": "https://www.jeep.es/",
     "dataStatus": {
-      "checkedAt": "24/11/2026",
-      "status": "Gama FWD oficial. PVP Long Range, química y aceleración pendientes de verificación específica; 4xe eléctrico no incluido.",
+      "checkedAt": "23/12/2026",
+      "status": "PVP y WLTP de seis configuraciones BEV contrastados en el configurador. 4xe eléctrico incorporado a gama existente. Aceleraciones FWD de ficha MY26, AWD de web española; pesos, química específica y galería pendientes.",
       "source": "https://www.jeep.es/nuevo-jeep-compass/full-electric",
       "colorSource": "https://www.jeep.es/content/dam/jeep/es/models/pdf/Compass-MY26.pdf",
       "warrantySources": [
         "https://www.jeep.es/mopar/faq-y-glosario-jeep",
         "https://www.jeep.es/nuevo-jeep-compass/electrico/ventajas-electrico",
         "https://www.jeep.es/nuevo-jeep-compass/full-electric"
+      ],
+      "sources": [
+        "https://www.jeep.es/omni/configurador",
+        "https://www.jeep.es/nuevo-jeep-compass/full-electric",
+        "https://www.jeep.es/nuevo-jeep-compass/4xe-full-electric/engine-modal",
+        "https://www.jeep.es/nuevo-jeep-compass/4xe-full-electric",
+        "https://www.jeep.es/content/dam/jeep/es/models/pdf/Compass-MY26.pdf#page=6"
       ]
-    }
+    },
+    "priceMax": 60800,
+    "sources": [
+      "https://www.jeep.es/omni/configurador",
+      "https://www.jeep.es/nuevo-jeep-compass/full-electric",
+      "https://www.jeep.es/nuevo-jeep-compass/4xe-full-electric/engine-modal",
+      "https://www.jeep.es/nuevo-jeep-compass/4xe-full-electric",
+      "https://www.jeep.es/content/dam/jeep/es/models/pdf/Compass-MY26.pdf#page=6"
+    ]
   },
   {
     "id": 80,
@@ -23453,12 +23625,12 @@ const carsData = [
     "model": "Avenger",
     "type": "SUV pequeño",
     "seats": 5,
-    "priceMin": 38000,
-    "priceMax": 43100,
-    "priceText": "38.000–43.100 €",
-    "rangeText": "389–400 km WLTP",
-    "minRangeVal": 389,
-    "maxRangeVal": 400,
+    "priceMin": 38450,
+    "priceMax": 43550,
+    "priceText": "38.450–43.550 €",
+    "rangeText": "391–399 km WLTP",
+    "minRangeVal": 391,
+    "maxRangeVal": 399,
     "batteryText": "54 kWh",
     "batteryType": "NMC",
     "powerText": "156 CV (115 kW)",
@@ -23469,8 +23641,8 @@ const carsData = [
     "description": "El Avenger es el primer Jeep de serie 100 % eléctrico. Es un SUV urbano con tracción delantera, modos Selec-Terrain y control de descenso. La gama española MY27 comparte el motor de 156 CV y la batería de 54 kWh.",
     "highlights": [
       "4,08 m de longitud y 355 L de maletero según método de llenado",
-      "389–400 km WLTP según configuración",
-      "Carga del 10 al 80 % en 30 min a 100 kW CC"
+      "391–399 km WLTP según configuración",
+      "Carga rápida de 100 kW CC"
     ],
     "considerations": [
       "El maletero mide 282 L según el método V210-2 y 355 L según llenado.",
@@ -23483,47 +23655,51 @@ const carsData = [
     "trims": [
       {
         "name": "Longitude",
-        "price": "38.000 €",
-        "priceValue": 38000,
+        "price": "38.450 €",
+        "priceValue": 38450,
         "battery": "54 kWh",
         "power": "156 CV (115 kW)",
-        "range": "389–400 km WLTP (gama)",
+        "range": "399 km WLTP",
         "accel": "9,0 s",
         "weightKg": 1520,
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 11 kW CA",
+        "rangeValue": 399
       },
       {
         "name": "Altitude",
-        "price": "40.000 €",
-        "priceValue": 40000,
+        "price": "40.450 €",
+        "priceValue": 40450,
         "battery": "54 kWh",
         "power": "156 CV (115 kW)",
-        "range": "389–400 km WLTP (gama)",
+        "range": "396 km WLTP",
         "accel": "9,0 s",
         "weightKg": 1520,
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 11 kW CA",
+        "rangeValue": 396
       },
       {
         "name": "85th Anniversary",
-        "price": "41.600 €",
-        "priceValue": 41600,
+        "price": "42.050 €",
+        "priceValue": 42050,
         "battery": "54 kWh",
         "power": "156 CV (115 kW)",
-        "range": "389–400 km WLTP (gama)",
+        "range": "392 km WLTP",
         "accel": "9,0 s",
         "weightKg": 1520,
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 11 kW CA",
+        "rangeValue": 392
       },
       {
         "name": "Summit",
-        "price": "43.100 €",
-        "priceValue": 43100,
+        "price": "43.550 €",
+        "priceValue": 43550,
         "battery": "54 kWh",
         "power": "156 CV (115 kW)",
-        "range": "389–400 km WLTP (gama)",
+        "range": "391 km WLTP",
         "accel": "9,0 s",
         "weightKg": 1520,
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 11 kW CA",
+        "rangeValue": 391
       }
     ],
     "images": [
@@ -23582,19 +23758,25 @@ const carsData = [
       "https://www.jeep.es/nuevo-jeep-avenger/electrico",
       "https://www.jeep.es/content/dam/jeep/es/models/pdf/Avenger-MY27.pdf",
       "https://www.jeep.es/nuevo-jeep-avenger/electrico/battery-and-warranty",
-      "https://www.jeep.es/nuevo-jeep-avenger/electrico/garanzia"
+      "https://www.jeep.es/nuevo-jeep-avenger/electrico/garanzia",
+      "https://www.jeep.es/omni/configurador"
     ],
     "dataStatus": {
-      "checkedAt": "03/12/2026",
-      "status": "Tarifa y ficha técnica de Jeep España MY27. Jeep publica dos umbrales de capacidad de batería en páginas españolas; confirmar condiciones de la unidad."
+      "checkedAt": "23/12/2026",
+      "status": "Precios y WLTP por acabado confirmados en configurador. Ficha MY27 para peso, carga y maletero. Dos umbrales de garantía de capacidad en páginas españolas; condiciones de la unidad y galería pendientes.",
+      "sources": [
+        "https://www.jeep.es/omni/configurador",
+        "https://www.jeep.es/content/dam/jeep/es/models/pdf/Avenger-MY27.pdf",
+        "https://www.jeep.es/nuevo-jeep-avenger/electrico"
+      ]
     },
     "launchYear": 2023,
     "weightKg": 1520,
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP recomendado en España, IVA incluido, tarifa oficial MY27 del 12/05/2026, sin aplicar ayudas, financiación ni CAE.",
-      "source": "https://www.jeep.es/content/dam/jeep/es/models/pdf/Avenger-MY27.pdf"
+      "note": "PVP catálogo IVA incluido de cuatro versiones, configurador Jeep el 23/12/2026. Sin descuentos ni ayudas; gastos de matriculación aparte.",
+      "source": "https://www.jeep.es/omni/configurador"
     },
     "chargingInfo": {
       "dcMax": "100 kW",
@@ -24531,28 +24713,27 @@ const carsData = [
     "model": "C10",
     "type": "SUV",
     "seats": 5,
-    "priceMin": null,
-    "priceMax": null,
-    "priceText": "Consultar tarifa al contado",
-    "rangeText": "420–510 km WLTP",
-    "minRangeVal": 420,
+    "priceMin": 38900,
+    "priceMax": 44900,
+    "priceText": "38.900–44.900 €",
+    "rangeText": "430–510 km WLTP (catálogo actual)",
+    "minRangeVal": 430,
     "maxRangeVal": 510,
     "batteryText": "69,9 / 81,9 kWh",
-    "powerText": "218 / 299 / 598 CV",
-    "trunk": 485,
-    "acceleration": "4,01–7,5 s",
+    "powerText": "225 / 300 / 572 CV",
+    "trunk": 500,
+    "acceleration": "4,0–7,5 s",
     "dimensions": "4.739 × 1.900 × 1.680 mm",
-    "charging": "84–180 kW CC · 6,6–11 kW CA",
-    "description": "El C10 fue el primer modelo que Leapmotor diseñó para el mercado mundial. Llegó a Europa en 2024 junto al pequeño T03 y hoy se sitúa por encima del B10 como el SUV familiar de la marca. Su gama eléctrica va del Pro de 218 CV al ProMax AWD de 598 CV, mientras que el ProMax de tracción trasera ofrece la mayor autonomía, con 510 km WLTP.",
+    "charging": "120–180 kW CC · 11 kW CA",
+    "description": "SUV eléctrico familiar. El catálogo español actualizado describe versiones Pro, ProMax y ProMax AWD, con 225, 300 y 572 CV y autonomías de 430, 510 y 460 km. La web todavía muestra cifras anteriores (420 y 437 km para Pro y AWD); se distinguen.",
     "highlights": [
-      "El ProMax con tracción trasera homologa 510 km WLTP.",
-      "Maletero trasero de 485 litros según el catálogo de Leapmotor España y compartimento delantero de 32 litros.",
-      "Techo panorámico de cristal fijo con cortinilla eléctrica."
+      "ProMax RWD: 510 km WLTP",
+      "Maletero de 500 L y frunk de 32 L según catálogo actual (web anterior: 485 L)",
+      "Hasta 420 kW y tracción total en ProMax AWD"
     ],
     "considerations": [
-      "El Pro admite 84 kW de carga rápida. Los ProMax y ProMax AWD alcanzan 180 kW.",
-      "Los tiempos de carga publicados corresponden al tramo del 30 al 80 %.",
-      "Los precios anunciados con financiación, ayudas o venta del CAE tienen condiciones propias."
+      "Catálogo actualizado: 120 kW CC en Pro, 180 kW en ProMax y AWD.",
+      "PVP corresponden a configuraciones MY27 de concesionario; ficha de cada unidad puede variar respecto de web anterior."
     ],
     "idealFor": [
       "Familias que buscan un SUV eléctrico de cinco plazas",
@@ -24560,40 +24741,56 @@ const carsData = [
     ],
     "trims": [
       {
-        "name": "Pro · Tracción trasera",
-        "price": "Consultar tarifa al contado",
+        "name": "Look Pro RWD",
+        "price": "38.900 €",
+        "priceValue": 38900,
         "battery": "69,9 kWh",
         "batteryType": "LFP",
-        "power": "218 CV (160 kW)",
-        "range": "420 km WLTP",
-        "rangeValue": 420,
+        "power": "225 CV (165 kW)",
+        "range": "430 km WLTP (catálogo)",
+        "rangeValue": 430,
         "weightKg": 1980,
         "accel": "7,5 s",
-        "charging": "84 kW CC · 30–80 % en 30 min"
+        "charging": "120 kW CC; 11 kW CA"
       },
       {
-        "name": "ProMax · Tracción trasera",
-        "price": "Consultar tarifa al contado",
+        "name": "Design Pro RWD",
+        "price": "40.400 €",
+        "priceValue": 40400,
+        "battery": "69,9 kWh",
+        "batteryType": "LFP",
+        "power": "225 CV (165 kW)",
+        "range": "430 km WLTP (catálogo)",
+        "rangeValue": 430,
+        "weightKg": 1980,
+        "accel": "7,5 s",
+        "charging": "120 kW CC; 11 kW CA"
+      },
+      {
+        "name": "Design ProMax RWD",
+        "price": "42.400 €",
+        "priceValue": 42400,
         "battery": "81,9 kWh",
         "batteryType": "LFP",
-        "power": "299 CV (220 kW)",
-        "range": "510 km WLTP",
+        "power": "300 CV (220 kW)",
+        "range": "510 km WLTP (catálogo)",
         "rangeValue": 510,
-        "weightKg": 2061,
-        "accel": "6,64 s",
-        "charging": "180 kW CC · 30–80 % en 22 min"
+        "weightKg": 2055,
+        "accel": "6,8 s",
+        "charging": "180 kW CC; 11 kW CA"
       },
       {
-        "name": "ProMax AWD · Tracción integral",
-        "price": "Consultar tarifa al contado",
+        "name": "Design ProMax AWD",
+        "price": "44.900 €",
+        "priceValue": 44900,
         "battery": "81,9 kWh",
         "batteryType": "LFP",
-        "power": "598 CV (440 kW)",
-        "range": "437 km WLTP",
-        "rangeValue": 437,
-        "weightKg": 2191,
-        "accel": "4,01 s",
-        "charging": "180 kW CC · 30–80 % en 22 min"
+        "power": "572 CV (420 kW)",
+        "range": "460 km WLTP (catálogo)",
+        "rangeValue": 460,
+        "weightKg": 2189,
+        "accel": "4,0 s",
+        "charging": "180 kW CC; 11 kW CA"
       }
     ],
     "images": [
@@ -24645,29 +24842,45 @@ const carsData = [
       "https://www.leapmotor.net/es-es/modelos/c10",
       "https://lpwebsite-prod-s3cdn.leapmotor-international.com/public/en-cms/1778670710246GARANTISYSERVICIOS.pdf",
       "https://www.leapmotor.net/docs/lpmiwebsitededelibraries/c10-documents/preisliste_leapmotor_c10_my25-26_d_20260701_v20260701.pdf",
-      "https://www.media.stellantis.com/em-en/corporate/press/leapmotor-international-s-first-european-media-drive-in-milan"
+      "https://www.media.stellantis.com/em-en/corporate/press/leapmotor-international-s-first-european-media-drive-in-milan",
+      "https://www.aramovil.es/coches/nuevos/leapmotor/c10/electrico/c10-bev-81-9kwh-design-pro-max-awd/2024/1000480561/",
+      "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/legal-docs/garantia.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=10",
+      "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/c10-documents/c10-catalogo.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=27"
     ],
     "dataStatus": {
-      "checkedAt": "27/11/2026",
-      "status": "Versiones BEV del catálogo español. Tarifa al contado de toda la gama pendiente de confirmar."
+      "checkedAt": "23/12/2026",
+      "status": "PVP de cuatro configuraciones BEV MY27 de concesionario oficial; datos técnicos del catálogo español actualizado (430/510/460 km, 165/220/420 kW, 120/180 kW CC), no de ficha web anterior. Concesionario lista 218 CV y 560 km para ciertos acabados; advertencia de versiones/homologaciones pendientes. Galería pendiente.",
+      "sources": [
+        "https://www.aramovil.es/coches/nuevos/leapmotor/c10/electrico/c10-bev-81-9kwh-design-pro-max-awd/2024/1000480561/",
+        "https://www.leapmotor.net/es-es/modelos/c10",
+        "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/legal-docs/garantia.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=10",
+        "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/c10-documents/c10-catalogo.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=27"
+      ]
     },
     "launchYear": 2024,
     "weightKg": 1980,
     "batteryType": "LFP",
     "frunkText": "32 L",
     "chargingInfo": {
-      "dcMax": "84 kW (Pro) / 180 kW (ProMax y AWD)",
-      "acMax": "6,6 kW (Pro) / 11 kW (ProMax y AWD)",
-      "fastChargeText": "30–80 %: 30 min en el Pro y 22 min en los ProMax",
+      "dcMax": "120 / 180 kW",
+      "acMax": "11 kW",
+      "fastChargeText": "24 min Pro; 22 min ProMax y AWD según catálogo",
       "connector": "CCS2"
     },
     "warranty": {
-      "vehicle": "4 años / 100.000 km, según condiciones de Leapmotor",
+      "vehicle": "4 años / 100.000 km (primeros 36 meses sin límite; consultar condiciones)",
       "battery": "8 años / 160.000 km",
-      "capacity": "80 % de capacidad",
-      "source": "https://lpwebsite-prod-s3cdn.leapmotor-international.com/public/en-cms/1778670710246GARANTISYSERVICIOS.pdf"
+      "capacity": "80 % (según folleto de garantía)",
+      "source": "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/legal-docs/garantia.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=10"
     },
-    "colorAvailability": "Colores del catálogo español. La disponibilidad depende de la versión."
+    "colorAvailability": "Colores del catálogo español. La disponibilidad depende de la versión.",
+    "weightText": "1.980–2.189 kg (catálogo)",
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP recomendado con IVA sin opciones, publicado por concesionario oficial Leapmotor Aramóvil, comprobado el 23/12/2026. Sin campañas condicionadas, Plan Auto+, CAE ni financiación.",
+      "source": "https://www.aramovil.es/coches/nuevos/leapmotor/c10/electrico/c10-bev-81-9kwh-design-pro-max-awd/2024/1000480561/"
+    }
   },
   {
     "id": 138,
