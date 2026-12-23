@@ -11063,7 +11063,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP recomendado de lanzamiento MY26 para Península y Baleares con IVA, sin campañas, ayudas ni financiación. Precios por configuración publicados por BYD España; vigencia exacta al 23/12/2026 pendiente de confirmar (las promociones actuales no son comparables)."
+      "note": "PVP recomendado MY26 de cinco configuraciones en el configurador oficial de BYD España, comprobado el 23/12/2026, IVA incluido, antes de ayudas, CAE, financiación y descuentos. La oferta promocional no es el PVP."
     },
     "chargingInfo": {
       "dcMax": "65 / 85 kW",
@@ -11188,8 +11188,9 @@ const carsData = [
     "brandUrl": "https://www.byd.com/es-es",
     "dataStatus": {
       "checkedAt": "23/12/2026",
-      "status": "Gama de cinco versiones y tarifas de lanzamiento MY26 contrastadas con el comunicado de BYD. Autonomías, carga, pesos y colores según ficha técnica oficial española. PVP vigente al contado y galería pendientes de comprobar.",
+      "status": "PVP de las cinco versiones MY26 confirmado en configurador oficial español. Autonomías, carga, pesos y colores según ficha técnica oficial. Galería pendiente de revisar.",
       "sources": [
+        "https://www.byd.com/es-es/configurador/dolphin-surf",
         "https://www.byd.com/es-es/news-list/nuevo-byd-dolphin-surf-2026-5-plazas",
         "https://www.byd.com/material/__EU/byd-site/es-es/pdfs/dolphin-surf/Dolphin%20surf-0625-BPS-ES-V3%20-%20web.pdf#page=7"
       ]
