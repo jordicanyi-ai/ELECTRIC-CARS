@@ -1753,14 +1753,14 @@ const carsData = [
     "model": "iX1",
     "type": "SUV",
     "launchYear": 2023,
-    "priceMin": 50300,
-    "priceMax": 57300,
-    "priceText": "50.300–57.300 €",
-    "rangeText": "468–516 km",
-    "minRangeVal": 468,
+    "priceMin": 50550,
+    "priceMax": 58150,
+    "priceText": "50.550–58.150 €",
+    "rangeText": "460–516 km (ficha técnica)",
+    "minRangeVal": 460,
     "maxRangeVal": 516,
-    "batteryText": "64,7 kWh",
-    "batteryType": "NMC (iones de litio)",
+    "batteryText": "65–65,2 kWh",
+    "batteryType": "NMC (referencia)",
     "powerText": "204–313 CV",
     "trunk": 490,
     "frunkText": "No disponible",
@@ -1768,19 +1768,20 @@ const carsData = [
     "acceleration": "5,6–8,6 s",
     "dimensions": "4,50 × 1,845 × 1,616 m",
     "charging": "CC 130 kW; 10–80 % aprox. 29 min",
-    "description": "El BMW iX1 es un SUV eléctrico compacto de cinco plazas. La versión de acceso eDrive20 utiliza un motor de 204 CV y tracción delantera; el xDrive30 combina dos motores y tracción total, con 313 CV. Cuenta con un maletero de 490 litros y una batería de 66,5 kWh brutos.",
+    "description": "El BMW iX1 es un SUV eléctrico compacto de cinco plazas. El eDrive20 cuenta con 204 CV y tracción delantera; el xDrive30 tiene tracción total y 313 CV de potencia máxima puntual (306 CV nominales). Dispone de 490 litros de maletero y batería de 65–65,2 kWh según motor y ficha técnica BMW.",
     "highlights": [
       "Versión eDrive20 de 204 CV con tracción delantera",
-      "Autonomía homologada WLTP de hasta 516 km, según versión y configuración",
+      "Autonomía WLTP de 460–516 km según ficha técnica BMW",
       "Maletero de 490 litros y cinco plazas",
       "Carga rápida de hasta 130 kW en corriente continua",
       "Versión xDrive30 de 313 CV con tracción total"
     ],
     "considerations": [
-      "El precio de acceso de 50.300 € es de tarifa y puede variar con el equipamiento",
+      "PVP de serie desde 50.550 €; opciones, gastos de entrega y promociones pueden modificar el precio.",
       "La autonomía homologada depende de llantas, acabado y versión",
       "Sin maletero delantero",
-      "La carga rápida máxima es de 130 kW"
+      "La carga rápida máxima es de 130 kW",
+      "BMW publica cifras WLTP discrepantes entre algunas páginas promocionales y la tabla técnica; consultar configuración concreta."
     ],
     "idealFor": [
       "SUV compacto",
@@ -1796,7 +1797,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de referencia con IVA y sin ayudas ni descuentos: eDrive20 desde 50.300 €; xDrive30 57.300 € según tarifa de marzo de 2026 (km77). Confirmar configurador BMW España."
+      "note": "PVP base de serie del configurador oficial español, IVA incluido: eDrive20 50.550 € y xDrive30 58.150 €. No incluye opciones ni descuentos; oferta al contado separada eDrive20 47.984,71 € hasta 31/12/2026 (transporte, descuento e impuestos incluidos; matriculación y preentrega excluidas)."
     },
     "chargingInfo": {
       "dcMax": "130 kW",
@@ -1807,25 +1808,29 @@ const carsData = [
     "trims": [
       {
         "name": "eDrive20",
-        "price": "Desde 50.300 €",
-        "priceValue": 50300,
-        "battery": "64,7 kWh",
-        "batteryType": "NMC",
+        "price": "50.550 €",
+        "priceValue": 50550,
+        "battery": "65,2 kWh",
+        "batteryType": "NMC (ref.)",
         "power": "204 CV",
-        "range": "516 km WLTP",
+        "range": "460–516 km WLTP (ficha técnica)",
         "rangeValue": 516,
-        "accel": "8,6 s"
+        "accel": "8,6 s",
+        "weightKg": 1940,
+        "charging": "130 kW CC; 11 kW CA (22 opcional); 29 min 10–80 %"
       },
       {
         "name": "xDrive30",
-        "price": "57.300 €",
-        "battery": "64,7 kWh",
-        "batteryType": "NMC",
+        "price": "58.150 €",
+        "battery": "65 kWh",
+        "batteryType": "NMC (ref.)",
         "power": "313 CV",
-        "range": "468 km WLTP",
+        "range": "466–514 km WLTP (ficha técnica)",
         "accel": "5,6 s",
-        "priceValue": 57300,
-        "rangeValue": 468
+        "priceValue": 58150,
+        "rangeValue": 514,
+        "weightKg": 2085,
+        "charging": "130 kW CC; 11 kW CA (22 opcional); 29 min 10–80 %"
       }
     ],
     "colors": [
@@ -1915,9 +1920,22 @@ const carsData = [
     },
     "brandUrl": "https://www.bmw.es/es/coches-bmw/bmw-i/ix1/2022/bmw-ix1.html",
     "dataStatus": {
-      "status": "8 fotografías enlazadas, logotipo BMW vectorial y colores incorporados",
-      "checkedAt": "01/11/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Precios de serie de las dos motorizaciones verificados en configurador oficial. Pesos CE con conductor de 75 kg, batería, carga, garantía y WLTP de ficha técnica de BMW España; la página comercial también cita 473 km xDrive30, por lo que las cifras exactas por configuración quedan pendientes. NMC referencia anterior. Galería pendiente.",
+      "sources": [
+        "https://www.bmw.es/es/coches-bmw/bmw-i/ix1/bmw-ix1.html",
+        "https://configure.bmw.es/es_ES/configure/U11E/21HM/FKUMY,P0A96,S01EA,S0230,S02PA,S02VB,S02VF,S0428,S0478,S04GN,S04T3,S04T4,S04U9,S04V1,S0548,S05DM,S0654,S06AE,S06AF,S06AK,S06C4,S06WC,S0801,S0851,S0879,S08R9,S08TF,S08WQ,CTRLLIGHTSON",
+        "https://www.bmw.es/content/bmw/marketES/bmw_es/es/coches-bmw/bmw-i/ix1/datos-tecnicos-bmw-ix1.html",
+        "https://www.bmw.es/es/topics/accesorios-servicios/bmw-service/servicios-exclusivos-garantia-bmw.html"
+      ]
+    },
+    "weightText": "1.940–2.085 kg (CE)",
+    "sources": [
+      "https://www.bmw.es/es/coches-bmw/bmw-i/ix1/bmw-ix1.html",
+      "https://configure.bmw.es/es_ES/configure/U11E/21HM/FKUMY,P0A96,S01EA,S0230,S02PA,S02VB,S02VF,S0428,S0478,S04GN,S04T3,S04T4,S04U9,S04V1,S0548,S05DM,S0654,S06AE,S06AF,S06AK,S06C4,S06WC,S0801,S0851,S0879,S08R9,S08TF,S08WQ,CTRLLIGHTSON",
+      "https://www.bmw.es/content/bmw/marketES/bmw_es/es/coches-bmw/bmw-i/ix1/datos-tecnicos-bmw-ix1.html",
+      "https://www.bmw.es/es/topics/accesorios-servicios/bmw-service/servicios-exclusivos-garantia-bmw.html"
+    ]
   },
   {
     "id": 60,
@@ -5519,19 +5537,19 @@ const carsData = [
     "launchYear": 2024,
     "priceMin": 28150,
     "priceMax": 40650,
-    "priceText": "28.150 - 40.650 €",
+    "priceText": "28.150–40.650 €",
     "rangeText": "293 - 402 km",
     "minRangeVal": 293,
     "maxRangeVal": 402,
     "batteryText": "40,7 - 54,2 kWh",
-    "batteryType": "NMC (iones de litio)",
+    "batteryType": "NMC (referencia)",
     "powerText": "184 - 258 CV",
     "trunk": 210,
     "frunkText": "No disponible",
     "seats": 4,
     "acceleration": "5,9 - 7,3 s",
-    "dimensions": "3,86 × 1,76 × 1,46 m",
-    "charging": "75 - 95 kW CC · 10-80 % en 28-30 min",
+    "dimensions": "3,858 × 1,756 × 1,460 m",
+    "charging": "70–95 kW CC; 28–31 min 10–80 %",
     "description": "El MINI Cooper Electric es un urbano eléctrico de tres puertas y cuatro plazas que conserva el diseño característico de la marca. Mide 3,86 metros y tiene un maletero de 210 litros, por lo que resulta más práctico en ciudad que para familias. El Cooper E ofrece 184 CV y unos 300 km WLTP; el SE aumenta a 218 CV y se acerca a los 400 km. La gama incluye además el deportivo John Cooper Works de 258 CV. Destaca por su agilidad, el interior digital con pantalla circular y la posibilidad de personalizar carrocería y techo.",
     "highlights": [
       "Tamaño compacto de 3,86 m",
@@ -5554,12 +5572,12 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios de referencia de la web española de MINI para acabados de acceso (E Essential, SE y JCW), sin descontar ayudas ni financiación. MINI también publica 29.810 € al contado para una oferta E de septiembre de 2026; comprobar configuración y vigencia antes de actualizar tarifas."
+      "note": "Precios de partida publicados en FAQ MINI España para E Essential, E Classic, SE y JCW, incluyen 950 € de preparación; sin descontar ayudas ni financiación. Opciones adicionales pueden modificar PVP."
     },
     "chargingInfo": {
-      "dcMax": "75 kW (E) / 95 kW (SE y JCW)",
+      "dcMax": "70 kW (E, tabla técnica; FAQ cita 75 kW) / 95 kW (SE y JCW)",
       "acMax": "11 kW",
-      "fastChargeText": "10-80 % en aproximadamente 28-30 minutos",
+      "fastChargeText": "10–80 %: 28 min E / 31 min SE y JCW (tabla MINI España)",
       "connector": "CCS2"
     },
     "warranty": {
@@ -5574,33 +5592,52 @@ const carsData = [
         "price": "28.150 €",
         "priceValue": 28150,
         "battery": "40,7 kWh brutos / 36,6 kWh útiles",
-        "batteryType": "NMC",
+        "batteryType": "NMC (referencia)",
         "power": "184 CV",
         "range": "293 - 305 km WLTP",
         "rangeValue": 305,
-        "accel": "7,3 s"
+        "accel": "7,3 s",
+        "weightKg": 1540,
+        "charging": "70 kW CC (FAQ 75); 11 kW CA; 28 min 10–80 %"
+      },
+      {
+        "name": "Cooper E · Classic",
+        "price": "29.700 €",
+        "priceValue": 29700,
+        "battery": "40,7 kWh brutos / 36,6 kWh útiles",
+        "batteryType": "NMC (referencia)",
+        "power": "184 CV",
+        "range": "305 km WLTP (máximo E; depende de configuración)",
+        "rangeValue": 305,
+        "accel": "7,3 s",
+        "weightKg": 1540,
+        "charging": "70 kW CC (FAQ 75); 11 kW CA; 28 min 10–80 %"
       },
       {
         "name": "Cooper SE",
         "price": "30.350 €",
         "priceValue": 30350,
         "battery": "54,2 kWh brutos / 49,2 kWh útiles",
-        "batteryType": "NMC",
+        "batteryType": "NMC (referencia)",
         "power": "218 CV",
         "range": "387 - 402 km WLTP",
         "rangeValue": 402,
-        "accel": "6,7 s"
+        "accel": "6,7 s",
+        "weightKg": 1605,
+        "charging": "95 kW CC; 11 kW CA; 31 min 10–80 %"
       },
       {
         "name": "John Cooper Works Electric",
         "price": "40.650 €",
         "priceValue": 40650,
         "battery": "54,2 kWh brutos / 49,2 kWh útiles",
-        "batteryType": "NMC",
+        "batteryType": "NMC (referencia)",
         "power": "258 CV",
         "range": "364 - 371 km WLTP",
         "rangeValue": 371,
-        "accel": "5,9 s"
+        "accel": "5,9 s",
+        "weightKg": 1655,
+        "charging": "95 kW CC; 11 kW CA; 31 min 10–80 %"
       }
     ],
     "colors": [
@@ -5678,15 +5715,26 @@ const carsData = [
     },
     "brandUrl": "https://www.mini.es/es_ES/home/range/mini-cooper-electrico.html",
     "dataStatus": {
-      "status": "Fotografías enlazadas; precios orientativos pendientes de revisión",
-      "checkedAt": "30/10/2026"
+      "checkedAt": "23/12/2026",
+      "status": "Cuatro precios de partida confirmados en FAQ española, incluido E Classic. Carga según tabla española (E 70 kW, FAQ 75), pesos sin conductor por motorización de documentación oficial italiana J01, 1.605 kg confirmado también en MINI España. WLTP máximos E 305/SE 402 y JCW 364–371; mínimos E/SE y configuración exacta pendientes. NMC referencia previa; galería pendiente.",
+      "sources": [
+        "https://www.mini.es/es_ES/home/range/mini-cooper-electrico.html",
+        "https://www.mini.es/es_ES/home/range/mini-cooper-electrico/performance.html",
+        "https://www.mini.es/es_ES/home/range/mini-cooper-electrico/datos-tecnicos.html",
+        "https://www.press.bmwgroup.com/italy/article/attachment/T0454345IT/641905#page=5",
+        "https://www.mini.es/es_ES/home/services/service-and-repair/warranties.html"
+      ]
     },
     "sources": [
       "https://www.mini.es/es_ES/home/range/mini-cooper-electrico.html",
       "https://www.mini.es/es_ES/home/electromovilidad/gama-electrica-mini.html",
       "https://www.mini.es/es_ES/home/services/service-and-repair/warranties.html",
-      "https://www.carwow.es/mini/cooper-electrico/colores"
-    ]
+      "https://www.carwow.es/mini/cooper-electrico/colores",
+      "https://www.mini.es/es_ES/home/range/mini-cooper-electrico/performance.html",
+      "https://www.mini.es/es_ES/home/range/mini-cooper-electrico/datos-tecnicos.html",
+      "https://www.press.bmwgroup.com/italy/article/attachment/T0454345IT/641905#page=5"
+    ],
+    "weightText": "1.540–1.655 kg sin conductor"
   },
   {
     "id": 40,
@@ -13510,27 +13558,28 @@ const carsData = [
     "priceMin": 52000,
     "priceMax": 70900,
     "priceText": "52.000–70.900 €",
-    "rangeText": "460–559 km",
-    "minRangeVal": 460,
+    "rangeText": "457–559 km",
+    "minRangeVal": 457,
     "maxRangeVal": 559,
     "batteryText": "77 kWh (72 kWh útiles)",
-    "batteryType": "NMC",
+    "batteryType": "NMC (referencia)",
     "powerText": "224–408 CV",
     "trunk": 522,
     "frunkText": "No confirmado",
-    "acceleration": "Según versión (por confirmar)",
+    "acceleration": "4,4–7,5 s",
     "dimensions": "4,805 × 1,895 × 1,635 m",
     "charging": "150 kW CC · 22 kW CA",
-    "description": "El Lexus RZ 2026 es un SUV eléctrico de cinco plazas con una batería de iones de litio NMC con refrigeración líquida de 77 kWh brutos (72 kWh útiles), versiones de tracción delantera y total y potencias de 224 a 408 CV. La gama española incluye los RZ 350e, 500e AWD y 550e F SPORT AWD.",
+    "description": "El Lexus RZ es un SUV eléctrico de cinco plazas con batería de ion de litio de 77 kWh brutos (72 útiles), tres motorizaciones de 224 a 408 CV y tracción delantera o total. La gama 2027 mantiene RZ 350e, RZ 500e y RZ 550e F SPORT.",
     "highlights": [
-      "Hasta 559 km WLTP según versión",
+      "559 km WLTP en Premium Efficiency según configurador actual",
       "Gama de 224 a 408 CV",
       "522 litros de maletero",
       "Tecnología de dirección Steer by Wire en versión específica"
     ],
     "considerations": [
-      "Autonomía variable según acabado y llantas",
-      "Confirmar autonomía exacta por configuración"
+      "Autonomía variable según acabado, llantas y configuración",
+      "Los 522 L VDA incluyen 64 L de espacio bajo el piso, según catálogo",
+      "El sistema Steer by Wire se ofrece en Luxury y F SPORT según versión"
     ],
     "idealFor": [
       "Familias que buscan un SUV premium",
@@ -13540,12 +13589,12 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de tarifa en España con IVA, sin ayudas ni promociones condicionadas. Confirmar en configurador Lexus."
+      "note": "PVP base sin ayudas ni financiación de la tarifa oficial Lexus MY2027 (52.000–70.900 €); la nota de prensa especifica suplemento de 750 € en pintura metalizada/bitono. El configurador muestra 56.650 € Executive FWD y 71.650 € Luxury/F SPORT en determinadas configuraciones (+750 €). No se incorpora ese recargo al PVP base."
     },
     "chargingInfo": {
       "dcMax": "150 kW",
       "acMax": "22 kW",
-      "fastChargeText": "Consultar tiempo 10–80 % según versión",
+      "fastChargeText": "10–80 %: aprox. 30 min CC; 10–100 %: 3 h 30 min con CA 22 kW",
       "connector": "CCS2",
       "v2l": null
     },
@@ -13560,77 +13609,91 @@ const carsData = [
         "price": "52.000 €",
         "priceValue": 52000,
         "battery": "77 kWh (72 kWh útiles)",
-        "batteryType": "NMC",
-        "power": "224 CV",
-        "range": "559 km WLTP (orientativo según configuración)",
+        "batteryType": "NMC (ref.)",
+        "power": "224 CV (165 kW)",
+        "range": "559 km WLTP",
         "rangeValue": 559,
-        "charging": "150 kW CC · 22 kW CA"
+        "charging": "150 kW CC; 22 kW CA; 30 min 10–80 %",
+        "accel": "7,5 s",
+        "weightText": "1.995–2.050 kg"
       },
       {
         "name": "350e Premium",
         "price": "52.900 €",
         "priceValue": 52900,
         "battery": "77 kWh (72 kWh útiles)",
-        "batteryType": "NMC",
-        "power": "224 CV",
-        "range": "559 km WLTP (orientativo según configuración)",
-        "rangeValue": 559,
-        "charging": "150 kW CC · 22 kW CA"
+        "batteryType": "NMC (ref.)",
+        "power": "224 CV (165 kW)",
+        "range": "509 km WLTP",
+        "rangeValue": 509,
+        "charging": "150 kW CC; 22 kW CA; 30 min 10–80 %",
+        "accel": "7,5 s",
+        "weightText": "1.995–2.050 kg"
       },
       {
         "name": "350e Executive",
         "price": "55.900 €",
         "priceValue": 55900,
         "battery": "77 kWh (72 kWh útiles)",
-        "batteryType": "NMC",
-        "power": "224 CV",
-        "range": "559 km WLTP (orientativo según configuración)",
-        "rangeValue": 559,
-        "charging": "150 kW CC · 22 kW CA"
+        "batteryType": "NMC (ref.)",
+        "power": "224 CV (165 kW)",
+        "range": "508 km WLTP",
+        "rangeValue": 508,
+        "charging": "150 kW CC; 22 kW CA; 30 min 10–80 %",
+        "accel": "7,5 s",
+        "weightText": "1.995–2.050 kg"
       },
       {
         "name": "500e Executive AWD",
         "price": "61.900 €",
         "priceValue": 61900,
         "battery": "77 kWh (72 kWh útiles)",
-        "batteryType": "NMC",
-        "power": "381 CV",
-        "range": "500 km WLTP (orientativo según configuración)",
-        "rangeValue": 500,
-        "charging": "150 kW CC · 22 kW CA"
+        "batteryType": "NMC (ref.)",
+        "power": "380 CV (280 kW)",
+        "range": "460 km WLTP",
+        "rangeValue": 460,
+        "charging": "150 kW CC; 22 kW CA; 30 min 10–80 %",
+        "accel": "4,6 s",
+        "weightText": "2.100–2.155 kg"
       },
       {
         "name": "500e Luxury AWD",
         "price": "70.900 €",
         "priceValue": 70900,
         "battery": "77 kWh (72 kWh útiles)",
-        "batteryType": "NMC",
-        "power": "381 CV",
-        "range": "500 km WLTP (orientativo según configuración)",
-        "rangeValue": 500,
-        "charging": "150 kW CC · 22 kW CA"
+        "batteryType": "NMC (ref.)",
+        "power": "380 CV (280 kW)",
+        "range": "457 km WLTP",
+        "rangeValue": 457,
+        "charging": "150 kW CC; 22 kW CA; 30 min 10–80 %",
+        "accel": "4,6 s",
+        "weightText": "2.120–2.165 kg"
       },
       {
         "name": "500e Luxury Steer by Wire",
         "price": "70.900 €",
         "priceValue": 70900,
         "battery": "77 kWh (72 kWh útiles)",
-        "batteryType": "NMC",
-        "power": "381 CV",
-        "range": "500 km WLTP (orientativo según configuración)",
-        "rangeValue": 500,
-        "charging": "150 kW CC · 22 kW CA"
+        "batteryType": "NMC (ref.)",
+        "power": "380 CV (280 kW)",
+        "range": "458 km WLTP",
+        "rangeValue": 458,
+        "charging": "150 kW CC; 22 kW CA; 30 min 10–80 %",
+        "accel": "4,6 s",
+        "weightText": "2.120–2.165 kg"
       },
       {
         "name": "550e F SPORT AWD",
         "price": "70.900 €",
         "priceValue": 70900,
         "battery": "77 kWh (72 kWh útiles)",
-        "batteryType": "NMC",
-        "power": "408 CV",
-        "range": "460 km WLTP (orientativo según configuración)",
-        "rangeValue": 460,
-        "charging": "150 kW CC · 22 kW CA"
+        "batteryType": "NMC (ref.)",
+        "power": "408 CV (300 kW)",
+        "range": "463 km WLTP",
+        "rangeValue": 463,
+        "charging": "150 kW CC; 22 kW CA; 30 min 10–80 %",
+        "accel": "4,4 s",
+        "weightText": "2.135–2.180 kg"
       }
     ],
     "colors": [
@@ -13714,9 +13777,22 @@ const carsData = [
     },
     "brandUrl": "https://www.lexusauto.es/",
     "dataStatus": {
-      "status": "Colores contrastados con configurador oficial Lexus España; disponibilidad según acabado. Garantías actualizadas.",
-      "checkedAt": "23/11/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Siete PVP base de la tarifa oficial MY27; autonomías por acabado actuales del configurador (559/509/508/460/457/458/463; nota prensa anuncia 561 máx.). Precios mostrados +750 en varios acabados, suplemento de pintura indicado por Lexus, no asumido como tarifa base. Aceleración, pesos por motor/acabado y carga del catálogo español MY26; NMC referencia previa. Galería pendiente.",
+      "sources": [
+        "https://prensa.lexusauto.es/lexus-rz-un-electrico-100-lexus-define-su-gama-2027/",
+        "https://www.lexusauto.es/modelos/rz/acabados",
+        "https://www.lexusauto.es/content/dam/lexus/nmsc/spain/catalogos/Catalogo_RZ_MY26_Equipamiento.pdf#page=4",
+        "https://www.lexusauto.es/propietarios/garantia/garantia-del-fabricante"
+      ]
+    },
+    "weightText": "1.995–2.180 kg (catálogo)",
+    "sources": [
+      "https://prensa.lexusauto.es/lexus-rz-un-electrico-100-lexus-define-su-gama-2027/",
+      "https://www.lexusauto.es/modelos/rz/acabados",
+      "https://www.lexusauto.es/content/dam/lexus/nmsc/spain/catalogos/Catalogo_RZ_MY26_Equipamiento.pdf#page=4",
+      "https://www.lexusauto.es/propietarios/garantia/garantia-del-fabricante"
+    ]
   },
   {
     "id": 75,
@@ -13732,19 +13808,20 @@ const carsData = [
     "minRangeVal": 364,
     "maxRangeVal": 380,
     "batteryText": "52 kWh",
-    "batteryType": "NMC",
+    "batteryType": "NMC (referencia)",
     "powerText": "180–220 CV",
     "trunk": 326,
-    "frunkText": "Sin maletero delantero confirmado",
+    "frunkText": "No disponible (sin confirmar)",
     "acceleration": "6,4–7,4 s",
     "dimensions": "3,997 × 1,823 × 1,512 m",
-    "charging": "100 kW CC · 11 kW CA",
-    "description": "El Alpine A290 es un compacto deportivo eléctrico de cinco puertas y cinco plazas, desarrollado sobre la plataforma del Renault 5. Monta una batería de 52 kWh, motores de 180 o 220 CV y tracción delantera. Ofrece hasta 380 km de autonomía WLTP y carga rápida de 100 kW.",
+    "charging": "100 kW CC; 11 kW CA",
+    "description": "El Alpine A290 es un compacto deportivo eléctrico de cinco puertas y cinco plazas, desarrollado sobre la plataforma del Renault 5. Monta batería de 52 kWh, motores de 180 o 220 CV y tracción delantera. La gama de cinco versiones homologa 364–380 km WLTP según catálogo.",
     "highlights": [
       "Chasis deportivo Alpine y frenos Brembo",
       "Potencias de 180 y 220 CV",
       "Batería de 52 kWh y carga rápida de 100 kW",
-      "Cinco puertas y cinco plazas"
+      "Cinco puertas y cinco plazas",
+      "Maletero de 326 L (300 L con audio Devialet)"
     ],
     "considerations": [
       "Autonomía de 364–380 km WLTP",
@@ -13759,14 +13836,14 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios de partida publicados por Alpine España con IVA, sin descontar ayudas ni financiación; las opciones incrementan el PVP."
+      "note": "Cinco precios de partida vigentes publicados por Alpine España, IVA incluido, antes de ayudas y financiación. Opciones incrementan el PVP."
     },
     "chargingInfo": {
       "dcMax": "100 kW",
       "acMax": "11 kW",
       "fastChargeText": "15–80 % en unos 30 min (según condiciones)",
       "connector": "CCS2",
-      "v2l": null
+      "v2l": "Opcional según versión"
     },
     "warranty": {
       "vehicle": "3 años (36 meses), sin límite de kilometraje",
@@ -13779,60 +13856,70 @@ const carsData = [
         "price": "38.100 €",
         "priceValue": 38100,
         "battery": "52 kWh",
-        "batteryType": "NMC",
+        "batteryType": "NMC (ref.)",
         "power": "180 CV",
         "range": "380 km WLTP",
         "rangeValue": 380,
         "accel": "7,4 s",
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 11 kW CA",
+        "weightText": "1.479 kg (mínimo gama)",
+        "trunk": "326 L / 300 L con audio Devialet"
       },
       {
         "name": "GT Collection",
         "price": "39.800 €",
         "priceValue": 39800,
         "battery": "52 kWh",
-        "batteryType": "NMC",
+        "batteryType": "NMC (ref.)",
         "power": "180 CV",
         "range": "380 km WLTP",
         "rangeValue": 380,
         "accel": "7,4 s",
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 11 kW CA",
+        "weightText": "1.479 kg (mínimo gama)",
+        "trunk": "326 L / 300 L con audio Devialet"
       },
       {
         "name": "GT Performance",
         "price": "41.300 €",
         "priceValue": 41300,
         "battery": "52 kWh",
-        "batteryType": "NMC",
+        "batteryType": "NMC (ref.)",
         "power": "220 CV",
         "range": "364 km WLTP",
         "rangeValue": 364,
         "accel": "6,4 s",
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 11 kW CA",
+        "weightText": "1.479 kg (mínimo gama)",
+        "trunk": "326 L / 300 L con audio Devialet"
       },
       {
         "name": "GT Performance Collection",
         "price": "43.000 €",
         "priceValue": 43000,
         "battery": "52 kWh",
-        "batteryType": "NMC",
+        "batteryType": "NMC (ref.)",
         "power": "220 CV",
         "range": "364 km WLTP",
         "rangeValue": 364,
         "accel": "6,4 s",
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 11 kW CA",
+        "weightText": "1.479 kg (mínimo gama)",
+        "trunk": "326 L / 300 L con audio Devialet"
       },
       {
         "name": "GTS",
         "price": "44.100 €",
         "priceValue": 44100,
         "battery": "52 kWh",
-        "batteryType": "NMC",
+        "batteryType": "NMC (ref.)",
         "power": "220 CV",
         "range": "364 km WLTP",
         "rangeValue": 364,
         "accel": "6,4 s",
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 11 kW CA",
+        "weightText": "1.479 kg (mínimo gama)",
+        "trunk": "300 L (audio Devialet de serie)"
       }
     ],
     "colors": [
@@ -13900,9 +13987,22 @@ const carsData = [
     },
     "brandUrl": "https://www.alpinecars.es/modelos-electricos/a290.html",
     "dataStatus": {
-      "status": "Garantía de vehículo y batería incorporada; resto de datos según ficha de gama",
-      "checkedAt": "23/11/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Cinco PVP actuales contrastados en Alpine España. Autonomía nominal por motor 380/364 km, peso mínimo 1479 kg sin conductor, maletero 326 L o 300 con Devialet y V2L opcional según comparador/catálogo actualizado. NMC referencia previa; peso exacto por acabado y galería pendientes.",
+      "sources": [
+        "https://www.alpinecars.es/modelos-electricos/a290.html",
+        "https://www.alpinecars.es/modelos-electricos/a290/precios-y-versiones.html",
+        "https://www.alpinecars.es/modelos-electricos/a290/page-comparator.html",
+        "https://cdn.group.renault.com/alp/es/brochure/Alpine_A290_Brochure_ES.pdf.asset.pdf/1794996024507.pdf#page=27"
+      ]
+    },
+    "weightText": "1.479 kg (mínimo sin conductor)",
+    "sources": [
+      "https://www.alpinecars.es/modelos-electricos/a290.html",
+      "https://www.alpinecars.es/modelos-electricos/a290/precios-y-versiones.html",
+      "https://www.alpinecars.es/modelos-electricos/a290/page-comparator.html",
+      "https://cdn.group.renault.com/alp/es/brochure/Alpine_A290_Brochure_ES.pdf.asset.pdf/1794996024507.pdf#page=27"
+    ]
   },
   {
     "id": 76,
