@@ -3183,31 +3183,31 @@ const carsData = [
       "battery": "8 años / 160.000 km",
       "capacity": "70 %"
     },
-    "priceMin": 28740,
-    "priceMax": 33140,
-    "priceText": "28.740–33.140 €",
-    "rangeText": "399–401 km",
-    "minRangeVal": 399,
+    "priceMin": 27040,
+    "priceMax": 32940,
+    "priceText": "27.040–32.940 €",
+    "rangeText": "394–401 km",
+    "minRangeVal": 394,
     "maxRangeVal": 401,
-    "batteryText": "54 kWh",
-    "batteryType": "LFP / NMC",
+    "batteryText": "54,2 kWh brutos / 52,8 kWh útiles",
+    "batteryType": "LFP",
     "powerText": "113 CV",
     "trunk": 460,
     "frunkText": "No disponible",
     "seats": 5,
     "acceleration": "≈12,9 s",
     "dimensions": "4,39 × 1,80 × 1,66 m",
-    "charging": "100 kW CC · 20–80 % en unos 33 min",
-    "description": "SUV eléctrico familiar de cinco plazas con batería de autonomía extendida de 54 kWh, motor de 113 CV y suspensión orientada al confort. La opción de siete plazas del C3 Aircross no corresponde a la versión eléctrica.",
+    "charging": "100 kW CC · 20–80 % en 28 min",
+    "description": "SUV eléctrico familiar de cinco plazas con batería LFP de autonomía extendida de 54,2 kWh brutos (52,8 útiles), motor de 113 CV y suspensión orientada al confort. El configurador actual ofrece seis acabados, incluida la edición Outdoor. La opción de siete plazas del C3 Aircross no corresponde a la versión eléctrica.",
     "highlights": [
       "Habitáculo espacioso y maletero de 460 litros",
-      "399–401 km WLTP según acabado",
+      "394–401 km WLTP según acabado",
       "Confort de suspensión y asientos Citroën Advanced Comfort según acabado"
     ],
     "considerations": [
       "La versión eléctrica se comercializa con cinco plazas, no siete",
       "Las cifras WLTP cambian ligeramente según acabado y configuración",
-      "Los precios indicados son tarifa de referencia, sin ayudas ni descuentos"
+      "Precios al contado del configurador; pueden incorporar descuentos comerciales."
     ],
     "idealFor": [
       "Familias de cinco plazas",
@@ -3217,70 +3217,89 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVPR de referencia España, con IVA y sin ayudas, financiación ni descuentos. Referencia de tarifas publicadas en fichasyprecios.motor.elpais.com, consultadas el 31/10/2026."
+      "note": "Precios al contado de seis configuraciones actuales en Citroën Store España (23/12/2026), IVA incluido, sin financiación ni ayudas públicas. Pueden incluir descuentos comerciales. La autonomía de 44 kWh no figura en el configurador actual; consultar stock.",
+      "source": "https://store.citroen.es/selector/configurable/nuevo-c3-aircross-berlina-5-p"
     },
     "chargingInfo": {
       "dcMax": "100 kW",
-      "acMax": "11 kW",
-      "fastChargeText": "20–80 % en unos 33 min",
+      "acMax": "7,4 kW de serie / 11 kW opcional",
+      "fastChargeText": "20–80 % en 28 min",
       "connector": "CCS2",
       "v2l": false
     },
     "trims": [
       {
         "name": "YOU",
-        "price": "28.740 €",
-        "priceValue": 28740,
-        "battery": "54 kWh",
-        "batteryType": "NMC",
+        "priceValue": 27040,
+        "price": "27.040 €",
+        "battery": "54,2 kWh brutos / 52,8 kWh útiles",
+        "batteryType": "LFP",
         "power": "113 CV",
-        "range": "399 km WLTP",
         "rangeValue": 399,
-        "accel": "≈12,9 s"
+        "range": "399 km WLTP",
+        "accel": "≈12,9 s",
+        "charging": "100 kW CC · 20–80 % en 28 min"
       },
       {
         "name": "PLUS",
-        "price": "30.940 €",
-        "priceValue": 30940,
-        "battery": "54 kWh",
-        "batteryType": "NMC",
+        "priceValue": 29240,
+        "price": "29.240 €",
+        "battery": "54,2 kWh brutos / 52,8 kWh útiles",
+        "batteryType": "LFP",
         "power": "113 CV",
-        "range": "399 km WLTP",
-        "rangeValue": 399,
-        "accel": "≈12,9 s"
+        "rangeValue": 394,
+        "range": "394 km WLTP",
+        "accel": "≈12,9 s",
+        "charging": "100 kW CC · 20–80 % en 28 min"
       },
       {
         "name": "BUSINESS",
-        "price": "31.540 €",
-        "priceValue": 31540,
-        "battery": "54 kWh",
-        "batteryType": "NMC",
+        "priceValue": 29840,
+        "price": "29.840 €",
+        "battery": "54,2 kWh brutos / 52,8 kWh útiles",
+        "batteryType": "LFP",
         "power": "113 CV",
-        "range": "399 km WLTP",
-        "rangeValue": 399,
-        "accel": "≈12,9 s"
+        "rangeValue": 394,
+        "range": "394 km WLTP",
+        "accel": "≈12,9 s",
+        "charging": "100 kW CC · 20–80 % en 28 min"
       },
       {
         "name": "COLLECTION",
-        "price": "31.840 €",
-        "priceValue": 31840,
-        "battery": "54 kWh",
-        "batteryType": "NMC",
+        "priceValue": 30140,
+        "price": "30.140 €",
+        "battery": "54,2 kWh brutos / 52,8 kWh útiles",
+        "batteryType": "LFP",
         "power": "113 CV",
-        "range": "399 km WLTP",
-        "rangeValue": 399,
-        "accel": "≈12,9 s"
+        "rangeValue": 401,
+        "range": "401 km WLTP",
+        "accel": "≈12,9 s",
+        "charging": "100 kW CC · 20–80 % en 28 min"
       },
       {
         "name": "MAX",
-        "price": "33.140 €",
-        "priceValue": 33140,
-        "battery": "54 kWh",
-        "batteryType": "NMC",
+        "priceValue": 31440,
+        "price": "31.440 €",
+        "battery": "54,2 kWh brutos / 52,8 kWh útiles",
+        "batteryType": "LFP",
         "power": "113 CV",
-        "range": "401 km WLTP",
         "rangeValue": 401,
-        "accel": "≈12,9 s"
+        "range": "401 km WLTP",
+        "accel": "≈12,9 s",
+        "charging": "100 kW CC · 20–80 % en 28 min"
+      },
+      {
+        "name": "OUTDOOR",
+        "priceValue": 32940,
+        "price": "32.940 €",
+        "battery": "54,2 kWh brutos / 52,8 kWh útiles",
+        "batteryType": "LFP",
+        "power": "113 CV",
+        "rangeValue": 397,
+        "range": "397 km WLTP",
+        "accel": "≈12,9 s",
+        "charging": "100 kW CC · 20–80 % en 28 min",
+        "weightKg": 1607
       }
     ],
     "colors": [
@@ -3338,9 +3357,15 @@ const carsData = [
     },
     "brandUrl": "https://www.citroen.es/vehiculos-citroen/e-c3-aircross.html",
     "dataStatus": {
-      "status": "Ficha y galería fotográfica enlazadas",
-      "checkedAt": "31/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Seis precios y autonomías WLTP contrastados en el configurador español. Química LFP y capacidad 54,2/52,8 kWh confirmadas por ficha técnica oficial Citroën de abril 2026 y nota de Stellantis Portugal. Outdoor pesa 1.607 kg en orden de marcha. Garantía específica, pesos restantes, colores por acabado y galería pendientes."
+    },
+    "sources": [
+      "https://store.citroen.es/selector/configurable/nuevo-c3-aircross-berlina-5-p",
+      "https://www.media.stellantis.com/uploads/fr/model-document/ctcitroenc3aircross202604-69d4eaba6185e.pdf#page=8",
+      "https://www.media.stellantis.com/pt-pt/citroen/press/citroen-abre-encomendas-do-novo-e-c3-aircross-com-autonomia-alargada-e-ate-7-lugares",
+      "https://www.citroen.es/vehiculos-citroen/e-c3-aircross.html"
+    ]
   },
   {
     "id": 50,
@@ -9948,11 +9973,11 @@ const carsData = [
       "battery": "8 años / 160.000 km",
       "capacity": "70 %"
     },
-    "priceMin": 21350,
-    "priceMax": 28450,
-    "priceText": "21.350 - 28.450 €",
-    "rangeText": "212 - 325 km",
-    "minRangeVal": 212,
+    "priceMin": 18150,
+    "priceMax": 25500,
+    "priceText": "18.150–25.500 €",
+    "rangeText": "205–325 km",
+    "minRangeVal": 205,
     "maxRangeVal": 325,
     "batteryText": "30 - 44 kWh",
     "batteryType": "LFP",
@@ -9965,7 +9990,7 @@ const carsData = [
     "charging": "30 / 100 kW · 20-80% en 36 / 26 min",
     "description": "El Citroën ë-C3 es un eléctrico urbano cómodo y asequible, disponible con dos baterías y una gama amplia de acabados. Las versiones Urban Range priorizan precio y ciudad; las Comfort Range ofrecen mayor autonomía y carga rápida de hasta 100 kW.",
     "highlights": [
-      "Desde 21.350 € de PVPR sin ayudas",
+      "Desde 18.150 € al contado sin ayudas",
       "325 km WLTP",
       "Suspensión Citroën Advanced Comfort según versión",
       "Gama amplia de acabados y ediciones especiales"
@@ -9984,7 +10009,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVPR de referencia con IVA y sin Plan Auto+, CAE ni otras ayudas públicas. Las promociones de Citroën pueden mostrar importes inferiores al incluir ayudas o campañas."
+      "note": "Precios al contado en Citroën Store España, con IVA, posibles descuentos comerciales, sin ayudas públicas ni financiación. Ocho configuraciones actuales; Outdoor se muestra por separado.",
+      "source": "https://store.citroen.es/selector/configurable/nuevo-c3-berlina-5-p"
     },
     "chargingInfo": {
       "dcMax": "30 kW (30 kWh) / 100 kW (44 kWh)",
@@ -9996,80 +10022,99 @@ const carsData = [
     "trims": [
       {
         "name": "YOU Urban Range",
-        "price": "21.350 €",
-        "priceValue": 21350,
+        "priceValue": 18150,
+        "price": "18.150 €",
         "battery": "30 kWh",
         "batteryType": "LFP",
         "power": "83 kW (113 CV)",
-        "range": "212 km WLTP",
-        "rangeValue": 212,
-        "accel": "≈11 s"
-      },
-      {
-        "name": "PLUS Comfort Range",
-        "price": "23.950 €",
-        "priceValue": 23950,
-        "battery": "44 kWh",
-        "batteryType": "LFP",
-        "power": "83 kW (113 CV)",
-        "range": "325 km WLTP",
-        "rangeValue": 325,
-        "accel": "≈11 s"
-      },
-      {
-        "name": "MAX Comfort Range",
-        "price": "28.450 €",
-        "priceValue": 28450,
-        "battery": "44 kWh",
-        "batteryType": "LFP",
-        "power": "83 kW (113 CV)",
-        "range": "325 km WLTP",
-        "rangeValue": 325,
-        "accel": "≈11 s"
-      },
-      {
-        "name": "BUSINESS Comfort Range",
-        "price": "28.450 €",
-        "priceValue": 28450,
-        "battery": "44 kWh",
-        "batteryType": "LFP",
-        "power": "83 kW (113 CV)",
-        "range": "325 km WLTP",
-        "rangeValue": 325,
-        "accel": "≈11 s"
+        "rangeValue": 205,
+        "range": "205 km WLTP",
+        "accel": "≈11 s",
+        "charging": "30 kW CC"
       },
       {
         "name": "TONIC Urban Range",
-        "price": "Precio por confirmar",
-        "priceValue": null,
+        "priceValue": 18950,
+        "price": "18.950 €",
         "battery": "30 kWh",
         "batteryType": "LFP",
         "power": "83 kW (113 CV)",
-        "range": "215 km WLTP",
-        "rangeValue": 215,
-        "accel": "≈11 s"
+        "rangeValue": 206,
+        "range": "206 km WLTP",
+        "accel": "≈11 s",
+        "charging": "30 kW CC"
+      },
+      {
+        "name": "YOU Comfort Range",
+        "priceValue": 20750,
+        "price": "20.750 €",
+        "battery": "44 kWh",
+        "batteryType": "LFP",
+        "power": "83 kW (113 CV)",
+        "rangeValue": 307,
+        "range": "307 km WLTP",
+        "accel": "≈11 s",
+        "charging": "100 kW CC"
       },
       {
         "name": "TONIC Comfort Range",
-        "price": "Precio por confirmar",
-        "priceValue": null,
+        "priceValue": 21550,
+        "price": "21.550 €",
         "battery": "44 kWh",
         "batteryType": "LFP",
         "power": "83 kW (113 CV)",
-        "range": "324 km WLTP",
-        "rangeValue": 324,
-        "accel": "≈11 s"
+        "rangeValue": 309,
+        "range": "309 km WLTP",
+        "accel": "≈11 s",
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "PLUS Comfort Range",
+        "priceValue": 22449.66,
+        "price": "22.449,66 €",
+        "battery": "44 kWh",
+        "batteryType": "LFP",
+        "power": "83 kW (113 CV)",
+        "rangeValue": 323,
+        "range": "323 km WLTP",
+        "accel": "≈11 s",
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "MAX Comfort Range",
+        "priceValue": 23250,
+        "price": "23.250 €",
+        "battery": "44 kWh",
+        "batteryType": "LFP",
+        "power": "83 kW (113 CV)",
+        "rangeValue": 321,
+        "range": "321 km WLTP",
+        "accel": "≈11 s",
+        "charging": "100 kW CC"
       },
       {
         "name": "COLLECTION Comfort Range",
-        "price": "27.551 €",
-        "priceValue": 27551,
+        "priceValue": 23350,
+        "price": "23.350 €",
         "battery": "44 kWh",
         "batteryType": "LFP",
         "power": "83 kW (113 CV)",
-        "range": "325 km WLTP",
+        "rangeValue": 323,
+        "range": "323 km WLTP",
+        "accel": "≈11 s",
+        "charging": "100 kW CC"
+      },
+      {
+        "name": "BUSINESS Comfort Range",
+        "priceValue": 25500,
+        "price": "25.500 €",
+        "battery": "44 kWh",
+        "batteryType": "LFP",
+        "power": "83 kW (113 CV)",
         "rangeValue": 325,
-        "accel": "≈11 s"
+        "range": "325 km WLTP",
+        "accel": "≈11 s",
+        "charging": "100 kW CC"
       }
     ],
     "colors": [
@@ -10124,9 +10169,13 @@ const carsData = [
     },
     "brandUrl": "https://www.citroen.es",
     "dataStatus": {
-      "status": "Revisado",
-      "checkedAt": "07/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Ocho combinaciones con precios al contado y autonomías WLTP contrastadas. El configurador denomina erróneamente la versión Urban Range «Eléctrico 200cv»; la ficha Citroën España confirma 83 kW/113 CV en ambas baterías. Colores por acabado, pesos y galería pendientes de revisar."
+    },
+    "sources": [
+      "https://store.citroen.es/selector/configurable/nuevo-c3-berlina-5-p",
+      "https://www.citroen.es/vehiculos-citroen/e-c3.html"
+    ]
   },
   {
     "id": 3,
@@ -11805,9 +11854,9 @@ const carsData = [
       "battery": "8 años / 160.000 km",
       "capacity": "70 %"
     },
-    "priceMin": 23950,
-    "priceMax": 23950,
-    "priceText": "23.950 €",
+    "priceMin": 24750,
+    "priceMax": 24750,
+    "priceText": "24.750 €",
     "rangeText": "323 km",
     "minRangeVal": 323,
     "maxRangeVal": 323,
@@ -11832,7 +11881,7 @@ const carsData = [
     "considerations": [
       "Comparte mecánica con el ë-C3 Comfort Range",
       "Las principales diferencias están en el diseño y el equipamiento",
-      "Precio oficial de tarifa pendiente de confirmar"
+      "El precio al contado puede incluir descuentos comerciales."
     ],
     "idealFor": [
       "Ciudad",
@@ -11843,7 +11892,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precio al contado mostrado en el configurador oficial de Citroën, con IVA. Puede incluir descuentos comerciales. Sin ayudas públicas identificadas en la configuración."
+      "note": "Precio al contado mostrado por Citroën Store España el 23/12/2026, 24.750 € con IVA y posibles descuentos comerciales, sin ayudas públicas ni financiación.",
+      "source": "https://store.citroen.es/selector/configurable/nuevo-c3-berlina-5-p"
     },
     "chargingInfo": {
       "dcMax": "100 kW",
@@ -11855,8 +11905,8 @@ const carsData = [
     "trims": [
       {
         "name": "OUTDOOR Comfort Range",
-        "price": "23.950 €",
-        "priceValue": 23950,
+        "price": "24.750 €",
+        "priceValue": 24750,
         "battery": "44 kWh",
         "batteryType": "LFP",
         "power": "83 kW (113 CV)",
@@ -11913,9 +11963,12 @@ const carsData = [
     },
     "brandUrl": "https://www.citroen.es",
     "dataStatus": {
-      "status": "Revisado",
-      "checkedAt": "07/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Precio al contado y 323 km WLTP confirmados en el configurador español en la versión Outdoor con Verde Sequoia de serie. Garantía, peso, colores y galería pendientes de nueva revisión."
+    },
+    "sources": [
+      "https://store.citroen.es/selector/configurable/nuevo-c3-berlina-5-p"
+    ]
   },
   {
     "id": 67,
