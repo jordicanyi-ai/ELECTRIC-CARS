@@ -21757,9 +21757,9 @@ const carsData = [
     "type": "Cuadriciclo ligero",
     "underReview": true,
     "seats": 2,
-    "priceMin": 8706,
+    "priceMin": 9190,
     "priceMax": null,
-    "priceText": "8.706 €",
+    "priceText": "9.190 €",
     "rangeText": "75 km WMTC",
     "minRangeVal": null,
     "maxRangeVal": null,
@@ -21776,7 +21776,7 @@ const carsData = [
     ],
     "considerations": [
       "Los 63 litros corresponden al espacio de almacenamiento en la zona de los pies del acompañante.",
-      "Oferta al contado de Fiat España válida hasta el 31/12/2026.",
+      "Oferta al contado de Fiat España de 9.190 € válida hasta el 31/12/2026; no confundir con ofertas financiadas.",
       "La galería incluye imágenes del Topolino y del Topolino Dolcevita."
     ],
     "idealFor": [
@@ -21785,8 +21785,8 @@ const carsData = [
     "trims": [
       {
         "name": "Topolino",
-        "price": "8.706 €",
-        "priceValue": 8706,
+        "price": "9.190 €",
+        "priceValue": 9190,
         "battery": "5,4 kWh",
         "power": "8,2 CV (6 kW)",
         "range": "75 km WMTC",
@@ -21849,7 +21849,7 @@ const carsData = [
     ],
     "dataStatus": {
       "checkedAt": "23/12/2026",
-      "status": "Oferta al contado, garantía comercial y nuevo color Corallo (muestra de color orientativa) contrastados con Fiat España. Química exacta, precio Dolcevita y galería pendiente de revisión."
+      "status": "Precio al contado de la oferta del Topolino confirmado en Fiat España el 23/12/2026. La química exacta, el precio Dolcevita y la galería siguen pendientes."
     },
     "batteryType": "Iones de litio (química exacta por confirmar)",
     "warranty": {
@@ -21861,7 +21861,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precio al contado anunciado por Fiat España, oferta válida hasta el 31/12/2026. El precio del Dolcevita está pendiente de confirmación."
+      "note": "Precio al contado anunciado en la promoción vigente de Fiat España (Península y Baleares) hasta el 31/12/2026; no se ha confirmado el precio del Dolcevita. Sustituye la referencia anterior de 8.706 €."
     }
   },
   {
