@@ -19846,23 +19846,23 @@ const carsData = [
     "priceMin": 33550,
     "priceMax": 42250,
     "priceText": "33.550–42.250 €",
-    "rangeText": "324–402 km WLTP",
+    "rangeText": "324–401 km WLTP",
     "minRangeVal": 324,
-    "maxRangeVal": 402,
+    "maxRangeVal": 401,
     "batteryText": "54 / 54,4 kWh",
     "powerText": "156–281 CV",
     "trunk": 310,
     "acceleration": "5,9–9,0 s",
     "dimensions": "4,150 × 1,791 × 1,506–1,515 m",
-    "charging": "100 kW CC",
+    "charging": "Hasta 11 kW CA · 100 kW CC · 20–80 % en unos 27 min",
     "description": "SUV urbano de cinco plazas. Edition y GS tienen 156 CV. El GSE entrega 281 CV y acelera de 0 a 100 km/h en 5,9 s. Comparte plataforma e-CMP con el Peugeot E-2008 y el DS 3 E-TENSE.",
     "highlights": [
-      "Edition: 402 km WLTP y 33.550 € al contado",
+      "Edition: 401 km WLTP y 33.550 € al contado",
       "GSE: 281 CV y 0–100 km/h en 5,9 s",
       "Carga a 11 kW en CA y 100 kW en CC"
     ],
     "considerations": [
-      "El GSE homologa 324 km WLTP frente a 402 km del Edition",
+      "El GSE figura con 324 km WLTP frente a 401 km del Edition en el configurador.",
       "310 L de maletero y sin compartimento delantero"
     ],
     "idealFor": [
@@ -19876,13 +19876,13 @@ const carsData = [
         "priceValue": 33550,
         "battery": "54 kWh",
         "batteryType": "NMC",
-        "range": "402 km WLTP",
-        "rangeValue": 402,
+        "range": "401 km WLTP",
+        "rangeValue": 401,
         "power": "156 CV",
         "accel": "9,0 s",
         "weightKg": 1615,
         "trunk": 310,
-        "charging": "100 kW CC"
+        "charging": "Hasta 11 kW CA · 100 kW CC · 20–80 % en unos 27 min"
       },
       {
         "name": "GS",
@@ -19896,7 +19896,7 @@ const carsData = [
         "accel": "9,0 s",
         "weightKg": 1615,
         "trunk": 310,
-        "charging": "100 kW CC"
+        "charging": "Hasta 11 kW CA · 100 kW CC · 20–80 % en unos 27 min"
       },
       {
         "name": "GSE",
@@ -19910,7 +19910,7 @@ const carsData = [
         "accel": "5,9 s",
         "weightKg": 1672,
         "trunk": 310,
-        "charging": "100 kW CC"
+        "charging": "Hasta 11 kW CA · 100 kW CC · 20–80 % en unos 27 min"
       }
     ],
     "images": [
@@ -19973,18 +19973,18 @@ const carsData = [
       "https://www.opel.es/e-movilidad/coches-electricos.html"
     ],
     "dataStatus": {
-      "checkedAt": "05/12/2026",
-      "status": "Edition, GS y GSE disponibles en el configurador español. Peso en orden de marcha. Capacidad de batería comercial anunciada por Opel España."
+      "checkedAt": "23/12/2026",
+      "status": "Edition y GS comprobados con configuración actual española; GSE figura disponible con 281 CV, 324 km y 42.250 €. Peso en orden de marcha con conductor contrastado en ficha MY26."
     },
     "batteryType": "NMC",
     "frunkText": "No dispone",
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios al contado del configurador de Opel España, con IVA y sin ayudas públicas ni financiación."
+      "note": "Precios al contado de Opel España, IVA incluido, sin ayudas públicas ni financiación; Edition y GS seleccionados con pintura de serie, GSE listado a 42.250 €."
     },
     "warranty": {
-      "vehicle": "3 años",
+      "vehicle": "3 años; cobertura especial Opel hasta 8 años / 160.000 km sujeta a condiciones de mantenimiento",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
     },
@@ -20005,10 +20005,10 @@ const carsData = [
     "launchYear": 2026,
     "seats": 5,
     "priceMin": 35700,
-    "priceMax": 38700,
+    "priceMax": 38699.99,
     "priceText": "35.700–38.700 €",
-    "rangeText": "453–454 km WLTP",
-    "minRangeVal": 453,
+    "rangeText": "452–454 km WLTP",
+    "minRangeVal": 452,
     "maxRangeVal": 454,
     "batteryText": "58 kWh",
     "batteryType": "NMC",
@@ -20019,7 +20019,7 @@ const carsData = [
     "acceleration": "9,3 s",
     "dimensions": "4,374 × 1,860 × 1,488 m",
     "charging": "100 kW CC · 20–80 % en 32 min",
-    "description": "El Astra de cinco puertas 100 % eléctrico combina tracción delantera, 156 CV y 453–454 km WLTP en los acabados GS y Edition. Mide 4,37 m y tiene un maletero de 352 litros. Comparte plataforma EMP2 con el Peugeot E-308.",
+    "description": "El Astra de cinco puertas 100 % eléctrico combina tracción delantera, 156 CV y 452–454 km WLTP en los acabados GS y Edition. Mide 4,37 m y tiene un maletero de 352 litros. Comparte plataforma EMP2 con el Peugeot E-308.",
     "highlights": [
       "454 km WLTP en Edition",
       "4,37 m de longitud y cinco plazas",
@@ -20037,7 +20037,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios al contado del configurador de Opel España para Edition y GS, con IVA y sin financiación ni ayudas públicas."
+      "note": "Precios al contado sin financiación ni ayudas públicas, Opel España: Edition 35.700 € y GS 38.699,99 € (rango redondeado en catálogo)."
     },
     "chargingInfo": {
       "dcMax": "100 kW",
@@ -20047,7 +20047,7 @@ const carsData = [
       "v2l": "Hasta 3,6 kW con adaptador"
     },
     "warranty": {
-      "vehicle": "3 años",
+      "vehicle": "3 años; cobertura especial Opel hasta 8 años / 160.000 km sujeta a condiciones de mantenimiento",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
     },
@@ -20067,13 +20067,13 @@ const carsData = [
       },
       {
         "name": "GS",
-        "price": "38.700 €",
-        "priceValue": 38700,
+        "price": "38.699,99 €",
+        "priceValue": 38699.99,
         "battery": "58 kWh",
         "batteryType": "NMC",
         "power": "156 CV",
-        "range": "453 km WLTP",
-        "rangeValue": 453,
+        "range": "452 km WLTP",
+        "rangeValue": 452,
         "accel": "9,3 s",
         "charging": "100 kW CC · 20–80 % en 32 min",
         "weightKg": 1733
@@ -20146,8 +20146,8 @@ const carsData = [
       "https://www.media.stellantis.com/em-en/opel/press/hidden-in-plain-sight-shark-spotting-in-the-new-opel-astra"
     ],
     "dataStatus": {
-      "checkedAt": "05/12/2026",
-      "status": "Gama eléctrica MY26 en España. Peso de referencia del configurador para la motorización de 58 kWh. La capacidad nominal comercial de Opel es de 58 kWh y la química NMC está documentada por EV Database."
+      "checkedAt": "23/12/2026",
+      "status": "Edition y GS confirmados en el configurador español, autonomía y PVP al contado actualizados. La ficha MY26 indica 1.679 kg con conductor, frente a la referencia anterior del configurador de 1.733 kg; se conserva esta última para las configuraciones hasta aclararlo. Química NMC según EV Database."
     }
   },
   {
@@ -20190,7 +20190,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios al contado del configurador de Opel España para Edition y GS, con IVA y sin financiación ni ayudas públicas."
+      "note": "Precios al contado del configurador español tras seleccionar motor y acabado, 36.900 / 39.900 €, IVA incluido sin financiación ni ayudas públicas."
     },
     "chargingInfo": {
       "dcMax": "100 kW",
@@ -20200,7 +20200,7 @@ const carsData = [
       "v2l": "Hasta 3,6 kW con adaptador"
     },
     "warranty": {
-      "vehicle": "3 años",
+      "vehicle": "3 años; cobertura especial Opel hasta 8 años / 160.000 km sujeta a condiciones de mantenimiento",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
     },
@@ -20293,11 +20293,12 @@ const carsData = [
       "https://ev-database.org/car/3451/Opel-Astra-Sports-Tourer-Electric-58-kWh",
       "https://www.opel.es/mantenimiento-y-servicios/garantias-y-asistencia/garantias-del-fabricante.html",
       "https://www.opel.es/e-movilidad/coches-electricos.html",
-      "https://www.media.stellantis.com/em-en/opel/press/compact-comfort-the-standard-intelli-seats-in-the-new-opel-astra"
+      "https://www.media.stellantis.com/em-en/opel/press/compact-comfort-the-standard-intelli-seats-in-the-new-opel-astra",
+      "https://www.opel.es/coches/gama-astra/astra/sports-tourer/resumen.html"
     ],
     "dataStatus": {
-      "checkedAt": "05/12/2026",
-      "status": "Gama eléctrica MY26 en España. Peso de referencia del configurador para la motorización de 58 kWh. La capacidad nominal comercial de Opel es de 58 kWh y la química NMC está documentada por EV Database."
+      "checkedAt": "23/12/2026",
+      "status": "Edition y GS eléctricos MY26, PVP al contado y autonomías reconfirmados. La ficha oficial indica 1.785 kg con conductor en Edition y 1.679 kg en GS (dato de GS coincidente con 5 puertas); se conserva la referencia previa del configurador de 1.765 kg hasta resolver la discrepancia. Química NMC según EV Database."
     }
   },
   {
