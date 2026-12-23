@@ -10445,10 +10445,10 @@ const carsData = [
       "battery": "8 años / 160.000 km",
       "capacity": "70 %"
     },
-    "priceMin": 24706,
-    "priceMax": 32416,
-    "priceText": "24.706 - 32.416 €",
-    "rangeText": "327 - 370 km",
+    "priceMin": 25250,
+    "priceMax": 32960,
+    "priceText": "25.250–32.960 €",
+    "rangeText": "327–370 km",
     "minRangeVal": 327,
     "maxRangeVal": 370,
     "batteryText": "42 - 49 kWh",
@@ -10459,7 +10459,7 @@ const carsData = [
     "acceleration": "10,6 - 11,7 s",
     "dimensions": "3,83 × 1,61 × 1,58 m",
     "charging": "73 / 85 kW · 10-80% en 30 min",
-    "description": "El Hyundai INSTER es un SUV urbano 100% eléctrico de cuatro plazas que combina unas dimensiones exteriores compactas con un habitáculo sorprendentemente versátil. Dispone de dos capacidades de batería, 42 y 49 kWh, ofrece 370 km de autonomía WLTP y cuenta con tecnología de carga bidireccional V2L.",
+    "description": "El Hyundai INSTER es un eléctrico urbano de cuatro plazas con asientos traseros deslizantes. La gama MY27 combina dos baterías de 42 y 49 kWh con los acabados Klass, Maxx, Tecno, Lounge y Cross, incluida una versión Cross V2X. La autonomía WLTP anunciada es de 327 a 370 km según motorización.",
     "highlights": [
       "370 km de autonomía WLTP",
       "Interior flexible con asientos traseros deslizantes",
@@ -10483,7 +10483,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de tarifa 2026 con IVA, sin ayudas, descuentos promocionales ni financiación. Precios de referencia publicados; sujetos a revisión según tarifa oficial vigente."
+      "note": "PVP del configurador Hyundai España con IVA, antes de descuentos de campaña, financiación, ayudas y CAE. Consultado el 23/12/2026; no se aplica el precio promocional condicionado."
     },
     "chargingInfo": {
       "dcMax": "73 / 85 kW",
@@ -10495,8 +10495,8 @@ const carsData = [
     "trims": [
       {
         "name": "KLASS 42 kWh",
-        "price": "24.706 €",
-        "priceValue": 24706,
+        "price": "25.250 €",
+        "priceValue": 25250,
         "battery": "42 kWh",
         "batteryType": "NMC",
         "power": "71,1 kW (97 CV)",
@@ -10506,9 +10506,9 @@ const carsData = [
         "seats": 4
       },
       {
-        "name": "MAXX 42 kWh",
-        "price": "26.406 €",
-        "priceValue": 26406,
+        "name": "MAXX MY27 42 kWh",
+        "price": "27.150 €",
+        "priceValue": 27150,
         "battery": "42 kWh",
         "batteryType": "NMC",
         "power": "71,1 kW (97 CV)",
@@ -10518,61 +10518,49 @@ const carsData = [
         "seats": 4
       },
       {
-        "name": "MAXX 49 kWh 17\"",
-        "price": "28.066 €",
-        "priceValue": 28066,
+        "name": "TECNO MY27 49 kWh",
+        "price": "29.650 €",
+        "priceValue": 29650,
         "battery": "49 kWh",
         "batteryType": "NMC",
         "power": "84,5 kW (115 CV)",
-        "range": "360 km WLTP",
+        "range": "360–370 km WLTP (gama 49 kWh; cifra por acabado pendiente)",
         "rangeValue": 360,
         "accel": "10,6 s",
         "seats": 4
       },
       {
-        "name": "MAXX Cross 49 kWh",
-        "price": "29.215 €",
-        "priceValue": 29215,
+        "name": "LOUNGE MY27 49 kWh",
+        "price": "31.580 €",
+        "priceValue": 31580,
         "battery": "49 kWh",
         "batteryType": "NMC",
         "power": "84,5 kW (115 CV)",
-        "range": "360 km WLTP",
+        "range": "360–370 km WLTP (gama 49 kWh; cifra por acabado pendiente)",
         "rangeValue": 360,
         "accel": "10,6 s",
         "seats": 4
       },
       {
-        "name": "TECNO 49 kWh",
-        "price": "31.016 €",
-        "priceValue": 31016,
+        "name": "TECNO CROSS MY27 49 kWh",
+        "price": "32.210 €",
+        "priceValue": 32210,
         "battery": "49 kWh",
         "batteryType": "NMC",
         "power": "84,5 kW (115 CV)",
-        "range": "360 km WLTP",
+        "range": "360–370 km WLTP (gama 49 kWh; cifra por acabado pendiente)",
         "rangeValue": 360,
         "accel": "10,6 s",
         "seats": 4
       },
       {
-        "name": "TECNO 2C 49 kWh",
-        "price": "31.316 €",
-        "priceValue": 31316,
+        "name": "TECNO CROSS MY27 V2X 49 kWh",
+        "price": "32.960 €",
+        "priceValue": 32960,
         "battery": "49 kWh",
         "batteryType": "NMC",
         "power": "84,5 kW (115 CV)",
-        "range": "360 km WLTP",
-        "rangeValue": 360,
-        "accel": "10,6 s",
-        "seats": 4
-      },
-      {
-        "name": "TECNO Cross 49 kWh",
-        "price": "32.416 €",
-        "priceValue": 32416,
-        "battery": "49 kWh",
-        "batteryType": "NMC",
-        "power": "84,5 kW (115 CV)",
-        "range": "360 km WLTP",
+        "range": "360–370 km WLTP (gama 49 kWh; cifra por acabado pendiente)",
         "rangeValue": 360,
         "accel": "10,6 s",
         "seats": 4
@@ -10638,9 +10626,13 @@ const carsData = [
     },
     "brandUrl": "https://www.hyundai.com/es/es/modelos/inster.html",
     "dataStatus": {
-      "status": "Revisado",
-      "checkedAt": "08/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "PVP de las seis configuraciones actuales confirmado en el resumen del configurador oficial. El motor de 49 kWh anuncia 360–370 km WLTP; la cifra individual por nuevo acabado, peso, colores y galería siguen pendientes."
+    },
+    "sources": [
+      "https://www.hyundai.com/es/es/modelos/inster/configurador.html#/powertrain",
+      "https://www.hyundai.com/es/es/modelos/inster.html"
+    ]
   },
   {
     "id": 5,
@@ -19968,7 +19960,7 @@ const carsData = [
     "considerations": [
       "Los precios al contado y autonomías se refieren a las configuraciones consultadas en Opel Store España",
       "La ficha española de concesionario para el Extended Range MY26 C2 indica 14,2 s de 0 a 100 km/h",
-      "La versión Extended Range utiliza una batería NMC de 54 kWh, como el Citroën ë-C3 Aircross de autonomía extendida."
+      "La química LFP se documenta para ambas baterías en la tarifa técnica de Opel Polonia de noviembre de 2026 (la anterior ficha sueca discrepaba para la batería de 54 kWh)."
     ],
     "idealFor": [
       "Familias de hasta cinco personas",
@@ -20085,11 +20077,13 @@ const carsData = [
       "https://www.opel.de/content/dam/opel/germany/fahrzeuge/frontera/2026/05/Preisliste_Frontera-C2-260211-neu.pdf#page=17",
       "https://www.opel.es/e-movilidad/carga-y-autonomia.html",
       "https://www.opel.es/mantenimiento-y-servicios/garantias-y-asistencia/garantias-del-fabricante.html",
-      "https://testcoches.es/noticias/esta-es-la-autonomia-real-del-opel-frontera-enormes-diferencias-entre-versiones/"
+      "https://testcoches.es/noticias/esta-es-la-autonomia-real-del-opel-frontera-enormes-diferencias-entre-versiones/",
+      "https://cmsimages.carusseldwt.com/cms/downloads/PROD/PL/Opel/CARU_PLADMIN/5289a2cb-83d0-4ea4-b649-8899d5609174/cennik-Frontera-rp26-2026B-C2-12.11.26.pdf#page=20",
+      "https://assets.adac.de/image/upload/Autodatenbank/Autotest/AT6671-opel-frontera-electric-extended-range-ultimate/opel-frontera-electric-extended-range-ultimate.pdf#page=13"
     ],
     "dataStatus": {
-      "checkedAt": "06/12/2026",
-      "status": "Precios al contado, autonomías y tara de las configuraciones Edition y GS consultadas en Opel Store España. Química LFP en 44,2 kWh y NMC en 54 kWh."
+      "checkedAt": "23/12/2026",
+      "status": "Reconfirmados los cuatro precios al contado y autonomías de Edition y GS en Opel Store España. Química LFP en ambas según ficha técnica MY26 C2 de Opel Polonia de noviembre de 2026; una ficha anterior sueca indicaba NMC en 54 kWh. La galería queda pendiente de revisión."
     },
     "launchYear": 2024,
     "frunkText": "No dispone",
@@ -20110,7 +20104,7 @@ const carsData = [
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
     },
-    "batteryType": "LFP / NMC"
+    "batteryType": "LFP"
   },
   {
     "id": 117,
