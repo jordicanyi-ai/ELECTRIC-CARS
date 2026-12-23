@@ -7067,31 +7067,32 @@ const carsData = [
     "model": "Corsa Electric",
     "type": "Utilitario",
     "launchYear": 2023,
-    "priceMin": 27550,
-    "priceMax": 30950,
-    "priceText": "27.550–30.950 €",
+    "priceMin": 28250,
+    "priceMax": 38990,
+    "priceText": "28.250–38.990 €",
     "rangeText": "354–428 km WLTP",
     "minRangeVal": 354,
     "maxRangeVal": 428,
-    "batteryText": "50–51 kWh",
-    "batteryType": "Iones de litio",
-    "powerText": "136–156 CV",
+    "batteryText": "50–54,4 kWh",
+    "batteryType": "NMC",
+    "powerText": "136–281 CV",
     "trunk": 267,
     "frunkText": "No disponible",
     "seats": 5,
-    "acceleration": "8,1–8,7 s",
+    "acceleration": "5,5–8,7 s",
     "dimensions": "4,061 × 1,765 × 1,435 m",
     "charging": "100 kW CC · 20–80 % en unos 30 min",
-    "description": "Utilitario eléctrico de cinco plazas con el frontal Opel Vizor y 267 litros de maletero. La gama eléctrica convencional disponible en el configurador español combina el acabado Edition de 136 CV y el GS de 156 CV. Las dos versiones admiten carga rápida de 100 kW. El Corsa GSE es una variante deportiva específica.",
+    "description": "El Opel Corsa Electric es un utilitario de cinco plazas con 267 L de maletero. La gama española ofrece Edition de 136 CV, GS de 156 CV y GSE de 281 CV. Todas admiten recarga rápida de 100 kW. El deportivo GSE acelera de 0 a 100 km/h en 5,5 segundos e incorpora diferencial autoblocante, chasis específico y carga bidireccional V2L.",
     "highlights": [
       "Tamaño contenido para ciudad y desplazamientos diarios",
-      "Hasta 428 km WLTP en el GS configurado",
-      "Carga rápida de 100 kW en las dos versiones"
+      "428 km WLTP en el GS configurado",
+      "GSE de 281 CV, 0–100 km/h en 5,5 s",
+      "Carga rápida de 100 kW en las tres versiones"
     ],
     "considerations": [
       "Maletero de 267 litros y espacio trasero ajustado para uso familiar",
-      "El cargador trifásico de 11 kW y la bomba de calor son opcionales",
-      "La autonomía depende del equipamiento y las llantas"
+      "Cargador trifásico de 11 kW opcional en Edition/GS y de serie en GSE",
+      "La autonomía depende del equipamiento y las llantas; el GSE configurado declara 354 km WLTP frente a 368 km de la ficha técnica."
     ],
     "idealFor": [
       "Ciudad y uso diario",
@@ -7100,14 +7101,15 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios al contado del configurador oficial Opel España el 30/10/2026, con impuestos y descuentos comerciales. No se descuentan ayudas ni se utilizan precios financiados."
+      "note": "Precios al contado publicados por Opel Store España el 23/12/2026, con impuestos y descuentos comerciales, sin ayudas ni financiación. Edition 50 kWh anunciado entre motores no compatibles; GS y GSE seleccionados en el configurador."
     },
     "chargingInfo": {
       "dcMax": "100 kW",
-      "acMax": "7,4 kW de serie / 11 kW opcional",
+      "acMax": "7,4 kW (11 opcional) Edition/GS · 11 kW GSE",
       "fastChargeText": "20–80 % en unos 30 min",
       "connector": "CCS2 / Tipo 2",
-      "v2l": false
+      "v2l": true,
+      "note": "V2L de serie solo GSE según ficha técnica Opel"
     },
     "warranty": {
       "vehicle": "3 años; ampliable hasta 8 años / 160.000 km con mantenimiento en la red Opel y según condiciones",
@@ -7118,25 +7120,43 @@ const carsData = [
     "trims": [
       {
         "name": "Edition Electric 136",
-        "price": "27.550 €",
-        "priceValue": 27550,
+        "price": "28.250 €",
+        "priceValue": 28250,
         "battery": "50 kWh",
-        "batteryType": "Iones de litio",
+        "batteryType": "NMC",
         "power": "136 CV",
         "range": "354 km WLTP",
         "rangeValue": 354,
-        "accel": "8,7 s"
+        "accel": "8,7 s",
+        "weightKg": 1530,
+        "charging": "100 kW CC · 7,4 kW CA (11 opcional)"
       },
       {
         "name": "GS Electric 156",
-        "price": "30.950 €",
-        "priceValue": 30950,
-        "battery": "51 kWh",
-        "batteryType": "Iones de litio",
+        "price": "31.650 €",
+        "priceValue": 31650,
+        "battery": "54 kWh (51 útiles aprox.)",
+        "batteryType": "NMC",
         "power": "156 CV",
         "range": "428 km WLTP",
         "rangeValue": 428,
-        "accel": "8,1 s"
+        "accel": "8,1 s",
+        "weightKg": 1544,
+        "charging": "100 kW CC · 7,4 kW CA (11 opcional)"
+      },
+      {
+        "name": "GSE Electric 281",
+        "price": "38.990 €",
+        "priceValue": 38990,
+        "battery": "54,4 kWh (51 útiles aprox.)",
+        "batteryType": "NMC",
+        "power": "281 CV",
+        "range": "354 km WLTP (configurador)",
+        "rangeValue": 354,
+        "accel": "5,5 s",
+        "weightKg": 1629,
+        "charging": "100 kW CC · 11 kW CA · V2L",
+        "dimensions": "4.082 × 1.765 × 1.426 mm"
       }
     ],
     "colors": [
@@ -7163,6 +7183,10 @@ const carsData = [
       {
         "name": "Arktis White",
         "hex": "#F4F5F1"
+      },
+      {
+        "name": "Eukalyptus Green",
+        "hex": "#657B65"
       }
     ],
     "images": [
@@ -7190,14 +7214,20 @@ const carsData = [
     },
     "brandUrl": "https://www.opel.es/coches/gama-corsa/nuevo-corsa/resumen.html",
     "dataStatus": {
-      "status": "Gama actualizada con la versión GTi",
-      "checkedAt": "26/11/2026"
+      "checkedAt": "23/12/2026",
+      "status": "Gama actual de tres versiones: Edition, GS y GSE. Precios al contado y autonomías del configurador; química NMC según documentación técnica Opel República Checa, pesos con conductor según ficha española. Falta revisar galería y confirmar selección final del Edition."
     },
     "sources": [
       "https://store.opel.es/selector/configurable/corsa-berlina",
       "https://store.opel.es/selector/configurable/corsa-berlina/gs",
-      "https://www.opel.es/hub/datasheet/corsa-my26-es.html"
-    ]
+      "https://www.opel.es/hub/datasheet/corsa-my26-es.html",
+      "https://store.opel.es/selector/configurable/corsa-berlina/gse",
+      "https://www.media.stellantis.com/es-es/opel/press/nuevo-deportivo-compacto-listo-para-impresionar-opel-corsa-gse-ya-disponible-para-pedidos",
+      "https://www.opeldedek.cz/download/cenik-corsa.pdf#page=10",
+      "https://www.opel.es/e-movilidad/carga-y-autonomia.html"
+    ],
+    "weightKg": 1530,
+    "weightText": "1.530–1.629 kg (incluido conductor)"
   },
   {
     "id": 30,
