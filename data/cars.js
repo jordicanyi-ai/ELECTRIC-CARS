@@ -2669,8 +2669,8 @@ const carsData = [
     "type": "SUV urbano",
     "launchYear": 2026,
     "priceMin": 29450,
-    "priceMax": 45175,
-    "priceText": "29.450–45.175 €",
+    "priceMax": 44875,
+    "priceText": "29.450–44.875 €",
     "rangeText": "314–444 km",
     "minRangeVal": 314,
     "maxRangeVal": 444,
@@ -2711,7 +2711,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de tarifa españoles con IVA, sin ayudas, descuentos comerciales ni financiación. Referencia: tarifas de octubre de 2026 publicadas por Carwow y km77."
+      "note": "Seis PVP MY27 con cinco plazas contrastados en el configurador de concesionario oficial Ebro Garte, IVA incluido, sin ayudas ni financiación. Las tres referencias de cuatro plazas de octubre de 2026 no se han vuelto a confirmar."
     },
     "chargingInfo": {
       "dcMax": "119 kW (42,2 kWh) / 110 kW (61 kWh)",
@@ -2731,7 +2731,8 @@ const carsData = [
         "range": "315 km WLTP",
         "rangeValue": 315,
         "accel": "8,7 s",
-        "seats": 5
+        "seats": 5,
+        "weightKg": 1550
       },
       {
         "name": "Earth Standard Range",
@@ -2743,7 +2744,8 @@ const carsData = [
         "range": "314 km WLTP",
         "rangeValue": 314,
         "accel": "8,7 s",
-        "seats": 5
+        "seats": 5,
+        "weightKg": 1570
       },
       {
         "name": "Air Long Range",
@@ -2755,7 +2757,8 @@ const carsData = [
         "range": "444 km WLTP",
         "rangeValue": 444,
         "accel": "9,5 s",
-        "seats": 5
+        "seats": 5,
+        "weightKg": 1555
       },
       {
         "name": "Earth Long Range",
@@ -2767,12 +2770,13 @@ const carsData = [
         "range": "438 km WLTP",
         "rangeValue": 438,
         "accel": "9,5 s",
-        "seats": 5
+        "seats": 5,
+        "weightKg": 1575
       },
       {
         "name": "Earth Long Range 4 plazas",
-        "price": "37.875 €",
-        "priceValue": 37875,
+        "price": "37.875 € (ref. octubre)",
+        "priceValue": null,
         "battery": "61 kWh",
         "batteryType": "NMC",
         "power": "135 CV",
@@ -2791,12 +2795,13 @@ const carsData = [
         "range": "415 km WLTP",
         "rangeValue": 415,
         "accel": "9,7 s",
-        "seats": 5
+        "seats": 5,
+        "weightKg": 1590
       },
       {
         "name": "GT-Line Long Range 4 plazas",
-        "price": "42.175 €",
-        "priceValue": 42175,
+        "price": "42.175 € (ref. octubre)",
+        "priceValue": null,
         "battery": "61 kWh",
         "batteryType": "NMC",
         "power": "135 CV",
@@ -2815,12 +2820,13 @@ const carsData = [
         "range": "415 km WLTP",
         "rangeValue": 415,
         "accel": "9,7 s",
-        "seats": 5
+        "seats": 5,
+        "weightKg": 1590
       },
       {
         "name": "Black Line Long Range 4 plazas",
-        "price": "45.175 €",
-        "priceValue": 45175,
+        "price": "45.175 € (ref. octubre)",
+        "priceValue": null,
         "battery": "61 kWh",
         "batteryType": "NMC",
         "power": "135 CV",
@@ -2889,9 +2895,16 @@ const carsData = [
     },
     "brandUrl": "https://www.kia.com/es/modelos/ev2/",
     "dataStatus": {
-      "status": "8 fotografías verificadas; pendiente de verificar los colores por acabado",
-      "checkedAt": "31/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Seis precios y autonomías MY27 de cinco plazas contrastados; las configuraciones de cuatro plazas tienen precio de octubre pendiente de reconfirmación. Pesos mínimos de catálogo español por llanta; el catálogo difiere ligeramente del concesionario en Standard Range (317/308 frente a 315/314 km) y la web anuncia 453 km máximos Long Range. Colores por acabado pendientes."
+    },
+    "weightKg": 1550,
+    "sources": [
+      "https://www.ebrogarte.com/coches/nuevos/kia/ev2/electrico/standard-range-air/2026/1000506162/",
+      "https://www.kia.com/content/dam/kwcms/kme/es/es/assets/contents/catalogos/ev2/Catalogo_EV2_MY27.pdf#page=20",
+      "https://www.kia.com/es/concesionarios/armotors-quadisarmotors/todo-sobre-kia/noticias/evento/kia-ev2-presentacio-exclusiva-quadis-armotors-la-maquinista/",
+      "https://www.kia.com/es/todo-sobre-kia/territorio-kia/viajes-y-estilo-de-vida/ventajas-propietario-kia/"
+    ]
   },
   {
     "id": 54,
@@ -3408,11 +3421,11 @@ const carsData = [
     "model": "PV5 Passenger",
     "type": "Furgoneta / Monovolumen",
     "launchYear": 2025,
-    "priceMin": 37948,
-    "priceMax": 46448,
-    "priceText": "37.948–46.448 €",
-    "rangeText": "295–412 km",
-    "minRangeVal": 295,
+    "priceMin": 38755,
+    "priceMax": 48145,
+    "priceText": "38.755–48.145 €",
+    "rangeText": "290–412 km",
+    "minRangeVal": 290,
     "maxRangeVal": 412,
     "batteryText": "51,5–71,2 kWh",
     "batteryType": "NMC",
@@ -3423,16 +3436,17 @@ const carsData = [
     "acceleration": "10,7–12,8 s",
     "dimensions": "4,70 × 1,90 × 1,92 m",
     "charging": "CC 150 kW · 10–80 % en 30 min",
-    "description": "Monovolumen eléctrico con versión de cinco plazas y configuración de siete plazas anunciada para el año modelo 2027. Dos opciones de batería y puertas laterales correderas.",
+    "description": "Monovolumen eléctrico con cinco o siete plazas en la gama MY27, dos opciones de batería y puertas laterales correderas. Tiene 1.320–1.330 litros de equipaje con cinco plazas, según medición, y 350 litros con tres filas en la configuración anunciada.",
     "highlights": [
-      "Cinco plazas y opción de siete plazas (año modelo 2027)",
-      "Hasta 412 km WLTP",
-      "Baterías de 51,5 y 71,2 kWh"
+      "Cinco o siete plazas en el año modelo 2027",
+      "412 km WLTP en Long Range de cinco plazas",
+      "Baterías NMC de 51,5 y 71,2 kWh",
+      "Maletero de 1.320–1.330 litros con cinco plazas según medición"
     ],
     "considerations": [
       "Precios de tarifa con IVA y sin ayudas; confirmar disponibilidad y equipamiento por acabado",
-      "Las autonomías dependen de batería y configuración",
-      "Versión de 7 plazas anunciada con 390 km WLTP; precio para España aún sin verificar. Los precios mostrados corresponden a versiones de 5 plazas."
+      "Las versiones de siete plazas homologan 290 km (Medium Range) o 397 km (Long Range) según el concesionario oficial; las de cinco plazas 295/412 km.",
+      "Peso exacto y aceleración de las versiones de siete plazas pendientes."
     ],
     "idealFor": [
       "Familias",
@@ -3441,68 +3455,139 @@ const carsData = [
     "warranty": {
       "vehicle": "7 años / 150.000 km",
       "battery": "8 años / 160.000 km",
-      "capacity": "70 % mínimo de capacidad original"
+      "capacity": "80 % a 5 años/100.000 km; 70 % a 8 años/160.000 km",
+      "source": "https://www.kia.com/es/todo-sobre-kia/territorio-kia/viajes-y-estilo-de-vida/ventajas-propietario-kia/"
     },
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Tarifa octubre 2026 publicada sin IVA (Fleetdata vía etiqueta0); importes calculados con IVA del 21 %, redondeados al euro, sin descuentos ni ayudas."
+      "note": "Nueve PVP MY27 publicados por concesionario oficial Ebro Garte, IVA incluido, sin ayudas ni financiación, sin opciones."
     },
     "trims": [
       {
-        "name": "Essential 51,5 kWh",
-        "price": "37.948 €",
-        "priceValue": 37948,
+        "name": "Essential 51,5 kWh · 5 plazas",
+        "price": "38.755 €",
+        "priceValue": 38755,
         "battery": "51,5 kWh",
         "batteryType": "NMC",
         "power": "122 CV",
         "range": "295 km WLTP",
         "rangeValue": 295,
-        "accel": "12,8 s"
+        "seats": 5,
+        "accel": "12,8 s",
+        "weightKg": 1990
       },
       {
-        "name": "Plus 51,5 kWh",
-        "price": "39.447 €",
-        "priceValue": 39447,
+        "name": "Essential 51,5 kWh · 7 plazas",
+        "price": "40.765 €",
+        "priceValue": 40765,
+        "battery": "51,5 kWh",
+        "batteryType": "NMC",
+        "power": "122 CV",
+        "range": "290 km WLTP",
+        "rangeValue": 290,
+        "seats": 7,
+        "accel": "Pendiente de confirmar"
+      },
+      {
+        "name": "Essential 71,2 kWh · 5 plazas",
+        "price": "42.755 €",
+        "priceValue": 42755,
+        "battery": "71,2 kWh",
+        "batteryType": "NMC",
+        "power": "163 CV",
+        "range": "412 km WLTP",
+        "rangeValue": 412,
+        "seats": 5,
+        "accel": "10,7 s",
+        "weightKg": 2070
+      },
+      {
+        "name": "Essential 71,2 kWh · 7 plazas",
+        "price": "44.765 €",
+        "priceValue": 44765,
+        "battery": "71,2 kWh",
+        "batteryType": "NMC",
+        "power": "163 CV",
+        "range": "397 km WLTP",
+        "rangeValue": 397,
+        "seats": 7,
+        "accel": "Pendiente de confirmar"
+      },
+      {
+        "name": "Plus 51,5 kWh · 5 plazas",
+        "price": "40.255 €",
+        "priceValue": 40255,
         "battery": "51,5 kWh",
         "batteryType": "NMC",
         "power": "122 CV",
         "range": "295 km WLTP",
         "rangeValue": 295,
-        "accel": "12,8 s"
+        "seats": 5,
+        "accel": "12,8 s",
+        "weightKg": 1990
       },
       {
-        "name": "Essential 71,2 kWh",
-        "price": "41.948 €",
-        "priceValue": 41948,
+        "name": "Plus 51,5 kWh · 7 plazas",
+        "price": "41.755 €",
+        "priceValue": 41755,
+        "battery": "51,5 kWh",
+        "batteryType": "NMC",
+        "power": "122 CV",
+        "range": "290 km WLTP",
+        "rangeValue": 290,
+        "seats": 7,
+        "accel": "Pendiente de confirmar"
+      },
+      {
+        "name": "Plus 71,2 kWh · 5 plazas",
+        "price": "45.155 €",
+        "priceValue": 45155,
         "battery": "71,2 kWh",
         "batteryType": "NMC",
         "power": "163 CV",
         "range": "412 km WLTP",
         "rangeValue": 412,
-        "accel": "10,7 s"
+        "seats": 5,
+        "accel": "10,7 s",
+        "weightKg": 2070
       },
       {
-        "name": "Plus 71,2 kWh",
-        "price": "44.348 €",
-        "priceValue": 44348,
+        "name": "Plus 71,2 kWh · 7 plazas",
+        "price": "45.755 €",
+        "priceValue": 45755,
+        "battery": "71,2 kWh",
+        "batteryType": "NMC",
+        "power": "163 CV",
+        "range": "397 km WLTP",
+        "rangeValue": 397,
+        "seats": 7,
+        "accel": "Pendiente de confirmar"
+      },
+      {
+        "name": "Elite 71,2 kWh · 5 plazas",
+        "price": "47.255 €",
+        "priceValue": 47255,
         "battery": "71,2 kWh",
         "batteryType": "NMC",
         "power": "163 CV",
         "range": "412 km WLTP",
         "rangeValue": 412,
-        "accel": "10,7 s"
+        "seats": 5,
+        "accel": "10,7 s",
+        "weightKg": 2070
       },
       {
-        "name": "Elite 71,2 kWh",
-        "price": "46.448 €",
-        "priceValue": 46448,
+        "name": "Elite 71,2 kWh · 7 plazas",
+        "price": "48.145 €",
+        "priceValue": 48145,
         "battery": "71,2 kWh",
         "batteryType": "NMC",
         "power": "163 CV",
-        "range": "412 km WLTP",
-        "rangeValue": 412,
-        "accel": "10,7 s"
+        "range": "397 km WLTP",
+        "rangeValue": 397,
+        "seats": 7,
+        "accel": "Pendiente de confirmar"
       }
     ],
     "colors": [
@@ -3570,9 +3655,24 @@ const carsData = [
     },
     "brandUrl": "https://www.kia.com/es/pbv/vehiculos/pv5-passenger/descubrelo/",
     "dataStatus": {
-      "status": "Ficha técnica y galería revisadas; precios de tarifa octubre 2026 con IVA sin ayudas",
-      "checkedAt": "31/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Nueve tarifas MY27 y autonomía por configuración contrastadas en concesionario oficial; pesos mínimos de referencia catálogo español MY26 para cinco plazas. Peso y aceleración de siete plazas, colores por acabado pendientes."
+    },
+    "weightKg": 1990,
+    "chargingInfo": {
+      "dcMax": "150 kW",
+      "acMax": "11 kW",
+      "fastChargeText": "10–80 % en 30 min",
+      "connector": "CCS2",
+      "v2l": "Según acabado"
+    },
+    "sources": [
+      "https://www.ebrogarte.com/coches/nuevos/kia/pv5-passenger/electrico/passenger-l2h1-122cv-medium-range-essential/2025/1000471054/",
+      "https://www.kia.com/content/dam/kwcms/kme/es/es/assets/contents/catalogos/pbv/Catalogo_PV5Passenger_MY26.pdf",
+      "https://www.kia.com/es/pbv/vehiculos/pv5-passenger/descubrelo/",
+      "https://worldwide.kia.com/en/newsroom/view/?id=160999",
+      "https://www.kia.com/es/todo-sobre-kia/territorio-kia/viajes-y-estilo-de-vida/ventajas-propietario-kia/"
+    ]
   },
   {
     "id": 51,
@@ -3599,7 +3699,8 @@ const carsData = [
     "highlights": [
       "4.420 litros de volumen de carga",
       "Acceso trasero bajo de 419 mm",
-      "Baterías de 51,5 y 71,2 kWh"
+      "Baterías de 51,5 y 71,2 kWh",
+      "Carga útil de 790 kg (51,5 kWh) o 690 kg (71,2 kWh) según catálogo español"
     ],
     "considerations": [
       "Precios de tarifa con IVA y sin ayudas; confirmar disponibilidad y equipamiento por acabado",
@@ -3612,12 +3713,13 @@ const carsData = [
     "warranty": {
       "vehicle": "7 años / 150.000 km",
       "battery": "8 años / 160.000 km",
-      "capacity": "70 % mínimo de capacidad original"
+      "capacity": "80 % a 5 años/100.000 km; 70 % a 8 años/160.000 km según catálogo MY26",
+      "source": "https://www.kia.com/content/dam/kwcms/kme/es/es/assets/contents/catalogos/pbv/Catalogo_PV5Cargo_MY26.pdf"
     },
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Tarifa octubre 2026 publicada sin IVA (Fleetdata vía etiqueta0); importes calculados con IVA del 21 %, redondeados al euro, sin descuentos ni ayudas."
+      "note": "Tarifa octubre 2026 publicada sin IVA (Fleetdata vía etiqueta0); importes calculados con IVA del 21 %, redondeados al euro, sin descuentos ni ayudas. Vigencia actual no confirmada: el configurador Kia publica precio promocional condicionado a entrega de usado y sin IVA; no se ha utilizado."
     },
     "trims": [
       {
@@ -3629,7 +3731,8 @@ const carsData = [
         "power": "122 CV",
         "range": "297 km WLTP",
         "rangeValue": 297,
-        "accel": "16,2 s"
+        "accel": "16,2 s",
+        "weightKg": 1840
       },
       {
         "name": "Plus 51,5 kWh",
@@ -3640,7 +3743,8 @@ const carsData = [
         "power": "122 CV",
         "range": "297 km WLTP",
         "rangeValue": 297,
-        "accel": "16,2 s"
+        "accel": "16,2 s",
+        "weightKg": 1840
       },
       {
         "name": "Essential 71,2 kWh",
@@ -3651,7 +3755,8 @@ const carsData = [
         "power": "163 CV",
         "range": "416 km WLTP",
         "rangeValue": 416,
-        "accel": "12,4 s"
+        "accel": "12,4 s",
+        "weightKg": 1855
       },
       {
         "name": "Plus 71,2 kWh",
@@ -3662,7 +3767,8 @@ const carsData = [
         "power": "163 CV",
         "range": "416 km WLTP",
         "rangeValue": 416,
-        "accel": "12,4 s"
+        "accel": "12,4 s",
+        "weightKg": 1855
       },
       {
         "name": "Elite 71,2 kWh",
@@ -3673,7 +3779,8 @@ const carsData = [
         "power": "163 CV",
         "range": "416 km WLTP",
         "rangeValue": 416,
-        "accel": "12,4 s"
+        "accel": "12,4 s",
+        "weightKg": 1855
       }
     ],
     "colors": [
@@ -3729,9 +3836,22 @@ const carsData = [
     },
     "brandUrl": "https://www.kia.com/es/pbv/vehiculos/pv5-cargo/discover/",
     "dataStatus": {
-      "status": "Ficha técnica y galería revisadas; precios de tarifa octubre 2026 con IVA sin ayudas",
-      "checkedAt": "31/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Ficha técnica MY26 española confirma química NMC, pesos en vacío y carga útil. Tarifas octubre conservadas como referencia; tarifa al contado actual sin entrega de usado pendiente, así como colores y combinaciones exactas."
+    },
+    "weightKg": 1840,
+    "chargingInfo": {
+      "dcMax": "150 kW",
+      "acMax": "11 kW",
+      "fastChargeText": "10–80 % en 30 min",
+      "connector": "CCS2",
+      "v2l": "Plus y Elite"
+    },
+    "sources": [
+      "https://www.kia.com/content/dam/kwcms/kme/es/es/assets/contents/catalogos/pbv/Catalogo_PV5Cargo_MY26.pdf",
+      "https://www.kia.com/es/pbv/vehiculos/pv5-cargo/descubrelo/",
+      "https://www.kia.com/es/quiero-un-kia/configurador/"
+    ]
   },
   {
     "type": "Furgoneta / Monovolumen",
@@ -6163,7 +6283,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de tarifa por versión con IVA, sin ayudas públicas ni financiación, según listado español consultado el 30/10/2026. Precios comerciales al contado pueden ser inferiores. Fuente: carwow.es/kia/ev9; confirmar tarifa en concesionario."
+      "note": "PVP MY27 de GT-Line AWD 7/6 plazas (86.545/87.645 €) contrastados en concesionario oficial Ebro Garte, IVA incluido, sin ayudas ni financiación. Otras versiones conservan la referencia de octubre de 2026; no se ha confirmado su disponibilidad actual."
     },
     "images": [
       "img/cars/kia-ev9/kia-ev9_01.webp",
@@ -6189,23 +6309,23 @@ const carsData = [
       "note": "Kia es un fabricante surcoreano de automóviles que forma parte de Hyundai Motor Group."
     },
     "dataStatus": {
-      "status": "Revisado con PVP de tarifa; autonomía por acabado pendiente de desglose",
-      "checkedAt": "30/10/2026"
+      "checkedAt": "23/12/2026",
+      "status": "Dos GT-Line MY27 confirmados con 505 km WLTP; pesos publicados 2.569–2.585 kg. Air, Earth y GT: precios y autonomía de octubre como referencia sin disponibilidad actual confirmada. Colores y peso por plazas pendientes."
     },
     "id": 37,
     "brand": "Kia",
     "model": "EV9",
     "launchYear": 2023,
-    "priceMin": 66475,
-    "priceMax": 95605,
-    "priceText": "66.475–95.605 €",
-    "rangeText": "443–563 km",
-    "minRangeVal": 443,
-    "maxRangeVal": 563,
+    "priceMin": 86545,
+    "priceMax": 87645,
+    "priceText": "86.545–87.645 €",
+    "rangeText": "505 km (GT-Line actual)",
+    "minRangeVal": 505,
+    "maxRangeVal": 505,
     "batteryText": "76,1 / 99,8 kWh",
     "powerText": "204–509 CV",
     "trunk": 333,
-    "seats": 7,
+    "seats": "6–7",
     "acceleration": "4,6 s–8,2 s",
     "dimensions": "5,015 × 1,980 × 1,780 m (según versión)",
     "charging": "10–80 % en aprox. 24 min (condiciones óptimas)",
@@ -6220,7 +6340,8 @@ const carsData = [
       "Algunas configuraciones tienen seis plazas: confirmar por acabado",
       "Los precios de tarifa pueden diferir de las ofertas comerciales al contado",
       "Autonomía y maletero cambian según versión y asientos",
-      "PVP de tarifa sin ayudas; las ofertas comerciales al contado pueden ser distintas"
+      "PVP de tarifa sin ayudas; las ofertas comerciales al contado pueden ser distintas",
+      "Sólo GT-Line AWD de 6/7 plazas figura en el configurador de concesionario MY27 consultado; otras versiones son referencias históricas con disponibilidad pendiente."
     ],
     "idealFor": [
       "Familias numerosas",
@@ -6229,14 +6350,14 @@ const carsData = [
     "warranty": {
       "vehicle": "7 años / 150.000 km",
       "battery": "8 años / 160.000 km",
-      "capacity": "70 %",
-      "source": "https://www.kia.com/es/kia-service/ev-services/mantenimiento-ev-kia/"
+      "capacity": "80 % a 5 años/100.000 km; 70 % a 8 años/160.000 km (MY26 en adelante)",
+      "source": "https://www.kia.com/es/todo-sobre-kia/territorio-kia/viajes-y-estilo-de-vida/ventajas-propietario-kia/"
     },
     "trims": [
       {
         "name": "Air RWD 76,1 kWh · 7 plazas",
-        "price": "66.475 €",
-        "priceValue": 66475,
+        "price": "66.475 € (ref. octubre)",
+        "priceValue": null,
         "battery": "76,1 kWh",
         "batteryType": "NMC",
         "power": "218 CV",
@@ -6245,8 +6366,8 @@ const carsData = [
       },
       {
         "name": "Earth RWD 99,8 kWh · 7 plazas",
-        "price": "74.475 €",
-        "priceValue": 74475,
+        "price": "74.475 € (ref. octubre)",
+        "priceValue": null,
         "battery": "99,8 kWh",
         "batteryType": "NMC",
         "power": "204 CV",
@@ -6255,8 +6376,8 @@ const carsData = [
       },
       {
         "name": "Earth AWD 99,8 kWh · 7 plazas",
-        "price": "77.475 €",
-        "priceValue": 77475,
+        "price": "77.475 € (ref. octubre)",
+        "priceValue": null,
         "battery": "99,8 kWh",
         "batteryType": "NMC",
         "power": "385 CV",
@@ -6285,8 +6406,8 @@ const carsData = [
       },
       {
         "name": "GT AWD 99,8 kWh · 7 plazas",
-        "price": "94.505 €",
-        "priceValue": 94505,
+        "price": "94.505 € (ref. octubre)",
+        "priceValue": null,
         "battery": "99,8 kWh",
         "batteryType": "NMC",
         "power": "509 CV",
@@ -6295,8 +6416,8 @@ const carsData = [
       },
       {
         "name": "GT AWD 99,8 kWh · 6 plazas",
-        "price": "95.605 €",
-        "priceValue": 95605,
+        "price": "95.605 € (ref. octubre)",
+        "priceValue": null,
         "battery": "99,8 kWh",
         "batteryType": "NMC",
         "power": "509 CV",
@@ -6341,8 +6462,11 @@ const carsData = [
     "brandUrl": "https://www.kia.com/es/modelos/ev9/descubrelo/",
     "sources": [
       "https://www.kia.com/es/modelos/ev9/especificaciones/",
-      "https://www.carwow.es/kia/ev9"
-    ]
+      "https://www.carwow.es/kia/ev9",
+      "https://www.ebrogarte.com/coches/nuevos/kia/ev9/electrico/99-8kwh-283kw-awd-gt-line-7-plazas/2023/1000402530/",
+      "https://www.kia.com/es/todo-sobre-kia/territorio-kia/viajes-y-estilo-de-vida/ventajas-propietario-kia/"
+    ],
+    "weightKg": 2569
   },
   {
     "id": 35,
@@ -12413,8 +12537,8 @@ const carsData = [
     },
     "brandUrl": "https://www.kia.com/es/pbv/vehiculos/kia-pv7/",
     "dataStatus": {
-      "status": "Presentado; datos preliminares de Kia, lanzamiento europeo previsto para segundo semestre de 2027",
-      "checkedAt": "05/11/2026"
+      "checkedAt": "23/12/2026",
+      "status": "Presentación oficial global confirma arquitectura 800 V, 96,2 kWh y hasta 200 kW. No figura en configurador español; fecha prevista segundo semestre 2027 según anuncio previo, precio y homologación pendientes. La marca también menciona AWD; disponibilidad por carrocería no confirmada."
     },
     "warranty": {
       "vehicle": "Pendiente de confirmación para PV7 en España",
@@ -12422,7 +12546,7 @@ const carsData = [
       "capacity": "Por confirmar"
     },
     "model": "PV7 Passenger",
-    "seats": 9,
+    "seats": "7–9",
     "trunk": null,
     "description": "El KIA PV7 Passenger es un monovolumen eléctrico de gran formato con configuraciones de 7, 8 o 9 plazas previstas en Europa, suelo plano y asientos modulares. Ofrece dos baterías de 71,5 y 96,2 kWh y arquitectura eléctrica de 800 V. Su llegada europea está prevista para la segunda mitad de 2027.",
     "highlights": [
@@ -12436,7 +12560,8 @@ const carsData = [
       "Precio y autonomía WLTP definitivos pendientes",
       "Las configuraciones y equipamientos pueden variar en España",
       "Maletero no comunicado oficialmente",
-      "No disponible actualmente en España"
+      "No disponible actualmente en España",
+      "Kia ha mencionado tracción total en la presentación global; configuraciones españolas pendientes."
     ],
     "idealFor": [
       "Transporte de pasajeros",
@@ -12467,7 +12592,11 @@ const carsData = [
         "accel": "No anunciada"
       }
     ],
-    "id": 68
+    "id": 68,
+    "sources": [
+      "https://www.kia.com/es/pbv/vehiculos/kia-pv7/",
+      "https://worldwide.kia.com/en/vehicle/vehicle-stories/pv7-world-premiere"
+    ]
   },
   {
     "brand": "Kia",
@@ -12476,7 +12605,7 @@ const carsData = [
     "priceMin": null,
     "priceMax": null,
     "priceText": "No disponible en España",
-    "rangeText": "Más de 460 km WLTP (objetivo provisional, Cargo Long Range)",
+    "rangeText": "Aprox. 460 km (objetivo provisional, Cargo Long Range)",
     "minRangeVal": null,
     "maxRangeVal": null,
     "batteryText": "71,5–96,2 kWh",
@@ -12536,8 +12665,8 @@ const carsData = [
     },
     "brandUrl": "https://www.kia.com/es/pbv/vehiculos/kia-pv7/",
     "dataStatus": {
-      "status": "Presentado; datos preliminares de Kia, lanzamiento europeo previsto para segundo semestre de 2027",
-      "checkedAt": "05/11/2026"
+      "checkedAt": "23/12/2026",
+      "status": "Presentación oficial global confirma arquitectura 800 V, 96,2 kWh y hasta 200 kW. No figura en configurador español; fecha prevista segundo semestre 2027 según anuncio previo, precio y homologación pendientes. La marca también menciona AWD; disponibilidad por carrocería no confirmada."
     },
     "warranty": {
       "vehicle": "Pendiente de confirmación para PV7 en España",
@@ -12547,7 +12676,7 @@ const carsData = [
     "model": "PV7 Cargo",
     "seats": 3,
     "trunk": 6100,
-    "description": "El KIA PV7 Cargo es una furgoneta eléctrica profesional con baterías de 71,5 y 96,2 kWh, arquitectura de 800 V y tracción delantera. La carrocería Long anuncia 6,1 m³ de carga, mientras que la High Roof llega a 8,0 m³. El Cargo Long Range tiene un objetivo de autonomía superior a 460 km WLTP, aún pendiente de homologación. Lanzamiento europeo previsto para la segunda mitad de 2027.",
+    "description": "El KIA PV7 Cargo es una furgoneta eléctrica profesional con baterías de 71,5 y 96,2 kWh, arquitectura de 800 V y tracción delantera. La carrocería Long anuncia 6,1 m³ de carga, mientras que la High Roof llega a 8,0 m³. El Cargo Long Range tiene un objetivo de autonomía de aproximadamente 460 km, aún pendiente de homologación. Lanzamiento europeo previsto para la segunda mitad de 2027.",
     "highlights": [
       "6.100 litros de carga en Cargo Long; 8.000 litros en High Roof",
       "Hasta 1.165 kg de carga útil en Long; 1.200 kg en Compact",
@@ -12557,9 +12686,10 @@ const carsData = [
     ],
     "considerations": [
       "8.000 litros corresponde a High Roof, no a Long",
-      "Más de 460 km WLTP es un objetivo provisional del Cargo Long Range",
+      "Aproximadamente 460 km es un objetivo preliminar, no homologación definitiva.",
       "Precio y homologación definitivos pendientes",
-      "No disponible actualmente en España"
+      "No disponible actualmente en España",
+      "Kia ha mencionado tracción total en la presentación global; configuraciones españolas pendientes."
     ],
     "idealFor": [
       "Reparto y logística",
@@ -12590,7 +12720,11 @@ const carsData = [
         "accel": "No anunciada"
       }
     ],
-    "id": 69
+    "id": 69,
+    "sources": [
+      "https://www.kia.com/es/pbv/vehiculos/kia-pv7/",
+      "https://worldwide.kia.com/en/vehicle/vehicle-stories/pv7-world-premiere"
+    ]
   },
   {
     "id": 71,
