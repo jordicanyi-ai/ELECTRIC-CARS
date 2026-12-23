@@ -2409,31 +2409,31 @@ const carsData = [
     "type": "Compacto",
     "launchYear": 2026,
     "priceMin": 25490,
-    "priceMax": 30900,
-    "priceText": "25.490–30.900 €",
-    "rangeText": "325–418 km",
+    "priceMax": 30990,
+    "priceText": "25.490–30.990 €",
+    "rangeText": "325–416 km",
     "minRangeVal": 325,
-    "maxRangeVal": 418,
-    "batteryText": "43–54 kWh",
-    "batteryType": "LFP (confirmar química exacta por versión)",
-    "powerText": "149 CV",
-    "trunk": 500,
+    "maxRangeVal": 416,
+    "batteryText": "42,8–53,9 kWh",
+    "batteryType": "LFP",
+    "powerText": "150–160 CV",
+    "trunk": 577,
     "frunkText": "No confirmado",
     "seats": 5,
-    "acceleration": "9,6 s",
+    "acceleration": "9,5–9,6 s",
     "dimensions": "4,395 × 1,842 × 1,549 m",
-    "charging": "CC, 82 kW; 10–80 % en 28 min",
-    "description": "El MG4 Urban es un compacto eléctrico de cinco plazas orientado al uso familiar, con un maletero de más de 500 litros y una autonomía WLTP de 325 a 418 km. Es un modelo distinto del MG4 EV 2026.",
+    "charging": "82–87 kW CC; 28–30 min (10–80 %)",
+    "description": "El MG4 Urban es un compacto eléctrico de cinco plazas con 568–577 litros de maletero (incluidos 98 L bajo el suelo, medido hasta el techo) y una autonomía WLTP de 325 a 416 km. Modelo distinto del MG4 EV 2026.",
     "highlights": [
       "Precio de tarifa desde 25.490 € sin ayudas ni descuentos",
-      "Maletero de más de 500 litros",
+      "Maletero de 568–577 L hasta el techo, incluidos 98 L bajo el suelo",
       "Cinco plazas y 4,395 metros de longitud",
       "Pantalla central de 12,8 pulgadas y conectividad inalámbrica Apple CarPlay y Android Auto",
       "Bomba de calor, función V2L y cinco estrellas Euro NCAP"
     ],
     "considerations": [
       "Autonomía de 325 km WLTP en la batería de acceso",
-      "Potencia de carga rápida de 82 kW",
+      "Carga rápida de 82 kW en 43 kWh y 87 kW en 54 kWh",
       "No confundir con el MG4 EV, que es otro modelo",
       "La versión con batería semisólida fue anunciada para finales de 2026, pero no se incluye sin precio oficial"
     ],
@@ -2451,41 +2451,57 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Tarifas oficiales MG España anunciadas el 28/04/2026, con IVA, sin ayudas, descuentos comerciales ni financiación. No confundir con el precio publicitario de 16.790 € condicionado."
+      "note": "PVP vigente del configurador MG España (43 kWh) y concesionario oficial Grupo Autovidal (las tres versiones), con IVA, sin descuentos, ayudas ni financiación."
     },
     "chargingInfo": {
-      "dcMax": "82 kW",
-      "acMax": "Consultar ficha por versión",
-      "fastChargeText": "10–80 % en 28 min",
-      "connector": "CCS2"
+      "dcMax": "82–87 kW",
+      "acMax": "11 kW",
+      "fastChargeText": "10–80 % en 28 min (43 kWh) o 30 min (54 kWh)",
+      "connector": "CCS2",
+      "v2l": true
     },
     "trims": [
       {
         "name": "Comfort 43 kWh",
         "price": "25.490 €",
         "priceValue": 25490,
-        "battery": "43 kWh",
-        "power": "149 CV",
+        "battery": "42,8 kWh (41,9 útiles)",
+        "power": "150 CV (110 kW)",
         "range": "325 km WLTP",
-        "rangeValue": 325
+        "rangeValue": 325,
+        "batteryType": "LFP",
+        "weightKg": 1460,
+        "accel": "9,6 s",
+        "charging": "82 kW CC; 11 kW CA; 28 min 10–80 %",
+        "trunk": "577 L (incluye 98 L bajo suelo)"
       },
       {
         "name": "Comfort 54 kWh",
-        "price": "27.900 €",
-        "priceValue": 27900,
-        "battery": "54 kWh",
-        "power": "149 CV",
-        "range": "418 km WLTP",
-        "rangeValue": 418
+        "price": "27.990 €",
+        "priceValue": 27990,
+        "battery": "53,9 kWh (52,8 útiles)",
+        "power": "160 CV (118 kW)",
+        "range": "416 km WLTP",
+        "rangeValue": 416,
+        "batteryType": "LFP",
+        "weightKg": 1520,
+        "accel": "9,5 s",
+        "charging": "87 kW CC; 11 kW CA; 30 min 10–80 %",
+        "trunk": "577 L (incluye 98 L bajo suelo)"
       },
       {
         "name": "Premium 54 kWh",
-        "price": "30.900 €",
-        "priceValue": 30900,
-        "battery": "54 kWh",
-        "power": "149 CV",
-        "range": "418 km WLTP",
-        "rangeValue": 418
+        "price": "30.990 €",
+        "priceValue": 30990,
+        "battery": "53,9 kWh (52,8 útiles)",
+        "power": "160 CV (118 kW)",
+        "range": "405 km WLTP",
+        "rangeValue": 405,
+        "batteryType": "LFP",
+        "weightKg": 1520,
+        "accel": "9,5 s",
+        "charging": "87 kW CC; 11 kW CA; 30 min 10–80 %",
+        "trunk": "568 L (incluye 98 L bajo suelo)"
       }
     ],
     "colors": [
@@ -2543,9 +2559,22 @@ const carsData = [
     },
     "brandUrl": "https://www.mgmotor.es/",
     "dataStatus": {
-      "status": "Precios y datos principales verificados con MG España; 8 fotos enlazadas y verificadas; 7 colores del catálogo español incorporados",
-      "checkedAt": "31/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Tres PVP verificados; autonomía, peso, química LFP, batería útil, potencia y carga según catálogo oficial. Maletero mide hasta techo e incluye 98 L bajo suelo. Colores vigentes y galería pendientes de sincronización, umbral garantía pendiente.",
+      "sources": [
+        "https://www.mgmotor.es/configurator/mg4-urban",
+        "https://www.mgmotor.es/model/mg4-urban",
+        "https://cdn.mgmotor.eu/files/Cata%CC%81logo_MG4-Urban_ES.pdf#page=34",
+        "https://autovidal.es/coches/nuevos/mg/mg4-ev-urban/electrico/54kwh-premium/2026/1000512183/"
+      ]
+    },
+    "weightText": "1.460–1.520 kg",
+    "sources": [
+      "https://www.mgmotor.es/configurator/mg4-urban",
+      "https://www.mgmotor.es/model/mg4-urban",
+      "https://cdn.mgmotor.eu/files/Cata%CC%81logo_MG4-Urban_ES.pdf#page=34",
+      "https://autovidal.es/coches/nuevos/mg/mg4-ev-urban/electrico/54kwh-premium/2026/1000512183/"
+    ]
   },
   {
     "id": 56,
@@ -2553,9 +2582,9 @@ const carsData = [
     "model": "MG4 EV",
     "type": "Compacto",
     "launchYear": 2026,
-    "priceMin": 37548,
-    "priceMax": 42048,
-    "priceText": "37.548–42.048 €",
+    "priceMin": 38190,
+    "priceMax": 42690,
+    "priceText": "38.190–42.690 €",
     "rangeText": "405–545 km",
     "minRangeVal": 405,
     "maxRangeVal": 545,
@@ -2566,8 +2595,8 @@ const carsData = [
     "frunkText": "No disponible",
     "seats": 5,
     "acceleration": "3,8–7,5 s",
-    "dimensions": "4,29 × 1,84 × 1,52 m",
-    "charging": "CC, hasta 154 kW (Premium 64); 10–80 % en unos 25 min",
+    "dimensions": "4,287 × 1,836 × 1,516 m",
+    "charging": "144–154 kW CC (Premium); 140 kW XPOWER; 25–40 min (10–80 %)",
     "description": "El MG4 EV 2026 es un compacto eléctrico de cinco plazas con interior renovado, pantallas de 12,8 y 10,25 pulgadas y plataforma MSP. Ofrece versiones de propulsión trasera con 190 o 245 CV y una variante deportiva XPOWER de tracción total y 435 CV. No debe confundirse con el MG4 Urban.",
     "highlights": [
       "Autonomía combinada WLTP de 545 km en Premium 77",
@@ -2596,47 +2625,54 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios de tarifa en España publicados en marzo de 2026, con IVA y sin descuentos, promociones, financiación ni ayudas públicas. Fuente: motor.es. No usar precios publicitarios de MG con CAE o Plan Auto+."
+      "note": "PVP actual del concesionario oficial español Grupo de las Heras, IVA incluido, antes de descuentos, opciones, financiación y ayudas."
     },
     "chargingInfo": {
-      "dcMax": "154 kW (Premium 64); consultar ficha por versión para Premium 77 y XPOWER",
-      "acMax": "Consultar según versión",
-      "fastChargeText": "10–80 % en unos 25 min (Premium 64)",
-      "connector": "CCS2"
+      "dcMax": "140–154 kW",
+      "acMax": "11 kW",
+      "fastChargeText": "10–80 %: 25 / 40 / 30 min según versión",
+      "connector": "CCS2",
+      "v2l": true
     },
     "trims": [
       {
         "name": "Premium 64",
-        "price": "37.548 €",
-        "priceValue": 37548,
-        "battery": "64 kWh",
+        "price": "38.190 €",
+        "priceValue": 38190,
+        "battery": "64 kWh (61,7 útiles)",
         "batteryType": "LFP",
         "power": "190 CV",
         "range": "452 km WLTP",
         "rangeValue": 452,
-        "accel": "7,5 s"
+        "accel": "7,5 s",
+        "weightKg": 1765,
+        "charging": "154 kW CC; 11 kW CA; 25 min 10–80 %"
       },
       {
         "name": "Premium 77",
-        "price": "41.048 €",
-        "priceValue": 41048,
-        "battery": "77 kWh",
+        "price": "41.690 €",
+        "priceValue": 41690,
+        "battery": "77 kWh (74,4 útiles)",
         "batteryType": "NMC",
         "power": "245 CV",
         "range": "545 km WLTP",
         "rangeValue": 545,
-        "accel": "6,2 s"
+        "accel": "6,2 s",
+        "weightKg": 1755,
+        "charging": "144 kW CC; 11 kW CA; 40 min 10–80 %"
       },
       {
         "name": "XPOWER",
-        "price": "42.048 €",
-        "priceValue": 42048,
-        "battery": "64 kWh",
+        "price": "42.690 €",
+        "priceValue": 42690,
+        "battery": "64 kWh (61,7 útiles)",
         "batteryType": "NMC",
         "power": "435 CV",
         "range": "405 km WLTP",
         "rangeValue": 405,
-        "accel": "3,8 s"
+        "accel": "3,8 s",
+        "weightKg": 1810,
+        "charging": "140 kW CC; 11 kW CA; 30 min 10–80 %"
       }
     ],
     "colors": [
@@ -2694,9 +2730,20 @@ const carsData = [
     },
     "brandUrl": "https://www.mgmotor.es/model/mg4",
     "dataStatus": {
-      "status": "8 fotografías y 7 colores oficiales verificados; logotipo MG vectorial incorporado",
-      "checkedAt": "31/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "PVP actual de concesionario oficial, autonomías, peso, química, capacidad útil y carga del catálogo español. Umbral de capacidad de garantía pendiente; galería pendiente.",
+      "sources": [
+        "https://www.mgmotor.es/model/mg4",
+        "https://cdn.mgmotor.eu/files/MG4-MY26-ES.pdf#page=19",
+        "https://www.grupodelasheras.com/coches/nuevos/mg/mg4/electrico/64kwh-premium/2026/1000495243/"
+      ]
+    },
+    "weightText": "1.755–1.810 kg",
+    "sources": [
+      "https://www.mgmotor.es/model/mg4",
+      "https://cdn.mgmotor.eu/files/MG4-MY26-ES.pdf#page=19",
+      "https://www.grupodelasheras.com/coches/nuevos/mg/mg4/electrico/64kwh-premium/2026/1000495243/"
+    ]
   },
   {
     "id": 55,
@@ -10151,15 +10198,15 @@ const carsData = [
     "rangeText": "572 - 750 km",
     "minRangeVal": 572,
     "maxRangeVal": 750,
-    "batteryText": "62,5 / 79 kWh",
-    "batteryType": "LFP / NMC",
-    "powerText": "279 - 464 CV",
+    "batteryText": "62,5 / 79 kWh (referencia)",
+    "batteryType": "LFP / NMC (referencia)",
+    "powerText": "279–460 CV (referencia)",
     "trunk": 594,
     "frunkText": "88 L",
     "seats": 5,
     "acceleration": "3,1 - 6,2 s",
     "dimensions": "4,72 × 1,85 × 1,44 m",
-    "charging": "175 / 250 kW · 286 km recuperados en 15 min",
+    "charging": "175 / 250 kW CC; 243–311 km añadidos en 15 min",
     "description": "Berlina eléctrica de referencia y uno de los coches eléctricos más vendidos en España. Destaca por su elevada eficiencia, amplia autonomía, acceso a la red de Supercargadores Tesla y avanzado software. Incorpora el Modo Centinela y tecnología de conducción autónoma, todavía pendiente de autorización completa en Europa. La variante Premium Gran Autonomía de tracción trasera anuncia 750 km WLTP.",
     "highlights": [
       "750 km WLTP",
@@ -10171,7 +10218,8 @@ const carsData = [
       "Red de talleres oficiales y puntos de venta limitada en España",
       "Muchas funciones dependen de la pantalla central",
       "La versión de acceso ofrece menos equipamiento de confort",
-      "La tarifa no incluye 980 € de destino y documentación"
+      "Los precios finales pueden variar por bonificaciones, opciones y gastos de entrega.",
+      "Capacidades de batería, química y potencias salvo Performance: referencias previas, no publicadas en la ficha Tesla consultada."
     ],
     "idealFor": [
       "Viajes largos",
@@ -10182,12 +10230,12 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Tarifas oficiales con IVA, sin ayudas ni descuentos. Tesla añade 980 € por destino y documentación; las opciones aumentan el precio."
+      "note": "PVP base de vehículo del configurador Tesla España, IVA incluido, antes de bonificaciones, ayudas y ajustes finales; excluye opciones y posibles gastos de entrega."
     },
     "chargingInfo": {
       "dcMax": "175 / 250 kW",
       "acMax": "11 kW",
-      "fastChargeText": "286 km de autonomía añadidos en 15 min (según versión); Tesla no publica un tiempo 10-80 % común",
+      "fastChargeText": "243–311 km añadidos en 15 min según versión; no hay tiempo común 10–80 % publicado.",
       "connector": "CCS2",
       "v2l": false
     },
@@ -10196,45 +10244,57 @@ const carsData = [
         "name": "RWD",
         "price": "36.990 €",
         "priceValue": 36990,
-        "battery": "62,5 kWh",
-        "batteryType": "LFP",
-        "power": "279 CV",
+        "battery": "62,5 kWh (ref.)",
+        "batteryType": "LFP (ref.)",
+        "power": "279 CV (ref.)",
         "range": "572 km WLTP",
         "rangeValue": 572,
-        "accel": "6,2 s"
+        "accel": "6,2 s",
+        "weightKg": 1772,
+        "charging": "175 kW CC; 286 km en 15 min",
+        "batteryWarranty": "8 años / 160.000 km (70 %)"
       },
       {
         "name": "Premium Gran Autonomía RWD",
         "price": "44.990 €",
         "priceValue": 44990,
-        "battery": "79 kWh",
-        "batteryType": "NMC",
-        "power": "304 CV",
-        "range": "750 km WLTP",
+        "battery": "79 kWh (ref.)",
+        "batteryType": "NMC (ref.)",
+        "power": "304 CV (ref.)",
+        "range": "750 km WLTP (18″; 691 km 19″)",
         "rangeValue": 750,
-        "accel": "5,2 s"
+        "accel": "5,2 s",
+        "weightKg": 1747,
+        "charging": "250 kW CC; 311 km en 15 min",
+        "batteryWarranty": "8 años / 192.000 km (70 %)"
       },
       {
         "name": "Premium Gran Autonomía AWD",
         "price": "48.990 €",
         "priceValue": 48990,
-        "battery": "79 kWh",
-        "batteryType": "NMC",
-        "power": "392 CV",
+        "battery": "79 kWh (ref.)",
+        "batteryType": "NMC (ref.)",
+        "power": "392 CV (ref.)",
         "range": "660 km WLTP",
         "rangeValue": 660,
-        "accel": "4,0 s"
+        "accel": "4,0 s",
+        "weightKg": 1824,
+        "charging": "250 kW CC; 275 km en 15 min",
+        "batteryWarranty": "8 años / 192.000 km (70 %)"
       },
       {
         "name": "Performance AWD",
         "price": "57.490 €",
         "priceValue": 57490,
-        "battery": "79 kWh",
-        "batteryType": "NMC",
-        "power": "464 CV",
-        "range": "571 km WLTP",
-        "rangeValue": 571,
-        "accel": "3,1 s"
+        "battery": "79 kWh (ref.)",
+        "batteryType": "NMC (ref.)",
+        "power": "460 CV",
+        "range": "600 km WLTP",
+        "rangeValue": 600,
+        "accel": "3,1 s (sin rollout)",
+        "weightKg": 1851,
+        "charging": "250 kW CC; 243 km en 15 min",
+        "batteryWarranty": "8 años / 192.000 km (70 %)"
       }
     ],
     "colors": [
@@ -10285,9 +10345,26 @@ const carsData = [
     },
     "brandUrl": "https://www.tesla.com/es_es/model3",
     "dataStatus": {
-      "status": "Revisado",
-      "checkedAt": "15/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Precios base, autonomías, aceleración, peso, carga y maletero verificados en Tesla España; 600 km Performance, 750 km Premium RWD con 18″. Capacidades de batería, química y potencias salvo Performance son referencias previas pendientes de confirmación por fabricante. Galería pendiente.",
+      "sources": [
+        "https://www.tesla.com/es_es/model3/design",
+        "https://www.tesla.com/es_es/model3/3",
+        "https://www.tesla.com/es_es/model3/premium",
+        "https://www.tesla.com/es_es/model3/performance",
+        "https://www.tesla.com/es_es/support/vehicle-warranty",
+        "https://www.tesla.com/ownersmanual/model3/es_es/GUID-56562137-FC31-4110-A13C-9A9FC6657BF0.html"
+      ]
+    },
+    "weightText": "1.747–1.851 kg",
+    "sources": [
+      "https://www.tesla.com/es_es/model3/design",
+      "https://www.tesla.com/es_es/model3/3",
+      "https://www.tesla.com/es_es/model3/premium",
+      "https://www.tesla.com/es_es/model3/performance",
+      "https://www.tesla.com/es_es/support/vehicle-warranty",
+      "https://www.tesla.com/ownersmanual/model3/es_es/GUID-56562137-FC31-4110-A13C-9A9FC6657BF0.html"
+    ]
   },
   {
     "id": 1,
@@ -11841,22 +11918,22 @@ const carsData = [
     "priceMin": 40990,
     "priceMax": 62990,
     "priceText": "40.990 - 62.990 €",
-    "rangeText": "525 - 609 km",
+    "rangeText": "525–622 km",
     "minRangeVal": 525,
-    "maxRangeVal": 609,
-    "batteryText": "60 - 75 kWh",
-    "batteryType": "LFP / NCM",
-    "powerText": "299 - 514 CV",
-    "trunk": 854,
-    "frunkText": "117 L",
+    "maxRangeVal": 622,
+    "batteryText": "60–75 kWh (referencia)",
+    "batteryType": "LFP / NMC (referencia)",
+    "powerText": "299–514 CV (referencia)",
+    "trunk": 835,
+    "frunkText": "114–116 L",
     "seats": "5-7",
     "acceleration": "3,5 - 7,2 s",
     "dimensions": "4,79 × 1,92 × 1,62 m",
-    "charging": "Supercarga DC hasta 250 kW",
+    "charging": "175 / 250 kW CC; 243–267 km añadidos en 15 min",
     "description": "El SUV eléctrico familiar por excelencia y uno de los más vendidos del mundo. Destaca por su avanzado software, el Modo Centinela y su tecnología de conducción autónoma, todavía pendiente de autorización completa en Europa. Su gran capacidad de carga y la opción de 7 plazas lo convierten en un referente para las familias.",
     "highlights": [
-      "609 km de autonomía en Premium Gran autonomía con tracción trasera",
-      "Amplio espacio de carga",
+      "622 km WLTP en Premium Gran Autonomía AWD",
+      "Maletero trasero de 822–835 L con 5 plazas; 370 L con 7 plazas ocupadas",
       "Red Tesla Supercharger",
       "Planificación de rutas y actualizaciones remotas",
       "Opción de siete plazas en Premium AWD"
@@ -11865,7 +11942,8 @@ const carsData = [
       "La tercera fila es opcional y solo está disponible en determinadas versiones",
       "Las autonomías dependen de las llantas y la configuración",
       "Tesla modifica precios y disponibilidad con frecuencia",
-      "El precio final puede incluir gastos de destino y documentación"
+      "El precio final puede incluir gastos de destino y documentación",
+      "Capacidad de batería, química y potencias salvo Performance son referencias previas, no confirmadas en la ficha Tesla consultada."
     ],
     "idealFor": [
       "Familias",
@@ -11877,12 +11955,12 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios base de vehículo publicados en el configurador oficial español, con IVA, sin ayudas públicas ni ahorro estimado de combustible. No incluyen opciones ni gastos adicionales de destino y documentación (980 € mostrados en la configuración consultada)."
+      "note": "PVP base de vehículo del configurador Tesla España, IVA incluido, antes de bonificaciones, ayudas y ajustes finales; excluye opciones y posibles gastos de entrega. Siete plazas opcionales en Premium AWD."
     },
     "chargingInfo": {
-      "dcMax": "Hasta 250 kW",
+      "dcMax": "175 / 250 kW",
       "acMax": "11 kW",
-      "fastChargeText": "Supercarga rápida; tiempo variable según condiciones",
+      "fastChargeText": "243–267 km añadidos en 15 min según versión.",
       "connector": "CCS2",
       "v2l": false
     },
@@ -11891,49 +11969,69 @@ const carsData = [
         "name": "Model Y Estándar (RWD)",
         "price": "40.990 €",
         "priceValue": 40990,
-        "battery": "60 kWh",
-        "batteryType": "LFP",
-        "power": "299 CV (220 kW)",
+        "battery": "60 kWh (ref.)",
+        "batteryType": "LFP (ref.)",
+        "power": "299 CV (220 kW) (ref.)",
         "range": "525 km WLTP",
         "rangeValue": 525,
         "accel": "7,2 s",
-        "seats": 5
+        "seats": 5,
+        "weightKg": 1906,
+        "charging": "175 kW CC; 254 km en 15 min",
+        "trunk": "835 L",
+        "frunk": "114 L",
+        "batteryWarranty": "8 años / 160.000 km (70 %)"
       },
       {
         "name": "Model Y Gran Autonomía (RWD)",
         "price": "50.990 €",
         "priceValue": 50990,
-        "battery": "75 kWh",
-        "batteryType": "NCM",
-        "power": "347 CV",
-        "range": "609 km",
-        "rangeValue": 609,
+        "battery": "75 kWh (ref.)",
+        "batteryType": "NMC (ref.)",
+        "power": "347 CV (ref.)",
+        "range": "603 km WLTP",
+        "rangeValue": 603,
         "accel": "5,6 s",
-        "seats": 5
+        "seats": 5,
+        "weightKg": 1891,
+        "charging": "250 kW CC; 257 km en 15 min",
+        "trunk": "822 L",
+        "frunk": "116 L",
+        "batteryWarranty": "8 años / 192.000 km (70 %)"
       },
       {
         "name": "Model Y Gran Autonomía (AWD)",
         "price": "52.990 €",
         "priceValue": 52990,
-        "battery": "75 kWh",
-        "batteryType": "NCM",
-        "power": "514 CV",
-        "range": "600 km WLTP",
-        "rangeValue": 600,
-        "accel": "—",
-        "seats": "5; 7 opcionales"
+        "battery": "75 kWh (ref.)",
+        "batteryType": "NMC (ref.)",
+        "power": "514 CV (ref.)",
+        "range": "622 km WLTP",
+        "rangeValue": 622,
+        "accel": "4,6 s",
+        "seats": "5; 7 opcionales",
+        "weightKg": 1997,
+        "charging": "250 kW CC; 267 km en 15 min",
+        "trunk": "822 L (5 plazas); 370 L (7 plazas ocupadas)",
+        "frunk": "116 L",
+        "batteryWarranty": "8 años / 192.000 km (70 %)"
       },
       {
         "name": "Model Y Performance (AWD)",
         "price": "62.990 €",
         "priceValue": 62990,
-        "battery": "75 kWh",
-        "batteryType": "NCM",
+        "battery": "75 kWh (ref.)",
+        "batteryType": "NMC (ref.)",
         "power": "460 CV",
         "range": "580 km WLTP",
         "rangeValue": 580,
         "accel": "3,5 s",
-        "seats": 5
+        "seats": 5,
+        "weightKg": 2033,
+        "charging": "250 kW CC; 243 km en 15 min",
+        "trunk": "822 L",
+        "frunk": "116 L",
+        "batteryWarranty": "8 años / 192.000 km (70 %)"
       }
     ],
     "colors": [
@@ -11988,9 +12086,28 @@ const carsData = [
     },
     "brandUrl": "https://www.tesla.com/es_es/modely",
     "dataStatus": {
-      "status": "Revisado",
-      "checkedAt": "13/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Precios, autonomías, peso, aceleración y carga de cuatro versiones confirmados en Tesla España. Volumen de carga del manual actual: 835/822 L traseros con 5 plazas, 370 L con 7 ocupadas, 114/116 L delanteros. Capacidades de batería, química y potencias salvo Performance: referencias anteriores. Precio y WLTP de la opción 7 plazas pendientes. Galería pendiente.",
+      "sources": [
+        "https://www.tesla.com/es_es/modely/design",
+        "https://www.tesla.com/es_es/modely/y",
+        "https://www.tesla.com/es_es/modely/premium",
+        "https://www.tesla.com/es_es/modely/performance",
+        "https://www.tesla.com/es_es/blog/introducing-new-model-y-performance",
+        "https://www.tesla.com/es_es/support/vehicle-warranty",
+        "https://www.tesla.com/ownersmanual/modely/es_es/GUID-1E76B638-7B12-4D9A-8767-94B7F1E92A0E.html"
+      ]
+    },
+    "weightText": "1.891–2.033 kg",
+    "sources": [
+      "https://www.tesla.com/es_es/modely/design",
+      "https://www.tesla.com/es_es/modely/y",
+      "https://www.tesla.com/es_es/modely/premium",
+      "https://www.tesla.com/es_es/modely/performance",
+      "https://www.tesla.com/es_es/blog/introducing-new-model-y-performance",
+      "https://www.tesla.com/es_es/support/vehicle-warranty",
+      "https://www.tesla.com/ownersmanual/modely/es_es/GUID-1E76B638-7B12-4D9A-8767-94B7F1E92A0E.html"
+    ]
   },
   {
     "id": 10,
