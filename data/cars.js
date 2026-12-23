@@ -1358,7 +1358,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Tarifas de referencia antes de campaña, publicadas por Suzuki España el 23/12/2026, IVA y transporte incluidos. Las ofertas de 28.730–39.030 € incluyen 3.375 € de ayuda Auto+ y no se usan como precios al contado sin ayudas.",
+      "note": "Tarifas de referencia antes de campaña, consultadas en Suzuki España el 23/12/2026, IVA y transporte incluidos. Las ofertas de 28.730–39.030 € incluyen 3.375 € de ayuda Auto+ y no se usan como precios al contado sin ayudas.",
       "source": "https://auto.suzuki.es/precios/evitara"
     },
     "chargingInfo": {
@@ -12513,7 +12513,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Tarifa al contado anterior sin ayudas o financiación. Mazda España confirma la entrada a 44.725 € el 23/12/2026; 46.375 € de Takumi Plus/Homura Plus son referencias anteriores, no reconfirmadas en el configurador actual. Mazda Plus anuncia una aportación de marca de 4.500 € a particulares hasta el 31/12/2026, no deducida de la tarifa.",
+      "note": "PVP configurador Mazda España 23/12/2026: Takumi 44.725 €, Takumi Plus y Homura Plus 46.375 €. IVA, transporte e impuesto de matriculación incluidos, sin ayudas, financiación u opciones. Mazda Plus anuncia una aportación de marca de 4.500 € a particulares hasta el 31/12/2026, no deducida de la tarifa.",
       "source": "https://www.mazda.es/configurador/MAZDA_6e/5HB/start/"
     },
     "chargingInfo": {
@@ -12628,7 +12628,7 @@ const carsData = [
     "brandUrl": "https://www.mazda.es/gama/mazda-6e/",
     "dataStatus": {
       "checkedAt": "23/12/2026",
-      "status": "Gama 2027, precio de acceso y garantía verificados; precios de acabados superiores no reconfirmados en configurador actual. 2.090 kg de referencia incluyendo 75 kg de conductor. Disponibilidad de colores por acabado pendiente.",
+      "status": "Gama 2027, tres precios base del configurador español y garantía verificados. 2.090 kg de referencia incluyendo 75 kg de conductor. Disponibilidad de colores por acabado pendiente.",
       "sources": [
         "https://www.mazda.es/configurador/MAZDA_6e/5HB/start/",
         "https://media-assets.mazda.eu/raw/upload/mazdaes/globalassets/owners/warranty/wib-spain_c605-81-25j17b.pdf#page=13",
