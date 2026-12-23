@@ -4405,12 +4405,13 @@ const carsData = [
     "seats": 5,
     "frunkText": "15 L",
     "batteryType": "LFP / NMC",
-    "charging": "150 kW CC · 10-80 % en unos 30 min",
+    "charging": "130–150 kW CC · 7,4–22 kW CA",
     "warranty": {
       "vehicle": "3 años",
       "battery": "8 años / 200.000 km",
       "capacity": "70 %",
-      "source": "https://es.smart.com/es/models/"
+      "source": "https://es.smart.com/es/models/hashtag-one/specifications/",
+      "components": "8 años / 160.000 km (componentes específicos eléctricos)"
     },
     "colors": [
       {
@@ -4457,7 +4458,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP sin oferta con IVA, sin ayudas ni financiación. Fuentes: Carwow España y tienda smart. Los acabados sin PVP comprobado se muestran sin precio."
+      "note": "PVP sin oferta con IVA, sin ayudas ni financiación. Fuentes: Carwow España y tienda smart. Los acabados sin PVP comprobado se muestran sin precio. Vigencia de tarifas por acabado pendiente de confirmar a 23/12/2026."
     },
     "brandInfo": {
       "group": "Mercedes-Benz / Geely",
@@ -4466,8 +4467,9 @@ const carsData = [
       "logo": "img/brands/smart.svg"
     },
     "dataStatus": {
-      "status": "Colores actualizados; disponibilidad según acabado y mercado",
-      "checkedAt": "30/10/2026"
+      "checkedAt": "23/12/2026",
+      "source": "https://es.smart.com/es/models/hashtag-one/specifications/",
+      "status": "Autonomías, baterías, pesos, carga y garantía por acabado contrastados con ficha técnica española; precios vigentes, colores y galería pendientes de revisar."
     },
     "id": 44,
     "model": "#1",
@@ -4477,19 +4479,19 @@ const carsData = [
     "rangeText": "310 - 440 km",
     "minRangeVal": 310,
     "maxRangeVal": 440,
-    "batteryText": "49 - 66 kWh",
+    "batteryText": "49–66 kWh brutos · 47–62 kWh útiles",
     "powerText": "272 - 428 CV",
     "trunk": 323,
     "acceleration": "3,9 - 6,7 s",
     "dimensions": "4,27 × 1,82 × 1,64 m",
-    "description": "El smart #1 es un SUV eléctrico compacto de 4,27 metros, cinco plazas y 323 litros de maletero. La gama combina versiones de tracción trasera con la BRABUS de tracción total, que desarrolla 428 CV y acelera de 0 a 100 km/h en 3,9 segundos. Su autonomía WLTP depende de la batería y el acabado. Destaca por el equipamiento digital y la facilidad de uso diario, aunque su maletero es discreto para un SUV.",
+    "description": "El smart #1 es un SUV eléctrico compacto de 4,27 metros, cinco plazas y 313–323 litros de maletero según acabado. La gama combina versiones de tracción trasera con la BRABUS de tracción total, que desarrolla 428 CV y acelera de 0 a 100 km/h en 3,9 segundos. Su autonomía WLTP depende de la batería y el acabado. Destaca por el equipamiento digital y la facilidad de uso diario, aunque su maletero es discreto para un SUV.",
     "highlights": [
       "SUV compacto de cinco plazas",
       "Versión BRABUS de 428 CV",
       "Interior digital y maniobrabilidad urbana"
     ],
     "considerations": [
-      "Maletero de 323 litros",
+      "Maletero de 313–323 litros según acabado",
       "Autonomía y precio variables según versión"
     ],
     "idealFor": [
@@ -4500,69 +4502,87 @@ const carsData = [
     "trims": [
       {
         "name": "Pure",
-        "battery": "49 kWh",
+        "battery": "49 kWh brutos · 47 kWh útiles",
         "batteryType": "LFP",
         "power": "272 CV",
         "range": "310 km WLTP",
         "rangeValue": 310,
         "accel": "6,7 s",
         "priceValue": 37900,
-        "price": "37.900 €"
+        "price": "37.900 €",
+        "weightKg": 1780,
+        "charging": "130 kW CC · 7,4 kW CA",
+        "trunk": 323
       },
       {
         "name": "Pro",
-        "battery": "49 kWh",
+        "battery": "49 kWh brutos · 47 kWh útiles",
         "batteryType": "LFP",
         "power": "272 CV",
         "range": "310 km WLTP",
         "rangeValue": 310,
         "accel": "6,7 s",
         "priceValue": 40400,
-        "price": "40.400 €"
+        "price": "40.400 €",
+        "weightKg": 1780,
+        "charging": "130 kW CC · 7,4 kW CA",
+        "trunk": 323
       },
       {
         "name": "Pro+",
-        "battery": "66 kWh",
+        "battery": "66 kWh brutos · 62 kWh útiles",
         "batteryType": "NMC",
         "power": "272 CV",
         "range": "420 km WLTP",
         "rangeValue": 420,
         "accel": "6,7 s",
         "priceValue": 45400,
-        "price": "45.400 €"
+        "price": "45.400 €",
+        "weightKg": 1788,
+        "charging": "150 kW CC · 22 kW CA",
+        "trunk": 323
       },
       {
         "name": "Pro+ Black Collection",
-        "battery": "66 kWh",
+        "battery": "66 kWh brutos · 62 kWh útiles",
         "batteryType": "NMC",
         "power": "272 CV",
         "range": "420 km WLTP",
         "rangeValue": 420,
         "accel": "6,7 s",
         "priceValue": 46000,
-        "price": "46.000 €"
+        "price": "46.000 €",
+        "weightKg": 1788,
+        "charging": "150 kW CC · 22 kW CA",
+        "trunk": 313
       },
       {
         "name": "Premium",
-        "battery": "66 kWh",
+        "battery": "66 kWh brutos · 62 kWh útiles",
         "batteryType": "NMC",
         "power": "272 CV",
         "range": "440 km WLTP",
         "rangeValue": 440,
         "accel": "6,7 s",
         "priceValue": 48910,
-        "price": "48.910 €"
+        "price": "48.910 €",
+        "weightKg": 1800,
+        "charging": "150 kW CC · 22 kW CA",
+        "trunk": 323
       },
       {
         "name": "BRABUS",
-        "battery": "66 kWh",
+        "battery": "66 kWh brutos · 62 kWh útiles",
         "batteryType": "NMC",
         "power": "428 CV",
         "range": "400 km WLTP",
         "rangeValue": 400,
         "accel": "3,9 s",
         "priceValue": 54420,
-        "price": "54.420 €"
+        "price": "54.420 €",
+        "weightKg": 1900,
+        "charging": "150 kW CC · 22 kW CA",
+        "trunk": 313
       }
     ],
     "brandUrl": "https://es.smart.com/es/models/hashtag-one/",
@@ -4572,7 +4592,8 @@ const carsData = [
       "https://es.smart.com/es/products/",
       "https://media.smart.com/es-ES/268753-la-gama-smart-actualiza-su-gama-con-una-version-con-traccion-integral-awd-en-su-modelo-smart-5-premium-anade-la-version-black-collecti/",
       "https://sg.smart.com/configuration-hashtag-one?models=smart-%231_pro%2B%2Csmart-%231_brabus",
-      "https://www.carwow.co.uk/smart/1/colours"
+      "https://www.carwow.co.uk/smart/1/colours",
+      "https://es.smart.com/es/models/hashtag-one/specifications/"
     ],
     "images": [
       "img/cars/smart-1/smart-1_01.webp",
@@ -4596,7 +4617,9 @@ const carsData = [
       "acMax": "7,4 - 22 kW",
       "fastChargeText": "10-80 % en 30 min",
       "connector": "CCS2"
-    }
+    },
+    "weightKg": 1780,
+    "weightText": "1.780–1.900 kg"
   },
   {
     "id": 43,
@@ -4612,25 +4635,23 @@ const carsData = [
     "maxRangeVal": 290,
     "batteryText": "35,8 kWh",
     "powerText": "82 CV",
-    "trunk": null,
+    "trunk": 305,
     "frunkText": "Sin confirmar",
     "seats": 2,
-    "acceleration": "No anunciada",
-    "dimensions": "2,75 m de largo",
-    "charging": "65 kW CC · 10-80 % en 20 min",
-    "description": "El nuevo smart #2 recupera el urbano biplaza con solo 2,75 metros de longitud. Presentado en octubre de 2026, incorpora un motor trasero de 82 CV, batería LFP de 35,8 kWh y una autonomía prevista de 290 km WLTP, todavía pendiente de homologación. Admite carga rápida de 65 kW y anuncia un 10-80 % en unos 20 minutos. Se han presentado los acabados Pure, Pure+, Premium y Couture Edition, pero el precio español y el maletero aún no están confirmados.",
+    "acceleration": "11,6 s (provisional)",
+    "dimensions": "2,746 × 1,760 × 1,555 m",
+    "charging": "65 kW CC · 10–80 % en 20 min; 7,4–11 kW CA",
+    "description": "El nuevo smart #2 recupera el urbano biplaza de 2,746 metros. Incorpora un motor trasero de 82 CV y batería LFP de 35,8 kWh. smart anuncia 290 km WLTP, 305 litros de maletero y 1.140 kg en orden de marcha. Las cifras técnicas siguen sujetas a la homologación europea. La gama anunciada parte de 19.990 €.",
     "highlights": [
-      "Solo 2,75 metros y dos plazas",
-      "290 km WLTP provisionales",
+      "Dos plazas y 2,746 metros de longitud",
+      "Maletero anunciado de 305 litros",
       "Batería LFP de 35,8 kWh",
-      "Carga rápida de 65 kW",
-      "Couture Edition: 999 unidades, techo Platinum Gold y emblemas dorados"
+      "Carga CC de 65 kW y función V2L"
     ],
     "considerations": [
-      "Autonomía pendiente de homologación",
-      "Precio español y maletero no anunciados",
-      "Solo dos plazas",
-      "Atelier White Matte exclusivo de Couture Edition; los colores de presentación pueden cambiar en la gama comercial"
+      "Datos técnicos preliminares, pendientes de homologación definitiva",
+      "Solo dos plazas y carga útil anunciada de 205 kg",
+      "Entregas previstas para el primer semestre de 2027; comprobar disponibilidad de edición Couture"
     ],
     "idealFor": [
       "Ciudad",
@@ -4650,7 +4671,10 @@ const carsData = [
         "range": "290 km WLTP (provisional)",
         "rangeValue": 290,
         "priceValue": 19990,
-        "price": "19.990 €"
+        "price": "19.990 €",
+        "accel": "11,6 s (provisional)",
+        "weightKg": 1140,
+        "charging": "65 kW CC · 7,4 kW CA"
       },
       {
         "name": "Pure+",
@@ -4660,7 +4684,10 @@ const carsData = [
         "range": "290 km WLTP (provisional)",
         "rangeValue": 290,
         "priceValue": 20990,
-        "price": "20.990 €"
+        "price": "20.990 €",
+        "accel": "11,6 s (provisional)",
+        "weightKg": 1140,
+        "charging": "65 kW CC · 11 kW CA"
       },
       {
         "name": "Premium",
@@ -4670,7 +4697,10 @@ const carsData = [
         "range": "290 km WLTP (provisional)",
         "rangeValue": 290,
         "priceValue": 24490,
-        "price": "24.490 €"
+        "price": "24.490 €",
+        "accel": "11,6 s (provisional)",
+        "weightKg": 1140,
+        "charging": "65 kW CC · 11 kW CA"
       },
       {
         "name": "Couture Edition",
@@ -4680,7 +4710,10 @@ const carsData = [
         "range": "290 km WLTP (provisional)",
         "rangeValue": 290,
         "priceValue": 25690,
-        "price": "25.690 € (agotada)"
+        "price": "25.690 € (agotada)",
+        "accel": "11,6 s (provisional)",
+        "weightKg": 1140,
+        "charging": "65 kW CC · 11 kW CA"
       }
     ],
     "colors": [
@@ -4727,26 +4760,32 @@ const carsData = [
     "brandUrl": "https://es.smart.com/es/models/",
     "upcoming": true,
     "dataStatus": {
-      "status": "Pedidos abiertos; precios anunciados. Autonomía de 290 km pendiente de homologación definitiva.",
-      "checkedAt": "24/11/2026"
+      "checkedAt": "23/12/2026",
+      "status": "Precios de partida, maletero, peso, medidas, aceleración, garantía y carga contrastados con ficha oficial smart España. Datos técnicos preliminares sujetos a homologación UE; galería, frunk y colores por acabado pendientes.",
+      "source": "https://es.smart.com/es/models/hashtag-two/specifications/"
     },
     "sources": [
       "https://media.smart.com/en-GB/273046-world-premiere-of-the-smart-2-as-reinvention-of-the-urban-two-seater/",
-      "https://media.smart.com/es-ES/268753-la-gama-smart-actualiza-su-gama-con-una-version-con-traccion-integral-awd-en-su-modelo-smart-5-premium-anade-la-version-black-collecti/"
+      "https://media.smart.com/es-ES/268753-la-gama-smart-actualiza-su-gama-con-una-version-con-traccion-integral-awd-en-su-modelo-smart-5-premium-anade-la-version-black-collecti/",
+      "https://es.smart.com/es/models/hashtag-two/specifications/"
     ],
     "warranty": {
       "vehicle": "3 años",
       "battery": "8 años / 200.000 km",
       "capacity": "70 %",
-      "source": "https://es.smart.com/es/models/"
+      "source": "https://es.smart.com/es/models/hashtag-two/specifications/",
+      "components": "8 años / 160.000 km (componentes específicos eléctricos)"
     },
     "batteryType": "LFP",
     "chargingInfo": {
       "dcMax": "65 kW",
       "acMax": "7,4 - 11 kW",
       "fastChargeText": "10-80 % en 20 min",
-      "connector": "CCS2"
-    }
+      "connector": "CCS2",
+      "v2l": true
+    },
+    "weightKg": 1140,
+    "weightText": "1.140 kg (provisional)"
   },
   {
     "brand": "smart",
@@ -4755,12 +4794,13 @@ const carsData = [
     "seats": 5,
     "frunkText": "15 L",
     "batteryType": "LFP / NMC",
-    "charging": "150 kW CC · 10-80 % en unos 30 min",
+    "charging": "130–150 kW CC · 7,4–22 kW CA",
     "warranty": {
       "vehicle": "3 años",
       "battery": "8 años / 200.000 km",
       "capacity": "70 %",
-      "source": "https://es.smart.com/es/models/"
+      "source": "https://es.smart.com/es/models/hashtag-three/specifications/",
+      "components": "8 años / 160.000 km (componentes específicos eléctricos)"
     },
     "colors": [
       {
@@ -4795,7 +4835,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP sin oferta con IVA, sin ayudas ni financiación. Fuentes: Carwow España y tienda smart. Los acabados sin PVP comprobado se muestran sin precio."
+      "note": "PVP sin oferta con IVA, sin ayudas ni financiación. Fuentes: Carwow España y tienda smart. Los acabados sin PVP comprobado se muestran sin precio. Vigencia de tarifas por acabado pendiente de confirmar a 23/12/2026."
     },
     "brandInfo": {
       "group": "Mercedes-Benz / Geely",
@@ -4804,8 +4844,9 @@ const carsData = [
       "logo": "img/brands/smart.svg"
     },
     "dataStatus": {
-      "status": "Colores y opciones bitono añadidos; disponibilidad por acabado sujeta a configurador",
-      "checkedAt": "30/10/2026"
+      "checkedAt": "23/12/2026",
+      "source": "https://es.smart.com/es/models/hashtag-three/specifications/",
+      "status": "Autonomías, baterías, pesos, carga y garantía por acabado contrastados con ficha técnica española; precios vigentes, colores y galería pendientes de revisar."
     },
     "id": 45,
     "model": "#3",
@@ -4815,15 +4856,15 @@ const carsData = [
     "rangeText": "325 - 455 km",
     "minRangeVal": 325,
     "maxRangeVal": 455,
-    "batteryText": "49 - 66 kWh",
+    "batteryText": "49–66 kWh brutos · 47–62 kWh útiles",
     "powerText": "272 - 428 CV",
     "trunk": 370,
-    "acceleration": "3,7 - 6,7 s",
+    "acceleration": "3,7–5,8 s",
     "dimensions": "4,40 × 1,84 × 1,56 m",
     "description": "El smart #3 es un SUV eléctrico de estilo coupé, con 4,40 metros de longitud, cinco plazas y un maletero de 370 litros. Comparte tecnología con el #1, pero ofrece una carrocería más baja y aerodinámica. Hay versiones de tracción trasera y una BRABUS de 428 CV con tracción total, capaz de acelerar de 0 a 100 km/h en 3,7 segundos. Su autonomía WLTP alcanza los 455 km según versión.",
     "highlights": [
       "Diseño SUV coupé",
-      "Hasta 455 km WLTP",
+      "325–455 km WLTP",
       "BRABUS de 428 CV"
     ],
     "considerations": [
@@ -4838,58 +4879,68 @@ const carsData = [
     "trims": [
       {
         "name": "Pro",
-        "battery": "49 kWh",
+        "battery": "49 kWh brutos · 47 kWh útiles",
         "batteryType": "LFP",
         "power": "272 CV",
         "range": "325 km WLTP",
         "rangeValue": 325,
         "accel": "5,8 s",
         "priceValue": 42610,
-        "price": "42.610 €"
+        "price": "42.610 €",
+        "weightKg": 1780,
+        "charging": "130 kW CC · 7,4 kW CA"
       },
       {
         "name": "Pro+",
-        "battery": "66 kWh",
+        "battery": "66 kWh brutos · 62 kWh útiles",
         "batteryType": "NMC",
         "power": "272 CV",
         "range": "435 km WLTP",
         "rangeValue": 435,
         "accel": "5,8 s",
         "priceValue": 47610,
-        "price": "47.610 €"
+        "price": "47.610 €",
+        "weightKg": 1780,
+        "charging": "150 kW CC · 22 kW CA"
       },
       {
         "name": "Pro+ Black Collection",
-        "battery": "66 kWh",
+        "battery": "66 kWh brutos · 62 kWh útiles",
         "batteryType": "NMC",
         "power": "272 CV",
         "range": "435 km WLTP",
         "rangeValue": 435,
         "accel": "5,8 s",
         "priceValue": 48210,
-        "price": "48.210 €"
+        "price": "48.210 €",
+        "weightKg": 1780,
+        "charging": "150 kW CC · 22 kW CA"
       },
       {
         "name": "Premium",
-        "battery": "66 kWh",
+        "battery": "66 kWh brutos · 62 kWh útiles",
         "batteryType": "NMC",
         "power": "272 CV",
         "range": "455 km WLTP",
         "rangeValue": 455,
         "accel": "5,8 s",
         "priceValue": 50460,
-        "price": "50.460 €"
+        "price": "50.460 €",
+        "weightKg": 1810,
+        "charging": "150 kW CC · 22 kW CA"
       },
       {
         "name": "BRABUS",
-        "battery": "66 kWh",
+        "battery": "66 kWh brutos · 62 kWh útiles",
         "batteryType": "NMC",
         "power": "428 CV",
         "range": "415 km WLTP",
         "rangeValue": 415,
         "accel": "3,7 s",
         "priceValue": 55970,
-        "price": "55.970 €"
+        "price": "55.970 €",
+        "weightKg": 1910,
+        "charging": "150 kW CC · 22 kW CA"
       }
     ],
     "brandUrl": "https://es.smart.com/es/models/hashtag-three/",
@@ -4897,7 +4948,8 @@ const carsData = [
       "https://es.smart.com/es/models/hashtag-three/",
       "https://www.carwow.es/smart/smart-3",
       "https://es.smart.com/es/products/",
-      "https://media.smart.com/es-ES/268753-la-gama-smart-actualiza-su-gama-con-una-version-con-traccion-integral-awd-en-su-modelo-smart-5-premium-anade-la-version-black-collecti/"
+      "https://media.smart.com/es-ES/268753-la-gama-smart-actualiza-su-gama-con-una-version-con-traccion-integral-awd-en-su-modelo-smart-5-premium-anade-la-version-black-collecti/",
+      "https://es.smart.com/es/models/hashtag-three/specifications/"
     ],
     "images": [
       "img/cars/smart-3/smart-3_01.webp",
@@ -4932,7 +4984,9 @@ const carsData = [
         "hex": "#B42332"
       }
     ],
-    "colorNotes": "Opciones bitono con techo Eclipse Black o Radiant Red según acabado. BRABUS puede incorporar detalles rojos en paragolpes y retrovisores. Pro: selección habitual Digital White y Meta Black; Premium y BRABUS: gama ampliada, sujeta a configuración comercial."
+    "colorNotes": "Opciones bitono con techo Eclipse Black o Radiant Red según acabado. BRABUS puede incorporar detalles rojos en paragolpes y retrovisores. Pro: selección habitual Digital White y Meta Black; Premium y BRABUS: gama ampliada, sujeta a configuración comercial.",
+    "weightKg": 1780,
+    "weightText": "1.780–1.910 kg"
   },
   {
     "brand": "smart",
@@ -4954,8 +5008,8 @@ const carsData = [
     "frunkText": "47 - 72 L según versión",
     "acceleration": "3,8 - 6,9 s",
     "dimensions": "4,70 × 1,92 × 1,71 m",
-    "charging": "400 kW CC · 10-80 % en 18 min",
-    "description": "El smart #5 es un SUV eléctrico familiar de 4,70 metros con cinco plazas y un maletero de 630 litros. Según la versión ofrece entre 465 y 590 km de autonomía WLTP y un maletero delantero de 47 a 72 litros. Su plataforma de 800 V permite cargas rápidas, mientras que el BRABUS de tracción total alcanza 646 CV y acelera de 0 a 100 km/h en 3,8 segundos. Destaca por el espacio interior y la tecnología, aunque su tamaño y precio lo alejan del smart urbano original.",
+    "charging": "150–400 kW CC · 11–22 kW CA",
+    "description": "El smart #5 es un SUV eléctrico familiar de 4,70 metros con cinco plazas y un maletero de 630 litros. Según la versión ofrece entre 465 y 590 km de autonomía WLTP y un maletero delantero de 47 a 72 litros. Las versiones de 100 kWh utilizan una plataforma de 800 V que permite cargas rápidas, mientras que el BRABUS de tracción total alcanza 646 CV y acelera de 0 a 100 km/h en 3,8 segundos. Destaca por el espacio interior y la tecnología, aunque su tamaño y precio lo alejan del smart urbano original.",
     "highlights": [
       "Maletero de 630 litros",
       "Autonomía de 465 a 590 km WLTP",
@@ -4978,9 +5032,9 @@ const carsData = [
       "note": "Pro: último PVP de referencia de 48.850 €, pendiente de confirmar vigencia. El rango principal incluye únicamente versiones con precio vigente registrado."
     },
     "chargingInfo": {
-      "dcMax": "400 kW",
-      "acMax": "22 kW",
-      "fastChargeText": "10-80 % en 18 min",
+      "dcMax": "150–400 kW",
+      "acMax": "11–22 kW",
+      "fastChargeText": "10–80 % en 18 min (100 kWh)",
       "connector": "CCS2"
     },
     "trims": [
@@ -4996,65 +5050,76 @@ const carsData = [
       },
       {
         "name": "Pro+",
-        "battery": "100 kWh",
+        "battery": "100 kWh brutos · 94 kWh útiles",
         "batteryType": "NMC",
         "power": "363 CV",
         "range": "590 km WLTP",
         "rangeValue": 590,
         "accel": "6,5 s",
         "priceValue": 54360,
-        "price": "54.360 €"
+        "price": "54.360 €",
+        "weightKg": 2260,
+        "charging": "400 kW CC · 22 kW CA"
       },
       {
         "name": "Pro+ Black Collection",
-        "battery": "100 kWh",
+        "battery": "100 kWh brutos · 94 kWh útiles",
         "batteryType": "NMC",
         "power": "363 CV",
         "range": "590 km WLTP",
         "rangeValue": 590,
         "accel": "6,5 s",
         "priceValue": 54960,
-        "price": "54.960 €"
+        "price": "54.960 €",
+        "weightKg": 2260,
+        "charging": "400 kW CC · 22 kW CA"
       },
       {
         "name": "Premium",
-        "battery": "100 kWh",
+        "battery": "100 kWh brutos · 94 kWh útiles",
         "batteryType": "NMC",
         "power": "363 CV",
         "range": "590 km WLTP",
         "rangeValue": 590,
         "accel": "6,5 s",
         "priceValue": 58860,
-        "price": "58.860 €"
+        "price": "58.860 €",
+        "weightKg": 2260,
+        "charging": "400 kW CC · 22 kW CA"
       },
       {
         "name": "Premium AWD",
-        "battery": "100 kWh",
+        "battery": "100 kWh brutos · 94 kWh útiles",
         "batteryType": "NMC",
         "power": "588 CV",
         "range": "540 km WLTP",
         "rangeValue": 540,
         "accel": "4,9 s",
         "priceValue": 61360,
-        "price": "61.360 €"
+        "price": "61.360 €",
+        "weightKg": 2345,
+        "charging": "400 kW CC · 22 kW CA"
       },
       {
         "name": "BRABUS",
-        "battery": "100 kWh",
+        "battery": "100 kWh brutos · 94 kWh útiles",
         "batteryType": "NMC",
         "power": "646 CV",
         "range": "540 km WLTP",
         "rangeValue": 540,
         "accel": "3,8 s",
         "priceValue": 64870,
-        "price": "64.870 €"
+        "price": "64.870 €",
+        "weightKg": 2378,
+        "charging": "400 kW CC · 22 kW CA"
       }
     ],
     "warranty": {
       "vehicle": "3 años",
       "battery": "8 años / 200.000 km",
       "capacity": "70 %",
-      "source": "https://es.smart.com/es/models/"
+      "source": "https://es.smart.com/es/models/hashtag-five/specifications/",
+      "components": "8 años / 160.000 km (componentes específicos eléctricos)"
     },
     "colors": [
       {
@@ -5123,8 +5188,9 @@ const carsData = [
     },
     "brandUrl": "https://es.smart.com/es/models/hashtag-five/",
     "dataStatus": {
-      "status": "Precio Pro de referencia anterior, pendiente de confirmar vigencia; restantes precios conservados.",
-      "checkedAt": "24/11/2026"
+      "checkedAt": "23/12/2026",
+      "source": "https://es.smart.com/es/models/hashtag-five/specifications/",
+      "status": "Cinco acabados de 100 kWh confirmados en ficha técnica española: pesos, autonomías, carga, batería y garantía. Pro figura en la información general pero no en la tabla de acabados actual; precio y disponibilidad de Pro, Pulse/Summit y tarifas actuales pendientes."
     },
     "sources": [
       "https://es.smart.com/es/models/hashtag-five/specifications/",
@@ -5134,7 +5200,8 @@ const carsData = [
       "https://media.smart.com/es-ES/268753-la-gama-smart-actualiza-su-gama-con-una-version-con-traccion-integral-awd-en-su-modelo-smart-5-premium-anade-la-version-black-collecti/",
       "https://www.carwow.es/smart/smart-5/colores",
       "https://citywestcountry.co.uk/smart-5-colours/",
-      "https://www.zigwheels.ae/new-cars/smart/5/colors"
+      "https://www.zigwheels.ae/new-cars/smart/5/colors",
+      "https://es.smart.com/es/models/hashtag-five/specifications/"
     ],
     "roofColors": [
       {
@@ -5146,7 +5213,9 @@ const carsData = [
         "hex": "#B82636"
       }
     ],
-    "colorNotes": "Disponibilidad por acabado y mercado. Terra Green Matte: Summit Edition. Pro y Pro+: paleta básica, incluida Black Collection. Premium, Pulse y BRABUS: acceso a acabados mate y detalles específicos según versión. Los techos a contraste y acentos rojos BRABUS dependen de la configuración."
+    "colorNotes": "Disponibilidad por acabado y mercado. Terra Green Matte: Summit Edition. Pro y Pro+: paleta básica, incluida Black Collection. Premium, Pulse y BRABUS: acceso a acabados mate y detalles específicos según versión. Los techos a contraste y acentos rojos BRABUS dependen de la configuración.",
+    "weightKg": 2260,
+    "weightText": "2.260–2.378 kg (gama de 100 kWh)"
   },
   {
     "id": 41,
@@ -13587,9 +13656,9 @@ const carsData = [
     "type": "SUV coupé",
     "launchYear": 2024,
     "seats": 5,
-    "priceMin": 65900,
+    "priceMin": 49900,
     "priceMax": 72900,
-    "priceText": "65.900–72.900 €",
+    "priceText": "49.900–72.900 €",
     "rangeText": "590–620 km",
     "minRangeVal": 590,
     "maxRangeVal": 620,
@@ -13601,13 +13670,15 @@ const carsData = [
     "acceleration": "3,8–7,1 s",
     "dimensions": "4,840 × 1,994 × 1,534 m",
     "charging": "200 kW CC · 11 kW CA",
-    "description": "SUV coupé eléctrico con retrovisor digital y sin luneta trasera.",
+    "description": "SUV coupé eléctrico de cinco plazas con retrovisor digital y sin luneta trasera. Disponible con motor trasero de 272 CV o tracción total de 544 CV, batería de 100 kWh y hasta 200 kW de carga CC.",
     "highlights": [
       "Batería de 100 kWh",
-      "Tracción trasera o total"
+      "Tracción trasera o total",
+      "620 km WLTP en Rear motor"
     ],
     "considerations": [
-      "Anchura de casi dos metros"
+      "Anchura de casi dos metros",
+      "El precio de acceso es una oferta temporal al contado; el máximo corresponde a la tarifa de catálogo Dual motor, no a una oferta comprobada."
     ],
     "idealFor": [
       "Viajes largos",
@@ -13616,7 +13687,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Tarifa de catálogo sin descuentos ni ayudas.",
+      "note": "Tarifas de catálogo oficiales: 65.900–72.900 €. Oferta al contado Rear motor desde 49.900 € con IVA y descuento de marca, sin financiación ni ayudas públicas aplicadas, hasta el 31/12/2026 o fin de existencias. El precio final de Dual motor con descuentos queda por comprobar.",
       "source": "https://www.polestar.com/es/polestar-4-models/polestar-4-coupe/specifications/"
     },
     "chargingInfo": {
@@ -13628,20 +13699,23 @@ const carsData = [
     "warranty": {
       "vehicle": "3 años",
       "battery": "8 años o 160.000 km",
-      "capacity": "70 %"
+      "capacity": "70 %",
+      "corrosion": "12 años"
     },
     "trims": [
       {
         "name": "Rear motor",
-        "price": "65.900 €",
-        "priceValue": 65900,
+        "price": "49.900 € (oferta al contado)",
+        "priceValue": 49900,
         "battery": "100 kWh",
         "batteryType": "NMC",
         "power": "272 CV",
         "range": "620 km WLTP",
         "rangeValue": 620,
         "accel": "7,1 s",
-        "charging": "200 kW CC · 11 kW CA"
+        "charging": "200 kW CC · 11 kW CA",
+        "weightKg": 2230,
+        "listPrice": 65900
       },
       {
         "name": "Dual motor",
@@ -13653,7 +13727,8 @@ const carsData = [
         "range": "590 km WLTP",
         "rangeValue": 590,
         "accel": "3,8 s",
-        "charging": "200 kW CC · 11 kW CA"
+        "charging": "200 kW CC · 11 kW CA",
+        "weightKg": 2355
       }
     ],
     "colors": [
@@ -13707,12 +13782,20 @@ const carsData = [
     },
     "brandUrl": "https://www.polestar.com/es/",
     "dataStatus": {
-      "checkedAt": "24/11/2026",
+      "checkedAt": "23/12/2026",
       "source": "https://www.polestar.com/es/polestar-4-models/polestar-4-coupe/specifications/",
-      "status": "Química NMC confirmada por informe de huella de carbono de Polestar; colores según catálogo, disponibilidad española por confirmar. Logo provisional.",
+      "status": "Tarifas oficiales de catálogo, oferta al contado Rear motor de diciembre sin ayudas, pesos y garantía confirmados en Polestar España. Precio promocional Dual motor, colores en configurador y galería pendientes.",
       "colorSource": "https://i.i-sgcm.com/new_cars/cars/21830/brochures/brochure_20260128113306.pdf",
-      "batterySource": "https://www.polestar.com/dato-assets/11286/1772704325-polestar-4_carbon-footprint_summary_260304.pdf"
-    }
+      "batterySource": "https://www.polestar.com/dato-assets/11286/1772704325-polestar-4_carbon-footprint_summary_260304.pdf",
+      "offerSource": "https://www.polestar.com/es/offers/private/polestar-4-coupe/"
+    },
+    "weightKg": 2230,
+    "weightText": "2.230–2.355 kg (en vacío)",
+    "sources": [
+      "https://www.polestar.com/es/polestar-4-models/polestar-4-coupe/specifications/",
+      "https://www.polestar.com/es/offers/private/polestar-4-coupe/",
+      "https://www.polestar.com/dato-assets/11286/1772704325-polestar-4_carbon-footprint_summary_260304.pdf"
+    ]
   },
   {
     "id": 81,
@@ -13721,9 +13804,9 @@ const carsData = [
     "type": "SUV grande",
     "launchYear": 2026,
     "seats": 5,
-    "priceMin": 55600,
+    "priceMin": 54390,
     "priceMax": 58600,
-    "priceText": "55.600–58.600 €",
+    "priceText": "54.390–58.600 €",
     "rangeText": "600–630 km",
     "minRangeVal": 600,
     "maxRangeVal": 630,
@@ -13735,14 +13818,16 @@ const carsData = [
     "acceleration": "3,9–7,3 s",
     "dimensions": "4,840 × 1,994 × 1,556 m",
     "charging": "200 kW CC · 11 kW CA",
-    "description": "SUV eléctrico con luneta trasera convencional.",
+    "description": "SUV eléctrico de cinco plazas con luneta trasera convencional, a diferencia del Polestar 4 coupé. Dos opciones de tracción, batería de 100 kWh y capacidad de remolque de 1.500 a 2.000 kg según versión.",
     "highlights": [
       "Batería de 100 kWh",
       "Tracción trasera o total",
-      "V2L de 3,3 kW con adaptador opcional"
+      "V2L de 3,3 kW con adaptador opcional",
+      "630 km WLTP en Rear motor"
     ],
     "considerations": [
-      "Anchura de casi dos metros"
+      "Anchura de casi dos metros",
+      "El precio de acceso es una oferta temporal al contado; el máximo corresponde a la tarifa de catálogo Dual motor, no a una oferta comprobada."
     ],
     "idealFor": [
       "Viajes largos",
@@ -13751,7 +13836,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Tarifa de catálogo sin descuentos ni ayudas.",
+      "note": "Tarifas de catálogo oficiales: 55.600–58.600 €. Oferta al contado Rear motor · Launch Edition desde 54.390 € con IVA y descuento de marca, sin financiación ni ayudas públicas aplicadas, hasta el 31/12/2026 o fin de existencias. El precio final de Dual motor con descuentos queda por comprobar.",
       "source": "https://www.polestar.com/es/polestar-4-models/polestar-4-suv/specifications/"
     },
     "chargingInfo": {
@@ -13763,9 +13848,23 @@ const carsData = [
     "warranty": {
       "vehicle": "3 años",
       "battery": "8 años o 160.000 km",
-      "capacity": "70 %"
+      "capacity": "70 %",
+      "corrosion": "12 años"
     },
     "trims": [
+      {
+        "name": "Rear motor · Launch Edition",
+        "price": "54.390 € (oferta)",
+        "priceValue": 54390,
+        "battery": "100 kWh",
+        "batteryType": "NMC",
+        "power": "272 CV",
+        "range": "630 km WLTP",
+        "rangeValue": 630,
+        "accel": "7,3 s",
+        "charging": "200 kW CC · 11 kW CA",
+        "weightKg": 2265
+      },
       {
         "name": "Rear motor",
         "price": "55.600 €",
@@ -13776,7 +13875,8 @@ const carsData = [
         "range": "630 km WLTP",
         "rangeValue": 630,
         "accel": "7,3 s",
-        "charging": "200 kW CC · 11 kW CA"
+        "charging": "200 kW CC · 11 kW CA",
+        "weightKg": 2265
       },
       {
         "name": "Dual motor",
@@ -13788,7 +13888,8 @@ const carsData = [
         "range": "600 km WLTP",
         "rangeValue": 600,
         "accel": "3,9 s",
-        "charging": "200 kW CC · 11 kW CA"
+        "charging": "200 kW CC · 11 kW CA",
+        "weightKg": 2375
       }
     ],
     "colors": [
@@ -13846,12 +13947,20 @@ const carsData = [
     },
     "brandUrl": "https://www.polestar.com/es/",
     "dataStatus": {
-      "checkedAt": "24/11/2026",
+      "checkedAt": "23/12/2026",
       "source": "https://www.polestar.com/es/polestar-4-models/polestar-4-suv/specifications/",
-      "status": "Química NMC confirmada por el usuario. Colores según catálogo internacional; disponibilidad española por confirmar. Logo provisional.",
+      "status": "Tarifas oficiales de catálogo, oferta al contado Rear motor de diciembre sin ayudas, pesos y garantía confirmados en Polestar España. Precio promocional Dual motor, colores en configurador y galería pendientes.",
       "colorSource": "https://www.coches.net/fichas_tecnicas/polestar/4_suv/4x4/5-puertas/dual_motor_544cv_electrico/118156/853050920260710/",
-      "batterySource": "https://www.polestar.com/dato-assets/11286/1772704325-polestar-4_carbon-footprint_summary_260304.pdf"
-    }
+      "batterySource": "https://www.polestar.com/dato-assets/11286/1772704325-polestar-4_carbon-footprint_summary_260304.pdf",
+      "offerSource": "https://www.polestar.com/es/offers/polestar-4-suv-launch-edition/"
+    },
+    "weightKg": 2265,
+    "weightText": "2.265–2.375 kg (en vacío)",
+    "sources": [
+      "https://www.polestar.com/es/polestar-4-models/polestar-4-suv/specifications/",
+      "https://www.polestar.com/es/offers/polestar-4-suv-launch-edition/",
+      "https://www.polestar.com/dato-assets/11286/1772704325-polestar-4_carbon-footprint_summary_260304.pdf"
+    ]
   },
   {
     "id": 82,
