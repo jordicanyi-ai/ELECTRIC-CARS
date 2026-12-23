@@ -2113,12 +2113,12 @@ const carsData = [
     "type": "Compacto",
     "launchYear": 2026,
     "priceMin": 35800,
-    "priceMax": 47980,
-    "priceText": "35.800–47.980 €",
-    "rangeText": "415–628 km",
-    "minRangeVal": 415,
-    "maxRangeVal": 628,
-    "batteryText": "52–79 kWh útiles",
+    "priceMax": 47975,
+    "priceText": "35.800–47.975 €",
+    "rangeText": "417–630 km",
+    "minRangeVal": 417,
+    "maxRangeVal": 630,
+    "batteryText": "50–79 kWh útiles (52–84 brutos)",
     "batteryType": "LFP (50 y 58 kWh) / NMC (79 kWh)",
     "powerText": "170–231 CV",
     "trunk": 385,
@@ -2126,10 +2126,10 @@ const carsData = [
     "seats": 5,
     "acceleration": "7,1–8,6 s",
     "dimensions": "4,287 × 1,809 × 1,554 m",
-    "charging": "CC 105–183 kW según batería",
-    "description": "El Volkswagen ID.3 Neo es la renovación de 2026 del compacto eléctrico ID.3. Estrena diseño, interior y sistema de propulsión, con tres baterías NMC de 52, 58 y 79 kWh y versiones de 170, 190 y 231 CV. Tracción trasera.",
+    "charging": "CC 105–183 kW; 10–80 % en 26–29 min según batería",
+    "description": "El Volkswagen ID.3 Neo es la renovación de 2026 del compacto eléctrico ID.3. Estrena diseño, interior y propulsión trasera MEB+. Ofrece baterías de 50, 58 o 79 kWh útiles y tres niveles de potencia de 170 a 231 CV.",
     "highlights": [
-      "Autonomía WLTP de 415 a 628 km según versión",
+      "Autonomía WLTP de 417 a 630 km según configuración",
       "Interior renovado con pantalla central de 12,9 pulgadas y cuadro de 10,25 pulgadas",
       "Hasta 183 kW de carga rápida con la batería de 79 kWh",
       "Mandos más intuitivos y tecnologías de asistencia actualizadas",
@@ -2155,69 +2155,75 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de tarifa publicados para España en abril de 2026, sin descuentos, promociones, financiación ni ayudas. Confirmar precio vigente al configurar."
+      "note": "PVP de serie Life de 35.800/38.745/44.125 € y Style 79 kWh de 47.975 € mostrados en configurador oficial; primer precio desglosado sin campañas ni opcionales. Style 58 kWh conserva tarifa de lanzamiento de 42.600 € como referencia: el motor muestra 33.215 € con campañas, pero el resumen no facilitó desglose. PVP definitivo y condiciones por acabado a confirmar."
     },
     "chargingInfo": {
       "dcMax": "105–183 kW según versión",
       "acMax": "Consultar por versión",
-      "fastChargeText": "Consultar tiempo por versión",
-      "connector": "CCS2"
+      "fastChargeText": "10–80 % en 26–29 min según batería",
+      "connector": "CCS2",
+      "v2l": "3,6 kW con adaptador específico"
     },
     "trims": [
       {
         "name": "Life 50 kWh",
         "price": "35.800 €",
         "priceValue": 35800,
-        "battery": "50 kWh",
+        "battery": "50 kWh útiles",
         "batteryType": "LFP",
         "power": "170 CV",
-        "range": "415 km WLTP",
-        "rangeValue": 415,
-        "accel": "8,6 s"
+        "range": "417 km WLTP",
+        "rangeValue": 417,
+        "accel": "8,6 s",
+        "charging": "105 kW CC"
       },
       {
         "name": "Life 58 kWh",
-        "price": "38.750 €",
-        "priceValue": 38750,
-        "battery": "58 kWh",
+        "price": "38.745 €",
+        "priceValue": 38745,
+        "battery": "58 kWh útiles",
         "batteryType": "LFP",
         "power": "190 CV",
-        "range": "492 km WLTP",
-        "rangeValue": 492,
-        "accel": "8,0 s"
+        "range": "494 km WLTP",
+        "rangeValue": 494,
+        "accel": "8,0 s",
+        "charging": "105 kW CC"
       },
       {
         "name": "Life 79 kWh",
-        "price": "44.130 €",
-        "priceValue": 44130,
-        "battery": "79 kWh",
+        "price": "44.125 €",
+        "priceValue": 44125,
+        "battery": "79 kWh útiles",
         "batteryType": "NMC",
         "power": "231 CV",
-        "range": "628 km WLTP",
-        "rangeValue": 628,
-        "accel": "7,1 s"
+        "range": "630 km WLTP",
+        "rangeValue": 630,
+        "accel": "7,1 s",
+        "charging": "183 kW CC"
       },
       {
         "name": "Style 58 kWh",
-        "price": "42.600 €",
+        "price": "42.600 € (ref. anterior)",
         "priceValue": 42600,
-        "battery": "58 kWh",
+        "battery": "58 kWh útiles",
         "batteryType": "LFP",
         "power": "190 CV",
-        "range": "492 km WLTP",
-        "rangeValue": 492,
-        "accel": "8,0 s"
+        "range": "487 km WLTP",
+        "rangeValue": 487,
+        "accel": "8,0 s",
+        "charging": "105 kW CC"
       },
       {
         "name": "Style 79 kWh",
-        "price": "47.980 €",
-        "priceValue": 47980,
-        "battery": "79 kWh",
+        "price": "47.975 €",
+        "priceValue": 47975,
+        "battery": "79 kWh útiles",
         "batteryType": "NMC",
         "power": "231 CV",
         "range": "628 km WLTP",
         "rangeValue": 628,
-        "accel": "7,1 s"
+        "accel": "7,1 s",
+        "charging": "183 kW CC"
       }
     ],
     "colors": [
@@ -2271,9 +2277,19 @@ const carsData = [
     },
     "brandUrl": "https://www.volkswagen.es/es/modelos/id3-neo.html",
     "dataStatus": {
-      "status": "Precios y mecánicas documentados; ocho fotografías oficiales enlazadas; seis colores verificados con Volkswagen; galería de ocho fotos enlazada",
-      "checkedAt": "01/11/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Autonomías de las cinco configuraciones actuales verificadas en Volkswagen España. Life y Style 79: PVP publicado; desglose de Life 50 confirmado, resto y Style 58 (precio anterior de referencia) pendientes. Baterías útiles 50/58/79; química de referencias previas, peso y CA por versión pendientes. Galería pendiente.",
+      "sources": [
+        "https://www.volkswagen.es/es/configurador.html/__app/id3-neo.app",
+        "https://www.volkswagen.es/es/modelos/id3-neo.html",
+        "https://www.volkswagen-newsroom.com/en/the-new-id3-neo-world-premiere-20312/the-drive-system-20316"
+      ]
+    },
+    "sources": [
+      "https://www.volkswagen.es/es/configurador.html/__app/id3-neo.app",
+      "https://www.volkswagen.es/es/modelos/id3-neo.html",
+      "https://www.volkswagen-newsroom.com/en/the-new-id3-neo-world-premiere-20312/the-drive-system-20316"
+    ]
   },
   {
     "id": 58,
@@ -2284,18 +2300,18 @@ const carsData = [
     "priceMin": 39500,
     "priceMax": 50550,
     "priceText": "39.500–50.550 €",
-    "rangeText": "484–631 km",
-    "minRangeVal": 484,
+    "rangeText": "413–631 km (catálogo)",
+    "minRangeVal": 413,
     "maxRangeVal": 631,
-    "batteryText": "58–79 kWh",
+    "batteryText": "58–79 kWh útiles (61–84 brutos)",
     "batteryType": "LFP (58 kWh) / NMC (79 kWh)",
     "powerText": "190–326 CV",
     "trunk": 385,
     "frunkText": "No disponible",
     "seats": 5,
-    "acceleration": "5,6 s (VZ)",
+    "acceleration": "5,6–8,0 s",
     "dimensions": "4,336 × 1,809 × 1,543 m",
-    "charging": "CC, potencia máxima 183 kW según versión",
+    "charging": "105–183 kW CC · 11 kW CA",
     "description": "El nuevo CUPRA Born 2026 (MY27) es un compacto eléctrico de cinco plazas con diseño actualizado, controles físicos en el volante, cuadro digital de 10,25 pulgadas y pantalla central de 12,9 pulgadas. La gama española comprende tres versiones con baterías de 58 o 79 kWh y propulsión trasera.",
     "highlights": [
       "Autonomía WLTP de 627 km en Endurance y 631 km en VZ",
@@ -2305,7 +2321,7 @@ const carsData = [
       "Función V2L para alimentar dispositivos externos"
     ],
     "considerations": [
-      "Precio de tarifa desde 39.500 €, superior al de compactos eléctricos más económicos",
+      "Tarifa de lanzamiento desde 39.500 €; oferta al contado separada de 37.210,53 € hasta 31/12/2026.",
       "Maletero de 385 litros",
       "Bomba de calor opcional según configuración",
       "Algunas funciones de asistencia y equipamiento requieren paquetes opcionales"
@@ -2319,17 +2335,17 @@ const carsData = [
     "warranty": {
       "vehicle": "3 años de garantía de fábrica; ampliable a 5 años / 100.000 km",
       "battery": "8 años / 160.000 km",
-      "capacity": "Consultar condiciones oficiales"
+      "capacity": "70 % durante 8 años / 160.000 km según condiciones"
     },
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP recomendado oficial CUPRA España MY27, lista en vigor 07/04/2026, sin ayudas ni descuentos ni financiación. Opcionales no incluidos."
+      "note": "Tarifa MY27 de abril de 2026 como referencia, sin ayudas, financiación ni descuentos; PVP vigente de cada acabado pendiente. Oferta al contado Born+ 190 CV: 37.210,53 € hasta 31/12/2026 según CUPRA España, separada de tarifa. La página de oferta dice 59 kWh; el catálogo técnico de octubre indica 58 útiles/61 brutos."
     },
     "chargingInfo": {
-      "dcMax": "183 kW según versión",
-      "acMax": "Consultar por versión",
-      "fastChargeText": "Desde 29 min según versión",
+      "dcMax": "105 kW (58 kWh) / 183 kW (79 kWh)",
+      "acMax": "11 kW",
+      "fastChargeText": "10–80 %: 26/29 min",
       "connector": "CCS2"
     },
     "trims": [
@@ -2337,32 +2353,40 @@ const carsData = [
         "name": "Born+ 58 kWh",
         "price": "39.500 €",
         "priceValue": 39500,
-        "battery": "58 kWh",
+        "battery": "58 útiles / 61 brutos kWh",
         "batteryType": "LFP",
         "power": "190 CV",
-        "range": "484 km WLTP",
-        "rangeValue": 484
+        "range": "413–484 km WLTP (catálogo)",
+        "rangeValue": 484,
+        "accel": "8,0 s",
+        "weightKg": 1899,
+        "charging": "105 kW CC; 11 kW CA; 26 min 10–80 %"
       },
       {
         "name": "Born Endurance 79 kWh",
         "price": "43.500 €",
         "priceValue": 43500,
-        "battery": "79 kWh",
+        "battery": "79 útiles / 84 brutos kWh",
         "batteryType": "NMC",
         "power": "231 CV",
-        "range": "627 km WLTP",
-        "rangeValue": 627
+        "range": "538–627 km WLTP (catálogo)",
+        "rangeValue": 627,
+        "accel": "7,0 s",
+        "weightKg": 1964,
+        "charging": "183 kW CC; 11 kW CA; 29 min 10–80 %"
       },
       {
         "name": "Born VZ 79 kWh",
         "price": "50.550 €",
         "priceValue": 50550,
-        "battery": "79 kWh",
+        "battery": "79 útiles / 84 brutos kWh",
         "batteryType": "NMC",
         "power": "326 CV",
-        "range": "631 km WLTP",
+        "range": "552–631 km WLTP (catálogo)",
         "rangeValue": 631,
-        "accel": "5,6 s"
+        "accel": "5,6 s",
+        "weightKg": 2004,
+        "charging": "183 kW CC; 11 kW CA; 29 min 10–80 %"
       }
     ],
     "colors": [
@@ -2416,9 +2440,22 @@ const carsData = [
     },
     "brandUrl": "https://www.cupra.com/es-es/coches/born",
     "dataStatus": {
-      "status": "Precios, autonomía y seis colores verificados en fuentes oficiales; ocho fotografías verificadas y logotipo CUPRA añadido",
-      "checkedAt": "31/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Catálogo oficial internacional de octubre de 2026 confirma autonomía por equipamiento, química, aceleración, pesos (criterio no especificado) y carga. Garantía española 70 %. PVP de abril conservados, oferta al contado Born+ verificada; tarifa actual exacta de cada acabado y galería pendientes.",
+      "sources": [
+        "https://www.cupra.com/es-es/coches/born-2026",
+        "https://www.cupra.com/content/dam/public/cupra-website/cars/born-2026/pdf/new-cupra-born-catalogue-october2026.pdf#page=33",
+        "https://www.cupra.com/es-es/propietarios/garantias-de-coche",
+        "https://www.cupra.com/es-es/ofertas/cupra-born-140kw-190cv-59kwh"
+      ]
+    },
+    "weightText": "1.899–2.004 kg (catálogo)",
+    "sources": [
+      "https://www.cupra.com/es-es/coches/born-2026",
+      "https://www.cupra.com/content/dam/public/cupra-website/cars/born-2026/pdf/new-cupra-born-catalogue-october2026.pdf#page=33",
+      "https://www.cupra.com/es-es/propietarios/garantias-de-coche",
+      "https://www.cupra.com/es-es/ofertas/cupra-born-140kw-190cv-59kwh"
+    ]
   },
   {
     "id": 57,
@@ -12720,9 +12757,9 @@ const carsData = [
     "priceMin": null,
     "priceMax": null,
     "priceText": "No disponible en España",
-    "rangeText": "480–520 km",
-    "minRangeVal": 480,
-    "maxRangeVal": 520,
+    "rangeText": "480–520 km WLTC (no WLTP europeo)",
+    "minRangeVal": null,
+    "maxRangeVal": null,
     "batteryText": "103,36 kWh",
     "batteryType": "LFP (Blade Battery)",
     "powerText": "313–374 CV (según mercado y versión)",
@@ -12730,8 +12767,8 @@ const carsData = [
     "frunkText": "No confirmado",
     "acceleration": "6,9–9,5 s",
     "dimensions": "5,250 × 1,960 × 1,920 m",
-    "charging": "Carga rápida CC: hasta 166 kW (Elite, según mercado)",
-    "description": "El DENZA D9 100 % eléctrico es un monovolumen premium de siete plazas con puertas correderas eléctricas, segunda fila de asientos individuales y batería Blade LFP de 103,36 kWh. Se comercializa en mercados asiáticos con versiones de tracción delantera y total. La versión BEV no tiene precio de tarifa confirmado para España.",
+    "charging": "166 kW CC (Singapur) / 200 kW CC (Australia)",
+    "description": "DENZA D9 eléctrico de batería (BEV), monovolumen de siete plazas con batería Blade LFP de 103,36 kWh, comercializado fuera de España. El D9 que figura actualmente en el configurador español es el híbrido enchufable DM-i, no este modelo.",
     "highlights": [
       "Siete plazas en configuración 2+2+3",
       "Batería Blade LFP de 103,36 kWh",
@@ -12739,7 +12776,7 @@ const carsData = [
       "Puertas laterales correderas eléctricas"
     ],
     "considerations": [
-      "No hay precio de venta al público confirmado en España para la versión 100 % eléctrica",
+      "En España se ofrece D9 DM-i híbrido enchufable; el D9 BEV no está disponible en el configurador español.",
       "Autonomías y potencias procedentes de mercados exteriores; no presentarlas como homologación WLTP europea",
       "Garantías de mercados asiáticos no equivalen a cobertura española",
       "Gran longitud de 5,25 metros"
@@ -12752,14 +12789,14 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Sin precio oficial confirmado para España. No se usan precios del D9 DM-i ni conversiones de otros mercados."
+      "note": "Sin disponibilidad confirmada del BEV en España; configurador español únicamente DM-i. Datos técnicos internacionales, no equivalentes a homologación europea."
     },
     "chargingInfo": {
-      "dcMax": "166 kW (Elite, según mercado)",
-      "acMax": "Por confirmar para España",
-      "fastChargeText": "Por confirmar",
-      "connector": "Por confirmar para España",
-      "v2l": null
+      "dcMax": "166 kW Singapur / 200 kW Australia",
+      "acMax": "11 kW (Australia)",
+      "fastChargeText": "No confirmado",
+      "connector": "CCS2 / Tipo 2 (Australia)",
+      "v2l": "6,6 kW (Australia)"
     },
     "trims": [
       {
@@ -12769,9 +12806,11 @@ const carsData = [
         "battery": "103,36 kWh",
         "batteryType": "LFP",
         "power": "313 CV (referencia internacional)",
-        "range": "520 km (ciclo por confirmar)",
-        "rangeValue": 520,
-        "accel": "9,5 s"
+        "range": "520 km WLTC (Singapur/Australia)",
+        "rangeValue": null,
+        "accel": "9,5 s",
+        "weightKg": 2764,
+        "charging": "166 kW CC (SG); 200 kW CC / 11 kW CA (AU)"
       },
       {
         "name": "GRANDEUR AWD (mercados asiáticos)",
@@ -12780,9 +12819,11 @@ const carsData = [
         "battery": "103,36 kWh",
         "batteryType": "LFP",
         "power": "374 CV (referencia internacional)",
-        "range": "480 km (ciclo por confirmar)",
-        "rangeValue": 480,
-        "accel": "6,9 s"
+        "range": "480 km WLTC (Singapur/Australia)",
+        "rangeValue": null,
+        "accel": "6,9 s",
+        "weightKg": 2865,
+        "charging": "166 kW CC (SG); 200 kW CC / 11 kW CA (AU)"
       }
     ],
     "colors": [
@@ -12829,14 +12870,27 @@ const carsData = [
     },
     "brandUrl": "https://www.denza.com/",
     "dataStatus": {
-      "status": "No disponible en España",
-      "checkedAt": "05/11/2026"
+      "checkedAt": "23/12/2026",
+      "status": "Configurador oficial español solo muestra D9 DM-i. El BEV continúa sin disponibilidad española. Denza Singapur y Australia identifican 520/480 km como WLTC, no WLTP europeo. Peso, potencia, maletero y carga según especificación australiana MY26; carga SG distinta. Garantía y colores europeos no confirmados; galería pendiente.",
+      "sources": [
+        "https://www.denza.com/es/model-page/d9",
+        "https://www.denza.com/es/configurador/d9",
+        "https://www.denza.com/sg/save-config",
+        "https://www.denza.com/material/__CN/denza-site/au/spec-sheet/MY26_DENZAD9_SpecSheetAU_260922.pdf#page=8"
+      ]
     },
     "warranty": {
       "vehicle": "6 años / 150.000 km (referencia Singapur; no aplicable a España)",
       "battery": "10 años / 200.000 km (referencia Singapur; no aplicable a España)",
       "capacity": "Cobertura de capacidad para España no confirmada"
-    }
+    },
+    "weightText": "2.764–2.865 kg (Australia, tara)",
+    "sources": [
+      "https://www.denza.com/es/model-page/d9",
+      "https://www.denza.com/es/configurador/d9",
+      "https://www.denza.com/sg/save-config",
+      "https://www.denza.com/material/__CN/denza-site/au/spec-sheet/MY26_DENZAD9_SpecSheetAU_260922.pdf#page=8"
+    ]
   },
   {
     "brand": "Kia",
@@ -14135,9 +14189,9 @@ const carsData = [
     "type": "SUV mediano",
     "launchYear": 2024,
     "seats": 5,
-    "priceMin": 36919,
+    "priceMin": 35000,
     "priceMax": 39919,
-    "priceText": "36.919–39.919 €",
+    "priceText": "35.000–39.919 € (Life ref.)",
     "rangeText": "503 km",
     "minRangeVal": 503,
     "maxRangeVal": 503,
@@ -14146,7 +14200,7 @@ const carsData = [
     "powerText": "207 CV",
     "trunk": 839,
     "acceleration": "8,2 s",
-    "dimensions": "4,715 × 1,890 × 1,725 m",
+    "dimensions": "4,715 × 1,890 × 1,715–1,725 m",
     "charging": "120 kW CC · 11 kW CA",
     "description": "SUV eléctrico familiar de tracción delantera con batería LFP de 80,6 kWh y 503 km de autonomía WLTP. Ficha correspondiente a la generación actualizada de 2026.",
     "highlights": [
@@ -14158,7 +14212,8 @@ const carsData = [
     "considerations": [
       "Carga rápida de 120 kW",
       "Consumo combinado homologado de 19,3 kWh/100 km",
-      "Tracción delantera"
+      "Tracción delantera",
+      "Life: precio histórico pendiente de reconfirmar; oferta Trend condicionada a entrega de un KGM no aplicada."
     ],
     "idealFor": [
       "Familias que necesitan espacio",
@@ -14167,8 +14222,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Tarifa de referencia publicada en noviembre de 2025 sin descuentos: Trend 36.919 € y Life 39.919 €. PVP vigente sin promociones pendiente de confirmar; KGM anuncia actualmente precios promocionales condicionados.",
-      "source": "https://www.motor.es/noticias/kgm-torres-evx-mejora-autonomia-2025111036.html"
+      "note": "KGM España anuncia Trend desde 35.000 € antes de incentivos en nota de actualización. Oferta al contado de 34.000 € hasta 31/12/2026 incluye 1.000 € de fidelización por entrega de un KGM; no aplicada. Life 39.919 € es tarifa histórica de noviembre 2025, no reconfirmada.",
+      "source": "https://kgm.com.es/newsroom/los-kgm-torres-actyon-hev-torres-evx-elevan-el-confort-calidad-bordo-con-mejoras-su-interior"
     },
     "chargingInfo": {
       "dcMax": "120 kW",
@@ -14177,26 +14232,27 @@ const carsData = [
       "connector": "CCS2"
     },
     "warranty": {
-      "vehicle": "7 años o 150.000 km",
+      "vehicle": "7 años o 150.000 km (uso particular; profesional 3 años / 100.000 km)",
       "battery": "10 años o 1.000.000 km",
-      "capacity": "No confirmado"
+      "capacity": "70 % de SoH según guía oficial KGM"
     },
     "trims": [
       {
         "name": "Trend",
-        "price": "36.919 €",
-        "priceValue": 36919,
+        "price": "35.000 €",
+        "priceValue": 35000,
         "battery": "80,6 kWh",
         "batteryType": "LFP",
         "power": "207 CV",
         "range": "503 km WLTP",
         "rangeValue": 503,
         "accel": "8,2 s",
-        "charging": "120 kW CC · 11 kW CA"
+        "charging": "120 kW CC · 11 kW CA",
+        "weightKg": 1925
       },
       {
         "name": "Life",
-        "price": "39.919 €",
+        "price": "39.919 € (ref. 2025)",
         "priceValue": 39919,
         "battery": "80,6 kWh",
         "batteryType": "LFP",
@@ -14204,7 +14260,8 @@ const carsData = [
         "range": "503 km WLTP",
         "rangeValue": 503,
         "accel": "8,2 s",
-        "charging": "120 kW CC · 11 kW CA"
+        "charging": "120 kW CC · 11 kW CA",
+        "weightKg": 1925
       }
     ],
     "colors": [
@@ -14271,10 +14328,22 @@ const carsData = [
     },
     "brandUrl": "https://kgm.com.es/",
     "dataStatus": {
-      "status": "Colores según ficha oficial; PVP vigente sin promociones y capacidad mínima de garantía pendientes de confirmar.",
-      "checkedAt": "24/11/2026",
-      "source": "https://kgm.com.es/uploads/documentacion/fichas_tecnicas/ficha-tecnica-torres-evx.pdf"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Trend 35.000 € antes de incentivos según nota de KGM España; Life conserva referencia de 2025. Peso en vacío 1.925 kg, dimensiones, química, autonomía y carga según ficha española de marzo 2026; garantía 70 % según guía. La nota comercial anuncia 30 min, ficha técnica declara 36 min (10–80 %). Galería pendiente.",
+      "sources": [
+        "https://kgm.com.es/newsroom/los-kgm-torres-actyon-hev-torres-evx-elevan-el-confort-calidad-bordo-con-mejoras-su-interior",
+        "https://oferta.kgm.com.es/gama-torres",
+        "https://kgm.com.es/uploads/documentacion/fichas_tecnicas/ficha-tecnica-torres-evx.pdf",
+        "https://kgm.com.es/uploads/documentacion/guia-ssy-garantia.pdf#page=7"
+      ]
+    },
+    "weightText": "1.925 kg en vacío",
+    "sources": [
+      "https://kgm.com.es/newsroom/los-kgm-torres-actyon-hev-torres-evx-elevan-el-confort-calidad-bordo-con-mejoras-su-interior",
+      "https://oferta.kgm.com.es/gama-torres",
+      "https://kgm.com.es/uploads/documentacion/fichas_tecnicas/ficha-tecnica-torres-evx.pdf",
+      "https://kgm.com.es/uploads/documentacion/guia-ssy-garantia.pdf#page=7"
+    ]
   },
   {
     "id": 78,
