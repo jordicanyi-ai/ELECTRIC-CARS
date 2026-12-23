@@ -18408,9 +18408,9 @@ const carsData = [
     "model": "Ami",
     "type": "Cuadriciclo ligero",
     "seats": 2,
-    "priceMin": 7990,
-    "priceMax": 9590,
-    "priceText": "7.990–9.590 €",
+    "priceMin": 7940,
+    "priceMax": 9340,
+    "priceText": "7.940–9.340 €",
     "rangeText": "75 km WMTC",
     "minRangeVal": 75,
     "maxRangeVal": 75,
@@ -18430,7 +18430,8 @@ const carsData = [
     "considerations": [
       "Velocidad máxima de 45 km/h.",
       "El vehículo se homologa como cuadriciclo ligero.",
-      "La entrega y la matriculación pueden variar según el acabado y el canal de compra."
+      "La entrega y la matriculación pueden variar según el acabado y el canal de compra.",
+      "Precios de diciembre sujetos a revisión al finalizar el mes; las referencias anteriores de Dark Side, Peps y Buggy no forman parte del rango actual confirmado."
     ],
     "idealFor": [
       "Trayectos urbanos cortos",
@@ -18439,8 +18440,8 @@ const carsData = [
     "trims": [
       {
         "name": "Ami",
-        "price": "7.990 €",
-        "priceValue": 7990,
+        "price": "7.940 €",
+        "priceValue": 7940,
         "battery": "5,4 kWh",
         "batteryType": "LFP",
         "power": "8 CV (6 kW)",
@@ -18450,8 +18451,8 @@ const carsData = [
       },
       {
         "name": "Dark Side",
-        "price": "8.890 €",
-        "priceValue": 8890,
+        "price": "8.890 € (ref. anterior)",
+        "priceValue": null,
         "battery": "5,4 kWh",
         "batteryType": "LFP",
         "power": "8 CV (6 kW)",
@@ -18461,8 +18462,8 @@ const carsData = [
       },
       {
         "name": "My Ami Peps",
-        "price": "8.990 €",
-        "priceValue": 8990,
+        "price": "8.990 € (ref. anterior)",
+        "priceValue": null,
         "battery": "5,4 kWh",
         "batteryType": "LFP",
         "power": "8 CV (6 kW)",
@@ -18483,8 +18484,30 @@ const carsData = [
       },
       {
         "name": "Buggy",
-        "price": "9.590 €",
-        "priceValue": 9590,
+        "price": "9.590 € (ref. anterior)",
+        "priceValue": null,
+        "battery": "5,4 kWh",
+        "batteryType": "LFP",
+        "power": "8 CV (6 kW)",
+        "range": "75 km WMTC",
+        "rangeValue": 75,
+        "charging": "Toma doméstica · 4 h (0–100 %)"
+      },
+      {
+        "name": "Rip Curl Sunrise",
+        "price": "9.340 €",
+        "priceValue": 9340,
+        "battery": "5,4 kWh",
+        "batteryType": "LFP",
+        "power": "8 CV (6 kW)",
+        "range": "75 km WMTC",
+        "rangeValue": 75,
+        "charging": "Toma doméstica · 4 h (0–100 %)"
+      },
+      {
+        "name": "Rip Curl Sunset",
+        "price": "9.340 €",
+        "priceValue": 9340,
         "battery": "5,4 kWh",
         "batteryType": "LFP",
         "power": "8 CV (6 kW)",
@@ -18533,24 +18556,26 @@ const carsData = [
       "https://store.citroen.es/ami/pro/ami-buggy?journey=cash",
       "https://www.citroen.es/content/dam/citroen/spain/pdf/ami/caracteristicas-tecnicas-ami.pdf",
       "https://service.citroen.com/ACddb/Battery_Report_Citroen.pdf",
-      "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/clases-de-permisos-de-conducir/"
+      "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/clases-de-permisos-de-conducir/",
+      "https://www.media.stellantis.com/es-es/citroen/press/citroen-ami-rip-curl-una-edicion-limitada-con-una-fuerte-identidad-grafica"
     ],
     "dataStatus": {
-      "checkedAt": "30/11/2026",
-      "status": "La autonomía corresponde al ciclo WMTC de cuadriciclos. El tiempo de aceleración corresponde a 0–45 km/h."
+      "checkedAt": "23/12/2026",
+      "status": "Precios de contado de diciembre para Ami, Outdoor y Rip Curl Sunrise/Sunset contrastados en Citroën. Dark Side, Peps y Buggy conservan la referencia anterior sin reconfirmación actual. Autonomía WMTC y 0–45 km/h; pendiente de revisar colores por acabado."
     },
     "launchYear": 2020,
     "weightKg": 471,
     "batteryType": "LFP",
     "warranty": {
-      "vehicle": "2 años de garantía comercial sin límite de kilometraje, según Citroën",
+      "vehicle": "2 años de garantía comercial sin límite de kilometraje; garantía legal de conformidad para consumidor aplicable",
       "battery": "3 años / 40.000 km",
-      "source": "https://www.citroen.es/vehiculos-citroen/ami.html"
+      "source": "https://www.citroen.es/vehiculos-citroen/ami.html",
+      "capacity": "70 % a los 8 años es conservación prevista, no garantía contractual de capacidad"
     },
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Referencias al contado con IVA sin descontar ayudas en Península y Baleares. Outdoor: oferta de noviembre de 2026. Buggy: referencia de la tienda profesional. Matriculación y entrega según acabado y canal."
+      "note": "Precios al contado publicados por Citroën para diciembre 2026 con impuestos y promociones comerciales, sin ayudas ni financiación y sin aplicar código adicional DTOMARCA de 600 € (válido hasta 31/12/2026). Dark Side, Peps y Buggy: referencias anteriores sin reconfirmación; entrega y matriculación según acabado y canal."
     },
     "chargingInfo": {
       "acMax": "Toma doméstica de 230 V",
