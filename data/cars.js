@@ -13757,12 +13757,12 @@ const carsData = [
     "type": "SUV pequeño",
     "launchYear": 2023,
     "seats": 5,
-    "priceMin": 42241,
-    "priceMax": 45291,
-    "priceText": "42.241–45.291 €",
-    "rangeText": "394–404 km",
-    "minRangeVal": 394,
-    "maxRangeVal": 404,
+    "priceMin": 41110.36,
+    "priceMax": 44038.36,
+    "priceText": "41.110–44.038 €",
+    "rangeText": "395–397 km WLTP",
+    "minRangeVal": 395,
+    "maxRangeVal": 397,
     "batteryText": "54 kWh",
     "batteryType": "NMC",
     "powerText": "156 CV",
@@ -13773,12 +13773,13 @@ const carsData = [
     "description": "SUV urbano eléctrico de tracción delantera, con cuatro acabados y motor de 156 CV.",
     "highlights": [
       "Dimensiones compactas",
-      "Autonomía WLTP de 404 km en la configuración más eficiente",
+      "397 km WLTP en el Pallas configurado; la marca anuncia 404 km de referencia para DS 3",
       "Confort y acabados premium"
     ],
     "considerations": [
       "Carga rápida limitada a 100 kW",
-      "Autonomía según llantas y equipamiento"
+      "Autonomía según llantas y equipamiento",
+      "La autonomía de cada acabado corresponde a su configuración de DS Store consultada; la ficha general de marca anuncia 404 km."
     ],
     "idealFor": [
       "Uso urbano y desplazamientos diarios",
@@ -13787,8 +13788,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de referencia sin descuentos de Motor.es; Maison Sarah Lavoine según comunicado oficial de abril de 2026. Tarifa vigente sin promociones pendiente de confirmación.",
-      "source": "https://www.motor.es/ds/ds-3/"
+      "note": "Precios promocionales al contado del configurador DS Store España, consultados el 23/12/2026, sin descontar ayudas ni usar financiación. Pueden variar según color y opciones. DS España también anuncia una oferta específica Pallas de 38.153,49 € al contado válida hasta el 31/12/2026, no equiparable a la gama del configurador.",
+      "source": "https://store.dsautomobiles.es/selector/configurable/ds-3-suv?channel=b2c"
     },
     "chargingInfo": {
       "dcMax": "100 kW",
@@ -13796,55 +13797,57 @@ const carsData = [
       "connector": "CCS2"
     },
     "warranty": {
-      "vehicle": "3 años de garantía legal. DS Serenity hasta 8 años o 160.000 km sujeto a condiciones del programa.",
-      "battery": "8 años o 160.000 km (pendiente de confirmar condiciones específicas)",
-      "capacity": "70% (pendiente de confirmación documental)"
+      "vehicle": "3 años de garantía del fabricante; DS Serenity ampliable a 8 años / 160.000 km con condiciones.",
+      "battery": "8 años / 160.000 km según DS España",
+      "capacity": "70 % según condiciones generales para la mayoría de eléctricos DS; confirmar condiciones específicas del vehículo",
+      "source": "https://www.dsautomobiles.es/electricos-hibridos/100-electricos.html"
     },
     "trims": [
       {
         "name": "Pallas",
-        "price": "42.241 €",
-        "priceValue": 42241,
+        "price": "41.110,36 €",
+        "priceValue": 41110.36,
         "battery": "54 kWh",
         "batteryType": "NMC",
         "power": "156 CV",
-        "range": "404 km WLTP",
-        "rangeValue": 404,
+        "range": "397 km WLTP (configuración consultada)",
+        "rangeValue": 397,
         "accel": "9,0 s",
         "charging": "100 kW CC · 7,4 kW CA"
       },
       {
         "name": "DS Performance Line",
-        "price": "43.441 €",
-        "priceValue": 43441,
+        "price": "42.262,36 €",
+        "priceValue": 42262.36,
         "battery": "54 kWh",
         "batteryType": "NMC",
         "power": "156 CV",
-        "range": "Pendiente de confirmar",
+        "range": "396 km WLTP (configuración consultada)",
         "accel": "9,0 s",
-        "charging": "100 kW CC · 7,4 kW CA"
+        "charging": "100 kW CC · 7,4 kW CA",
+        "rangeValue": 396
       },
       {
         "name": "Maison Sarah Lavoine",
-        "price": "44.600 €",
-        "priceValue": 44600,
+        "price": "42.838,36 €",
+        "priceValue": 42838.36,
         "battery": "54 kWh",
         "batteryType": "NMC",
         "power": "156 CV",
-        "range": "396 km WLTP",
+        "range": "396 km WLTP (configuración consultada)",
         "rangeValue": 396,
         "accel": "9,0 s",
         "charging": "100 kW CC"
       },
       {
         "name": "Étoile",
-        "price": "45.291 €",
-        "priceValue": 45291,
+        "price": "44.038,36 €",
+        "priceValue": 44038.36,
         "battery": "54 kWh",
         "batteryType": "NMC",
         "power": "156 CV",
-        "range": "394 km WLTP",
-        "rangeValue": 394,
+        "range": "395 km WLTP (configuración consultada)",
+        "rangeValue": 395,
         "accel": "9,0 s",
         "charging": "100 kW CC · 11 kW CA"
       }
@@ -13920,10 +13923,16 @@ const carsData = [
     },
     "brandUrl": "https://www.dsautomobiles.es/",
     "dataStatus": {
-      "checkedAt": "24/11/2026",
-      "status": "PVP de referencia; verificar tarifa oficial sin descuentos, química, garantía específica de batería y autonomía DS Performance Line. Colores con valores ilustrativos.",
-      "source": "https://www.dsautomobiles.es/modelos/ds3/electrico.html"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Precios al contado y autonomías de cuatro acabados comprobados en directo en DS Store España. Garantía de batería de 8 años / 160.000 km según DS España. Química exacta, condiciones específicas de capacidad, colores por acabado y galería pendientes de revisión."
+    },
+    "sources": [
+      "https://store.dsautomobiles.es/selector/configurable/ds-3-suv?channel=b2c",
+      "https://www.dsautomobiles.es/comprar/ofertas-particulares.html",
+      "https://www.dsautomobiles.es/modelos/ds3/electrico.html",
+      "https://www.dsautomobiles.es/electricos-hibridos/100-electricos.html",
+      "https://www.dsautomobiles.es/propietarios/mantenimiento/mantenimiento-electrico.html"
+    ]
   },
   {
     "id": 83,
@@ -22366,11 +22375,13 @@ const carsData = [
       "https://www.dsautomobiles.fr/modeles-ds/dsn4/electrique.html",
       "https://www.dsautomobiles.es/propietarios/garantia-asistencia/ds-serenity.html",
       "https://www.dsautomobiles.es/universo-ds/electricos-e-hibridos/faq.html",
-      "https://elbilradar.com/ev_model/es/2100_ds_automobiles_n4_e_tense"
+      "https://elbilradar.com/ev_model/es/2100_ds_automobiles_n4_e_tense",
+      "https://www.dsautomobiles.es/comprar/ofertas-particulares.html",
+      "https://store.dsautomobiles.es/selector/configurable/no4-berlina-5-p?channel=b2c"
     ],
     "dataStatus": {
-      "checkedAt": "03/12/2026",
-      "status": "Química NMC811 según Elbil RADAR. Garantía de batería de 8 años / 160.000 km confirmada por DS España. Pendiente verificar precios actuales sin ayudas por acabado."
+      "checkedAt": "23/12/2026",
+      "status": "Precio Pallas al contado 44.609,56 € confirmado en la oferta oficial vigente hasta el 31/12/2026. El configurador actual no permite seleccionar E-TENSE; otros acabados y sus precios pendientes. Galería de siete fotos pendiente de completar."
     },
     "launchYear": 2025,
     "batteryType": "NMC811",
@@ -22399,12 +22410,12 @@ const carsData = [
     "model": "N°7 E-TENSE",
     "type": "SUV",
     "seats": 5,
-    "priceMin": 49400,
-    "priceMax": 74200,
-    "priceText": "49.400–74.200 €",
-    "rangeText": "543–740 km WLTP",
-    "minRangeVal": 543,
-    "maxRangeVal": 740,
+    "priceMin": 46563.54,
+    "priceMax": 69781.54,
+    "priceText": "46.564–69.782 €",
+    "rangeText": "504–737 km WLTP",
+    "minRangeVal": 504,
+    "maxRangeVal": 737,
     "batteryText": "73,7–97,2 kWh útiles",
     "powerText": "230–350 CV",
     "trunk": 560,
@@ -22413,13 +22424,13 @@ const carsData = [
     "charging": "160 kW CC",
     "description": "El DS N°7 E-TENSE es el SUV eléctrico de cinco plazas que sucede al DS 7. La gama ofrece tracción delantera con dos tamaños de batería y una variante de tracción total. El 245 Long Range es el de mayor autonomía homologada.",
     "highlights": [
-      "230 FWD: 73,7 kWh útiles y 543 km WLTP",
-      "245 FWD Long Range: 97,2 kWh útiles y 740 km WLTP",
-      "350 AWD Long Range: 97,2 kWh útiles y 679 km WLTP",
+      "230 FWD: 73,7 kWh útiles y 504–541 km WLTP según configuración",
+      "245 FWD Long Range: 97,2 kWh útiles y 686–737 km WLTP según configuración",
+      "350 AWD Long Range: 97,2 kWh útiles y 638–656 km WLTP según configuración",
       "Maletero de 560–1.570 L según la ficha de gama"
     ],
     "considerations": [
-      "La autonomía WLTP indicada es la referencia de cada motorización y varía según la configuración.",
+      "Autonomías de las configuraciones consultadas en DS Store. La marca anuncia referencias máximas por motorización de 543, 740 y 679 km WLTP respectivamente.",
       "El cargador de CA depende del acabado: 7 kW en el nivel de entrada y 11 kW desde Pallas."
     ],
     "idealFor": [
@@ -22428,103 +22439,113 @@ const carsData = [
     "trims": [
       {
         "name": "230 · FWD · N°7",
-        "price": "49.400 €",
-        "priceValue": 49400,
+        "price": "46.563,54 €",
+        "priceValue": 46563.54,
         "battery": "73,7 kWh útiles",
         "power": "230 CV",
-        "range": "543 km WLTP (referencia de motorización)",
+        "range": "541 km WLTP (configuración consultada)",
         "batteryType": "NMC",
-        "accel": "7,7 s"
+        "accel": "7,7 s",
+        "rangeValue": 541
       },
       {
         "name": "230 · FWD · Pallas",
-        "price": "53.200 €",
-        "priceValue": 53200,
+        "price": "50.041,54 €",
+        "priceValue": 50041.54,
         "battery": "73,7 kWh útiles",
         "power": "230 CV",
-        "range": "543 km WLTP (referencia de motorización)",
+        "range": "540 km WLTP (configuración consultada)",
         "batteryType": "NMC",
-        "accel": "7,7 s"
+        "accel": "7,7 s",
+        "rangeValue": 540
       },
       {
         "name": "230 · FWD · Étoile",
-        "price": "57.400 €",
-        "priceValue": 57400,
+        "price": "55.023,54 €",
+        "priceValue": 55023.54,
         "battery": "73,7 kWh útiles",
         "power": "230 CV",
-        "range": "543 km WLTP (referencia de motorización)",
+        "range": "520 km WLTP (configuración consultada)",
         "batteryType": "NMC",
-        "accel": "7,7 s"
+        "accel": "7,7 s",
+        "rangeValue": 520
       },
       {
         "name": "230 · FWD · La Première",
-        "price": "62.900 €",
-        "priceValue": 62900,
+        "price": "60.193,54 €",
+        "priceValue": 60193.54,
         "battery": "73,7 kWh útiles",
         "power": "230 CV",
-        "range": "543 km WLTP (referencia de motorización)",
+        "range": "504 km WLTP (configuración consultada)",
         "batteryType": "NMC",
-        "accel": "7,7 s"
+        "accel": "7,7 s",
+        "rangeValue": 504
       },
       {
         "name": "245 · FWD Long Range · N°7",
-        "price": "55.100 €",
-        "priceValue": 55100,
+        "price": "51.921,55 €",
+        "priceValue": 51921.55,
         "battery": "97,2 kWh útiles",
         "power": "245 CV",
-        "range": "740 km WLTP (referencia de motorización)",
+        "range": "737 km WLTP (configuración consultada)",
         "batteryType": "NMC",
-        "accel": "7,8 s"
+        "accel": "7,8 s",
+        "rangeValue": 737
       },
       {
         "name": "245 · FWD Long Range · Pallas",
-        "price": "58.900 €",
-        "priceValue": 58900,
+        "price": "55.399,54 €",
+        "priceValue": 55399.54,
         "battery": "97,2 kWh útiles",
         "power": "245 CV",
-        "range": "740 km WLTP (referencia de motorización)",
+        "range": "736 km WLTP (configuración consultada)",
         "batteryType": "NMC",
-        "accel": "7,8 s"
+        "accel": "7,8 s",
+        "rangeValue": 736
       },
       {
         "name": "245 · FWD Long Range · Étoile",
-        "price": "64.200 €",
-        "priceValue": 64200,
+        "price": "60.381,54 €",
+        "priceValue": 60381.54,
         "battery": "97,2 kWh útiles",
         "power": "245 CV",
-        "range": "740 km WLTP (referencia de motorización)",
+        "range": "707 km WLTP (configuración consultada)",
         "batteryType": "NMC",
-        "accel": "7,8 s"
+        "accel": "7,8 s",
+        "rangeValue": 707
       },
       {
         "name": "245 · FWD Long Range · La Première",
-        "price": "69.700 €",
-        "priceValue": 69700,
+        "price": "65.551,55 €",
+        "priceValue": 65551.55,
         "battery": "97,2 kWh útiles",
         "power": "245 CV",
-        "range": "740 km WLTP (referencia de motorización)",
+        "range": "686 km WLTP (configuración consultada)",
         "batteryType": "NMC",
-        "accel": "7,8 s"
+        "accel": "7,8 s",
+        "rangeValue": 686
       },
       {
         "name": "350 · AWD Long Range · Étoile",
-        "price": "68.700 €",
-        "priceValue": 68700,
+        "price": "64.611,54 €",
+        "priceValue": 64611.54,
         "battery": "97,2 kWh útiles",
         "power": "350 CV",
-        "range": "679 km WLTP (referencia de motorización)",
+        "range": "656 km WLTP (configuración consultada)",
         "batteryType": "NMC",
-        "accel": "5,4 s"
+        "accel": "5,4 s",
+        "rangeValue": 656
       },
       {
         "name": "350 · AWD Long Range · La Première",
-        "price": "74.200 €",
-        "priceValue": 74200,
+        "price": "69.781,54 €",
+        "priceValue": 69781.54,
         "battery": "97,2 kWh útiles",
         "power": "350 CV",
-        "range": "679 km WLTP (referencia de motorización)",
+        "range": "638 km WLTP (configuración consultada)",
         "batteryType": "NMC",
-        "accel": "5,4 s"
+        "accel": "5,4 s",
+        "rangeValue": 638
       }
     ],
     "images": [
@@ -22580,18 +22601,20 @@ const carsData = [
       "https://www.dsautomobiles.es/propietarios/garantia-asistencia/ds-serenity.html",
       "https://www.dsautomobiles.es/universo-ds/electricos-e-hibridos/faq.html",
       "https://www.nedey.com/upload/vehicle_brochure/dsautomobilesn7-27052026-6a171514eb4a6082215081.pdf",
-      "https://www.km77.com/coches/ds/n7/2026/estandar/electrico/n7-e-tense-pallas-fwd-standard-range-230-cv/datos"
+      "https://www.km77.com/coches/ds/n7/2026/estandar/electrico/n7-e-tense-pallas-fwd-standard-range-230-cv/datos",
+      "https://store.dsautomobiles.es/selector/configurable/no7-suv?channel=b2c",
+      "https://www.dsautomobiles.es/comprar/ofertas-particulares.html"
     ],
     "dataStatus": {
-      "checkedAt": "03/12/2026",
-      "status": "Química NMC en las tres motorizaciones según catálogo francés DS. Aceleraciones oficiales DS España. Peso de referencia Pallas FWD 230 CV según km77; pesos restantes pendientes."
+      "checkedAt": "23/12/2026",
+      "status": "Precios y autonomías de las diez versiones comprobados en directo en el configurador DS Store España. Galería de siete fotos pendiente de completar; pesos por acabado pendientes."
     },
     "launchYear": 2026,
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios oficiales de lanzamiento para particulares en España, sin descuentos ni promociones.",
-      "source": "https://www.media.stellantis.com/es-es/ds/press/nuevo-ds-n07-el-arte-de-viajar-en-primera-clase"
+      "note": "Precios promocionales al contado del configurador DS Store España, contrastados el 23/12/2026 para las diez configuraciones disponibles; pueden variar según color, llantas, equipamiento y promociones. No se descuentan ayudas públicas ni se utilizan cuotas financiadas.",
+      "source": "https://store.dsautomobiles.es/selector/configurable/no7-suv?channel=b2c"
     },
     "chargingInfo": {
       "dcMax": "160 kW",
