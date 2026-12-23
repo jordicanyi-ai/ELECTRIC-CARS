@@ -20710,7 +20710,7 @@ const carsData = [
     "trims": [
       {
         "name": "Combo M",
-        "price": "29.182 €",
+        "price": "29.181,71 €",
         "priceValue": 29181.71,
         "battery": "50 kWh",
         "batteryType": "LFP",
@@ -20724,7 +20724,7 @@ const carsData = [
       },
       {
         "name": "GS M",
-        "price": "31.084 €",
+        "price": "31.083,62 €",
         "priceValue": 31083.62,
         "battery": "50 kWh",
         "batteryType": "LFP",
@@ -20815,8 +20815,8 @@ const carsData = [
       "https://www.opel.es/e-movilidad/coches-electricos.html"
     ],
     "dataStatus": {
-      "checkedAt": "05/12/2026",
-      "status": "Gama de pasajeros M1 del catálogo Opel España. Opel Store publica precios para las versiones M. Peso en vacío. El maletero XL se documenta con cinco plazas en el catálogo alemán."
+      "checkedAt": "23/12/2026",
+      "status": "Dos configuraciones M seleccionadas en Opel Store España el 23/12/2026: 29.181,71 € y 31.083,62 €, 344 y 339 km WLTP. Las versiones XL de catálogo mantienen autonomía documentada; precio de venta XL no confirmado."
     },
     "launchYear": 2024,
     "batteryType": "LFP",
@@ -20825,7 +20825,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios al contado publicados para Combo y GS en Opel Store España. Intervalo de las configuraciones M con precio disponible."
+      "note": "Precios al contado publicados para Combo M y GS M, IVA incluido, contrastados el 23/12/2026; precio XL por verificar."
     },
     "chargingInfo": {
       "dcMax": "100 kW",
@@ -20834,7 +20834,7 @@ const carsData = [
       "connector": "CCS2"
     },
     "warranty": {
-      "vehicle": "3 años",
+      "vehicle": "3 años; cobertura especial Opel hasta 8 años / 160.000 km sujeta a condiciones de mantenimiento",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
     }
@@ -21042,9 +21042,9 @@ const carsData = [
     "priceMin": 34429.75,
     "priceMax": 43340.75,
     "priceText": "34.430–43.341 €",
-    "rangeText": "221–346 km WLTP",
-    "minRangeVal": 221,
-    "maxRangeVal": 346,
+    "rangeText": "220–345 km WLTP",
+    "minRangeVal": 220,
+    "maxRangeVal": 345,
     "batteryText": "50–75 kWh",
     "powerText": "136 CV",
     "trunk": 603,
@@ -21055,10 +21055,10 @@ const carsData = [
     "highlights": [
       "Dos longitudes: 4,98 m (M) y 5,33 m (XL)",
       "Configuraciones de hasta nueve plazas y puertas correderas",
-      "La batería de 75 kWh alcanza 346 km WLTP en la configuración española consultada"
+      "La versión GS de 75 kWh anuncia 345 km WLTP en el configurador español"
     ],
     "considerations": [
-      "La versión de 50 kWh anuncia 221 km WLTP en el configurador español",
+      "La versión de 50 kWh anuncia 220 km WLTP en el configurador español",
       "Los 603 L de maletero son la referencia de EV Database para la carrocería M de 75 kWh. El espacio cambia con la longitud y la disposición de los asientos",
       "La tarifa al contado de la carrocería XL está pendiente de confirmación"
     ],
@@ -21069,33 +21069,33 @@ const carsData = [
     "trims": [
       {
         "name": "Zafira 50 kWh",
-        "price": "34.430 €",
+        "price": "34.429,75 €",
         "priceValue": 34429.75,
         "battery": "50 kWh (42 kWh útiles)",
         "batteryType": "NMC",
         "power": "136 CV",
-        "range": "221 km WLTP",
-        "rangeValue": 221,
+        "range": "220 km WLTP",
+        "rangeValue": 220,
         "accel": "13,3 s",
         "charging": "100 kW CC / 11 kW CA",
         "weightKg": 2027
       },
       {
         "name": "Zafira 75 kWh",
-        "price": "38.450 €",
+        "price": "38.449,75 €",
         "priceValue": 38449.75,
         "battery": "75 kWh (69 kWh útiles)",
         "batteryType": "NMC",
         "power": "136 CV",
-        "range": "346 km WLTP",
-        "rangeValue": 346,
+        "range": "344 km WLTP",
+        "rangeValue": 344,
         "weightKg": 2211,
         "accel": "14,2 s",
         "charging": "100 kW CC / 11 kW CA"
       },
       {
         "name": "Zafira GS 75 kWh",
-        "price": "43.341 €",
+        "price": "43.340,75 €",
         "priceValue": 43340.75,
         "battery": "75 kWh (69 kWh útiles)",
         "batteryType": "NMC",
@@ -21162,8 +21162,8 @@ const carsData = [
       "https://greencarscompare.com/car/opel-zafira-electric-life-l2-75-kwh-2024/"
     ],
     "dataStatus": {
-      "checkedAt": "06/12/2026",
-      "status": "Baterías y autonomías de las configuraciones consultadas en Opel Store España. Aceleración, carga y capacidad útil según ficha técnica europea de Opel. Química y maletero M de referencia según EV Database. Tara de 2.211 kg correspondiente a la configuración española de 75 kWh documentada. Precios al contado con IVA de Opel Store España. Pendientes el precio XL y el maletero por configuración."
+      "checkedAt": "23/12/2026",
+      "status": "Tres configuraciones seleccionadas en Opel Store España el 23/12/2026: 50 kWh 34.429,75 €/220 km, 75 kWh 38.449,75 €/344 km, GS 75 kWh 43.340,75 €/345 km. Precios al contado con IVA. Pendientes el precio XL y el maletero por configuración. Se conservan las referencias de peso, química y capacidad útil."
     },
     "launchYear": 2024,
     "batteryType": "NMC",
@@ -21176,7 +21176,7 @@ const carsData = [
       "connector": "CCS2"
     },
     "warranty": {
-      "vehicle": "3 años",
+      "vehicle": "3 años; cobertura especial Opel hasta 8 años / 160.000 km sujeta a condiciones de mantenimiento",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
     },
