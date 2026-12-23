@@ -14797,33 +14797,33 @@ const carsData = [
     "launchYear": 2026,
     "seats": 5,
     "priceMin": 64900,
-    "priceMax": 81356,
-    "priceText": "64.900–81.356 €",
-    "rangeText": "611–810 km",
-    "minRangeVal": 611,
+    "priceMax": 81538,
+    "priceText": "64.900–81.538 €",
+    "rangeText": "591–810 km",
+    "minRangeVal": 591,
     "maxRangeVal": 810,
     "batteryText": "83–117 kWh",
     "batteryType": "NMC",
-    "powerText": "374–680 CV",
+    "powerText": "374–693 CV",
     "trunk": 523,
     "frunk": 58,
     "acceleration": "3,9–5,9 s",
     "dimensions": "4.803 × 1.908 × 1.635 mm",
-    "charging": "320–370 kW CC",
-    "description": "El Volvo EX60 representa una nueva generación de SUV eléctricos, combinando la elegancia de las líneas escandinavas con una tecnología de vanguardia. Su diseño exterior, limpio y sofisticado, transmite modernidad sin renunciar a la personalidad de Volvo. Con 4,80 metros de longitud, cinco plazas y una arquitectura eléctrica de 800 voltios, ofrece baterías de hasta 117 kWh, potencias de hasta 680 CV y una autonomía anunciada de 810 kilómetros. Su carga ultrarrápida y su amplio espacio interior lo convierten en una interesante alternativa para viajar en familia. Disponible desde 64.900 euros.",
+    "charging": "320–370 kW CC · 11/22 kW CA",
+    "description": "El Volvo EX60 representa una nueva generación de SUV eléctricos, combinando la elegancia de las líneas escandinavas con una tecnología de vanguardia. Su diseño exterior, limpio y sofisticado, transmite modernidad sin renunciar a la personalidad de Volvo. Con 4,80 metros de longitud, cinco plazas y una arquitectura eléctrica de 800 voltios, ofrece baterías de hasta 117 kWh, potencias de hasta 693 CV y una autonomía anunciada de 810 kilómetros. Su carga ultrarrápida y su amplio espacio interior lo convierten en una interesante alternativa para viajar en familia. Disponible desde 64.900 euros.",
     "highlights": [
       "Autonomía anunciada de 810 km",
       "Diseño escandinavo elegante",
       "Arquitectura de 800 V",
       "Carga rápida de hasta 370 kW",
-      "Potencia de hasta 680 CV",
+      "Potencia de hasta 693 CV",
       "Maletero delantero de 58 litros",
       "Capacidad de remolque de hasta 2.400 kg",
       "Garantía de batería ampliable a 10 años o 200.000 km bajo condiciones de Volvo"
     ],
     "considerations": [
       "Precio elevado",
-      "Peso superior a dos toneladas",
+      "Masa en orden de marcha: 2.165–2.425 kg según versión",
       "Solo cinco plazas",
       "La carga máxima requiere infraestructura de alta potencia"
     ],
@@ -14834,12 +14834,12 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios de referencia pendientes de reconfirmación.",
-      "source": "https://www.volvocars.com/es/cars/ex60-electric/"
+      "note": "PVP del configurador Volvo España para EX60 MY2028 sin opciones, financiación ni ayudas. Cross Country es una variante diferenciada, no incluida en estos precios. Consultado el 23/12/2026.",
+      "source": "https://www.volvocars.com/es/build/ex60-electric/"
     },
     "chargingInfo": {
       "dcMax": "370 kW",
-      "acMax": "Pendiente",
+      "acMax": "11 kW · 22 kW disponible",
       "fastChargeText": "10–80 % en 16–19 min",
       "connector": "CCS2"
     },
@@ -14857,70 +14857,76 @@ const carsData = [
         "battery": "83 kWh",
         "batteryType": "NMC",
         "power": "374 CV",
-        "range": "611 km WLTP",
-        "rangeValue": 611,
+        "range": "607 km WLTP",
+        "rangeValue": 607,
         "accel": "5,9 s",
-        "charging": "320–370 kW CC"
+        "charging": "320–370 kW CC · 11/22 kW CA",
+        "weightKg": 2165
       },
       {
         "name": "P6 RWD Ultra",
-        "price": "72.281 €",
-        "priceValue": 72281,
+        "price": "70.527 €",
+        "priceValue": 70527,
         "battery": "83 kWh",
         "batteryType": "NMC",
         "power": "374 CV",
-        "range": "611 km WLTP",
-        "rangeValue": 611,
+        "range": "591 km WLTP",
+        "rangeValue": 591,
         "accel": "5,9 s",
-        "charging": "320–370 kW CC"
+        "charging": "320–370 kW CC · 11/22 kW CA",
+        "weightKg": 2165
       },
       {
         "name": "P10 AWD Plus",
-        "price": "67.925 €",
-        "priceValue": 67925,
+        "price": "69.740 €",
+        "priceValue": 69740,
         "battery": "95 kWh",
         "batteryType": "NMC",
         "power": "510 CV",
-        "range": "660 km WLTP",
-        "rangeValue": 660,
+        "range": "657 km WLTP",
+        "rangeValue": 657,
         "accel": "4,6 s",
-        "charging": "320–370 kW CC"
+        "charging": "320–370 kW CC · 11/22 kW CA",
+        "weightKg": 2330
       },
       {
         "name": "P10 AWD Ultra",
-        "price": "75.306 €",
-        "priceValue": 75306,
+        "price": "75.367 €",
+        "priceValue": 75367,
         "battery": "95 kWh",
         "batteryType": "NMC",
         "power": "510 CV",
-        "range": "660 km WLTP",
-        "rangeValue": 660,
+        "range": "639 km WLTP",
+        "rangeValue": 639,
         "accel": "4,6 s",
-        "charging": "320–370 kW CC"
+        "charging": "320–370 kW CC · 11/22 kW CA",
+        "weightKg": 2330
       },
       {
         "name": "P12 AWD Plus",
-        "price": "73.975 €",
-        "priceValue": 73975,
+        "price": "75.911 €",
+        "priceValue": 75911,
         "battery": "117 kWh",
         "batteryType": "NMC",
-        "power": "680 CV",
+        "power": "693 CV",
         "range": "810 km WLTP",
         "rangeValue": 810,
         "accel": "3,9 s",
-        "charging": "320–370 kW CC"
+        "charging": "320–370 kW CC · 11/22 kW CA",
+        "weightKg": 2425
       },
       {
         "name": "P12 AWD Ultra",
-        "price": "81.356 €",
-        "priceValue": 81356,
+        "price": "81.538 €",
+        "priceValue": 81538,
         "battery": "117 kWh",
         "batteryType": "NMC",
-        "power": "680 CV",
-        "range": "810 km WLTP",
-        "rangeValue": 810,
+        "power": "693 CV",
+        "range": "788 km WLTP",
+        "rangeValue": 788,
         "accel": "3,9 s",
-        "charging": "320–370 kW CC"
+        "charging": "320–370 kW CC · 11/22 kW CA",
+        "weightKg": 2425
       }
     ],
     "colors": [
@@ -14951,6 +14957,14 @@ const carsData = [
       {
         "name": "Aurora Silver",
         "hex": "#B9B8B5"
+      },
+      {
+        "name": "Crystal White",
+        "hex": "#E9E8E2"
+      },
+      {
+        "name": "Heather Bronze",
+        "hex": "#9D826B"
       }
     ],
     "images": [
@@ -14978,10 +14992,17 @@ const carsData = [
     },
     "brandUrl": "https://www.volvocars.com/es/cars/ex60-electric/",
     "dataStatus": {
-      "checkedAt": "25/11/2026",
-      "status": "Colores y garantía comprobados en Volvo España; muestras de color aproximadas. Precios de referencia pendientes de reconfirmación.",
-      "source": "https://www.volvocars.com/es/cars/ex60-electric/"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Gama EX60 MY2028: seis configuraciones Plus/Ultra verificadas en directo, precios y autonomías; potencias, pesos y capacidades contrastados con Volvo España. Colores configurador (muestras aproximadas). Potencia pico CC, galería y EX60 Cross Country pendientes de revisión independiente.",
+      "source": "https://www.volvocars.com/es/build/ex60-electric/"
+    },
+    "weightKg": 2165,
+    "sources": [
+      "https://www.volvocars.com/es/build/ex60-electric/",
+      "https://www.volvocars.com/es/cars/ex60-electric/specifications/",
+      "https://www.volvocars.com/es/cars/electrification/battery/",
+      "https://www.volvocars.com/es/l/service-maintenance/ownership-benefits/"
+    ]
   },
   {
     "id": 90,
@@ -14990,9 +15011,9 @@ const carsData = [
     "type": "SUV",
     "launchYear": 2024,
     "seats": 7,
-    "priceMin": 84111,
-    "priceMax": null,
-    "priceText": "Desde 84.111 €",
+    "priceMin": 83990,
+    "priceMax": 108069,
+    "priceText": "83.990–108.069 €",
     "rangeText": "564–617 km",
     "minRangeVal": 564,
     "maxRangeVal": 617,
@@ -15004,7 +15025,7 @@ const carsData = [
     "acceleration": "4,2–6,8 s",
     "dimensions": "5.037 × 1.964 × 1.744 mm",
     "charging": "310–350 kW CC · 11 kW CA",
-    "description": "El Volvo EX90 es un gran SUV eléctrico de siete plazas que combina la elegancia de las líneas escandinavas con un interior espacioso y una avanzada tecnología de seguridad. Con más de cinco metros de longitud, está pensado para familias que necesitan viajar con comodidad. La gama actual incorpora una arquitectura de 800 voltios, baterías de 92 a 106 kWh y potencias de 333 a 680 CV. Su autonomía anunciada alcanza los 617 kilómetros y puede recargar del 10 al 80 % en 22 minutos. Disponible desde 84.111 euros.",
+    "description": "El Volvo EX90 es un gran SUV eléctrico de siete plazas que combina la elegancia de las líneas escandinavas con un interior espacioso y una avanzada tecnología de seguridad. Con más de cinco metros de longitud, está pensado para familias que necesitan viajar con comodidad. La gama actual incorpora una arquitectura de 800 voltios, baterías de 92 a 106 kWh y potencias de 333 a 680 CV. Su autonomía anunciada alcanza los 617 kilómetros y puede recargar del 10 al 80 % en 22 minutos. Disponible desde 83.990 euros.",
     "highlights": [
       "Siete plazas de serie",
       "Diseño escandinavo e interior espacioso",
@@ -15027,8 +15048,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios de partida por motor publicados por Volvo España; precio máximo de gama pendiente.",
-      "source": "https://www.volvocars.com/es/cars/ex90-electric/specifications/"
+      "note": "PVP del configurador Volvo España MY2027, sin opciones, financiación ni ayudas. Incluye Black Edition. Las autonomías de las variantes no seleccionadas individualmente corresponden a la referencia de la motorización o acabado equivalente; pueden variar por llantas. Consultado el 23/12/2026.",
+      "source": "https://www.volvocars.com/es/build/ex90-electric/"
     },
     "chargingInfo": {
       "dcMax": "350 kW",
@@ -15044,40 +15065,147 @@ const carsData = [
     },
     "trims": [
       {
-        "name": "Single Motor",
-        "priceValue": 84111,
-        "price": "84.111 €",
+        "name": "Core Single Motor",
+        "priceValue": 83990,
+        "price": "83.990 €",
         "battery": "92 kWh",
         "batteryType": "NMC",
         "power": "333 CV",
         "range": "564 km WLTP",
         "rangeValue": 564,
         "accel": "6,8 s",
-        "charging": "310 kW CC · 11 kW CA"
+        "charging": "310 kW CC · 11 kW CA",
+        "weightKg": 2585
       },
       {
-        "name": "Twin Motor",
-        "priceValue": 89556,
-        "price": "89.556 €",
+        "name": "Core Twin Motor",
+        "priceValue": 89435,
+        "price": "89.435 €",
         "battery": "106 kWh",
         "batteryType": "NMC",
         "power": "456 CV",
         "range": "617 km WLTP",
         "rangeValue": 617,
         "accel": "5,5 s",
-        "charging": "350 kW CC · 11 kW CA"
+        "charging": "350 kW CC · 11 kW CA",
+        "weightKg": 2765
       },
       {
-        "name": "Twin Motor Performance",
-        "priceValue": 100325,
-        "price": "100.325 €",
+        "name": "Plus Single Motor",
+        "priceValue": 89435,
+        "price": "89.435 €",
+        "battery": "92 kWh",
+        "batteryType": "NMC",
+        "power": "333 CV",
+        "range": "564 km WLTP (referencia)",
+        "rangeValue": 564,
+        "accel": "6,8 s",
+        "charging": "310 kW CC · 11 kW CA",
+        "weightKg": 2585
+      },
+      {
+        "name": "Plus Twin Motor",
+        "priceValue": 94880,
+        "price": "94.880 €",
+        "battery": "106 kWh",
+        "batteryType": "NMC",
+        "power": "456 CV",
+        "range": "617 km WLTP (referencia)",
+        "rangeValue": 617,
+        "accel": "5,5 s",
+        "charging": "350 kW CC · 11 kW CA",
+        "weightKg": 2765
+      },
+      {
+        "name": "Plus Twin Motor Performance",
+        "priceValue": 100204,
+        "price": "100.204 €",
         "battery": "106 kWh",
         "batteryType": "NMC",
         "power": "680 CV",
-        "range": "617 km WLTP",
+        "range": "617 km WLTP (referencia)",
         "rangeValue": 617,
         "accel": "4,2 s",
-        "charging": "350 kW CC · 11 kW CA"
+        "charging": "350 kW CC · 11 kW CA",
+        "weightKg": 2765
+      },
+      {
+        "name": "Ultra Twin Motor",
+        "priceValue": 101414,
+        "price": "101.414 €",
+        "battery": "106 kWh",
+        "batteryType": "NMC",
+        "power": "456 CV",
+        "range": "607 km WLTP",
+        "rangeValue": 607,
+        "accel": "5,5 s",
+        "charging": "350 kW CC · 11 kW CA",
+        "weightKg": 2765
+      },
+      {
+        "name": "Ultra Twin Motor Performance",
+        "priceValue": 106738,
+        "price": "106.738 €",
+        "battery": "106 kWh",
+        "batteryType": "NMC",
+        "power": "680 CV",
+        "range": "607 km WLTP",
+        "rangeValue": 607,
+        "accel": "4,2 s",
+        "charging": "350 kW CC · 11 kW CA",
+        "weightKg": 2765
+      },
+      {
+        "name": "Black Edition Plus Twin Motor",
+        "priceValue": 97663,
+        "price": "97.663 €",
+        "battery": "106 kWh",
+        "batteryType": "NMC",
+        "power": "456 CV",
+        "range": "607 km WLTP (referencia)",
+        "rangeValue": 607,
+        "accel": "5,5 s",
+        "charging": "350 kW CC · 11 kW CA",
+        "weightKg": 2765
+      },
+      {
+        "name": "Black Edition Plus Twin Motor Performance",
+        "priceValue": 102987,
+        "price": "102.987 €",
+        "battery": "106 kWh",
+        "batteryType": "NMC",
+        "power": "680 CV",
+        "range": "607 km WLTP",
+        "rangeValue": 607,
+        "accel": "4,2 s",
+        "charging": "350 kW CC · 11 kW CA",
+        "weightKg": 2765
+      },
+      {
+        "name": "Black Edition Ultra Twin Motor",
+        "priceValue": 102745,
+        "price": "102.745 €",
+        "battery": "106 kWh",
+        "batteryType": "NMC",
+        "power": "456 CV",
+        "range": "607 km WLTP (referencia)",
+        "rangeValue": 607,
+        "accel": "5,5 s",
+        "charging": "350 kW CC · 11 kW CA",
+        "weightKg": 2765
+      },
+      {
+        "name": "Black Edition Ultra Twin Motor Performance",
+        "priceValue": 108069,
+        "price": "108.069 €",
+        "battery": "106 kWh",
+        "batteryType": "NMC",
+        "power": "680 CV",
+        "range": "607 km WLTP",
+        "rangeValue": 607,
+        "accel": "4,2 s",
+        "charging": "350 kW CC · 11 kW CA",
+        "weightKg": 2765
       }
     ],
     "colors": [
@@ -15139,10 +15267,17 @@ const carsData = [
     },
     "brandUrl": "https://www.volvocars.com/es/cars/ex90-electric/",
     "dataStatus": {
-      "checkedAt": "25/11/2026",
-      "status": "MY2027; colores y garantía verificados en Volvo España (muestras cromáticas aproximadas). Precio máximo pendiente.",
-      "source": "https://www.volvocars.com/es/cars/ex90-electric/specifications/"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "PVP de 11 configuraciones de EX90 y Black Edition obtenidos del configurador y suplementos de motor. Autonomías comprobadas para Core, Ultra y Black Edition Performance; las de Plus y Black Edition Twin se conservan como referencia de configuración equivalente. Peso oficial por motor. Galería pendiente.",
+      "source": "https://www.volvocars.com/es/build/ex90-electric/"
+    },
+    "weightKg": 2585,
+    "sources": [
+      "https://www.volvocars.com/es/build/ex90-electric/",
+      "https://www.volvocars.com/es/cars/ex90-electric/specifications/",
+      "https://www.volvocars.com/es/cars/electrification/battery/",
+      "https://www.volvocars.com/es/l/service-maintenance/ownership-benefits/"
+    ]
   },
   {
     "id": 91,
@@ -15152,10 +15287,10 @@ const carsData = [
     "launchYear": 2025,
     "seats": 5,
     "priceMin": 71250,
-    "priceMax": 87585,
-    "priceText": "71.250–87.585 €",
-    "rangeText": "664–702 km",
-    "minRangeVal": 664,
+    "priceMax": 94845,
+    "priceText": "71.250–94.845 €",
+    "rangeText": "652–702 km",
+    "minRangeVal": 652,
     "maxRangeVal": 702,
     "batteryText": "92–106 kWh",
     "batteryType": "NMC (pendiente de confirmar)",
@@ -15179,7 +15314,7 @@ const carsData = [
       "Precio de acceso elevado",
       "Peso de 2.410 a 2.610 kg",
       "Cinco metros de longitud complican el aparcamiento",
-      "Autonomías preliminares sujetas a homologación"
+      "La autonomía varía según las llantas y el acabado"
     ],
     "idealFor": [
       "Uso familiar",
@@ -15188,8 +15323,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios de partida por motor; 87.585 € no es el máximo con equipamiento. Sin oferta promocional.",
-      "source": "https://www.volvocars.com/es/cars/es90-electric/specifications/"
+      "note": "PVP del configurador Volvo España MY2027, sin opciones, financiación ni ayudas. Siete combinaciones de motor y acabado; consultado el 23/12/2026.",
+      "source": "https://www.volvocars.com/es/build/es90-electric/"
     },
     "chargingInfo": {
       "dcMax": "Pendiente de confirmar (prueba en estación de 350 kW)",
@@ -15198,14 +15333,14 @@ const carsData = [
       "connector": "CCS2"
     },
     "warranty": {
-      "vehicle": "3 años sin límite de kilometraje (pendiente de verificar para ES90)",
-      "battery": "8 años / 160.000 km (pendiente de verificar para ES90)",
+      "vehicle": "3 años sin límite de kilometraje",
+      "battery": "8 años / 160.000 km",
       "capacity": "70 %",
       "source": "https://www.volvocars.com/es/cars/electrification/battery/"
     },
     "trims": [
       {
-        "name": "Single Motor Extended Range",
+        "name": "Core Single Motor Extended Range",
         "priceValue": 71250,
         "price": "71.250 €",
         "battery": "92 kWh",
@@ -15214,10 +15349,24 @@ const carsData = [
         "range": "664 km WLTP estimados",
         "rangeValue": 664,
         "accel": "6,6 s",
-        "charging": "11 kW CA · 10–80 % en 22 min"
+        "charging": "11 kW CA · 10–80 % en 22 min",
+        "weightKg": 2410
       },
       {
-        "name": "Twin Motor",
+        "name": "Plus Single Motor Extended Range",
+        "priceValue": 76937,
+        "price": "76.937 €",
+        "battery": "92 kWh",
+        "batteryType": "NMC (pendiente de confirmar)",
+        "power": "333 CV",
+        "range": "664 km WLTP estimados",
+        "rangeValue": 664,
+        "accel": "6,6 s",
+        "charging": "11 kW CA · 10–80 % en 22 min",
+        "weightKg": 2410
+      },
+      {
+        "name": "Plus Twin Motor",
         "priceValue": 82019,
         "price": "82.019 €",
         "battery": "106 kWh",
@@ -15226,10 +15375,11 @@ const carsData = [
         "range": "702 km WLTP estimados",
         "rangeValue": 702,
         "accel": "5,4 s",
-        "charging": "11 kW CA · 10–80 % en 22 min"
+        "charging": "11 kW CA · 10–80 % en 22 min",
+        "weightKg": 2610
       },
       {
-        "name": "Twin Motor Performance",
+        "name": "Plus Twin Motor Performance",
         "priceValue": 87585,
         "price": "87.585 €",
         "battery": "106 kWh",
@@ -15238,7 +15388,47 @@ const carsData = [
         "range": "702 km WLTP estimados",
         "rangeValue": 702,
         "accel": "4,0 s",
-        "charging": "11 kW CA · 10–80 % en 22 min"
+        "charging": "11 kW CA · 10–80 % en 22 min",
+        "weightKg": 2610
+      },
+      {
+        "name": "Ultra Single Motor Extended Range",
+        "priceValue": 84197,
+        "price": "84.197 €",
+        "battery": "92 kWh",
+        "batteryType": "NMC (pendiente de confirmar)",
+        "power": "333 CV",
+        "range": "652 km WLTP estimados",
+        "rangeValue": 652,
+        "accel": "6,6 s",
+        "charging": "11 kW CA · 10–80 % en 22 min",
+        "weightKg": 2410
+      },
+      {
+        "name": "Ultra Twin Motor",
+        "priceValue": 89279,
+        "price": "89.279 €",
+        "battery": "106 kWh",
+        "batteryType": "NMC (pendiente de confirmar)",
+        "power": "456 CV",
+        "range": "692 km WLTP estimados",
+        "rangeValue": 692,
+        "accel": "5,4 s",
+        "charging": "11 kW CA · 10–80 % en 22 min",
+        "weightKg": 2610
+      },
+      {
+        "name": "Ultra Twin Motor Performance",
+        "priceValue": 94845,
+        "price": "94.845 €",
+        "battery": "106 kWh",
+        "batteryType": "NMC (pendiente de confirmar)",
+        "power": "680 CV",
+        "range": "692 km WLTP estimados",
+        "rangeValue": 692,
+        "accel": "4,0 s",
+        "charging": "11 kW CA · 10–80 % en 22 min",
+        "weightKg": 2610
       }
     ],
     "colors": [
@@ -15300,10 +15490,17 @@ const carsData = [
     },
     "brandUrl": "https://www.volvocars.com/es/cars/es90-electric/",
     "dataStatus": {
-      "checkedAt": "25/11/2026",
-      "status": "MY2027 según Volvo España. Autonomías preliminares. Garantía, química y potencia máxima CC pendientes de comprobación. Colores oficiales con muestras aproximadas.",
-      "source": "https://www.volvocars.com/es/cars/es90-electric/specifications/"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Precios de siete configuraciones y autonomías correspondientes contrastados en Volvo España; precio Ultra Twin calculado a partir del suplemento publicado. Garantías generales de Volvo España comprobadas; química exacta, potencia pico CC y galería pendientes.",
+      "source": "https://www.volvocars.com/es/build/es90-electric/"
+    },
+    "weightKg": 2410,
+    "sources": [
+      "https://www.volvocars.com/es/build/es90-electric/",
+      "https://www.volvocars.com/es/cars/es90-electric/specifications/",
+      "https://www.volvocars.com/es/cars/electrification/battery/",
+      "https://www.volvocars.com/es/l/service-maintenance/ownership-benefits/"
+    ]
   },
   {
     "id": 92,
