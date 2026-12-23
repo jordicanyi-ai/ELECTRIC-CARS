@@ -1509,9 +1509,9 @@ const carsData = [
     "model": "KONA ELÉCTRICO",
     "type": "SUV urbano",
     "launchYear": 2023,
-    "priceMin": 38010,
-    "priceMax": 50300,
-    "priceText": "38.010–50.300 €",
+    "priceMin": 38110,
+    "priceMax": 50360,
+    "priceText": "38.110–50.360 €",
     "rangeText": "380–510 km",
     "minRangeVal": 380,
     "maxRangeVal": 510,
@@ -1551,7 +1551,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios de tarifa orientativos para la gama 2026 con IVA y sin ayudas públicas, financiación ni descuentos. Confirmar vigencia y disponibilidad por acabado."
+      "note": "PVP de tarifa del desglose del configurador oficial Hyundai España consultado el 23/12/2026, antes de promociones, ayudas, CAE o financiación. El precio promocional que se muestra inicialmente no equivale al PVP sin condiciones.",
+      "source": "https://www.hyundai.com/es/es/modelos/kona-electrico/configuracion.html"
     },
     "chargingInfo": {
       "dcMax": "74–101 kW",
@@ -1563,8 +1564,8 @@ const carsData = [
     "trims": [
       {
         "name": "BLACK LINE 48 kWh",
-        "price": "38.050 €",
-        "priceValue": 38050,
+        "price": "38.110 €",
+        "priceValue": 38110,
         "battery": "48,4 kWh",
         "batteryType": "NMC",
         "power": "135 CV",
@@ -1575,8 +1576,8 @@ const carsData = [
       },
       {
         "name": "BLACK LINE 65 kWh",
-        "price": "42.450 €",
-        "priceValue": 42450,
+        "price": "42.860 €",
+        "priceValue": 42860,
         "battery": "65,4 kWh",
         "batteryType": "NMC",
         "power": "204 CV",
@@ -1587,8 +1588,8 @@ const carsData = [
       },
       {
         "name": "N LINE 65 kWh",
-        "price": "43.450 €",
-        "priceValue": 43450,
+        "price": "43.860 €",
+        "priceValue": 43860,
         "battery": "65,4 kWh",
         "batteryType": "NMC",
         "power": "204 CV",
@@ -1599,8 +1600,8 @@ const carsData = [
       },
       {
         "name": "BLACK LINE TECNO 65 kWh",
-        "price": "46.400 €",
-        "priceValue": 46400,
+        "price": "46.360 €",
+        "priceValue": 46360,
         "battery": "65,4 kWh",
         "batteryType": "NMC",
         "power": "204 CV",
@@ -1610,9 +1611,9 @@ const carsData = [
         "seats": 5
       },
       {
-        "name": "N LINE STYLE 65 kWh",
-        "price": "50.300 €",
-        "priceValue": 50300,
+        "name": "N LINE STYLE 2C 65 kWh",
+        "price": "50.360 €",
+        "priceValue": 50360,
         "battery": "65,4 kWh",
         "batteryType": "NMC",
         "power": "204 CV",
@@ -1682,9 +1683,13 @@ const carsData = [
     },
     "brandUrl": "https://www.hyundai.com/es/es/modelos/kona-electrico.html",
     "dataStatus": {
-      "status": "Galería enlazada; autonomías WLTP por acabado verificadas. Precios y colores sujetos a confirmación",
-      "checkedAt": "02/11/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "PVP de cinco configuraciones contrastados mediante el desglose oficial Hyundai, sin aplicar promoción del mes. Autonomías por acabado según ficha anterior y rango publicado actual. Colores, peso y galería pendientes de revisión."
+    },
+    "sources": [
+      "https://www.hyundai.com/es/es/modelos/kona-electrico/configuracion.html",
+      "https://www.hyundai.com/es/es/modelos/kona-electrico.html"
+    ]
   },
   {
     "id": 61,
@@ -7878,12 +7883,12 @@ const carsData = [
     },
     "priceMin": 36375,
     "priceMax": 43425,
-    "priceText": "36.375 € - 43.425 €",
+    "priceText": "36.375–43.425 €",
     "rangeText": "501–607 km WLTP",
     "minRangeVal": 501,
     "maxRangeVal": 607,
     "batteryText": "77 kWh",
-    "batteryType": "Iones de litio",
+    "batteryType": "NMC (fuentes técnicas)",
     "powerText": "224 / 343 CV",
     "trunk": 416,
     "frunkText": "No disponible",
@@ -7901,7 +7906,9 @@ const carsData = [
     "considerations": [
       "No confundir con el Toyota C-HR híbrido",
       "Comprobar las condiciones comerciales de los precios anunciados",
-      "La versión Spirit prioriza prestaciones y tracción total, con menor autonomía WLTP"
+      "La versión Spirit prioriza prestaciones y tracción total, con menor autonomía WLTP",
+      "Masa en orden de marcha: Advance 1.885–1.940 kg; Spirit 2.010–2.080 kg.",
+      "Toyota identifica la batería como ion-litio; la química NMC está recogida en fichas técnicas independientes, sin confirmación específica del fabricante."
     ],
     "idealFor": [
       "Uso familiar",
@@ -7911,7 +7918,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios «desde» mostrados en el configurador oficial Toyota España: 36.375 € (Electric 250 4x2) y 43.425 € (Electric 350 AWD-i 4x4). En las capturas, «Método de pago» indica respectivamente 36.975 € y 43.625 €. Confirmar condiciones de cada importe; no se han restado ayudas públicas."
+      "note": "PVP al contado, con IVA, de Advance 36.375 € y Spirit 43.425 € según condiciones del configurador Toyota España vigentes hasta 31/12/2026. No incluye pintura de coste extra y no se descuentan ayudas públicas. Los ejemplos de financiación tienen precios distintos.",
+      "source": "https://www.toyota.es/coches/toyota-c-hr-plus/build"
     },
     "chargingInfo": {
       "dcMax": "150 kW",
@@ -7922,26 +7930,28 @@ const carsData = [
     },
     "trims": [
       {
-        "name": "Electric 250 4x2 77 kWh",
+        "name": "Advance · Electric 250 4x2 77 kWh",
         "price": "36.375 €",
         "priceValue": 36375,
         "battery": "77 kWh",
-        "batteryType": "Iones de litio",
+        "batteryType": "NMC (fuentes técnicas)",
         "power": "224 CV",
         "range": "607 km WLTP",
         "rangeValue": 607,
-        "accel": "7,4 s (0-100 km/h)"
+        "accel": "7,4 s (0-100 km/h)",
+        "weightKg": 1885
       },
       {
-        "name": "Electric 350 AWD-i 4x4 77 kWh",
+        "name": "Spirit · Electric 350 AWD-i 4x4 77 kWh",
         "price": "43.425 €",
         "priceValue": 43425,
         "battery": "77 kWh",
-        "batteryType": "Iones de litio",
+        "batteryType": "NMC (fuentes técnicas)",
         "power": "343 CV",
         "range": "501 km WLTP",
         "rangeValue": 501,
-        "accel": "5,2 s (0-100 km/h)"
+        "accel": "5,2 s (0-100 km/h)",
+        "weightKg": 2010
       }
     ],
     "colors": [
@@ -8020,9 +8030,18 @@ const carsData = [
     },
     "brandUrl": "https://www.toyota.es",
     "dataStatus": {
-      "status": "Especificaciones verificadas con Toyota España; PVP Spirit pendiente de comprobación actualizada",
-      "checkedAt": "29/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "PVP al contado, autonomías y colores por acabado comprobados en directo en Toyota España. Masa por versión según catálogo oficial. NMC según fuentes técnicas independientes; Toyota no especifica cátodo. Galería pendiente de revisión."
+    },
+    "weightKg": 1885,
+    "sources": [
+      "https://www.toyota.es/coches/toyota-c-hr-plus/build",
+      "https://www.toyota.es/content/dam/toyota/nmsc/spain/cross-model/new-cars/catalogos-precios/pdf/toyota-c-hr-plus/Toyota_C-HR_PLUS_V10.pdf",
+      "https://www.toyota.es/coches/toyota-c-hr-plus",
+      "https://www.toyota.es/coches/toyota-c-hr-plus/caracteristicas",
+      "https://evkx.net/models/toyota/c-hrplus/c-hrplus_77_kwh/specifications/",
+      "https://www.km77.com/coches/toyota/c-hrplus/informacion/toyota-c-hr-2026-consumo-y-recarga?amp=1"
+    ]
   },
   {
     "id": 16,
