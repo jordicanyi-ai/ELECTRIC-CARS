@@ -5974,12 +5974,15 @@ const carsData = [
     "frunkText": "Según tracción; verificar capacidad",
     "chargingInfo": {
       "connector": "CCS2 / Tipo 2",
-      "v2l": "Según acabado"
+      "v2l": "Solo Long Range, según equipamiento",
+      "dcMax": "195 / 258 kW",
+      "acMax": "10,5 kW",
+      "fastChargeText": "10–80 % en 18 min"
     },
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de tarifa de cinco versiones en España, con IVA y sin descontar ayudas ni promociones vinculadas a financiación. Los descuentos comerciales al contado pueden variar por concesionario. Referencia: fichasyprecios.motor.elpais.com/kia/ev6/ y Kia España, consulta 30/10/2026."
+      "note": "Cinco tarifas de referencia MY27 del configurador de concesionario oficial Talleres de las Heras, IVA incluido, sin ayudas, financiación u opciones. Referencia no vinculante."
     },
     "images": [
       "img/cars/kia-ev6/kia-ev6_01.webp",
@@ -6005,16 +6008,16 @@ const carsData = [
       "note": "Kia es un fabricante surcoreano de automóviles que forma parte de Hyundai Motor Group."
     },
     "dataStatus": {
-      "status": "Revisado con PVP de tarifa; autonomía por acabado pendiente de desglose",
-      "checkedAt": "30/10/2026"
+      "status": "Cinco precios MY27 verificados en concesionario oficial; pesos mínimos de catálogo español MY26 RWD/AWD, GT exacto por verificar. AWD MY27 publica 533 km frente a 522 MY26; confirmar homologación exacta de la unidad.",
+      "checkedAt": "23/12/2026"
     },
     "id": 36,
     "brand": "Kia",
     "model": "EV6",
     "launchYear": 2021,
-    "priceMin": 48995,
-    "priceMax": 71090,
-    "priceText": "48.995–71.090 €",
+    "priceMin": 49305,
+    "priceMax": 71405,
+    "priceText": "49.305–71.405 €",
     "rangeText": "428–582 km",
     "minRangeVal": 428,
     "maxRangeVal": 582,
@@ -6024,7 +6027,7 @@ const carsData = [
     "seats": 5,
     "acceleration": "3,5 s–8,7 s",
     "dimensions": "4,695 × 1,890 × 1,550 m (aprox.; según versión)",
-    "charging": "10–80 % en aprox. 18 min (condiciones óptimas)",
+    "charging": "195 / 258 kW CC · 10–80 % en 18 min",
     "description": "Crossover eléctrico de cinco plazas con arquitectura de carga ultrarrápida y opciones de tracción trasera o total. La gama renovada incluye baterías de 62,9 y 84 kWh.",
     "highlights": [
       "Carga ultrarrápida en unos 18 minutos",
@@ -6044,55 +6047,60 @@ const carsData = [
     ],
     "warranty": {
       "vehicle": "7 años / 150.000 km",
-      "battery": "8 años / 160.000 km",
-      "capacity": "70 %",
-      "source": "https://www.kia.com/es/kia-service/ev-services/mantenimiento-ev-kia/"
+      "battery": "8 años / 160.000 km (nuevos modelos y MY26 en adelante)",
+      "capacity": "80 % a 5 años/100.000 km; 70 % a 8 años/160.000 km",
+      "source": "https://www.kia.com/es/todo-sobre-kia/territorio-kia/viajes-y-estilo-de-vida/ventajas-propietario-kia/"
     },
     "trims": [
       {
         "name": "Air RWD 62,9 kWh",
-        "price": "48.995 €",
-        "priceValue": 48995,
+        "price": "49.305 €",
+        "priceValue": 49305,
         "battery": "62,9 kWh",
         "batteryType": "NMC",
         "power": "170 CV",
         "accel": "8,7 s",
-        "range": "428 km WLTP"
+        "range": "428 km WLTP",
+        "weightKg": 1880
       },
       {
         "name": "Air RWD 84 kWh",
-        "price": "52.500 €",
-        "priceValue": 52500,
+        "price": "52.810 €",
+        "priceValue": 52810,
         "battery": "84 kWh",
         "batteryType": "NMC",
         "power": "229 CV",
         "accel": "7,7 s",
-        "range": "582 km WLTP"
+        "range": "582 km WLTP",
+        "weightKg": 1975
       },
       {
         "name": "GT-Line RWD 84 kWh",
-        "price": "58.050 €",
-        "priceValue": 58050,
+        "price": "58.360 €",
+        "priceValue": 58360,
         "battery": "84 kWh",
         "batteryType": "NMC",
         "power": "229 CV",
         "accel": "7,7 s",
-        "range": "560 km WLTP"
+        "range": "560 km WLTP",
+        "weightKg": 1975
       },
       {
         "name": "GT-Line AWD 84 kWh",
-        "price": "62.075 €",
-        "priceValue": 62075,
+        "price": "62.385 €",
+        "priceValue": 62385,
         "battery": "84 kWh",
         "batteryType": "NMC",
         "power": "325 CV",
         "accel": "5,3 s",
-        "range": "522 km WLTP"
+        "range": "533 km WLTP (referencia MY27 de concesionario; catálogo MY26: 522 km)",
+        "weightKg": 2075,
+        "rangeValue": 533
       },
       {
         "name": "GT AWD 84 kWh",
-        "price": "71.090 €",
-        "priceValue": 71090,
+        "price": "71.405 €",
+        "priceValue": 71405,
         "battery": "84 kWh",
         "batteryType": "NMC",
         "power": "650 CV",
@@ -6137,8 +6145,12 @@ const carsData = [
     "brandUrl": "https://www.kia.com/es/modelos/ev6/descubrelo/",
     "sources": [
       "https://www.kia.com/es/modelos/ev6/especificaciones/",
-      "https://fichasyprecios.motor.elpais.com/kia/ev6/"
-    ]
+      "https://fichasyprecios.motor.elpais.com/kia/ev6/",
+      "https://www.kia.com/es/todo-sobre-kia/territorio-kia/viajes-y-estilo-de-vida/ventajas-propietario-kia/",
+      "https://www.grupodelasheras.com/coches/nuevos/kia/ev6/electrico/84kwh-168kw-rwd-long-range-gt-line/2025/1000536274/?ref_brand=kia%2F",
+      "https://www.kia.com/content/dam/kwcms/kme/es/es/assets/contents/catalogos/EV6/Catalogo_EV6_MY26.pdf#page=23"
+    ],
+    "weightKg": 1880
   },
   {
     "type": "SUV",
@@ -7852,17 +7864,18 @@ const carsData = [
     "launchYear": 2025,
     "warranty": {
       "vehicle": "7 años / 150.000 km",
-      "battery": "7 años / 150.000 km",
-      "capacity": "Consultar condiciones Kia"
+      "battery": "8 años / 160.000 km (nuevos modelos y MY26 en adelante)",
+      "capacity": "80 % a 5 años/100.000 km; 70 % a 8 años/160.000 km",
+      "source": "https://www.kia.com/es/todo-sobre-kia/territorio-kia/viajes-y-estilo-de-vida/ventajas-propietario-kia/"
     },
     "priceMin": 38715,
     "priceMax": 51390,
     "priceText": "38.715–51.390 €",
-    "rangeText": "440–625 km WLTP",
-    "minRangeVal": 440,
+    "rangeText": "425–625 km WLTP",
+    "minRangeVal": 425,
     "maxRangeVal": 625,
     "batteryText": "58,3–81,4 kWh",
-    "batteryType": "Iones de litio",
+    "batteryType": "NMC",
     "powerText": "204 CV",
     "trunk": 435,
     "frunkText": "No disponible",
@@ -7886,7 +7899,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de tarifa España septiembre 2026, IVA incluido, sin ayudas públicas ni descuentos comerciales o por financiación."
+      "note": "PVP de referencia MY26 con IVA sin ayudas ni financiación, contrastados en los catálogos de concesionarios oficiales Ebro Garte y QUADIS. Las ofertas promocionales y unidades en stock pueden variar. Confirmar precio final al contado."
     },
     "chargingInfo": {
       "dcMax": "Consultar ficha por batería",
@@ -7901,55 +7914,60 @@ const carsData = [
         "price": "38.715 €",
         "priceValue": 38715,
         "battery": "58,3 kWh",
-        "batteryType": "Iones de litio",
+        "batteryType": "NMC",
         "power": "204 CV",
         "range": "440 km WLTP",
         "rangeValue": 440,
-        "accel": "7,4 s"
+        "accel": "7,4 s",
+        "weightKg": 1736
       },
       {
         "name": "Earth Launch Edition 58,3 kWh",
         "price": "41.165 €",
         "priceValue": 41165,
         "battery": "58,3 kWh",
-        "batteryType": "Iones de litio",
+        "batteryType": "NMC",
         "power": "204 CV",
-        "range": "440 km WLTP",
-        "rangeValue": 440,
-        "accel": "7,5 s"
+        "range": "425 km WLTP",
+        "rangeValue": 425,
+        "accel": "7,5 s",
+        "weightKg": 1736
       },
       {
         "name": "Air 81,4 kWh",
         "price": "43.990 €",
         "priceValue": 43990,
         "battery": "81,4 kWh",
-        "batteryType": "Iones de litio",
+        "batteryType": "NMC",
         "power": "204 CV",
         "range": "625 km WLTP",
         "rangeValue": 625,
-        "accel": "7,7 s"
+        "accel": "7,7 s",
+        "weightKg": 1821
       },
       {
         "name": "Earth Launch Edition 81,4 kWh",
         "price": "46.440 €",
         "priceValue": 46440,
         "battery": "81,4 kWh",
-        "batteryType": "Iones de litio",
+        "batteryType": "NMC",
         "power": "204 CV",
-        "range": "625 km WLTP",
-        "rangeValue": 625,
-        "accel": "7,7 s"
+        "range": "594 km WLTP",
+        "rangeValue": 594,
+        "accel": "7,7 s",
+        "weightKg": 1821
       },
       {
         "name": "GT-Line 81,4 kWh",
         "price": "51.390 €",
         "priceValue": 51390,
         "battery": "81,4 kWh",
-        "batteryType": "Iones de litio",
+        "batteryType": "NMC",
         "power": "204 CV",
         "range": "584 km WLTP",
         "rangeValue": 584,
-        "accel": "7,8 s"
+        "accel": "7,8 s",
+        "weightKg": 1835
       }
     ],
     "colors": [
@@ -8011,9 +8029,18 @@ const carsData = [
     },
     "brandUrl": "https://www.kia.com/es/modelos/ev4/descubrelo/",
     "dataStatus": {
-      "status": "Ficha técnica Kia España MY26. Galería de ocho imágenes enlazada.",
-      "checkedAt": "29/10/2026"
-    }
+      "status": "Cinco referencias de tarifa y autonomía por acabado contrastadas en concesionarios; catálogo oficial indica 440 km estándar (QUADIS Earth Launch Edition de 19 pulgadas: 425) y 625/594/584 km larga. Masas mínimas según catálogo Kia España. NMC en fichas oficiales europeas y coreanas; disponibilidad de colores por acabado pendiente.",
+      "checkedAt": "23/12/2026"
+    },
+    "sources": [
+      "https://www.kia.com/es/todo-sobre-kia/territorio-kia/viajes-y-estilo-de-vida/ventajas-propietario-kia/",
+      "https://www.kia.com/content/dam/kwcms/kme/es/es/assets/contents/catalogos/ev4/02-12-2025/EV4_MY26_catalogo.pdf",
+      "https://www.quadis.es/precios/kia/ev4/version/electric-long-range-fastback-204-814kwh-earth-launch-edition-4p-aut/92839",
+      "https://www.ebrogarte.com/coches/nuevos/kia/",
+      "https://www.kia.com/content/dam/kwcms/kme/at/de/assets/contents/utility/Pricelist/aktuell/Kia-Pricelist-EV4_MY27.pdf#page=10",
+      "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/battery_info/battery_info.pdf#page=1"
+    ],
+    "weightKg": 1736
   },
   {
     "id": 27,
@@ -8023,8 +8050,9 @@ const carsData = [
     "launchYear": 2025,
     "warranty": {
       "vehicle": "7 años / 150.000 km",
-      "battery": "7 años / 150.000 km",
-      "capacity": "Consultar condiciones Kia"
+      "battery": "8 años / 160.000 km (nuevos modelos y MY26 en adelante)",
+      "capacity": "80 % a 5 años/100.000 km; 70 % a 8 años/160.000 km",
+      "source": "https://www.kia.com/es/todo-sobre-kia/territorio-kia/viajes-y-estilo-de-vida/ventajas-propietario-kia/"
     },
     "priceMin": 42765,
     "priceMax": 52990,
@@ -8033,7 +8061,7 @@ const carsData = [
     "minRangeVal": 456,
     "maxRangeVal": 633,
     "batteryText": "58,3–81,4 kWh",
-    "batteryType": "Iones de litio",
+    "batteryType": "NMC",
     "powerText": "204 CV",
     "trunk": 490,
     "frunkText": "No disponible",
@@ -8058,7 +8086,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": ""
+      "note": "PVP de referencia MY26 con IVA sin ayudas ni financiación, contrastados en los catálogos de concesionarios oficiales Ebro Garte y QUADIS. Las ofertas promocionales y unidades en stock pueden variar. Confirmar precio final al contado."
     },
     "chargingInfo": {
       "dcMax": "Consultar ficha por batería",
@@ -8073,33 +8101,36 @@ const carsData = [
         "price": "42.765 €",
         "priceValue": 42765,
         "battery": "58,3 kWh",
-        "batteryType": "Iones de litio",
+        "batteryType": "NMC",
         "power": "204 CV",
         "range": "456 km WLTP",
         "rangeValue": 456,
-        "accel": "7,4 s"
+        "accel": "7,4 s",
+        "weightKg": 1740
       },
       {
         "name": "Earth Launch Edition 81,4 kWh",
         "price": "48.040 €",
         "priceValue": 48040,
         "battery": "81,4 kWh",
-        "batteryType": "Iones de litio",
+        "batteryType": "NMC",
         "power": "204 CV",
-        "range": "633 km WLTP",
+        "range": "633 km WLTP (referencia de gama; catálogo MY26: 632/623 según llanta)",
         "rangeValue": 633,
-        "accel": "7,7 s"
+        "accel": "7,7 s",
+        "weightKg": 1825
       },
       {
         "name": "GT-Line 81,4 kWh",
         "price": "52.990 €",
         "priceValue": 52990,
         "battery": "81,4 kWh",
-        "batteryType": "Iones de litio",
+        "batteryType": "NMC",
         "power": "204 CV",
-        "range": "616 km WLTP",
-        "rangeValue": 616,
-        "accel": "7,8 s"
+        "range": "612–616 km WLTP (según fuente y llanta)",
+        "rangeValue": 612,
+        "accel": "7,8 s",
+        "weightKg": 1839
       }
     ],
     "colors": [
@@ -8158,11 +8189,20 @@ const carsData = [
       "relation": "Marca del grupo",
       "note": "Kia es un fabricante surcoreano de automóviles que forma parte de Hyundai Motor Group."
     },
-    "brandUrl": "https://www.kia.com/es/modelos/ev4/descubrelo/",
+    "brandUrl": "https://www.kia.com/es/modelos/ev-4/especificaciones/",
     "dataStatus": {
-      "status": "Ficha técnica Kia España MY26; precios PVP de referencia. Galería fotográfica enlazada.",
-      "checkedAt": "29/10/2026"
-    }
+      "status": "Tres referencias de tarifa contrastadas; 633 km es el máximo de gama oficial, catálogo técnico MY26 632/623 y GT-Line 616, concesionario 612. Peso mínimo por batería según catálogo español; NMC referenciado por documentación oficial para baterías EV4. Confirmar homologación exacta por acabado y colores.",
+      "checkedAt": "23/12/2026"
+    },
+    "sources": [
+      "https://www.kia.com/es/todo-sobre-kia/territorio-kia/viajes-y-estilo-de-vida/ventajas-propietario-kia/",
+      "https://www.kia.com/content/dam/kwcms/kme/es/es/assets/contents/catalogos/ev4/02-12-2025/EV4_MY26_catalogo.pdf",
+      "https://www.quadis.es/precios/kia/ev4/version/electric-long-range-fastback-204-814kwh-earth-launch-edition-4p-aut/92839",
+      "https://www.ebrogarte.com/coches/nuevos/kia/",
+      "https://www.kia.com/content/dam/kwcms/kme/at/de/assets/contents/utility/Pricelist/aktuell/Kia-Pricelist-EV4_MY27.pdf#page=10",
+      "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/battery_info/battery_info.pdf#page=1"
+    ],
+    "weightKg": 1740
   },
   {
     "id": 25,
@@ -10937,12 +10977,13 @@ const carsData = [
     "launchYear": 2024,
     "warranty": {
       "vehicle": "7 años / 150.000 km",
-      "battery": "8 años / 160.000 km",
-      "capacity": "70 %"
+      "battery": "8 años / 160.000 km (nuevos modelos y MY26 en adelante)",
+      "capacity": "80 % a 5 años/100.000 km; 70 % a 8 años/160.000 km",
+      "source": "https://www.kia.com/es/todo-sobre-kia/territorio-kia/viajes-y-estilo-de-vida/ventajas-propietario-kia/"
     },
-    "priceMin": 37020,
-    "priceMax": 48795,
-    "priceText": "37.020 - 48.795 €",
+    "priceMin": 37040,
+    "priceMax": 48945,
+    "priceText": "37.040–48.945 €",
     "rangeText": "436 - 605 km",
     "minRangeVal": 436,
     "maxRangeVal": 605,
@@ -10980,7 +11021,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de tarifa de referencia con IVA, sin ayudas públicas, descuentos comerciales ni financiación. Importes correspondientes a referencias de enero de 2026, pendientes de confirmar con la tarifa vigente de octubre de 2026."
+      "note": "PVP de referencia MY27 de cinco versiones en configurador de concesionario oficial Ebro Garte, IVA incluido, antes de ayudas, sin financiación ni opciones. No es oferta contractual."
     },
     "chargingInfo": {
       "dcMax": "102 / 128 kW",
@@ -10992,8 +11033,8 @@ const carsData = [
     "trims": [
       {
         "name": "Standard Range Air",
-        "price": "37.020 €",
-        "priceValue": 37020,
+        "price": "37.040 €",
+        "priceValue": 37040,
         "battery": "58,3 kWh",
         "batteryType": "NMC",
         "power": "150 kW (204 CV)",
@@ -11003,8 +11044,8 @@ const carsData = [
       },
       {
         "name": "Standard Range Earth",
-        "price": "38.520 €",
-        "priceValue": 38520,
+        "price": "38.540 €",
+        "priceValue": 38540,
         "battery": "58,3 kWh",
         "batteryType": "NMC",
         "power": "150 kW (204 CV)",
@@ -11014,8 +11055,8 @@ const carsData = [
       },
       {
         "name": "Long Range Air",
-        "price": "41.795 €",
-        "priceValue": 41795,
+        "price": "41.815 €",
+        "priceValue": 41815,
         "battery": "81,4 kWh",
         "batteryType": "NMC",
         "power": "150 kW (204 CV)",
@@ -11025,8 +11066,8 @@ const carsData = [
       },
       {
         "name": "Long Range Earth",
-        "price": "43.295 €",
-        "priceValue": 43295,
+        "price": "43.315 €",
+        "priceValue": 43315,
         "battery": "81,4 kWh",
         "batteryType": "NMC",
         "power": "150 kW (204 CV)",
@@ -11036,8 +11077,8 @@ const carsData = [
       },
       {
         "name": "Long Range GT-Line",
-        "price": "48.795 €",
-        "priceValue": 48795,
+        "price": "48.945 €",
+        "priceValue": 48945,
         "battery": "81,4 kWh",
         "batteryType": "NMC",
         "power": "150 kW (204 CV)",
@@ -11114,9 +11155,15 @@ const carsData = [
     },
     "brandUrl": "https://www.kia.com/es/modelos/ev3/",
     "dataStatus": {
-      "status": "Revisado",
-      "checkedAt": "08/10/2026"
-    }
+      "status": "Cinco tarifas MY27 contrastadas; autonomía FWD y masas en orden de marcha según catálogo Kia España. Otras combinaciones y paquetes pendientes de comprobar.",
+      "checkedAt": "23/12/2026"
+    },
+    "sources": [
+      "https://www.kia.com/es/todo-sobre-kia/territorio-kia/viajes-y-estilo-de-vida/ventajas-propietario-kia/",
+      "https://www.ebrogarte.com/coches/nuevos/kia/ev3/electrico/standard-range-air/2024/1000440052/",
+      "https://www.kia.com/content/dam/kwcms/kme/es/es/assets/contents/catalogos/ev3/2025/ev3-2025.pdf#page=25"
+    ],
+    "weightKg": 1725
   },
   {
     "id": 7,
