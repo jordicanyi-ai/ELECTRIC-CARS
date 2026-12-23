@@ -15912,7 +15912,7 @@ const carsData = [
     "seats": 5,
     "priceMin": 47998,
     "priceMax": 61498,
-    "priceText": "47.998–61.498 €",
+    "priceText": "47.998–61.498 € (referencia)",
     "rangeText": "527–554 km",
     "minRangeVal": 527,
     "maxRangeVal": 554,
@@ -15924,7 +15924,7 @@ const carsData = [
     "acceleration": "5,4–6,7 s",
     "dimensions": "4.599 × 1.852 × 1.613–1.618 mm",
     "charging": "135–175 kW CC · 11 kW CA",
-    "description": "El Volkswagen ID.5 combina la amplitud de un SUV eléctrico con una silueta coupé de líneas fluidas y un portón trasero inclinado. Su habitáculo de cinco plazas y su maletero de 549 litros ofrecen una solución práctica para el uso familiar. La gama de referencia incluye versiones Pro y Pro Black de 286 CV, junto al GTX de 340 CV con tracción integral. La autonomía alcanza 554 kilómetros según versión. Se encuentran unidades nuevas en stock, aunque conviene consultar la disponibilidad de cada acabado y la posibilidad de realizar pedidos de fábrica.",
+    "description": "El Volkswagen ID.5 combina la amplitud de un SUV eléctrico con una silueta coupé de líneas fluidas y un portón trasero inclinado. Su habitáculo de cinco plazas y su maletero de 549 litros ofrecen una solución práctica para el uso familiar. La gama de referencia incluye versiones Pro y Pro Black de 286 CV, junto al GTX de 340 CV con tracción integral. La autonomía alcanza 554 kilómetros según versión. No figura actualmente entre modelos configurables de fábrica en España; consultar la página de stock de Volkswagen para disponibilidad concreta.",
     "highlights": [
       "Carrocería SUV coupé",
       "549 litros de maletero y 1.561 con asientos abatidos",
@@ -15934,7 +15934,7 @@ const carsData = [
       "Garantía de batería de 8 años o 160.000 km"
     ],
     "considerations": [
-      "Disponibilidad de pedidos de fábrica pendiente de confirmar",
+      "No figura actualmente entre los modelos configurables de fábrica; comprobar disponibilidad de stock.",
       "Precios de referencia, no ofertas vigentes verificadas",
       "Sin maletero delantero",
       "La caída del techo puede limitar la altura trasera"
@@ -15947,7 +15947,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de referencia aportados para España 2026, sin campañas ni ayudas; pendientes de contraste independiente."
+      "note": "PVP de referencia aportados para España 2026, sin campañas ni ayudas; pendientes de contraste independiente. No figura actualmente entre modelos configurables de fábrica (23/12/2026); comprobar unidades de stock."
     },
     "chargingInfo": {
       "dcMax": "135 kW Pro / 175 kW GTX",
@@ -16064,11 +16064,12 @@ const carsData = [
       "https://www.volkswagen.es/es/modelos/stock/id5.html",
       "https://www.coches.net/s/volkswagen/id5/",
       "https://exclusive.vwgroupretail.es/coches/nuevos-entrega-inmediata/todas-ciudades/volkswagen/id-5/",
-      "https://www.mcondevolkswagen.com/volkswagen-id5"
+      "https://www.mcondevolkswagen.com/volkswagen-id5",
+      "https://www.volkswagen.es/es/configurador.html"
     ],
     "dataStatus": {
-      "checkedAt": "25/11/2026",
-      "status": "Colores habituales y carga por versión según datos aportados; muestras aproximadas. Techo en contraste vinculado al acabado. PVP, autonomía y aceleración pendientes de contraste independiente; pedidos de fábrica no confirmados."
+      "checkedAt": "23/12/2026",
+      "status": "No aparece entre los modelos configurables de fábrica en Volkswagen España (23/12/2026). No implica descatalogación; confirmar stock, tarifas vigentes, colores y equipamiento. Autonomías y prestaciones corresponden a las versiones de referencia."
     }
   },
   {
@@ -16080,7 +16081,7 @@ const carsData = [
     "seats": 5,
     "priceMin": 51471,
     "priceMax": 61142,
-    "priceText": "51.471–61.142 €",
+    "priceText": "51.471–61.142 € (referencia)",
     "rangeText": "595–707 km",
     "minRangeVal": 595,
     "maxRangeVal": 707,
@@ -16092,7 +16093,7 @@ const carsData = [
     "acceleration": "5,4–6,6 s",
     "dimensions": "4.961 × 1.862 × 1.536 mm",
     "charging": "175–200 kW CC · 11 kW CA",
-    "description": "El Volkswagen ID.7 es una berlina eléctrica de cinco puertas con una silueta estilizada y un habitáculo orientado al confort en viajes largos. Su carrocería aerodinámica favorece la eficiencia, mientras que el maletero de 532 litros aporta practicidad para el día a día. Las versiones Business y Style cuentan con 286 CV y tracción trasera; el GTX eleva la potencia a 340 CV con tracción integral. Con baterías de 77 y 86 kWh útiles, la autonomía alcanza 707 kilómetros WLTP. Las variantes de batería grande admiten carga rápida de hasta 200 kW.",
+    "description": "El Volkswagen ID.7 es una berlina eléctrica de cinco puertas con una silueta estilizada y un habitáculo orientado al confort en viajes largos. Su carrocería aerodinámica favorece la eficiencia, mientras que el maletero de 532 litros aporta practicidad para el día a día. Las versiones Business y Style cuentan con 286 CV y tracción trasera; el GTX eleva la potencia a 340 CV con tracción integral. Con baterías de 77 y 86 kWh útiles, la autonomía alcanza 707 kilómetros WLTP. Las variantes de batería grande admiten carga rápida de hasta 200 kW. La web española de medidas indica 2.172 kg en orden de marcha como referencia, sin desglose por acabado. No figura actualmente en el configurador de fábrica; consultar disponibilidad de stock.",
     "highlights": [
       "Carrocería aerodinámica de cinco puertas",
       "Autonomía de hasta 707 km WLTP",
@@ -16103,7 +16104,7 @@ const carsData = [
     ],
     "considerations": [
       "Longitud cercana a cinco metros",
-      "Precios de oferta comercial; condiciones y PVP al contado pendientes de confirmar",
+      "No figura actualmente en el configurador de fábrica; precios comerciales anteriores de referencia, no verificados como tarifa actual.",
       "Sin maletero delantero",
       "El GTX sacrifica autonomía frente al Style de 86 kWh"
     ],
@@ -16115,7 +16116,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": null,
       "includesAid": null,
-      "note": "Ofertas comerciales de referencia de Unoauto, noviembre de 2026. No son PVP oficiales al contado verificados; condiciones de financiación, impuestos y ayudas pendientes de confirmar.",
+      "note": "Ofertas comerciales de referencia de Unoauto, noviembre de 2026. El ID.7 berlina no figura actualmente entre modelos configurables de fábrica (23/12/2026); no son tarifas oficiales vigentes al contado. Consultar stock.",
       "source": "https://www.unoauto.com/"
     },
     "chargingInfo": {
@@ -16241,12 +16242,15 @@ const carsData = [
       "https://www.volkswagen.es/es/modelos/id7.html",
       "https://www.volkswagen-newsroom.com/en/the-new-id7-pro-s-and-id7-tourer-pro-s-international-media-drive-18617/exterior-18624",
       "https://www.carwow.es/volkswagen/id-7/colores",
-      "https://www.unoauto.com/"
+      "https://www.unoauto.com/",
+      "https://www.volkswagen.es/es/configurador.html",
+      "https://www.volkswagen.es/es/modelos/id7/medidas.html"
     ],
     "dataStatus": {
-      "checkedAt": "25/11/2026",
-      "status": "Ofertas comerciales de referencia aportadas en la revisión de noviembre de 2026; condiciones no verificadas. Autonomía y prestaciones heredadas de las motorizaciones equivalentes, pendientes de confirmar por acabado. Garantía específica pendiente."
-    }
+      "checkedAt": "23/12/2026",
+      "status": "No aparece entre los modelos configurables de fábrica en Volkswagen España (23/12/2026). No implica descatalogación; confirmar stock, tarifas vigentes, colores y equipamiento. Autonomías y prestaciones corresponden a las versiones de referencia."
+    },
+    "weightKg": 2172
   },
   {
     "id": 95,
@@ -18336,9 +18340,9 @@ const carsData = [
     "type": "SUV",
     "launchYear": 2024,
     "seats": 5,
-    "priceMin": 41690,
+    "priceMin": 43890,
     "priceMax": 54130,
-    "priceText": "41.690–54.130 €",
+    "priceText": "43.890–54.130 €",
     "rangeText": "494–701 km WLTP",
     "minRangeVal": 494,
     "maxRangeVal": 701,
@@ -18369,7 +18373,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios al contado de Peugeot Store España, con IVA, sin ayudas públicas ni financiación."
+      "note": "Precios al contado de Peugeot Store España, con IVA y posibles descuentos comerciales, sin ayudas públicas ni financiación. Ocho configuraciones eléctricas disponibles el 23/12/2026. Style eléctrico no configurable actualmente; última tarifa 41.690 €, no incluida en el rango actual."
     },
     "chargingInfo": {
       "dcMax": "160 kW",
@@ -18383,20 +18387,6 @@ const carsData = [
       "capacity": "70 % de la capacidad original"
     },
     "trims": [
-      {
-        "batteryType": "NMC",
-        "power": "213 CV",
-        "accel": "8,8 s",
-        "charging": "160 kW CC",
-        "name": "Style · 213 · 73 kWh",
-        "price": "41.690 €",
-        "priceValue": 41690,
-        "battery": "73 kWh",
-        "range": "517 km WLTP",
-        "rangeValue": 517,
-        "weightKg": 2183,
-        "trunk": 520
-      },
       {
         "batteryType": "NMC",
         "power": "213 CV",
@@ -18445,8 +18435,8 @@ const carsData = [
         "accel": "6,0 s",
         "charging": "160 kW CC",
         "name": "GT Plus · 325 Dual Motor",
-        "price": "49.520 €",
-        "priceValue": 49520,
+        "price": "49.520,01 €",
+        "priceValue": 49520.01,
         "battery": "73 kWh",
         "range": "497 km WLTP",
         "rangeValue": 497,
@@ -18462,8 +18452,8 @@ const carsData = [
         "price": "50.130 €",
         "priceValue": 50130,
         "battery": "74 kWh",
-        "range": "522 km WLTP",
-        "rangeValue": 522,
+        "range": "521 km WLTP",
+        "rangeValue": 521,
         "weightKg": 2148,
         "trunk": 520
       },
@@ -18504,8 +18494,8 @@ const carsData = [
         "price": "54.130 €",
         "priceValue": 54130,
         "battery": "97 kWh",
-        "range": "679 km WLTP",
-        "rangeValue": 679,
+        "range": "678 km WLTP",
+        "rangeValue": 678,
         "weightKg": 2241,
         "trunk": 520
       }
@@ -18570,8 +18560,8 @@ const carsData = [
       "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantias.html"
     ],
     "dataStatus": {
-      "checkedAt": "05/12/2026",
-      "status": "Autonomía y tara de cada combinación disponible en Peugeot Store. Maletero en litros VDA. Peso principal de la versión Style."
+      "checkedAt": "23/12/2026",
+      "status": "Ocho combinaciones eléctricas compatibles y precios al contado comprobados en Peugeot Store. Style no ofrece motor eléctrico ahora; disponibilidad de stock pendiente. GT Exclusive corregido a 521 y 678 km. Tara según documentación anterior; galería pendiente."
     }
   },
   {
@@ -21053,25 +21043,26 @@ const carsData = [
     "type": "SUV pequeño",
     "underReview": true,
     "seats": 5,
-    "priceMin": 29900,
-    "priceMax": 36600,
-    "priceText": "29.900–36.600 €",
-    "rangeText": "400 km WLTP",
-    "minRangeVal": 400,
-    "maxRangeVal": 400,
+    "priceMin": 32900,
+    "priceMax": 37400,
+    "priceText": "32.900–37.400 €",
+    "rangeText": "398–407 km",
+    "minRangeVal": 398,
+    "maxRangeVal": 407,
     "batteryText": "54 kWh",
     "powerText": "156 CV",
     "trunk": 360,
     "acceleration": "9,0 s",
     "dimensions": "4.178 × 1.779 × 1.525 mm",
     "charging": "100 kW CC · 11 kW CA",
-    "description": "SUV eléctrico de cinco plazas con tracción delantera, motor de 156 CV y batería de 54 kWh. Su diseño reinterpreta el Fiat 600 de 1955 con formas redondeadas, faros de inspiración clásica y una carrocería de cinco puertas más amplia que la del 500e.",
+    "description": "SUV eléctrico de cinco plazas con tracción delantera, motor de 156 CV y batería de 54 kWh. La gama actual incluye Pop, Icon, Business, La Prima y Sport: 398–407 km WLTP según configuración. Su diseño reinterpreta el Fiat 600 de 1955 con formas redondeadas, faros de inspiración clásica y una carrocería de cinco puertas más amplia que la del 500e.",
     "highlights": [
       "Maletero de 360 litros.",
       "Carga rápida de 100 kW y cargador trifásico de 11 kW."
     ],
     "considerations": [
-      "La ficha técnica y el catálogo de Fiat corresponden a publicaciones distintas. El catálogo técnico de junio de 2025 distingue los acabados (RED) y La Prima."
+      "Los precios son de catálogo; el concesionario puede ofrecer descuentos comerciales adicionales.",
+      "La autonomía varía según acabado y equipamiento."
     ],
     "idealFor": [
       "Uso urbano e interurbano",
@@ -21079,25 +21070,61 @@ const carsData = [
     ],
     "trims": [
       {
-        "name": "600e · tarifa de referencia",
-        "price": "29.900 €",
-        "priceValue": 29900,
+        "name": "Pop",
+        "price": "32.900 €",
+        "priceValue": 32900,
         "battery": "54 kWh",
         "power": "156 CV",
-        "range": "400 km WLTP",
-        "rangeValue": 400,
+        "range": "406 km WLTP",
+        "rangeValue": 406,
         "accel": "9,0 s",
         "charging": "100 kW CC · 11 kW CA",
         "batteryType": "NMC"
       },
       {
-        "name": "La Prima · tarifa de referencia",
-        "price": "36.600 €",
-        "priceValue": 36600,
+        "name": "Icon",
+        "price": "34.400 €",
+        "priceValue": 34400,
         "battery": "54 kWh",
         "power": "156 CV",
-        "range": "400 km WLTP",
-        "rangeValue": 400,
+        "range": "405 km WLTP",
+        "rangeValue": 405,
+        "accel": "9,0 s",
+        "charging": "100 kW CC · 11 kW CA",
+        "batteryType": "NMC"
+      },
+      {
+        "name": "Business",
+        "price": "36.900 €",
+        "priceValue": 36900,
+        "battery": "54 kWh",
+        "power": "156 CV",
+        "range": "405 km WLTP",
+        "rangeValue": 405,
+        "accel": "9,0 s",
+        "charging": "100 kW CC · 11 kW CA",
+        "batteryType": "NMC"
+      },
+      {
+        "name": "La Prima",
+        "price": "37.400 €",
+        "priceValue": 37400,
+        "battery": "54 kWh",
+        "power": "156 CV",
+        "range": "407 km WLTP",
+        "rangeValue": 407,
+        "accel": "9,0 s",
+        "charging": "100 kW CC · 11 kW CA",
+        "batteryType": "NMC"
+      },
+      {
+        "name": "Sport",
+        "price": "37.400 €",
+        "priceValue": 37400,
+        "battery": "54 kWh",
+        "power": "156 CV",
+        "range": "398 km WLTP",
+        "rangeValue": 398,
         "accel": "9,0 s",
         "charging": "100 kW CC · 11 kW CA",
         "batteryType": "NMC"
@@ -21161,18 +21188,26 @@ const carsData = [
       "https://www.media.stellantis.com/es-es/fiat/press/nuevo-fiat-600e-el-regreso-electrico-de-fiat-al-segmento-b",
       "https://www.fiat.es/content/dam/fiat2023/es/pdf/600/new-may25/FIAT_600e_Comparativa-Acabados.pdf",
       "https://www.carwow.es/fiat/600-e/caracteristicas-tecnicas",
-      "https://autoselectricos.com/es/coches/fiat-600e/"
+      "https://autoselectricos.com/es/coches/fiat-600e/",
+      "https://www.fiat.es/omni/configurador",
+      "https://www.fiat.es/modelos/fiat-600-electrico"
     ],
     "dataStatus": {
-      "checkedAt": "06/12/2026",
-      "status": "Química NMC y garantía según fuentes técnicas secundarias. Colores del catálogo español de 2025, disponibilidad por acabado actual pendiente. Precios por acabado MY26 pendientes de contrastar."
+      "checkedAt": "23/12/2026",
+      "status": "Cinco tarifas base y autonomías WLTP contrastadas en el configurador Fiat España. Sport: 37.400 € de catálogo, 38.150 € configurado con equipamiento; se usa tarifa base. Garantía comercial de batería de 8 años/160.000 km confirmada por Fiat; química NMC y umbral del 70 % según fuentes técnicas secundarias. Colores por acabado, peso y galería pendientes."
     },
     "batteryType": "NMC",
     "warranty": {
       "vehicle": "3 años",
-      "battery": "8 años / 160.000 km",
+      "battery": "8 años / 160.000 km (primeros 24 meses sin límite de km)",
       "capacity": "70 %",
       "source": "https://www.carwow.es/fiat/600-e/caracteristicas-tecnicas"
+    },
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Precios de catálogo en Fiat España sin ayudas ni financiación para las cinco configuraciones. IVA incluido. No incluyen opciones, gastos de matriculación ni campañas vinculadas a condiciones; comprobados el 23/12/2026.",
+      "source": "https://www.fiat.es/omni/configurador"
     }
   },
   {
