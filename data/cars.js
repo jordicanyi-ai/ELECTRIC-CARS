@@ -1949,7 +1949,7 @@ const carsData = [
     "rangeText": "423–646 km",
     "minRangeVal": 423,
     "maxRangeVal": 646,
-    "batteryText": "52–84 kWh",
+    "batteryText": "52–84 kWh brutos (50–79 útiles, ref.)",
     "batteryType": "LFP (52 y 61 kWh) / NMC (84 kWh)",
     "powerText": "170–326 CV",
     "trunk": 396,
@@ -1958,7 +1958,7 @@ const carsData = [
     "acceleration": "5,7–8,8 s",
     "dimensions": "4,324 × 1,789 × 1,548 m",
     "charging": "CC 100–183 kW según batería; 10–80 % en 24–29 min",
-    "description": "El Audi A2 e-tron es un compacto eléctrico de cinco plazas fabricado en Ingolstadt (Alemania). Ofrece cuatro niveles de potencia, tres baterías y tracción trasera. Su consumo homologado más eficiente es de 12,8 kWh/100 km y las primeras entregas están previstas para diciembre de 2026.",
+    "description": "Audi A2 e-tron, compacto eléctrico de cinco plazas fabricado en Ingolstadt (Alemania). Dispone de cuatro niveles de potencia, tres baterías y tracción trasera. El consumo homologado más bajo de 12,8 kWh/100 km corresponde a un motor con paquete de eficiencia opcional. Audi anunció entregas desde diciembre de 2026.",
     "highlights": [
       "Autonomía WLTP de 423 a 646 km según versión",
       "Consumo homologado desde 12,8 kWh/100 km",
@@ -1967,10 +1967,10 @@ const carsData = [
       "Maletero trasero de 396 litros"
     ],
     "considerations": [
-      "Los 35.760 € corresponden a una edición de lanzamiento; la tarifa ordinaria de acceso es 37.760 €",
+      "35.760 € es una referencia de Launch Edition del concesionario oficial; Audi España anuncia tarifa ordinaria desde 37.760 €.",
       "El maletero delantero de 13 litros solo está disponible en versiones de 84 kWh",
       "La carga rápida varía entre 100 y 183 kW según batería",
-      "Primeras entregas previstas para diciembre de 2026"
+      "Entregas anunciadas desde diciembre de 2026; consultar stock y plazo."
     ],
     "idealFor": [
       "Uso diario",
@@ -1981,74 +1981,118 @@ const carsData = [
     "warranty": {
       "vehicle": "3 años de garantía oficial Audi para vehículos nuevos",
       "battery": "8 años o 160.000 km (lo que ocurra primero), según condiciones de Audi España",
-      "capacity": "Consultar cobertura de degradación y porcentaje mínimo garantizado en las condiciones específicas de Audi España"
+      "capacity": "70 % mínimo de energía útil en 8 años / 160.000 km según condiciones Audi"
     },
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precio de entrada de 35.760 € anunciado para Attraction Launch Edition. Tarifa ordinaria: 37.760–56.640 €. IVA incluido, sin descontar ayudas públicas. La edición de lanzamiento puede estar sujeta a disponibilidad y condiciones comerciales."
+      "note": "Tarifa recomendada de Audi España desde 37.760 € IVA incluido. Concesionario oficial VW Group Retail publica acceso Launch Edition por 35.760 € y precios de catálogo; disponibilidad y condiciones de Launch Edition pendientes de confirmación. Tarifas por acabado contrastadas con fichas españolas, sin aplicar financiación, CAE o ayudas. Los máximos WLTP por motor no son necesariamente los de cada acabado."
     },
     "chargingInfo": {
       "dcMax": "100 kW (52 kWh), 105 kW (61 kWh), 183 kW (84 kWh)",
-      "acMax": "Consultar según versión",
-      "fastChargeText": "10–80 % en 24–29 min según versión",
-      "connector": "CCS2"
+      "acMax": "11 kW confirmado para 140 kW; resto pendiente",
+      "fastChargeText": "10–80 %: 24/26/29 min (ficha Audi)",
+      "connector": "CCS2",
+      "v2l": "Según equipamiento"
     },
     "trims": [
       {
-        "name": "Attraction Launch Edition 52 kWh",
+        "name": "Attraction Launch Edition · 52 kWh",
         "price": "35.760 €",
         "priceValue": 35760,
         "battery": "52 kWh",
         "batteryType": "LFP",
         "power": "170 CV",
-        "range": "423 km WLTP",
+        "range": "423 km WLTP máx. motor",
         "rangeValue": 423,
-        "accel": "8,8 s"
+        "accel": "8,8 s",
+        "charging": "100 kW CC; 24 min 10–80 %"
       },
       {
-        "name": "125 kW 52 kWh (tarifa)",
+        "name": "Attraction · 52 kWh",
         "price": "37.760 €",
         "priceValue": 37760,
         "battery": "52 kWh",
         "batteryType": "LFP",
         "power": "170 CV",
-        "range": "423 km WLTP",
+        "range": "423 km WLTP máx. motor",
         "rangeValue": 423,
-        "accel": "8,8 s"
+        "accel": "8,8 s",
+        "charging": "100 kW CC; 24 min 10–80 %"
       },
       {
-        "name": "140 kW 61 kWh",
+        "name": "Attraction · 61 kWh",
         "price": "41.460 €",
         "priceValue": 41460,
         "battery": "61 kWh",
         "batteryType": "LFP",
         "power": "190 CV",
-        "range": "515 km WLTP",
+        "range": "515 km WLTP máx. motor",
         "rangeValue": 515,
-        "accel": "7,9 s"
+        "accel": "7,9 s",
+        "charging": "105 kW CC; 11 kW CA; 26 min 10–80 %",
+        "weightKg": 1915
       },
       {
-        "name": "170 kW 84 kWh",
+        "name": "Black Line · 52 kWh",
+        "price": "43.890 €",
+        "priceValue": 43890,
+        "battery": "52 kWh",
+        "batteryType": "LFP",
+        "power": "170 CV",
+        "range": "423 km WLTP máx. motor",
+        "rangeValue": 423,
+        "accel": "8,8 s",
+        "charging": "100 kW CC; 24 min 10–80 %"
+      },
+      {
+        "name": "Attraction · 84 kWh",
         "price": "47.360 €",
         "priceValue": 47360,
         "battery": "84 kWh",
         "batteryType": "NMC",
         "power": "231 CV",
-        "range": "646 km WLTP",
+        "range": "646 km WLTP máx. motor",
         "rangeValue": 646,
-        "accel": "7,0 s"
+        "accel": "7,0 s",
+        "charging": "183 kW CC; 29 min 10–80 %"
       },
       {
-        "name": "240 kW 84 kWh Black Line",
+        "name": "Black Line · 61 kWh",
+        "price": "47.590 €",
+        "priceValue": 47590,
+        "battery": "61 kWh",
+        "batteryType": "LFP",
+        "power": "190 CV",
+        "range": "515 km WLTP máx. motor",
+        "rangeValue": 515,
+        "accel": "7,9 s",
+        "charging": "105 kW CC; 11 kW CA; 26 min 10–80 %",
+        "weightKg": 1915
+      },
+      {
+        "name": "Black Line · 84 kWh",
+        "price": "53.490 €",
+        "priceValue": 53490,
+        "battery": "84 kWh",
+        "batteryType": "NMC",
+        "power": "231 CV",
+        "range": "646 km WLTP máx. motor",
+        "rangeValue": 646,
+        "accel": "7,0 s",
+        "charging": "183 kW CC; 29 min 10–80 %"
+      },
+      {
+        "name": "Black Line 240 kW · 84 kWh",
         "price": "56.640 €",
         "priceValue": 56640,
         "battery": "84 kWh",
         "batteryType": "NMC",
         "power": "326 CV",
-        "range": "630 km WLTP",
+        "range": "630 km WLTP máx. motor",
         "rangeValue": 630,
-        "accel": "5,7 s"
+        "accel": "5,7 s",
+        "charging": "183 kW CC; 29 min 10–80 %"
       }
     ],
     "colors": [
@@ -2102,9 +2146,26 @@ const carsData = [
     },
     "brandUrl": "https://www.audi.es/es/",
     "dataStatus": {
-      "status": "8 fotografías enlazadas; garantía oficial, colores y logotipo Audi incorporados",
-      "checkedAt": "01/11/2026"
-    }
+      "checkedAt": "24/12/2026",
+      "status": "Audi confirma potencias, química, máximos WLTP por motor y carga. Siete tarifas ordinarias por motor/acabado y Launch Edition de acceso de referencia en dealer oficial y fichas españolas; duplicados Launch Black Line a mismo precio no repetidos. Garantía SoH 70 %. Peso y CA 140 kW de configuración alemana concreta, resto pendiente. Galería pendiente.",
+      "sources": [
+        "https://www.audi.es/es/modelos/a2-e-tron/a2-e-tron/promociones/destacada/",
+        "https://exclusive.vwgroupretail.es/coches/nuevos/audi/a2-e-tron/berlina-5-puertas/2026/",
+        "https://www.audi.com/en/media-releases/audi-a2-e-tron-rethinking-efficiency-18299",
+        "https://www.audi.es/content/dam/nemo/es/servicios-cliente/garantias/Garantia_baterias_Audi-2024.pdf#page=2",
+        "https://web-api.audi.com/dpu/v1/DE/de/pdf-ng?audicode=AX05RKDD#page=8",
+        "https://fichasyprecios.motor.elpais.com/audi/a2-e-tron/"
+      ]
+    },
+    "weightText": "1.915 kg (140 kW, config. Alemania)",
+    "sources": [
+      "https://www.audi.es/es/modelos/a2-e-tron/a2-e-tron/promociones/destacada/",
+      "https://exclusive.vwgroupretail.es/coches/nuevos/audi/a2-e-tron/berlina-5-puertas/2026/",
+      "https://www.audi.com/en/media-releases/audi-a2-e-tron-rethinking-efficiency-18299",
+      "https://www.audi.es/content/dam/nemo/es/servicios-cliente/garantias/Garantia_baterias_Audi-2024.pdf#page=2",
+      "https://web-api.audi.com/dpu/v1/DE/de/pdf-ng?audicode=AX05RKDD#page=8",
+      "https://fichasyprecios.motor.elpais.com/audi/a2-e-tron/"
+    ]
   },
   {
     "id": 59,
@@ -5781,20 +5842,20 @@ const carsData = [
     "launchYear": 2026,
     "priceMin": 26925,
     "priceMax": 36101,
-    "priceText": "26.925 - 36.101 €",
-    "rangeText": "324 - 437 km",
+    "priceText": "26.925–36.101 €",
+    "rangeText": "324–437 km (gama española)",
     "minRangeVal": 324,
     "maxRangeVal": 437,
-    "batteryText": "38,5 - 55 kWh",
+    "batteryText": "38,5–55 kWh brutos (37–51,7/52 útiles)",
     "batteryType": "LFP / NMC",
     "powerText": "135 - 210 CV",
     "trunk": 475,
-    "frunkText": "Opcional con Pack Premium (según acabado)",
+    "frunkText": "25 L opcional con Pack Premium",
     "seats": 5,
     "acceleration": "7,1 - 9,8 s",
-    "dimensions": "4,17 m de largo",
+    "dimensions": "4,171 × 1,798 × 1,581 m",
     "charging": "88 - 105 kW CC",
-    "description": "El Škoda Epiq es un SUV eléctrico urbano de 4,17 metros, fabricado en Navarra, que destaca por sus cinco plazas y un amplio maletero de 475 litros. Ofrece dos opciones: 135 CV y 324 km WLTP, o 210 CV y 437 km WLTP. La versión más potente acelera de 0 a 100 km/h en 7,1 segundos. Una opción práctica para quienes buscan un coche fácil de aparcar, pero con espacio y autonomía para salir de la ciudad.",
+    "description": "El Škoda Epiq es un SUV eléctrico urbano de 4,17 metros fabricado en Navarra, con cinco plazas y maletero de 475 litros. La gama española ofrece baterías LFP de 37 kWh útiles y NMC de 51,7/52 kWh útiles, 135 o 210 CV, y los acabados Urban, Selection, First Edition y Sportline.",
     "highlights": [
       "475 litros de maletero",
       "324 - 437 km WLTP combinados",
@@ -5814,12 +5875,14 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios al contado con IVA y sin ayudas, CAE ni financiación, calculados a partir de los precios al contado de Škoda (25.924,60 € y 35.101,19 €, que incluyen 1.000 € de CAE). Valores redondeados; confirmar en concesionario. Acabados intermedios sin PVP verificado."
+      "note": "Estimación de precio al contado sin ayudas/CAE: se suman 1.000 € a las ofertas oficiales con CAE válidas hasta 31/12/2026 (Urban 40: 25.924,60; Selection 40: 28.249,69; First Edition 55: 35.101,19). Sportline 40 tenía 32.592,19 € con CAE hasta 31/10/2026: 33.592 € referencia histórica sin CAE, no vigente. Otros PVP pendientes."
     },
     "chargingInfo": {
       "dcMax": "88 / 105 kW",
       "fastChargeText": "10-80 %: 23 - 24 min",
-      "connector": "CCS2"
+      "connector": "CCS2",
+      "acMax": "11 kW",
+      "v2l": "Disponible según equipamiento"
     },
     "trims": [
       {
@@ -5831,18 +5894,82 @@ const carsData = [
         "power": "135 CV",
         "range": "324 km WLTP",
         "rangeValue": 324,
-        "accel": "9,8 s"
+        "accel": "9,8 s",
+        "charging": "88 kW CC / 11 kW CA; 23 min 10–80 %"
+      },
+      {
+        "name": "Epiq 40 Selection · 135 CV",
+        "price": "29.250 €",
+        "priceValue": 29250,
+        "battery": "38,5 kWh (37 kWh útiles)",
+        "batteryType": "LFP",
+        "power": "135 CV",
+        "range": "324 km WLTP (máx. motor)",
+        "rangeValue": 324,
+        "accel": "9,8 s",
+        "charging": "88 kW CC / 11 kW CA; 23 min 10–80 %"
+      },
+      {
+        "name": "Epiq 40 Sportline · 135 CV",
+        "price": "33.592 € (ref. octubre)",
+        "priceValue": 33592,
+        "battery": "38,5 kWh (37 kWh útiles)",
+        "batteryType": "LFP",
+        "power": "135 CV",
+        "range": "328 km (preliminar Sportline internacional)",
+        "rangeValue": null,
+        "accel": "9,9 s (preliminar)",
+        "charging": "88 kW CC / 11 kW CA; 23 min 10–80 %",
+        "weightKg": 1602
+      },
+      {
+        "name": "Epiq 55 Urban · 210 CV",
+        "price": "Por confirmar",
+        "priceValue": null,
+        "battery": "55 kWh brutos / 51,7 útiles",
+        "batteryType": "NMC",
+        "power": "210 CV",
+        "range": "431–437 km WLTP (catálogo)",
+        "rangeValue": 437,
+        "accel": "7,1 s",
+        "charging": "105 kW CC / 11 kW CA; 24 min 10–80 %"
+      },
+      {
+        "name": "Epiq 55 Selection · 210 CV",
+        "price": "Por confirmar",
+        "priceValue": null,
+        "battery": "55 kWh brutos / 51,7 útiles",
+        "batteryType": "NMC",
+        "power": "210 CV",
+        "range": "431–437 km WLTP (catálogo)",
+        "rangeValue": 437,
+        "accel": "7,1 s",
+        "charging": "105 kW CC / 11 kW CA; 24 min 10–80 %"
       },
       {
         "name": "Epiq 55 First Edition · 210 CV",
         "price": "36.101 €",
         "priceValue": 36101,
-        "battery": "55 kWh (52 kWh útiles)",
+        "battery": "55 kWh brutos / 51,7 útiles",
         "batteryType": "NMC",
         "power": "210 CV",
-        "range": "437 km WLTP",
+        "range": "431–437 km WLTP (catálogo)",
         "rangeValue": 437,
-        "accel": "7,1 s"
+        "accel": "7,1 s",
+        "charging": "105 kW CC / 11 kW CA; 24 min 10–80 %"
+      },
+      {
+        "name": "Epiq 55 Sportline · 210 CV",
+        "price": "Por confirmar",
+        "priceValue": null,
+        "battery": "55 kWh brutos / 51,7 útiles",
+        "batteryType": "NMC",
+        "power": "210 CV",
+        "range": "441 km (preliminar Sportline internacional)",
+        "rangeValue": null,
+        "accel": "7,1 s",
+        "charging": "105 kW CC / 11 kW CA; 24 min 10–80 %",
+        "weightKg": 1618
       }
     ],
     "images": [
@@ -5864,14 +5991,24 @@ const carsData = [
     ],
     "brandUrl": "https://www.skoda.es/modelos/epiq/epiq",
     "dataStatus": {
-      "status": "Precios al contado de versiones verificadas; resto pendiente",
-      "checkedAt": "30/10/2026"
+      "checkedAt": "24/12/2026",
+      "status": "Gama española 40 y 55, Urban/Selection/First Edition/Sportline. Tres estimaciones al contado vigentes sin CAE; Sportline 40 histórica y Urban/Selection/Sportline 55 sin precio exacto. Catálogo español 55: 431–437 km, 1.543–1.637 kg sin conductor, 51,7 útiles. Sportline ficha internacional preliminar 328/441 km, pesos CE. CA 11 kW. Epiq 35 aún sin oferta española acreditada. Galería pendiente.",
+      "sources": [
+        "https://www.skoda.es/modelos/epiq/epiq",
+        "https://www.skoda.es/modelos/epiq/epiq-sportline",
+        "https://www.skoda.es/_doc/3fc0f302-b948-4ca9-b08a-c6dad996b0a3#page=17",
+        "https://comunicacion.skoda.es/2026/10/30/skoda-presenta-el-nuevo-epiq-en-navarra-donde-se-fabrica-el-primer-modelo-de-la-marca-producido-en-espana/",
+        "https://comunicacion.skoda.es/2026/09/15/el-skoda-epiq-amplia-su-gama-con-una-nueva-version-de-acceso-desde-18-500-euros/",
+        "https://cdn.skoda-storyboard.com/2026/10/TD-Epiq-Sportline-en_7026c7bb.pdf#page=2"
+      ]
     },
     "sources": [
       "https://www.skoda.es/modelos/epiq/epiq",
-      "https://www.skoda.es/servicios-posventa/garantias",
-      "https://www.skoda.es/electricos_hibridos/emobility-faq-baterias",
-      "https://www.carwow.es/skoda/epiq/colores"
+      "https://www.skoda.es/modelos/epiq/epiq-sportline",
+      "https://www.skoda.es/_doc/3fc0f302-b948-4ca9-b08a-c6dad996b0a3#page=17",
+      "https://comunicacion.skoda.es/2026/10/30/skoda-presenta-el-nuevo-epiq-en-navarra-donde-se-fabrica-el-primer-modelo-de-la-marca-producido-en-espana/",
+      "https://comunicacion.skoda.es/2026/09/15/el-skoda-epiq-amplia-su-gama-con-una-nueva-version-de-acceso-desde-18-500-euros/",
+      "https://cdn.skoda-storyboard.com/2026/10/TD-Epiq-Sportline-en_7026c7bb.pdf#page=2"
     ],
     "brandInfo": {
       "logo": "img/brands/skoda.svg",
@@ -5910,7 +6047,8 @@ const carsData = [
         "name": "Verde Timiano",
         "hex": "#6C8066"
       }
-    ]
+    ],
+    "weightText": "1.543–1.637 kg (55 sin conductor); Sportline 1.602–1.712 kg CE"
   },
   {
     "id": 39,
@@ -6676,27 +6814,27 @@ const carsData = [
     "model": "Ypsilon Eléctrico",
     "type": "Utilitario",
     "launchYear": 2024,
-    "priceMin": 30182,
-    "priceMax": 38000,
-    "priceText": "30.182–38.000 €",
+    "priceMin": 35000,
+    "priceMax": 45501,
+    "priceText": "35.000–45.501 €",
     "rangeText": "370–425 km WLTP",
     "minRangeVal": 370,
     "maxRangeVal": 425,
-    "batteryText": "54 kWh",
-    "batteryType": "NMC",
+    "batteryText": "54 kWh brutos / 51 útiles",
+    "batteryType": "NMC (referencia; HF por confirmar)",
     "powerText": "156–280 CV",
     "trunk": 309,
     "frunkText": "No disponible",
     "seats": 5,
     "acceleration": "5,6–8,2 s",
-    "dimensions": "4,075 × 1,768 × 1,435 m",
+    "dimensions": "4,080 × 1,768 × 1,440 m (Elettrica)",
     "charging": "100 kW CC · 20–80 % en 27 min",
-    "description": "Utilitario eléctrico de cinco plazas con motor de 156 CV, batería NMC de 54 kWh (51 útiles) y 309 litros de maletero. La gama se organiza en Ypsilon, LX y HF Line, con una autonomía combinada de 418 a 425 km según configuración. La variante deportiva HF desarrolla 280 CV, homologa 370 km WLTP y acelera de 0 a 100 km/h en 5,6 s.",
+    "description": "Utilitario eléctrico de cinco plazas con motor de 156 CV, batería de 54 kWh brutos (51 útiles) y 309 litros de maletero en Elettrica. Los acabados Ypsilon, LX y HF Line homologan 418–425 km según configuración. El HF de 280 CV homologa 370 km y acelera de 0 a 100 km/h en 5,6 s.",
     "highlights": [
-      "418–425 km de autonomía WLTP combinada",
+      "370–425 km de autonomía WLTP en toda la gama",
       "Dos pantallas de 10,25 pulgadas y sistema S.A.L.A.",
       "Climatizador automático y luces Full LED",
-      "Carga de 100 kW y V2L opcional con cargador de 11 kW"
+      "Carga de 100 kW en Elettrica y V2L opcional según versión"
     ],
     "considerations": [
       "El acabado HF Line de 156 CV no es el deportivo HF de 280 CV",
@@ -6710,7 +6848,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios observados en el configurador Lancia España el 30/10/2026: Ypsilon 30.182 € y HF Line 35.381 € con promoción comercial; LX 38.000 € recomendado. IVA, transporte y descuentos comerciales incluidos; gastos de matriculación excluidos. No se restan ayudas públicas ni se utilizan cuotas financiadas. Condiciones y disponibilidad a confirmar en concesionario."
+      "note": "PVP de catálogo base del configurador oficial Lancia España: 35.000 € Ypsilon, 38.000 € HF Line y LX, 45.501 € HF 280. Incluyen IVA y no se aplican promociones, financiación ni ayudas. Los precios promocionales de pantalla (27.772/29.768/29.768/35.618 €) no cuadran con los descuentos desglosados, por lo que no se incorporan como precios al contado sin condiciones."
     },
     "chargingInfo": {
       "dcMax": "100 kW",
@@ -6720,7 +6858,7 @@ const carsData = [
       "v2l": "Opcional con cargador AC de 11 kW"
     },
     "warranty": {
-      "vehicle": "Consultar condiciones de garantía Lancia España",
+      "vehicle": "3 años de garantía contractual; ampliación opcional según condiciones Lancia",
       "battery": "8 años / 160.000 km",
       "capacity": "70 %",
       "source": "https://www.lancia.es/modelos/ypsilon-elettrica"
@@ -6728,46 +6866,55 @@ const carsData = [
     "trims": [
       {
         "name": "Ypsilon",
-        "price": "30.182 €",
-        "priceValue": 30182,
-        "battery": "54 kWh (51 útiles)",
+        "price": "35.000 €",
+        "priceValue": 35000,
+        "battery": "54 kWh brutos / 51 útiles",
         "batteryType": "NMC",
         "power": "156 CV",
         "range": "425 km WLTP",
         "rangeValue": 425,
-        "accel": "8,2 s"
+        "accel": "8,2 s",
+        "weightKg": 1486,
+        "charging": "100 kW CC; 7,4 kW CA (11 opcional)"
       },
       {
         "name": "HF Line",
-        "price": "35.381 €",
-        "priceValue": 35381,
-        "battery": "54 kWh (51 útiles)",
+        "price": "38.000 €",
+        "priceValue": 38000,
+        "battery": "54 kWh brutos / 51 útiles",
         "batteryType": "NMC",
         "power": "156 CV",
         "range": "418 km WLTP",
         "rangeValue": 418,
-        "accel": "8,2 s"
+        "accel": "8,2 s",
+        "weightKg": 1486,
+        "charging": "100 kW CC; 7,4 kW CA (11 opcional)"
       },
       {
         "name": "LX",
         "price": "38.000 €",
         "priceValue": 38000,
-        "battery": "54 kWh (51 útiles)",
+        "battery": "54 kWh brutos / 51 útiles",
         "batteryType": "NMC",
         "power": "156 CV",
         "range": "421 km WLTP",
         "rangeValue": 421,
-        "accel": "8,2 s"
+        "accel": "8,2 s",
+        "weightKg": 1486,
+        "charging": "100 kW CC; 7,4 kW CA (11 opcional)"
       },
       {
         "name": "HF 280 CV",
-        "price": "Por confirmar",
-        "priceValue": null,
-        "battery": "Por confirmar",
+        "price": "45.501 €",
+        "priceValue": 45501,
+        "battery": "54 kWh brutos / 51 útiles",
         "range": "370 km WLTP",
         "rangeValue": 370,
         "power": "280 CV",
-        "accel": "5,6 s"
+        "accel": "5,6 s",
+        "weightKg": 1556,
+        "charging": "Carga rápida; potencia y CA exactas por confirmar",
+        "batteryType": "Por confirmar"
       }
     ],
     "colors": [
@@ -6810,6 +6957,10 @@ const carsData = [
         "name": "Grigio Granito / techo negro",
         "hex": "#7A8085",
         "secondaryHex": "#17191C"
+      },
+      {
+        "name": "Arancio Lava (HF / HF Line)",
+        "hex": "#E36C2D"
       }
     ],
     "images": [
@@ -6837,14 +6988,26 @@ const carsData = [
     },
     "brandUrl": "https://www.lancia.es/modelos/ypsilon-elettrica",
     "dataStatus": {
-      "status": "Revisado",
-      "checkedAt": "30/10/2026"
+      "checkedAt": "24/12/2026",
+      "status": "Cuatro PVP de catálogo y WLTP de configuración exacta verificados en Lancia España. Precio promocional no aplicado porque no cuadra con descuento desglosado. Batería HF 54/51 y peso en vacío por motor según documento oficial francés 2025, referencias de peso, no peso español por acabado. Maletero Elettrica 309 L; cifras de HF discrepan entre páginas oficiales. Química HF, carga específica y galería pendientes.",
+      "sources": [
+        "https://www.lancia.es/omni/configurador#/",
+        "https://www.lancia.es/modelos/ypsilon-elettrica",
+        "https://www.media.stellantis.com/es-es/lancia/press/lancia-ypsilon-hf-toda-la-emocion-de-los-rallies-en-un-automovil-de-serie-con-280-cv-de-potencia",
+        "https://www.media.stellantis.com/uploads/fr/model-pricelist/tarifpubliclancia16juin2025_ypsilonserie1-68947df94b41a.pdf#page=13",
+        "https://www.lancia.es/ofertas",
+        "https://www.lancia.es/modelos/ypsilon-hf-280-cv"
+      ]
     },
     "sources": [
+      "https://www.lancia.es/omni/configurador#/",
       "https://www.lancia.es/modelos/ypsilon-elettrica",
-      "https://www.lancia.es/omni/configurador",
-      "https://www.media.stellantis.com/es-es/lancia/press/lancia-ypsilon-hf-toda-la-emocion-de-los-rallies-en-un-automovil-de-serie-con-280-cv-de-potencia"
-    ]
+      "https://www.media.stellantis.com/es-es/lancia/press/lancia-ypsilon-hf-toda-la-emocion-de-los-rallies-en-un-automovil-de-serie-con-280-cv-de-potencia",
+      "https://www.media.stellantis.com/uploads/fr/model-pricelist/tarifpubliclancia16juin2025_ypsilonserie1-68947df94b41a.pdf#page=13",
+      "https://www.lancia.es/ofertas",
+      "https://www.lancia.es/modelos/ypsilon-hf-280-cv"
+    ],
+    "weightText": "1.486–1.556 kg en vacío (ref. Francia)"
   },
   {
     "id": 34,
@@ -7657,9 +7820,9 @@ const carsData = [
     "model": "ID. Polo",
     "type": "Utilitario",
     "launchYear": 2026,
-    "priceMin": 25995,
+    "priceMin": 26330,
     "priceMax": 38920,
-    "priceText": "25.995–38.920 €",
+    "priceText": "26.330–38.920 € (Style ref.)",
     "rangeText": "318–449 km WLTP",
     "minRangeVal": 318,
     "maxRangeVal": 449,
@@ -7671,7 +7834,7 @@ const carsData = [
     "seats": 5,
     "acceleration": "7,1–10,6 s",
     "dimensions": "4,053 × 1,816 × 1,530 m",
-    "charging": "90–105 kW CC · 10–80 % en 23–24 min",
+    "charging": "88–105 kW CC · 10–80 % en 23–24 min",
     "description": "Utilitario eléctrico de cinco plazas fabricado en Martorell. Combina 441 litros de maletero con batería LFP de 37 kWh o NMC de 52 kWh útiles. Los acabados Match, Life y Style ofrecen potencias de 116, 135 y 211 CV. La autonomía homologada varía según versión y equipamiento. El ID. Polo GTI es una variante deportiva específica.",
     "highlights": [
       "441 litros de maletero en una carrocería de 4,05 metros",
@@ -7692,10 +7855,10 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP con impuestos sin restar Plan Auto+, CAES ni bonificaciones financieras. Match: 25.995 € observado en configurador oficial el 30/10/2026. Resto: tarifas de lanzamiento publicadas para España, pendientes de actualización individual en configurador."
+      "note": "Configurador español: Match 26.330 € y Life 116 CV 29.155 € (desglosados, impuestos incluidos, sin campaña reflejada), Life 211 CV 35.430 € publicado en motor. Style 135/211 conserva las tarifas de lanzamiento 33.900/38.920 €, configurador no ofrece desglose actual. No se descuentan ayudas, CAE ni financiación."
     },
     "chargingInfo": {
-      "dcMax": "90 kW (37 kWh) / 105 kW (52 kWh)",
+      "dcMax": "88 kW (37 kWh) / 105 kW (52 kWh)",
       "acMax": "11 kW",
       "fastChargeText": "10–80 % en 23 min (37 kWh) / 24 min (52 kWh)",
       "connector": "CCS2 / Tipo 2",
@@ -7710,58 +7873,67 @@ const carsData = [
     "trims": [
       {
         "name": "Match 116 CV · 37 kWh",
-        "price": "25.995 €",
-        "priceValue": 25995,
+        "price": "26.330 €",
+        "priceValue": 26330,
         "battery": "37 kWh útiles",
         "batteryType": "LFP",
         "power": "116 CV",
         "range": "323 km WLTP",
         "rangeValue": 323,
-        "accel": "10,6 s"
+        "accel": "10,6 s",
+        "weightKg": 1569,
+        "charging": "88 kW CC / 11 kW CA; 23 min 10–80 %"
       },
       {
         "name": "Life 116 CV · 37 kWh",
-        "price": "28.860 €",
-        "priceValue": 28860,
+        "price": "29.155 €",
+        "priceValue": 29155,
         "battery": "37 kWh útiles",
         "batteryType": "LFP",
         "power": "116 CV",
         "range": "318 km WLTP",
         "rangeValue": 318,
-        "accel": "Consultar versión"
+        "accel": "10,6 s (ref. motor)",
+        "charging": "88 kW CC / 11 kW CA; 23 min 10–80 %"
       },
       {
         "name": "Style 135 CV · 37 kWh",
-        "price": "33.900 €",
+        "price": "33.900 € (ref. lanzamiento)",
         "priceValue": 33900,
         "battery": "37 kWh útiles",
         "batteryType": "LFP",
         "power": "135 CV",
         "range": "326 km WLTP",
         "rangeValue": 326,
-        "accel": "Consultar versión"
+        "accel": "9,5 s",
+        "weightKg": 1575,
+        "charging": "88 kW CC / 11 kW CA; 23 min 10–80 %"
       },
       {
         "name": "Life 211 CV · 52 kWh",
-        "price": "35.070 €",
-        "priceValue": 35070,
+        "price": "35.430 €",
+        "priceValue": 35430,
         "battery": "52 kWh útiles",
         "batteryType": "NMC",
         "power": "211 CV",
         "range": "449 km WLTP",
         "rangeValue": 449,
-        "accel": "7,1 s"
+        "accel": "7,1 s",
+        "weightKg": 1576,
+        "charging": "105 kW CC / 11 kW CA; 24 min 10–80 %"
       },
       {
         "name": "Style 211 CV · 52 kWh",
-        "price": "38.920 €",
+        "price": "38.920 € (ref. lanzamiento)",
         "priceValue": 38920,
         "battery": "52 kWh útiles",
         "batteryType": "NMC",
         "power": "211 CV",
         "range": "447 km WLTP",
         "rangeValue": 447,
-        "accel": "7,1 s"
+        "accel": "7,1 s",
+        "weightKg": 1576,
+        "charging": "105 kW CC / 11 kW CA; 24 min 10–80 %"
       }
     ],
     "colors": [
@@ -7819,14 +7991,22 @@ const carsData = [
     },
     "brandUrl": "https://www.volkswagen.es/es/modelos/id-polo.html",
     "dataStatus": {
-      "status": "Revisado · tarifas según fuente y versión",
-      "checkedAt": "30/10/2026"
+      "checkedAt": "24/12/2026",
+      "status": "Cinco configuraciones y WLTP actuales de Volkswagen España. Match y Life 116 desglosados, Life 211 precio publicado; Style sin precio mostrado, conserva tarifa de lanzamiento. Peso CE internacional de Trend equivalente a Match, Style 135 y Life/Style 211; peso Life 116 español no encontrado. La ficha internacional usa Life 135, no confundir con Life 116 español. GTI 429 km figura separado en configurador, pendiente nueva ficha. Galería pendiente.",
+      "sources": [
+        "https://www.volkswagen.es/es/configurador.html/__app/id-polo.app",
+        "https://www.volkswagen.es/comunicacion/el-nuevo-id-polo-traslada-el-adn-volkswagen-a-la-electrificacion-diseno-deportividad-y-dinamismo-a-un-precio-accesible/",
+        "https://www.volkswagen-newsroom.com/en/the-all-new-electric-id-polo-international-media-drive-20668/drive-system-versions-and-performance-data-20669",
+        "https://www.volkswagen-newsroom.com/en/press-releases/much-more-than-a-city-car-world-premiere-of-the-all-new-electric-id-polo-20356?node=46786"
+      ]
     },
     "sources": [
       "https://www.volkswagen.es/es/configurador.html/__app/id-polo.app",
-      "https://www.volkswagen.es/es/modelos/id-polo.html",
-      "https://www.autonocion.com/prueba-volkswagen-id-polo/"
-    ]
+      "https://www.volkswagen.es/comunicacion/el-nuevo-id-polo-traslada-el-adn-volkswagen-a-la-electrificacion-diseno-deportividad-y-dinamismo-a-un-precio-accesible/",
+      "https://www.volkswagen-newsroom.com/en/the-all-new-electric-id-polo-international-media-drive-20668/drive-system-versions-and-performance-data-20669",
+      "https://www.volkswagen-newsroom.com/en/press-releases/much-more-than-a-city-car-world-premiere-of-the-all-new-electric-id-polo-20356?node=46786"
+    ],
+    "weightText": "1.569–1.576 kg (CE, ref. internacional)"
   },
   {
     "id": 29,
