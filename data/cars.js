@@ -11541,32 +11541,30 @@ const carsData = [
     "type": "SUV",
     "launchYear": 2024,
     "priceMin": 44600,
-    "priceMax": 53570,
-    "priceText": "44.600 - 53.570 €",
-    "rangeText": "435 - 570 km WLTP",
-    "minRangeVal": 435,
-    "maxRangeVal": 570,
-    "batteryText": "69 - 81 kWh",
+    "priceMax": 55400,
+    "priceText": "44.600–55.400 €",
+    "rangeText": "470–535 km WLTP",
+    "minRangeVal": 470,
+    "maxRangeVal": 535,
+    "batteryText": "68,5–80,8 kWh",
     "batteryType": "LFP",
-    "powerText": "252 - 487 CV",
+    "powerText": "252–487 CV",
     "trunk": 571,
     "frunkText": "No disponible",
     "seats": 5,
     "acceleration": "4,1 - 6,9 s",
     "dimensions": "4,76 × 1,92 × 1,65 m",
-    "charging": "Carga DC hasta 451 kW (10-80% en 12 min)",
-    "description": "SUV coupé eléctrico familiar que destaca por su tecnología, su amplio habitáculo y una de las recargas más rápidas del mercado. Su arquitectura de 800 V permite cargar del 10 al 80 % en 12 minutos, con 535 km de autonomía WLTP combinada. Ofrece asistencia avanzada XPILOT y versiones RWD y AWD.",
+    "charging": "382–451 kW CC / 11 kW CA",
+    "description": "SUV coupé eléctrico de cinco plazas, renovado con baterías LFP de 68,5 o 80,8 kWh y plataforma de 800 V. La versión Long Range homologa 535 km WLTP combinados, con tracción trasera y una potencia de carga máxima de 451 kW.",
     "highlights": [
-      "Arquitectura de 800 V",
-      "Carga del 10 al 80 % en 12 minutos",
-      "571 litros de maletero",
-      "Asistencia XPILOT",
-      "535 km WLTP"
+      "535 km WLTP combinado en Long Range.",
+      "Carga 10–80 % en unos 12 minutos en condiciones óptimas.",
+      "571 litros de maletero y arquitectura de 800 V."
     ],
     "considerations": [
-      "Red comercial más limitada que la de marcas tradicionales",
-      "La autonomía WLTP combinada es inferior a las cifras urbanas publicitadas",
-      "Precio al contado de Long Range y Performance pendiente de confirmación en España"
+      "El Standard Range homologa 470 km WLTP según catálogo español; la documentación internacional indica 480 km con llanta de 18 pulgadas.",
+      "Los 634–698 km anunciados en el configurador corresponden al ciclo urbano, no al combinado.",
+      "Los precios sin ayuda de la tienda de la marca y del catálogo del concesionario no son idénticos."
     ],
     "idealFor": [
       "Familias",
@@ -11577,12 +11575,13 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios oficiales de tarifa usados en la comparativa, con IVA y sin ofertas ni ayudas: Standard Range RWD ≈44.600 €, Long Range RWD ≈47.570 € y AWD Performance ≈53.570 €. Las ofertas/ayudas mostradas por la marca no se descuentan en la ficha."
+      "note": "PVP de catálogo de Caetano, concesionario oficial XPENG, diciembre de 2026; IVA incluido, sin ofertas, ayudas, CAE ni matriculación. El configurador de XPENG España ofrece precios con transporte/promociones propios, distintos del catálogo; se mantiene una base homogénea.",
+      "source": "https://caetano.es/xpeng/precio/"
     },
     "warranty": {
-      "vehicle": "5 años / 120.000 km",
+      "vehicle": "5 años / 120.000 km (ampliación opcional a 7 años / 160.000 km)",
       "battery": "8 años / 160.000 km",
-      "capacity": "No especificado en la ficha oficial",
+      "capacity": "70 % según garantía oficial XPENG Francia; confirmar condiciones específicas de España",
       "source": "https://www.xpeng-auto.es/g6"
     },
     "chargingInfo": {
@@ -11597,37 +11596,57 @@ const carsData = [
         "name": "Standard Range RWD",
         "price": "44.600 €",
         "priceValue": 44600,
-        "battery": "69 kWh",
+        "battery": "68,5 kWh",
         "batteryType": "LFP",
         "power": "252 CV",
-        "range": "435 km WLTP",
-        "rangeValue": 435,
+        "range": "470 km WLTP",
+        "rangeValue": 470,
         "accel": "6,9 s",
-        "seats": 5
+        "weightKg": 2065,
+        "seats": 5,
+        "charging": "382 kW CC · 11 kW CA"
       },
       {
         "name": "Long Range RWD",
-        "price": "47.570 €",
-        "priceValue": 47570,
-        "battery": "81 kWh",
+        "price": "48.600 €",
+        "priceValue": 48600,
+        "battery": "80,8 kWh",
         "batteryType": "LFP",
-        "power": "297 CV",
-        "range": "570 km WLTP",
-        "rangeValue": 570,
+        "power": "296 CV",
+        "range": "535 km WLTP",
+        "rangeValue": 535,
         "accel": "6,7 s",
-        "seats": 5
+        "weightKg": 2115,
+        "seats": 5,
+        "charging": "451 kW CC · 11 kW CA"
       },
       {
         "name": "AWD Performance",
-        "price": "53.570 €",
-        "priceValue": 53570,
-        "battery": "81 kWh",
+        "price": "54.600 €",
+        "priceValue": 54600,
+        "battery": "80,8 kWh",
         "batteryType": "LFP",
         "power": "487 CV",
-        "range": "550 km WLTP",
-        "rangeValue": 550,
+        "range": "510 km WLTP",
+        "rangeValue": 510,
         "accel": "4,1 s",
-        "seats": 5
+        "weightKg": 2220,
+        "seats": 5,
+        "charging": "451 kW CC · 11 kW CA"
+      },
+      {
+        "name": "AWD Performance Black Edition",
+        "price": "55.400 €",
+        "priceValue": 55400,
+        "battery": "80,8 kWh",
+        "batteryType": "LFP",
+        "power": "487 CV",
+        "range": "510 km WLTP",
+        "rangeValue": 510,
+        "accel": "4,1 s",
+        "weightKg": 2220,
+        "seats": 5,
+        "charging": "451 kW CC · 11 kW CA"
       }
     ],
     "colors": [
@@ -11682,9 +11701,19 @@ const carsData = [
     },
     "brandUrl": "https://www.xpeng-auto.es/g6",
     "dataStatus": {
-      "status": "Revisado",
-      "checkedAt": "14/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Gama renovada, cuatro versiones y tarifas de catálogo españolas actuales. Autonomías combinadas del concesionario oficial. Peso de referencia sin enganche según ficha XPENG de noviembre; Black Edition comparte motorización Performance, peso exacto por acabado pendiente. Umbral de garantía específico de España por confirmar."
+    },
+    "sources": [
+      "https://www.xpeng-auto.es/g6",
+      "https://www.xpeng-auto.es/configurador/xpeng-g6",
+      "https://caetano.es/xpeng/precio/",
+      "https://caetano.es/xpeng/autonomia-y-carga/",
+      "https://www.xpeng.com/fr/service",
+      "https://s-cdn.xpeng.com/commoncms/prod/2026-11-11/a6130a4e376b4711806b741f07b2f4ca.pdf#page=1",
+      "https://www.xpeng.com/news/0197f776723197e8d9368a02811e0074"
+    ],
+    "weightKg": 2065
   },
   {
     "id": 11,
@@ -14654,7 +14683,7 @@ const carsData = [
     "priceMin": 60600,
     "priceMax": 75600,
     "priceText": "60.600–75.600 €",
-    "rangeText": "502–585 km",
+    "rangeText": "502–585 km WLTP",
     "minRangeVal": 502,
     "maxRangeVal": 585,
     "batteryText": "79–93,1 kWh",
@@ -14682,7 +14711,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de catálogo de Caetano España, noviembre de 2026, sin descuentos ni ayudas.",
+      "note": "PVP de catálogo de Caetano, concesionario oficial XPENG, diciembre de 2026; IVA incluido, sin ofertas, ayudas, CAE ni matriculación. El configurador de XPENG España ofrece precios con transporte/promociones propios, distintos del catálogo; se mantiene una base homogénea.",
       "source": "https://caetano.es/xpeng/precio/"
     },
     "chargingInfo": {
@@ -14692,10 +14721,10 @@ const carsData = [
       "connector": "CCS2"
     },
     "warranty": {
-      "vehicle": "Hasta 7 años o 160.000 km (según condiciones)",
-      "battery": "8 años o 160.000 km",
-      "capacity": "Pendiente de confirmar",
-      "source": "https://www.xpeng-auto.es/llms-txt"
+      "vehicle": "5 años / 120.000 km (ampliación opcional a 7 años / 160.000 km)",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % según garantía oficial XPENG Francia; confirmar condiciones específicas de España",
+      "source": "https://www.xpeng-auto.es/g9"
     },
     "trims": [
       {
@@ -14708,7 +14737,8 @@ const carsData = [
         "range": "502 km WLTP",
         "rangeValue": 502,
         "accel": "6,6 s",
-        "charging": "445 kW CC · 11 kW CA"
+        "charging": "445 kW CC · 11 kW CA",
+        "weightKg": 2235
       },
       {
         "name": "Long Range",
@@ -14720,7 +14750,8 @@ const carsData = [
         "range": "585 km WLTP",
         "rangeValue": 585,
         "accel": "6,4 s",
-        "charging": "525 kW CC · 11 kW CA"
+        "charging": "525 kW CC · 11 kW CA",
+        "weightKg": 2290
       },
       {
         "name": "Performance",
@@ -14732,7 +14763,8 @@ const carsData = [
         "range": "540 km WLTP",
         "rangeValue": 540,
         "accel": "4,2 s",
-        "charging": "525 kW CC · 11 kW CA"
+        "charging": "525 kW CC · 11 kW CA",
+        "weightKg": 2395
       },
       {
         "name": "Performance Black Edition",
@@ -14744,7 +14776,8 @@ const carsData = [
         "range": "540 km WLTP",
         "rangeValue": 540,
         "accel": "4,2 s",
-        "charging": "525 kW CC · 11 kW CA"
+        "charging": "525 kW CC · 11 kW CA",
+        "weightKg": 2395
       }
     ],
     "colors": [
@@ -14798,11 +14831,19 @@ const carsData = [
     },
     "brandUrl": "https://www.xpeng-auto.es/g9",
     "dataStatus": {
-      "checkedAt": "25/11/2026",
-      "status": "Precios de catálogo Caetano noviembre 2026, autonomía WLTP combinada. Colores oficiales con muestras aproximadas; garantía general de XPENG España sujeta a condiciones. Umbral de capacidad de batería pendiente de confirmar.",
-      "source": "https://caetano.es/xpeng/precio/"
+      "checkedAt": "23/12/2026",
+      "status": "Cuatro tarifas de catálogo diciembre y WLTP combinadas reconfirmadas. Ficha española conserva 6,6/6,4/4,2 s; configurador francés presenta tiempos distintos. Pesos de referencia por motor de XPENG Francia (masa exacta española y Black Edition pendientes). Garantía de batería 70 % según XPENG Francia, condiciones españolas pendientes."
     },
-    "frunk": 71
+    "frunk": 71,
+    "sources": [
+      "https://www.xpeng-auto.es/g9",
+      "https://www.xpeng-auto.es/configurador/xpeng-g9",
+      "https://caetano.es/xpeng/precio/",
+      "https://caetano.es/xpeng/autonomia-y-carga/",
+      "https://www.xpeng.com/fr/service",
+      "https://store.xpeng.com/fr/configurator/NEW_G9"
+    ],
+    "weightKg": 2235
   },
   {
     "id": 86,
@@ -14814,16 +14855,16 @@ const carsData = [
     "priceMin": 45990,
     "priceMax": 55990,
     "priceText": "45.990–55.990 €",
-    "rangeText": "455–530 km",
+    "rangeText": "455–530 km WLTP",
     "minRangeVal": 455,
     "maxRangeVal": 530,
     "batteryText": "61,7–74,9 kWh",
     "batteryType": "LFP",
     "powerText": "245–503 CV",
     "trunk": 573,
-    "acceleration": "4,3–7,9 s",
+    "acceleration": "5,1–7,9 s",
     "dimensions": "5,071 × 1,937 × 1,512 m",
-    "charging": "350–446 kW CC",
+    "charging": "350–446 kW CC / 11 kW CA",
     "description": "Berlina eléctrica de cinco plazas, plataforma de 800 V y tracción trasera o integral.",
     "highlights": [
       "Carga del 10 al 80 % en unos 12 minutos",
@@ -14833,7 +14874,7 @@ const carsData = [
     "considerations": [
       "Longitud superior a cinco metros",
       "Carga máxima requiere estación compatible",
-      "Aceleración Performance según Motor.es; confirmar ficha española"
+      "La web española indica 7,9/7,4/5,1 s; ficha austríaca provisional 6,9/6,2/4,3 s. Se usan valores españoles."
     ],
     "idealFor": [
       "Viajes largos",
@@ -14842,20 +14883,20 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP Caetano noviembre 2026 con IVA, sin ofertas, ayudas ni matriculación.",
+      "note": "PVP de catálogo de Caetano, concesionario oficial XPENG, diciembre de 2026; IVA incluido, sin ofertas, ayudas, CAE ni matriculación. El configurador de XPENG España ofrece precios con transporte/promociones propios, distintos del catálogo; se mantiene una base homogénea.",
       "source": "https://caetano.es/xpeng/precio/"
     },
     "chargingInfo": {
       "dcMax": "446 kW",
-      "acMax": "Pendiente de verificar",
+      "acMax": "11 kW trifásica",
       "fastChargeText": "10–80 % en unos 12 min",
       "connector": "CCS2"
     },
     "warranty": {
-      "vehicle": "5 años / 120.000 km (hasta 7 años / 160.000 km según condiciones)",
+      "vehicle": "5 años / 120.000 km (ampliación opcional a 7 años / 160.000 km)",
       "battery": "8 años / 160.000 km",
-      "capacity": "70 %",
-      "source": "https://www.carwow.es/xpeng/p7-plus/caracteristicas-tecnicas"
+      "capacity": "70 % según garantía oficial XPENG Francia; confirmar condiciones específicas de España",
+      "source": "https://www.xpeng-auto.es/p7"
     },
     "trims": [
       {
@@ -14868,7 +14909,7 @@ const carsData = [
         "range": "455 km WLTP",
         "rangeValue": 455,
         "accel": "7,9 s",
-        "charging": "350 kW CC"
+        "charging": "350 kW CC · 11 kW CA"
       },
       {
         "name": "RWD Long Range",
@@ -14879,8 +14920,8 @@ const carsData = [
         "power": "313 CV",
         "range": "530 km WLTP",
         "rangeValue": 530,
-        "accel": "Pendiente de verificar",
-        "charging": "446 kW CC"
+        "accel": "7,4 s",
+        "charging": "446 kW CC · 11 kW CA"
       },
       {
         "name": "AWD Performance",
@@ -14891,8 +14932,8 @@ const carsData = [
         "power": "503 CV",
         "range": "500 km WLTP",
         "rangeValue": 500,
-        "accel": "4,3 s (Motor.es)",
-        "charging": "446 kW CC"
+        "accel": "5,1 s",
+        "charging": "446 kW CC · 11 kW CA"
       }
     ],
     "colors": [
@@ -14942,10 +14983,18 @@ const carsData = [
     },
     "brandUrl": "https://www.xpeng-auto.es/p7",
     "dataStatus": {
-      "checkedAt": "25/11/2026",
-      "status": "PVP y WLTP Caetano; colores exteriores según Motor.es y XPENG, muestras aproximadas. Frunk, carga CA y aceleración Long Range pendientes de confirmar.",
-      "source": "https://www.xpeng-auto.es/p7"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Tres precios de catálogo diciembre y WLTP combinado reconfirmados. Aceleración española 7,9/7,4/5,1 s y CA 11 kW confirmados. Pesos de referencia pendientes de homologación en ficha austríaca sin enganche 1.999/2.100/2.200 kg; peso español y frunk pendientes. Garantía de batería 70 % según XPENG Francia; confirmar condiciones españolas."
+    },
+    "sources": [
+      "https://www.xpeng-auto.es/p7",
+      "https://www.xpeng-auto.es/configurador/xpeng-p7mas",
+      "https://caetano.es/xpeng/precio/",
+      "https://caetano.es/xpeng/autonomia-y-carga/",
+      "https://www.xpeng.com/fr/service",
+      "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/103da1d9faea4257ba5bb6e6647b5f4f.pdf?name=Austria_P7%2B_TechSpecs_112026#page=2",
+      "https://www.xpeng.com/pressroom/news/019bd2c886339bc16cb78a028c710048"
+    ]
   },
   {
     "id": 87,
