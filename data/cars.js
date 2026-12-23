@@ -10456,7 +10456,7 @@ const carsData = [
     },
     "priceMin": 20140,
     "priceMax": 26990,
-    "priceText": "20.140 - 26.990 €",
+    "priceText": "20.140–26.990 €",
     "rangeText": "220 - 322 km",
     "minRangeVal": 220,
     "maxRangeVal": 322,
@@ -10468,17 +10468,17 @@ const carsData = [
     "seats": 5,
     "acceleration": "9,1 - 12,1 s",
     "dimensions": "3,99 × 1,72 × 1,59 m",
-    "charging": "65 / 85 kW · 10-80% en 30-31 min",
-    "description": "Urbano eléctrico de BYD con batería Blade LFP, formato compacto y una gama que va desde una versión básica de 30 kWh hasta una Comfort bastante más potente.",
+    "charging": "65 / 85 kW CC · 10–80 % en 29–31 min; 11 kW CA",
+    "description": "Urbano eléctrico con batería Blade LFP. La gama MY26 incluye Active de cuatro plazas y Boost y Comfort, cada uno en variante de cuatro o cinco plazas. Las versiones de cinco plazas añaden un asiento trasero; toda la gama dispone de climatizador automático y maletero de 308 litros.",
     "highlights": [
       "Precio competitivo",
       "Batería Blade LFP",
       "308 litros de maletero",
-      "Disponible con 5 plazas"
+      "Cuatro o cinco plazas según versión"
     ],
     "considerations": [
       "Autonomía de acceso limitada",
-      "La versión Active MY26 sigue figurando con 4 plazas",
+      "Active tiene cuatro plazas; Boost y Comfort ofrecen variantes de cuatro y cinco plazas.",
       "Comfort sube bastante de precio"
     ],
     "idealFor": [
@@ -10490,7 +10490,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP recomendado Península y Baleares, sin campañas ni ayudas públicas."
+      "note": "PVP recomendado de lanzamiento MY26 para Península y Baleares con IVA, sin campañas, ayudas ni financiación. Precios por configuración publicados por BYD España; vigencia exacta al 23/12/2026 pendiente de confirmar (las promociones actuales no son comparables)."
     },
     "chargingInfo": {
       "dcMax": "65 / 85 kW",
@@ -10501,7 +10501,7 @@ const carsData = [
     },
     "trims": [
       {
-        "name": "Active MY26  4 plazas",
+        "name": "Active MY26 · 4 plazas",
         "price": "20.140 €",
         "priceValue": 20140,
         "battery": "30 kWh",
@@ -10509,10 +10509,27 @@ const carsData = [
         "power": "65 kW (88 CV)",
         "range": "220 km WLTP",
         "rangeValue": 220,
-        "accel": "11,1 s"
+        "accel": "11,1 s",
+        "weightKg": 1294,
+        "seats": 4,
+        "charging": "65 kW CC; 11 kW CA"
       },
       {
-        "name": "Boost MY26  5 plazas",
+        "name": "Boost MY26 · 4 plazas",
+        "price": "24.140 €",
+        "priceValue": 24140,
+        "battery": "43,2 kWh",
+        "batteryType": "LFP Blade",
+        "power": "65 kW (88 CV)",
+        "range": "322 km WLTP",
+        "rangeValue": 322,
+        "accel": "12,1 s",
+        "weightKg": 1370,
+        "seats": 4,
+        "charging": "85 kW CC; 11 kW CA"
+      },
+      {
+        "name": "Boost MY26 · 5 plazas",
         "price": "24.490 €",
         "priceValue": 24490,
         "battery": "43,2 kWh",
@@ -10520,18 +10537,38 @@ const carsData = [
         "power": "65 kW (88 CV)",
         "range": "322 km WLTP",
         "rangeValue": 322,
-        "accel": "12,1 s"
+        "accel": "12,1 s",
+        "weightKg": 1370,
+        "seats": 5,
+        "charging": "85 kW CC; 11 kW CA"
       },
       {
-        "name": "Comfort MY26  5 plazas",
+        "name": "Comfort MY26 · 4 plazas",
+        "price": "26.640 €",
+        "priceValue": 26640,
+        "battery": "43,2 kWh",
+        "batteryType": "LFP Blade",
+        "power": "115 kW (156 CV)",
+        "range": "310 km WLTP",
+        "rangeValue": 310,
+        "accel": "9,1 s",
+        "weightKg": 1390,
+        "seats": 4,
+        "charging": "85 kW CC; 11 kW CA"
+      },
+      {
+        "name": "Comfort MY26 · 5 plazas",
         "price": "26.990 €",
         "priceValue": 26990,
         "battery": "43,2 kWh",
         "batteryType": "LFP Blade",
         "power": "115 kW (156 CV)",
-        "range": "322 km WLTP",
-        "rangeValue": 322,
-        "accel": "9,1 s"
+        "range": "310 km WLTP",
+        "rangeValue": 310,
+        "accel": "9,1 s",
+        "weightKg": 1390,
+        "seats": 5,
+        "charging": "85 kW CC; 11 kW CA"
       }
     ],
     "colors": [
@@ -10544,11 +10581,11 @@ const carsData = [
         "hex": "#9DB7D3"
       },
       {
-        "name": "Skiing White / Apricity White",
+        "name": "Skiing White",
         "hex": "#D3D0C7"
       },
       {
-        "name": "Obsidian Black / Polar Night Black",
+        "name": "Obsidian Black",
         "hex": "#20242B"
       }
     ],
@@ -10577,9 +10614,15 @@ const carsData = [
     },
     "brandUrl": "https://www.byd.com/es-es",
     "dataStatus": {
-      "status": "Revisado",
-      "checkedAt": "07/10/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Gama de cinco versiones y tarifas de lanzamiento MY26 contrastadas con el comunicado de BYD. Autonomías, carga, pesos y colores según ficha técnica oficial española. PVP vigente al contado y galería pendientes de comprobar.",
+      "sources": [
+        "https://www.byd.com/es-es/news-list/nuevo-byd-dolphin-surf-2026-5-plazas",
+        "https://www.byd.com/material/__EU/byd-site/es-es/pdfs/dolphin-surf/Dolphin%20surf-0625-BPS-ES-V3%20-%20web.pdf#page=7"
+      ]
+    },
+    "weightKg": 1294,
+    "weightText": "1.294–1.390 kg"
   },
   {
     "id": 6,
