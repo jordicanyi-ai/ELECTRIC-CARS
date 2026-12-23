@@ -13132,21 +13132,21 @@ const carsData = [
     "type": "SUV coupé",
     "launchYear": 2025,
     "seats": 5,
-    "priceMin": 56860,
-    "priceText": "56.860–74.710 €",
-    "rangeText": "527–750 km",
-    "minRangeVal": 527,
-    "maxRangeVal": 750,
+    "priceMin": 55808,
+    "priceText": "55.808–73.088 €",
+    "rangeText": "532–757 km",
+    "minRangeVal": 532,
+    "maxRangeVal": 757,
     "batteryText": "74–97,2 kWh",
     "batteryType": "NMC",
     "powerText": "230–350 CV",
     "trunk": 620,
     "acceleration": "5,4–7,8 s",
     "dimensions": "4,82 × 1,90 × 1,58 m",
-    "charging": "160 kW CC · 11 kW CA",
+    "charging": "160 kW CC · 11 kW CA (22 kW opcional)",
     "description": "El DS N°8 es un SUV coupé eléctrico de gran autonomía, disponible con tracción delantera y total, sobre la plataforma STLA Medium.",
     "highlights": [
-      "Autonomía de hasta 750 km WLTP",
+      "Autonomía de 532–757 km WLTP según versión",
       "Dos capacidades de batería",
       "Habitáculo de orientación premium"
     ],
@@ -13157,12 +13157,12 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de referencia sin descuentos, financiación ni ayudas (septiembre de 2026). Confirmar tarifa vigente con el fabricante.",
-      "source": "https://www.motor.es/ds/n8/"
+      "note": "Precios promocionales al contado del configurador DS Store España, IVA incluido, sin financiación ni ayudas públicas. Consultados el 23/12/2026; pueden variar.",
+      "source": "https://store.dsautomobiles.es/selector/configurable/no8-berlina-5-puertas?channel=b2c"
     },
     "chargingInfo": {
       "dcMax": "160 kW",
-      "acMax": "11 kW",
+      "acMax": "11 kW · 22 kW opcional",
       "connector": "CCS2"
     },
     "warranty": {
@@ -13174,56 +13174,56 @@ const carsData = [
     "trims": [
       {
         "name": "Pallas FWD",
-        "price": "56.860 €",
-        "priceValue": 56860,
+        "price": "55.808 €",
+        "priceValue": 55808,
         "battery": "74 kWh",
         "batteryType": "NMC",
         "power": "230 CV",
-        "range": "550 km WLTP",
-        "rangeValue": 550,
+        "range": "556 km WLTP",
+        "rangeValue": 556,
         "accel": "7,7 s",
         "charging": "160 kW CC · 11 kW CA"
       },
       {
         "name": "Pallas FWD Long Range",
-        "price": "63.010 €",
-        "priceValue": 63010,
+        "price": "61.280 €",
+        "priceValue": 61280,
         "battery": "97,2 kWh",
         "batteryType": "NMC",
         "power": "245 CV",
-        "range": "750 km WLTP",
-        "rangeValue": 750,
+        "range": "757 km WLTP",
+        "rangeValue": 757,
         "accel": "7,8 s",
         "charging": "160 kW CC · 11 kW CA"
       },
       {
         "name": "Étoile FWD",
-        "price": "63.360 €",
-        "priceValue": 63360,
+        "price": "62.720 €",
+        "priceValue": 62720,
         "battery": "74 kWh",
         "batteryType": "NMC",
         "power": "230 CV",
-        "range": "527 km WLTP",
-        "rangeValue": 527,
+        "range": "532 km WLTP",
+        "rangeValue": 532,
         "accel": "7,7 s",
         "charging": "160 kW CC · 11 kW CA"
       },
       {
         "name": "Étoile FWD Long Range",
-        "price": "70.210 €",
-        "priceValue": 70210,
+        "price": "68.192 €",
+        "priceValue": 68192,
         "battery": "97,2 kWh",
         "batteryType": "NMC",
         "power": "245 CV",
-        "range": "715 km WLTP",
-        "rangeValue": 715,
+        "range": "723 km WLTP",
+        "rangeValue": 723,
         "accel": "7,8 s",
         "charging": "160 kW CC · 11 kW CA"
       },
       {
         "name": "Étoile AWD Long Range",
-        "price": "74.710 €",
-        "priceValue": 74710,
+        "price": "73.088 €",
+        "priceValue": 73088,
         "battery": "97,2 kWh",
         "batteryType": "NMC",
         "power": "350 CV",
@@ -13235,23 +13235,23 @@ const carsData = [
     ],
     "colors": [
       {
-        "name": "Perla Cristal",
+        "name": "Crystal Pearl",
         "hex": "#B8B9B5"
       },
       {
-        "name": "Perla Nera",
+        "name": "Negro Perla",
         "hex": "#18191B"
       },
       {
-        "name": "Azul Topaze",
+        "name": "Azul Topacio",
         "hex": "#34566A"
       },
       {
-        "name": "Gris Palladio",
+        "name": "Gris Palladium",
         "hex": "#777B80"
       },
       {
-        "name": "Blanco Albatra",
+        "name": "Blanco Alabastro",
         "hex": "#F2F0E8",
         "border": "#CDD1D6"
       }
@@ -13281,17 +13281,18 @@ const carsData = [
     },
     "brandUrl": "https://www.dsautomobiles.es/",
     "dataStatus": {
-      "status": "Garantía de batería según condiciones generales oficiales DS España; confirmar contrato específico. Tarifa vigente pendiente de confirmar.",
-      "checkedAt": "24/11/2026"
+      "checkedAt": "23/12/2026",
+      "status": "Precios al contado y autonomías de las cinco versiones verificados en directo con DS Store España. Colores Pallas comprobados. Garantía de batería según condiciones generales DS; condiciones específicas, peso y galería pendientes de revisión."
     },
     "idealFor": [
       "Viajes de larga distancia",
       "Conductores que buscan confort y autonomía"
     ],
-    "priceMax": 74710,
+    "priceMax": 73088,
     "sources": [
       "https://www.dsautomobiles.es/electricos-hibridos/100-electricos.html",
-      "https://www.dsautomobiles.es/universo-ds/electricos-e-hibridos/faq.html"
+      "https://www.dsautomobiles.es/universo-ds/electricos-e-hibridos/faq.html",
+      "https://store.dsautomobiles.es/selector/configurable/no8-berlina-5-puertas?channel=b2c"
     ]
   },
   {
