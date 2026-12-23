@@ -15554,13 +15554,13 @@ const carsData = [
     "type": "SUV",
     "launchYear": 2020,
     "seats": 5,
-    "priceMin": 45148,
-    "priceMax": 58045,
-    "priceText": "45.148–58.045 €",
+    "priceMin": 46090,
+    "priceMax": 61845,
+    "priceText": "46.090–61.845 €",
     "rangeText": "527–563 km",
     "minRangeVal": 527,
     "maxRangeVal": 563,
-    "batteryText": "77–79 kWh útiles",
+    "batteryText": "77 kWh útiles",
     "batteryType": "NMC",
     "powerText": "286–340 CV",
     "trunk": 543,
@@ -15579,7 +15579,7 @@ const carsData = [
     ],
     "considerations": [
       "Sin maletero delantero",
-      "Precios orientativos de la gama 2026, pendientes de comprobación independiente",
+      "El precio se muestra antes de campañas y descuentos vinculados a ayudas, CAE o financiación.",
       "Autonomía inferior en versiones integrales",
       "Potencia de carga según versión"
     ],
@@ -15591,7 +15591,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP orientativos aportados para gama 2026, sin ayudas ni financiación; pendientes de comprobación independiente. Pro Black 4Motion: precio específico pendiente."
+      "note": "PVP de tarifa con IVA del desglose del configurador Volkswagen España consultado el 23/12/2026, calculado sumando la base imponible y el IVA publicado, sin equipamiento opcional ni campañas (Auto+, CAE, financiación o descuentos). Los precios promocionales iniciales del configurador requieren condiciones adicionales.",
+      "source": "https://www.volkswagen.es/es/configurador.html/__app/id4.app"
     },
     "chargingInfo": {
       "dcMax": "135–175 kW según versión",
@@ -15607,8 +15608,8 @@ const carsData = [
     "trims": [
       {
         "name": "Pro",
-        "priceValue": 45148,
-        "price": "45.148 €",
+        "priceValue": 46090,
+        "price": "46.090 €",
         "rangeValue": 563,
         "range": "563 km WLTP",
         "battery": "77 kWh útiles (82 kWh brutos)",
@@ -15619,20 +15620,20 @@ const carsData = [
       },
       {
         "name": "Pro 4Motion",
-        "priceValue": 47068,
-        "price": "47.068 €",
+        "priceValue": 48495,
+        "price": "48.495 €",
         "rangeValue": 551,
         "range": "551 km WLTP",
         "battery": "77 kWh útiles (82 kWh brutos)",
         "batteryType": "NMC",
-        "power": "286 CV",
-        "accel": "6,6–6,7 s",
+        "power": "299 CV",
+        "accel": "6,1 s",
         "charging": "175 kW CC · 11 kW CA"
       },
       {
         "name": "Pro Black",
-        "priceValue": 50675,
-        "price": "50.675 €",
+        "priceValue": 51405,
+        "price": "51.405 €",
         "rangeValue": 555,
         "range": "555 km WLTP",
         "battery": "77 kWh útiles (82 kWh brutos)",
@@ -15643,23 +15644,23 @@ const carsData = [
       },
       {
         "name": "Pro Black 4Motion",
-        "priceValue": null,
-        "price": "Pendiente de confirmar",
+        "priceValue": 53815,
+        "price": "53.815 €",
         "rangeValue": 542,
         "range": "542 km WLTP",
         "battery": "77 kWh útiles (82 kWh brutos)",
         "batteryType": "NMC",
-        "power": "286 CV",
-        "accel": "6,6–6,7 s",
+        "power": "299 CV",
+        "accel": "6,1 s",
         "charging": "175 kW CC · 11 kW CA"
       },
       {
         "name": "GTX",
-        "priceValue": 58045,
-        "price": "58.045 €",
+        "priceValue": 61845,
+        "price": "61.845 €",
         "rangeValue": 527,
         "range": "527 km WLTP",
-        "battery": "79 kWh útiles (82 kWh brutos)",
+        "battery": "77 kWh útiles (configurador actual)",
         "batteryType": "NMC",
         "power": "340 CV",
         "accel": "5,4 s",
@@ -15728,11 +15729,12 @@ const carsData = [
       "https://www.volkswagen.es/es/configurador.html/__app/id4.app",
       "https://www.motor.es/noticias/precio-volkswagen-id4-2026-2025109585.html",
       "https://www.volkswagen.es/idhub/content/dam/onehub_pkw/importers/es/modelos/catalogos/catalogo_id4.pdf",
-      "https://www.carwow.es/volkswagen/id4/colores"
+      "https://www.carwow.es/volkswagen/id4/colores",
+      "https://www.volkswagen.es/es/modelos/id4.html/__ui/technical-data.app"
     ],
     "dataStatus": {
-      "checkedAt": "25/11/2026",
-      "status": "Datos de gama 2026 y colores aportados por el usuario; PVP y especificaciones pendientes de contraste independiente. Precio Pro Black 4Motion pendiente."
+      "checkedAt": "23/12/2026",
+      "status": "Tarifas sin campañas y autonomías de cinco configuraciones contrastadas en directo, incluido Pro Black 4Motion. La ficha técnica oficial identifica 220 kW como 299 CV y 6,1 s (el título de esa opción en configurador contiene una errata). Batería de 77 kWh en configurador actual; peso, potencia CC por versión, colores y galería pendientes."
     }
   },
   {
