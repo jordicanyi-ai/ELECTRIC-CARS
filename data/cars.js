@@ -1323,9 +1323,9 @@ const carsData = [
     "model": "e VITARA",
     "type": "SUV urbano",
     "launchYear": 2026,
-    "priceMin": 35550,
-    "priceMax": 45850,
-    "priceText": "35.550–45.850 €",
+    "priceMin": 35605,
+    "priceMax": 45905,
+    "priceText": "35.605–45.905 €",
     "rangeText": "344–426 km",
     "minRangeVal": 344,
     "maxRangeVal": 426,
@@ -1345,7 +1345,7 @@ const carsData = [
       "Cinco versiones para el mercado español"
     ],
     "considerations": [
-      "Maletero de capacidad variable según la posición de los asientos traseros",
+      "Maletero VDA de 238–310 L con las plazas traseras en uso, según posición de los asientos; máximo 1.052 L.",
       "La versión 4WD tiene menos autonomía que la 2WD de 61 kWh",
       "Precios de tarifa sin promociones ni ayudas"
     ],
@@ -1358,73 +1358,79 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios de tarifa publicados para España, con IVA, sin ayudas públicas ni descuentos comerciales (marzo de 2026)."
+      "note": "Tarifas de referencia antes de campaña, publicadas por Suzuki España el 23/12/2026, IVA y transporte incluidos. Las ofertas de 28.730–39.030 € incluyen 3.375 € de ayuda Auto+ y no se usan como precios al contado sin ayudas.",
+      "source": "https://auto.suzuki.es/precios/evitara"
     },
     "chargingInfo": {
       "acMax": "11 kW",
-      "fastChargeText": "10–80 % en aproximadamente 45 min",
+      "fastChargeText": "10–80 % en aproximadamente 45 min; CA 10–100 % en 4,5 h (49 kWh) o 5,5 h (61 kWh), trifásica.",
       "connector": "CCS2"
     },
     "trims": [
       {
         "name": "S2 49 kWh 2WD",
-        "price": "35.550 €",
-        "priceValue": 35550,
+        "price": "35.605 €",
+        "priceValue": 35605,
         "battery": "49 kWh",
         "batteryType": "LFP",
         "power": "144 CV",
         "range": "344 km WLTP",
         "rangeValue": 344,
         "accel": "9,6 s",
-        "seats": 5
+        "seats": 5,
+        "charging": "CA 11 kW · CC 10–80 % aprox. 45 min"
       },
       {
         "name": "S2 61 kWh 2WD",
-        "price": "40.050 €",
-        "priceValue": 40050,
+        "price": "40.105 €",
+        "priceValue": 40105,
         "battery": "61 kWh",
         "batteryType": "LFP",
         "power": "174 CV",
         "range": "426 km WLTP",
         "rangeValue": 426,
         "accel": "8,7 s",
-        "seats": 5
+        "seats": 5,
+        "charging": "CA 11 kW · CC 10–80 % aprox. 45 min"
       },
       {
         "name": "S2 61 kWh 4WD",
-        "price": "43.050 €",
-        "priceValue": 43050,
+        "price": "43.105 €",
+        "priceValue": 43105,
         "battery": "61 kWh",
         "batteryType": "LFP",
         "power": "184 CV",
         "range": "395 km WLTP",
         "rangeValue": 395,
         "accel": "7,4 s",
-        "seats": 5
+        "seats": 5,
+        "charging": "CA 11 kW · CC 10–80 % aprox. 45 min"
       },
       {
         "name": "S3 61 kWh 2WD",
-        "price": "42.850 €",
-        "priceValue": 42850,
+        "price": "42.905 €",
+        "priceValue": 42905,
         "battery": "61 kWh",
         "batteryType": "LFP",
         "power": "174 CV",
         "range": "426 km WLTP",
         "rangeValue": 426,
         "accel": "8,7 s",
-        "seats": 5
+        "seats": 5,
+        "charging": "CA 11 kW · CC 10–80 % aprox. 45 min"
       },
       {
         "name": "S3 61 kWh 4WD",
-        "price": "45.850 €",
-        "priceValue": 45850,
+        "price": "45.905 €",
+        "priceValue": 45905,
         "battery": "61 kWh",
         "batteryType": "LFP",
         "power": "184 CV",
         "range": "395 km WLTP",
         "rangeValue": 395,
         "accel": "7,4 s",
-        "seats": 5
+        "seats": 5,
+        "charging": "CA 11 kW · CC 10–80 % aprox. 45 min"
       }
     ],
     "colors": [
@@ -1503,14 +1509,19 @@ const carsData = [
     },
     "brandUrl": "https://auto.suzuki.es/modelos/electrico/evitara",
     "dataStatus": {
-      "status": "Galería y logotipo enlazados; garantías revisadas, con condiciones y elegibilidad de ampliación sujetas a confirmación en Suzuki España",
-      "checkedAt": "02/11/2026"
+      "checkedAt": "23/12/2026",
+      "status": "Cinco tarifas de referencia antes de campaña y ficha técnica española confirmadas. Peso en orden de marcha 1.700–1.702 kg (49 kWh), 1.760–1.799 kg (61 2WD) y 1.860–1.899 kg (61 4WD), sin detalle exacto por acabado. Condiciones específicas de garantía de capacidad de batería pendientes.",
+      "sources": [
+        "https://auto.suzuki.es/precios/evitara",
+        "https://fls-a30ac1cf-9a89-48fe-85d0-797ae2651fa8.laravel.cloud/files/7aed7g3ctgpjy8uhr57e4wz1ctqlcffsadod9ljm.pdf#page=6"
+      ]
     },
     "warranty": {
       "vehicle": "3 años o 100.000 km. Ampliable hasta 10 años.",
       "battery": "8 años o 160.000 km.",
       "capacity": "Capacidad mínima del 70 % (pendiente de confirmar condiciones en España)."
-    }
+    },
+    "weightKg": 1700
   },
   {
     "id": 62,
@@ -12481,7 +12492,7 @@ const carsData = [
     "frunkText": "72 L",
     "acceleration": "7,3 s",
     "dimensions": "4,921 × 1,890 × 1,485 m",
-    "charging": "200 kW CC · 10–80 % en 24 min",
+    "charging": "200 kW CC · 10–80 % en 24 min · 11 kW CA",
     "description": "El Mazda6e 2027 es una berlina eléctrica de cinco puertas y propulsión trasera. Incorpora una batería LFP de 78 kWh, 258 CV, 560 km WLTP y carga rápida de 200 kW. La gama española incluye los acabados Takumi, Takumi Plus y Homura Plus. Cuenta con 466 litros de maletero trasero y 72 litros de compartimento delantero, así como un interior tecnológico con pantalla central y sistemas de asistencia revisados.",
     "highlights": [
       "560 km de autonomía combinada WLTP",
@@ -12502,7 +12513,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de tarifa en España al contado, IVA incluido y sin ayudas públicas, financiación ni descuentos condicionados. Los colores opcionales pueden incrementar el precio."
+      "note": "Tarifa al contado anterior sin ayudas o financiación. Mazda España confirma la entrada a 44.725 € el 23/12/2026; 46.375 € de Takumi Plus/Homura Plus son referencias anteriores, no reconfirmadas en el configurador actual. Mazda Plus anuncia una aportación de marca de 4.500 € a particulares hasta el 31/12/2026, no deducida de la tarifa.",
+      "source": "https://www.mazda.es/configurador/MAZDA_6e/5HB/start/"
     },
     "chargingInfo": {
       "dcMax": "200 kW",
@@ -12512,9 +12524,10 @@ const carsData = [
       "v2l": null
     },
     "warranty": {
-      "vehicle": "6 años / 150.000 km (según condiciones Mazda España)",
-      "battery": "Consultar garantía específica de batería en Mazda España",
-      "capacity": "Consultar condiciones oficiales"
+      "vehicle": "6 años / 150.000 km (según condiciones de Mazda España)",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original durante 8 años / 160.000 km, según condiciones Mazda España",
+      "source": "https://media-assets.mazda.eu/raw/upload/mazdaes/globalassets/owners/warranty/wib-spain_c605-81-25j17b.pdf#page=13"
     },
     "trims": [
       {
@@ -12614,9 +12627,16 @@ const carsData = [
     },
     "brandUrl": "https://www.mazda.es/gama/mazda-6e/",
     "dataStatus": {
-      "status": "Ficha técnica 2027 verificada; colores basados en catálogo oficial Mazda6e, confirmar disponibilidad por acabado",
-      "checkedAt": "22/11/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Gama 2027, precio de acceso y garantía verificados; precios de acabados superiores no reconfirmados en configurador actual. 2.090 kg de referencia incluyendo 75 kg de conductor. Disponibilidad de colores por acabado pendiente.",
+      "sources": [
+        "https://www.mazda.es/configurador/MAZDA_6e/5HB/start/",
+        "https://media-assets.mazda.eu/raw/upload/mazdaes/globalassets/owners/warranty/wib-spain_c605-81-25j17b.pdf#page=13",
+        "https://de.mazda-press.com/api/assets/download/6e41ae9c-cada-4c65-aff2-7383fa28ccb9_Default#page=22",
+        "https://es.mazda-press.com/news/2026/plan_mazda-plus/"
+      ]
+    },
+    "weightKg": 2090
   },
   {
     "id": 72,
@@ -12638,7 +12658,7 @@ const carsData = [
     "frunkText": "80 L",
     "acceleration": "7,9 s",
     "dimensions": "4,850 × 1,935 × 1,620 m",
-    "charging": "195–200 kW CC · 10–80 % en 24 min",
+    "charging": "195–200 kW CC · 10–80 % en 24 min · 11 kW CA",
     "description": "El Mazda CX-6e es un SUV eléctrico de cinco plazas con propulsión trasera, batería LFP de 78 kWh y 258 CV. Ofrece 468–484 km WLTP según acabado, carga rápida de hasta 200 kW y una pantalla panorámica de 26,45 pulgadas. Los acabados Takumi y Takumi Plus se comercializan en España.",
     "highlights": [
       "468–484 km de autonomía WLTP",
@@ -12659,7 +12679,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios de tarifa españoles con IVA, sin ayudas públicas ni descuentos condicionados. Verificar equipamiento y opciones en configurador."
+      "note": "PVP configurador Mazda España 23/12/2026, IVA, transporte e impuesto de matriculación, sin ayudas, financiación u opciones. Mazda Plus anuncia una aportación de marca de 4.500 € a particulares hasta el 31/12/2026, no deducida de la tarifa.",
+      "source": "https://www.mazda.es/configurador/MAZDA_CX-6e/5WGN/start/"
     },
     "chargingInfo": {
       "dcMax": "195–200 kW",
@@ -12669,9 +12690,10 @@ const carsData = [
       "v2l": null
     },
     "warranty": {
-      "vehicle": "6 años / 150.000 km (consultar condiciones de Mazda España)",
-      "battery": "Consultar condiciones específicas de batería",
-      "capacity": "Por confirmar"
+      "vehicle": "6 años / 150.000 km (según condiciones de Mazda España)",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % de la capacidad original durante 8 años / 160.000 km, según condiciones Mazda España",
+      "source": "https://media-assets.mazda.eu/raw/upload/mazdaes/globalassets/owners/warranty/wib-spain_c605-81-25j17b.pdf#page=13"
     },
     "trims": [
       {
@@ -12745,11 +12767,18 @@ const carsData = [
       "relation": "Fabricante independiente",
       "note": "Mazda es un fabricante japonés de automóviles."
     },
-    "brandUrl": "https://www.mazda.es/",
+    "brandUrl": "https://www.mazda.es/gama/mazda-cx-6e/",
     "dataStatus": {
-      "status": "Dimensiones y maletero delantero contrastados con ficha técnica oficial de Mazda España",
-      "checkedAt": "23/11/2026"
-    }
+      "checkedAt": "23/12/2026",
+      "status": "Dos acabados y PVP confirmados en configurador español: 46.200 y 49.200 €. Peso de referencia sin conductor 2.130–2.155 kg según ficha Mazda Dinamarca; peso exacto español por acabado pendiente. DC 195 kW en ficha danesa, 200 kW en comunicado español. Garantía española confirmada.",
+      "sources": [
+        "https://www.mazda.es/configurador/MAZDA_CX-6e/5WGN/start/",
+        "https://media-assets.mazda.eu/raw/upload/mazdaes/globalassets/owners/warranty/wib-spain_c605-81-25j17b.pdf#page=13",
+        "https://media-assets.mazda.eu/raw/upload/mazdadk/globalassets/mmdk/2026-prislister/april/cx-6e-priser-og-udstyr-april-2026.pdf#page=13",
+        "https://es.mazda-press.com/news/2026/plan_mazda-plus/"
+      ]
+    },
+    "weightKg": 2130
   },
   {
     "id": 73,
