@@ -376,9 +376,9 @@ const carsData = [
     "priceMin": 54155,
     "priceMax": 66355,
     "priceText": "54.155–66.355 €",
-    "rangeText": "Hasta 373 km WLTP (RWD) / 348 km (AWD)",
-    "minRangeVal": null,
-    "maxRangeVal": 373,
+    "rangeText": "316–380 km (provisional MY27.25)",
+    "minRangeVal": 316,
+    "maxRangeVal": 380,
     "batteryText": "83 kWh brutos / 71 kWh útiles",
     "batteryType": "NMC",
     "powerText": "136–286 CV",
@@ -387,7 +387,7 @@ const carsData = [
     "acceleration": "7,4–12,8 s (referencias según versión)",
     "dimensions": "Carrocerías Van, doble cabina, Multicab, Mixta y Kombi",
     "charging": "CC 125 kW · 10–80 % en aprox. 29 min",
-    "description": "Ford E-Transit Custom eléctrica, disponible en Van, Van Doble Cabina, MultiCab, Mixta y Kombi. Batería de 83 kWh brutos y 71 kWh útiles según el configurador actual. Gama de 136 a 286 CV; precios de tarifa españoles con IVA calculado, sin descuentos ni ayudas. Volúmenes y plazas varían según carrocería.",
+    "description": "Ford E-Transit Custom eléctrica en Van, Van Doble Cabina, MultiCab, Mixta y Kombi. Batería de 83 kWh brutos y 71 kWh útiles, 136–286 CV y propulsión trasera o AWD. El catálogo español MY27.25 publica datos de peso y autonomía provisionales por carrocería.",
     "highlights": [
       "Cinco carrocerías: Van, Van Doble Cabina, MultiCab, Mixta y Kombi",
       "Batería de 83 kWh brutos / 71 kWh útiles (configurador actual)",
@@ -397,10 +397,10 @@ const carsData = [
       "Garantía Ford: 3 años sin límite de km; batería 8 años/160.000 km"
     ],
     "considerations": [
-      "Tarifas de octubre de 2026 publicadas por etiqueta0/Fleetdata, convertidas a IVA del 21 %; verificar precio final y condiciones con Ford",
+      "Tarifa Fleetdata de diciembre de 2026, con IVA añadido; no equivale a presupuesto vinculante.",
       "Los precios del configurador Ford pueden incluir descuentos promocionales y aportación del concesionario; no se han utilizado",
       "La disponibilidad de colores y carrocerías puede variar por acabado y versión",
-      "La autonomía WLTP exacta de cada una de las 30 configuraciones está pendiente de contrastar; los valores mostrados por versión son máximos de referencia según tracción.",
+      "Pesos en vacío y autonomías provisionales por variante según catálogo español MY27.25; las dos Van Trend AWD de 218 CV no tienen dato exacto para ese acabado.",
       "Las aceleraciones proceden de fichas y pruebas externas; pueden variar por peso y carrocería."
     ],
     "idealFor": [
@@ -411,7 +411,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Tarifa de octubre 2026 publicada por etiqueta0 (Fleetdata), de 44.756 a 54.839 € sin IVA. Importes calculados con IVA 21 %, redondeados al euro, sin ayudas ni descuentos. Confirmar PVP vigente con Ford."
+      "note": "Tarifa Fleetdata de diciembre de 2026, publicada por Espaciofurgo, 44.756–54.839 € sin IVA. Se aplica 21 % de IVA sin ayudas, CAE ni financiación. PVP oficial final y disponibilidad del concesionario por confirmar."
     },
     "trims": [
       {
@@ -420,11 +420,13 @@ const carsData = [
         "priceValue": 54155,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "136 CV",
-        "range": "Máximo de referencia 373 km WLTP (RWD); homologación exacta de esta versión pendiente",
+        "range": "380 km WLTP (provisional Ford MY27.25)",
         "seats": 3,
-        "rangeValue": null,
+        "rangeValue": 380,
         "accel": "12,8 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2173,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Van 340 L2 · 136 CV · Trend",
@@ -432,11 +434,13 @@ const carsData = [
         "priceValue": 54656,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "136 CV",
-        "range": "Máximo de referencia 373 km WLTP (RWD); homologación exacta de esta versión pendiente",
+        "range": "376 km WLTP (provisional Ford MY27.25)",
         "seats": 3,
-        "rangeValue": null,
+        "rangeValue": 376,
         "accel": "12,8 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2219,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Van D.Cabina 320 L1 · 136 CV · Trend",
@@ -444,11 +448,13 @@ const carsData = [
         "priceValue": 55355,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "136 CV",
-        "range": "Máximo de referencia 373 km WLTP (RWD); homologación exacta de esta versión pendiente",
-        "seats": 5,
-        "rangeValue": null,
+        "range": "376 km WLTP (provisional Ford MY27.25)",
+        "seats": "5–6 según configuración",
+        "rangeValue": 376,
         "accel": "12,8 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2275,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Mixta 320 L1 · 136 CV · Trend",
@@ -456,11 +462,13 @@ const carsData = [
         "priceValue": 55456,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "136 CV",
-        "range": "Máximo de referencia 373 km WLTP (RWD); homologación exacta de esta versión pendiente",
+        "range": "378 km WLTP (provisional Ford MY27.25)",
         "seats": 5,
-        "rangeValue": null,
+        "rangeValue": 378,
         "accel": "12,8 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2320,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Van D.Cabina 320 L2 · 136 CV · Trend",
@@ -468,11 +476,13 @@ const carsData = [
         "priceValue": 55855,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "136 CV",
-        "range": "Máximo de referencia 373 km WLTP (RWD); homologación exacta de esta versión pendiente",
-        "seats": 5,
-        "rangeValue": null,
+        "range": "373 km WLTP (provisional Ford MY27.25)",
+        "seats": "5–6 según configuración",
+        "rangeValue": 373,
         "accel": "12,8 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2321,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Mixta 320 L2 · 136 CV · Trend",
@@ -480,11 +490,13 @@ const carsData = [
         "priceValue": 55955,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "136 CV",
-        "range": "Máximo de referencia 373 km WLTP (RWD); homologación exacta de esta versión pendiente",
+        "range": "375 km WLTP (provisional Ford MY27.25)",
         "seats": 5,
-        "rangeValue": null,
+        "rangeValue": 375,
         "accel": "12,8 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2365,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "MultiCab 320 L1 · 136 CV · Trend",
@@ -492,11 +504,13 @@ const carsData = [
         "priceValue": 55955,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "136 CV",
-        "range": "Máximo de referencia 373 km WLTP (RWD); homologación exacta de esta versión pendiente",
+        "range": "370 km WLTP (provisional Ford MY27.25)",
         "seats": 5,
-        "rangeValue": null,
+        "rangeValue": 370,
         "accel": "12,8 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2377,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Van 320 L1 · 218 CV · Trend",
@@ -504,11 +518,13 @@ const carsData = [
         "priceValue": 56155,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "218 CV",
-        "range": "Máximo de referencia 373 km WLTP (RWD); homologación exacta de esta versión pendiente",
+        "range": "363 km WLTP (provisional Ford MY27.25)",
         "seats": 3,
-        "rangeValue": null,
+        "rangeValue": 363,
         "accel": "≈8,6 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2173,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "MultiCab 320 L2 · 136 CV · Trend",
@@ -516,11 +532,13 @@ const carsData = [
         "priceValue": 56455,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "136 CV",
-        "range": "Máximo de referencia 373 km WLTP (RWD); homologación exacta de esta versión pendiente",
+        "range": "368 km WLTP (provisional Ford MY27.25)",
         "seats": 5,
-        "rangeValue": null,
+        "rangeValue": 368,
         "accel": "12,8 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2418,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Van 340 L2 · 218 CV · Trend",
@@ -528,11 +546,13 @@ const carsData = [
         "priceValue": 56656,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "218 CV",
-        "range": "Máximo de referencia 373 km WLTP (RWD); homologación exacta de esta versión pendiente",
+        "range": "358 km WLTP (provisional Ford MY27.25)",
         "seats": 3,
-        "rangeValue": null,
+        "rangeValue": 358,
         "accel": "≈8,6 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2219,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Kombi 340 L1 · 136 CV · Trend",
@@ -540,11 +560,13 @@ const carsData = [
         "priceValue": 56855,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "136 CV",
-        "range": "Máximo de referencia 373 km WLTP (RWD); homologación exacta de esta versión pendiente",
+        "range": "377 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
-        "rangeValue": null,
+        "rangeValue": 377,
         "accel": "12,8 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2346,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Van 320 L1 · 136 CV · Trend AWD",
@@ -552,11 +574,13 @@ const carsData = [
         "priceValue": 57255,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "136 CV",
-        "range": "Máximo de referencia 348 km WLTP (AWD); homologación exacta de esta versión pendiente",
+        "range": "342 km WLTP (provisional Ford MY27.25)",
         "seats": 3,
-        "rangeValue": null,
+        "rangeValue": 342,
         "accel": "12,8 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2342,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Kombi 340 L2 · 136 CV · Trend",
@@ -564,11 +588,13 @@ const carsData = [
         "priceValue": 57355,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "136 CV",
-        "range": "Máximo de referencia 373 km WLTP (RWD); homologación exacta de esta versión pendiente",
+        "range": "373 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
-        "rangeValue": null,
+        "rangeValue": 373,
         "accel": "12,8 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2391,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Van 340 L2 · 136 CV · Trend AWD",
@@ -576,11 +602,13 @@ const carsData = [
         "priceValue": 57756,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "136 CV",
-        "range": "Máximo de referencia 348 km WLTP (AWD); homologación exacta de esta versión pendiente",
+        "range": "338 km WLTP (provisional Ford MY27.25)",
         "seats": 3,
-        "rangeValue": null,
+        "rangeValue": 338,
         "accel": "12,8 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2388,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Kombi 340 L1 · 136 CV · Limited",
@@ -588,11 +616,13 @@ const carsData = [
         "priceValue": 58455,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "136 CV",
-        "range": "Máximo de referencia 373 km WLTP (RWD); homologación exacta de esta versión pendiente",
+        "range": "376 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
-        "rangeValue": null,
+        "rangeValue": 376,
         "accel": "12,8 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2363,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Kombi 340 L1 · 218 CV · Trend",
@@ -600,11 +630,13 @@ const carsData = [
         "priceValue": 58856,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "218 CV",
-        "range": "Máximo de referencia 373 km WLTP (RWD); homologación exacta de esta versión pendiente",
+        "range": "359 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
-        "rangeValue": null,
+        "rangeValue": 359,
         "accel": "≈8,6 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2346,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Kombi 340 L2 · 136 CV · Limited",
@@ -612,11 +644,13 @@ const carsData = [
         "priceValue": 58955,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "136 CV",
-        "range": "Máximo de referencia 373 km WLTP (RWD); homologación exacta de esta versión pendiente",
+        "range": "372 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
-        "rangeValue": null,
+        "rangeValue": 372,
         "accel": "12,8 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2409,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Kombi 340 L2 · 218 CV · Trend",
@@ -624,11 +658,13 @@ const carsData = [
         "priceValue": 59355,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "218 CV",
-        "range": "Máximo de referencia 373 km WLTP (RWD); homologación exacta de esta versión pendiente",
+        "range": "355 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
-        "rangeValue": null,
+        "rangeValue": 355,
         "accel": "≈8,6 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2391,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Kombi 340 L1 · 136 CV · Trend AWD",
@@ -636,11 +672,13 @@ const carsData = [
         "priceValue": 59956,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "136 CV",
-        "range": "Máximo de referencia 348 km WLTP (AWD); homologación exacta de esta versión pendiente",
+        "range": "337 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
-        "rangeValue": null,
+        "rangeValue": 337,
         "accel": "12,8 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2515,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Kombi 340 L2 · 136 CV · Trend AWD",
@@ -648,11 +686,13 @@ const carsData = [
         "priceValue": 60455,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "136 CV",
-        "range": "Máximo de referencia 348 km WLTP (AWD); homologación exacta de esta versión pendiente",
+        "range": "334 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
-        "rangeValue": null,
+        "rangeValue": 334,
         "accel": "12,8 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2560,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Kombi 340 L1 · 218 CV · Limited",
@@ -660,11 +700,13 @@ const carsData = [
         "priceValue": 60455,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "218 CV",
-        "range": "Máximo de referencia 373 km WLTP (RWD); homologación exacta de esta versión pendiente",
+        "range": "358 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
-        "rangeValue": null,
+        "rangeValue": 358,
         "accel": "≈8,6 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2363,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Kombi 340 L2 · 218 CV · Limited",
@@ -672,11 +714,13 @@ const carsData = [
         "priceValue": 60955,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "218 CV",
-        "range": "Máximo de referencia 373 km WLTP (RWD); homologación exacta de esta versión pendiente",
+        "range": "354 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
-        "rangeValue": null,
+        "rangeValue": 354,
         "accel": "≈8,6 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2409,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Kombi 340 L1 · 136 CV · Limited AWD",
@@ -684,11 +728,13 @@ const carsData = [
         "priceValue": 61555,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "136 CV",
-        "range": "Máximo de referencia 348 km WLTP (AWD); homologación exacta de esta versión pendiente",
+        "range": "336 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
-        "rangeValue": null,
+        "rangeValue": 336,
         "accel": "12,8 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2532,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Van 320 L1 · 286 CV · Sport",
@@ -696,11 +742,13 @@ const carsData = [
         "priceValue": 61656,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "286 CV",
-        "range": "Máximo de referencia 373 km WLTP (RWD); homologación exacta de esta versión pendiente",
+        "range": "362 km WLTP (provisional Ford MY27.25)",
         "seats": 3,
-        "rangeValue": null,
+        "rangeValue": 362,
         "accel": "7,4 s (referencia AWD)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2209,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Kombi 340 L2 · 136 CV · Limited AWD",
@@ -708,11 +756,13 @@ const carsData = [
         "priceValue": 62055,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "136 CV",
-        "range": "Máximo de referencia 348 km WLTP (AWD); homologación exacta de esta versión pendiente",
+        "range": "334 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
-        "rangeValue": null,
+        "rangeValue": 334,
         "accel": "12,8 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2578,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Van 320 L1 · 218 CV · Trend AWD",
@@ -720,11 +770,12 @@ const carsData = [
         "priceValue": 63105,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "218 CV",
-        "range": "Máximo de referencia 348 km WLTP (AWD); homologación exacta de esta versión pendiente",
+        "range": "348 km WLTP (máximo AWD de referencia; variante exacta pendiente)",
         "seats": 3,
         "rangeValue": null,
         "accel": "≈8,6 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Van 340 L2 · 218 CV · Trend AWD",
@@ -732,11 +783,12 @@ const carsData = [
         "priceValue": 63605,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "218 CV",
-        "range": "Máximo de referencia 348 km WLTP (AWD); homologación exacta de esta versión pendiente",
+        "range": "348 km WLTP (máximo AWD de referencia; variante exacta pendiente)",
         "seats": 3,
         "rangeValue": null,
         "accel": "≈8,6 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Van 320 L1 · 286 CV · Sport AWD",
@@ -744,11 +796,13 @@ const carsData = [
         "priceValue": 64756,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "286 CV",
-        "range": "Máximo de referencia 348 km WLTP (AWD); homologación exacta de esta versión pendiente",
+        "range": "327 km WLTP (provisional Ford MY27.25)",
         "seats": 3,
-        "rangeValue": null,
+        "rangeValue": 327,
         "accel": "7,4 s (referencia AWD)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2378,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Kombi 340 L1 · 218 CV · Trail AWD",
@@ -756,11 +810,13 @@ const carsData = [
         "priceValue": 65855,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "218 CV",
-        "range": "Máximo de referencia 348 km WLTP (AWD); homologación exacta de esta versión pendiente",
+        "range": "320 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
-        "rangeValue": null,
+        "rangeValue": 320,
         "accel": "≈8,6 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2526,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
       {
         "name": "Kombi 340 L2 · 218 CV · Trail AWD",
@@ -768,11 +824,13 @@ const carsData = [
         "priceValue": 66355,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "218 CV",
-        "range": "Máximo de referencia 348 km WLTP (AWD); homologación exacta de esta versión pendiente",
+        "range": "316 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
-        "rangeValue": null,
+        "rangeValue": 316,
         "accel": "≈8,6 s (referencia)",
-        "batteryType": "NMC"
+        "batteryType": "NMC",
+        "weightKg": 2572,
+        "charging": "125 kW CC · 10–80 % aprox. 29 min"
       }
     ],
     "colors": [
@@ -822,21 +880,34 @@ const carsData = [
     },
     "brandUrl": "https://www.ford.es/furgonetas-pick-up/nueva-e-transit-custom",
     "dataStatus": {
-      "status": "Autonomía máxima RWD/AWD y garantías contrastadas con Ford 2026; aceleraciones de fuentes técnicas externas; WLTP exacto por versión pendiente",
-      "checkedAt": "02/11/2026"
+      "checkedAt": "24/12/2026",
+      "status": "30 tarifas diciembre Fleetdata contrastadas y convertidas al IVA; 28 variantes con autonomía y peso en vacío provisionales de catálogo español MY27.25. Doble cabina hasta 6 según catálogo. Van Trend AWD 218 CV exacta pendiente. Garantía SoH 70 % oficial; aceleración y química referencias previas. Galería pendiente.",
+      "sources": [
+        "https://www.espaciofurgo.com/ficha/ford-e-transit-custom/",
+        "https://www.ford.es/content/dam/guxeu/es/documents/brochures/commercial-vehicles/new-transit-custom/BRO-transit_custom_MY_27_25.pdf",
+        "https://www.ford.es/furgonetas-pick-up/nueva-e-transit-custom",
+        "https://www.ford.es/content/dam/guxeu/es/documents/Clientes/Mantenimiento-y-reparaciones/Spanish_low_res.pdf#page=14"
+      ]
     },
     "sources": [
-      "https://etiqueta0.com/furgonetas/ford/e-transit-custom",
+      "https://www.espaciofurgo.com/ficha/ford-e-transit-custom/",
+      "https://www.ford.es/content/dam/guxeu/es/documents/brochures/commercial-vehicles/new-transit-custom/BRO-transit_custom_MY_27_25.pdf",
       "https://www.ford.es/furgonetas-pick-up/nueva-e-transit-custom",
-      "https://www.fromtheroad.ford.com/content/dam/fordmediasite/eur/en/library/2026/tech-specs/E-Transit_Custom_AWD_2026_tech_spec_EU.pdf",
-      "https://www.ford.es/vehiculos-comerciales/service/garantias",
-      "https://www.automobile-propre.com/articles/essai-ford-e-transit-custom-awd-la-version-4x4-quil-manquait/"
+      "https://www.ford.es/content/dam/guxeu/es/documents/Clientes/Mantenimiento-y-reparaciones/Spanish_low_res.pdf#page=14"
     ],
     "warranty": {
       "vehicle": "3 años sin límite de kilometraje. Ampliable con Ford Protect.",
       "battery": "8 años o 160.000 km.",
-      "capacity": "Cobertura de degradación de capacidad: consultar condiciones Ford España.",
+      "capacity": "70 % mínimo, 8 años o 160.000 km (guía contractual Ford España)",
       "corrosion": "12 años contra perforación por corrosión, sin límite de kilometraje."
+    },
+    "weightText": "2.173–2.578 kg en vacío (provisional)",
+    "frunkText": "No disponible",
+    "chargingInfo": {
+      "dcMax": "125 kW",
+      "acMax": "Consultar por versión",
+      "fastChargeText": "10–80 % aprox. 29 min",
+      "connector": "CCS2"
     }
   },
   {
@@ -845,11 +916,11 @@ const carsData = [
     "model": "E-TRANSIT",
     "type": "Furgoneta / Monovolumen",
     "launchYear": 2022,
-    "priceMin": 73550,
+    "priceMin": 72515,
     "priceMax": 89650,
-    "priceText": "73.550–89.650 €",
-    "rangeText": "317–402 km",
-    "minRangeVal": 317,
+    "priceText": "72.515–89.650 € (ref.)",
+    "rangeText": "230–402 km (máximos por carrocería/batería)",
+    "minRangeVal": 230,
     "maxRangeVal": 402,
     "batteryText": "68–89 kWh útiles",
     "batteryType": "NMC",
@@ -859,16 +930,17 @@ const carsData = [
     "acceleration": "7,2–11,8 s",
     "dimensions": "L2–L4, varias alturas; longitud útil de carga hasta 4.256 mm (L4)",
     "charging": "CC 115 kW (68 kWh) / 180 kW (89 kWh) · 10–80 % en 37 / 28 min",
-    "description": "Ford E-Transit eléctrica disponible como furgón cerrado de diferentes longitudes y alturas, doble cabina para hasta siete ocupantes y chasis cabina para carrozados profesionales. La gama utiliza baterías de 68 y 89 kWh útiles, con autonomía WLTP máxima de 317 y 402 km según configuración. Los PVP publicados para España van de 73.550 a 89.650 € según versiones listadas.",
+    "description": "Ford E-Transit eléctrica, furgón L2–L4 H2/H3, doble cabina y chasis cabina. Baterías de 68 y 89 kWh útiles, máximos de 317 y 402 km en furgón y 230 y 300 en chasis cabina. Precios por configuración de diciembre y referencias anteriores claramente identificadas.",
     "highlights": [
       "Furgón L2, L3 y L4, distintas alturas; doble cabina y chasis cabina",
-      "35 configuraciones con PVP de referencia publicados en España",
+      "39 configuraciones; 18 tarifas N1 350 de diciembre verificadas",
       "Baterías de 68 y 89 kWh útiles (75 y 116 kWh en denominaciones comerciales)",
       "Volumen del furgón cerrado de 9,5 a 15,1 m³",
-      "Chasis cabina: hasta 300 km WLTP y 1.714 kg de carga útil según batería/configuración"
+      "Chasis cabina: hasta 300 km WLTP y 1.714 kg de carga útil según batería/configuración",
+      "Pro Power Onboard de 2,3 kW según equipamiento"
     ],
     "considerations": [
-      "PVP de referencia publicados por Carwow, no ofertas al contado ni financiadas; confirmar impuestos, transporte y configuración final en concesionario",
+      "18 PVP de referencia Fleetdata diciembre con IVA; otras variantes mantienen referencia previa, consultar concesionario.",
       "La carrocería chasis cabina se entrega sin caja trasera: el coste del carrozado se añade aparte",
       "La autonomía del chasis cabina es inferior a la del furgón cerrado: Ford anuncia máximos de 230 y 300 km según batería",
       "La autonomía máxima no corresponde necesariamente a cada versión de la tabla"
@@ -881,398 +953,521 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de catálogo publicados para España por Carwow (consulta 02/11/2026), sin restar ofertas, ayudas ni descuentos. Confirmar con concesionario el IVA y demás impuestos aplicables, transporte y coste de carrozado. Chasis cabina sin caja montada."
+      "note": "18 tarifas de diciembre 2026 de Fleetdata/Espaciofurgo (N1 350) con 21 % IVA añadido; las restantes conservan referencias anteriores de Carwow (otras masas y doble cabina), pendientes de reconfirmar. No se descuentan ayudas, financiación ni ofertas. Chasis sin carrozar."
     },
     "chargingInfo": {
       "acMax": "22 kW opcional (según configuración)",
       "fastChargeText": "10–80 % en aproximadamente 37 min (68 kWh, 115 kW) o 28 min (89 kWh, 180 kW)",
-      "connector": "CCS2"
+      "connector": "CCS2",
+      "v2l": "Pro Power Onboard 2,3 kW según equipamiento"
     },
     "trims": [
       {
         "name": "350 L3 Chasis cabina · 184 CV · 75 kWh",
-        "price": "73.550 €",
-        "priceValue": 73550,
+        "price": "72.515 €",
+        "priceValue": 72515,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
+        "range": "Máximo chasis: 230 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "10,8 s"
+        "accel": "10,8 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
       },
       {
         "name": "350 L4 Chasis cabina · 184 CV · 75 kWh",
-        "price": "74.550 €",
-        "priceValue": 74550,
+        "price": "73.515 €",
+        "priceValue": 73515,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
+        "range": "Máximo chasis: 230 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "10,8 s"
+        "accel": "10,8 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
       },
       {
         "name": "350 L2 Furgón · 184 CV · 75 kWh",
-        "price": "74.650 €",
-        "priceValue": 74650,
+        "price": "73.615 €",
+        "priceValue": 73615,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "10,8 s"
+        "accel": "10,8 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
       },
       {
         "name": "350 L3 Furgón · 184 CV · 75 kWh",
-        "price": "75.150 €",
-        "priceValue": 75150,
+        "price": "74.115 €",
+        "priceValue": 74115,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "10,8 s"
+        "accel": "10,8 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
       },
       {
         "name": "350 L3 Chasis cabina · 269 CV · 75 kWh",
-        "price": "75.680 €",
-        "priceValue": 75680,
+        "price": "74.645 €",
+        "priceValue": 74645,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
+        "range": "Máximo chasis: 230 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "7,2 s"
-      },
-      {
-        "name": "390 L2 Furgón · 184 CV · 75 kWh",
-        "price": "75.901 €",
-        "priceValue": 75901,
-        "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
-        "power": "184 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
-        "batteryType": "NMC",
-        "seats": 3,
-        "accel": "10,8 s"
-      },
-      {
-        "name": "425 L3 Chasis cabina · 184 CV · 75 kWh",
-        "price": "75.971 €",
-        "priceValue": 75971,
-        "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
-        "power": "184 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
-        "batteryType": "NMC",
-        "seats": 3,
-        "accel": "10,8 s"
+        "accel": "7,2 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
       },
       {
         "name": "350 L4 Furgón · 184 CV · 75 kWh",
-        "price": "76.151 €",
-        "priceValue": 76151,
+        "price": "75.116 €",
+        "priceValue": 75116,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "10,8 s"
+        "accel": "10,8 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
       },
       {
         "name": "350 L4 Chasis cabina · 269 CV · 75 kWh",
-        "price": "76.680 €",
-        "priceValue": 76680,
+        "price": "75.646 €",
+        "priceValue": 75646,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
+        "range": "Máximo chasis: 230 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "7,2 s"
+        "accel": "7,2 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
       },
       {
         "name": "350 L2 Furgón · 269 CV · 75 kWh",
-        "price": "76.780 €",
-        "priceValue": 76780,
+        "price": "75.745 €",
+        "priceValue": 75745,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "7,2 s"
+        "accel": "7,2 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
       },
       {
-        "name": "425 L4 Chasis cabina · 184 CV · 75 kWh",
-        "price": "76.970 €",
-        "priceValue": 76970,
+        "name": "390 L2 Furgón · 184 CV · 75 kWh",
+        "price": "75.901 € (ref. anterior)",
+        "priceValue": 75901,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "10,8 s"
+        "accel": "10,8 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
       },
       {
-        "name": "425 L2 Furgón · 184 CV · 75 kWh",
-        "price": "77.071 €",
-        "priceValue": 77071,
+        "name": "425 L3 Chasis cabina · 184 CV · 75 kWh",
+        "price": "75.971 € (ref. anterior)",
+        "priceValue": 75971,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
+        "range": "Máximo chasis: 230 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "10,8 s"
+        "accel": "10,8 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
       },
       {
         "name": "350 L3 Furgón · 269 CV · 75 kWh",
-        "price": "77.280 €",
-        "priceValue": 77280,
+        "price": "76.246 €",
+        "priceValue": 76246,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "7,2 s"
+        "accel": "7,2 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
       },
       {
-        "name": "425 L3 Furgón · 184 CV · 75 kWh",
-        "price": "77.571 €",
-        "priceValue": 77571,
+        "name": "425 L4 Chasis cabina · 184 CV · 75 kWh",
+        "price": "76.970 € (ref. anterior)",
+        "priceValue": 76970,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
+        "range": "Máximo chasis: 230 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "10,8 s"
+        "accel": "10,8 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
       },
       {
-        "name": "390 L2 Furgón · 269 CV · 75 kWh",
-        "price": "78.031 €",
-        "priceValue": 78031,
+        "name": "425 L2 Furgón · 184 CV · 75 kWh",
+        "price": "77.071 € (ref. anterior)",
+        "priceValue": 77071,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
-        "power": "269 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
+        "power": "184 CV",
+        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "7,2 s"
-      },
-      {
-        "name": "425 L3 Chasis cabina · 269 CV · 75 kWh",
-        "price": "78.101 €",
-        "priceValue": 78101,
-        "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
-        "power": "269 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
-        "batteryType": "NMC",
-        "seats": 3,
-        "accel": "7,2 s"
+        "accel": "10,8 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
       },
       {
         "name": "350 L4 Furgón · 269 CV · 75 kWh",
-        "price": "78.281 €",
-        "priceValue": 78281,
+        "price": "77.245 €",
+        "priceValue": 77245,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "7,2 s"
+        "accel": "7,2 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
+      },
+      {
+        "name": "425 L3 Furgón · 184 CV · 75 kWh",
+        "price": "77.571 € (ref. anterior)",
+        "priceValue": 77571,
+        "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
+        "power": "184 CV",
+        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
+        "batteryType": "NMC",
+        "seats": 3,
+        "accel": "10,8 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
+      },
+      {
+        "name": "390 L2 Furgón · 269 CV · 75 kWh",
+        "price": "78.031 € (ref. anterior)",
+        "priceValue": 78031,
+        "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
+        "power": "269 CV",
+        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
+        "batteryType": "NMC",
+        "seats": 3,
+        "accel": "7,2 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
+      },
+      {
+        "name": "425 L3 Chasis cabina · 269 CV · 75 kWh",
+        "price": "78.101 € (ref. anterior)",
+        "priceValue": 78101,
+        "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
+        "power": "269 CV",
+        "range": "Máximo chasis: 230 km WLTP · configuración exacta pendiente",
+        "batteryType": "NMC",
+        "seats": 3,
+        "accel": "7,2 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
       },
       {
         "name": "425 L4 Furgón · 184 CV · 75 kWh",
-        "price": "78.570 €",
+        "price": "78.570 € (ref. anterior)",
         "priceValue": 78570,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "10,8 s"
+        "accel": "10,8 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
       },
       {
         "name": "425 L4 Chasis cabina · 269 CV · 75 kWh",
-        "price": "79.100 €",
+        "price": "79.100 € (ref. anterior)",
         "priceValue": 79100,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
+        "range": "Máximo chasis: 230 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "7,2 s"
+        "accel": "7,2 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
       },
       {
         "name": "425 L2 Furgón · 269 CV · 75 kWh",
-        "price": "79.200 €",
+        "price": "79.200 € (ref. anterior)",
         "priceValue": 79200,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "7,2 s"
+        "accel": "7,2 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
       },
       {
         "name": "425 L3 Doble cabina · 184 CV · 75 kWh",
-        "price": "79.221 €",
+        "price": "79.221 € (ref. anterior)",
         "priceValue": 79221,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 7,
-        "accel": "10,8 s"
+        "accel": "10,8 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
       },
       {
         "name": "425 L3 Furgón · 269 CV · 75 kWh",
-        "price": "79.701 €",
+        "price": "79.701 € (ref. anterior)",
         "priceValue": 79701,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "7,2 s"
+        "accel": "7,2 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
       },
       {
         "name": "425 L4 Furgón · 269 CV · 75 kWh",
-        "price": "80.700 €",
+        "price": "80.700 € (ref. anterior)",
         "priceValue": 80700,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "7,2 s"
+        "accel": "7,2 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
+      },
+      {
+        "name": "350 L3 Chasis cabina · 184 CV · 116 kWh",
+        "price": "80.816 €",
+        "priceValue": 80816,
+        "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
+        "batteryType": "NMC (ref.)",
+        "power": "184 CV",
+        "range": "Máximo chasis: 300 km WLTP · configuración exacta pendiente",
+        "rangeValue": null,
+        "seats": 3,
+        "accel": "Pendiente por carrocería",
+        "charging": "180 kW CC / 28 min 10–80 %"
       },
       {
         "name": "425 L3 Doble cabina · 269 CV · 75 kWh",
-        "price": "81.351 €",
+        "price": "81.351 € (ref. anterior)",
         "priceValue": 81351,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo de gama: 317 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 7,
-        "accel": "7,2 s"
+        "accel": "7,2 s",
+        "charging": "115 kW CC / 37 min 10–80 %",
+        "rangeValue": null
+      },
+      {
+        "name": "350 L4 Chasis cabina · 184 CV · 116 kWh",
+        "price": "81.815 €",
+        "priceValue": 81815,
+        "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
+        "batteryType": "NMC (ref.)",
+        "power": "184 CV",
+        "range": "Máximo chasis: 300 km WLTP · configuración exacta pendiente",
+        "rangeValue": null,
+        "seats": 3,
+        "accel": "Pendiente por carrocería",
+        "charging": "180 kW CC / 28 min 10–80 %"
       },
       {
         "name": "350 L3 Furgón · 184 CV · 116 kWh",
-        "price": "83.450 €",
-        "priceValue": 83450,
+        "price": "82.416 €",
+        "priceValue": 82416,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo de gama: 402 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "11,8 s"
+        "accel": "11,8 s",
+        "charging": "180 kW CC / 28 min 10–80 %",
+        "rangeValue": null
+      },
+      {
+        "name": "350 L3 Chasis cabina · 269 CV · 116 kWh",
+        "price": "82.946 €",
+        "priceValue": 82946,
+        "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
+        "batteryType": "NMC (ref.)",
+        "power": "269 CV",
+        "range": "Máximo chasis: 300 km WLTP · configuración exacta pendiente",
+        "rangeValue": null,
+        "seats": 3,
+        "accel": "Pendiente por carrocería",
+        "charging": "180 kW CC / 28 min 10–80 %"
       },
       {
         "name": "350 L4 Furgón · 184 CV · 116 kWh",
-        "price": "84.450 €",
-        "priceValue": 84450,
+        "price": "83.415 €",
+        "priceValue": 83415,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo de gama: 402 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "11,8 s"
+        "accel": "11,8 s",
+        "charging": "180 kW CC / 28 min 10–80 %",
+        "rangeValue": null
       },
       {
-        "name": "390 L3 Furgón · 184 CV · 116 kWh",
-        "price": "84.700 €",
-        "priceValue": 84700,
+        "name": "350 L4 Chasis cabina · 269 CV · 116 kWh",
+        "price": "83.945 €",
+        "priceValue": 83945,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
-        "power": "184 CV",
-        "range": "Máximo de gama: 402 km WLTP; depende de carrocería",
-        "batteryType": "NMC",
+        "batteryType": "NMC (ref.)",
+        "power": "269 CV",
+        "range": "Máximo chasis: 300 km WLTP · configuración exacta pendiente",
+        "rangeValue": null,
         "seats": 3,
-        "accel": "11,8 s"
+        "accel": "Pendiente por carrocería",
+        "charging": "180 kW CC / 28 min 10–80 %"
       },
       {
         "name": "350 L3 Furgón · 269 CV · 116 kWh",
-        "price": "85.580 €",
-        "priceValue": 85580,
+        "price": "84.545 €",
+        "priceValue": 84545,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo de gama: 402 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "8,2 s"
+        "accel": "8,2 s",
+        "charging": "180 kW CC / 28 min 10–80 %",
+        "rangeValue": null
       },
       {
-        "name": "425 L3 Furgón · 184 CV · 116 kWh",
-        "price": "85.871 €",
-        "priceValue": 85871,
+        "name": "390 L3 Furgón · 184 CV · 116 kWh",
+        "price": "84.700 € (ref. anterior)",
+        "priceValue": 84700,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo de gama: 402 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "11,8 s"
+        "accel": "11,8 s",
+        "charging": "180 kW CC / 28 min 10–80 %",
+        "rangeValue": null
       },
       {
         "name": "350 L4 Furgón · 269 CV · 116 kWh",
-        "price": "86.580 €",
-        "priceValue": 86580,
+        "price": "85.546 €",
+        "priceValue": 85546,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo de gama: 402 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "8,2 s"
+        "accel": "8,2 s",
+        "charging": "180 kW CC / 28 min 10–80 %",
+        "rangeValue": null
+      },
+      {
+        "name": "425 L3 Furgón · 184 CV · 116 kWh",
+        "price": "85.871 € (ref. anterior)",
+        "priceValue": 85871,
+        "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
+        "power": "184 CV",
+        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
+        "batteryType": "NMC",
+        "seats": 3,
+        "accel": "11,8 s",
+        "charging": "180 kW CC / 28 min 10–80 %",
+        "rangeValue": null
       },
       {
         "name": "390 L3 Furgón · 269 CV · 116 kWh",
-        "price": "86.830 €",
+        "price": "86.830 € (ref. anterior)",
         "priceValue": 86830,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo de gama: 402 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "8,2 s"
+        "accel": "8,2 s",
+        "charging": "180 kW CC / 28 min 10–80 %",
+        "rangeValue": null
       },
       {
         "name": "425 L4 Furgón · 184 CV · 116 kWh",
-        "price": "86.870 €",
+        "price": "86.870 € (ref. anterior)",
         "priceValue": 86870,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo de gama: 402 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "11,8 s"
+        "accel": "11,8 s",
+        "charging": "180 kW CC / 28 min 10–80 %",
+        "rangeValue": null
       },
       {
         "name": "425 L3 Doble cabina · 184 CV · 116 kWh",
-        "price": "87.520 €",
+        "price": "87.520 € (ref. anterior)",
         "priceValue": 87520,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo de gama: 402 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 7,
-        "accel": "11,8 s"
+        "accel": "11,8 s",
+        "charging": "180 kW CC / 28 min 10–80 %",
+        "rangeValue": null
       },
       {
         "name": "425 L3 Furgón · 269 CV · 116 kWh",
-        "price": "88.001 €",
+        "price": "88.001 € (ref. anterior)",
         "priceValue": 88001,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo de gama: 402 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 3,
-        "accel": "8,2 s"
+        "accel": "8,2 s",
+        "charging": "180 kW CC / 28 min 10–80 %",
+        "rangeValue": null
       },
       {
         "name": "425 L3 Doble cabina · 269 CV · 116 kWh",
-        "price": "89.650 €",
+        "price": "89.650 € (ref. anterior)",
         "priceValue": 89650,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo de gama: 402 km WLTP; depende de carrocería",
+        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
         "batteryType": "NMC",
         "seats": 7,
-        "accel": "8,2 s"
+        "accel": "8,2 s",
+        "charging": "180 kW CC / 28 min 10–80 %",
+        "rangeValue": null
       }
     ],
     "colors": [
@@ -1337,20 +1532,27 @@ const carsData = [
     },
     "brandUrl": "https://www.ford.es/furgonetas-pick-up/e-transit",
     "dataStatus": {
-      "status": "Datos de E-Transit grande; galería de 8 fotografías enlazada.",
-      "checkedAt": "02/11/2026"
+      "checkedAt": "24/12/2026",
+      "status": "18 N1 350 de diciembre +IVA contrastadas, cuatro chasis 89 kWh añadidos; 21 restantes referencias previas pendientes de tarifa exacta. Autonomías máximas por carrocería separadas; garantía 70 % salvo chasis 65 %. Peso y WLTP exactos por variante, galería pendientes.",
+      "sources": [
+        "https://www.espaciofurgo.com/ficha/ford-e-transit/",
+        "https://www.ford.es/furgonetas-pick-up/e-transit",
+        "https://www.ford.es/furgonetas-pick-up/e-transit-chassis-cab",
+        "https://www.ford.es/content/dam/guxeu/es/documents/Clientes/Mantenimiento-y-reparaciones/Spanish_low_res.pdf#page=14",
+        "https://www.carwow.es/ford/e-transit-furgon"
+      ]
     },
     "sources": [
-      "https://www.carwow.es/ford/e-transit-furgon/ofertas",
+      "https://www.espaciofurgo.com/ficha/ford-e-transit/",
       "https://www.ford.es/furgonetas-pick-up/e-transit",
       "https://www.ford.es/furgonetas-pick-up/e-transit-chassis-cab",
-      "https://www.ford.es/vehiculos-comerciales/service/garantias.html",
-      "https://www.carwow.es/ford/e-transit-furgon/caracteristicas-tecnicas"
+      "https://www.ford.es/content/dam/guxeu/es/documents/Clientes/Mantenimiento-y-reparaciones/Spanish_low_res.pdf#page=14",
+      "https://www.carwow.es/ford/e-transit-furgon"
     ],
     "warranty": {
       "vehicle": "3 años sin límite de kilómetros",
       "battery": "8 años o 160.000 km",
-      "capacity": "Consultar condiciones de capacidad mínima en garantía Ford"
+      "capacity": "70 % furgón y doble cabina; 65 % chasis cabina, durante 8 años/160.000 km (guía contractual Ford España)"
     }
   },
   {
@@ -4073,42 +4275,52 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Tarifa de octubre de 2026 publicada sin IVA; precios calculados con IVA del 21 %, sin ayudas ni descuentos de financiación. Confirmar PVP vigente en configurador oficial."
+      "note": "Siete PVP sin descuentos MY27 recopilados por ev.guru (referencia del configurador no reproducida directamente); contrastados parcialmente con Carwow. Origin 55.719 € según Fleetdata diciembre, disponibilidad en pedidos pendiente y no incluido en rango MY27. Oferta oficial e-Motion al contado 49.140,52 € hasta 31/12/2026, separada de tarifa, sin restar ayuda adicional."
     },
     "warranty": {
-      "vehicle": "Consultar condiciones vigentes de Volkswagen Vehículos Comerciales",
+      "vehicle": "3 años de fabricante; posibles ampliaciones según condiciones Volkswagen Comerciales",
       "battery": "8 años / 160.000 km",
       "capacity": "70 %"
     },
     "dataStatus": {
-      "status": "Tarifas orientativas octubre 2026; revisar configurador y equipamiento",
-      "checkedAt": "31/10/2026"
+      "checkedAt": "24/12/2026",
+      "status": "Gama de siete Pro/e-Motion/GTX MY27, PVP y WLTP/pesos recopilados por fuente secundaria del configurador; no reproducidos directamente y discrepancia con web oficial 443/469 km indicada. Origin Fleetdata de diciembre como referencia, disponibilidad pendiente. Oferta oficial 49.140,52 € e-Motion separada; garantía 3y/8y160k/70 % confirmada. Galería pendiente.",
+      "sources": [
+        "https://www.volkswagen-comerciales.es/es/modelos/id-buzz.html",
+        "https://www.volkswagen-comerciales.es/es/quiero-un/id-buzz-emotion.html",
+        "https://www.volkswagen-comerciales.es/comunicacion/2026/04/28/volkswagen-vehiculos-comerciales-presenta-la-gama-electrificada-mas-completa-del-mercado/",
+        "https://www.volkswagen-comerciales.es/es/servicio-posventa/asistencia-garantias/garantias.html",
+        "https://ev.guru/es-es/coches-electricos/volkswagen-id-buzz/",
+        "https://www.carwow.es/volkswagen/id-buzz",
+        "https://www.espaciofurgo.com/ficha/volkswagen-id-buzz/"
+      ]
     },
     "id": 48,
     "brand": "Volkswagen",
     "model": "ID. Buzz",
     "seats": "5–7",
-    "priceMin": 55719,
-    "priceMax": 81530,
-    "rangeText": "417–467 km",
-    "minRangeVal": 417,
-    "maxRangeVal": 467,
-    "batteryText": "79–86 kWh útiles",
+    "priceMin": 58575,
+    "priceMax": 82075,
+    "rangeText": "437–508 km (ref. MY27)",
+    "minRangeVal": 437,
+    "maxRangeVal": 508,
+    "batteryText": "79–86 kWh útiles (gama principal)",
     "powerText": "286–340 CV",
     "trunk": 1121,
-    "acceleration": "6,1–7,9 s",
+    "acceleration": "6,1–7,9 s (ref. MY27)",
     "dimensions": "4,71–4,96 × 1,99 × 1,93 m",
-    "charging": "Carga rápida CC, hasta 200 kW según versión",
-    "description": "Monovolumen eléctrico Volkswagen disponible en batalla corta y larga, con configuraciones de 5 a 7 plazas y versiones Pro y GTX. La autonomía y el maletero dependen de la batalla y la distribución de asientos.",
+    "charging": "185–200 kW CC · 11 kW CA (ref.)",
+    "description": "Monovolumen eléctrico Volkswagen con batalla corta y larga, 5 a 7 plazas; gama Pro, e-Motion y GTX, propulsión trasera/4MOTION. El e-Motion tiene siete plazas de serie en batalla corta. Los datos MY27 son referencias de una recopilación del configurador español.",
     "highlights": [
       "Configuraciones de hasta 7 plazas",
       "Amplio habitáculo y puertas laterales correderas",
-      "Versión GTX con tracción total y 340 CV"
+      "Versión GTX con tracción total y 340 CV",
+      "e-Motion con siete plazas de serie en batalla corta"
     ],
     "considerations": [
       "El volumen del maletero cambia según batalla y asientos en uso",
       "La autonomía máxima corresponde a determinadas versiones",
-      "Los precios indicados son de tarifa, sin ayudas ni financiación"
+      "Tarifas MY27 de referencia; confirmar oferta y equipamiento. La web oficial anuncia 443 km e-Motion y 469 km Pro largo, cifras diferentes de la recopilación MY27 (476/508)."
     ],
     "idealFor": [
       "Familias numerosas",
@@ -4116,59 +4328,115 @@ const carsData = [
     ],
     "trims": [
       {
-        "name": "Origin · batalla corta · 5 plazas",
-        "price": "55.719 €",
-        "priceValue": 55719,
+        "name": "Pro · batalla corta · 5 plazas",
+        "price": "58.575 € (ref.)",
+        "priceValue": 58575,
         "battery": "79 kWh útiles",
+        "batteryType": "NMC (ref.)",
         "power": "286 CV",
-        "range": "454 km WLTP",
-        "rangeValue": 454,
-        "accel": "7,6 s",
-        "seats": 5
+        "range": "484 km WLTP (ref. MY27)",
+        "rangeValue": 484,
+        "accel": "7,3 s",
+        "weightKg": 2545,
+        "seats": 5,
+        "charging": "185 kW CC / 11 kW CA (ref.)"
       },
       {
-        "name": "Pro · batalla corta · 5 plazas",
-        "price": "60.184 €",
-        "priceValue": 60184,
+        "name": "e-Motion · batalla corta · 7 plazas",
+        "price": "58.575 € (ref.)",
+        "priceValue": 58575,
         "battery": "79 kWh útiles",
+        "batteryType": "NMC (ref.)",
         "power": "286 CV",
-        "range": "454 km WLTP",
-        "rangeValue": 454,
-        "accel": "7,6 s",
-        "seats": 5
+        "range": "476 km WLTP (ref. MY27)",
+        "rangeValue": 476,
+        "accel": "7,3 s",
+        "weightKg": 2638,
+        "seats": 7,
+        "charging": "185 kW CC / 11 kW CA (ref.)"
+      },
+      {
+        "name": "Pro 4MOTION · batalla corta · 5 plazas",
+        "price": "61.600 € (ref.)",
+        "priceValue": 61600,
+        "battery": "79 kWh útiles",
+        "batteryType": "NMC (ref.)",
+        "power": "340 CV",
+        "range": "446 km WLTP (ref. MY27)",
+        "rangeValue": 446,
+        "accel": "6,1 s",
+        "weightKg": 2642,
+        "seats": 5,
+        "charging": "185 kW CC / 11 kW CA (ref.)"
       },
       {
         "name": "Pro · batalla larga · 7 plazas",
-        "price": "64.555 €",
-        "priceValue": 64555,
+        "price": "62.945 € (ref.)",
+        "priceValue": 62945,
         "battery": "86 kWh útiles",
+        "batteryType": "NMC (ref.)",
         "power": "286 CV",
-        "range": "467 km WLTP",
-        "rangeValue": 467,
+        "range": "508 km WLTP (ref. MY27)",
+        "rangeValue": 508,
         "accel": "7,9 s",
-        "seats": 7
+        "weightKg": 2747,
+        "seats": 7,
+        "charging": "200 kW CC (ref. batería) / 11 kW CA (ref.)"
+      },
+      {
+        "name": "Pro 4MOTION · batalla larga · 7 plazas",
+        "price": "65.970 € (ref.)",
+        "priceValue": 65970,
+        "battery": "86 kWh útiles",
+        "batteryType": "NMC (ref.)",
+        "power": "340 CV",
+        "range": "466 km WLTP (ref. MY27)",
+        "rangeValue": 466,
+        "accel": "6,4 s",
+        "weightKg": 2848,
+        "seats": 7,
+        "charging": "200 kW CC (ref. batería) / 11 kW CA (ref.)"
       },
       {
         "name": "GTX · batalla corta · 5 plazas",
-        "price": "77.729 €",
-        "priceValue": 77729,
+        "price": "78.265 € (ref.)",
+        "priceValue": 78265,
         "battery": "79 kWh útiles",
+        "batteryType": "NMC (ref.)",
         "power": "340 CV",
-        "range": "417 km WLTP",
-        "rangeValue": 417,
+        "range": "437 km WLTP (ref. MY27)",
+        "rangeValue": 437,
         "accel": "6,1 s",
-        "seats": 5
+        "weightKg": 2701,
+        "seats": 5,
+        "charging": "185 kW CC / 11 kW CA (ref.)"
       },
       {
         "name": "GTX · batalla larga · 7 plazas",
-        "price": "81.530 €",
-        "priceValue": 81530,
+        "price": "82.075 € (ref.)",
+        "priceValue": 82075,
         "battery": "86 kWh útiles",
+        "batteryType": "NMC (ref.)",
         "power": "340 CV",
-        "range": "456 km WLTP",
-        "rangeValue": 456,
-        "accel": "6,5 s",
-        "seats": 7
+        "range": "463 km WLTP (ref. MY27)",
+        "rangeValue": 463,
+        "accel": "6,4 s",
+        "weightKg": 2896,
+        "seats": 7,
+        "charging": "200 kW CC (ref. batería) / 11 kW CA (ref.)"
+      },
+      {
+        "name": "Origin · batalla corta · 5 plazas (referencia)",
+        "price": "55.719 € (ref. Fleetdata)",
+        "priceValue": 55719,
+        "battery": "79 kWh útiles",
+        "batteryType": "NMC (ref.)",
+        "power": "286 CV",
+        "range": "454 km WLTP (ref. anterior)",
+        "rangeValue": 454,
+        "accel": "7,6 s (ref. anterior)",
+        "seats": 5,
+        "charging": "185 kW CC / 11 kW CA (ref.)"
       }
     ],
     "colors": [
@@ -4248,17 +4516,28 @@ const carsData = [
     "brandUrl": "https://www.volkswagen-comerciales.es/es/modelos/id-buzz.html",
     "sources": [
       "https://www.volkswagen-comerciales.es/es/modelos/id-buzz.html",
-      "https://www.volkswagen-comerciales.es/idhub/content/dam/onehub_nfz/importers/es/modelos/catalogos/IDBUZZ_297x210.pdf",
-      "https://etiqueta0.com/furgonetas/volkswagen/id-buzz",
-      "https://www.volkswagen-comerciales.es/es/modelos/id-buzz.html/__layer/layers/ID-Buzz-SB/equipamiento_destaca/exterior/pinturas/master.layer"
+      "https://www.volkswagen-comerciales.es/es/quiero-un/id-buzz-emotion.html",
+      "https://www.volkswagen-comerciales.es/comunicacion/2026/04/28/volkswagen-vehiculos-comerciales-presenta-la-gama-electrificada-mas-completa-del-mercado/",
+      "https://www.volkswagen-comerciales.es/es/servicio-posventa/asistencia-garantias/garantias.html",
+      "https://ev.guru/es-es/coches-electricos/volkswagen-id-buzz/",
+      "https://www.carwow.es/volkswagen/id-buzz",
+      "https://www.espaciofurgo.com/ficha/volkswagen-id-buzz/"
     ],
-    "priceText": "55.719–81.530 €"
+    "priceText": "58.575–82.075 € (ref. MY27)",
+    "weightText": "2.545–2.896 kg (ref. MY27)",
+    "chargingInfo": {
+      "dcMax": "185 kW 79 / 200 kW 86 (ref.)",
+      "acMax": "11 kW (ref.)",
+      "fastChargeText": "GTX referencia fabricante 10–80 % en 26 min; resto según versión",
+      "connector": "CCS2",
+      "v2l": "Según equipamiento"
+    }
   },
   {
     "type": "Furgoneta / Monovolumen",
     "launchYear": 2022,
     "frunkText": "No disponible",
-    "batteryType": "NMC",
+    "batteryType": "NMC (ref. 79/86); 58 por confirmar",
     "videos": [
       {
         "title": "Volkswagen ID. Buzz Cargo — prueba oficial",
@@ -4275,16 +4554,23 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Tarifa de octubre de 2026 publicada sin IVA; precios calculados con IVA del 21 %, sin ayudas ni descuentos de financiación. Confirmar PVP vigente en configurador oficial."
+      "note": "Fleetdata diciembre: corto 170 CV/59 kWh 51.979 €, 286 CV 59.739 €, 340 CV 62.824 € con IVA añadido. Nueva versión corta 190 CV/58 kWh: oferta oficial al contado 42.841,62 € IVA incluido para profesionales hasta matriculación 31/12/2026; precio de catálogo sin campaña no publicado, oferta separada del rango de referencias. Larga 86 kWh anunciada sin PVP España."
     },
     "warranty": {
-      "vehicle": "Consultar condiciones vigentes de Volkswagen Vehículos Comerciales",
+      "vehicle": "3 años de fabricante; posibles ampliaciones según condiciones Volkswagen Comerciales",
       "battery": "8 años / 160.000 km",
       "capacity": "70 %"
     },
     "dataStatus": {
-      "status": "Tarifas orientativas octubre 2026; revisar configurador y equipamiento",
-      "checkedAt": "31/10/2026"
+      "checkedAt": "24/12/2026",
+      "status": "Nueva corta 58 kWh/190 CV/352 km y oferta oficial al contado 42.841,62 € profesionales hasta 31/12. Referencias tarifa Fleetdata diciembre conservadas, antigua 59/170 no confirmada en pedidos. Larga 86 kWh RWD/4MOTION anunciada 25/11, 4.400 L y 1.800 kg remolque, sin precio WLTP España. Configurador no permitió pasar de acabado; 79 kWh autonomías y peso de referencia secundarios. Galería pendiente.",
+      "sources": [
+        "https://www.volkswagen-comerciales.es/es/modelos/id-buzz-cargo.html",
+        "https://www.volkswagen-comerciales.es/es/quiero-un/id-buzz-emotion.html",
+        "https://www.volkswagen-comerciales.es/comunicacion/2026/11/25/inicio-de-produccion-en-hannover-el-nuevo-id-buzz-cargo-de-batalla-larga-amplia-la-gama/",
+        "https://www.espaciofurgo.com/ficha/volkswagen-id-buzz-cargo/",
+        "https://www.volkswagen-comerciales.es/es/servicio-posventa/asistencia-garantias/garantias.html"
+      ]
     },
     "id": 49,
     "brand": "Volkswagen",
@@ -4292,24 +4578,24 @@ const carsData = [
     "seats": 3,
     "priceMin": 51979,
     "priceMax": 62824,
-    "rangeText": "335–448 km",
-    "minRangeVal": 335,
+    "rangeText": "352–448 km (corta, MY27)",
+    "minRangeVal": 352,
     "maxRangeVal": 448,
-    "batteryText": "59–79 kWh útiles",
-    "powerText": "170–340 CV",
+    "batteryText": "58–86 kWh útiles",
+    "powerText": "190–340 CV (MY27)",
     "trunk": 3900,
     "acceleration": "Pendiente de confirmar",
-    "dimensions": "4,71 × 1,99 × 1,94 m",
-    "charging": "Carga rápida CC según batería y versión",
-    "description": "Furgoneta eléctrica de uso profesional con tres plazas delanteras y compartimento de carga separado. Ofrece 3,9 m³ de volumen útil, hasta aproximadamente 750 kg de carga útil según configuración y hasta 2.232 mm de longitud de carga con puertas batientes.",
+    "dimensions": "4,714–4,964 × 1,985 × 1,928 m (altura corta de ref.)",
+    "charging": "11 kW CA; CC varía por batería",
+    "description": "Furgoneta eléctrica de tres plazas para uso profesional. Batalla corta con 3.900 L, nueva batalla larga anunciada con 4.400 L y batería de 86 kWh. La versión corta actual de acceso dispone de 58 kWh útiles, 190 CV y 352 km WLTP.",
     "highlights": [
-      "Volumen de carga de 3,9 m³",
+      "3.900 L de carga (corta), 4.400 L en nueva larga anunciada",
       "Hasta aproximadamente 750 kg de carga útil según configuración",
       "Tres plazas delanteras y versiones de tracción trasera o total"
     ],
     "considerations": [
       "Los 3.900 litros corresponden a volumen comercial de carga, no a maletero de pasajeros",
-      "La carga útil depende de versión y equipamiento",
+      "La carga útil y autonomía cambian con batalla, versión y equipamiento. La gama 86 kWh larga está anunciada, no tiene precio español confirmado.",
       "Los precios comerciales suelen anunciarse sin IVA; aquí se incluye el 21 %",
       "Aceleración 0–100 km/h pendiente de verificación con ficha técnica oficial por motorización"
     ],
@@ -4322,37 +4608,77 @@ const carsData = [
     "cargoLengthMm": 2232,
     "trims": [
       {
-        "name": "Cargo · 59 kWh · tracción trasera",
-        "price": "51.979 €",
+        "name": "Cargo corto 59 kWh · 170 CV (ref. anterior)",
+        "price": "51.979 € (ref. Fleetdata)",
         "priceValue": 51979,
         "battery": "59 kWh útiles",
         "power": "170 CV",
-        "range": "335 km WLTP",
-        "rangeValue": 335,
+        "range": "335 km (ref. anterior)",
+        "rangeValue": null,
         "accel": "Pendiente de confirmar",
         "seats": 3
       },
       {
         "name": "Cargo · 79 kWh · tracción trasera",
-        "price": "59.739 €",
+        "price": "59.739 € (ref.)",
         "priceValue": 59739,
         "battery": "79 kWh útiles",
         "power": "286 CV",
-        "range": "448 km WLTP",
+        "range": "448 km WLTP (ref.)",
         "rangeValue": 448,
         "accel": "Pendiente de confirmar",
         "seats": 3
       },
       {
         "name": "Cargo 4MOTION · 79 kWh",
-        "price": "62.824 €",
+        "price": "62.824 € (ref.)",
         "priceValue": 62824,
         "battery": "79 kWh útiles",
         "power": "340 CV",
-        "range": "432 km WLTP",
-        "rangeValue": 432,
+        "range": "422 km WLTP (ref.)",
+        "rangeValue": 422,
         "accel": "Pendiente de confirmar",
         "seats": 3
+      },
+      {
+        "name": "Cargo corto 58 kWh · 190 CV",
+        "price": "42.841,62 € (oferta al contado)",
+        "priceValue": 42841.62,
+        "battery": "58 kWh útiles",
+        "batteryType": "Por confirmar",
+        "power": "190 CV",
+        "range": "352 km WLTP",
+        "rangeValue": 352,
+        "seats": 3,
+        "weightKg": 2309,
+        "accel": "Por confirmar",
+        "charging": "11 kW CA; CC por confirmar"
+      },
+      {
+        "name": "Cargo largo 86 kWh · 286 CV RWD (anunciado)",
+        "price": "Por confirmar en España",
+        "priceValue": null,
+        "battery": "86 kWh útiles",
+        "batteryType": "NMC (ref.)",
+        "power": "286 CV",
+        "range": "Por confirmar",
+        "rangeValue": null,
+        "seats": 3,
+        "accel": "Por confirmar",
+        "charging": "Por confirmar por versión"
+      },
+      {
+        "name": "Cargo largo 86 kWh · 340 CV 4MOTION (anunciado)",
+        "price": "Por confirmar en España",
+        "priceValue": null,
+        "battery": "86 kWh útiles",
+        "batteryType": "NMC (ref.)",
+        "power": "340 CV",
+        "range": "Por confirmar",
+        "rangeValue": null,
+        "seats": 3,
+        "accel": "Por confirmar",
+        "charging": "Por confirmar por versión"
       }
     ],
     "colors": [
@@ -4403,12 +4729,20 @@ const carsData = [
     ],
     "brandUrl": "https://www.volkswagen-comerciales.es/es/modelos/id-buzz-cargo.html",
     "sources": [
-      "https://www.volkswagen-comerciales.es/es/modelos/id-buzz-cargo.html/__layer/layers/id_buzz_cargo_sb/technical-data/master.layer",
-      "https://www.volkswagen-comerciales.es/es/electricos-hibridos/autonomia.html",
-      "https://etiqueta0.com/furgonetas/volkswagen/id-buzz",
-      "https://www.volkswagen-comerciales.es/idhub/content/dam/onehub_nfz/importers/es/modelos/catalogos/IDBUZZ_CARGO_297x210.pdf"
+      "https://www.volkswagen-comerciales.es/es/modelos/id-buzz-cargo.html",
+      "https://www.volkswagen-comerciales.es/es/quiero-un/id-buzz-emotion.html",
+      "https://www.volkswagen-comerciales.es/comunicacion/2026/11/25/inicio-de-produccion-en-hannover-el-nuevo-id-buzz-cargo-de-batalla-larga-amplia-la-gama/",
+      "https://www.espaciofurgo.com/ficha/volkswagen-id-buzz-cargo/",
+      "https://www.volkswagen-comerciales.es/es/servicio-posventa/asistencia-garantias/garantias.html"
     ],
-    "priceText": "51.979–62.824 €"
+    "priceText": "51.979–62.824 € (ref. tarifa)",
+    "weightText": "2.309 kg (Cargo 58, ref. Espaciofurgo)",
+    "chargingInfo": {
+      "dcMax": "Consultar por batería (referencia Pro anterior 170 kW)",
+      "acMax": "11 kW (ref. corta)",
+      "fastChargeText": "Por confirmar gama actual",
+      "connector": "CCS2"
+    }
   },
   {
     "id": 47,
