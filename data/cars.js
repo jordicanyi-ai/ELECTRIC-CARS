@@ -27613,4 +27613,255 @@ const carsData = [
     "availability": "M60 xDrive anunciado, apertura de pedidos a finales de enero 2027; no incluido."
   }
 }
+,
+{
+  "id": 142,
+  "brand": "Mercedes-Benz",
+  "model": "GLC Eléctrico",
+  "type": "SUV",
+  "launchYear": 2026,
+  "seats": 5,
+  "priceMin": 77167,
+  "priceMax": 77167,
+  "priceText": "77.167 €",
+  "rangeText": "666 km",
+  "minRangeVal": 666,
+  "maxRangeVal": 666,
+  "batteryText": "94 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "489 CV",
+  "trunk": 520,
+  "frunkText": "128 L",
+  "weightKg": 2535,
+  "weightText": "2.535 kg (MOM)",
+  "acceleration": "4,3 s",
+  "dimensions": "4,845 × 1,913 × 1,644 m",
+  "charging": "330 kW CC · 10–80 % en 22 min",
+  "description": "El GLC con tecnología EQ es un SUV de cinco plazas desarrollado sobre una nueva plataforma eléctrica de 800 V. La versión 400 4MATIC combina dos motores, tracción integral y una batería de 94 kWh útiles. Dispone de 520 litros de maletero y un compartimento delantero de 128 litros.",
+  "highlights": [
+    "Carga rápida de 330 kW: 10–80 % en 22 min.",
+    "Autonomía WLTP de 666 km en configuración de referencia.",
+    "Maletero delantero de 128 L y capacidad de remolque de 2.400 kg.",
+    "Bomba de calor de serie y tracción integral."
+  ],
+  "considerations": [
+    "Peso en orden de marcha de 2.535 kg.",
+    "Carga en CA de 22 kW y MBUX Hyperscreen opcionales.",
+    "Compatibilidad de carga CC con estaciones de 400 V mediante equipo específico."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes largos",
+    "SUV premium"
+  ],
+  "trims": [
+    {
+      "name": "400 4MATIC",
+      "price": "77.167 €",
+      "priceValue": 77167,
+      "battery": "94 kWh útiles",
+      "batteryType": "NMC",
+      "power": "360 kW (489 CV)",
+      "range": "666 km WLTP",
+      "rangeValue": 666,
+      "weightKg": 2535,
+      "accel": "4,3 s",
+      "charging": "330 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 520,
+      "traction": "Tracción integral",
+      "source": "https://www.mercedes-benz.es/passengercars/models/suv/glc-electric/overview.html"
+    }
+  ],
+  "images": [
+    "img/cars/mercedes-glc-electrico/mercedes-glc-electrico_01.webp",
+    "img/cars/mercedes-glc-electrico/mercedes-glc-electrico_02.webp",
+    "img/cars/mercedes-glc-electrico/mercedes-glc-electrico_03.webp",
+    "img/cars/mercedes-glc-electrico/mercedes-glc-electrico_04.webp",
+    "img/cars/mercedes-glc-electrico/mercedes-glc-electrico_05.webp",
+    "img/cars/mercedes-glc-electrico/mercedes-glc-electrico_06.webp",
+    "img/cars/mercedes-glc-electrico/mercedes-glc-electrico_07.webp",
+    "img/cars/mercedes-glc-electrico/mercedes-glc-electrico_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-glc-electrico/mercedes-glc-electrico_01.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IMG_7083.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista delantera tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/mercedes-glc-electrico/mercedes-glc-electrico_02.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IMG_6451.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista lateral y trasera. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/mercedes-glc-electrico/mercedes-glc-electrico_03.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IMG_5408.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista posterior tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/mercedes-glc-electrico/mercedes-glc-electrico_04.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IAA_2025_DSC_1867.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista general del habitáculo. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/mercedes-glc-electrico/mercedes-glc-electrico_05.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IAA_2025_DSC_1870.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Puesto de conducción y consola. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/mercedes-glc-electrico/mercedes-glc-electrico_06.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IAA_2025_DSC_2105.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Detalle de la parrilla iluminada. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/mercedes-glc-electrico/mercedes-glc-electrico_07.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IMG_6100.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vehículo en estación de recarga. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/mercedes-glc-electrico/mercedes-glc-electrico_08.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IMG_7650.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista exterior delantera. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IMG_7083.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IMG_6451.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IMG_5408.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IAA_2025_DSC_1867.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IAA_2025_DSC_1870.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IAA_2025_DSC_2105.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IMG_6100.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IMG_7650.jpg"
+  ],
+  "photoSourceNote": "Fotografías reales europeas X540 bajo CC BY-SA 4.0; dos vistas de habitáculo, exteriores y detalle. Distintos acabados.",
+  "colors": [
+    {
+      "name": "Negro",
+      "hex": "#191B1D"
+    },
+    {
+      "name": "Blanco polar",
+      "hex": "#F4F4EF"
+    },
+    {
+      "name": "Azul claro metalizado",
+      "hex": "#8FAFC2"
+    },
+    {
+      "name": "Azul sodalita metalizado",
+      "hex": "#253E61"
+    },
+    {
+      "name": "Negro obsidiana metalizado",
+      "hex": "#222528"
+    },
+    {
+      "name": "Plata high-tech metalizado",
+      "hex": "#B4B7B8"
+    },
+    {
+      "name": "Plata lavanda metalizado",
+      "hex": "#B1AEB9"
+    },
+    {
+      "name": "MANUFAKTUR blanco opalita bright",
+      "hex": "#EDECE6"
+    },
+    {
+      "name": "MANUFAKTUR rojo Patagonia metalizado",
+      "hex": "#9D252D"
+    },
+    {
+      "name": "MANUFAKTUR gris alpino",
+      "hex": "#74787A"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/mercedes/glc-ev/colores",
+    "https://dam.oneweb.mercedes-benz.com/api/public/content/belgium-passengercars-pricelist-2026-june-tarif_glc_suv.pdf"
+  ],
+  "colorResearchNote": "Paleta de diez pinturas contrastada con listado español y tarifa oficial belga de junio, hex aproximados.",
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Mercedes+GLC+400+4MATIC+electrico+prueba",
+      "thumb": "img/cars/mercedes-glc-electrico/mercedes-glc-electrico_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Mercedes-Benz es una marca alemana de Mercedes-Benz Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "brandUrl": "https://www.mercedes-benz.es/passengercars/models/suv/glc-electric/overview.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie al contado, IVA incluido.",
+    "source": "https://www.mercedes-benz.es/passengercars/models/electric.html"
+  },
+  "chargingInfo": {
+    "dcMax": "330 kW",
+    "acMax": "11 kW (22 opcional)",
+    "fastChargeText": "10–80 % en 22 min",
+    "connector": "CCS2",
+    "v2l": null
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % (ref.)"
+  },
+  "sources": [
+    "https://www.mercedes-benz.es/passengercars/models/suv/glc-electric/overview.html",
+    "https://www.mercedes-benz.es/passengercars/models/electric.html",
+    "https://media.mercedes-benz.com/en/article/b7a07378-7df6-407d-a074-7d44426efe70",
+    "https://autovidal.es/coches/nuevos/mercedes-benz/glc/todoterreno-5-puertas/2026/",
+    "https://www.mercedes-benz.es/passengercars/services/warranty.html",
+    "https://media.mbusa.com/news/2027-mercedes-benz-glc-electric-quick-reference-guide",
+    "https://ev-database.org/car/3296/Mercedes-Benz-GLC-400-4MATIC",
+    "https://www.arnoldclark.com/new-cars/ref/blk_pund7xd5h9eateqe"
+  ],
+  "dataStatus": {
+    "status": "Gama y datos técnicos verificados.",
+    "checkedAt": "24/12/2026"
+  },
+  "technicalNotes": {
+    "weight": "MOM fabricante España (2.535 kg con conductor; 2460 kg sin conductor según distribuidor).",
+    "trunk": "España página técnica 520 L; comunicado europeo VDA 570–1740 L, frunk líquido 128 L. Se prioriza la ficha España.",
+    "battery": "NMC confirmado ficha oficial USA MY27 de mismo 400 4MATIC 94 kWh, corroborado EV Database EU.",
+    "range": "666 km WLTP configuración comercial España; comunicado europeo junio 568–715 km según equipamiento. Campaña España máximo 707 km; no mezclar con referencia base.",
+    "warranty": "España confirma 3 años sin límite y certificado batería 8 años/160.000 km; 70 % referencia de documentación comercial UK para mismo 400 4MATIC, España umbral contractual por confirmar.",
+    "price": "PVP recomendado fabricante oficial España 77.167,35 €, redondeado; corroborado Autovidal 77.167. No descuentos ni ayudas.",
+    "availability": "GLC 250 y 300 4MATIC disponibles en Alemania: no se confirma PVP ni pedidos España; no incluidos."
+  }
+}
 ];
