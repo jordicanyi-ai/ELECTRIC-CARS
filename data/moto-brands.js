@@ -21,15 +21,19 @@ const motoBrands = {
         source: 'https://www.livewire.com/es-es'
     },
     Nerva: {
-        alliances: 'Nerva equipa varios de sus modelos eléctricos con baterías BYD Blade de química LFP.',
-        about: 'Nerva comercializa escúteres eléctricos para ciudad, trayectos interurbanos y reparto.',
-        source: 'https://nerva.eco/modelos'
+        origin: 'España', founded: '2022 (lanzamiento de la marca)', group: 'Nerva Eco S.L. · Grupo EFT',
+        about: 'Marca española de escúteres eléctricos lanzada en 2022 con el EXE. Su gama abarca la movilidad urbana, los maxiescúteres GT y el reparto profesional.',
+        alliances: 'Nerva forma parte del Grupo EFT, dedicado al almacenamiento de energía. Colabora con BYD en baterías y ensamblaje, y con Taro en componentes mecánicos.',
+        source: 'https://nerva.eco/modelos',
+        researchSources: ['https://nerva.eco/privacidad-nerva-app','https://mototaller.info/exe-ii-lift-y-cargo-la-ofensiva-electrica-de-nerva/','https://www.eldiario.es/euskadi/eldiariobrands-euskadi/bbva/nerva-scooters-electricas-150-kilometros-2-euros-conduccion-silenciosa-libre-emisiones-mantenimiento-reducido_1_12000670.html'],
+        researchNote: 'La sociedad anterior Eco-Motion cambió su denominación a Nerva Eco en febrero de 2022 (BORME-A-2022-33-20). El año mostrado es el lanzamiento de la marca, no la constitución de la sociedad.'
     },
     NEXT: {
-        founded: '2017',
+        origin: 'España', founded: '2017', group: 'NEXT Electric Motors S.L.',
         alliances: 'NEXT identifica a SVOLT como proveedor de la batería de la NX².',
         about: 'NEXT Motors comercializa escúteres eléctricos. Su NX² corresponde a la denominación de tipo V5.',
-        source: 'https://wearenextmotors.com/products/nx2'
+        source: 'https://wearenextmotors.com/products/nx2',
+        researchSources: ['https://wearenextmotors.com/pages/quienes-somos','https://wearenextmotors.com/policies/legal-notice']
     },
     'Citroën': {
         origin: 'Francia', founded: '1919', group: 'Stellantis',
@@ -43,8 +47,9 @@ const motoBrands = {
         source: 'https://www.bmw-motorrad.es/'
     },
     EFUN: {
-        origin: 'China', group: 'EFUN',
-        about: 'EFUN comercializa scooters eléctricos urbanos en España. Su gama incluye las familias Pusa y Lion.',
+        origin: 'China', founded: '2004 (fabricante)', group: 'EFUN Vehicle Co., Ltd.',
+        alliances: 'En España, EFUN colabora con Ecomobility Green World desde 2015. En 2025 esta última unificó su marca comercial bajo EFUN.',
+        about: 'EFUN nació en Xiamen en 2004 como fabricante de escúteres eléctricos. Su gama en España incluye las familias Pusa y Lion.',
         source: 'https://www.efunmotos.com/sobre-nosotros/'
     },
     Honda: {

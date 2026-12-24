@@ -398,7 +398,7 @@ const modal=document.getElementById('modal-content');modal.innerHTML=`
                             </span>
 
                             <h3 class="text-2xl font-black mt-1">
-                                Colores disponibles
+                                ${m.colorPaletteStatus === 'observed' ? 'Colores mostrados' : m.colorPaletteStatus === 'reference' ? 'Colores de referencia' : 'Colores disponibles'}
                             </h3>
 
                         </div>

@@ -1116,7 +1116,7 @@ let currentImageIndexes = {};
                             </span>
 
                             <h3 class="text-2xl font-black mt-1">
-                                Colores disponibles
+                                ${car.colorPaletteStatus === 'observed' ? 'Colores mostrados' : car.colorPaletteStatus === 'reference' ? 'Colores de referencia' : 'Colores disponibles'}
                             </h3>
 
                         </div>

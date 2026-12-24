@@ -27004,6 +27004,10 @@ const carsData = [
       "status": "Motorización eléctrica AWD española; medidas, autonomía y prestaciones confirmadas por BYD. PVP ref. 115.000 € sin descuentos según km77 y Quadis; peso en vacío de referencia 2.930 kg según Concesur y Carwow. Garantía exacta de batería y paleta española pendientes de confirmación."
     },
     "weightKg": 2930,
-    "warrantyResearchNotes": {"battery":"8 años / kilometraje por confirmar (150.000 km Concesur; 200.000 km Carwow)","capacity":"70 % según ficha Carwow; confirmar condiciones contractuales españolas"}
+    "warrantyResearchNotes": {"battery":"8 años / kilometraje por confirmar (150.000 km Concesur; 200.000 km Carwow)","capacity":"70 % según ficha Carwow; confirmar condiciones contractuales españolas"},
+    "colors": [{"name":"Emerald Green","hex":"#1F5C55"},{"name":"Sandstone Silver","hex":"#A9A9A7"}],
+    "colorPaletteStatus": "observed",
+    "colorSources": ["https://www.denza.com/es/configurador/z9gt","https://www.denza.com/fr/configurateur/z9gt"],
+    "colorResearchNote": "Verde y plata visibles en las fotos de la versión eléctrica; sus nombres coinciden con el configurador europeo. Disponibilidad completa española pendiente."
   }
 ];
