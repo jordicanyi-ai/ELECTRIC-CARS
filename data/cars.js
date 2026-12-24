@@ -30452,4 +30452,592 @@ const carsData = [
     "trunk": "480 L VDA ficha técnica España, frente a 527 L de página genérica."
   }
 }
+,
+{
+  "id": 151,
+  "brand": "Hyundai",
+  "model": "IONIQ 6",
+  "type": "Berlina",
+  "launchYear": 2022,
+  "seats": 5,
+  "priceMin": 44770,
+  "priceMax": 63770,
+  "priceText": "44.770–63.770 €",
+  "minRangeVal": 521,
+  "maxRangeVal": 680,
+  "rangeText": "521–680 km",
+  "batteryText": "63–84 kWh",
+  "batteryType": "NMC",
+  "powerText": "170–325 CV",
+  "trunk": 401,
+  "frunkText": "18–50 L",
+  "weightKg": 1817,
+  "weightText": "1.817–2.030 kg (tara mínima)",
+  "acceleration": "5,0–8,3 s",
+  "dimensions": "4,925–4,935 × 1,880 × 1,495 m",
+  "charging": "195–260 kW CC · 10–80 % en 18 min",
+  "description": "El Hyundai IONIQ 6 es una berlina eléctrica de 800 V con un coeficiente aerodinámico de 0,21. La actualización de 2025 incorpora baterías de 63 y 84 kWh, un frontal estilizado y un habitáculo actualizado. La gama ofrece tracción trasera o integral y acabados N Line, con un máximo de 680 km homologados WLTP.",
+  "highlights": [
+    "Autonomía de 521–680 km WLTP.",
+    "Carga del 10 al 80 % en 18 minutos.",
+    "Aerodinámica de 0,21 y bajo consumo homologado.",
+    "Maletero de 401 L y compartimento delantero."
+  ],
+  "considerations": [
+    "La versión N Line X y las llantas de 20 pulgadas reducen la autonomía.",
+    "La carrocería baja limita la altura de las plazas traseras.",
+    "Maletero de berlina con apertura más estrecha que un portón."
+  ],
+  "idealFor": [
+    "Viajes",
+    "Eficiencia",
+    "Carga rápida"
+  ],
+  "trims": [
+    {
+      "name": "Light 63 kWh RWD",
+      "price": "44.770 €",
+      "priceValue": 44770,
+      "battery": "63 kWh",
+      "batteryType": "NMC",
+      "power": "125 kW (170 CV)",
+      "range": "521 km WLTP",
+      "rangeValue": 521,
+      "weightKg": 1817,
+      "accel": "8,3 s",
+      "charging": "195 kW CC / 10,5 kW CA",
+      "trunk": 401,
+      "traction": "Tracción trasera",
+      "source": "https://www.carwow.es/hyundai/ioniq-6/caracteristicas-tecnicas"
+    },
+    {
+      "name": "Star 84 kWh RWD",
+      "price": "53.120 €",
+      "priceValue": 53120,
+      "battery": "84 kWh",
+      "batteryType": "NMC",
+      "power": "168 kW (228 CV)",
+      "range": "680 km WLTP",
+      "rangeValue": 680,
+      "weightKg": 1925,
+      "accel": "7,4 s",
+      "charging": "260 kW CC / 10,5 kW CA",
+      "trunk": 401,
+      "traction": "Tracción trasera",
+      "source": "https://www.carwow.es/hyundai/ioniq-6/caracteristicas-tecnicas"
+    },
+    {
+      "name": "N Line 84 kWh RWD",
+      "price": "54.670 €",
+      "priceValue": 54670,
+      "battery": "84 kWh",
+      "batteryType": "NMC",
+      "power": "168 kW (228 CV)",
+      "range": "585 km WLTP",
+      "rangeValue": 585,
+      "weightKg": 1925,
+      "accel": "7,4 s",
+      "charging": "260 kW CC / 10,5 kW CA",
+      "trunk": 401,
+      "traction": "Tracción trasera",
+      "source": "https://www.carwow.es/hyundai/ioniq-6/caracteristicas-tecnicas"
+    },
+    {
+      "name": "Energy 84 kWh RWD 18″",
+      "price": "57.670 €",
+      "priceValue": 57670,
+      "battery": "84 kWh",
+      "batteryType": "NMC",
+      "power": "168 kW (228 CV)",
+      "range": "680 km WLTP",
+      "rangeValue": 680,
+      "weightKg": 1925,
+      "accel": "7,4 s",
+      "charging": "260 kW CC / 10,5 kW CA",
+      "trunk": 401,
+      "traction": "Tracción trasera",
+      "source": "https://www.carwow.es/hyundai/ioniq-6/caracteristicas-tecnicas"
+    },
+    {
+      "name": "Energy 84 kWh AWD 18″",
+      "price": "60.770 €",
+      "priceValue": 60770,
+      "battery": "84 kWh",
+      "batteryType": "NMC",
+      "power": "239 kW (325 CV)",
+      "range": "650 km WLTP",
+      "rangeValue": 650,
+      "weightKg": 2030,
+      "accel": "5,1 s",
+      "charging": "260 kW CC / 10,5 kW CA",
+      "trunk": 401,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/hyundai/ioniq-6/caracteristicas-tecnicas"
+    },
+    {
+      "name": "Energy 84 kWh AWD 20″",
+      "price": "61.770 €",
+      "priceValue": 61770,
+      "battery": "84 kWh",
+      "batteryType": "NMC",
+      "power": "239 kW (325 CV)",
+      "range": "595 km WLTP",
+      "rangeValue": 595,
+      "weightKg": 2030,
+      "accel": "5,1 s",
+      "charging": "260 kW CC / 10,5 kW CA",
+      "trunk": 401,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/hyundai/ioniq-6/caracteristicas-tecnicas"
+    },
+    {
+      "name": "N Line X 84 kWh AWD",
+      "price": "63.770 €",
+      "priceValue": 63770,
+      "battery": "84 kWh",
+      "batteryType": "NMC",
+      "power": "239 kW (325 CV)",
+      "range": "570 km WLTP",
+      "rangeValue": 570,
+      "weightKg": 2030,
+      "accel": "5,0 s",
+      "charging": "260 kW CC / 10,5 kW CA",
+      "trunk": 401,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/hyundai/ioniq-6/caracteristicas-tecnicas"
+    }
+  ],
+  "images": [
+    "img/cars/hyundai-ioniq-6/hyundai_ioniq_6_01.webp",
+    "img/cars/hyundai-ioniq-6/hyundai_ioniq_6_02.webp",
+    "img/cars/hyundai-ioniq-6/hyundai_ioniq_6_03.webp",
+    "img/cars/hyundai-ioniq-6/hyundai_ioniq_6_04.webp",
+    "img/cars/hyundai-ioniq-6/hyundai_ioniq_6_05.webp",
+    "img/cars/hyundai-ioniq-6/hyundai_ioniq_6_06.webp",
+    "img/cars/hyundai-ioniq-6/hyundai_ioniq_6_07.webp",
+    "img/cars/hyundai-ioniq-6/hyundai_ioniq_6_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/hyundai-ioniq-6/hyundai_ioniq_6_01.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_CE1_PE_Transmission_Blue_Matte_(21).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista delantera tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-6/hyundai_ioniq_6_02.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_CE1_PE_Transmission_Blue_Pearl_(5).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista lateral. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-6/hyundai_ioniq_6_03.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_CE1_PE_Transmission_Blue_Matte_(23).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista trasera tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-6/hyundai_ioniq_6_04.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_CE1_PE_Black_Monotone_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Puesto de conducción. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-6/hyundai_ioniq_6_05.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_CE1_PE_Black_Monotone_(13).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Habitáculo delantero y consola. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-6/hyundai_ioniq_6_06.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_CE1_PE_Black_Monotone_(16).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Volante. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-6/hyundai_ioniq_6_07.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_CE1_PE_Transmission_Blue_Matte_(27).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Detalle de la llanta. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-6/hyundai_ioniq_6_08.webp",
+      "author": "© M 93",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_6_N_Line_(Facelift)_%E2%80%93_f_28082026.jpg",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "note": "Vista exterior N Line. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_CE1_PE_Transmission_Blue_Matte_(21).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_CE1_PE_Transmission_Blue_Pearl_(5).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_CE1_PE_Transmission_Blue_Matte_(23).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_CE1_PE_Black_Monotone_(1).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_CE1_PE_Black_Monotone_(13).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_CE1_PE_Black_Monotone_(16).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_CE1_PE_Transmission_Blue_Matte_(27).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_6_N_Line_(Facelift)_%E2%80%93_f_28082026.jpg"
+  ],
+  "photoSourceNote": "Fotografías reales de la generación y versión correspondiente; licencias CC BY-SA.",
+  "colors": [
+    {
+      "name": "Serenity White",
+      "hex": "#F0F0EA"
+    },
+    {
+      "name": "Aero Silver",
+      "hex": "#B6B8BC"
+    },
+    {
+      "name": "Transmission Blue",
+      "hex": "#667F87"
+    },
+    {
+      "name": "Nocturne Gray",
+      "hex": "#53585E"
+    },
+    {
+      "name": "Ultimate Red",
+      "hex": "#9E202B"
+    },
+    {
+      "name": "Sunset Brown",
+      "hex": "#765B52"
+    },
+    {
+      "name": "Biophilic Blue",
+      "hex": "#3D5362"
+    },
+    {
+      "name": "Abyss Black",
+      "hex": "#202124"
+    },
+    {
+      "name": "Gravity Gold Matte",
+      "hex": "#9D9788"
+    },
+    {
+      "name": "Celadon Gray Matte",
+      "hex": "#A2AAA5"
+    },
+    {
+      "name": "Transmission Blue Matte",
+      "hex": "#7B8C92"
+    },
+    {
+      "name": "Nocturne Gray Matte",
+      "hex": "#555B60"
+    }
+  ],
+  "colorSources": [
+    "https://dmassets.hyundai.com/is/content/hyundaiautoever/ioniq6_2601pdf"
+  ],
+  "colorResearchNote": "12 colores del catálogo español; tonos orientativos, disponibilidad según acabado.",
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Hyundai%20IONIQ%206%202026%20prueba",
+      "thumb": "img/cars/hyundai-ioniq-6/hyundai_ioniq_6_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/hyundai.png",
+    "group": "Hyundai Motor Group",
+    "relation": "Marca del grupo",
+    "note": "Hyundai es un fabricante surcoreano integrado en Hyundai Motor Group."
+  },
+  "countryOrigin": "Corea del Sur",
+  "automotiveGroup": "Hyundai Motor Group",
+  "brandUrl": "https://www.hyundai.com/es/es/modelos/ioniq6.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia al contado, IVA incluido.",
+    "source": "https://www.carwow.es/hyundai/ioniq-6/ofertas"
+  },
+  "chargingInfo": {
+    "dcMax": "195–260 kW",
+    "acMax": "10,5 kW",
+    "fastChargeText": "10–80 % en 18 min",
+    "connector": "CCS2",
+    "v2l": "Hasta 3,6 kW (según acabado)"
+  },
+  "warranty": {
+    "vehicle": "5 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "sources": [
+    "https://www.carwow.es/hyundai/ioniq-6/ofertas",
+    "https://www.carwow.es/hyundai/ioniq-6/caracteristicas-tecnicas",
+    "https://dmassets.hyundai.com/is/content/hyundaiautoever/ioniq6_2601pdf",
+    "https://dmassets.hyundai.com/is/content/hyundaiautoever/CATALOGO-interactivo_EVO_04.26pdf",
+    "https://www.hyundai.com/es/es/modelos/ioniq6.html",
+    "https://www.hyundai.com/es/es/modelos/ioniq6/descargas.html",
+    "https://www.hyundai.news/es/articles/press-releases/precios-gama-hyundai-ioniq-6.html",
+    "https://ev-database.org/car/3438/Hyundai-IONIQ-6-63-kWh-RWD",
+    "https://ev-database.org/car/3439/Hyundai-IONIQ-6-84-kWh-RWD",
+    "https://ev-database.org/car/3440/Hyundai-IONIQ-6-84-kWh-AWD",
+    "https://www.hyundai.com/es/es/posventa/myHyundaiCare/garantia.html"
+  ],
+  "dataStatus": {
+    "status": "Gama y datos técnicos contrastados. PVP de referencia.",
+    "checkedAt": "24/12/2026"
+  },
+  "technicalNotes": {
+    "battery": "Capacidad nominal 63/84 kWh; útil estimada 60/80 kWh, NMC EV Database.",
+    "weight": "Tara mínima del catálogo español por motor: 1817/1925/2030 kg, no peso CE con conductor.",
+    "range": "521/680/585/680/650/595/570 WLTP por acabado, catálogo España y ficha Carwow actual. N Line RWD 7,4 s ficha actual frente a aparente errata 5 s en PDF.",
+    "price": "PVP actuales del intermediario Carwow sin descuentos; la antigua N Line AWD 57.650 de lanzamiento no aparece entre ofertas actuales, sustituida por N Line X. No se cuenta como versión vigente.",
+    "charging": "195/260 kW según valores declarados de fabricante recogidos por EV Database; 10,5 CA y 18 min del catálogo español. 350 kW es potencia de estación.",
+    "trunk": "Catálogo español específico 401 L VDA, 50 RWD/18 AWD de frunk. Otras fichas europeas 45/14,5; se prioriza España."
+  }
+},
+{
+  "id": 152,
+  "brand": "Hyundai",
+  "model": "IONIQ 6 N",
+  "type": "Berlina",
+  "launchYear": 2026,
+  "seats": 5,
+  "priceMin": 79670,
+  "priceMax": 79670,
+  "priceText": "79.670 €",
+  "minRangeVal": 487,
+  "maxRangeVal": 487,
+  "rangeText": "487 km",
+  "batteryText": "84 kWh",
+  "batteryType": "NMC",
+  "powerText": "609 CV (650 CV Boost)",
+  "trunk": 401,
+  "frunkText": "14,5 L",
+  "weightKg": 2166,
+  "weightText": "2.166–2.201 kg (sin conductor)",
+  "acceleration": "3,4 s (3,2 s Launch Control)",
+  "dimensions": "4,935 × 1,940 × 1,495 m",
+  "charging": "260 kW CC · 10–80 % en 18 min",
+  "description": "El Hyundai IONIQ 6 N es la berlina deportiva eléctrica de la gama N. Sus dos motores desarrollan 609 CV y pueden alcanzar 650 CV de forma temporal con N Grin Boost. Incorpora un alerón trasero de cuello de cisne, chasis y refrigeración específicos, diferencial trasero electrónico y funciones N e-Shift y N Active Sound.",
+  "highlights": [
+    "609 CV de potencia y 650 CV con N Grin Boost.",
+    "0–100 km/h en 3,2 s con N Launch Control.",
+    "487 km WLTP y carga del 10 al 80 % en 18 minutos.",
+    "Chasis, frenos y refrigeración específicos, con modos N."
+  ],
+  "considerations": [
+    "Menor autonomía que el IONIQ 6 de mayor alcance.",
+    "Maletero de 401 L y 14,5 L delanteros.",
+    "Neumáticos deportivos de 20 pulgadas y mayor consumo."
+  ],
+  "idealFor": [
+    "Conducción deportiva",
+    "Uso diario",
+    "Carga rápida"
+  ],
+  "trims": [
+    {
+      "name": "N DSM AWD 84 kWh",
+      "price": "79.670 €",
+      "priceValue": 79670,
+      "battery": "84 kWh",
+      "batteryType": "NMC",
+      "power": "448 kW (609 CV) / 478 kW (650 CV Boost)",
+      "range": "487 km WLTP",
+      "rangeValue": 487,
+      "weightKg": 2166,
+      "accel": "3,4 s (3,2 s Launch Control)",
+      "charging": "260 kW CC / 10,5 kW CA",
+      "trunk": 401,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/hyundai/ioniq-6-n/ofertas"
+    }
+  ],
+  "images": [
+    "img/cars/hyundai-ioniq-6-n/hyundai_ioniq_6_n_01.webp",
+    "img/cars/hyundai-ioniq-6-n/hyundai_ioniq_6_n_02.webp",
+    "img/cars/hyundai-ioniq-6-n/hyundai_ioniq_6_n_03.webp",
+    "img/cars/hyundai-ioniq-6-n/hyundai_ioniq_6_n_04.webp",
+    "img/cars/hyundai-ioniq-6-n/hyundai_ioniq_6_n_05.webp",
+    "img/cars/hyundai-ioniq-6-n/hyundai_ioniq_6_n_06.webp",
+    "img/cars/hyundai-ioniq-6-n/hyundai_ioniq_6_n_07.webp",
+    "img/cars/hyundai-ioniq-6-n/hyundai_ioniq_6_n_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/hyundai-ioniq-6-n/hyundai_ioniq_6_n_01.webp",
+      "author": "Y.Leclercq",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_6N_-_Avant.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista delantera tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-6-n/hyundai_ioniq_6_n_02.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_N_CE1_N_Performance_Blue_Pearl_(10).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista lateral tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-6-n/hyundai_ioniq_6_n_03.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_6_N_Auto_Zuerich_2025_DSC_3120.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista trasera. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-6-n/hyundai_ioniq_6_n_04.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_N_CE1_N_Black_Onetone_(15).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Puesto de conducción. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-6-n/hyundai_ioniq_6_n_05.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_N_CE1_N_Black_Onetone_(10).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Asiento y habitáculo delantero. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-6-n/hyundai_ioniq_6_n_06.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_N_CE1_N_Black_Onetone_(14).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Detalle del asiento deportivo. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-6-n/hyundai_ioniq_6_n_07.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_N_CE1_N_Performance_Blue_Pearl_(24).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Detalle del alerón trasero. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-6-n/hyundai_ioniq_6_n_08.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_6_N_IAA_2025_DSC_2354.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista exterior tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_6N_-_Avant.jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_N_CE1_N_Performance_Blue_Pearl_(10).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_6_N_Auto_Zuerich_2025_DSC_3120.jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_N_CE1_N_Black_Onetone_(15).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_N_CE1_N_Black_Onetone_(10).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_N_CE1_N_Black_Onetone_(14).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_6_N_CE1_N_Performance_Blue_Pearl_(24).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_6_N_IAA_2025_DSC_2354.jpg"
+  ],
+  "photoSourceNote": "Fotografías reales de la generación y versión correspondiente; licencias CC BY-SA.",
+  "colors": [
+    {
+      "name": "Serenity White",
+      "hex": "#F0F0EA"
+    },
+    {
+      "name": "Performance Blue",
+      "hex": "#84C2E8"
+    },
+    {
+      "name": "Nocturne Gray",
+      "hex": "#53585E"
+    },
+    {
+      "name": "Abyss Black",
+      "hex": "#202124"
+    },
+    {
+      "name": "Gravity Gold Matte",
+      "hex": "#9D9788"
+    },
+    {
+      "name": "Nocturne Gray Matte",
+      "hex": "#555B60"
+    }
+  ],
+  "colorSources": [
+    "https://dmassets.hyundai.com/is/content/hyundaiautoever/Catalogo_IONIQ6N_062026pdf"
+  ],
+  "colorResearchNote": "Seis colores recogidos en catálogo español; tonos orientativos.",
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Hyundai%20IONIQ%206%20N%202026%20prueba",
+      "thumb": "img/cars/hyundai-ioniq-6-n/hyundai_ioniq_6_n_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/hyundai.png",
+    "group": "Hyundai Motor Group",
+    "relation": "Marca del grupo",
+    "note": "Hyundai es un fabricante surcoreano integrado en Hyundai Motor Group."
+  },
+  "countryOrigin": "Corea del Sur",
+  "automotiveGroup": "Hyundai Motor Group",
+  "brandUrl": "https://www.hyundai.com/es/es/modelos/ioniq6-n.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia al contado, IVA incluido.",
+    "source": "https://www.carwow.es/hyundai/ioniq-6-n/ofertas"
+  },
+  "chargingInfo": {
+    "dcMax": "260 kW",
+    "acMax": "10,5 kW",
+    "fastChargeText": "10–80 % en 18 min",
+    "connector": "CCS2",
+    "v2l": "Hasta 3,6 kW"
+  },
+  "warranty": {
+    "vehicle": "5 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "sources": [
+    "https://www.carwow.es/hyundai/ioniq-6-n/ofertas",
+    "https://dmassets.hyundai.com/is/content/hyundaiautoever/Catalogo_IONIQ6N_062026pdf",
+    "https://www.hyundai.com/es/es/modelos/ioniq6-n/datos-tecnicos-descargas.html",
+    "https://www.hyundai.com/es/es/modelos/ioniq6-n/autonomia-carga.html",
+    "https://coches.madrid/blog/hyundai-ioniq-5-n-vs-ioniq-6-n/",
+    "https://fichasyprecios.motor.elpais.com/hyundai/ioniq-6-n/",
+    "https://ev-database.org/car/3449/Hyundai-IONIQ-6-N",
+    "https://www.hyundai.com/es/es/posventa/myHyundaiCare/garantia.html"
+  ],
+  "dataStatus": {
+    "status": "Gama y datos técnicos contrastados. PVP de referencia.",
+    "checkedAt": "24/12/2026"
+  },
+  "technicalNotes": {
+    "battery": "84 kWh nominal oficial. NMC y 80 útiles estimados EV Database.",
+    "weight": "Tara mínima 2166 kg catálogo España; máximo 2201 página oficial.",
+    "range": "487 km WLTP oficial España.",
+    "price": "79.670 € DSM, disponible en Carwow y única versión según configurador España consultado por concesionario 29/10. 78.770 € N sin DSM consta en tarifas secundarias, no confirmada configuración vigente.",
+    "charging": "260 kW CC valor fabricante recogido EV Database, 10,5 CA catálogo España; 18min con cargador 350kW.",
+    "trunk": "401 L VDA + 14,5 L delantero catálogo España."
+  }
+}
 ];
