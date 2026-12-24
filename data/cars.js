@@ -31407,4 +31407,411 @@ const carsData = [
     "trunk": "338 L VDA tres filas, 908 L dos filas, 2419 L una fila, frunk 88 RWD/52 AWD."
   }
 }
+,
+{
+  "id": 154,
+  "brand": "Hyundai",
+  "model": "IONIQ 3",
+  "type": "Compacto",
+  "launchYear": 2026,
+  "seats": 5,
+  "priceMin": 29995,
+  "priceMax": 46295,
+  "priceText": "29.995–46.295 €",
+  "minRangeVal": 341,
+  "maxRangeVal": 497,
+  "rangeText": "341–497 km",
+  "batteryText": "42,2–61 kWh",
+  "batteryType": "LFP (42,2 kWh) / NMC (61 kWh)",
+  "powerText": "135–147 CV",
+  "trunk": 441,
+  "frunkText": "No",
+  "weightKg": 1550,
+  "weightText": "1.550–1.570 kg (tara mínima)",
+  "acceleration": "8,8–9,6 s",
+  "dimensions": "4,155–4,170 × 1,800 × 1,505–1,510 m",
+  "charging": "110–119 kW CC · 10–80 % en 29–30 min",
+  "description": "El Hyundai IONIQ 3 es un compacto eléctrico de tracción delantera sobre la plataforma E-GMP de 400 V. Se sitúa entre el INSTER y el KONA Eléctrico. Ofrece dos baterías de distinta química, un amplio maletero de 441 L con el compartimento Megabox de 119 L y el sistema multimedia Pleos Connect.",
+  "highlights": [
+    "Autonomía homologada de 341–497 km WLTP.",
+    "Maletero de 441 L, incluido el compartimento inferior de 119 L.",
+    "Batería LFP de 42,2 kWh o NMC de 61 kWh.",
+    "Carga AC de 22 kW y función V2L en versiones V2X."
+  ],
+  "considerations": [
+    "La versión de 61 kWh tiene menos potencia que la de 42,2 kWh.",
+    "Las versiones N Line Evo y llantas de 19 pulgadas reducen la autonomía.",
+    "Sin maletero delantero; la bomba de calor no es de serie en Select."
+  ],
+  "idealFor": [
+    "Ciudad",
+    "Uso familiar",
+    "Viajes"
+  ],
+  "trims": [
+    {
+      "name": "Select 42,2 kWh",
+      "price": "29.995 €",
+      "priceValue": 29995,
+      "battery": "42,2 kWh",
+      "batteryType": "LFP",
+      "power": "108 kW (147 CV)",
+      "range": "344 km WLTP",
+      "rangeValue": 344,
+      "weightKg": 1550,
+      "accel": "8,8 s",
+      "charging": "119 kW CC / 11 kW CA",
+      "trunk": 441,
+      "traction": "Tracción delantera",
+      "source": "https://coches.madrid/hyundai-ioniq-3-madrid/"
+    },
+    {
+      "name": "Trend 42,2 kWh",
+      "price": "33.895 €",
+      "priceValue": 33895,
+      "battery": "42,2 kWh",
+      "batteryType": "LFP",
+      "power": "108 kW (147 CV)",
+      "range": "341 km WLTP",
+      "rangeValue": 341,
+      "weightKg": 1550,
+      "accel": "8,8 s",
+      "charging": "119 kW CC / 11 kW CA",
+      "trunk": 441,
+      "traction": "Tracción delantera",
+      "source": "https://coches.madrid/hyundai-ioniq-3-madrid/"
+    },
+    {
+      "name": "Select 61 kWh",
+      "price": "33.995 €",
+      "priceValue": 33995,
+      "battery": "61 kWh",
+      "batteryType": "NMC",
+      "power": "99,5 kW (135 CV)",
+      "range": "497 km WLTP",
+      "rangeValue": 497,
+      "weightKg": 1555,
+      "accel": "9,5 s",
+      "charging": "110 kW CC / 11 kW CA",
+      "trunk": 441,
+      "traction": "Tracción delantera",
+      "source": "https://coches.madrid/hyundai-ioniq-3-madrid/"
+    },
+    {
+      "name": "Trend 61 kWh",
+      "price": "37.895 €",
+      "priceValue": 37895,
+      "battery": "61 kWh",
+      "batteryType": "NMC",
+      "power": "99,5 kW (135 CV)",
+      "range": "488 km WLTP",
+      "rangeValue": 488,
+      "weightKg": 1555,
+      "accel": "9,5 s",
+      "charging": "110 kW CC / 11 kW CA",
+      "trunk": 441,
+      "traction": "Tracción delantera",
+      "source": "https://coches.madrid/hyundai-ioniq-3-madrid/"
+    },
+    {
+      "name": "N Line 61 kWh",
+      "price": "39.995 €",
+      "priceValue": 39995,
+      "battery": "61 kWh",
+      "batteryType": "NMC",
+      "power": "99,5 kW (135 CV)",
+      "range": "456 km WLTP",
+      "rangeValue": 456,
+      "weightKg": 1570,
+      "accel": "9,6 s",
+      "charging": "110 kW CC / 11 kW CA",
+      "trunk": 441,
+      "traction": "Tracción delantera",
+      "source": "https://coches.madrid/hyundai-ioniq-3-madrid/"
+    },
+    {
+      "name": "Prime 61 kWh",
+      "price": "43.495 €",
+      "priceValue": 43495,
+      "battery": "61 kWh",
+      "batteryType": "NMC",
+      "power": "99,5 kW (135 CV)",
+      "range": "484 km WLTP",
+      "rangeValue": 484,
+      "weightKg": 1555,
+      "accel": "9,5 s",
+      "charging": "110 kW CC / 11 kW CA",
+      "trunk": 441,
+      "traction": "Tracción delantera",
+      "source": "https://coches.madrid/hyundai-ioniq-3-madrid/"
+    },
+    {
+      "name": "N Line Evo 61 kWh",
+      "price": "44.795 €",
+      "priceValue": 44795,
+      "battery": "61 kWh",
+      "batteryType": "NMC",
+      "power": "99,5 kW (135 CV)",
+      "range": "428 km WLTP",
+      "rangeValue": 428,
+      "weightKg": 1570,
+      "accel": "9,6 s",
+      "charging": "110 kW CC / 11 kW CA",
+      "trunk": 441,
+      "traction": "Tracción delantera",
+      "source": "https://coches.madrid/hyundai-ioniq-3-madrid/"
+    },
+    {
+      "name": "Prime V2X 61 kWh",
+      "price": "44.995 €",
+      "priceValue": 44995,
+      "battery": "61 kWh",
+      "batteryType": "NMC",
+      "power": "99,5 kW (135 CV)",
+      "range": "484 km WLTP",
+      "rangeValue": 484,
+      "weightKg": 1555,
+      "accel": "9,5 s",
+      "charging": "110 kW CC / 22 kW CA",
+      "trunk": 441,
+      "traction": "Tracción delantera",
+      "source": "https://coches.madrid/hyundai-ioniq-3-madrid/"
+    },
+    {
+      "name": "N Line Evo V2X 61 kWh",
+      "price": "46.295 €",
+      "priceValue": 46295,
+      "battery": "61 kWh",
+      "batteryType": "NMC",
+      "power": "99,5 kW (135 CV)",
+      "range": "428 km WLTP",
+      "rangeValue": 428,
+      "weightKg": 1570,
+      "accel": "9,6 s",
+      "charging": "110 kW CC / 22 kW CA",
+      "trunk": 441,
+      "traction": "Tracción delantera",
+      "source": "https://coches.madrid/hyundai-ioniq-3-madrid/"
+    }
+  ],
+  "images": [
+    "img/cars/hyundai-ioniq-3/hyundai_ioniq_3_01.webp",
+    "img/cars/hyundai-ioniq-3/hyundai_ioniq_3_02.webp",
+    "img/cars/hyundai-ioniq-3/hyundai_ioniq_3_03.webp",
+    "img/cars/hyundai-ioniq-3/hyundai_ioniq_3_04.webp",
+    "img/cars/hyundai-ioniq-3/hyundai_ioniq_3_05.webp",
+    "img/cars/hyundai-ioniq-3/hyundai_ioniq_3_06.webp",
+    "img/cars/hyundai-ioniq-3/hyundai_ioniq_3_07.webp",
+    "img/cars/hyundai-ioniq-3/hyundai_ioniq_3_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/hyundai-ioniq-3/hyundai_ioniq_3_01.webp",
+      "author": "© Hyundai Motor Europe",
+      "source": "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-ioniq-3-design-technology-001?wid=1024&bfc=off",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.hyundai.news/eu/terms-of-use.html",
+      "note": "Vista delantera tres cuartos. Fotografía oficial de prensa, redimensionada y convertida a WebP. Exclusivamente para uso editorial, no para publicidad ni promoción."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-3/hyundai_ioniq_3_02.webp",
+      "author": "© Hyundai Motor Europe",
+      "source": "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-ioniq-3-design-technology-261?wid=1024&bfc=off",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.hyundai.news/eu/terms-of-use.html",
+      "note": "Vista lateral. Fotografía oficial de prensa, redimensionada y convertida a WebP. Exclusivamente para uso editorial, no para publicidad ni promoción."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-3/hyundai_ioniq_3_03.webp",
+      "author": "© Hyundai Motor Europe",
+      "source": "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-ioniq-3-design-technology-005?wid=1024&bfc=off",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.hyundai.news/eu/terms-of-use.html",
+      "note": "Vista trasera. Fotografía oficial de prensa, redimensionada y convertida a WebP. Exclusivamente para uso editorial, no para publicidad ni promoción."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-3/hyundai_ioniq_3_04.webp",
+      "author": "© Hyundai Motor Europe",
+      "source": "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-ioniq-3-design-technology-117?wid=1024&bfc=off",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.hyundai.news/eu/terms-of-use.html",
+      "note": "Puesto de conducción. Fotografía oficial de prensa, redimensionada y convertida a WebP. Exclusivamente para uso editorial, no para publicidad ni promoción."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-3/hyundai_ioniq_3_05.webp",
+      "author": "© Hyundai Motor Europe",
+      "source": "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-ioniq-3-design-technology-133?wid=1024&bfc=off",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.hyundai.news/eu/terms-of-use.html",
+      "note": "Asientos delanteros. Fotografía oficial de prensa, redimensionada y convertida a WebP. Exclusivamente para uso editorial, no para publicidad ni promoción."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-3/hyundai_ioniq_3_06.webp",
+      "author": "© Hyundai Motor Europe",
+      "source": "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-ioniq-3-design-technology-158?wid=1024&bfc=off",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.hyundai.news/eu/terms-of-use.html",
+      "note": "Plazas traseras. Fotografía oficial de prensa, redimensionada y convertida a WebP. Exclusivamente para uso editorial, no para publicidad ni promoción."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-3/hyundai_ioniq_3_07.webp",
+      "author": "© Hyundai Motor Europe",
+      "source": "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-ioniq-3-unveil-0426-interior-05?wid=1024&bfc=off",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.hyundai.news/eu/terms-of-use.html",
+      "note": "Maletero. Fotografía oficial de prensa, redimensionada y convertida a WebP. Exclusivamente para uso editorial, no para publicidad ni promoción."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-3/hyundai_ioniq_3_08.webp",
+      "author": "© Hyundai Motor Europe",
+      "source": "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-ioniq-3-design-technology-036?wid=1024&bfc=off",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.hyundai.news/eu/terms-of-use.html",
+      "note": "Vista exterior en movimiento. Fotografía oficial de prensa, redimensionada y convertida a WebP. Exclusivamente para uso editorial, no para publicidad ni promoción."
+    }
+  ],
+  "photoSources": [
+    "https://www.hyundai.news/eu/models/electrified/ioniq-3/images.html",
+    "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-ioniq-3-design-technology-001?wid=1024&bfc=off",
+    "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-ioniq-3-design-technology-261?wid=1024&bfc=off",
+    "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-ioniq-3-design-technology-005?wid=1024&bfc=off",
+    "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-ioniq-3-design-technology-117?wid=1024&bfc=off",
+    "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-ioniq-3-design-technology-133?wid=1024&bfc=off",
+    "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-ioniq-3-design-technology-158?wid=1024&bfc=off",
+    "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-ioniq-3-unveil-0426-interior-05?wid=1024&bfc=off",
+    "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-ioniq-3-design-technology-036?wid=1024&bfc=off"
+  ],
+  "photoSourceNote": "Ocho fotografías oficiales del portal de prensa Hyundai Motor Europe, solo para uso editorial según sus términos de uso.",
+  "colors": [
+    {
+      "name": "Vibrant Blue",
+      "hex": "#385E9F"
+    },
+    {
+      "name": "Atlas White",
+      "hex": "#F0F0EA"
+    },
+    {
+      "name": "Vibrant Blue / Phantom Black",
+      "hex": "#385E9F",
+      "secondaryHex": "#1B1D21"
+    },
+    {
+      "name": "Aurora Gray",
+      "hex": "#8A8E8C"
+    },
+    {
+      "name": "Lumen Gray",
+      "hex": "#B1B3B7"
+    },
+    {
+      "name": "Phantom Black",
+      "hex": "#1B1D21"
+    },
+    {
+      "name": "Fierce Red",
+      "hex": "#B8212B"
+    },
+    {
+      "name": "Ice Blue",
+      "hex": "#AEC7D5"
+    },
+    {
+      "name": "Atlas White / Phantom Black",
+      "hex": "#F0F0EA",
+      "secondaryHex": "#1B1D21"
+    },
+    {
+      "name": "Fierce Red Matte",
+      "hex": "#A62D32"
+    },
+    {
+      "name": "Lumen Gray / Phantom Black",
+      "hex": "#B1B3B7",
+      "secondaryHex": "#1B1D21"
+    },
+    {
+      "name": "Fierce Red / Phantom Black",
+      "hex": "#B8212B",
+      "secondaryHex": "#1B1D21"
+    },
+    {
+      "name": "Ice Blue / Phantom Black",
+      "hex": "#AEC7D5",
+      "secondaryHex": "#1B1D21"
+    },
+    {
+      "name": "Fierce Red Matte / Phantom Black",
+      "hex": "#A62D32",
+      "secondaryHex": "#1B1D21"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/hyundai/ioniq-3/colores",
+    "https://dmassets.hyundai.com/is/content/hyundaiautoever/DIGITAL_IONIQ_3_20260930_1280x720"
+  ],
+  "colorResearchNote": "14 combinaciones del catálogo español de referencia. Los colores adicionales del catálogo europeo no se confirman disponibles en España.",
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Hyundai+IONIQ+3+prueba",
+      "thumb": "img/cars/hyundai-ioniq-3/hyundai_ioniq_3_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/hyundai.png",
+    "group": "Hyundai Motor Group",
+    "relation": "Marca del grupo",
+    "note": "Hyundai es un fabricante surcoreano integrado en Hyundai Motor Group."
+  },
+  "countryOrigin": "Corea del Sur",
+  "automotiveGroup": "Hyundai Motor Group",
+  "brandUrl": "https://www.hyundai.com/es/es/modelos/ioniq3.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia al contado, IVA incluido.",
+    "source": "https://www.carwow.es/hyundai/ioniq-3/ofertas"
+  },
+  "chargingInfo": {
+    "dcMax": "110–119 kW",
+    "acMax": "11–22 kW",
+    "fastChargeText": "10–80 % en 29–30 min",
+    "connector": "CCS2",
+    "v2l": "3,6 kW (versiones V2X)"
+  },
+  "warranty": {
+    "vehicle": "5 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "sources": [
+    "https://www.carwow.es/hyundai/ioniq-3/ofertas",
+    "https://www.carwow.es/hyundai/ioniq-3/caracteristicas-tecnicas",
+    "https://dmassets.hyundai.com/is/content/hyundaiautoever/CATALOGO-interactivo_EVO_04.26pdf",
+    "https://www1.hyundai.com/eu/en/models/ioniq-3/technical-data-downloads.html",
+    "https://coches.madrid/hyundai-ioniq-3-madrid/",
+    "https://www.carwow.es/hyundai/ioniq-3/colores",
+    "https://www.hyundai.com/es/es/modelos/ioniq3.html",
+    "https://dmassets.hyundai.com/is/content/hyundaiautoever/DIGITAL_IONIQ_3_20260930_1280x720",
+    "https://ev-database.org/car/3554/Hyundai-IONIQ-3-422-kWh",
+    "https://ev-database.org/car/3555/Hyundai-IONIQ-3-61-kWh",
+    "https://testcoches.es/modelos/hyundai-ioniq-3-2026/",
+    "https://www.hyundai.com/es/es/posventa/myHyundaiCare/garantia.html"
+  ],
+  "dataStatus": {
+    "status": "Gama y datos técnicos contrastados. PVP de referencia.",
+    "checkedAt": "24/12/2026"
+  },
+  "technicalNotes": {
+    "battery": "CATL LFP 42,2 nominal; Samsung NMC 61 nominal (EV Database). Útiles estimadas 41/58 kWh.",
+    "weight": "Tara mínima catálogo España 1550/1555/1570kg, no peso CE.",
+    "range": "341–497 km homologados por nueve acabados España; 335 km con 18 pulgadas en batería pequeña no ofertada entre las nueve variantes españolas.",
+    "price": "PVP Carwow actual comprobados HTML 24/12/2026, coinciden con configurador concesionario 26/10; precio de acceso oficial Hyundai 29.995. Sin descuentos ni ayudas.",
+    "charging": "119 kW 42,2 / 110 kW 61; 29/30 min catálogo España. 11 CA serie, 22 CA y V2L solo acabados V2X según concesionario español.",
+    "acceleration": "8,8 s en catálogo España y Carwow vs 8,7 en ficha europea; 9,5 s LR estándar y 9,6 N Line de ficha europea detallada.",
+    "trunk": "441 L incluye Megabox 119L; 1213 abatidos. Prueba independiente confirma ausencia de frunk.",
+    "photoUsage": "Fotografías oficiales licenciadas exclusivamente para uso editorial por Hyundai Motor Europe. Solo ficha informativa y comparador independiente. No reutilizar para anuncios, promoción, ventas o publicidad."
+  }
+}
 ];
