@@ -28143,4 +28143,305 @@ const carsData = [
     "availability": "La gama estándar 200/250+/350 4MATIC está en la página española; AMG CLA 45 4MATIC+ tiene página y gama propias y se tratará como ficha independiente. CLA 250 71 kWh disponible en otros mercados, no incluido sin PVP España confirmado."
   }
 }
+,
+{
+  "id": 144,
+  "brand": "BMW",
+  "model": "i5 Berlina",
+  "type": "Berlina",
+  "launchYear": 2023,
+  "seats": 5,
+  "priceMin": 77850,
+  "priceMax": 115700,
+  "priceText": "77.850–115.700 €",
+  "rangeText": "473–627 km",
+  "minRangeVal": 473,
+  "maxRangeVal": 627,
+  "batteryText": "81,2 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "340–601 CV",
+  "trunk": 490,
+  "frunkText": "No",
+  "weightKg": 2195,
+  "weightText": "2.195–2.370 kg (CE)",
+  "acceleration": "3,8–6,0 s",
+  "dimensions": "5,060 × 1,900 × 1,505–1,515 m",
+  "charging": "205 kW CC · 10–80 % en 30 min",
+  "description": "El BMW i5 Berlina (G60) es la variante eléctrica del Serie 5 de octava generación. Su batería de 81,2 kWh útiles alimenta tres motorizaciones: eDrive40 con propulsión trasera, xDrive40 con tracción integral y M60 xDrive de 601 CV. Dispone de cinco plazas y 490 litros de maletero.",
+  "highlights": [
+    "Autonomía WLTP de 473–627 km según versión y equipamiento.",
+    "Carga rápida de 205 kW: 10–80 % en 30 min.",
+    "Maletero de 490 litros y cinco plazas.",
+    "Potencias de 340, 394 y 601 CV."
+  ],
+  "considerations": [
+    "Longitud de 5,06 m, a tener en cuenta en plazas de aparcamiento.",
+    "Peso en vacío CE de 2.195–2.370 kg.",
+    "Carga en CA de 22 kW opcional en xDrive40 y de serie en M60."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Berlina ejecutiva",
+    "Uso familiar"
+  ],
+  "trims": [
+    {
+      "name": "eDrive40",
+      "price": "77.850 €",
+      "priceValue": 77850,
+      "battery": "81,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "250 kW (340 CV)",
+      "range": "513–627 km WLTP",
+      "rangeValue": 627,
+      "weightKg": 2195,
+      "accel": "6,0 s",
+      "charging": "205 kW CC / 11 kW CA",
+      "trunk": 490,
+      "traction": "Propulsión trasera",
+      "source": "https://www.bmw.es/es/coches-bmw/bmw-i/i5/datos-tecnicos.html"
+    },
+    {
+      "name": "xDrive40",
+      "price": "80.400 €",
+      "priceValue": 80400,
+      "battery": "81,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "290 kW (394 CV)",
+      "range": "488–581 km WLTP",
+      "rangeValue": 581,
+      "weightKg": 2345,
+      "accel": "5,4 s",
+      "charging": "205 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 490,
+      "traction": "Tracción integral",
+      "source": "https://www.bmw.es/es/coches-bmw/bmw-i/i5/datos-tecnicos.html"
+    },
+    {
+      "name": "M60 xDrive",
+      "price": "115.700 €",
+      "priceValue": 115700,
+      "battery": "81,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "442 kW (601 CV)",
+      "range": "473–540 km WLTP",
+      "rangeValue": 540,
+      "weightKg": 2370,
+      "accel": "3,8 s",
+      "charging": "205 kW CC / 22 kW CA",
+      "trunk": 490,
+      "traction": "Tracción integral",
+      "source": "https://www.bmw.es/es/coches-bmw/bmw-i/i5/datos-tecnicos.html"
+    }
+  ],
+  "images": [
+    "img/cars/bmw-i5/bmw_i5_01.webp",
+    "img/cars/bmw-i5/bmw_i5_02.webp",
+    "img/cars/bmw-i5/bmw_i5_03.webp",
+    "img/cars/bmw-i5/bmw_i5_04.webp",
+    "img/cars/bmw-i5/bmw_i5_05.webp",
+    "img/cars/bmw-i5/bmw_i5_06.webp",
+    "img/cars/bmw-i5/bmw_i5_07.webp",
+    "img/cars/bmw-i5/bmw_i5_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/bmw-i5/bmw_i5_01.webp",
+      "author": "Ethan Llamas",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_i5_G60_eDrive40_Cape_York_Green_Metallic_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista delantera tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/bmw-i5/bmw_i5_02.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_G60E_i5_eDrive40_M_Sport_PRO_Alpine_White_(18).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista lateral. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/bmw-i5/bmw_i5_03.webp",
+      "author": "Ethan Llamas",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_i5_G60_eDrive40_Cape_York_Green_Metallic_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista trasera tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/bmw-i5/bmw_i5_04.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_G60E_i5_Espresso_Brown_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista general del habitáculo. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/bmw-i5/bmw_i5_05.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_i5_IAA_2023_1X7A0106.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Puesto de conducción y consola. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/bmw-i5/bmw_i5_06.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_G60E_i5_Espresso_Brown_(5).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Detalle del volante e instrumentos. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/bmw-i5/bmw_i5_07.webp",
+      "author": "Tokumeigakarinoaoshima",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_i5_eDrive40_M_Sport_(G60)_rear.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista exterior posterior. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/bmw-i5/bmw_i5_08.webp",
+      "author": "Calreyn88",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_BMW_i5_40_eDrive_M_Sport_Pro.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista exterior delantera. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:BMW_i5_G60_eDrive40_Cape_York_Green_Metallic_01.jpg",
+    "https://commons.wikimedia.org/wiki/File:BMW_G60E_i5_eDrive40_M_Sport_PRO_Alpine_White_(18).jpg",
+    "https://commons.wikimedia.org/wiki/File:BMW_i5_G60_eDrive40_Cape_York_Green_Metallic_02.jpg",
+    "https://commons.wikimedia.org/wiki/File:BMW_G60E_i5_Espresso_Brown_(1).jpg",
+    "https://commons.wikimedia.org/wiki/File:BMW_i5_IAA_2023_1X7A0106.jpg",
+    "https://commons.wikimedia.org/wiki/File:BMW_G60E_i5_Espresso_Brown_(5).jpg",
+    "https://commons.wikimedia.org/wiki/File:BMW_i5_eDrive40_M_Sport_(G60)_rear.jpg",
+    "https://commons.wikimedia.org/wiki/File:2023_BMW_i5_40_eDrive_M_Sport_Pro.jpg"
+  ],
+  "photoSourceNote": "Fotografías reales de la berlina G60 bajo CC BY-SA 4.0, distintas versiones y equipamientos.",
+  "colors": [
+    {
+      "name": "Alpine White",
+      "hex": "#F5F5EF"
+    },
+    {
+      "name": "Mineral White",
+      "hex": "#E5E4DD"
+    },
+    {
+      "name": "Night Dusk Blue",
+      "hex": "#28394B"
+    },
+    {
+      "name": "M Carbon Black",
+      "hex": "#20252C"
+    },
+    {
+      "name": "M Brooklyn Grey",
+      "hex": "#A1A7AA"
+    },
+    {
+      "name": "Oxide Grey",
+      "hex": "#807D73"
+    },
+    {
+      "name": "Fire Red",
+      "hex": "#A62F35"
+    },
+    {
+      "name": "Cape York Green",
+      "hex": "#4F6A66"
+    },
+    {
+      "name": "Black Sapphire",
+      "hex": "#202225"
+    },
+    {
+      "name": "Phytonic Blue",
+      "hex": "#244C6B"
+    },
+    {
+      "name": "Sophisto Grey",
+      "hex": "#555759"
+    },
+    {
+      "name": "BMW Individual Tanzanite Blue",
+      "hex": "#253B60"
+    },
+    {
+      "name": "BMW Individual Frozen Pure Grey",
+      "hex": "#868D90"
+    },
+    {
+      "name": "BMW Individual Frozen Deep Grey",
+      "hex": "#555959"
+    },
+    {
+      "name": "BMW Individual Frozen Portimao Blue",
+      "hex": "#3D5A80"
+    }
+  ],
+  "colorSources": [
+    "https://www.bmw.es/es/coches-bmw/bmw-i/i5/caracteristicas.html",
+    "https://www.carwow.es/bmw/i5/colores"
+  ],
+  "colorResearchNote": "Cinco pinturas en página BMW España y restantes en listado español Carwow; disponibilidad depende del acabado. Hex orientativos.",
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=BMW+i5+Berlina+G60+prueba",
+      "thumb": "img/cars/bmw-i5/bmw_i5_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/bmw.svg",
+    "group": "BMW Group",
+    "relation": "Marca del grupo",
+    "note": "BMW es una marca alemana del BMW Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "BMW Group",
+  "brandUrl": "https://www.bmw.es/es/coches-bmw/bmw-i/i5/caracteristicas.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie al contado, IVA incluido (referencia de tarifa).",
+    "source": "https://www.carwow.es/bmw/i5"
+  },
+  "chargingInfo": {
+    "dcMax": "205 kW",
+    "acMax": "11–22 kW",
+    "fastChargeText": "10–80 % en 30 min",
+    "connector": "CCS2",
+    "v2l": null
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "sources": [
+    "https://www.bmw.es/es/coches-bmw/bmw-i/i5/datos-tecnicos.html",
+    "https://www.bmw.es/es/coches-bmw/bmw-i/i5/caracteristicas.html",
+    "https://www.carwow.es/bmw/i5",
+    "https://www.ceresmotor.es/coches/nuevos/",
+    "https://www.carwow.es/bmw/i5/colores",
+    "https://www.bmw.es/es/topics/accesorios-servicios/bmw-service/servicios-exclusivos-garantia-bmw.html",
+    "https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/responsibility/downloads/en/2024/BMW_Vehicle_Footprint_i5_eDrive40_EN.pdf",
+    "https://ev-database.org/car/3112/BMW-i5-eDrive40-Sedan"
+  ],
+  "dataStatus": {
+    "status": "Gama y datos técnicos verificados; precios de referencia.",
+    "checkedAt": "24/12/2026"
+  },
+  "technicalNotes": {
+    "weight": "Peso en vacío CE con conductor de 75 kg, por versión.",
+    "battery": "81,2 kWh útiles por BMW España; química NMC según referencias técnicas y documentación de materiales BMW.",
+    "range": "Intervalos WLTP del fabricante, por versión/equipamiento; referencias de concesionario 535–601 eDrive40 para su equipamiento, no sustituye intervalo técnico oficial.",
+    "price": "PVP sin oferta del comparador español; base corroborada por concesionario oficial Ceres Motor MY27. Campaña M Sport al contado 71.284,93 € hasta 31/12/2026 excluida. Confirmación directa del PVP de las versiones xDrive y M60 en configurador pendiente.",
+    "availability": "Berlina G60, no incluye Touring G61."
+  }
+}
 ];
