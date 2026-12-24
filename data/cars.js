@@ -33525,4 +33525,821 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 162,
+  "brand": "Toyota",
+  "model": "Proace EV",
+  "type": "Furgoneta de carga",
+  "launchYear": 2024,
+  "priceMin": 41250,
+  "priceMax": 48650,
+  "priceText": "41.250–48.650 €",
+  "rangeText": "196–349 km WLTP",
+  "minRangeVal": 196,
+  "maxRangeVal": 349,
+  "batteryText": "50–75 kWh",
+  "batteryType": "NMC",
+  "powerText": "136 CV",
+  "trunk": null,
+  "frunkText": "No dispone",
+  "seats": "3–6",
+  "acceleration": "12,1–13,3 s (ref.)",
+  "dimensions": "4,981–5,331 × 1,924 × 1,865–1,955 m",
+  "charging": "100 kW CC · 0–80 % en 32–45 min",
+  "weightKg": 1845,
+  "weightText": "1.845–2.269 kg (ref.)",
+  "cargoVolumeLitres": "5.300–6.600 L (Van)",
+  "description": "La Toyota Proace EV es la furgoneta eléctrica mediana de Toyota Professional. En la gama MY27 combina carrocerías de dos longitudes, versiones Van de tres plazas o Combi de seis, y baterías de 50 y 75 kWh. Comparte plataforma con Citroën ë-Jumpy, Peugeot E-Expert y Opel Vivaro Electric.",
+  "highlights": [
+    "Dos baterías y dos longitudes de carrocería.",
+    "Capacidad de carga de 5.300 a 6.600 litros en el Van, según longitud y Smart Cargo.",
+    "e-PTO de serie en el Van MY27 para equipos auxiliares.",
+    "Hasta tres europalés en la zona de carga del Van."
+  ],
+  "considerations": [
+    "La versión de 50 kWh tiene una autonomía sensiblemente menor que la de 75 kWh.",
+    "La carga útil y el espacio disponible dependen de la longitud y la carrocería.",
+    "Los 6.600 litros corresponden a la configuración larga con Smart Cargo."
+  ],
+  "idealFor": [
+    "Autónomos",
+    "Flotas",
+    "Reparto",
+    "Servicios técnicos"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Tarifa oficial MY27, IVA incluido, antes de descuentos, sin financiación ni ayudas.",
+    "source": "https://toyotaprofessional.es/files/ficha_precios_octubre_2026.pdf"
+  },
+  "warranty": {
+    "vehicle": "3 años / 100.000 km · Toyota Relax hasta 15 años / 250.000 km con mantenimiento",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo",
+    "source": "https://prensa.toyota.es/toyota-garantiza-la-cobertura-de-las-baterias-de-los-modelos-electricos-hasta-10-anos-o-1-millon-de-kilometros/"
+  },
+  "chargingInfo": {
+    "dcMax": "100 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "0–80 % en 32–45 min",
+    "connector": "CCS2"
+  },
+  "trims": [
+    {
+      "name": "Van L1 GX · 50 kWh",
+      "price": "41.250 €",
+      "priceValue": 41250,
+      "battery": "50 kWh",
+      "batteryType": "NMC",
+      "power": "100 kW (136 CV)",
+      "range": "196–234 km WLTP (gama)",
+      "seats": 3,
+      "cargoVolumeLitres": "5.300–5.800 L",
+      "charging": "100 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Van L1 GX Plus · 50 kWh",
+      "price": "42.250 €",
+      "priceValue": 42250,
+      "battery": "50 kWh",
+      "batteryType": "NMC",
+      "power": "100 kW (136 CV)",
+      "range": "196–234 km WLTP (gama)",
+      "seats": 3,
+      "cargoVolumeLitres": "5.300–5.800 L",
+      "charging": "100 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Van L1 GX · 75 kWh",
+      "price": "46.250 €",
+      "priceValue": 46250,
+      "battery": "75 kWh",
+      "batteryType": "NMC",
+      "power": "100 kW (136 CV)",
+      "range": "330–349 km WLTP (gama)",
+      "seats": 3,
+      "cargoVolumeLitres": "5.300–5.800 L",
+      "charging": "100 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Van L1 GX Plus · 75 kWh",
+      "price": "47.250 €",
+      "priceValue": 47250,
+      "battery": "75 kWh",
+      "batteryType": "NMC",
+      "power": "100 kW (136 CV)",
+      "range": "330–349 km WLTP (gama)",
+      "seats": 3,
+      "cargoVolumeLitres": "5.300–5.800 L",
+      "charging": "100 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Van L2 GX-L · 75 kWh",
+      "price": "47.650 €",
+      "priceValue": 47650,
+      "battery": "75 kWh",
+      "batteryType": "NMC",
+      "power": "100 kW (136 CV)",
+      "range": "330–349 km WLTP (gama)",
+      "seats": 3,
+      "cargoVolumeLitres": "6.100–6.600 L",
+      "charging": "100 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Van L2 GX-L Plus · 75 kWh",
+      "price": "48.650 €",
+      "priceValue": 48650,
+      "battery": "75 kWh",
+      "batteryType": "NMC",
+      "power": "100 kW (136 CV)",
+      "range": "330–349 km WLTP (gama)",
+      "seats": 3,
+      "cargoVolumeLitres": "6.100–6.600 L",
+      "charging": "100 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Combi L1 GX Plus · 75 kWh",
+      "price": "47.850 €",
+      "priceValue": 47850,
+      "battery": "75 kWh",
+      "batteryType": "NMC",
+      "power": "100 kW (136 CV)",
+      "range": "Por confirmar",
+      "seats": 6,
+      "cargoVolumeLitres": "3.200 L",
+      "charging": "100 kW CC / 11 kW CA"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Blanco Polar",
+      "hex": "#F0F0EE",
+      "code": "EPR"
+    },
+    {
+      "name": "Plata Atomium",
+      "hex": "#B8BABD",
+      "code": "KCA"
+    },
+    {
+      "name": "Negro Misty",
+      "hex": "#242427",
+      "code": "KTV"
+    },
+    {
+      "name": "Gris Titanium",
+      "hex": "#777D82",
+      "code": "KKJ"
+    }
+  ],
+  "images": [
+    "img/cars/toyota-proace-ev/toyota_proace_ev_01.webp",
+    "img/cars/toyota-proace-ev/toyota_proace_ev_02.webp",
+    "img/cars/toyota-proace-ev/toyota_proace_ev_03.webp",
+    "img/cars/toyota-proace-ev/toyota_proace_ev_04.webp",
+    "img/cars/toyota-proace-ev/toyota_proace_ev_05.webp",
+    "img/cars/toyota-proace-ev/toyota_proace_ev_06.webp",
+    "img/cars/toyota-proace-ev/toyota_proace_ev_07.webp",
+    "img/cars/toyota-proace-ev/toyota_proace_ev_08.webp"
+  ],
+  "brandInfo": {
+    "logo": "img/brands/toyota.svg",
+    "group": "Toyota Motor Corporation",
+    "relation": "Fabricante",
+    "note": "Toyota es un fabricante japonés de automóviles y forma parte de Toyota Motor Corporation."
+  },
+  "brandUrl": "https://www.toyota.es/empresas/coches/proace",
+  "videos": [
+    {
+      "title": "Toyota Proace EV: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Toyota%20Proace%20EV%20prueba",
+      "thumb": "img/cars/toyota-proace-ev/toyota_proace_ev_01.webp"
+    }
+  ],
+  "dataStatus": {
+    "status": "Tarifa española MY27 oficial. Catálogo MY27 repite por errata la autonomía de 50 kWh en 75 kWh; 196–234 de 50 kWh, 330–349 WLTP de 75 kWh según Toyota Alemania; valores por acabado pendientes. NMC en las dos baterías confirmado Toyota Eslovaquia 2025, no confundir con LFP de City; capacidades comerciales españolas. Peso de referencia europeo, aceleración referencia Toyota UK, masa exacta por acabado pendiente.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://toyotaprofessional.es/files/ficha_precios_octubre_2026.pdf",
+    "https://www.toyota.es/content/dam/toyota/nmsc/spain/cross-model/new-cars/catalogos-precios/pdf/proace/Catalogo-PROACE-MY27.pdf",
+    "https://www.toyota.es/empresas/coches/proace",
+    "https://prensa.toyota.es/precios-toyota-proace/",
+    "https://www.toyota-media.de/blog/toyota-modelle/thema/proace-2016/technische-daten",
+    "https://www.toyota-media.de/blog/toyota-modelle/artikel/neue-motorisierung-fur-toyota-proace-und-proace-verso/text",
+    "https://pdf.sites.toyota.sk/cennik_novy_proace_ev.pdf",
+    "https://www.toyota.es/content/dam/toyota/nmsc/spain/cross-model/new-cars/catalogos-precios/pdf/TOYOTA_PROACE_MY25.pdf",
+    "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/230203M-Proace-Electric-Tech-Spec.pdf",
+    "https://prensa.toyota.es/toyota-garantiza-la-cobertura-de-las-baterias-de-los-modelos-electricos-hasta-10-anos-o-1-millon-de-kilometros/"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/toyota-proace-ev/toyota_proace_ev_01.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/01/Toyota-Proace-MDV-122-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-ev-exterior-dynamic-2024-current/",
+      "note": "Tres cuartos delantero. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-ev/toyota_proace_ev_02.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/01/Toyota-Proace-MDV-117-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-ev-exterior-dynamic-2024-current/",
+      "note": "Vista lateral. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-ev/toyota_proace_ev_03.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/01/Toyota-Proace-MDV-124-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-ev-exterior-dynamic-2024-current/",
+      "note": "Tres cuartos trasero. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-ev/toyota_proace_ev_04.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/01/Toyota-Proace-MDV-096-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-ev-interior-2024-current/",
+      "note": "Habitáculo (volante británico). Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-ev/toyota_proace_ev_05.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/01/Toyota-Proace-MDV-081-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-ev-interior-2024-current/",
+      "note": "Cuadro digital EV. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-ev/toyota_proace_ev_06.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/01/Toyota-Proace-MDV-043-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-ev-exterior-static-2024-current/",
+      "note": "Zona de carga vacía. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-ev/toyota_proace_ev_07.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/01/Toyota-Proace-MDV-009-1124x843.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-ev-exterior-static-2024-current/",
+      "note": "Zona de carga con bultos. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-ev/toyota_proace_ev_08.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/01/Toyota-Proace-MDV-105-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-ev-exterior-dynamic-2024-current/",
+      "note": "Vista exterior en marcha. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    }
+  ]
+},
+{
+  "id": 163,
+  "brand": "Toyota",
+  "model": "Proace Verso EV",
+  "type": "Furgoneta / Monovolumen",
+  "launchYear": 2024,
+  "priceMin": 54500,
+  "priceMax": 71000,
+  "priceText": "54.500–71.000 €",
+  "rangeText": "313–370 km WLTP",
+  "minRangeVal": 313,
+  "maxRangeVal": 370,
+  "batteryText": "75 kWh",
+  "batteryType": "NMC",
+  "powerText": "136 CV",
+  "trunk": 550,
+  "trunkText": "550–1.600 L (según configuración)",
+  "frunkText": "No dispone",
+  "seats": "5–9",
+  "acceleration": "13,3 s (ref.)",
+  "dimensions": "4,981–5,331 × 1,924 × 1,955 m",
+  "charging": "100 kW CC · 0–80 % en 45 min",
+  "weightKg": 2202,
+  "weightText": "2.202 kg (ref.)",
+  "description": "La Toyota Proace Verso EV es el monovolumen eléctrico de gran capacidad de Toyota. Con batería de 75 kWh y dos longitudes, la gama MY27 ofrece configuraciones Business de nueve plazas, Family de siete u ocho plazas y una base Camper de cinco plazas. Comparte plataforma con Peugeot E-Traveller, Citroën ë-SpaceTourer y Opel Zafira Electric.",
+  "highlights": [
+    "Configuraciones de cinco a nueve plazas, con asientos modulables.",
+    "Batería NMC de 75 kWh y carga trifásica de 11 kW.",
+    "Maletero adaptable de 550 a 1.600 litros según configuración.",
+    "Dos longitudes y puertas laterales correderas."
+  ],
+  "considerations": [
+    "Una única batería en la gama española MY27.",
+    "El precio de Camper se refiere a la base, sin kit de camperización.",
+    "El espacio de equipaje cambia al utilizar todas las plazas."
+  ],
+  "idealFor": [
+    "Familias numerosas",
+    "Transporte de pasajeros",
+    "Ocio",
+    "Profesionales"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Tarifa oficial MY27, IVA incluido, antes de descuentos, sin financiación ni ayudas.",
+    "source": "https://toyotaprofessional.es/files/ficha_precios_octubre_2026.pdf"
+  },
+  "warranty": {
+    "vehicle": "3 años / 100.000 km · Toyota Relax hasta 15 años / 250.000 km con mantenimiento",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo",
+    "source": "https://prensa.toyota.es/toyota-garantiza-la-cobertura-de-las-baterias-de-los-modelos-electricos-hasta-10-anos-o-1-millon-de-kilometros/"
+  },
+  "chargingInfo": {
+    "dcMax": "100 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "0–80 % en 45 min",
+    "connector": "CCS2"
+  },
+  "trims": [
+    {
+      "name": "Business L2 Business-L",
+      "price": "54.500 €",
+      "priceValue": 54500,
+      "battery": "75 kWh",
+      "batteryType": "NMC",
+      "power": "100 kW (136 CV)",
+      "range": "Por confirmar",
+      "seats": 9,
+      "trunkText": "550–1.600 L (según configuración)",
+      "charging": "100 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Camper L1 (sin kit camper)",
+      "price": "57.800 €",
+      "priceValue": 57800,
+      "battery": "75 kWh",
+      "batteryType": "NMC",
+      "power": "100 kW (136 CV)",
+      "range": "Por confirmar",
+      "seats": 5,
+      "trunkText": "Por confirmar",
+      "charging": "100 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Family L1 Active",
+      "price": "62.000 €",
+      "priceValue": 62000,
+      "battery": "75 kWh",
+      "batteryType": "NMC",
+      "power": "100 kW (136 CV)",
+      "range": "344 km WLTP (ref.)",
+      "seats": 8,
+      "trunkText": "550–1.600 L (según configuración)",
+      "charging": "100 kW CC / 11 kW CA",
+      "rangeValue": 344
+    },
+    {
+      "name": "Family L2 Active-L",
+      "price": "63.400 €",
+      "priceValue": 63400,
+      "battery": "75 kWh",
+      "batteryType": "NMC",
+      "power": "100 kW (136 CV)",
+      "range": "340 km WLTP (ref.)",
+      "seats": 8,
+      "trunkText": "550–1.600 L (según configuración)",
+      "charging": "100 kW CC / 11 kW CA",
+      "rangeValue": 340
+    },
+    {
+      "name": "Family L1 Advance",
+      "price": "71.000 €",
+      "priceValue": 71000,
+      "battery": "75 kWh",
+      "batteryType": "NMC",
+      "power": "100 kW (136 CV)",
+      "range": "Por confirmar",
+      "seats": 7,
+      "trunkText": "550–1.600 L (según configuración)",
+      "charging": "100 kW CC / 11 kW CA"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Blanco Polar",
+      "hex": "#F0F0EE",
+      "code": "EPR"
+    },
+    {
+      "name": "Plata Atomium",
+      "hex": "#B8BABD",
+      "code": "KCA"
+    },
+    {
+      "name": "Negro Misty",
+      "hex": "#242427",
+      "code": "KTV"
+    },
+    {
+      "name": "Gris Titanium",
+      "hex": "#777D82",
+      "code": "KKJ"
+    },
+    {
+      "name": "Verde Todoterreno",
+      "hex": "#53645D",
+      "code": "EDU"
+    }
+  ],
+  "images": [
+    "img/cars/toyota-proace-verso-ev/toyota_proace_verso_ev_01.webp",
+    "img/cars/toyota-proace-verso-ev/toyota_proace_verso_ev_02.webp",
+    "img/cars/toyota-proace-verso-ev/toyota_proace_verso_ev_03.webp",
+    "img/cars/toyota-proace-verso-ev/toyota_proace_verso_ev_04.webp",
+    "img/cars/toyota-proace-verso-ev/toyota_proace_verso_ev_05.webp",
+    "img/cars/toyota-proace-verso-ev/toyota_proace_verso_ev_06.webp",
+    "img/cars/toyota-proace-verso-ev/toyota_proace_verso_ev_07.webp",
+    "img/cars/toyota-proace-verso-ev/toyota_proace_verso_ev_08.webp"
+  ],
+  "brandInfo": {
+    "logo": "img/brands/toyota.svg",
+    "group": "Toyota Motor Corporation",
+    "relation": "Fabricante",
+    "note": "Toyota es un fabricante japonés de automóviles y forma parte de Toyota Motor Corporation."
+  },
+  "brandUrl": "https://www.toyota.es/coches/proace-verso",
+  "videos": [
+    {
+      "title": "Toyota Proace Verso EV: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Toyota%20Proace%20Verso%20EV%20prueba",
+      "thumb": "img/cars/toyota-proace-verso-ev/toyota_proace_verso_ev_01.webp"
+    }
+  ],
+  "dataStatus": {
+    "status": "Tarifa española MY27 oficial (Camper L1 5 plazas €57.800 según prensa Toyota actual y catálogo MY27, base sin kit según concesionario; no en PDF octubre). 313–370 WLTP según catálogo oficial de gama, 344/340 referencias de concesionario para Active/Active-L, restantes por confirmar. NMC y 69 kWh útiles, 2202 kg y 13,3s según ficha EV Database misma batería MY24–26, masa exacta de cada versión MY27 pendiente. Capacidad de maletero general oficial, por acabado pendiente.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://toyotaprofessional.es/files/ficha_precios_octubre_2026.pdf",
+    "https://www.toyota.es/content/dam/toyota/nmsc/spain/cross-model/new-cars/catalogos-precios/pdf/proace-verso/Catalogo-PROACE-VERSO-MY27.pdf",
+    "https://www.toyota.es/coches/proace-verso",
+    "https://prensa.toyota.es/precios-proace-verso/",
+    "https://www.toyota.es/coches/proace-verso/caracteristicas/medidas",
+    "https://ev-database.org/car/2266/Toyota-Proace-Verso-M-75-kWh",
+    "https://ev-database.org/car/2267/Toyota-Proace-Verso-L-75-kWh",
+    "https://www.toyotakurumamadrid.com/coches/nuevos/toyota/?submodelCommercialName=Proace+Verso+Electric",
+    "https://kobemotor.es/vehiculos-nuevos/furgonetas/toyota-proace-verso-camper/",
+    "https://prensa.toyota.es/toyota-garantiza-la-cobertura-de-las-baterias-de-los-modelos-electricos-hasta-10-anos-o-1-millon-de-kilometros/"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/toyota-proace-verso-ev/toyota_proace_verso_ev_01.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/04/Proace-Verso-103-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-verso-ev-exterior-dynamic-2024-current/",
+      "note": "Tres cuartos delantero. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-verso-ev/toyota_proace_verso_ev_02.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/04/Proace-Verso-013-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-verso-ev-exterior-static-2024-current/",
+      "note": "Vista lateral. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-verso-ev/toyota_proace_verso_ev_03.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/04/Proace-Verso-104-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-verso-ev-exterior-dynamic-2024-current/",
+      "note": "Tres cuartos trasero. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-verso-ev/toyota_proace_verso_ev_04.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/04/Proace-Verso-056-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-verso-ev-interior-2024-current/",
+      "note": "Habitáculo (volante británico). Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-verso-ev/toyota_proace_verso_ev_05.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/04/Proace-Verso-076-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-verso-ev-interior-2024-current/",
+      "note": "Asientos traseros. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-verso-ev/toyota_proace_verso_ev_06.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/04/Proace-Verso-071-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-verso-ev-interior-2024-current/",
+      "note": "Techo panorámico según acabado. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-verso-ev/toyota_proace_verso_ev_07.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/04/Proace-Verso-053-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-verso-ev-exterior-static-2024-current/",
+      "note": "Maletero con portón abierto. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-verso-ev/toyota_proace_verso_ev_08.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/04/Proace-Verso-105-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-verso-ev-exterior-dynamic-2024-current/",
+      "note": "Vista frontal en marcha. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    }
+  ]
+},
+{
+  "id": 164,
+  "brand": "Toyota",
+  "model": "Proace Max EV",
+  "type": "Furgoneta de carga",
+  "launchYear": 2024,
+  "priceMin": 57300,
+  "priceMax": 67050,
+  "priceText": "57.300–67.050 €",
+  "rangeText": "356–378 km WLTP (Van)",
+  "minRangeVal": 356,
+  "maxRangeVal": 378,
+  "batteryText": "110 kWh",
+  "batteryType": "NMC",
+  "powerText": "279 CV",
+  "trunk": null,
+  "frunkText": "No dispone",
+  "seats": 3,
+  "acceleration": "Por confirmar",
+  "dimensions": "5,998–6,363 × 2,050 × 2,534–2,774 m (Van)",
+  "charging": "150 kW CC · 0–80 % en 55 min",
+  "weightKg": 2790,
+  "weightText": "2.790–2.865 kg (Van, estimado)",
+  "cargoVolumeLitres": "13.000–17.000 L (Van)",
+  "payloadKgMax": 710,
+  "description": "La Toyota Proace Max EV es la furgoneta eléctrica de mayor tamaño de Toyota Professional. La gama MY27 abarca cuatro carrocerías cerradas y dos chasis cabina, todas con batería de 110 kWh. Comparte arquitectura con Fiat E-Ducato, Citroën ë-Jumper, Peugeot E-Boxer y Opel Movano Electric. Los pedidos de la gama MY27 están abiertos, con primeras entregas previstas en enero de 2027.",
+  "highlights": [
+    "Cuatro configuraciones Van de 13.000 a 17.000 litros.",
+    "Batería NMC de 110 kWh y cargador trifásico de 22 kW.",
+    "Dos chasis cabina configurables para carrozados profesionales.",
+    "Puertas traseras de gran apertura y acceso lateral preparado para carga."
+  ],
+  "considerations": [
+    "En los Van MY27 españoles de 3.500 kg, la carga útil es de 635–710 kg.",
+    "El chasis cabina no incluye carrozado y su volumen final depende de la transformación.",
+    "La autonomía WLTP y el peso del chasis cabina no se han confirmado."
+  ],
+  "idealFor": [
+    "Logística",
+    "Reparto de gran volumen",
+    "Carrozados",
+    "Flotas"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Tarifa oficial MY27, IVA incluido, antes de descuentos, sin financiación ni ayudas.",
+    "source": "https://toyotaprofessional.es/files/ficha_precios_octubre_2026.pdf"
+  },
+  "warranty": {
+    "vehicle": "3 años / 100.000 km · Toyota Relax hasta 15 años / 250.000 km con mantenimiento",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo",
+    "source": "https://prensa.toyota.es/toyota-garantiza-la-cobertura-de-las-baterias-de-los-modelos-electricos-hasta-10-anos-o-1-millon-de-kilometros/"
+  },
+  "chargingInfo": {
+    "dcMax": "150 kW",
+    "acMax": "22 kW",
+    "fastChargeText": "0–80 % en 55 min",
+    "connector": "CCS2"
+  },
+  "trims": [
+    {
+      "name": "Chasis Cabina L3H1 GX",
+      "price": "57.300 €",
+      "priceValue": 57300,
+      "battery": "110 kWh",
+      "batteryType": "NMC",
+      "power": "205 kW (279 CV)",
+      "range": "Por confirmar",
+      "seats": 3,
+      "cargoVolumeLitres": "Sin carrozar",
+      "charging": "150 kW CC / 22 kW CA"
+    },
+    {
+      "name": "Chasis Cabina L4H1 GX-L",
+      "price": "58.800 €",
+      "priceValue": 58800,
+      "battery": "110 kWh",
+      "batteryType": "NMC",
+      "power": "205 kW (279 CV)",
+      "range": "Por confirmar",
+      "seats": 3,
+      "cargoVolumeLitres": "Sin carrozar",
+      "charging": "150 kW CC / 22 kW CA"
+    },
+    {
+      "name": "Van L3H2 GX 13",
+      "price": "61.050 €",
+      "priceValue": 61050,
+      "battery": "110 kWh",
+      "batteryType": "NMC",
+      "power": "205 kW (279 CV)",
+      "range": "378 km WLTP",
+      "rangeValue": 378,
+      "weightKg": 2790,
+      "payloadKg": 710,
+      "seats": 3,
+      "cargoVolumeLitres": "13.000 L",
+      "charging": "150 kW CC / 22 kW CA"
+    },
+    {
+      "name": "Van L3H3 GX 15",
+      "price": "64.050 €",
+      "priceValue": 64050,
+      "battery": "110 kWh",
+      "batteryType": "NMC",
+      "power": "205 kW (279 CV)",
+      "range": "358 km WLTP",
+      "rangeValue": 358,
+      "weightKg": 2815,
+      "payloadKg": 685,
+      "seats": 3,
+      "cargoVolumeLitres": "15.000 L",
+      "charging": "150 kW CC / 22 kW CA"
+    },
+    {
+      "name": "Van L4H2 GX-L 15",
+      "price": "64.050 €",
+      "priceValue": 64050,
+      "battery": "110 kWh",
+      "batteryType": "NMC",
+      "power": "205 kW (279 CV)",
+      "range": "376 km WLTP",
+      "rangeValue": 376,
+      "weightKg": 2835,
+      "payloadKg": 665,
+      "seats": 3,
+      "cargoVolumeLitres": "15.000 L",
+      "charging": "150 kW CC / 22 kW CA"
+    },
+    {
+      "name": "Van L4H3 GX-L 17",
+      "price": "67.050 €",
+      "priceValue": 67050,
+      "battery": "110 kWh",
+      "batteryType": "NMC",
+      "power": "205 kW (279 CV)",
+      "range": "356 km WLTP",
+      "rangeValue": 356,
+      "weightKg": 2865,
+      "payloadKg": 635,
+      "seats": 3,
+      "cargoVolumeLitres": "17.000 L",
+      "charging": "150 kW CC / 22 kW CA"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Blanco Polar",
+      "hex": "#F0F0EE",
+      "code": "EPR"
+    },
+    {
+      "name": "Plata Atomium",
+      "hex": "#B8BABD",
+      "code": "KCA"
+    },
+    {
+      "name": "Gris Misty",
+      "hex": "#828587",
+      "code": "EAK"
+    },
+    {
+      "name": "Gris Antracita",
+      "hex": "#44484D",
+      "code": "EAB"
+    },
+    {
+      "name": "Gris Hierro",
+      "hex": "#666B6E",
+      "code": "EZW"
+    },
+    {
+      "name": "Negro Ópalo",
+      "hex": "#202023",
+      "code": "EEA"
+    }
+  ],
+  "images": [
+    "img/cars/toyota-proace-max-ev/toyota_proace_max_ev_01.webp",
+    "img/cars/toyota-proace-max-ev/toyota_proace_max_ev_02.webp",
+    "img/cars/toyota-proace-max-ev/toyota_proace_max_ev_03.webp",
+    "img/cars/toyota-proace-max-ev/toyota_proace_max_ev_04.webp",
+    "img/cars/toyota-proace-max-ev/toyota_proace_max_ev_05.webp",
+    "img/cars/toyota-proace-max-ev/toyota_proace_max_ev_06.webp",
+    "img/cars/toyota-proace-max-ev/toyota_proace_max_ev_07.webp",
+    "img/cars/toyota-proace-max-ev/toyota_proace_max_ev_08.webp"
+  ],
+  "brandInfo": {
+    "logo": "img/brands/toyota.svg",
+    "group": "Toyota Motor Corporation",
+    "relation": "Fabricante",
+    "note": "Toyota es un fabricante japonés de automóviles y forma parte de Toyota Motor Corporation."
+  },
+  "brandUrl": "https://www.toyota.es/empresas/coches/proace-max",
+  "videos": [
+    {
+      "title": "Toyota Proace Max EV: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Toyota%20Proace%20Max%20EV%20prueba",
+      "thumb": "img/cars/toyota-proace-max-ev/toyota_proace_max_ev_01.webp"
+    }
+  ],
+  "dataStatus": {
+    "status": "Tarifa oficial octubre y catálogo MY27 España: 205 kW (279 CV convertidos), la tarifa usa 201 kW/270 CV y datos previos, prioridad catálogo técnico MY27. NMC, 22 kW AC, 150 DC, 55 min 0–80; masas estimadas sin conductor, carga útil oficial 3,5 t Van, no usar publicidad internacional 1.500 kg; chasis autonomía/peso y 0–100 sin confirmar. Pedidos gama MY27 abiertos, primeras entregas enero 2027.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://toyotaprofessional.es/files/ficha_precios_octubre_2026.pdf",
+    "https://www.toyota.es/content/dam/toyota/nmsc/spain/cross-model/new-cars/catalogos-precios/pdf/proace-max/Catalogo_PROACE-MAX-MY27.pdf",
+    "https://www.toyota.es/empresas/coches/proace-max",
+    "https://prensa.toyota.es/toyota-proace-max-2027-una-gama-mas-sencilla-para-responder-a-cada-necesidad-profesional/",
+    "https://www.toyota.es/empresas/coches/proace-max/powertrains",
+    "https://prensa.toyota.es/nueva-toyota-proace-max/",
+    "https://prensa.toyota.es/toyota-garantiza-la-cobertura-de-las-baterias-de-los-modelos-electricos-hasta-10-anos-o-1-millon-de-kilometros/"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/toyota-proace-max-ev/toyota_proace_max_ev_01.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2024/09/2024_Proace-MAX-Comfort-H2L3-BEV_-Silver-Shadow_Dynamic_001-1-1124x749.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-max-exterior-dynamic-european-spec-2024-current/",
+      "note": "Tres cuartos delantero. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-max-ev/toyota_proace_max_ev_02.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2024/09/2024_Proace-MAX-Comfort-H2L3-BEV_-Silver-Shadow_Static_015-1124x749.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-max-exterior-static-european-spec-2024-current/",
+      "note": "Vista lateral. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-max-ev/toyota_proace_max_ev_03.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2024/09/2024_Proace-MAX-Comfort-H2L3-BEV_-Silver-Shadow_Static_004-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-max-exterior-static-european-spec-2024-current/",
+      "note": "Tres cuartos trasero. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-max-ev/toyota_proace_max_ev_04.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2024/09/2024_Proace-MAX-Comfort-H2L3-BEV_-Silver-Shadow_Interior_004-1124x749.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-max-interior-european-spec-2024-current/",
+      "note": "Habitáculo con volante a la izquierda. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-max-ev/toyota_proace_max_ev_05.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2024/09/2024_Proace-MAX-Comfort-H2L3-BEV_-Silver-Shadow_Interior_008-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-max-interior-european-spec-2024-current/",
+      "note": "Banqueta delantera. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-max-ev/toyota_proace_max_ev_06.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2024/09/2024_Proace-MAX-Comfort-H2L3-BEV_-Silver-Shadow_Interior_005-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-max-interior-european-spec-2024-current/",
+      "note": "Mandos de conducción eléctrica. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-max-ev/toyota_proace_max_ev_07.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2024/09/2024_Proace-MAX-Comfort-H2L3-BEV_-Silver-Shadow_Static_010-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-max-exterior-static-european-spec-2024-current/",
+      "note": "Zona de carga vacía. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-max-ev/toyota_proace_max_ev_08.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2024/09/2024_Proace-MAX-Comfort-H2L3-BEV_-Silver-Shadow_Dynamic_006-1-1124x749.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-max-exterior-dynamic-european-spec-2024-current/",
+      "note": "Vista exterior en marcha. Fotografía oficial de prensa del modelo eléctrico; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    }
+  ]
+}
 ];
