@@ -43,7 +43,7 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
 <div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Reino Unido</strong></div><div class="brand-fact"><small>Fundación</small><strong>1959</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>MINI, Inc.</strong></div></div>
 <section class="brand-section"><h2>Sobre MINI</h2><p>MINI es conocida por sus coches compactos, su diseño reconocible y su carácter urbano. La gama eléctrica mantiene esa identidad en una nueva generación.</p><h2>Grupo y alianzas</h2><p>MINI forma parte de BMW Group y utiliza recursos tecnológicos e industriales del grupo.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de MINI</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de MINI" loading="lazy" src="/comparador/?marca=MINI&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=MINI">Ver y comparar todos los MINI</a></section></main>
-<script src="/data/cars.js"></script><script>
+<script src="/data/cars.js?v=20261224-countryman"></script><script>
 const name="MINI";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";

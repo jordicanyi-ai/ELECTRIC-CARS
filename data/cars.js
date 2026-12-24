@@ -28715,4 +28715,447 @@ const carsData = [
     "charging": "V2L/V2V/Home Backup requiere AC Charging Professional y adaptadores."
   }
 }
+,
+{
+  "id": 146,
+  "brand": "MINI",
+  "model": "Countryman Electric",
+  "type": "SUV",
+  "launchYear": 2024,
+  "seats": 5,
+  "priceMin": 38340,
+  "priceMax": 48330,
+  "priceText": "38.340–48.330 €",
+  "rangeText": "424–500 km",
+  "minRangeVal": 424,
+  "maxRangeVal": 500,
+  "batteryText": "65,2 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "204–313 CV",
+  "trunk": 460,
+  "frunkText": "No",
+  "weightKg": 1940,
+  "weightText": "1.940–2.075 kg (CE)",
+  "acceleration": "5,8–8,9 s",
+  "dimensions": "4,445 × 1,843 × 1,635 m",
+  "charging": "130 kW CC · 10–80 % en 29 min",
+  "description": "El MINI Countryman Electric (U25) es el SUV más grande de MINI, disponible con tracción delantera E o integral SE ALL4. Desde marzo de 2026 incorpora un inversor de carburo de silicio y una batería de 65,2 kWh útiles, con autonomía WLTP de 424 a 500 km según versión y equipamiento. Comparte arquitectura con el BMW iX1.",
+  "highlights": [
+    "Autonomía WLTP de 424–500 km.",
+    "Maletero de 460 L y cinco plazas.",
+    "Pantalla central OLED de 24 cm.",
+    "Dos opciones de tracción, delantera o integral."
+  ],
+  "considerations": [
+    "La versión SE ALL4 tiene menor autonomía que la E.",
+    "No dispone de maletero delantero.",
+    "La carga en CA de 22 kW depende del equipamiento."
+  ],
+  "idealFor": [
+    "Uso familiar",
+    "Viajes",
+    "SUV compacto"
+  ],
+  "trims": [
+    {
+      "name": "E Essential",
+      "price": "38.340 €",
+      "priceValue": 38340,
+      "battery": "65,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "150 kW (204 CV)",
+      "range": "496 km WLTP",
+      "rangeValue": 496,
+      "weightKg": 1940,
+      "accel": "8,9 s",
+      "charging": "130 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 460,
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/mini/conuntryman-electrico/caracteristicas-tecnicas"
+    },
+    {
+      "name": "E Classic",
+      "price": "39.330 €",
+      "priceValue": 39330,
+      "battery": "65,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "150 kW (204 CV)",
+      "range": "495 km WLTP",
+      "rangeValue": 495,
+      "weightKg": 1940,
+      "accel": "8,9 s",
+      "charging": "130 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 460,
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/mini/conuntryman-electrico/caracteristicas-tecnicas"
+    },
+    {
+      "name": "E Blackyard",
+      "price": "39.330 €",
+      "priceValue": 39330,
+      "battery": "65,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "150 kW (204 CV)",
+      "range": "494 km WLTP",
+      "rangeValue": 494,
+      "weightKg": 1940,
+      "accel": "8,9 s",
+      "charging": "130 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 460,
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/mini/conuntryman-electrico/caracteristicas-tecnicas"
+    },
+    {
+      "name": "E Favoured",
+      "price": "40.430 €",
+      "priceValue": 40430,
+      "battery": "65,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "150 kW (204 CV)",
+      "range": "494 km WLTP",
+      "rangeValue": 494,
+      "weightKg": 1940,
+      "accel": "8,9 s",
+      "charging": "130 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 460,
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/mini/conuntryman-electrico/caracteristicas-tecnicas"
+    },
+    {
+      "name": "E JCW",
+      "price": "42.230 €",
+      "priceValue": 42230,
+      "battery": "65,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "150 kW (204 CV)",
+      "range": "495 km WLTP",
+      "rangeValue": 495,
+      "weightKg": 1940,
+      "accel": "8,9 s",
+      "charging": "130 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 460,
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/mini/conuntryman-electrico/caracteristicas-tecnicas"
+    },
+    {
+      "name": "E Untamed Edition",
+      "price": "42.330 €",
+      "priceValue": 42330,
+      "battery": "65,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "150 kW (204 CV)",
+      "range": "496 km WLTP",
+      "rangeValue": 496,
+      "weightKg": 1940,
+      "accel": "8,9 s",
+      "charging": "130 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 460,
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/mini/conuntryman-electrico/caracteristicas-tecnicas"
+    },
+    {
+      "name": "E Blackyard Pro",
+      "price": "42.930 €",
+      "priceValue": 42930,
+      "battery": "65,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "150 kW (204 CV)",
+      "range": "491 km WLTP",
+      "rangeValue": 491,
+      "weightKg": 1940,
+      "accel": "8,9 s",
+      "charging": "130 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 460,
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/mini/conuntryman-electrico/caracteristicas-tecnicas"
+    },
+    {
+      "name": "SE ALL4 Essential",
+      "price": "43.740 €",
+      "priceValue": 43740,
+      "battery": "65,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "230 kW (313 CV)",
+      "range": "463 km WLTP",
+      "rangeValue": 463,
+      "weightKg": 2075,
+      "accel": "5,8 s",
+      "charging": "130 kW CC / 11–22 kW CA",
+      "trunk": 460,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/mini/conuntryman-electrico/caracteristicas-tecnicas"
+    },
+    {
+      "name": "SE ALL4 Classic",
+      "price": "44.730 €",
+      "priceValue": 44730,
+      "battery": "65,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "230 kW (313 CV)",
+      "range": "462 km WLTP",
+      "rangeValue": 462,
+      "weightKg": 2075,
+      "accel": "5,8 s",
+      "charging": "130 kW CC / 11–22 kW CA",
+      "trunk": 460,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/mini/conuntryman-electrico/caracteristicas-tecnicas"
+    },
+    {
+      "name": "SE ALL4 Favoured",
+      "price": "45.830 €",
+      "priceValue": 45830,
+      "battery": "65,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "230 kW (313 CV)",
+      "range": "461 km WLTP",
+      "rangeValue": 461,
+      "weightKg": 2075,
+      "accel": "5,8 s",
+      "charging": "130 kW CC / 11–22 kW CA",
+      "trunk": 460,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/mini/conuntryman-electrico/caracteristicas-tecnicas"
+    },
+    {
+      "name": "SE ALL4 JCW",
+      "price": "47.630 €",
+      "priceValue": 47630,
+      "battery": "65,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "230 kW (313 CV)",
+      "range": "462 km WLTP",
+      "rangeValue": 462,
+      "weightKg": 2075,
+      "accel": "5,8 s",
+      "charging": "130 kW CC / 11–22 kW CA",
+      "trunk": 460,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/mini/conuntryman-electrico/caracteristicas-tecnicas"
+    },
+    {
+      "name": "SE ALL4 Untamed Edition",
+      "price": "47.730 €",
+      "priceValue": 47730,
+      "battery": "65,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "230 kW (313 CV)",
+      "range": "446 km WLTP",
+      "rangeValue": 446,
+      "weightKg": 2075,
+      "accel": "5,8 s",
+      "charging": "130 kW CC / 11–22 kW CA",
+      "trunk": 460,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/mini/conuntryman-electrico/caracteristicas-tecnicas"
+    },
+    {
+      "name": "SE ALL4 Blackyard Pro",
+      "price": "48.330 €",
+      "priceValue": 48330,
+      "battery": "65,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "230 kW (313 CV)",
+      "range": "459 km WLTP",
+      "rangeValue": 459,
+      "weightKg": 2075,
+      "accel": "5,8 s",
+      "charging": "130 kW CC / 11–22 kW CA",
+      "trunk": 460,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/mini/conuntryman-electrico/caracteristicas-tecnicas"
+    }
+  ],
+  "images": [
+    "img/cars/mini-countryman/mini_countryman_01.webp",
+    "img/cars/mini-countryman/mini_countryman_02.webp",
+    "img/cars/mini-countryman/mini_countryman_03.webp",
+    "img/cars/mini-countryman/mini_countryman_04.webp",
+    "img/cars/mini-countryman/mini_countryman_05.webp",
+    "img/cars/mini-countryman/mini_countryman_06.webp",
+    "img/cars/mini-countryman/mini_countryman_07.webp",
+    "img/cars/mini-countryman/mini_countryman_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mini-countryman/mini_countryman_01.webp",
+      "author": "© M 93",
+      "source": "https://commons.wikimedia.org/wiki/File:Mini_Countryman_E_Essential_Trim_(III)_%E2%80%93_f_15062025.jpg",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "note": "Vista delantera tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/mini-countryman/mini_countryman_02.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Mini_Countryman_(U25)_SE_IMG_2244.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista exterior tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/mini-countryman/mini_countryman_03.webp",
+      "author": "© M 93",
+      "source": "https://commons.wikimedia.org/wiki/File:Mini_Countryman_E_Essential_Trim_(III)_%E2%80%93_h_15062025.jpg",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "note": "Vista trasera. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/mini-countryman/mini_countryman_04.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:MINI_U25E_Countryman_SE_ALL4_Favoured_Vescin_Vintage_Brown_(4).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista general del habitáculo. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/mini-countryman/mini_countryman_05.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:MINI_U25E_Countryman_SE_ALL4_Favoured_Vescin_Vintage_Brown_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Puesto de conducción. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/mini-countryman/mini_countryman_06.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:MINI_U25E_Countryman_SE_ALL4_Favoured_Vescin_Vintage_Brown_(8).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Pantalla central OLED y mandos. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/mini-countryman/mini_countryman_07.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:MINI_U25E_Countryman_SE_ALL4_Favoured_Smokey_Green_(14).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Detalle de la zaga. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/mini-countryman/mini_countryman_08.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Mini_Countryman_(U25)_SE_IMG_9075.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista delantera exterior. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Mini_Countryman_E_Essential_Trim_(III)_%E2%80%93_f_15062025.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mini_Countryman_(U25)_SE_IMG_2244.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mini_Countryman_E_Essential_Trim_(III)_%E2%80%93_h_15062025.jpg",
+    "https://commons.wikimedia.org/wiki/File:MINI_U25E_Countryman_SE_ALL4_Favoured_Vescin_Vintage_Brown_(4).jpg",
+    "https://commons.wikimedia.org/wiki/File:MINI_U25E_Countryman_SE_ALL4_Favoured_Vescin_Vintage_Brown_(1).jpg",
+    "https://commons.wikimedia.org/wiki/File:MINI_U25E_Countryman_SE_ALL4_Favoured_Vescin_Vintage_Brown_(8).jpg",
+    "https://commons.wikimedia.org/wiki/File:MINI_U25E_Countryman_SE_ALL4_Favoured_Smokey_Green_(14).jpg",
+    "https://commons.wikimedia.org/wiki/File:Mini_Countryman_(U25)_SE_IMG_9075.jpg"
+  ],
+  "photoSourceNote": "Fotografías reales U25 eléctrico, CC BY-SA 3.0 DE y 4.0; distintas configuraciones.",
+  "colors": [
+    {
+      "name": "Melting Silver III",
+      "hex": "#B9BDBD"
+    },
+    {
+      "name": "Blazing Blue",
+      "hex": "#276D9D"
+    },
+    {
+      "name": "British Racing Green IV",
+      "hex": "#28493B"
+    },
+    {
+      "name": "Chili Red II",
+      "hex": "#BC3030"
+    },
+    {
+      "name": "Indigo Sunset Blue",
+      "hex": "#405A74"
+    },
+    {
+      "name": "Legend Grey",
+      "hex": "#6B6D6D"
+    },
+    {
+      "name": "Midnight Black II",
+      "hex": "#212326"
+    },
+    {
+      "name": "Nanuq White",
+      "hex": "#EFEFE7"
+    },
+    {
+      "name": "Slate Blue",
+      "hex": "#73889B"
+    },
+    {
+      "name": "Smokey Green",
+      "hex": "#6D7770"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/mini/conuntryman-electrico/colores"
+  ],
+  "colorResearchNote": "Paleta de referencia española, tonos orientativos.",
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=MINI+Countryman+Electric+2026+prueba",
+      "thumb": "img/cars/mini-countryman/mini_countryman_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/mini.svg",
+    "group": "BMW Group",
+    "relation": "Marca del grupo",
+    "note": "MINI es una marca de origen británico perteneciente al BMW Group, reconocida por sus vehículos compactos y su diseño característico."
+  },
+  "countryOrigin": "Reino Unido",
+  "automotiveGroup": "BMW Group",
+  "brandUrl": "https://www.mini.es/es_ES/home/range/mini-countryman-electrico.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia al contado, IVA incluido.",
+    "source": "https://www.carwow.es/mini/conuntryman-electrico/caracteristicas-tecnicas"
+  },
+  "chargingInfo": {
+    "dcMax": "130 kW",
+    "acMax": "11–22 kW",
+    "fastChargeText": "10–80 % en 29 min",
+    "connector": "CCS2",
+    "v2l": "No"
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "sources": [
+    "https://www.mini.es/es_ES/home/electromovilidad/gama-electrica-mini.html",
+    "https://www.mini.es/es_ES/home/range/mini-countryman-electrico/performance.html",
+    "https://www.mini.es/es_ES/home/range/mini-countryman-electrico.html",
+    "https://www.carwow.es/mini/conuntryman-electrico/caracteristicas-tecnicas",
+    "https://www.carwow.es/mini/conuntryman-electrico/colores",
+    "https://www.mini.es/es_ES/home/range/all-electric-mini-countryman/technical-data.html",
+    "https://www.press.bmwgroup.com/global/article/attachment/T0455156EN/642989",
+    "https://ev-database.org/car/3456/Mini-Countryman-E",
+    "https://ev-database.org/car/3457/Mini-Countryman-SE-ALL4",
+    "https://www.mini.es/es_ES/home/services/service-and-repair/warranties.html"
+  ],
+  "dataStatus": {
+    "status": "Gama y datos técnicos contrastados. PVP de referencia.",
+    "checkedAt": "24/12/2026"
+  },
+  "technicalNotes": {
+    "battery": "MY26 65,2 netos confirmado BMW Group, frente a 64,6 antiguos en página prestaciones. NMC811 EV Database.",
+    "weight": "Peso en vacío CE con conductor de 75 kg, por motorización.",
+    "range": "Rango oficial MINI España; cifras por acabado tarifa de referencia.",
+    "price": "PVP sin oferta Carwow, 13 combinaciones. Promoción oficial excluida.",
+    "acceleration": "MINI España publica 8,9/5,8; Carwow 8,6/5,6.",
+    "charging": "130 DC ficha eléctrica España; prestaciones tiene errata de 95 kW. 11 CA, 22 opcional según equipamiento."
+  }
+}
 ];
