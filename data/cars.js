@@ -25784,10 +25784,10 @@ const carsData = [
     "images": [
       "img/cars/ds-n-4-e-tense/ds-n-4-e-tense_01.webp",
       "img/cars/ds-n-4-e-tense/ds-n-4-e-tense_02.webp",
+      "img/cars/ds-n-4-e-tense/ds-n-4-e-tense_06.webp",
       "img/cars/ds-n-4-e-tense/ds-n-4-e-tense_03.webp",
       "img/cars/ds-n-4-e-tense/ds-n-4-e-tense_04.webp",
       "img/cars/ds-n-4-e-tense/ds-n-4-e-tense_05.webp",
-      "img/cars/ds-n-4-e-tense/ds-n-4-e-tense_06.webp",
       "img/cars/ds-n-4-e-tense/ds-n-4-e-tense_07.webp"
     ],
     "colors": [
@@ -26010,10 +26010,10 @@ const carsData = [
     "images": [
       "img/cars/ds-n-7-e-tense/ds-n-7-e-tense_01.webp",
       "img/cars/ds-n-7-e-tense/ds-n-7-e-tense_02.webp",
+      "img/cars/ds-n-7-e-tense/ds-n-7-e-tense_06.webp",
       "img/cars/ds-n-7-e-tense/ds-n-7-e-tense_03.webp",
       "img/cars/ds-n-7-e-tense/ds-n-7-e-tense_04.webp",
       "img/cars/ds-n-7-e-tense/ds-n-7-e-tense_05.webp",
-      "img/cars/ds-n-7-e-tense/ds-n-7-e-tense_06.webp",
       "img/cars/ds-n-7-e-tense/ds-n-7-e-tense_07.webp"
     ],
     "colors": [
