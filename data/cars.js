@@ -21091,9 +21091,9 @@ const carsData = [
     "priceMin": 34499.99,
     "priceMax": 48800,
     "priceText": "34.500–48.800 €",
-    "rangeText": "217–345 km WLTP",
+    "rangeText": "217–346 km WLTP",
     "minRangeVal": 217,
-    "maxRangeVal": 345,
+    "maxRangeVal": 346,
     "batteryText": "49 / 75 kWh",
     "batteryType": "NMC",
     "powerText": "136 CV",
@@ -21101,18 +21101,19 @@ const carsData = [
     "frunkText": "No dispone",
     "weightKg": 2027,
     "acceleration": "—",
-    "dimensions": "4,981–5,331 × 1,920 × 1,890–1,940 m",
+    "dimensions": "4,981–5,331 × 1,924 × 1,955 m (ficha técnica)",
     "charging": "100 kW CC",
     "description": "Monovolumen eléctrico con dos longitudes, puertas correderas y hasta nueve plazas según configuración. Con ocho o nueve plazas, la ficha técnica publica 699 L VDA en Standard y 1.384 L VDA en Long. Comparte plataforma con el Citroën ë-SpaceTourer y el Opel Zafira.",
     "highlights": [
       "Dos longitudes de carrocería",
-      "Batería de 75 kWh con 342–345 km WLTP en el configurador",
+      "Batería de 75 kWh: 341–346 km WLTP según configuración y ficha/Store",
       "1.384 L VDA en carrocería Long con 8–9 plazas según ficha"
     ],
     "considerations": [
       "Con 49 kWh la autonomía publicada es de 217–219 km WLTP",
       "Confirmar distribución de plazas y equipamiento para cada pedido",
-      "El peso depende de la batería y la longitud"
+      "El peso depende de la batería y la longitud",
+      "Peugeot Store rotula el motor de 75 kWh «ELÉCTRICO 156»; la ficha técnica española indica 100 kW (136 CV) para ambas baterías."
     ],
     "idealFor": [
       "Traslados de grupos y familias numerosas",
@@ -21121,7 +21122,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios al contado de Peugeot Store España, con IVA, sin ayudas públicas ni financiación."
+      "note": "Precios al contado publicados por Peugeot Store España, con IVA. Business Standard/Long comprobados; Business VIP Long conserva la última referencia de 48.800 €, pendiente de reconfirmar. No se descuentan ayudas ni financiación."
     },
     "chargingInfo": {
       "dcMax": "100 kW",
@@ -21130,7 +21131,7 @@ const carsData = [
       "connector": "CCS2"
     },
     "warranty": {
-      "vehicle": "3 años",
+      "vehicle": "3 años · Peugeot Care hasta 8 años sujeto a mantenimiento oficial",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
     },
@@ -21172,7 +21173,7 @@ const carsData = [
         "price": "40.500 €",
         "priceValue": 40500,
         "battery": "75 kWh",
-        "range": "345 km WLTP",
+        "range": "345 km WLTP (Store; ficha 346)",
         "rangeValue": 345,
         "weightKg": 2211,
         "trunk": 699
@@ -21186,7 +21187,7 @@ const carsData = [
         "price": "41.500 €",
         "priceValue": 41500,
         "battery": "75 kWh",
-        "range": "342 km WLTP",
+        "range": "342 km WLTP (Store; ficha 341)",
         "rangeValue": 342,
         "weightKg": 2240,
         "trunk": 1384
@@ -21200,8 +21201,8 @@ const carsData = [
         "price": "47.800 €",
         "priceValue": 47800,
         "battery": "75 kWh",
-        "range": "345 km WLTP",
-        "rangeValue": 345,
+        "range": "346 km WLTP (ficha técnica)",
+        "rangeValue": 346,
         "weightKg": 2211,
         "trunk": 699
       },
@@ -21211,7 +21212,7 @@ const carsData = [
         "accel": "—",
         "charging": "100 kW CC",
         "name": "Business VIP Long · 75 kWh",
-        "price": "48.800 €",
+        "price": "48.800 € (última referencia)",
         "priceValue": 48800,
         "battery": "75 kWh",
         "range": "342 km WLTP",
@@ -21222,16 +21223,24 @@ const carsData = [
     ],
     "colors": [
       {
-        "name": "Blanco Banquise",
+        "name": "Blanco Kaolin",
         "hex": "#EFEFEA"
       },
       {
-        "name": "Gris Artense",
-        "hex": "#A0A3A6"
+        "name": "Gris Titanium",
+        "hex": "#646A70"
       },
       {
         "name": "Negro Perla Nera",
         "hex": "#202125"
+      },
+      {
+        "name": "Verde Kapari",
+        "hex": "#758066"
+      },
+      {
+        "name": "Gris Artense",
+        "hex": "#A0A3A6"
       }
     ],
     "images": [
@@ -21264,11 +21273,13 @@ const carsData = [
       "https://store.peugeot.es/selector/configurable/traveller-long/business-vip-long",
       "https://public.servicebox.peugeot.com/APddb/Battery_Report_Peugeot_8.08.2024.pdf",
       "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantia-de-bateria.html",
-      "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantias.html"
+      "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantias.html",
+      "https://store.peugeot.es/selector/configurable/traveller-standard?channel=b2c",
+      "https://store.peugeot.es/selector/configurable/traveller-long?channel=b2c"
     ],
     "dataStatus": {
-      "checkedAt": "05/12/2026",
-      "status": "Peugeot Store denomina 49 kWh a la batería pequeña, que figura como 50 kWh en el catálogo técnico. Se muestran autonomía y tara del configurador. El catálogo confirma 100 kW en las dos baterías."
+      "checkedAt": "24/12/2026",
+      "status": "Catálogo español vigente noviembre 2026 y Peugeot Store revisados. La tarifa VIP Long actual y la discrepancia del nombre de motor 75 kWh quedan pendientes; se conserva potencia técnica 100 kW. Tara publicada por Peugeot."
     }
   },
   {
@@ -21278,22 +21289,22 @@ const carsData = [
     "type": "Furgoneta de carga",
     "launchYear": 2021,
     "seats": "2–5",
-    "priceMin": 37267,
-    "priceMax": 40352,
-    "priceText": "37.267–40.352 €",
+    "priceMin": 34330,
+    "priceMax": 42013,
+    "priceText": "34.330–42.013 €",
     "rangeText": "269–336 km WLTP",
     "minRangeVal": 269,
     "maxRangeVal": 336,
     "batteryText": "42 / 50 kWh",
     "batteryType": "LFP en 50 kWh",
-    "powerText": "136 CV (50 kWh)",
+    "powerText": "136 CV",
     "trunk": null,
     "frunkText": "No dispone",
-    "weightKg": 1788,
-    "acceleration": "—",
+    "weightKg": 1609,
+    "acceleration": "11,2 s (50 kWh)",
     "dimensions": "4,401–4,751 × 1,848 × 1,796–1,860 m",
-    "charging": "100 kW (50 kWh) CC",
-    "description": "Furgón compacto eléctrico en longitudes M y XL, con opción de doble cabina. El catálogo español de diciembre incluye furgones Active de 42 kWh y distingue las variantes de 50 kWh. Comparte plataforma con el Citroën ë-Berlingo Van, el Opel Combo Cargo y el Fiat E-Doblò.",
+    "charging": "100 kW CC (opcional Active)",
+    "description": "Furgón compacto eléctrico con dos longitudes, doble cabina y siete configuraciones técnicas. Active incorpora batería de 42 kWh; Control y Tech emplean 50 kWh. Comparte plataforma con el Citroën ë-Berlingo Van, Opel Combo Cargo y Fiat E-Doblò.",
     "highlights": [
       "Furgón M: 3.300 L de base y 3.800 L con Multi-Flex. El suelo de carga mide 1.817 mm y admite objetos de hasta 3.090 mm con el asiento abatido.",
       "Furgón XL: 3.900 L de base y 4.400 L con Multi-Flex. El suelo de carga mide 2.167 mm y admite objetos de hasta 3.440 mm con el asiento abatido.",
@@ -21301,8 +21312,8 @@ const carsData = [
       "Variante de 50 kWh con 327–336 km WLTP en las versiones tabuladas"
     ],
     "considerations": [
-      "El Active de 42 kWh homologa 269–271 km WLTP; su tarifa no figura en la referencia disponible",
-      "La química LFP está documentada para el paquete comercializado como 50 kWh"
+      "El Active de 42 kWh tiene 269–271 km WLTP y carga rápida opcional; química sin confirmar.",
+      "La química LFP está documentada para el paquete comercializado como 50 kWh."
     ],
     "idealFor": [
       "Reparto urbano y oficios con carga de tamaño medio",
@@ -21311,10 +21322,10 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Tarifa de referencia en España publicada por Fleetdata, con el 21 % de IVA añadido, sin ayudas ni financiación."
+      "note": "PVP sin oferta publicado por Carwow, IVA incluido; no se aplican ayudas ni financiación. El Active M de 42 kWh está etiquetado Control en Carwow; la ficha Peugeot lo identifica como Active. Fleetdata diciembre publica referencias genéricas 37.267/38.416/40.352 € con IVA para 50 kWh. Precio de lanzamiento Active desde 33.638 € IVA incluido, sin transporte, comunicado Stellantis."
     },
     "chargingInfo": {
-      "dcMax": "100 kW (50 kWh)",
+      "dcMax": "100 kW (opcional Active; serie Control/Tech)",
       "acMax": "7,4 kW de serie · 11 kW según equipamiento",
       "fastChargeText": "0–80 % en 30 min (50 kWh)",
       "connector": "CCS2"
@@ -21326,74 +21337,109 @@ const carsData = [
     },
     "trims": [
       {
-        "batteryType": "LFP",
-        "power": "136 CV",
-        "accel": "—",
-        "charging": "100 kW (50 kWh) CC",
-        "name": "Furgón M · 50 kWh",
-        "price": "37.267 €",
-        "priceValue": 37267,
-        "battery": "50 kWh",
-        "range": "336 km WLTP",
-        "rangeValue": 336,
-        "weightKg": 1788,
-        "cargoVolumeLitres": "3.300–3.800 L"
-      },
-      {
-        "batteryType": "LFP",
-        "power": "136 CV",
-        "accel": "—",
-        "charging": "100 kW (50 kWh) CC",
-        "name": "Furgón XL · 50 kWh",
-        "price": "38.416 €",
-        "priceValue": 38416,
-        "battery": "50 kWh",
-        "range": "333 km WLTP",
-        "rangeValue": 333,
-        "weightKg": 1826,
-        "cargoVolumeLitres": "3.900–4.400 L"
-      },
-      {
-        "batteryType": "LFP",
-        "power": "136 CV",
-        "accel": "—",
-        "charging": "100 kW (50 kWh) CC",
-        "name": "Doble Cabina XL · 50 kWh",
-        "price": "40.352 €",
-        "priceValue": 40352,
-        "battery": "50 kWh",
-        "range": "327 km WLTP",
-        "rangeValue": 327,
-        "weightKg": 1894,
-        "cargoVolumeLitres": "1.800 L"
-      },
-      {
         "batteryType": "Por confirmar",
-        "power": "—",
+        "power": "136 CV",
         "accel": "—",
-        "charging": "—",
+        "charging": "100 kW CC opcional",
         "name": "Active M · 42 kWh",
-        "price": "Consultar precio al contado",
-        "priceValue": null,
+        "price": "34.330 €",
+        "priceValue": 34330,
         "battery": "42 kWh",
         "range": "271 km WLTP",
         "rangeValue": 271,
-        "weightKg": 1685,
-        "cargoVolumeLitres": "3.300–3.800 L"
+        "weightKg": 1609,
+        "cargoVolumeLitres": "3.300–3.800 L",
+        "payloadKg": 745
       },
       {
         "batteryType": "Por confirmar",
-        "power": "—",
+        "power": "136 CV",
         "accel": "—",
-        "charging": "—",
+        "charging": "100 kW CC opcional",
         "name": "Active XL · 42 kWh",
-        "price": "Consultar precio al contado",
-        "priceValue": null,
+        "price": "35.479 €",
+        "priceValue": 35479,
         "battery": "42 kWh",
         "range": "269 km WLTP",
         "rangeValue": 269,
-        "weightKg": 1719,
-        "cargoVolumeLitres": "3.900–4.400 L"
+        "weightKg": 1643,
+        "cargoVolumeLitres": "3.900–4.400 L",
+        "payloadKg": 711
+      },
+      {
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "accel": "11,2 s (ref. motor)",
+        "charging": "100 kW CC",
+        "name": "Control M · 50 kWh",
+        "price": "37.960 €",
+        "priceValue": 37960,
+        "battery": "50 kWh",
+        "range": "336 km WLTP",
+        "rangeValue": 336,
+        "weightKg": 1674,
+        "cargoVolumeLitres": "3.300–3.800 L",
+        "payloadKg": 667
+      },
+      {
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "accel": "11,2 s (ref. motor)",
+        "charging": "100 kW CC",
+        "name": "Tech M · 50 kWh",
+        "price": "40.864 €",
+        "priceValue": 40864,
+        "battery": "50 kWh",
+        "range": "335 km WLTP",
+        "rangeValue": 335,
+        "weightKg": 1691,
+        "cargoVolumeLitres": "3.300–3.800 L",
+        "payloadKg": 651
+      },
+      {
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "accel": "11,2 s (ref. motor)",
+        "charging": "100 kW CC",
+        "name": "Control XL · 50 kWh",
+        "price": "39.109 €",
+        "priceValue": 39109,
+        "battery": "50 kWh",
+        "range": "333 km WLTP",
+        "rangeValue": 333,
+        "weightKg": 1741,
+        "cargoVolumeLitres": "3.900–4.400 L",
+        "payloadKg": 624
+      },
+      {
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "accel": "11,2 s (ref. motor)",
+        "charging": "100 kW CC",
+        "name": "Tech XL · 50 kWh",
+        "price": "42.013 €",
+        "priceValue": 42013,
+        "battery": "50 kWh",
+        "range": "333 km WLTP",
+        "rangeValue": 333,
+        "weightKg": 1741,
+        "cargoVolumeLitres": "3.900–4.400 L",
+        "payloadKg": 631
+      },
+      {
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "accel": "11,2 s (ref. motor)",
+        "charging": "100 kW CC",
+        "name": "Control Doble Cabina XL · 50 kWh",
+        "price": "41.045 €",
+        "priceValue": 41045,
+        "battery": "50 kWh",
+        "range": "327 km WLTP",
+        "rangeValue": 327,
+        "weightKg": 1813,
+        "cargoVolumeLitres": "1.800 L",
+        "payloadKg": 561
       }
     ],
     "colors": [
@@ -21438,11 +21484,14 @@ const carsData = [
       "https://public.servicebox.peugeot.com/APddb/Battery_Report_Peugeot_8.08.2024.pdf",
       "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantia-de-bateria.html",
       "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantias.html",
-      "https://empresas.peugeot.es/content/peugeot/worldwide/spain/es-business/index/gama-profesional/nuevo-peugeot-e-partner.html"
+      "https://empresas.peugeot.es/content/peugeot/worldwide/spain/es-business/index/gama-profesional/nuevo-peugeot-e-partner.html",
+      "https://www.carwow.es/peugeot/e-partner-furgon/2024",
+      "https://www.espaciofurgo.com/en/ficha/peugeot-e-partner/",
+      "https://www.media.stellantis.com/es-es/corporate/press/la-smart-compact-van-de-stellantis-pro-one-llega-a-las-carreteras-para-sus-primeras-pruebas-de-conduccion-con-los-medios"
     ],
     "dataStatus": {
-      "checkedAt": "05/12/2026",
-      "status": "Tarifas de referencia de las variantes de 50 kWh. La tarifa y la química de 42 kWh siguen pendientes de confirmación. Peso con conductor en orden de marcha para Furgón M de referencia."
+      "checkedAt": "24/12/2026",
+      "status": "Ficha española de diciembre 2026, datos desde producción octubre: masas en vacío, carga útil y autonomías por acabado. PVP de referencia Carwow; confirmar tarifa de fabricante. Química 42 kWh pendiente."
     },
     "cargoVolumeM3": "3,3–4,4",
     "payloadKgMax": 745,
@@ -21459,8 +21508,8 @@ const carsData = [
     "priceMin": 46584,
     "priceMax": 56264,
     "priceText": "46.584–56.264 €",
-    "rangeText": "224–356 km WLTP",
-    "minRangeVal": 224,
+    "rangeText": "213–356 km WLTP",
+    "minRangeVal": 213,
     "maxRangeVal": 356,
     "batteryText": "49 / 75 kWh",
     "batteryType": "NMC",
@@ -21469,18 +21518,20 @@ const carsData = [
     "frunkText": "No dispone",
     "weightKg": 1920,
     "acceleration": "—",
-    "dimensions": "4,981–5,331 × 1,920 × 1,890–1,940 m",
+    "dimensions": "4,981–5,331 × 1,924 × 1,955 m (furgón, ficha técnica)",
     "charging": "100 kW CC",
-    "description": "Furgón mediano 100 % eléctrico con motor de 136 CV, carrocerías M y XL y dos baterías. La ficha española desde producción de febrero de 2026 homologa de 224 a 356 km WLTP en los furgones recogidos aquí. Comparte plataforma con el Citroën ë-Jumpy, el Opel Vivaro y el Fiat E-Scudo.",
+    "description": "Furgón medio de 136 CV, carrocerías M y XL, dos baterías y opción doble cabina o piso cabina. Comparte plataforma con Citroën ë-Jumpy, Opel Vivaro y Fiat E-Scudo.",
     "highlights": [
       "Furgón M: 5.300 L de base y 5.800 L con Moduwork. Longitud útil de 2.512 mm, ampliable a 3.674 mm.",
       "Furgón XL: 6.100 L de base y 6.600 L con Moduwork. Longitud útil de 2.862 mm, ampliable a 4.024 mm.",
       "Doble cabina fija M: 3.200 L de carga con seis plazas, según el catálogo técnico de Peugeot Francia.",
-      "Furgón M de 75 kWh con 356 km WLTP"
+      "Furgón M de 75 kWh con 356 km WLTP",
+      "Piso cabina M 75 kWh: 1.307 kg antes del carrozado, 213 km WLTP; volumen según transformación."
     ],
     "considerations": [
       "El furgón de 49 kWh homologa 224–226 km WLTP",
-      "La versión XL y la batería de 75 kWh aumentan la tara"
+      "La versión XL y la batería de 75 kWh aumentan la tara",
+      "El peso de referencia de cada versión es la masa en orden de marcha de la ficha técnica Peugeot; la carga útil de piso cabina depende del carrozado."
     ],
     "idealFor": [
       "Reparto y servicios técnicos",
@@ -21489,12 +21540,12 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Tarifa de referencia en España publicada por Fleetdata, con el 21 % de IVA añadido, sin ayudas ni financiación."
+      "note": "Referencias Fleetdata diciembre 2026, con 21 % de IVA añadido, sin ayudas ni financiación; tarifas genéricas por carrocería/batería, no por acabado. Combi excluido de esta ficha de carga."
     },
     "chargingInfo": {
       "dcMax": "100 kW",
       "acMax": "7,4 kW de serie · 11 kW según equipamiento",
-      "fastChargeText": "0–80 % en 30–45 min",
+      "fastChargeText": "0–80 %: 32 min (49 kWh) / 45 min (75 kWh); CA opcional 11 kW: 4 h 50 / 7 h 30",
       "connector": "CCS2"
     },
     "warranty": {
@@ -21515,7 +21566,8 @@ const carsData = [
         "range": "226 km WLTP",
         "rangeValue": 226,
         "weightKg": 1920,
-        "cargoVolumeLitres": "5.300–5.800 L"
+        "cargoVolumeLitres": "5.300–5.800 L",
+        "payloadKg": 903
       },
       {
         "batteryType": "NMC",
@@ -21529,7 +21581,8 @@ const carsData = [
         "range": "224 km WLTP",
         "rangeValue": 224,
         "weightKg": 1942,
-        "cargoVolumeLitres": "6.100–6.600 L"
+        "cargoVolumeLitres": "6.100–6.600 L",
+        "payloadKg": 902
       },
       {
         "batteryType": "NMC",
@@ -21543,7 +21596,8 @@ const carsData = [
         "range": "356 km WLTP",
         "rangeValue": 356,
         "weightKg": 2095,
-        "cargoVolumeLitres": "5.300–5.800 L"
+        "cargoVolumeLitres": "5.300–5.800 L",
+        "payloadKg": 903
       },
       {
         "batteryType": "NMC",
@@ -21557,7 +21611,8 @@ const carsData = [
         "range": "352 km WLTP",
         "rangeValue": 352,
         "weightKg": 2127,
-        "cargoVolumeLitres": "6.100–6.600 L"
+        "cargoVolumeLitres": "6.100–6.600 L",
+        "payloadKg": 903
       },
       {
         "batteryType": "NMC",
@@ -21570,8 +21625,24 @@ const carsData = [
         "battery": "75 kWh",
         "range": "346 km WLTP",
         "rangeValue": 346,
-        "weightKg": null,
-        "cargoVolumeLitres": "3.200 L"
+        "weightKg": 2238,
+        "cargoVolumeLitres": "3.200 L",
+        "payloadKg": 839
+      },
+      {
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "accel": "—",
+        "charging": "100 kW CC",
+        "name": "Piso Cabina M · 75 kWh",
+        "price": "52.392 €",
+        "priceValue": 52392,
+        "battery": "75 kWh",
+        "range": "213 km WLTP",
+        "rangeValue": 213,
+        "weightKg": 1885,
+        "cargoVolumeLitres": "Según carrozado",
+        "payloadKg": 1307
       }
     ],
     "colors": [
@@ -21624,8 +21695,8 @@ const carsData = [
       "https://www.peugeot.fr/content/dam/peugeot/france/b2c/documentation/catalogues/brochure/novembre-26/TARIF_NOVEMBRE_2026_PEUGEOT_EXPERT_ET_PEUGEOT_E-EXPERT.pdf#page=8"
     ],
     "dataStatus": {
-      "checkedAt": "05/12/2026",
-      "status": "Furgones y doble cabina eléctricos. Versión M de referencia para la tara. Tarifas de noviembre de Fleetdata con IVA añadido; las autonomías proceden de la ficha técnica española."
+      "checkedAt": "24/12/2026",
+      "status": "Tarifa Fleetdata diciembre contrastada: cinco furgones/doble cabina sin cambio y piso cabina añadido. Datos de la ficha española desde producción febrero 2026. La FAQ oficial indica 136 CV; el configurador rotula 75 kWh como 156, potencia exacta del nuevo motor pendiente de confirmar."
     },
     "cargoVolumeM3": "5,3–6,6",
     "payloadKgMax": 903,
@@ -21639,11 +21710,11 @@ const carsData = [
     "type": "Furgoneta de carga",
     "launchYear": 2024,
     "seats": 3,
-    "priceMin": 64371,
+    "priceMin": 61104,
     "priceMax": 67638,
-    "priceText": "64.371–67.638 €",
-    "rangeText": "356–409 km WLTP",
-    "minRangeVal": 356,
+    "priceText": "61.104–67.638 €",
+    "rangeText": "260–409 km WLTP",
+    "minRangeVal": 260,
     "maxRangeVal": 409,
     "batteryText": "110 kWh",
     "batteryType": "NMC",
@@ -21652,20 +21723,22 @@ const carsData = [
     "frunkText": "No dispone",
     "weightKg": 2865,
     "acceleration": "—",
-    "dimensions": "5,998–6,363 × 2,050 × 2,612–2,850 m",
+    "dimensions": "5,998–6,363 × 2,050 × 2,612–2,850 m (furgón)",
     "charging": "150 kW CC",
-    "description": "Furgón eléctrico grande con batería de 110 kWh y motor delantero de 200 kW. La gama de furgones documentada incluye volúmenes de carga de 13.000 a 17.000 L y configuraciones de 3,5 y 4,25 t. Comparte base con el Citroën ë-Jumper, el Fiat E-Ducato y el Opel Movano.",
+    "description": "Furgón eléctrico grande de 110 kWh y 200 kW, también disponible como chasis y caja cabina. Configuraciones de 3,5 y 4,25 t; los furgones tienen 13.000–17.000 L. Comparte plataforma con Citroën ë-Jumper, Fiat E-Ducato y Opel Movano.",
     "highlights": [
       "L3H2: 13.000 L de carga y 3.705 mm de longitud útil.",
       "L3H3: 15.000 L de carga y 3.705 mm de longitud útil.",
       "L4H3: 17.000 L de carga y 4.070 mm de longitud útil.",
       "Carga rápida de 150 kW",
-      "Hasta 1.435 kg de carga útil en L3H3 de 4,25 t"
+      "Hasta 1.435 kg de carga útil en L3H3 de 4,25 t",
+      "Chasis cabina 4,25 t L3: 1.770 kg antes del carrozado."
     ],
     "considerations": [
       "Las versiones de 3,5 t ofrecen 635–710 kg de carga útil",
       "Los 424 km publicitados corresponden a otra configuración L3H2 de 4,25 t limitada a 90 km/h",
-      "Las versiones de mayor altura llegan a 2,85 m"
+      "Las versiones de mayor altura llegan a 2,85 m",
+      "Chasis cabina: 260–292 km WLTP antes de transformar; masa y autonomía cambian con el carrozado."
     ],
     "idealFor": [
       "Paquetería de gran volumen",
@@ -21674,7 +21747,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Tarifa de referencia en España publicada por Fleetdata, con el 21 % de IVA añadido, sin ayudas ni financiación."
+      "note": "Fleetdata diciembre 2026 con 21 % de IVA añadido, sin ayudas ni financiación. Se incluyen furgones y cuatro chasis cabina. Caja cabina 3,5 t sin precio verificable: Fleetdata publica una versión 4,1 t distinta. Carrozados especiales de paquetería se presupuestan por separado."
     },
     "chargingInfo": {
       "dcMax": "150 kW",
@@ -21747,7 +21820,7 @@ const carsData = [
         "battery": "110 kWh",
         "range": "409 km WLTP",
         "rangeValue": 409,
-        "weightKg": null,
+        "weightKg": 2890,
         "cargoVolumeM3": 15,
         "payloadKg": 1435,
         "cargoVolumeLitres": "15.000 L"
@@ -21763,10 +21836,85 @@ const carsData = [
         "battery": "110 kWh",
         "range": "406 km WLTP",
         "rangeValue": 406,
-        "weightKg": null,
+        "weightKg": 2940,
         "cargoVolumeM3": 17,
         "payloadKg": 1385,
         "cargoVolumeLitres": "17.000 L"
+      },
+      {
+        "batteryType": "NMC",
+        "power": "270 CV",
+        "accel": "—",
+        "charging": "150 kW CC",
+        "name": "Chasis Cabina L3H1 Max · 3,5 t",
+        "battery": "110 kWh",
+        "range": "260 km WLTP",
+        "rangeValue": 260,
+        "weightKg": 2555,
+        "payloadKg": 1020,
+        "cargoVolumeLitres": "Según carrozado",
+        "priceValue": 61104,
+        "price": "61.104 €"
+      },
+      {
+        "batteryType": "NMC",
+        "power": "270 CV",
+        "accel": "—",
+        "charging": "150 kW CC",
+        "name": "Chasis Cabina L4H1 Max · 3,5 t",
+        "battery": "110 kWh",
+        "range": "260 km WLTP",
+        "rangeValue": 260,
+        "weightKg": 2570,
+        "payloadKg": 1005,
+        "cargoVolumeLitres": "Según carrozado",
+        "priceValue": 61467,
+        "price": "61.467 €"
+      },
+      {
+        "batteryType": "NMC",
+        "power": "270 CV",
+        "accel": "—",
+        "charging": "150 kW CC",
+        "name": "Chasis Cabina L3H1 Max · 4,25 t",
+        "battery": "110 kWh",
+        "range": "292 km WLTP",
+        "rangeValue": 292,
+        "weightKg": 2555,
+        "payloadKg": 1770,
+        "cargoVolumeLitres": "Según carrozado",
+        "priceValue": 62193,
+        "price": "62.193 €"
+      },
+      {
+        "batteryType": "NMC",
+        "power": "270 CV",
+        "accel": "—",
+        "charging": "150 kW CC",
+        "name": "Chasis Cabina L4H1 Max · 4,25 t",
+        "battery": "110 kWh",
+        "range": "292 km WLTP",
+        "rangeValue": 292,
+        "weightKg": 2570,
+        "payloadKg": 1755,
+        "cargoVolumeLitres": "Según carrozado",
+        "priceValue": 62556,
+        "price": "62.556 €"
+      },
+      {
+        "batteryType": "NMC",
+        "power": "270 CV",
+        "accel": "—",
+        "charging": "150 kW CC",
+        "name": "Caja Cabina L3H1 Max · 3,5 t",
+        "battery": "110 kWh",
+        "range": "304 km WLTP",
+        "rangeValue": 304,
+        "weightKg": 2795,
+        "payloadKg": 780,
+        "cargoVolumeLitres": "Caja abierta",
+        "priceValue": null,
+        "price": "Consultar precio al contado"
       }
     ],
     "colors": [
@@ -21809,8 +21957,8 @@ const carsData = [
       "https://www.peugeot.es/mantenimiento-y-servicio/asistencia-y-garantias/garantias.html"
     ],
     "dataStatus": {
-      "checkedAt": "05/12/2026",
-      "status": "La gama principal recoge los furgones españoles documentados. Masa en orden de marcha de referencia del L3H2 de 3,5 t. Tarifa Fleetdata de diciembre con IVA añadido."
+      "checkedAt": "24/12/2026",
+      "status": "Ficha española junio 2026 y tarifa Fleetdata diciembre contrastadas. Cinco furgones y cuatro chasis con precio; caja cabina 3,5 t sin tarifa coincidente. Masa en orden de marcha con conductor. 11 kW CA y 150 kW CC confirmados por Peugeot."
     },
     "cargoVolumeM3": "13–17",
     "payloadKgMax": 1435,
