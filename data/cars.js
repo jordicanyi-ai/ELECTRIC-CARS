@@ -29158,4 +29158,376 @@ const carsData = [
     "charging": "130 DC ficha eléctrica España; prestaciones tiene errata de 95 kW. 11 CA, 22 opcional según equipamiento."
   }
 }
+,
+{
+  "id": 147,
+  "brand": "Škoda",
+  "model": "Elroq",
+  "type": "SUV",
+  "launchYear": 2024,
+  "seats": 5,
+  "priceMin": 38390,
+  "priceMax": 52380,
+  "priceText": "38.390–52.380 €",
+  "minRangeVal": 442,
+  "maxRangeVal": 574,
+  "rangeText": "442–574 km",
+  "batteryText": "58–77 kWh útiles",
+  "batteryType": "LFP / NMC",
+  "powerText": "190–340 CV",
+  "trunk": 470,
+  "frunkText": "21 L",
+  "weightKg": 1957,
+  "weightText": "1.957–2.248 kg (sin conductor)",
+  "acceleration": "5,4–8,5 s",
+  "dimensions": "4,488 × 1,884 × 1,608–1,625 m",
+  "charging": "105–165 kW CC · 10–80 % en 26–29 min",
+  "description": "El Škoda Elroq es un SUV compacto sobre la plataforma MEB del Grupo Volkswagen. La actualización del año-modelo 2027 incorpora una batería LFP de 58 kWh útiles para las versiones 60, un maletero delantero de 21 L y función V2L. Las versiones 85, 85x y RS cuentan con batería NMC de 77 kWh útiles y tracción trasera o integral.",
+  "highlights": [
+    "Autonomía WLTP de 442–574 km según acabado.",
+    "Maletero trasero de 470 L y delantero de 21 L.",
+    "Batería LFP en los modelos 60.",
+    "V2L y carga rápida de 105–165 kW."
+  ],
+  "considerations": [
+    "La versión 60 tiene menor potencia de carga rápida.",
+    "Las versiones 85x y RS pesan más.",
+    "La disponibilidad de equipamiento y de la toma V2L depende del acabado."
+  ],
+  "idealFor": [
+    "Uso familiar",
+    "Viajes",
+    "SUV compacto"
+  ],
+  "trims": [
+    {
+      "name": "Urban 60",
+      "price": "38.390 €",
+      "priceValue": 38390,
+      "battery": "58 kWh útiles",
+      "batteryType": "LFP",
+      "power": "140 kW (190 CV)",
+      "range": "451 km WLTP",
+      "rangeValue": 451,
+      "weightKg": 1957,
+      "accel": "8,5 s",
+      "charging": "105 kW CC / 11 kW CA",
+      "trunk": 470,
+      "traction": "Tracción trasera",
+      "source": "https://www.carwow.es/skoda/elroq/caracteristicas-tecnicas"
+    },
+    {
+      "name": "Selection 60",
+      "price": "40.180 €",
+      "priceValue": 40180,
+      "battery": "58 kWh útiles",
+      "batteryType": "LFP",
+      "power": "140 kW (190 CV)",
+      "range": "448 km WLTP",
+      "rangeValue": 448,
+      "weightKg": 1957,
+      "accel": "8,5 s",
+      "charging": "105 kW CC / 11 kW CA",
+      "trunk": 470,
+      "traction": "Tracción trasera",
+      "source": "https://www.carwow.es/skoda/elroq/caracteristicas-tecnicas"
+    },
+    {
+      "name": "Sportline 60",
+      "price": "42.380 €",
+      "priceValue": 42380,
+      "battery": "58 kWh útiles",
+      "batteryType": "LFP",
+      "power": "140 kW (190 CV)",
+      "range": "442 km WLTP",
+      "rangeValue": 442,
+      "weightKg": 1957,
+      "accel": "8,5 s",
+      "charging": "105 kW CC / 11 kW CA",
+      "trunk": 470,
+      "traction": "Tracción trasera",
+      "source": "https://www.carwow.es/skoda/elroq/caracteristicas-tecnicas"
+    },
+    {
+      "name": "Selection 85",
+      "price": "44.480 €",
+      "priceValue": 44480,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "210 kW (286 CV)",
+      "range": "574 km WLTP",
+      "rangeValue": 574,
+      "weightKg": 2056,
+      "accel": "6,6 s",
+      "charging": "165 kW CC / 11 kW CA",
+      "trunk": 470,
+      "traction": "Tracción trasera",
+      "source": "https://www.carwow.es/skoda/elroq/caracteristicas-tecnicas"
+    },
+    {
+      "name": "Selection 85x",
+      "price": "47.080 €",
+      "priceValue": 47080,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "220 kW (299 CV)",
+      "range": "574 km WLTP",
+      "rangeValue": 574,
+      "weightKg": 2123,
+      "accel": "6,2 s",
+      "charging": "165 kW CC / 11 kW CA",
+      "trunk": 470,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/skoda/elroq/caracteristicas-tecnicas"
+    },
+    {
+      "name": "Sportline 85",
+      "price": "47.080 €",
+      "priceValue": 47080,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "210 kW (286 CV)",
+      "range": "567 km WLTP",
+      "rangeValue": 567,
+      "weightKg": 2056,
+      "accel": "6,6 s",
+      "charging": "165 kW CC / 11 kW CA",
+      "trunk": 470,
+      "traction": "Tracción trasera",
+      "source": "https://www.carwow.es/skoda/elroq/caracteristicas-tecnicas"
+    },
+    {
+      "name": "Sportline 85x",
+      "price": "49.670 €",
+      "priceValue": 49670,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "220 kW (299 CV)",
+      "range": "567 km WLTP",
+      "rangeValue": 567,
+      "weightKg": 2123,
+      "accel": "6,2 s",
+      "charging": "165 kW CC / 11 kW CA",
+      "trunk": 470,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/skoda/elroq/caracteristicas-tecnicas"
+    },
+    {
+      "name": "RS",
+      "price": "52.380 €",
+      "priceValue": 52380,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "250 kW (340 CV)",
+      "range": "557 km WLTP",
+      "rangeValue": 557,
+      "weightKg": 2143,
+      "accel": "5,4 s",
+      "charging": "165 kW CC / 11 kW CA",
+      "trunk": 470,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/skoda/elroq/caracteristicas-tecnicas"
+    }
+  ],
+  "images": [
+    "img/cars/skoda-elroq/skoda_elroq_01.webp",
+    "img/cars/skoda-elroq/skoda_elroq_02.webp",
+    "img/cars/skoda-elroq/skoda_elroq_03.webp",
+    "img/cars/skoda-elroq/skoda_elroq_04.webp",
+    "img/cars/skoda-elroq/skoda_elroq_05.webp",
+    "img/cars/skoda-elroq/skoda_elroq_06.webp",
+    "img/cars/skoda-elroq/skoda_elroq_07.webp",
+    "img/cars/skoda-elroq/skoda_elroq_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/skoda-elroq/skoda_elroq_01.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Elroq_DSC_9260.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista delantera tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/skoda-elroq/skoda_elroq_02.webp",
+      "author": "Raf24~commonswiki",
+      "source": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Elroq,_T%C3%B3rshavn.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "Vista lateral. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/skoda-elroq/skoda_elroq_03.webp",
+      "author": "© M 93",
+      "source": "https://commons.wikimedia.org/wiki/File:Skoda_Elroq_85_%E2%80%93_h_09022025.jpg",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "note": "Vista trasera. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/skoda-elroq/skoda_elroq_04.webp",
+      "author": "Ssu",
+      "source": "https://commons.wikimedia.org/wiki/File:Skoda_Elroq_interior_(8).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Puesto de conducción. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/skoda-elroq/skoda_elroq_05.webp",
+      "author": "Ssu",
+      "source": "https://commons.wikimedia.org/wiki/File:Skoda_Elroq_back_seat.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Plazas traseras. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/skoda-elroq/skoda_elroq_06.webp",
+      "author": "Ssu",
+      "source": "https://commons.wikimedia.org/wiki/File:Skoda_Elroq_trunk_(2).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Maletero trasero. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/skoda-elroq/skoda_elroq_07.webp",
+      "author": "Ssu",
+      "source": "https://commons.wikimedia.org/wiki/File:Skoda_Elroq_-_interior1.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Asientos delanteros y consola. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/skoda-elroq/skoda_elroq_08.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Elroq_DSC_9262.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista exterior tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Elroq_DSC_9260.jpg",
+    "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Elroq,_T%C3%B3rshavn.jpg",
+    "https://commons.wikimedia.org/wiki/File:Skoda_Elroq_85_%E2%80%93_h_09022025.jpg",
+    "https://commons.wikimedia.org/wiki/File:Skoda_Elroq_interior_(8).jpg",
+    "https://commons.wikimedia.org/wiki/File:Skoda_Elroq_back_seat.jpg",
+    "https://commons.wikimedia.org/wiki/File:Skoda_Elroq_trunk_(2).jpg",
+    "https://commons.wikimedia.org/wiki/File:Skoda_Elroq_-_interior1.jpg",
+    "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Elroq_DSC_9262.jpg"
+  ],
+  "photoSourceNote": "Fotografías reales Elroq bajo CC BY-SA 4.0, CC BY-SA 3.0 DE y CC BY 4.0; distintos acabados.",
+  "colors": [
+    {
+      "name": "Azul Energy",
+      "hex": "#255E9D"
+    },
+    {
+      "name": "Gris Steel",
+      "hex": "#85888C"
+    },
+    {
+      "name": "Rojo Fuego",
+      "hex": "#BF3134"
+    },
+    {
+      "name": "Verde Mamba",
+      "hex": "#9CCC31"
+    },
+    {
+      "name": "Verde Timiano",
+      "hex": "#86998D"
+    },
+    {
+      "name": "Azul Race",
+      "hex": "#2455A0"
+    },
+    {
+      "name": "Blanco Luna",
+      "hex": "#EEEEEA"
+    },
+    {
+      "name": "Gris Graphite",
+      "hex": "#4F5357"
+    },
+    {
+      "name": "Negro Magic",
+      "hex": "#202225"
+    },
+    {
+      "name": "Plata Smokey Diamond",
+      "hex": "#B6BCBF"
+    },
+    {
+      "name": "Rojo Velvet",
+      "hex": "#862A35"
+    },
+    {
+      "name": "Gris Graphite mate",
+      "hex": "#686B6D"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/skoda/elroq/colores"
+  ],
+  "colorResearchNote": "Paleta española de referencia, colores aproximados.",
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Skoda+Elroq+2027+prueba",
+      "thumb": "img/cars/skoda-elroq/skoda_elroq_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/skoda.svg",
+    "group": "Grupo Volkswagen",
+    "relation": "Marca del grupo",
+    "note": "Škoda es un fabricante de automóviles de origen checo perteneciente al Grupo Volkswagen."
+  },
+  "countryOrigin": "República Checa",
+  "automotiveGroup": "Grupo Volkswagen",
+  "brandUrl": "https://www.skoda.es/modelos/elroq/elroq",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia al contado, IVA incluido.",
+    "source": "https://www.carwow.es/skoda/elroq/caracteristicas-tecnicas"
+  },
+  "chargingInfo": {
+    "dcMax": "105–165 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 26–29 min",
+    "connector": "CCS2",
+    "v2l": "Sí, 3,6 kW con adaptador"
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "sources": [
+    "https://comunicacion.skoda.es/2026/03/23/elroq-y-enyaq-los-electricos-mas-vendidos-de-skoda-estrenan-actualizacion/",
+    "https://www.skoda.es/_doc/3e40dcf8-3f96-46f8-8729-a5512c5a628f",
+    "https://www.skoda.es/conoce-skoda/autonomia-coches-eletricos-hibridos-skoda",
+    "https://www.skoda.es/modelos/elroq/elroq",
+    "https://www.carwow.es/skoda/elroq/caracteristicas-tecnicas",
+    "https://www.carwow.es/skoda/elroq/colores",
+    "https://www.skoda-storyboard.com/en/press-releases/skodas-electric-bestsellers-elroq-and-enyaq-receive-model-year-updates/",
+    "https://ev-database.org/car/3566/Skoda-Elroq-85",
+    "https://ev-database.org/car/3567/Skoda-Elroq-85x",
+    "https://ev-database.org/car/3568/Skoda-Elroq-RS",
+    "https://www.skoda.es/electricos_hibridos/actualizacion-software-carga"
+  ],
+  "dataStatus": {
+    "status": "Gama y datos técnicos contrastados. PVP de referencia.",
+    "checkedAt": "24/12/2026"
+  },
+  "technicalNotes": {
+    "battery": "MY27 61/58 LFP y 82/77 NMC. No se mezcla 50 ni 60 NMC/150kW MY26; 84/79 kWh ofrecida en otros mercados, no confirmada tarifa española.",
+    "weight": "Sin conductor, mínimo por motorización; ficha oficial da intervalos según equipamiento hasta 2248 kg.",
+    "range": "Cifras oficiales españolas por acabado de página autonomía; RS 557 oficial vs 556 Carwow. Brochure presenta filas desplazadas, no usar su intervalo para 85.",
+    "price": "PVP sin oferta de Carwow, 8 combinaciones.",
+    "charging": "Comunicado oficial MY27 105/165 kW, no antiguos 165/175/185. V2L 3,6kW adaptador EV Database; disponibilidad según equipamiento.",
+    "warranty": "3 años, promoción +1 año/60.000 condicionada no se incluye."
+  }
+}
 ];
