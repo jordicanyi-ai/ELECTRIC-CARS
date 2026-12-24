@@ -29530,4 +29530,321 @@ const carsData = [
     "warranty": "3 años, promoción +1 año/60.000 condicionada no se incluye."
   }
 }
+,
+{
+  "id": 148,
+  "brand": "Škoda",
+  "model": "Enyaq",
+  "type": "SUV",
+  "launchYear": 2021,
+  "seats": 5,
+  "priceMin": 45080,
+  "priceMax": 54880,
+  "priceText": "45.080–54.880 €",
+  "minRangeVal": 455,
+  "maxRangeVal": 582,
+  "rangeText": "455–582 km",
+  "batteryText": "58–77 kWh útiles",
+  "batteryType": "LFP / NMC",
+  "powerText": "190–340 CV",
+  "trunk": 585,
+  "frunkText": "21 L",
+  "weightKg": 2064,
+  "weightText": "2.064–2.237 kg (CE)",
+  "acceleration": "5,4–8,6 s",
+  "dimensions": "4,660 × 1,879 × 1,607–1,622 m",
+  "charging": "105–165 kW CC · 10–80 % en 26–29 min",
+  "description": "El Škoda Enyaq es el SUV eléctrico familiar de la marca, sobre la plataforma MEB. El modelo renovado en 2025 incorpora en el año-modelo 2027 una batería LFP de 58 kWh útiles para el 60, un maletero delantero de 21 L y función V2L. Sus versiones 85, 85x y RS cuentan con batería NMC de 77 kWh útiles, y el maletero trasero de 585 L lo sitúa por encima del Elroq en capacidad de carga.",
+  "highlights": [
+    "Autonomía WLTP de 455–582 km.",
+    "Maletero de 585 L y compartimento delantero de 21 L.",
+    "Batería LFP en la versión 60.",
+    "Tracción integral disponible en 85x y RS."
+  ],
+  "considerations": [
+    "La versión 60 tiene menor potencia de carga rápida.",
+    "La bomba de calor depende del equipamiento.",
+    "El RS y el 85x pesan más."
+  ],
+  "idealFor": [
+    "Uso familiar",
+    "Viajes",
+    "SUV amplio"
+  ],
+  "trims": [
+    {
+      "name": "Selection 60",
+      "price": "45.080 €",
+      "priceValue": 45080,
+      "battery": "58 kWh útiles",
+      "batteryType": "LFP",
+      "power": "140 kW (190 CV)",
+      "range": "455 km WLTP",
+      "rangeValue": 455,
+      "weightKg": 2064,
+      "accel": "8,6 s",
+      "charging": "105 kW CC / 11 kW CA",
+      "trunk": 585,
+      "traction": "Tracción trasera",
+      "source": "https://www.carwow.es/skoda/enyaq-iv/ofertas"
+    },
+    {
+      "name": "Selection 85",
+      "price": "47.880 €",
+      "priceValue": 47880,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "210 kW (286 CV)",
+      "range": "582 km WLTP",
+      "rangeValue": 582,
+      "weightKg": 2150,
+      "accel": "6,6 s",
+      "charging": "165 kW CC / 11 kW CA",
+      "trunk": 585,
+      "traction": "Tracción trasera",
+      "source": "https://www.carwow.es/skoda/enyaq-iv/ofertas"
+    },
+    {
+      "name": "Selection 85x",
+      "price": "50.680 €",
+      "priceValue": 50680,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "220 kW (299 CV)",
+      "range": "582 km WLTP",
+      "rangeValue": 582,
+      "weightKg": 2218,
+      "accel": "6,3 s",
+      "charging": "165 kW CC / 11 kW CA",
+      "trunk": 585,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/skoda/enyaq-iv/ofertas"
+    },
+    {
+      "name": "Sportline 85",
+      "price": "51.180 €",
+      "priceValue": 51180,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "210 kW (286 CV)",
+      "range": "577 km WLTP",
+      "rangeValue": 577,
+      "weightKg": 2150,
+      "accel": "6,6 s",
+      "charging": "165 kW CC / 11 kW CA",
+      "trunk": 585,
+      "traction": "Tracción trasera",
+      "source": "https://www.carwow.es/skoda/enyaq-iv/ofertas"
+    },
+    {
+      "name": "RS",
+      "price": "54.880 €",
+      "priceValue": 54880,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "250 kW (340 CV)",
+      "range": "571 km WLTP",
+      "rangeValue": 571,
+      "weightKg": 2237,
+      "accel": "5,4 s",
+      "charging": "165 kW CC / 11 kW CA",
+      "trunk": 585,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/skoda/enyaq-iv/ofertas"
+    }
+  ],
+  "images": [
+    "img/cars/skoda-enyaq/skoda_enyaq_01.webp",
+    "img/cars/skoda-enyaq/skoda_enyaq_02.webp",
+    "img/cars/skoda-enyaq/skoda_enyaq_03.webp",
+    "img/cars/skoda-enyaq/skoda_enyaq_04.webp",
+    "img/cars/skoda-enyaq/skoda_enyaq_05.webp",
+    "img/cars/skoda-enyaq/skoda_enyaq_06.webp",
+    "img/cars/skoda-enyaq/skoda_enyaq_07.webp",
+    "img/cars/skoda-enyaq/skoda_enyaq_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/skoda-enyaq/skoda_enyaq_01.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_%C5%A0koda_Enyaq_DSC_8029.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista delantera tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/skoda-enyaq/skoda_enyaq_02.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_%C5%A0koda_Enyaq_DSC_8246.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista exterior tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/skoda-enyaq/skoda_enyaq_03.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_%C5%A0koda_Enyaq_DSC_8030.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista trasera. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/skoda-enyaq/skoda_enyaq_04.webp",
+      "author": "Ssu",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Skoda_Enyaq_sportline_(facelift)_-_interior_(2).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Puesto de conducción. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/skoda-enyaq/skoda_enyaq_05.webp",
+      "author": "Ssu",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Skoda_Enyaq_sportline_(facelift)_-_interior_(4).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Asientos delanteros. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/skoda-enyaq/skoda_enyaq_06.webp",
+      "author": "Ssu",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Skoda_Enyaq_sportline_(facelift)_-_trunk.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Maletero trasero. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/skoda-enyaq/skoda_enyaq_07.webp",
+      "author": "Ssu",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Skoda_Enyaq_sportline_-_interior_(3).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Interior y consola. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/skoda-enyaq/skoda_enyaq_08.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_%C5%A0koda_Enyaq_IMG_5294.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista exterior tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:2025_%C5%A0koda_Enyaq_DSC_8029.jpg",
+    "https://commons.wikimedia.org/wiki/File:2025_%C5%A0koda_Enyaq_DSC_8246.jpg",
+    "https://commons.wikimedia.org/wiki/File:2025_%C5%A0koda_Enyaq_DSC_8030.jpg",
+    "https://commons.wikimedia.org/wiki/File:2025_Skoda_Enyaq_sportline_(facelift)_-_interior_(2).jpg",
+    "https://commons.wikimedia.org/wiki/File:2025_Skoda_Enyaq_sportline_(facelift)_-_interior_(4).jpg",
+    "https://commons.wikimedia.org/wiki/File:2025_Skoda_Enyaq_sportline_(facelift)_-_trunk.jpg",
+    "https://commons.wikimedia.org/wiki/File:2025_Skoda_Enyaq_sportline_-_interior_(3).jpg",
+    "https://commons.wikimedia.org/wiki/File:2025_%C5%A0koda_Enyaq_IMG_5294.jpg"
+  ],
+  "photoSourceNote": "Fotografías reales Enyaq SUV facelift 2025 bajo CC BY-SA 4.0; distintos acabados.",
+  "colors": [
+    {
+      "name": "Azul Energy",
+      "hex": "#255E9D"
+    },
+    {
+      "name": "Gris Steel",
+      "hex": "#85888C"
+    },
+    {
+      "name": "Rojo Fuego",
+      "hex": "#BF3134"
+    },
+    {
+      "name": "Verde Mamba",
+      "hex": "#9CCC31"
+    },
+    {
+      "name": "Azul Race",
+      "hex": "#2455A0"
+    },
+    {
+      "name": "Blanco Luna",
+      "hex": "#EEEEEA"
+    },
+    {
+      "name": "Gris Graphite",
+      "hex": "#4F5357"
+    },
+    {
+      "name": "Negro Magic",
+      "hex": "#202225"
+    },
+    {
+      "name": "Plata Smokey Diamond",
+      "hex": "#B6BCBF"
+    },
+    {
+      "name": "Rojo Velvet",
+      "hex": "#862A35"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/skoda/enyaq-iv/colores"
+  ],
+  "colorResearchNote": "Paleta española de referencia, tonos orientativos.",
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Skoda+Enyaq+MY27+prueba",
+      "thumb": "img/cars/skoda-enyaq/skoda_enyaq_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/skoda.svg",
+    "group": "Grupo Volkswagen",
+    "relation": "Marca del grupo",
+    "note": "Škoda es un fabricante de automóviles de origen checo perteneciente al Grupo Volkswagen."
+  },
+  "countryOrigin": "República Checa",
+  "automotiveGroup": "Grupo Volkswagen",
+  "brandUrl": "https://www.skoda.es/modelos/enyaq/enyaq",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia al contado, IVA incluido.",
+    "source": "https://www.carwow.es/skoda/enyaq-iv/ofertas"
+  },
+  "chargingInfo": {
+    "dcMax": "105–165 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 26–29 min",
+    "connector": "CCS2",
+    "v2l": "Sí, 3,6 kW con adaptador"
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "sources": [
+    "https://comunicacion.skoda.es/2026/03/23/elroq-y-enyaq-los-electricos-mas-vendidos-de-skoda-estrenan-actualizacion/",
+    "https://www.skoda.es/conoce-skoda/autonomia-coches-eletricos-hibridos-skoda",
+    "https://www.skoda.es/modelos/enyaq/enyaq",
+    "https://www.carwow.es/skoda/enyaq-iv/ofertas",
+    "https://www.carwow.es/skoda/enyaq-iv/colores",
+    "https://www.skoda.es/modelos/enyaq/enyaq/skoda-enyaq-versatilidad",
+    "https://www.skoda-storyboard.com/en/press-releases/skodas-electric-bestsellers-elroq-and-enyaq-receive-model-year-updates/",
+    "https://ev-database.org/car/3569/Skoda-Enyaq-60",
+    "https://ev-database.org/car/3570/Skoda-Enyaq-85",
+    "https://ev-database.org/car/3571/Skoda-Enyaq-85x",
+    "https://ev-database.org/car/3572/Skoda-Enyaq-RS",
+    "https://www.skoda.es/electricos_hibridos/actualizacion-software-carga"
+  ],
+  "dataStatus": {
+    "status": "Gama y datos técnicos contrastados. PVP de referencia.",
+    "checkedAt": "24/12/2026"
+  },
+  "technicalNotes": {
+    "battery": "MY27 61/58 LFP y 82/77 NMC. 84/79 kWh ofrecida en otros mercados, no confirmada tarifa española.",
+    "weight": "Peso en vacío CE con conductor de 75 kg, por motorización.",
+    "range": "Cifras WLTP oficiales españolas por acabado.",
+    "price": "PVP sin oferta de Carwow, 5 combinaciones.",
+    "charging": "Comunicado oficial MY27 105/165 kW, V2L 3,6 kW adaptador EV Database.",
+    "warranty": "3 años, promoción +1 año/60.000 condicionada no se incluye."
+  }
+}
 ];
