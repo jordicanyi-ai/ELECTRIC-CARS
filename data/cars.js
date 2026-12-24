@@ -24107,7 +24107,7 @@ const carsData = [
     "seats": 5,
     "priceMin": 36262,
     "priceMax": 37262,
-    "priceText": "36.262–37.262 €",
+    "priceText": "36.262–37.262 (ref.) €",
     "rangeText": "338–346 km WLTP",
     "minRangeVal": 338,
     "maxRangeVal": 346,
@@ -24121,10 +24121,12 @@ const carsData = [
     "highlights": [
       "775 L de maletero en la configuración M de referencia publicada por Fiat España",
       "Hasta 3.000 L en talla M y 3.500 L en talla L con los asientos traseros plegados, según el catálogo",
-      "La talla M mide unos 4,40 m; la L, 4,76 m"
+      "La talla M mide unos 4,40 m; la L, 4,76 m",
+      "Talla L: 1.355 L con asientos montados según ficha secundaria VDA; consultar método de medición, Fiat España publica también 775 dm³ y 1.355 L sin distinguir claramente la configuración."
     ],
     "considerations": [
-      "Las cifras WLTP son los máximos homologados para cada talla en el catálogo oficial"
+      "Las cifras WLTP son los máximos homologados para cada talla en el catálogo oficial",
+      "Qubo L anunciado como modelo posterior de pasajeros; E-Doblò sigue publicado en Fiat España. No se confirma descatalogación ni disponibilidad de fábrica."
     ],
     "idealFor": [
       "Familias que necesitan puertas correderas y un maletero grande",
@@ -24156,7 +24158,8 @@ const carsData = [
         "weightKg": 1806,
         "accel": "11,2 s",
         "charging": "100 kW CC",
-        "batteryType": "LFP"
+        "batteryType": "LFP",
+        "trunk": 1355
       }
     ],
     "images": [
@@ -24206,11 +24209,13 @@ const carsData = [
       "https://aftersales.fiat.com/eLumData/ES/00/150_500/00_150_500_530.10.488_ES_01_01.23_SG_GA/00_150_500_530.10.488_ES_01_01.23_SG_GA.pdf",
       "https://www.quecochemecompro.com/precios/fiat-doblo-electrico/",
       "https://www.grupoconcesur.es/vehiculo/fiat-e-doblo-e-doblo-100kw-136cv-50kwh-talla-m-145735/",
-      "https://totalrenting.es/fichas/fiat/e-doblo/2022-2026/100kw-50kwh-top/"
+      "https://totalrenting.es/fichas/fiat/e-doblo/2022-2026/100kw-50kwh-top/",
+      "https://www.quecochemecompro.com/precios/fiat-doblo-electrico/fiat-doblo-o-bev-50kwh-100kw-xl-auto/",
+      "https://www.fiat.es/modelos/qubo-l-diesel"
     ],
     "dataStatus": {
-      "checkedAt": "06/12/2026",
-      "status": "Química LFP documentada en ficha M1 española. PVP M y XL de referencia sin ayudas según Qué coche me compro. Maletero habitual XL pendiente de confirmación."
+      "checkedAt": "24/12/2026",
+      "status": "PVP de ambas tallas revalidado en referencia española diciembre; ficha Fiat España consultada. Volumen XL de fuente secundaria, criterio exacto y disponibilidad de nueva fabricación pendientes."
     },
     "launchYear": 2024,
     "frunkText": "No dispone",
@@ -24218,7 +24223,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de referencia sin descuentos ni ayudas según Qué coche me compro; pendiente contrastar con tarifa oficial Fiat."
+      "note": "PVP de referencia sin descuentos según Qué coche me compro; 36.262/37.262 € contrastados en diciembre. Fiat sigue mostrando E-Doblò pero el Qubo L es el nuevo modelo de pasajeros; disponibilidad de pedidos de fábrica Doblò pendiente."
     },
     "chargingInfo": {
       "dcMax": "100 kW",
@@ -24241,7 +24246,7 @@ const carsData = [
     "seats": "2–5",
     "priceMin": 34377,
     "priceMax": 42121,
-    "priceText": "34.377–42.121 €",
+    "priceText": "34.377–42.121 (ref.) €",
     "rangeText": "265–326 km WLTP",
     "minRangeVal": 265,
     "maxRangeVal": 326,
@@ -24250,17 +24255,18 @@ const carsData = [
     "trunk": null,
     "acceleration": "11,2 s",
     "dimensions": "4,401–4,751 × 1,848 × 1,796–1,812 m (furgón)",
-    "charging": "100 kW CC",
-    "description": "Furgoneta eléctrica de 136 CV en tallas M y XL, con opción de doble cabina. Comparte plataforma con Peugeot e-Partner, Citroën ë-Berlingo Van, Opel Combo Cargo Electric y Toyota Proace City Electric.",
+    "charging": "100 kW CC (50 kWh; Easy Pro consultar)",
+    "description": "Furgoneta eléctrica de 136 CV en tallas M y XL, con opción de doble cabina. Comparte plataforma con Peugeot e-Partner, Citroën ë-Berlingo Van, Opel Combo Cargo Electric y Toyota Proace City Electric. El Combi N1 para uso mixto se distingue de la versión M1 de pasajeros.",
     "highlights": [
-      "Furgón M: 3.300 L de carga de serie",
+      "Furgón M: 3.300 L de serie y 3.800 L con Magic Cargo",
       "Furgón XL: 3.900 L de serie y 4.400 L con Magic Cargo",
       "Fiat anuncia una carga útil máxima de 780 kg según configuración"
     ],
     "considerations": [
       "La versión Easy Pro de 42 kWh homologa 265–267 km WLTP",
       "El acceso a 4.400 L requiere la mampara y el asiento modular Magic Cargo",
-      "Los importes publicados son PVP de referencia antes de ofertas"
+      "Los importes publicados son PVP de referencia antes de ofertas",
+      "Easy Pro no lista carga rápida de serie en Fiat España; Carwow documenta 45 kWh brutos / 42 útiles LFP y carga CA de 7,4 kW. Confirmar instalación de CC."
     ],
     "idealFor": [
       "Reparto urbano y trabajos con necesidad de un furgón compacto",
@@ -24278,7 +24284,8 @@ const carsData = [
         "rangeValue": 267,
         "accel": "11,2 s",
         "weightKg": 1749,
-        "cargoVolumeLitres": "3.300 L"
+        "cargoVolumeLitres": "3.300–3.800 L (Magic Cargo)",
+        "charging": "7,4 kW CA; CC opcional/no confirmado"
       },
       {
         "name": "Furgón Easy Pro XL",
@@ -24291,7 +24298,8 @@ const carsData = [
         "rangeValue": 265,
         "accel": "11,2 s",
         "weightKg": 1813,
-        "cargoVolumeLitres": "3.900 L"
+        "cargoVolumeLitres": "3.900–4.400 L (Magic Cargo)",
+        "charging": "7,4 kW CA; CC opcional/no confirmado"
       },
       {
         "name": "Furgón City Pro M",
@@ -24304,7 +24312,8 @@ const carsData = [
         "rangeValue": 326,
         "accel": "11,2 s",
         "weightKg": 1749,
-        "cargoVolumeLitres": "3.300 L"
+        "cargoVolumeLitres": "3.300–3.800 L (Magic Cargo)",
+        "charging": "100 kW CC"
       },
       {
         "name": "Furgón City Pro XL",
@@ -24317,7 +24326,8 @@ const carsData = [
         "rangeValue": 322,
         "accel": "11,2 s",
         "weightKg": 1813,
-        "cargoVolumeLitres": "3.900 L"
+        "cargoVolumeLitres": "3.900–4.400 L (Magic Cargo)",
+        "charging": "100 kW CC"
       },
       {
         "name": "Furgón Business Pro M",
@@ -24330,7 +24340,8 @@ const carsData = [
         "rangeValue": 325,
         "accel": "11,2 s",
         "weightKg": 1749,
-        "cargoVolumeLitres": "3.300 L"
+        "cargoVolumeLitres": "3.300–3.800 L (Magic Cargo)",
+        "charging": "100 kW CC"
       },
       {
         "name": "Furgón Business Pro XL",
@@ -24343,7 +24354,8 @@ const carsData = [
         "rangeValue": 320,
         "accel": "11,2 s",
         "weightKg": 1813,
-        "cargoVolumeLitres": "3.900 L"
+        "cargoVolumeLitres": "3.900–4.400 L (Magic Cargo)",
+        "charging": "100 kW CC"
       },
       {
         "name": "Doble Cabina XL",
@@ -24354,7 +24366,23 @@ const carsData = [
         "power": "136 CV",
         "range": "313 km WLTP",
         "rangeValue": 313,
-        "accel": "11,2 s"
+        "accel": "11,2 s",
+        "weightKg": 1813,
+        "cargoVolumeLitres": "Según posición de asientos"
+      },
+      {
+        "name": "Combi N1 M · 50 kWh",
+        "price": "37.341 €",
+        "priceValue": 37341,
+        "battery": "50 kWh",
+        "batteryType": "LFP",
+        "power": "136 CV",
+        "range": "322 km WLTP (ref.)",
+        "rangeValue": 322,
+        "accel": "11,2 s",
+        "charging": "100 kW CC",
+        "weightKg": 1813,
+        "cargoVolumeLitres": "Según configuración"
       }
     ],
     "images": [
@@ -24404,24 +24432,25 @@ const carsData = [
       "https://www.fiat.es/professional/modelo/doblo-electrico",
       "https://www.carwow.es/fiat/e-doblo-furgon",
       "https://www.carwow.es/fiat/e-doblo-furgon/caracteristicas-tecnicas",
-      "https://www.carwow.es/fiat/e-doblo-furgon/colores"
+      "https://www.carwow.es/fiat/e-doblo-furgon/colores",
+      "https://www.media.stellantis.com/es-es/corporate/press/la-smart-compact-van-de-stellantis-pro-one-llega-a-las-carreteras-para-sus-primeras-pruebas-de-conduccion-con-los-medios"
     ],
     "dataStatus": {
-      "checkedAt": "06/12/2026",
-      "status": "Gama de furgones y doble cabina en España. PVP, química, aceleración y autonomía WLTP por acabado según Carwow. Carga de 50 kWh y capacidad máxima según Fiat Professional. Cinco colores según Carwow España; tonos gráficos aproximados y disponibilidad según acabado."
+      "checkedAt": "24/12/2026",
+      "status": "Siete precios Carwow sin cambio y Combi N1 M añadido. Química LFP y pesos de referencia Carwow; Easy Pro carga rápida pendiente, tarifas de fabricante no reproducidas. Fiat confirma hasta 4.400 L con Magic Cargo."
     },
     "launchYear": 2024,
     "batteryType": "LFP",
-    "cargoVolumeLitres": "3.300–3.900 L",
+    "cargoVolumeLitres": "3.300–4.400 L (furgón)",
     "frunkText": "No dispone",
     "weightKg": 1749,
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP sin oferta publicado por Carwow España. El precio final al contado y sus condiciones dependen del concesionario."
+      "note": "PVP sin oferta de Carwow España contrastados; incluye Combi N1. Lanzamiento Smart Compact Van eléctrica desde 33.638 € IVA incluido sin transporte (Stellantis), no PVP definitivo. No se aplica promoción Combi N1 25.285,92 € de profesionales (hasta 31/12); condiciones de ayudas/descuentos no desglosadas."
     },
     "chargingInfo": {
-      "dcMax": "100 kW",
+      "dcMax": "100 kW (50 kWh); Easy Pro 42 kWh no figura de serie",
       "acMax": "7,4 kW / 11 kW opcional",
       "fastChargeText": "0–80 % en 30 min (50 kWh, según Fiat)",
       "connector": "CCS2"
@@ -24430,7 +24459,10 @@ const carsData = [
       "vehicle": "3 años",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
-    }
+    },
+    "cargoLengthMm": 3440,
+    "cargoVolumeM3": "3,3–4,4",
+    "payloadKgMax": 780
   },
   {
     "id": 127,
@@ -24440,24 +24472,25 @@ const carsData = [
     "seats": "7–8",
     "priceMin": 51050,
     "priceMax": 64300,
-    "priceText": "51.050–64.300 €",
-    "rangeText": "234–370 km WLTP",
+    "priceText": "51.050–64.300 (ref.) €",
+    "rangeText": "234–370 km WLTP (ref. Carwow)",
     "minRangeVal": 234,
     "maxRangeVal": 370,
     "batteryText": "49–75 kWh",
     "powerText": "136 CV",
     "trunk": 603,
     "acceleration": "11,0–14,2 s",
-    "dimensions": "4,983–5,333 × 1,920 × 1,910 m",
+    "dimensions": "4,983–5,333 × 1,920 × 1,890–1,940 m (catálogo MY27)",
     "charging": "100 kW CC / 11 kW CA",
     "description": "El E-Ulysse es el modelo de Fiat pensado para llevar a siete u ocho personas con comodidad, tanto en viajes familiares como en servicios de traslado. Ofrece más plazas que el E-Doblò de pasajeros y un interior modulable en dos longitudes. Dentro de la gama, el E-Scudo y el E-Ducato se orientan al transporte de carga.",
     "highlights": [
       "Dos longitudes: 4,98 m (M) y 5,33 m (XL)",
       "603 L de maletero hasta la línea de las ventanillas con los asientos montados en la configuración de referencia de Carwow",
-      "La Prima incorpora puertas correderas eléctricas y un interior con asientos traseros modulables"
+      "La Prima incorpora puertas correderas eléctricas y un interior con asientos traseros modulables",
+      "Catálogo oficial MY27 Hungría: 655 L (M) y 1.237 L (XL) con tres filas; 2.228/2.787 L con dos filas. Referencias de ese mercado; no son el mismo método de medición de Carwow."
     ],
     "considerations": [
-      "Carwow publica 234 y 370 km WLTP en sus fichas españolas. En la web de Fiat figuran 230 y 330 km en la ficha que identifica la batería menor como 50 kWh. La autonomía final se debe comprobar en la homologación de la unidad",
+      "Carwow España publica 234/370 km WLTP, mientras Fiat España cita 230/330 km y el catálogo Fiat MY27 Hungría ~220/~218 y ~348/~345 km (M/XL, 49/75 kWh). Los valores españoles por configuración quedan pendientes de homologación específica; no se mezclan las referencias.",
       "El maletero varía con la carrocería y la configuración de asientos",
       "Los importes publicados son PVP sin oferta. El precio final al contado varía por concesionario"
     ],
@@ -24592,8 +24625,8 @@ const carsData = [
       "https://www.carwow.es/fiat/e-ulysse/colores"
     ],
     "dataStatus": {
-      "checkedAt": "06/12/2026",
-      "status": "Gama M1, PVP, química NMC, autonomías y peso de referencia según Carwow España. Aceleración orientativa, carga y garantía de capacidad según catálogo europeo MY27 de Fiat. Pendientes precio final al contado y maletero por configuración."
+      "checkedAt": "24/12/2026",
+      "status": "Seis PVP de referencia Carwow (01/12/2026) sin cambio. Catálogo oficial MY27 de Hungría consultado: maletero y longitudes de referencia, autonomías 218–348; no sustituyen homologación española. Precio directo y pesos por variante pendientes."
     },
     "launchYear": 2024,
     "batteryType": "NMC",
@@ -24602,7 +24635,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP sin oferta de Carwow España. Consultar precio al contado sin ayudas."
+      "note": "PVP sin oferta Carwow, seis variantes confirmadas en tabla de diciembre 2026. Consultar tarifa directa de Fiat sin ayudas."
     },
     "chargingInfo": {
       "dcMax": "100 kW",
@@ -24622,9 +24655,9 @@ const carsData = [
     "model": "E-Scudo",
     "type": "Furgoneta de carga",
     "seats": "3–6",
-    "priceMin": 48231,
+    "priceMin": 47082,
     "priceMax": 62933,
-    "priceText": "48.231–62.933 €",
+    "priceText": "47.082–62.933 (ref.) €",
     "rangeText": "221–360 km WLTP",
     "minRangeVal": 221,
     "maxRangeVal": 360,
@@ -24634,16 +24667,17 @@ const carsData = [
     "acceleration": "Sin dato publicado",
     "dimensions": "4,959–5,330 × 1,920 × 1,881–1,935 m (furgón)",
     "charging": "100 kW CC",
-    "description": "Furgoneta eléctrica mediana de 136 CV, en carrocerías M y XL y con opción de doble cabina. Comparte plataforma con Peugeot e-Expert, Citroën ë-Jumpy, Opel Vivaro Electric y Toyota Proace Electric.",
+    "description": "Furgoneta eléctrica mediana de 136 CV, en carrocerías M y XL y con opción de doble cabina. Comparte plataforma con Peugeot e-Expert, Citroën ë-Jumpy, Opel Vivaro Electric y Toyota Proace Electric. Disponible también como plataforma cabina M con ambas baterías.",
     "highlights": [
-      "Furgón M: 5.300 L de carga de serie",
-      "Furgón XL: 6.100 L de serie y 6.600 L con la trampilla de carga",
+      "Furgón M: 5.300 L, o 5.800 L con Magic Cargo",
+      "Furgón XL: 6.100 L, o 6.600 L con Magic Cargo",
       "Tres plazas en el furgón y hasta seis en la doble cabina"
     ],
     "considerations": [
       "Fiat Professional anuncia 352 km WLTP para la gama. Las fichas españolas de Carwow publican 357–360 km en furgones de 75 kWh según acabado y longitud",
-      "Los 5.300–6.100 L corresponden al furgón de tres plazas. La doble cabina tiene una zona de carga más corta",
-      "PVP de referencia sin oferta. El precio final al contado depende del concesionario"
+      "Los 5.300–6.600 L corresponden al furgón; doble cabina fija 3.200/4.000 L M/XL según catálogo oficial francés y plataforma según carrozado.",
+      "PVP de referencia sin oferta. El precio final al contado depende del concesionario",
+      "Fiat Francia documenta preinstalación V2L de serie desde febrero 2026, disponibilidad en España pendiente."
     ],
     "idealFor": [
       "Reparto urbano y transporte de material en una zona cerrada de carga",
@@ -24660,7 +24694,7 @@ const carsData = [
         "range": "221 km WLTP",
         "rangeValue": 221,
         "charging": "100 kW CC",
-        "cargoVolumeLitres": "6.100 L"
+        "cargoVolumeLitres": "6.100–6.600 L (Magic Cargo)"
       },
       {
         "name": "Furgón City Pro M 49 kWh",
@@ -24672,7 +24706,7 @@ const carsData = [
         "range": "228 km WLTP",
         "rangeValue": 228,
         "charging": "100 kW CC",
-        "cargoVolumeLitres": "5.300 L",
+        "cargoVolumeLitres": "5.300–5.800 L (Magic Cargo)",
         "weightKg": 1920
       },
       {
@@ -24685,7 +24719,7 @@ const carsData = [
         "range": "227 km WLTP",
         "rangeValue": 227,
         "charging": "100 kW CC",
-        "cargoVolumeLitres": "6.100 L"
+        "cargoVolumeLitres": "6.100–6.600 L (Magic Cargo)"
       },
       {
         "name": "Furgón City Pro M 75 kWh",
@@ -24697,7 +24731,7 @@ const carsData = [
         "range": "360 km WLTP",
         "rangeValue": 360,
         "charging": "100 kW CC",
-        "cargoVolumeLitres": "5.300 L"
+        "cargoVolumeLitres": "5.300–5.800 L (Magic Cargo)"
       },
       {
         "name": "Furgón City Pro XL 75 kWh",
@@ -24709,7 +24743,7 @@ const carsData = [
         "range": "357 km WLTP",
         "rangeValue": 357,
         "charging": "100 kW CC",
-        "cargoVolumeLitres": "6.100 L"
+        "cargoVolumeLitres": "6.100–6.600 L (Magic Cargo)"
       },
       {
         "name": "Furgón Business Pro M 49 kWh",
@@ -24721,7 +24755,7 @@ const carsData = [
         "range": "228 km WLTP",
         "rangeValue": 228,
         "charging": "100 kW CC",
-        "cargoVolumeLitres": "5.300 L"
+        "cargoVolumeLitres": "5.300–5.800 L (Magic Cargo)"
       },
       {
         "name": "Furgón Business Pro XL 49 kWh",
@@ -24733,7 +24767,7 @@ const carsData = [
         "range": "227 km WLTP",
         "rangeValue": 227,
         "charging": "100 kW CC",
-        "cargoVolumeLitres": "6.100 L"
+        "cargoVolumeLitres": "6.100–6.600 L (Magic Cargo)"
       },
       {
         "name": "Furgón Business Pro M 75 kWh",
@@ -24745,7 +24779,7 @@ const carsData = [
         "range": "360 km WLTP",
         "rangeValue": 360,
         "charging": "100 kW CC",
-        "cargoVolumeLitres": "5.300 L"
+        "cargoVolumeLitres": "5.300–5.800 L (Magic Cargo)"
       },
       {
         "name": "Furgón Business Pro XL 75 kWh",
@@ -24757,7 +24791,7 @@ const carsData = [
         "range": "357 km WLTP",
         "rangeValue": 357,
         "charging": "100 kW CC",
-        "cargoVolumeLitres": "6.100 L"
+        "cargoVolumeLitres": "6.100–6.600 L (Magic Cargo)"
       },
       {
         "name": "Furgón S-Design M 75 kWh",
@@ -24769,7 +24803,7 @@ const carsData = [
         "range": "356 km WLTP",
         "rangeValue": 356,
         "charging": "100 kW CC",
-        "cargoVolumeLitres": "5.300 L"
+        "cargoVolumeLitres": "5.300–5.800 L (Magic Cargo)"
       },
       {
         "name": "Doble cabina Easy Pro M 49 kWh",
@@ -24780,7 +24814,9 @@ const carsData = [
         "power": "136 CV",
         "range": "221 km WLTP",
         "rangeValue": 221,
-        "charging": "100 kW CC"
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "3.200 L (ref. Francia)",
+        "payloadKg": 941
       },
       {
         "name": "Doble cabina Easy Pro XL 49 kWh",
@@ -24791,7 +24827,9 @@ const carsData = [
         "power": "136 CV",
         "range": "221 km WLTP",
         "rangeValue": 221,
-        "charging": "100 kW CC"
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "4.000 L (ref. Francia)",
+        "payloadKg": 970
       },
       {
         "name": "Doble cabina Easy Pro M 75 kWh",
@@ -24802,7 +24840,9 @@ const carsData = [
         "power": "136 CV",
         "range": "348 km WLTP",
         "rangeValue": 348,
-        "charging": "100 kW CC"
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "3.200 L (ref. Francia)",
+        "payloadKg": 937
       },
       {
         "name": "Doble cabina Easy Pro XL 75 kWh",
@@ -24813,7 +24853,9 @@ const carsData = [
         "power": "136 CV",
         "range": "344 km WLTP",
         "rangeValue": 344,
-        "charging": "100 kW CC"
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "4.000 L (ref. Francia)",
+        "payloadKg": 915
       },
       {
         "name": "Doble cabina City Pro M 49 kWh",
@@ -24824,7 +24866,9 @@ const carsData = [
         "power": "136 CV",
         "range": "221 km WLTP",
         "rangeValue": 221,
-        "charging": "100 kW CC"
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "3.200 L (ref. Francia)",
+        "payloadKg": 941
       },
       {
         "name": "Doble cabina City Pro XL 49 kWh",
@@ -24835,7 +24879,9 @@ const carsData = [
         "power": "136 CV",
         "range": "221 km WLTP",
         "rangeValue": 221,
-        "charging": "100 kW CC"
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "4.000 L (ref. Francia)",
+        "payloadKg": 970
       },
       {
         "name": "Doble cabina City Pro M 75 kWh",
@@ -24846,7 +24892,9 @@ const carsData = [
         "power": "136 CV",
         "range": "348 km WLTP",
         "rangeValue": 348,
-        "charging": "100 kW CC"
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "3.200 L (ref. Francia)",
+        "payloadKg": 937
       },
       {
         "name": "Doble cabina City Pro XL 75 kWh",
@@ -24857,7 +24905,9 @@ const carsData = [
         "power": "136 CV",
         "range": "344 km WLTP",
         "rangeValue": 344,
-        "charging": "100 kW CC"
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "4.000 L (ref. Francia)",
+        "payloadKg": 915
       },
       {
         "name": "Doble cabina Business Pro M 49 kWh",
@@ -24868,7 +24918,9 @@ const carsData = [
         "power": "136 CV",
         "range": "221 km WLTP",
         "rangeValue": 221,
-        "charging": "100 kW CC"
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "3.200 L (ref. Francia)",
+        "payloadKg": 941
       },
       {
         "name": "Doble cabina Business Pro XL 49 kWh",
@@ -24879,7 +24931,9 @@ const carsData = [
         "power": "136 CV",
         "range": "221 km WLTP",
         "rangeValue": 221,
-        "charging": "100 kW CC"
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "4.000 L (ref. Francia)",
+        "payloadKg": 970
       },
       {
         "name": "Doble cabina Business Pro M 75 kWh",
@@ -24890,7 +24944,9 @@ const carsData = [
         "power": "136 CV",
         "range": "348 km WLTP",
         "rangeValue": 348,
-        "charging": "100 kW CC"
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "3.200 L (ref. Francia)",
+        "payloadKg": 937
       },
       {
         "name": "Doble cabina Business Pro XL 75 kWh",
@@ -24901,7 +24957,9 @@ const carsData = [
         "power": "136 CV",
         "range": "344 km WLTP",
         "rangeValue": 344,
-        "charging": "100 kW CC"
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "4.000 L (ref. Francia)",
+        "payloadKg": 915
       },
       {
         "name": "Doble cabina S-Design M 75 kWh",
@@ -24912,7 +24970,33 @@ const carsData = [
         "power": "136 CV",
         "range": "348 km WLTP",
         "rangeValue": 348,
-        "charging": "100 kW CC"
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "3.200 L (ref. Francia)",
+        "payloadKg": 937
+      },
+      {
+        "name": "Plataforma Cabina M · 49 kWh",
+        "price": "47.082 €",
+        "priceValue": 47082,
+        "battery": "49 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "Pendiente según carrozado",
+        "rangeValue": null,
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "Según carrozado"
+      },
+      {
+        "name": "Plataforma Cabina M · 75 kWh",
+        "price": "53.132 €",
+        "priceValue": 53132,
+        "battery": "75 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV",
+        "range": "Pendiente según carrozado",
+        "rangeValue": null,
+        "charging": "100 kW CC",
+        "cargoVolumeLitres": "Según carrozado"
       }
     ],
     "images": [
@@ -24964,18 +25048,18 @@ const carsData = [
       "https://www.quadis.es/precios-furgonetas/fiat-professional/e-scudo/502360"
     ],
     "dataStatus": {
-      "checkedAt": "06/12/2026",
-      "status": "PVP de referencia con IVA según Carwow España, gama de furgones y doble cabina. Colores según Carwow, tonos aproximados. Quadis publica 10,8 s para una versión de referencia de 50 kWh; aceleración por versión y precio oficial vigente pendientes."
+      "checkedAt": "24/12/2026",
+      "status": "PVP de acceso, extremo superior y plataformas verificados en Carwow; se mantienen referencias individuales de furgones/doble cabina. Volumen y carga útil doble cabina del catálogo Fiat Francia abril 2026, no definitivos España. Plataforma 49/75 con autonomía y peso pendientes del carrozado."
     },
     "launchYear": 2024,
     "batteryType": "NMC",
-    "cargoVolumeLitres": "5.300–6.100 L",
+    "cargoVolumeLitres": "5.300–6.600 L (furgón)",
     "frunkText": "No dispone",
     "weightKg": 1920,
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP sin oferta de furgones y dobles cabinas publicado por Carwow España. Consultar el precio al contado sin ayudas."
+      "note": "Referencias PVP sin oferta Carwow España para furgones y dobles cabinas; dos plataformas M con PVP comprobado de 47.082 y 53.132 €. Los importes de los otros acabados son referencias de ficha técnica de Carwow, disponibilidad y PVP directo pendientes. Combi M1 excluido. Oferta profesional 28.037,39 € hasta 31/12 no incluida (condiciones de descuentos/ayudas no desglosadas)."
     },
     "chargingInfo": {
       "dcMax": "100 kW",
@@ -24987,7 +25071,9 @@ const carsData = [
       "vehicle": "3 años (garantía legal para particulares)",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
-    }
+    },
+    "cargoVolumeM3": "5,3–6,6",
+    "cargoLengthMm": 4024
   },
   {
     "id": 129,
@@ -24995,28 +25081,29 @@ const carsData = [
     "model": "E-Ducato",
     "type": "Furgoneta de carga",
     "seats": 3,
-    "priceMin": 65273.45,
-    "priceMax": 65273.45,
-    "priceText": "65.273 €",
-    "rangeText": "356–424 km WLTP",
-    "minRangeVal": 356,
+    "priceMin": 62006,
+    "priceMax": 68541,
+    "priceText": "62.006–68.541 (ref.) €",
+    "rangeText": "260–424 km WLTP (ref. NL según carrocería)",
+    "minRangeVal": 260,
     "maxRangeVal": 424,
     "batteryText": "110 kWh",
-    "powerText": "279 CV (205 kW)",
+    "powerText": "270 CV (España) / 279 CV (ref. europea)",
     "trunk": null,
     "acceleration": "Sin dato publicado",
     "dimensions": "5,998–6,363 × 2,050 × 2,612–2,850 m",
     "charging": "150 kW CC / 22 kW CA",
-    "description": "Furgón eléctrico de 110 kWh con carrocerías L3 y L4. Comparte plataforma con Peugeot e-Boxer, Citroën ë-Jumper, Opel Movano Electric y Toyota Proace Max Electric.",
+    "description": "Furgón eléctrico de 110 kWh, carrocerías L3 y L4, chasis cabina y caja abierta. Comparte plataforma con Peugeot e-Boxer, Citroën ë-Jumper, Opel Movano Electric y Toyota Proace Max Electric.",
     "highlights": [
       "13.000 L en L3H2, 15.000 L en L3H3 y L4H2, y 17.000 L en L4H3",
       "Recarga de 0 a 80 % en 55 min con un cargador de 150 kW, según Fiat",
-      "Longitud útil de carga de 3,705 m en L3 y 4,070 m en L4"
+      "Longitud útil de carga de 3,705 m en L3 y 4,070 m en L4",
+      "Chasis cabina L3 4,25 t: 1.695 kg con conductor antes de carrozar (catálogo NL MY26)."
     ],
     "considerations": [
       "El volumen y la carga útil dependen de la carrocería y de si la masa máxima autorizada es de 3,5 o 4,25 t",
-      "Las autonomías por variante corresponden al catálogo europeo MY26",
-      "El precio publicado es una referencia española para el furgón L3H2 de 3,5 t"
+      "Autonomías, masas con conductor y carga útil por carrocería del catálogo Fiat neerlandés MY26 (205 kW). Oferta española actual identifica 200 kW; especificaciones finales del bastidor español pendientes.",
+      "Tarifa de acceso de chasis L3 y furgón L3H2 corroborada por DriveK/concesionario; otras referencias Carwow anteriores, confirmar actualización y disponibilidad española."
     ],
     "idealFor": [
       "Reparto de mercancía voluminosa",
@@ -25026,11 +25113,11 @@ const carsData = [
       {
         "name": "L3H2 · 3,5 t",
         "price": "65.273 €",
-        "priceValue": 65273.45,
+        "priceValue": 65273,
         "battery": "110 kWh (97,8 kWh útiles)",
         "batteryType": "NMC",
-        "power": "279 CV (205 kW)",
-        "range": "378 km WLTP",
+        "power": "270 CV (ref. España) / 279 CV (MY26 NL)",
+        "range": "378 km WLTP (ref. NL)",
         "rangeValue": 378,
         "weightKg": 2865,
         "charging": "150 kW CC / 22 kW CA",
@@ -25039,12 +25126,12 @@ const carsData = [
       },
       {
         "name": "L3H3 · 3,5 t",
-        "price": "Consultar precio",
-        "priceValue": null,
+        "price": "66.363 €",
+        "priceValue": 66363,
         "battery": "110 kWh (97,8 kWh útiles)",
         "batteryType": "NMC",
-        "power": "279 CV (205 kW)",
-        "range": "358 km WLTP",
+        "power": "270 CV (ref. España) / 279 CV (MY26 NL)",
+        "range": "358 km WLTP (ref. NL)",
         "rangeValue": 358,
         "weightKg": 2890,
         "charging": "150 kW CC / 22 kW CA",
@@ -25053,12 +25140,12 @@ const carsData = [
       },
       {
         "name": "L4H2 · 3,5 t",
-        "price": "Consultar precio",
-        "priceValue": null,
+        "price": "66.363 €",
+        "priceValue": 66363,
         "battery": "110 kWh (97,8 kWh útiles)",
         "batteryType": "NMC",
-        "power": "279 CV (205 kW)",
-        "range": "376 km WLTP",
+        "power": "270 CV (ref. España) / 279 CV (MY26 NL)",
+        "range": "376 km WLTP (ref. NL)",
         "rangeValue": 376,
         "weightKg": 2910,
         "charging": "150 kW CC / 22 kW CA",
@@ -25067,12 +25154,12 @@ const carsData = [
       },
       {
         "name": "L4H3 · 3,5 t",
-        "price": "Consultar precio",
-        "priceValue": null,
+        "price": "67.452 €",
+        "priceValue": 67452,
         "battery": "110 kWh (97,8 kWh útiles)",
         "batteryType": "NMC",
-        "power": "279 CV (205 kW)",
-        "range": "356 km WLTP",
+        "power": "270 CV (ref. España) / 279 CV (MY26 NL)",
+        "range": "356 km WLTP (ref. NL)",
         "rangeValue": 356,
         "weightKg": 2940,
         "charging": "150 kW CC / 22 kW CA",
@@ -25081,12 +25168,12 @@ const carsData = [
       },
       {
         "name": "L3H2 · 4,25 t",
-        "price": "Consultar precio",
-        "priceValue": null,
+        "price": "66.363 €",
+        "priceValue": 66363,
         "battery": "110 kWh (97,8 kWh útiles)",
         "batteryType": "NMC",
-        "power": "279 CV (205 kW)",
-        "range": "424 km WLTP",
+        "power": "270 CV (ref. España) / 279 CV (MY26 NL)",
+        "range": "424 km WLTP (ref. NL)",
         "rangeValue": 424,
         "weightKg": 2865,
         "charging": "150 kW CC / 22 kW CA",
@@ -25095,12 +25182,12 @@ const carsData = [
       },
       {
         "name": "L3H3 · 4,25 t",
-        "price": "Consultar precio",
-        "priceValue": null,
+        "price": "67.452 €",
+        "priceValue": 67452,
         "battery": "110 kWh (97,8 kWh útiles)",
         "batteryType": "NMC",
-        "power": "279 CV (205 kW)",
-        "range": "409 km WLTP",
+        "power": "270 CV (ref. España) / 279 CV (MY26 NL)",
+        "range": "409 km WLTP (ref. NL)",
         "rangeValue": 409,
         "weightKg": 2890,
         "charging": "150 kW CC / 22 kW CA",
@@ -25109,12 +25196,12 @@ const carsData = [
       },
       {
         "name": "L4H2 · 4,25 t",
-        "price": "Consultar precio",
-        "priceValue": null,
+        "price": "67.452 €",
+        "priceValue": 67452,
         "battery": "110 kWh (97,8 kWh útiles)",
         "batteryType": "NMC",
-        "power": "279 CV (205 kW)",
-        "range": "422 km WLTP",
+        "power": "270 CV (ref. España) / 279 CV (MY26 NL)",
+        "range": "422 km WLTP (ref. NL)",
         "rangeValue": 422,
         "weightKg": 2910,
         "charging": "150 kW CC / 22 kW CA",
@@ -25123,17 +25210,101 @@ const carsData = [
       },
       {
         "name": "L4H3 · 4,25 t",
-        "price": "Consultar precio",
-        "priceValue": null,
+        "price": "68.541 €",
+        "priceValue": 68541,
         "battery": "110 kWh (97,8 kWh útiles)",
         "batteryType": "NMC",
-        "power": "279 CV (205 kW)",
-        "range": "406 km WLTP",
+        "power": "270 CV (ref. España) / 279 CV (MY26 NL)",
+        "range": "406 km WLTP (ref. NL)",
         "rangeValue": 406,
         "weightKg": 2940,
         "charging": "150 kW CC / 22 kW CA",
         "cargoVolumeLitres": "17.000 L",
         "payloadKg": 1310
+      },
+      {
+        "name": "Chasis Cabina L3H1 · 3,5 t",
+        "price": "62.006 €",
+        "priceValue": 62006,
+        "battery": "110 kWh (97,8 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "270 CV (ref. España) / 279 CV (MY26 NL)",
+        "range": "260 km WLTP (ref. NL)",
+        "rangeValue": 260,
+        "weightKg": 2555,
+        "charging": "150 kW CC / 22 kW CA",
+        "cargoVolumeLitres": "Según carrozado",
+        "payloadKg": 945
+      },
+      {
+        "name": "Chasis Cabina L4H1 · 3,5 t",
+        "price": "62.370 €",
+        "priceValue": 62370,
+        "battery": "110 kWh (97,8 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "270 CV (ref. España) / 279 CV (MY26 NL)",
+        "range": "260 km WLTP (ref. NL)",
+        "rangeValue": 260,
+        "weightKg": 2570,
+        "charging": "150 kW CC / 22 kW CA",
+        "cargoVolumeLitres": "Según carrozado",
+        "payloadKg": 930
+      },
+      {
+        "name": "Chasis Cabina L3H1 · 4,25 t",
+        "price": "63.096 €",
+        "priceValue": 63096,
+        "battery": "110 kWh (97,8 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "270 CV (ref. España) / 279 CV (MY26 NL)",
+        "range": "292 km WLTP (ref. NL)",
+        "rangeValue": 292,
+        "weightKg": 2555,
+        "charging": "150 kW CC / 22 kW CA",
+        "cargoVolumeLitres": "Según carrozado",
+        "payloadKg": 1695
+      },
+      {
+        "name": "Chasis Cabina L4H1 · 4,25 t",
+        "price": "63.459 €",
+        "priceValue": 63459,
+        "battery": "110 kWh (97,8 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "270 CV (ref. España) / 279 CV (MY26 NL)",
+        "range": "292 km WLTP (ref. NL)",
+        "rangeValue": 292,
+        "weightKg": 2570,
+        "charging": "150 kW CC / 22 kW CA",
+        "cargoVolumeLitres": "Según carrozado",
+        "payloadKg": 1680
+      },
+      {
+        "name": "Caja Cabina L3H1 · 3,5 t",
+        "price": "65.637 €",
+        "priceValue": 65637,
+        "battery": "110 kWh (97,8 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "270 CV (ref. España) / 279 CV (MY26 NL)",
+        "range": "304 km WLTP (ref. NL)",
+        "rangeValue": 304,
+        "weightKg": 2795,
+        "charging": "150 kW CC / 22 kW CA",
+        "cargoVolumeLitres": "Caja abierta",
+        "payloadKg": 705
+      },
+      {
+        "name": "Caja Cabina L3H1 · 4,25 t",
+        "price": "66.726 €",
+        "priceValue": 66726,
+        "battery": "110 kWh (97,8 kWh útiles)",
+        "batteryType": "NMC",
+        "power": "270 CV (ref. España) / 279 CV (MY26 NL)",
+        "range": "363 km WLTP (ref. NL)",
+        "rangeValue": 363,
+        "weightKg": 2795,
+        "charging": "150 kW CC / 22 kW CA",
+        "cargoVolumeLitres": "Caja abierta",
+        "payloadKg": 1455
       }
     ],
     "images": [
@@ -25190,21 +25361,25 @@ const carsData = [
       "https://www.parkers.co.uk/vans-pickups/news/2023/fiat-e-ducato-shown-at-solutrans/",
       "https://www.autoscout24.ch/it/d/fiat-e-ducato-maxi-425-110kwh-l3h2-20163658",
       "https://vision-mobility.de/en/news/test-drive-of-the-fiat-e-ducato-much-better-with-electric-power-314671.html",
-      "https://www.fiat.nl/content/dam/fiat2023/nl/professional/prijslijsten/e-ducato/Prijslijst_eDucato_12_januari_2026.pdf"
+      "https://www.fiat.nl/content/dam/fiat2023/nl/professional/prijslijsten/e-ducato/Prijslijst_eDucato_12_januari_2026.pdf",
+      "https://vehiculos-comerciales.drivek.es/fiat/e-ducato/versiones/",
+      "https://vehiculos-comerciales.drivek.es/fiat/e-ducato-chasis-cabina/versiones/",
+      "https://www.carwow.es/fiat/e-ducato/ofertas",
+      "https://www.priorauto.com/vehiculos-comerciales/fiat/e-ducato/furgon-4-puertas/2024/"
     ],
     "dataStatus": {
-      "checkedAt": "06/12/2026",
-      "status": "Gama de furgones de 110 kWh según catálogo europeo MY26. Potencia, autonomía máxima y carga según Fiat Professional España. Precio de referencia español del L3H2. Pendientes tarifa al contado sin ayudas, disponibilidad por versión, paleta española y aceleración. Seis colores de gama del catálogo oficial neerlandés MY26; disponibilidad en España pendiente, tonos aproximados."
+      "checkedAt": "24/12/2026",
+      "status": "Catorce variantes con precios de referencia, incluidas seis de chasis/caja. DriveK corroboró tarifas de acceso; otras referencias Carwow (consulta anterior) pendientes de confirmar. Especificaciones de carrocerías de Fiat NL abril 2026; oferta española 200 kW, no se confunde con 205 kW NL. Paleta española y aceleración pendientes."
     },
     "launchYear": 2024,
     "batteryType": "NMC",
-    "cargoVolumeLitres": "13.000–17.000 L",
+    "cargoVolumeLitres": "13.000–17.000 L (furgón)",
     "frunkText": "No dispone",
     "weightKg": 2865,
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Referencia para el L3H2. Importe resultante de aplicar el 21 % de IVA a los 53.945 € sin IVA publicados por UnEléctrico en noviembre de 2026. Consultar precio final al contado."
+      "note": "PVP español de L3H2 65.273 € y chasis L3 62.006 € corroborados por DriveK; PVP anteriores Carwow para otras siete variantes de furgón y cinco chasis/caja (IVA incluido, sin ayudas ni financiación) conservados como referencia. Fiat anuncia oferta profesional L3H2 45.342,70 € hasta 31/12 sin desglose de ayudas/descuentos, no incluida en rango."
     },
     "chargingInfo": {
       "dcMax": "150 kW",
@@ -25216,7 +25391,10 @@ const carsData = [
       "vehicle": "3 años (garantía legal para particulares)",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
-    }
+    },
+    "cargoVolumeM3": "13–17",
+    "cargoLengthMm": 4070,
+    "payloadKgMax": 1385
   },
   {
     "id": 130,
