@@ -32822,4 +32822,225 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 159,
+  "brand": "Toyota",
+  "model": "Hilux BEV",
+  "type": "Pick-up",
+  "launchYear": 2026,
+  "priceMin": 57000,
+  "priceMax": 65500,
+  "priceText": "57.000–65.500 €",
+  "rangeText": "255–257 km WLTP",
+  "minRangeVal": 255,
+  "maxRangeVal": 257,
+  "batteryText": "59,2 kWh",
+  "batteryType": "NMC",
+  "powerText": "196 CV",
+  "trunk": null,
+  "frunkText": "No dispone",
+  "seats": 5,
+  "acceleration": "<10 s",
+  "dimensions": "5,320 × 1,855 × 1,865 m",
+  "charging": "125 kW CC · 10–80 % en 30 min",
+  "weightKg": 2420,
+  "cargoVolumeLitres": "Caja abierta",
+  "cargoLengthMm": 1555,
+  "payloadKgMax": 715,
+  "description": "La novena generación del Toyota Hilux incorpora por primera vez una versión de batería 100 % eléctrica. Conserva el chasis de largueros, la doble cabina con cinco plazas y la tracción integral permanente, orientada a profesionales que trabajan fuera del asfalto. En España se comercializa en acabados GX y VX.",
+  "highlights": [
+    "Tracción integral permanente y 212 mm de altura libre al suelo.",
+    "Carga útil de 710–715 kg y capacidad de remolque de 1.600 kg con freno.",
+    "Vadeo de 700 mm.",
+    "Caja abierta de 1.555 × 1.540 mm.",
+    "Batería de 59,2 kWh brutos, 54 kWh útiles."
+  ],
+  "considerations": [
+    "Autonomía combinada de 255–257 km, inferior a la de un SUV eléctrico.",
+    "La carga útil y el remolque son menores que los de la variante Hybrid 48V.",
+    "La caja abierta no tiene un volumen de maletero cerrado."
+  ],
+  "idealFor": [
+    "Profesionales",
+    "Explotaciones agrícolas",
+    "Flotas",
+    "Uso todoterreno"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa MY27 para particulares, impuestos incluidos, antes de descuentos, sin financiación ni ayudas.",
+    "source": "https://prensa.toyota.es/precios-hilux/"
+  },
+  "warranty": {
+    "vehicle": "3 años / 100.000 km · Toyota Relax hasta 15 años / 250.000 km con mantenimiento",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo",
+    "source": "https://www.toyota.es/empresas/coches/hilux"
+  },
+  "chargingInfo": {
+    "dcMax": "125 kW",
+    "acMax": "10 kW",
+    "fastChargeText": "10–80 % en 30 min",
+    "connector": "CCS2"
+  },
+  "trims": [
+    {
+      "name": "GX EV",
+      "price": "57.000 €",
+      "priceValue": 57000,
+      "battery": "59,2 kWh",
+      "batteryType": "NMC",
+      "power": "144 kW (196 CV)",
+      "range": "257 km WLTP",
+      "rangeValue": 257,
+      "accel": "<10 s",
+      "weightKg": 2420,
+      "cargoVolumeLitres": "Caja abierta",
+      "payloadKg": 715,
+      "seats": 5,
+      "charging": "125 kW CC / 10 kW CA"
+    },
+    {
+      "name": "VX EV",
+      "price": "65.500 €",
+      "priceValue": 65500,
+      "battery": "59,2 kWh",
+      "batteryType": "NMC",
+      "power": "144 kW (196 CV)",
+      "range": "255 km WLTP",
+      "rangeValue": 255,
+      "accel": "<10 s",
+      "weightKg": 2420,
+      "cargoVolumeLitres": "Caja abierta",
+      "payloadKg": 710,
+      "seats": 5,
+      "charging": "125 kW CC / 10 kW CA"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Blanco Classic",
+      "hex": "#F1F1EA",
+      "code": "040"
+    },
+    {
+      "name": "Blanco Perlado Iceberg",
+      "hex": "#F1F0EB",
+      "code": "089"
+    },
+    {
+      "name": "Gris Trueno",
+      "hex": "#777D82",
+      "code": "1M2"
+    }
+  ],
+  "colorAvailability": {
+    "note": "Tres pinturas disponibles en la versión BEV según el catálogo español MY27."
+  },
+  "images": [
+    "img/cars/toyota-hilux-bev/toyota_hilux_bev_01.webp",
+    "img/cars/toyota-hilux-bev/toyota_hilux_bev_02.webp",
+    "img/cars/toyota-hilux-bev/toyota_hilux_bev_03.webp",
+    "img/cars/toyota-hilux-bev/toyota_hilux_bev_04.webp",
+    "img/cars/toyota-hilux-bev/toyota_hilux_bev_05.webp",
+    "img/cars/toyota-hilux-bev/toyota_hilux_bev_06.webp",
+    "img/cars/toyota-hilux-bev/toyota_hilux_bev_07.webp",
+    "img/cars/toyota-hilux-bev/toyota_hilux_bev_08.webp"
+  ],
+  "brandInfo": {
+    "logo": "img/brands/toyota.svg",
+    "group": "Toyota Motor Corporation",
+    "relation": "Fabricante",
+    "note": "Toyota es un fabricante japonés de automóviles y forma parte de Toyota Motor Corporation."
+  },
+  "brandUrl": "https://www.toyota.es/empresas/coches/hilux",
+  "videos": [
+    {
+      "title": "Toyota Hilux BEV: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Toyota+Hilux+BEV+2026+prueba",
+      "thumb": "img/cars/toyota-hilux-bev/toyota_hilux_bev_01.webp"
+    }
+  ],
+  "dataStatus": {
+    "status": "Tarifa oficial MY27 y datos técnicos/colores españoles contrastados. Máxima potencia 144 kW (196 CV, no errata de 204 CV en catálogo), peso 2420 kg de referencia. Autonomía publicada 257/255 WLTP; la FAQ del fabricante conserva indicación pendiente de homologación final. NMC y aceleración <10 s según fichas técnica europea y documentación externa. Fotos BEV oficiales, algunas variante británica, equipamiento distinto.",
+    "checkedAt": "24/12/2026"
+  },
+  "sources": [
+    "https://prensa.toyota.es/precios-hilux/",
+    "https://www.toyota.es/content/dam/toyota/nmsc/spain/cross-model/new-cars/catalogos-precios/pdf/hilux/Catalogo_HILUX-MY27.pdf",
+    "https://www.toyota.es/empresas/coches/hilux",
+    "https://newsroom.toyota.eu/the-all-new-toyota-hilux/",
+    "https://www.toyota.es/world-of-toyota/articles-news-events/hilux-electrico",
+    "https://www.toyota.ro/content/dam/toyota/ro/nmsc/brosuri-liste-pret/liste-de-pret/Preturi_Hilux_NG26.pdf",
+    "https://evkx.net/es/models/toyota/hilux/hilux_bev/specifications/"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/toyota-hilux-bev/toyota_hilux_bev_01.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2026/09/2026_HiluxBEV_Statics_001-1124x749.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/hilux-bev-invincible-exterior-static-2026-current/",
+      "note": "Tres cuartos delantero. Fotografía oficial de prensa del Hilux BEV; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-hilux-bev/toyota_hilux_bev_02.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2026/09/2026_HiluxBEV_Statics_004-1124x749.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/hilux-bev-invincible-exterior-static-2026-current/",
+      "note": "Vista lateral. Fotografía oficial de prensa del Hilux BEV; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-hilux-bev/toyota_hilux_bev_03.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2026/09/2026_HiluxBEV_Statics_005-1124x749.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/hilux-bev-invincible-exterior-static-2026-current/",
+      "note": "Tres cuartos trasero. Fotografía oficial de prensa del Hilux BEV; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-hilux-bev/toyota_hilux_bev_04.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2026/09/2026_HiluxBEV_Interiors_004-1124x749.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/hilux-bev-invincible-interior-2026-current/",
+      "note": "Consola central del BEV. Fotografía oficial de prensa del Hilux BEV; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-hilux-bev/toyota_hilux_bev_05.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2026/09/2026_HiluxBEV_Interiors_009-1124x749.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/hilux-bev-invincible-interior-2026-current/",
+      "note": "Asientos delanteros (versión británica). Fotografía oficial de prensa del Hilux BEV; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-hilux-bev/toyota_hilux_bev_06.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2026/09/2026_HiluxBEV_Interiors_001-1124x749.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/hilux-bev-invincible-interior-2026-current/",
+      "note": "Asientos traseros. Fotografía oficial de prensa del Hilux BEV; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-hilux-bev/toyota_hilux_bev_07.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2026/09/2026_HiluxBEV_Details_011-1124x749.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/hilux-bev-invincible-details-2026-current/",
+      "note": "Caja de carga abierta. Fotografía oficial de prensa del Hilux BEV; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-hilux-bev/toyota_hilux_bev_08.webp",
+      "author": "© Toyota UK Media / Toyota Motor Europe",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2026/06/2026_Hilux-BEV_High-Grade_Ash-Grey_Dynamic_024-1124x749.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/toyota-hilux-bev-exterior-dynamic-2026-current/",
+      "note": "Vista exterior en conducción todoterreno. Fotografía oficial de prensa del Hilux BEV; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    }
+  ]
+}
 ];
