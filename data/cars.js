@@ -30203,4 +30203,253 @@ const carsData = [
     "availability": "IONIQ 5 N 650 CV es modelo separado, no se mezcla."
   }
 }
+,
+{
+  "id": 150,
+  "brand": "Hyundai",
+  "model": "IONIQ 5 N",
+  "type": "SUV",
+  "launchYear": 2023,
+  "seats": 5,
+  "priceMin": 78770,
+  "priceMax": 78770,
+  "priceText": "78.770 €",
+  "minRangeVal": 448,
+  "maxRangeVal": 448,
+  "rangeText": "448 km",
+  "batteryText": "84 kWh",
+  "batteryType": "NMC",
+  "powerText": "609 CV (650 CV Boost)",
+  "trunk": 480,
+  "frunkText": "No",
+  "weightKg": 2200,
+  "weightText": "2.200 kg (sin conductor)",
+  "acceleration": "3,5 s (3,4 s Boost)",
+  "dimensions": "4,715 × 1,940 × 1,585 m",
+  "charging": "260 kW CC · 10–80 % en 18 min",
+  "description": "El Hyundai IONIQ 5 N es la variante de altas prestaciones del IONIQ 5, con chasis reforzado, dos motores y tracción integral. Desarrolla 609 CV y alcanza 650 CV de forma temporal con N Grin Boost. Incorpora una batería de 84 kWh, refrigeración específica y funciones N e-Shift y N Active Sound.",
+  "highlights": [
+    "609 CV de potencia y 650 CV con N Grin Boost.",
+    "0–100 km/h en 3,4 s con Boost.",
+    "Carga rápida del 10 al 80 % en 18 min.",
+    "Chasis, frenos y refrigeración específicos del N."
+  ],
+  "considerations": [
+    "Menor autonomía que las versiones de mayor alcance del IONIQ 5.",
+    "Maletero de 480 L, sin compartimento delantero.",
+    "Neumáticos deportivos de 21 pulgadas y mayor consumo."
+  ],
+  "idealFor": [
+    "Conducción deportiva",
+    "Uso diario",
+    "Carga rápida"
+  ],
+  "trims": [
+    {
+      "name": "N AWD 84 kWh",
+      "price": "78.770 €",
+      "priceValue": 78770,
+      "battery": "84 kWh",
+      "batteryType": "NMC",
+      "power": "448 kW (609 CV) / 478 kW (650 CV Boost)",
+      "range": "448 km WLTP",
+      "rangeValue": 448,
+      "weightKg": 2200,
+      "accel": "3,5 s (3,4 s Boost)",
+      "charging": "260 kW CC / 10,5 kW CA",
+      "trunk": 480,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/hyundai/ioniq-5-n"
+    }
+  ],
+  "images": [
+    "img/cars/hyundai-ioniq-5-n/hyundai_ioniq_5_n_01.webp",
+    "img/cars/hyundai-ioniq-5-n/hyundai_ioniq_5_n_02.webp",
+    "img/cars/hyundai-ioniq-5-n/hyundai_ioniq_5_n_03.webp",
+    "img/cars/hyundai-ioniq-5-n/hyundai_ioniq_5_n_04.webp",
+    "img/cars/hyundai-ioniq-5-n/hyundai_ioniq_5_n_05.webp",
+    "img/cars/hyundai-ioniq-5-n/hyundai_ioniq_5_n_06.webp",
+    "img/cars/hyundai-ioniq-5-n/hyundai_ioniq_5_n_07.webp",
+    "img/cars/hyundai-ioniq-5-n/hyundai_ioniq_5_n_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/hyundai-ioniq-5-n/hyundai_ioniq_5_n_01.webp",
+      "author": "Calreyn88",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_ioniq_5_N_3.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista delantera tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-5-n/hyundai_ioniq_5_n_02.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_N_IMG_9394.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista lateral. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-5-n/hyundai_ioniq_5_n_03.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_N_DSC_2843.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista trasera. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-5-n/hyundai_ioniq_5_n_04.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_5_N_NE_N_Black_Alcantara_Suede_(17).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Puesto de conducción. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-5-n/hyundai_ioniq_5_n_05.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_5_N_NE_N_Black_Alcantara_Suede_(12).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Asientos deportivos delanteros. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-5-n/hyundai_ioniq_5_n_06.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_5_N_NE_N_Black_Alcantara_Suede_(22).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Detalle de la insignia N en el asiento. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-5-n/hyundai_ioniq_5_n_07.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_5_N_NE_N_Cyber_Gray_Metallic_(7).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Detalle del frontal. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-5-n/hyundai_ioniq_5_n_08.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_N_DSC_8835.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista exterior tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:2024_Hyundai_ioniq_5_N_3.jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_N_IMG_9394.jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_N_DSC_2843.jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_5_N_NE_N_Black_Alcantara_Suede_(17).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_5_N_NE_N_Black_Alcantara_Suede_(12).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_5_N_NE_N_Black_Alcantara_Suede_(22).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_5_N_NE_N_Cyber_Gray_Metallic_(7).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_N_DSC_8835.jpg"
+  ],
+  "photoSourceNote": "Fotografías reales IONIQ 5 N bajo CC BY-SA 4.0.",
+  "colors": [
+    {
+      "name": "Abyss Black",
+      "hex": "#202124"
+    },
+    {
+      "name": "Ecotronic Gray",
+      "hex": "#626668"
+    },
+    {
+      "name": "Ecotronic Gray Matte",
+      "hex": "#555B60"
+    },
+    {
+      "name": "Atlas White",
+      "hex": "#F0F0E9"
+    },
+    {
+      "name": "Atlas White Matte",
+      "hex": "#E1E2DB"
+    },
+    {
+      "name": "Cyber Gray",
+      "hex": "#B0B1B0"
+    },
+    {
+      "name": "Performance Blue",
+      "hex": "#84C2E8"
+    },
+    {
+      "name": "Performance Blue Matte",
+      "hex": "#91BED4"
+    },
+    {
+      "name": "Gravity Gold Matte",
+      "hex": "#9D9788"
+    },
+    {
+      "name": "Soultronic Orange",
+      "hex": "#D55931"
+    }
+  ],
+  "colorSources": [
+    "https://dmassets.hyundai.com/is/content/hyundaiautoever/ioniq5n_2601pdf"
+  ],
+  "colorResearchNote": "Diez colores recogidos en catálogo español, tonos orientativos.",
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Hyundai+IONIQ+5+N+prueba",
+      "thumb": "img/cars/hyundai-ioniq-5-n/hyundai_ioniq_5_n_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/hyundai.png",
+    "group": "Hyundai Motor Group",
+    "relation": "Marca del grupo",
+    "note": "Hyundai es un fabricante surcoreano integrado en Hyundai Motor Group."
+  },
+  "countryOrigin": "Corea del Sur",
+  "automotiveGroup": "Hyundai Motor Group",
+  "brandUrl": "https://www.hyundai.com/es/es/modelos/ioniq-5-n.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia al contado, IVA incluido.",
+    "source": "https://www.carwow.es/hyundai/ioniq-5-n"
+  },
+  "chargingInfo": {
+    "dcMax": "260 kW",
+    "acMax": "10,5 kW",
+    "fastChargeText": "10–80 % en 18 min",
+    "connector": "CCS2",
+    "v2l": "Hasta 3,6 kW"
+  },
+  "warranty": {
+    "vehicle": "5 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "sources": [
+    "https://www.hyundai.com/es/es/modelos/ioniq-5-n.html",
+    "https://dmassets.hyundai.com/is/content/hyundaiautoever/ioniq5n_2601pdf",
+    "https://www.hyundai.com/de/de/modelle/ioniq-5-n/antriebe.html",
+    "https://www.carwow.es/hyundai/ioniq-5-n",
+    "https://www.hyundai.com/es/es/modelos/ioniq-5-n/rendimiento.html",
+    "https://www.hyundai.com/worldwide/en/newsroom/detail/0000000365",
+    "https://ev-database.org/car/2044/Hyundai-IONIQ-5-N",
+    "https://www.hyundai.com/es/es/posventa/myHyundaiCare/garantia.html"
+  ],
+  "dataStatus": {
+    "status": "Gama y datos técnicos contrastados. PVP de referencia.",
+    "checkedAt": "24/12/2026"
+  },
+  "technicalNotes": {
+    "battery": "Capacidad 84 kWh nominal oficial. NMC y 80 útiles estimados EV Database.",
+    "weight": "Tara mínima 2200 kg sin conductor, catálogo español.",
+    "range": "448 WLTP oficial España.",
+    "price": "PVP Carwow 78.770 actual sin oferta, no anterior 78.650. Descuento Hyundai excluido.",
+    "charging": "260 kW DC Hyundai Alemania y Carwow España; 18 min en cargador 350 kW. CA 10,5 oficial España.",
+    "trunk": "480 L VDA ficha técnica España, frente a 527 L de página genérica."
+  }
+}
 ];
