@@ -27010,4 +27010,329 @@ const carsData = [
     "colorSources": ["https://www.denza.com/es/configurador/z9gt","https://www.denza.com/fr/configurateur/z9gt"],
     "colorResearchNote": "Verde y plata visibles en las fotos de la versión eléctrica; sus nombres coinciden con el configurador europeo. Disponibilidad completa española pendiente."
   }
+,
+{
+  "id": 140,
+  "brand": "Porsche",
+  "model": "Macan Electric",
+  "type": "SUV",
+  "launchYear": 2024,
+  "seats": 5,
+  "priceMin": 83296,
+  "priceMax": 119649,
+  "priceText": "83.296–119.649 €",
+  "rangeText": "523–641 km",
+  "minRangeVal": 523,
+  "maxRangeVal": 641,
+  "batteryText": "100 kWh",
+  "batteryType": "NMC",
+  "batteryNetKwh": 95,
+  "powerText": "360–639 CV",
+  "trunk": 518,
+  "frunkText": "84 L",
+  "weightKg": 2220,
+  "acceleration": "3,3–5,7 s",
+  "dimensions": "4,784 × 1,938 × 1,623 m",
+  "charging": "270 kW CC · 10–80 % en 21 min",
+  "description": "El Macan Electric es un SUV deportivo de cinco plazas. La gama incluye una versión de propulsión trasera y cuatro de tracción integral, todas con batería de 100 kWh y arquitectura eléctrica de 800 V. Su maletero delantero ofrece 84 litros adicionales.",
+  "highlights": [
+    "Carga rápida de 270 kW y 10–80 % en 21 minutos.",
+    "Autonomía WLTP de 523–641 km según versión y equipamiento.",
+    "Maletero trasero de 480–518 L y delantero de 84 L.",
+    "Hasta 2.500 kg de capacidad de remolque en las versiones de tracción integral."
+  ],
+  "considerations": [
+    "El peso y el precio aumentan en las versiones de tracción integral.",
+    "El maletero trasero del Turbo es de 480 L.",
+    "La carga en CA de 22 kW es opcional en Macan, 4 y 4S."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes largos",
+    "Conductores que buscan prestaciones deportivas"
+  ],
+  "trims": [
+    {
+      "name": "Macan",
+      "price": "83.296 €",
+      "priceValue": 83296,
+      "battery": "100 kWh",
+      "batteryType": "NMC",
+      "power": "265 kW (360 CV)",
+      "range": "547–641 km WLTP",
+      "rangeValue": 641,
+      "weightKg": 2220,
+      "accel": "5,7 s",
+      "charging": "270 kW CC / 11 kW CA",
+      "trunk": 518,
+      "traction": "Propulsión trasera",
+      "source": "https://www.porsche.com/spain/models/macan/macan-electric-models/macan-electric/"
+    },
+    {
+      "name": "Macan 4",
+      "price": "86.372 €",
+      "priceValue": 86372,
+      "battery": "100 kWh",
+      "batteryType": "NMC",
+      "power": "300 kW (408 CV)",
+      "range": "526–611 km WLTP",
+      "rangeValue": 611,
+      "weightKg": 2330,
+      "accel": "5,2 s",
+      "charging": "270 kW CC / 11 kW CA",
+      "trunk": 518,
+      "traction": "Tracción integral",
+      "source": "https://www.porsche.com/spain/models/macan/macan-electric-models/macan-4-electric/"
+    },
+    {
+      "name": "Macan 4S",
+      "price": "93.499 €",
+      "priceValue": 93499,
+      "battery": "100 kWh",
+      "batteryType": "NMC",
+      "power": "380 kW (516 CV)",
+      "range": "523–611 km WLTP",
+      "rangeValue": 611,
+      "weightKg": 2345,
+      "accel": "4,1 s",
+      "charging": "270 kW CC / 11 kW CA",
+      "trunk": 518,
+      "traction": "Tracción integral",
+      "source": "https://www.porsche.com/spain/models/macan/macan-electric-models/macan-4s-electric/"
+    },
+    {
+      "name": "Macan GTS",
+      "price": "108.327 €",
+      "priceValue": 108327,
+      "battery": "100 kWh",
+      "batteryType": "NMC",
+      "power": "420 kW (571 CV)",
+      "range": "529–585 km WLTP",
+      "rangeValue": 585,
+      "weightKg": 2395,
+      "accel": "3,8 s",
+      "charging": "270 kW CC / 22 kW CA",
+      "trunk": 518,
+      "traction": "Tracción integral",
+      "source": "https://www.porsche.com/spain/models/macan/macan-electric-models/macan-gts-electric/"
+    },
+    {
+      "name": "Macan Turbo",
+      "price": "119.649 €",
+      "priceValue": 119649,
+      "battery": "100 kWh",
+      "batteryType": "NMC",
+      "power": "470 kW (639 CV)",
+      "range": "527–589 km WLTP",
+      "rangeValue": 589,
+      "weightKg": 2405,
+      "accel": "3,3 s",
+      "charging": "270 kW CC / 22 kW CA",
+      "trunk": 480,
+      "traction": "Tracción integral",
+      "source": "https://www.porsche.com/spain/models/macan/macan-electric-models/macan-turbo-electric/"
+    }
+  ],
+  "images": [
+    "img/cars/porsche-macan-electric/porsche-macan-electric_01.webp",
+    "img/cars/porsche-macan-electric/porsche-macan-electric_02.webp",
+    "img/cars/porsche-macan-electric/porsche-macan-electric_03.webp",
+    "img/cars/porsche-macan-electric/porsche-macan-electric_04.webp",
+    "img/cars/porsche-macan-electric/porsche-macan-electric_05.webp",
+    "img/cars/porsche-macan-electric/porsche-macan-electric_06.webp",
+    "img/cars/porsche-macan-electric/porsche-macan-electric_07.webp",
+    "img/cars/porsche-macan-electric/porsche-macan-electric_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/porsche-macan-electric/porsche-macan-electric_01.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_(XAB)_IMG_2425.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista delantera del Macan Electric. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-macan-electric/porsche-macan-electric_02.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_4_IMG_2159.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista lateral del Macan 4. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-macan-electric/porsche-macan-electric_03.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_4_IAA_2025_DSC_1978.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista trasera del Macan 4. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-macan-electric/porsche-macan-electric_04.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Turbo_(XAB)_IMG_1755.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Puesto de conducción del Macan Turbo. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-macan-electric/porsche-macan-electric_05.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Black_Extended_Leather_Turbonite_Package_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Salpicadero del Macan Turbo. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-macan-electric/porsche-macan-electric_06.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_(XAB)_IMG_3658.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Compartimento delantero del Macan Electric. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-macan-electric/porsche-macan-electric_07.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Turbo_(XAB)_IMG_3608.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista trasera del Macan Turbo. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-macan-electric/porsche-macan-electric_08.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_4_IAA_2025_DSC_1985.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista delantera del Macan 4. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Porsche_Macan_(XAB)_IMG_2425.jpg",
+    "https://commons.wikimedia.org/wiki/File:Porsche_Macan_4_IMG_2159.jpg",
+    "https://commons.wikimedia.org/wiki/File:Porsche_Macan_4_IAA_2025_DSC_1978.jpg",
+    "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Turbo_(XAB)_IMG_1755.jpg",
+    "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Black_Extended_Leather_Turbonite_Package_(1).jpg",
+    "https://commons.wikimedia.org/wiki/File:Porsche_Macan_(XAB)_IMG_3658.jpg",
+    "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Turbo_(XAB)_IMG_3608.jpg",
+    "https://commons.wikimedia.org/wiki/File:Porsche_Macan_4_IAA_2025_DSC_1985.jpg"
+  ],
+  "photoSourceNote": "Fotografías reales de la generación XAB bajo CC BY-SA 4.0. Incluyen diferentes acabados de la gama (Macan, 4 y Turbo).",
+  "colors": [
+    {
+      "name": "Blanco",
+      "hex": "#F3F3EF"
+    },
+    {
+      "name": "Negro",
+      "hex": "#171719"
+    },
+    {
+      "name": "Negro Jet Metalizado",
+      "hex": "#292A2E"
+    },
+    {
+      "name": "Gris Volcano Metalizado",
+      "hex": "#55585B"
+    },
+    {
+      "name": "Plata Dolomita Metalizado",
+      "hex": "#B1B6BA"
+    },
+    {
+      "name": "Gris Hielo Metalizado",
+      "hex": "#D4D8DA"
+    },
+    {
+      "name": "Gris Pizarra Neo",
+      "hex": "#777D79"
+    },
+    {
+      "name": "Azul Frozen Metalizado",
+      "hex": "#89BFCF"
+    },
+    {
+      "name": "Azul Gentian Metalizado",
+      "hex": "#244C83"
+    },
+    {
+      "name": "Crayón",
+      "hex": "#CBC6B9"
+    },
+    {
+      "name": "Provenza",
+      "hex": "#BFABB9"
+    }
+  ],
+  "colorSources": [
+    "https://finder.porsche.com/es/es-ES/search/macan?condition=new&model=macan",
+    "https://finder.porsche.com/es/es-ES/details/porsche-macan-usado-P0Z39K",
+    "https://www.porsche.com/spain/models/macan/macan-electric-models/macan-4-electric/"
+  ],
+  "colorResearchNote": "Colores de vehículos de la gama XAB confirmados en Porsche Finder España y la ficha oficial; catálogo de pinturas especiales por encargo no exhaustivo.",
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Porsche+Macan+Electric+prueba",
+      "thumb": "img/cars/porsche-macan-electric/porsche-macan-electric_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/porsche.svg",
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Porsche es un fabricante alemán de coches deportivos, perteneciente a Volkswagen Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Volkswagen Group",
+  "brandUrl": "https://www.porsche.com/spain/models/macan/configure/",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP recomendado, IVA y transporte incluidos.",
+    "source": "https://www.porsche.com/spain/models/macan/configure/"
+  },
+  "chargingInfo": {
+    "dcMax": "270 kW",
+    "acMax": "11 / 22 kW",
+    "fastChargeText": "10–80 % en 21 min",
+    "connector": "CCS2"
+  },
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "8 años / 160.000 km",
+    "capacity": "80 % a 3 años/60.000 km; 70 % a 8 años/160.000 km"
+  },
+  "sources": [
+    "https://www.porsche.com/spain/models/macan/configure/",
+    "https://www.porsche.com/spain/models/macan/macan-electric-models/macan-electric/",
+    "https://www.porsche.com/spain/models/macan/macan-electric-models/macan-4-electric/",
+    "https://www.porsche.com/spain/models/macan/macan-electric-models/macan-4s-electric/",
+    "https://www.porsche.com/spain/models/macan/macan-electric-models/macan-gts-electric/",
+    "https://www.porsche.com/spain/models/macan/macan-electric-models/macan-turbo-electric/",
+    "https://newsroom.porsche.com/en/2026/products/porsche-macan-advanced-package-43029.html",
+    "https://newsroom.porsche.com/dam/jcr%3Ae8b68c29-8aa8-4eaa-9ce2-5cf6c846b927/EN_Pressemappe_Macan.pdf.PDF#page=15",
+    "https://finder.porsche.com/es/es-ES/details/porsche-macan-nuevo-EK599W?category=macan-electric&model=macan",
+    "https://www.porsche.com/spain/accessoriesandservice/porscheservice/vehicleinformation/"
+  ],
+  "dataStatus": {
+    "status": "Gama y precios verificados.",
+    "checkedAt": "24/12/2026"
+  },
+  "technicalNotes": {
+    "power": "Potencia máxima Overboost con Launch Control para cada versión.",
+    "weight": "Tara DIN sin conductor. Tara UE +75 kg.",
+    "battery": "100 kWh brutos, 95 kWh útiles, 800 V, NMC811.",
+    "range": "Intervalos homologados WLTP de la ficha oficial por versión, en función de llantas y equipamiento.",
+    "dimensions": "Medidas de Macan de propulsión trasera con suspensión de acero. GTS: 1.952 mm ancho y 1.613 mm alto. Resto según suspensión.",
+    "trunk": "518 L excepto Turbo 480 L; frunk 84 L. Volumen varía con equipos de audio."
+  },
+  "brandSources": [
+    "https://newsroom.porsche.com/es_ES/historia/2021/es-porsche-engineering-90-aniversario-24253.html",
+    "https://www.volkswagen-group.com/en/the-history-of-the-brands-17668/the-history-of-porsche-17688",
+    "https://commons.wikimedia.org/wiki/File:Porsche_Wordmark_Logo_Black.svg"
+  ]
+}
 ];
