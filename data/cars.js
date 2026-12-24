@@ -32365,4 +32365,216 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 157,
+  "brand": "Kia",
+  "model": "PV5 Chassis Cab",
+  "type": "Furgoneta de carga",
+  "launchYear": 2026,
+  "priceMin": 38410,
+  "priceMax": 39010,
+  "priceText": "38.410–39.010 €",
+  "rangeText": "182 km WLTP",
+  "minRangeVal": 182,
+  "maxRangeVal": 182,
+  "batteryText": "51,5 kWh",
+  "batteryType": "NMC",
+  "powerText": "122 CV",
+  "trunk": null,
+  "frunkText": "No dispone",
+  "seats": 2,
+  "acceleration": "16,3 s",
+  "dimensions": "4,610 × 1,895 × 1,960 m",
+  "charging": "150 kW CC · 10–80 % en 30 min",
+  "weightKg": 1550,
+  "cargoVolumeLitres": "Según carrozado",
+  "payloadKgMax": 1005,
+  "description": "El Kia PV5 Chassis Cab es la variante de chasis cabina eléctrico de la familia PV5, concebida para transformaciones profesionales. Cuenta con dos plazas, tracción delantera y una estructura trasera preparada para instalar cajas abiertas, cerradas u otros equipamientos específicos. La autonomía y la carga útil dependen del carrozado.",
+  "highlights": [
+    "Chasis modular para carrozados profesionales.",
+    "Carga útil de 1.005 kg antes de transformar.",
+    "Batería NMC de 51,5 kWh.",
+    "Carga rápida de 150 kW y carga trifásica de 11 kW.",
+    "Función V2L en acabado Plus."
+  ],
+  "considerations": [
+    "El volumen de carga depende del carrozado instalado.",
+    "La autonomía WLTP de 182 km corresponde a la configuración homologada especificada en el catálogo español.",
+    "Las transformaciones se presupuestan por separado."
+  ],
+  "idealFor": [
+    "Autónomos",
+    "Flotas",
+    "Distribución urbana",
+    "Carrocerías profesionales"
+  ],
+  "warranty": {
+    "vehicle": "7 años / 150.000 km",
+    "battery": "8 años / 160.000 km",
+    "capacity": "80 % a 5 años/100.000 km; 70 % a 8 años/160.000 km según catálogo MY26",
+    "source": "https://www.kia.com/content/dam/kwcms/kme/es/es/assets/contents/catalogos/pbv/Catalogo_PV5Cargo_MY26.pdf"
+  },
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia al contado en España, IVA incluido, antes de ayudas y sin financiación. Carrozado no incluido."
+  },
+  "chargingInfo": {
+    "dcMax": "150 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 30 min",
+    "connector": "CCS2",
+    "v2l": "Plus"
+  },
+  "trims": [
+    {
+      "name": "Essential 51,5 kWh",
+      "price": "38.410 €",
+      "priceValue": 38410,
+      "battery": "51,5 kWh",
+      "batteryType": "NMC",
+      "power": "89,4 kW (122 CV)",
+      "range": "182 km WLTP",
+      "rangeValue": 182,
+      "accel": "16,3 s",
+      "weightKg": 1550,
+      "payloadKg": 1005,
+      "cargoVolumeLitres": "Según carrozado",
+      "seats": 2,
+      "charging": "150 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Plus 51,5 kWh",
+      "price": "39.010 €",
+      "priceValue": 39010,
+      "battery": "51,5 kWh",
+      "batteryType": "NMC",
+      "power": "89,4 kW (122 CV)",
+      "range": "182 km WLTP",
+      "rangeValue": 182,
+      "accel": "16,3 s",
+      "weightKg": 1550,
+      "payloadKg": 1005,
+      "cargoVolumeLitres": "Según carrozado",
+      "seats": 2,
+      "charging": "150 kW CC / 11 kW CA"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Blanco",
+      "hex": "#F3F2ED",
+      "border": "#CBD5E1"
+    }
+  ],
+  "colorPaletteStatus": "observed",
+  "colorSources": [
+    "https://www.mynewsdesk.com/dk/kia-motors-denmark/images/kia-pbv-pv5-solutrans-chassis-cab-highres-001-punktum-jpg-3364401"
+  ],
+  "colorAvailability": {
+    "note": "Blanco observado; otros colores de esta carrocería pendientes de confirmar en España."
+  },
+  "images": [
+    "img/cars/kia-pv5-chassis-cab/kia_pv5_chassis_cab_01.webp",
+    "img/cars/kia-pv5-chassis-cab/kia_pv5_chassis_cab_02.webp",
+    "img/cars/kia-pv5-chassis-cab/kia_pv5_chassis_cab_03.webp",
+    "img/cars/kia-pv5-chassis-cab/kia_pv5_chassis_cab_04.webp",
+    "img/cars/kia-pv5-chassis-cab/kia_pv5_chassis_cab_05.webp",
+    "img/cars/kia-pv5-chassis-cab/kia_pv5_chassis_cab_06.webp",
+    "img/cars/kia-pv5-chassis-cab/kia_pv5_chassis_cab_07.webp",
+    "img/cars/kia-pv5-chassis-cab/kia_pv5_chassis_cab_08.webp"
+  ],
+  "brandInfo": {
+    "logo": "img/brands/kia.png",
+    "group": "Hyundai Motor Group",
+    "relation": "Marca del grupo",
+    "note": "Kia forma parte de Hyundai Motor Group."
+  },
+  "brandUrl": "https://www.kia.com/es/pbv/vehiculos/pv5-chasis-cabina/descubrelo/",
+  "videos": [
+    {
+      "title": "Kia PV5 Chassis Cab: presentación",
+      "url": "https://www.youtube.com/results?search_query=Kia+PV5+Chassis+Cab",
+      "thumb": "img/cars/kia-pv5-chassis-cab/kia_pv5_chassis_cab_01.webp"
+    }
+  ],
+  "dataStatus": {
+    "status": "Gama española MY26, dos acabados y PVP contrastados. Peso en vacío 1.550–1.640 kg. Paleta completa pendiente; galería muestra chasis base y ejemplos de carrozado. Fotos interiores exactas pendientes.",
+    "checkedAt": "24/12/2026"
+  },
+  "sources": [
+    "https://www.kia.com/content/dam/kwcms/kme/es/es/assets/contents/catalogos/pbv/Catalogo_PV5Cargo_MY26.pdf",
+    "https://www.kia.com/es/quiero-un-kia/configurador/",
+    "https://www.carwow.es/kia/pv5-furgon",
+    "https://www.highmotor.com/fichas-tecnicas/kia/pv5/chassis-cab-122-51-5kwh-medium-range-essential-2p-aut",
+    "https://www.highmotor.com/fichas-tecnicas/kia/pv5/chassis-cab-122-51-5kwh-medium-range-plus-2p-aut"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/kia-pv5-chassis-cab/kia_pv5_chassis_cab_01.webp",
+      "author": "© Kia Danmark",
+      "source": "https://www.mynewsdesk.com/dk/kia-motors-denmark/images/kia-pbv-pv5-solutrans-chassis-cab-highres-001-punktum-jpg-3364401",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/kia-motors-denmark/images/kia-pbv-pv5-solutrans-chassis-cab-highres-001-punktum-jpg-3364401",
+      "note": "Vista delantera del chasis sin carrozar. Fotografía oficial de prensa, WebP publicado sin recortes ni edición."
+    },
+    {
+      "path": "/img/cars/kia-pv5-chassis-cab/kia_pv5_chassis_cab_02.webp",
+      "author": "© Lars Krogsgaard / Kia Danmark",
+      "source": "https://kia-motors-denmark.mynewsdesk.com/images/kia-pv5-chassis-647-punktum-jpeg-3470203",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://kia-motors-denmark.mynewsdesk.com/images/kia-pv5-chassis-647-punktum-jpeg-3470203",
+      "note": "Vista lateral, ejemplo de carrozado con caja abierta. Fotografía oficial de prensa, WebP publicado sin recortes ni edición."
+    },
+    {
+      "path": "/img/cars/kia-pv5-chassis-cab/kia_pv5_chassis_cab_03.webp",
+      "author": "© Kia Danmark",
+      "source": "https://www.mynewsdesk.com/dk/kia-motors-denmark/images/kia-pbv-pv5-solutrans-chassis-cab-food-truck-highres-002-punktum-jpg-3364400",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/kia-motors-denmark/images/kia-pbv-pv5-solutrans-chassis-cab-food-truck-highres-002-punktum-jpg-3364400",
+      "note": "Vista trasera del chasis sin carrozar. Fotografía oficial de prensa, WebP publicado sin recortes ni edición."
+    },
+    {
+      "path": "/img/cars/kia-pv5-chassis-cab/kia_pv5_chassis_cab_04.webp",
+      "author": "© Lars Krogsgaard / Kia Danmark",
+      "source": "https://kia-motors-denmark.mynewsdesk.com/images/kia-pv5-chassis-213-punktum-jpeg-3470198",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://kia-motors-denmark.mynewsdesk.com/images/kia-pv5-chassis-213-punktum-jpeg-3470198",
+      "note": "Caja abierta, ejemplo de transformación. Fotografía oficial de prensa, WebP publicado sin recortes ni edición."
+    },
+    {
+      "path": "/img/cars/kia-pv5-chassis-cab/kia_pv5_chassis_cab_05.webp",
+      "author": "© Kia Danmark",
+      "source": "https://kia-motors-denmark.mynewsdesk.com/images/kia-pbv-pv5-solutrans-chassis-cab-highres-002-punktum-jpg-3364424",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://kia-motors-denmark.mynewsdesk.com/images/kia-pbv-pv5-solutrans-chassis-cab-highres-002-punktum-jpg-3364424",
+      "note": "Detalle de la estructura del chasis. Fotografía oficial de prensa, WebP publicado sin recortes ni edición."
+    },
+    {
+      "path": "/img/cars/kia-pv5-chassis-cab/kia_pv5_chassis_cab_06.webp",
+      "author": "© Lars Krogsgaard / Kia Danmark",
+      "source": "https://kia-motors-denmark.mynewsdesk.com/images/kia-pv5-chassis-130-punktum-jpeg-3470197",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://kia-motors-denmark.mynewsdesk.com/images/kia-pv5-chassis-130-punktum-jpeg-3470197",
+      "note": "Vista trasera, ejemplo de carrozado. Fotografía oficial de prensa, WebP publicado sin recortes ni edición."
+    },
+    {
+      "path": "/img/cars/kia-pv5-chassis-cab/kia_pv5_chassis_cab_07.webp",
+      "author": "© Lars Krogsgaard / Kia Danmark",
+      "source": "https://kia-motors-denmark.mynewsdesk.com/images/kia-pv5-chassis-543-punktum-jpeg-3470201",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://kia-motors-denmark.mynewsdesk.com/images/kia-pv5-chassis-543-punktum-jpeg-3470201",
+      "note": "Vista lateral trasera, ejemplo de carrozado. Fotografía oficial de prensa, WebP publicado sin recortes ni edición."
+    },
+    {
+      "path": "/img/cars/kia-pv5-chassis-cab/kia_pv5_chassis_cab_08.webp",
+      "author": "© Lars Krogsgaard / Kia Danmark",
+      "source": "https://kia-motors-denmark.mynewsdesk.com/images/kia-pv5-chassis-481-punktum-jpeg-3470199",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://kia-motors-denmark.mynewsdesk.com/images/kia-pv5-chassis-481-punktum-jpeg-3470199",
+      "note": "Tres cuartos delantero, ejemplo de carrozado. Fotografía oficial de prensa, WebP publicado sin recortes ni edición."
+    }
+  ]
+}
 ];
