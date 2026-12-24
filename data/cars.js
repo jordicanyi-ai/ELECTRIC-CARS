@@ -25574,9 +25574,9 @@ const carsData = [
     "model": "Junior Elettrica",
     "type": "SUV pequeño",
     "seats": 5,
-    "priceMin": 33185.92,
-    "priceMax": null,
-    "priceText": "33.185,92 €",
+    "priceMin": 38940,
+    "priceMax": 48540,
+    "priceText": "38.940–48.540 €",
     "rangeText": "319–414 km WLTP",
     "minRangeVal": 319,
     "maxRangeVal": 414,
@@ -25586,16 +25586,16 @@ const carsData = [
     "acceleration": "5,9–9,0 s",
     "dimensions": "4,173 × 1,781 × 1,505–1,532 m",
     "charging": "100 kW CC · 20–80 % en 27 min",
-    "description": "El Junior Elettrica es el primer Alfa Romeo de serie 100 % eléctrico y su SUV de acceso. La gama de 156 CV prioriza la autonomía. El Veloce de 280 CV añade diferencial autoblocante Torsen, suspensión rebajada 25 mm y frenos delanteros Alcon. Los dos tienen tracción delantera, cinco plazas y 400 litros de maletero.",
+    "description": "El Junior Elettrica es el primer Alfa Romeo de serie 100 % eléctrico y su SUV de acceso. La gama de 156 CV prioriza la autonomía. El Veloce de 280 CV añade diferencial autoblocante Torsen, suspensión rebajada 25 mm y frenos delanteros Alcon. Los dos tienen tracción delantera, cinco plazas y 400 litros de maletero. La gama MY27 incorpora el acabado Edizione Luna Rossa, basado en el Ti.",
     "highlights": [
       "400 L de maletero y 1.265 L con los asientos abatidos",
       "54 kWh brutos y carga rápida de 100 kW en ambas motorizaciones",
       "Veloce: 280 CV, 345 Nm y 0–100 km/h en 5,9 s"
     ],
     "considerations": [
-      "La homologación española MY27 indica 319–414 km WLTP para el conjunto de la gama. El Veloce prioriza las prestaciones.",
-      "Cargador de serie de 7,4 kW en Junior, Sprint y Ti. El Veloce incorpora 11 kW.",
-      "El precio principal es la oferta oficial al contado del motor de 156 CV. Los importes por acabado son PVP de referencia de junio de 2026, IVA incluido y antes de descuentos, ayudas o CAE."
+      "El aviso legal español MY27 indica 319–414 km WLTP en la gama; por configuración, la referencia publicada del configurador es de 409–411 km para 156 CV y 322 km para Veloce.",
+      "Cargador de serie de 7,4 kW en las versiones de 156 CV, con 11 kW opcional según la referencia del configurador; Veloce incorpora 11 kW.",
+      "PVP recomendados con IVA sin descuentos según concesionario oficial Autovidal. Oferta al contado de 33.185,92 € en la web de Alfa Romeo hasta 31/12/2026, indicada separadamente; no identifica el acabado exacto."
     ],
     "idealFor": [
       "Quien busca un SUV eléctrico de 4,17 m con cinco plazas",
@@ -25606,41 +25606,56 @@ const carsData = [
         "name": "Junior · 156 CV",
         "battery": "54 kWh brutos · 51 kWh útiles",
         "power": "156 CV / 115 kW",
-        "range": "414 km WLTP (máximo de la gama 156 CV)",
+        "range": "411 km WLTP (ref. configurador)",
         "weightKg": 1545,
         "accel": "9,0 s",
-        "charging": "100 kW CC · 7,4 kW CA",
-        "price": "38.500 € · PVP ref. 06/2026"
+        "charging": "100 kW CC · 7,4 kW CA (11 opc.)",
+        "price": "38.940 €",
+        "priceValue": 38940
       },
       {
         "name": "Sprint · 156 CV",
         "battery": "54 kWh brutos · 51 kWh útiles",
         "power": "156 CV / 115 kW",
-        "range": "414 km WLTP (máximo de la gama 156 CV)",
+        "range": "411 km WLTP (ref. configurador)",
         "weightKg": 1545,
         "accel": "9,0 s",
-        "charging": "100 kW CC · 7,4 kW CA",
-        "price": "40.600 € · PVP ref. 06/2026"
+        "charging": "100 kW CC · 7,4 kW CA (11 opc.)",
+        "price": "41.040 €",
+        "priceValue": 41040
       },
       {
         "name": "Ti · 156 CV",
         "battery": "54 kWh brutos · 51 kWh útiles",
         "power": "156 CV / 115 kW",
-        "range": "414 km WLTP (máximo de la gama 156 CV)",
+        "range": "410 km WLTP (ref. configurador)",
         "weightKg": 1545,
         "accel": "9,0 s",
-        "charging": "100 kW CC · 7,4 kW CA",
-        "price": "42.100 € · PVP ref. 06/2026"
+        "charging": "100 kW CC · 7,4 kW CA (11 opc.)",
+        "price": "42.540 €",
+        "priceValue": 42540
+      },
+      {
+        "name": "Edizione Luna Rossa · 156 CV",
+        "battery": "54 kWh brutos · 51 kWh útiles",
+        "power": "156 CV / 115 kW",
+        "range": "409 km WLTP (ref. configurador)",
+        "weightKg": 1545,
+        "accel": "9,0 s",
+        "charging": "100 kW CC · 7,4 kW CA (11 opc.)",
+        "price": "45.540 €",
+        "priceValue": 45540
       },
       {
         "name": "Veloce · 280 CV",
         "battery": "54 kWh brutos · 51 kWh útiles",
         "power": "280 CV / 207 kW",
-        "range": "319 km WLTP (extremo inferior de la gama MY27)",
+        "range": "322 km WLTP (ref. configurador)",
         "weightKg": 1590,
         "accel": "5,9 s",
         "charging": "100 kW CC · 11 kW CA",
-        "price": "48.100 € · PVP ref. 06/2026"
+        "price": "48.540 €",
+        "priceValue": 48540
       }
     ],
     "images": [
@@ -25684,23 +25699,26 @@ const carsData = [
       "https://www.km77.com/coches/alfa-romeo/junior/2025/estandar/electrico/junior-elettrica-54-kwh-115-kw-156-cv/datos",
       "https://www.km77.com/coches/alfa-romeo/junior/2025/estandar/electrico/junior-elettrica-115-kw-156-cv-sprint/datos",
       "https://www.km77.com/coches/alfa-romeo/junior/2025/estandar/electrico/junior-elettrica-115-kw-156-cv-ti/datos",
-      "https://www.km77.com/coches/alfa-romeo/junior/2025/estandar/veloce/junior-elettrica-280-veloce/datos"
+      "https://www.km77.com/coches/alfa-romeo/junior/2025/estandar/veloce/junior-elettrica-280-veloce/datos",
+      "https://autovidal.es/coches/nuevos/alfa-romeo/junior-elettrica/todoterreno-5-puertas/2024/?ref_brand=jaecoo",
+      "https://ev.guru/es-es/coches-electricos/alfa-romeo-junior-elettrica/",
+      "https://www.alfaromeo.es/sccf/prod/alfaromeo/publish/data/fccf_mv/ES/es/6272/1-1_3532745/NPE_STANDARD_B2C_NCS_DEALER_3136683_6272.json"
     ],
     "dataStatus": {
-      "checkedAt": "02/12/2026",
-      "status": "Gama española MY27 y autonomía de gama según homologación de octubre de 2026. Pesos en vacío y prestaciones según ficha técnica de Alfa Romeo. Colores de referencia del catálogo europeo, sujetos a disponibilidad en España."
+      "checkedAt": "24/12/2026",
+      "status": "Gama MY27 de cinco acabados verificada en Alfa Romeo España. PVP recomendados por concesionario oficial; autonomía específica de referencia secundaria del configurador, intervalo de gama 319–414 km oficial. Colores españoles exactos y química del Veloce pendientes."
     },
     "launchYear": 2024,
     "batteryType": "NMC811 (156 CV, según EV Database) · ion-litio (Veloce)",
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "33.185,92 € al contado anunciados por Alfa Romeo España para el Junior Elettrica de 156 CV en Península y Baleares. Promoción hasta el 31/12/2026. El fabricante no identifica el acabado en la letra legal. Los PVP por acabado se han reconstruido sumando el descuento oficial al precio publicado por km77 para la tarifa española de junio de 2026. La tarifa vigente por acabado está pendiente de confirmación.",
-      "source": "https://www.alfaromeo.es/promociones/oferta/junior-elettrica-115kw"
+      "note": "Tarifas recomendadas MY27 con IVA publicadas por el concesionario oficial Autovidal, coincidentes (redondeadas) con la referencia del archivo del configurador de Alfa Romeo recopilada por ev.guru. La oferta oficial al contado de 33.185,92 € para 156 CV figura aparte en el ejemplo de financiación hasta el 31/12/2026; no se mezcla con la tarifa sin descuentos. Sport Speciale MY26 a 43.600 € figura en Autovidal, pero no en la gama MY27 española actual.",
+      "source": "https://autovidal.es/coches/nuevos/alfa-romeo/junior-elettrica/todoterreno-5-puertas/2024/?ref_brand=jaecoo"
     },
     "chargingInfo": {
       "dcMax": "100 kW",
-      "acMax": "7,4 kW (156 CV) · 11 kW (Veloce)",
+      "acMax": "7,4 kW (156 CV; opcional 11 kW) · 11 kW (Veloce)",
       "fastChargeText": "20–80 % en 27 min",
       "connector": "Tipo 2 / CCS Combo 2"
     },
@@ -25714,7 +25732,9 @@ const carsData = [
       "origin": "Italia",
       "group": "Stellantis",
       "logo": "img/brands/alfa-romeo.webp"
-    }
+    },
+    "weightKg": 1545,
+    "weightText": "1.545–1.590 kg en vacío"
   },
   {
     "id": 132,
@@ -26079,7 +26099,7 @@ const carsData = [
     "priceMin": 99100,
     "priceMax": 99100,
     "priceText": "99.100 €",
-    "rangeText": "572 km WLTP",
+    "rangeText": "572 km WLTP (ref.)",
     "minRangeVal": 572,
     "maxRangeVal": 572,
     "batteryText": "105 kWh",
@@ -26090,14 +26110,15 @@ const carsData = [
     "charging": "150 kW CC / 22 kW CA",
     "description": "El Grecale Folgore es el SUV eléctrico de Maserati. Combina cinco plazas y 535 L de maletero con 550 CV y tracción total. La actualización MY27 puede desacoplar el motor delantero cuando no necesita tracción total para reducir el consumo.",
     "highlights": [
-      "572 km WLTP en la actualización MY27",
+      "572 km WLTP según la ficha española de referencia; 580 km anunciados por Maserati, homologación MY27 pendiente.",
       "0–100 km/h en 4,1 s y 820 Nm de par máximo",
       "Cargador de corriente alterna de 22 kW"
     ],
     "considerations": [
       "El peso de referencia de la ficha española es de 2.480 kg",
       "Los 535 L corresponden al maletero trasero",
-      "La potencia máxima de carga rápida es de 150 kW"
+      "La potencia máxima de carga rápida es de 150 kW",
+      "Maserati anuncia 580 km WLTP para MY27, todavía en homologación; se mantiene 572 km como referencia española de km77, no como homologación final."
     ],
     "idealFor": [
       "Viajes en un SUV de cinco plazas con prestaciones deportivas"
@@ -26110,7 +26131,7 @@ const carsData = [
         "battery": "105 kWh",
         "batteryType": "NMC",
         "power": "550 CV",
-        "range": "572 km WLTP",
+        "range": "572 km WLTP (ref. km77); 580 km anunciados, pendientes",
         "rangeValue": 572,
         "weightKg": 2480,
         "accel": "4,1 s",
@@ -26168,17 +26189,18 @@ const carsData = [
         "url": "https://www.youtube.com/results?search_query=Maserati%20Grecale%20Folgore"
       }
     ],
-    "brandUrl": "https://www.maserati.com/es/es/",
+    "brandUrl": "https://www.maserati.com/es/es/modelos/grecale/grecale-folgore",
     "sources": [
       "https://www.km77.com/coches/maserati/grecale/2027/estandar/folgore/grecale-folgore/datos",
       "https://www.maserati.com/es/es/modelos/grecale/grecale-folgore",
       "https://ev-database.org/car/3721/Maserati-Grecale-Folgore",
       "https://whitebookaftersales.maserati.com/enlarged-europe-and-meia/es/whitebook/gestion-de-la-garantia/garantia-contractual-del-vehiculo-nuevo/periodo-de-validez.html",
-      "https://www.coches.net/fichas_tecnicas/maserati/grecale/4x4/5-puertas/folgore_550cv_awd_558cv_electrico/110489/839798020260618/"
+      "https://www.coches.net/fichas_tecnicas/maserati/grecale/4x4/5-puertas/folgore_550cv_awd_558cv_electrico/110489/839798020260618/",
+      "https://www.maserati.com/es/es/shopping-tools/configurator"
     ],
     "dataStatus": {
-      "checkedAt": "06/12/2026",
-      "status": "Grecale Folgore MY27. PVP, autonomía, maletero y dimensiones según km77. Motor, carga rápida y sistema AWD según Maserati. Química NMC según EV Database. Pinturas de serie y opcionales de la ficha española, sin el catálogo de personalización Fuoriserie."
+      "checkedAt": "24/12/2026",
+      "status": "PVP MY27 confirmado en configurador oficial español. 572 km según km77; Maserati anuncia 580 km con homologación en curso. Carga 150 kW CC y 20–80 % en 29 min confirmadas; química NMC según referencia secundaria."
     },
     "launchYear": 2026,
     "batteryType": "NMC",
@@ -26187,7 +26209,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Tarifa española MY27 de julio de 2026 publicada por km77, con IVA y sin descuento."
+      "note": "PVP de partida MY27 confirmado en el configurador oficial de Maserati España el 24/12/2026; IVA incluido y sin descuentos según la tarifa española de referencia.",
+      "source": "https://www.maserati.com/es/es/shopping-tools/configurator"
     },
     "chargingInfo": {
       "dcMax": "150 kW",
@@ -26210,7 +26233,7 @@ const carsData = [
     "priceMin": 159500,
     "priceMax": 159500,
     "priceText": "159.500 €",
-    "rangeText": "542 km WLTP",
+    "rangeText": "542 km WLTP (provisional)",
     "minRangeVal": null,
     "maxRangeVal": null,
     "batteryText": "92,5 kWh (83 kWh útiles)",
@@ -26309,7 +26332,7 @@ const carsData = [
         "url": "https://www.youtube.com/results?search_query=Maserati%20GranTurismo%20Folgore"
       }
     ],
-    "brandUrl": "https://www.maserati.com/es/es/",
+    "brandUrl": "https://www.maserati.com/es/es/modelos/granturismo/granturismo-folgore",
     "sources": [
       "https://www.maserati.com/es/es/modelos/granturismo/granturismo-folgore",
       "https://www.km77.com/coches/maserati/granturismo/2027/estandar/folgore/granturismo-folgore/datos",
@@ -26317,11 +26340,13 @@ const carsData = [
       "https://ev-database.org/car/3719/Maserati-GranTurismo-Folgore",
       "https://whitebookaftersales.maserati.com/enlarged-europe-and-meia/es/whitebook/gestion-de-la-garantia/garantia-contractual-del-vehiculo-nuevo/periodo-de-validez.html",
       "https://evkx.net/es/models/maserati/granturismo/granturismo_folgore/specifications/",
-      "https://static.nhtsa.gov/odi/tsbs/2026/MC-11037774-0001.pdf"
+      "https://static.nhtsa.gov/odi/tsbs/2026/MC-11037774-0001.pdf",
+      "https://www.maserati.com/es/es/shopping-tools/configurator",
+      "https://www.maserati.com/us/en/car-range/electric-cars"
     ],
     "dataStatus": {
-      "checkedAt": "06/12/2026",
-      "status": "Gama MY27. Precio según Maserati España y km77. Peso y maletero de la ficha española de km77. Potencia, aceleración y carga rápida según Maserati. Autonomía provisional. Química NMC según EVKX y boletín de continuidad técnica MY27 de Maserati. Once pinturas de gama verificadas en el configurador de Maserati España."
+      "checkedAt": "24/12/2026",
+      "status": "PVP MY27 confirmado en el configurador oficial español. Autonomía anunciada aún pendiente de homologación definitiva; carga de 270 kW y referencia de 18 min confirmadas por Maserati. Datos de peso y maletero según km77 y química NMC según referencias técnicas previas."
     },
     "launchYear": 2026,
     "frunkText": "No dispone",
@@ -26329,12 +26354,14 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Tarifa española MY27 de julio de 2026 publicada por km77, con IVA y sin descuento. Coincide con el configurador de Maserati España."
+      "note": "PVP de partida MY27 confirmado en el configurador oficial de Maserati España el 24/12/2026; IVA incluido y sin descuentos según la tarifa española de referencia.",
+      "source": "https://www.maserati.com/es/es/shopping-tools/configurator"
     },
     "chargingInfo": {
       "dcMax": "270 kW",
       "acMax": "22 kW",
-      "connector": "CCS2"
+      "connector": "CCS2",
+      "fastChargeText": "20–80 % en 18 min (referencia de Maserati; condiciones de carga de 800 V)"
     },
     "warranty": {
       "vehicle": "3 años / kilometraje ilimitado",
@@ -26352,7 +26379,7 @@ const carsData = [
     "priceMin": 169800,
     "priceMax": 169800,
     "priceText": "169.800 €",
-    "rangeText": "509 km WLTP",
+    "rangeText": "509 km WLTP (provisional)",
     "minRangeVal": null,
     "maxRangeVal": null,
     "batteryText": "92,5 kWh (83 kWh útiles)",
@@ -26451,18 +26478,20 @@ const carsData = [
         "url": "https://www.youtube.com/results?search_query=Maserati%20GranCabrio%20Folgore"
       }
     ],
-    "brandUrl": "https://www.maserati.com/es/es/",
+    "brandUrl": "https://www.maserati.com/es/es/modelos/grancabrio/grancabrio-folgore",
     "sources": [
       "https://www.km77.com/coches/maserati/grancabrio/2027/estandar/folgore/grancabrio-folgore/datos",
       "https://www.maserati.com/es/es/modelos/grancabrio/grancabrio-folgore",
       "https://www.maserati.com/es/es/shopping-tools/configurator?modelCode=8392610",
       "https://whitebookaftersales.maserati.com/enlarged-europe-and-meia/es/whitebook/gestion-de-la-garantia/garantia-contractual-del-vehiculo-nuevo/periodo-de-validez.html",
       "https://evkx.net/es/models/maserati/grancabrio/grancabrio_folgore/specifications/",
-      "https://static.nhtsa.gov/odi/tsbs/2026/MC-11037774-0001.pdf"
+      "https://static.nhtsa.gov/odi/tsbs/2026/MC-11037774-0001.pdf",
+      "https://www.maserati.com/es/es/shopping-tools/configurator",
+      "https://www.maserati.com/us/en/car-range/electric-cars"
     ],
     "dataStatus": {
-      "checkedAt": "06/12/2026",
-      "status": "Gama MY27. PVP y once pinturas de gama verificados en el configurador español de Maserati. Peso, dimensiones, maletero y carga según km77. Autonomía provisional según Maserati. Química NMC según EVKX y boletín de continuidad técnica MY27 de Maserati."
+      "checkedAt": "24/12/2026",
+      "status": "PVP MY27 confirmado en el configurador oficial español. Autonomía anunciada aún pendiente de homologación definitiva; carga de 270 kW y referencia de 18 min confirmadas por Maserati. Datos de peso y maletero según km77 y química NMC según referencias técnicas previas."
     },
     "launchYear": 2026,
     "frunkText": "No dispone",
@@ -26470,12 +26499,14 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Tarifa española MY27 de julio de 2026 publicada por km77, con IVA y sin descuento. Coincide con el configurador de Maserati España."
+      "note": "PVP de partida MY27 confirmado en el configurador oficial de Maserati España el 24/12/2026; IVA incluido y sin descuentos según la tarifa española de referencia.",
+      "source": "https://www.maserati.com/es/es/shopping-tools/configurator"
     },
     "chargingInfo": {
       "dcMax": "270 kW",
       "acMax": "22 kW",
-      "connector": "CCS2"
+      "connector": "CCS2",
+      "fastChargeText": "20–80 % en 18 min (referencia de Maserati; condiciones de carga de 800 V)"
     },
     "warranty": {
       "vehicle": "3 años / kilometraje ilimitado",
