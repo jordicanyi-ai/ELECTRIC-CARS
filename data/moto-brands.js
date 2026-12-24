@@ -1,4 +1,11 @@
 const motoBrands = {
+    Yadea: {
+        origin: 'China', founded: '2001', group: 'Yadea Group Holdings Ltd.',
+        about: 'Yadea fabrica ciclomotores, motocicletas, bicicletas y otros vehículos eléctricos de dos ruedas. Inició su actividad comercial en España en 2022.',
+        alliances: 'En España, la comercialización se realiza a través de Human Mobility S.A. y su red de distribuidores autorizados.',
+        source: 'https://yadea.es/',
+        researchSources: ['https://yadea.com/about-us','https://yadea.com/investor','https://prensa.yadea.es/nota/yadea-presenta-la-gama-de-scooters-y-patinetes-electricos-que-revolucionara-las-ciudades-espanolas-desde-este-verano/','https://yadea.es/aviso-legal/']
+    },
     'Can-Am': {
         founded: '1973 (Can-Am)',
         alliances: 'Can-Am es una marca de BRP. Pulse y Origin comparten el sistema de propulsión eléctrico Rotax E-Power.',
