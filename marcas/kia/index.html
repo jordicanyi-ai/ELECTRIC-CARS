@@ -43,7 +43,7 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
 <div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Corea del Sur</strong></div><div class="brand-fact"><small>Fundación</small><strong>1944</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>Hyundai Motor Group</strong></div></div>
 <section class="brand-section"><h2>Sobre Kia</h2><p>Kia es un fabricante surcoreano con una gama creciente de vehículos eléctricos. Sus modelos abarcan desde utilitarios y SUV hasta vehículos familiares y comerciales, con tecnologías compartidas dentro de Hyundai Motor Group.</p><h2>Grupo y alianzas</h2><p>Forma parte de Hyundai Motor Group junto con Hyundai y Genesis; comparte tecnologías y plataformas eléctricas dentro del grupo.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de Kia</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de la marca" loading="lazy" src="/comparador/?marca=Kia&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=Kia">Ver y comparar todos los Kia</a></section></main>
-<script src="/data/cars.js"></script><script>
+<script src="/data/cars.js?v=20261224-ev5"></script><script>
 const name="Kia";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";

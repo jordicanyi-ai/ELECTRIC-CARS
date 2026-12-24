@@ -32129,4 +32129,240 @@ const carsData = [
     "photoUsage": "Cuatro imágenes Wikimedia CC BY-SA4 y cuatro oficiales Hyundai Motor Europe solo uso editorial en ficha independiente. No reutilizar imágenes oficiales en publicidad, promoción o anuncios de venta."
   }
 }
+,
+{
+  "id": 156,
+  "brand": "Kia",
+  "model": "EV5",
+  "type": "SUV",
+  "launchYear": 2026,
+  "warranty": {
+    "vehicle": "7 años / 150.000 km",
+    "battery": "8 años / 160.000 km (nuevos modelos y MY26 en adelante)",
+    "capacity": "80 % a 5 años/100.000 km; 70 % a 8 años/160.000 km",
+    "source": "https://www.kia.com/es/todo-sobre-kia/territorio-kia/viajes-y-estilo-de-vida/ventajas-propietario-kia/"
+  },
+  "priceMin": 46070,
+  "priceMax": 53070,
+  "priceText": "46.070–53.070 €",
+  "rangeText": "505–530 km",
+  "minRangeVal": 505,
+  "maxRangeVal": 530,
+  "batteryText": "81,4 kWh",
+  "batteryType": "NMC",
+  "powerText": "217 CV",
+  "trunk": 566,
+  "frunkText": "44,4 L",
+  "seats": 5,
+  "acceleration": "8,4 s",
+  "dimensions": "4,610 × 1,875 × 1,680 m",
+  "charging": "150 kW CC · 10–80% en 30 min",
+  "weightKg": 1994,
+  "description": "El Kia EV5 es un SUV eléctrico familiar de cinco plazas situado entre el EV3 y el EV9. La gama española cuenta con tracción delantera, una batería de 81,4 kWh y tres niveles de equipamiento. Su carrocería cuadrada ofrece un maletero de 566 L, un compartimento delantero de 44,4 L y una segunda fila amplia.",
+  "highlights": [
+    "530 km WLTP con llantas de 18 pulgadas.",
+    "Maletero de 566 L y frunk de 44,4 L; hasta 1.650 L con asientos plegados.",
+    "Capacidad de remolque de 1.200 kg con freno.",
+    "Garantía de vehículo de 7 años o 150.000 km.",
+    "V2L de serie en GT-Line."
+  ],
+  "considerations": [
+    "La versión GT-Line reduce la autonomía homologada a 505 km.",
+    "La arquitectura de 400 V y la carga de 150 kW quedan por debajo de los EV6 y EV9 de 800 V.",
+    "De momento, la gama española solo ofrece la batería Long Range y tracción delantera.",
+    "La bomba de calor no es de serie en toda la gama."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes",
+    "SUV de cinco plazas",
+    "Uso diario y escapadas"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia en España por acabado, IVA incluido, antes de ayudas, financiación y opciones. No es oferta contractual."
+  },
+  "chargingInfo": {
+    "dcMax": "150 kW",
+    "acMax": "10,5 kW",
+    "fastChargeText": "10–80% en 30 minutos",
+    "connector": "CCS2",
+    "v2l": "De serie en GT-Line"
+  },
+  "trims": [
+    {
+      "name": "Long Range Air",
+      "price": "46.070 €",
+      "priceValue": 46070,
+      "battery": "81,4 kWh",
+      "batteryType": "NMC",
+      "power": "160 kW (217 CV)",
+      "range": "530 km WLTP",
+      "rangeValue": 530,
+      "accel": "8,4 s",
+      "weightKg": 1994,
+      "trunk": 566,
+      "charging": "150 kW CC / 10,5 kW CA",
+      "seats": 5
+    },
+    {
+      "name": "Long Range Earth",
+      "price": "47.570 €",
+      "priceValue": 47570,
+      "battery": "81,4 kWh",
+      "batteryType": "NMC",
+      "power": "160 kW (217 CV)",
+      "range": "530 km WLTP",
+      "rangeValue": 530,
+      "accel": "8,4 s",
+      "weightKg": 2019,
+      "trunk": 566,
+      "charging": "150 kW CC / 10,5 kW CA",
+      "seats": 5
+    },
+    {
+      "name": "Long Range GT-Line",
+      "price": "53.070 €",
+      "priceValue": 53070,
+      "battery": "81,4 kWh",
+      "batteryType": "NMC",
+      "power": "160 kW (217 CV)",
+      "range": "505 km WLTP",
+      "rangeValue": 505,
+      "accel": "8,4 s",
+      "weightKg": 2017,
+      "trunk": 566,
+      "charging": "150 kW CC / 10,5 kW CA",
+      "seats": 5
+    }
+  ],
+  "colors": [
+    {
+      "name": "Iceberg Green",
+      "hex": "#77887F"
+    },
+    {
+      "name": "Snow White Pearl",
+      "hex": "#F2F1EE",
+      "border": "#CBD5E1"
+    },
+    {
+      "name": "Gravity Grey",
+      "hex": "#62666B"
+    },
+    {
+      "name": "Magma Red",
+      "hex": "#8A2731"
+    },
+    {
+      "name": "Fusion Black",
+      "hex": "#191B1E"
+    }
+  ],
+  "colorAvailability": {
+    "note": "Cinco colores en el catálogo español para Air, Earth y GT-Line."
+  },
+  "images": [
+    "img/cars/kia-ev5/kia_ev5_01.webp",
+    "img/cars/kia-ev5/kia_ev5_02.webp",
+    "img/cars/kia-ev5/kia_ev5_03.webp",
+    "img/cars/kia-ev5/kia_ev5_04.webp",
+    "img/cars/kia-ev5/kia_ev5_05.webp",
+    "img/cars/kia-ev5/kia_ev5_06.webp",
+    "img/cars/kia-ev5/kia_ev5_07.webp",
+    "img/cars/kia-ev5/kia_ev5_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Kia EV5: pruebas y análisis",
+      "url": "https://www.youtube.com/results?search_query=Kia+EV5+prueba",
+      "thumb": "img/cars/kia-ev5/kia_ev5_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/kia.png",
+    "group": "Hyundai Motor Group",
+    "relation": "Marca del grupo",
+    "note": "Kia es un fabricante surcoreano de automóviles que forma parte de Hyundai Motor Group."
+  },
+  "brandUrl": "https://www.kia.com/es/modelos/ev5/",
+  "dataStatus": {
+    "status": "Gama española MY26 contrastada con el catálogo oficial y referencias de PVP al contado; masa mínima en orden de marcha.",
+    "checkedAt": "24/12/2026"
+  },
+  "sources": [
+    "https://www.kia.com/es/modelos/ev5/",
+    "https://www.kia.com/content/dam/kwcms/kme/es/es/assets/contents/catalogos/ev5/EV5_MY26_catalogo-dic-2025.pdf",
+    "https://www.carwow.es/kia/ev5",
+    "https://www.kia.com/content/dam/kwcms/kme/be/price-specs/Kia-EV5-Pricelist.pdf",
+    "https://www.kia.com/es/todo-sobre-kia/territorio-kia/viajes-y-estilo-de-vida/ventajas-propietario-kia/"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/kia-ev5/kia_ev5_01.webp",
+      "author": "© Lars Krogsgaard / Kia Danmark",
+      "source": "https://www.mynewsdesk.com/dk/kia-motors-denmark/images/kia-ev5-statisk-iceberg-green-03-punktum-jpeg-3427273",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/kia-motors-denmark/images/kia-ev5-statisk-iceberg-green-03-punktum-jpeg-3427273",
+      "note": "Tres cuartos delantero. Fotografía oficial de prensa, formato WebP publicado por Kia, sin recortes ni edición; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/kia-ev5/kia_ev5_02.webp",
+      "author": "© Lars Krogsgaard / Kia Danmark",
+      "source": "https://www.mynewsdesk.com/dk/kia-motors-denmark/images/kia-ev5-statisk-iceberg-green-16-punktum-jpeg-3427268",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/kia-motors-denmark/images/kia-ev5-statisk-iceberg-green-16-punktum-jpeg-3427268",
+      "note": "Vista lateral. Fotografía oficial de prensa, formato WebP publicado por Kia, sin recortes ni edición; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/kia-ev5/kia_ev5_03.webp",
+      "author": "© Lars Krogsgaard / Kia Danmark",
+      "source": "https://www.mynewsdesk.com/dk/kia-motors-denmark/images/kia-ev5-statisk-iceberg-green-07-punktum-jpeg-3427272",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/kia-motors-denmark/images/kia-ev5-statisk-iceberg-green-07-punktum-jpeg-3427272",
+      "note": "Tres cuartos trasero. Fotografía oficial de prensa, formato WebP publicado por Kia, sin recortes ni edición; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/kia-ev5/kia_ev5_04.webp",
+      "author": "© Lars Krogsgaard / Kia Danmark",
+      "source": "https://www.mynewsdesk.com/dk/kia-motors-denmark/images/kia-ev5-interioer-detaljer-iceberg-green-00-punktum-jpeg-3427285",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/kia-motors-denmark/images/kia-ev5-interioer-detaljer-iceberg-green-00-punktum-jpeg-3427285",
+      "note": "Salpicadero y puesto de conducción. Fotografía oficial de prensa, formato WebP publicado por Kia, sin recortes ni edición; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/kia-ev5/kia_ev5_05.webp",
+      "author": "© Lars Krogsgaard / Kia Danmark",
+      "source": "https://www.mynewsdesk.com/dk/kia-motors-denmark/images/kia-ev5-interioer-detaljer-iceberg-green-04-punktum-jpeg-3427283",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/kia-motors-denmark/images/kia-ev5-interioer-detaljer-iceberg-green-04-punktum-jpeg-3427283",
+      "note": "Asientos delanteros. Fotografía oficial de prensa, formato WebP publicado por Kia, sin recortes ni edición; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/kia-ev5/kia_ev5_06.webp",
+      "author": "© Lars Krogsgaard / Kia Danmark",
+      "source": "https://www.mynewsdesk.com/dk/kia-motors-denmark/images/kia-ev5-interioer-detaljer-iceberg-green-12-punktum-jpeg-3427282",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/kia-motors-denmark/images/kia-ev5-interioer-detaljer-iceberg-green-12-punktum-jpeg-3427282",
+      "note": "Segunda fila. Fotografía oficial de prensa, formato WebP publicado por Kia, sin recortes ni edición; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/kia-ev5/kia_ev5_07.webp",
+      "author": "© Lars Krogsgaard / Kia Danmark",
+      "source": "https://www.mynewsdesk.com/dk/kia-motors-denmark/images/kia-ev5-interioer-detaljer-iceberg-green-18-punktum-jpeg-3427281",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/kia-motors-denmark/images/kia-ev5-interioer-detaljer-iceberg-green-18-punktum-jpeg-3427281",
+      "note": "Maletero. Fotografía oficial de prensa, formato WebP publicado por Kia, sin recortes ni edición; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/kia-ev5/kia_ev5_08.webp",
+      "author": "© Lars Krogsgaard / Kia Danmark",
+      "source": "https://www.mynewsdesk.com/dk/kia-motors-denmark/images/kia-ev5-dynamisk-iceberg-green-07-punktum-jpeg-3427293",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/kia-motors-denmark/images/kia-ev5-dynamisk-iceberg-green-07-punktum-jpeg-3427293",
+      "note": "Vista exterior en carretera. Fotografía oficial de prensa, formato WebP publicado por Kia, sin recortes ni edición; equipamiento según versión y mercado."
+    }
+  ]
+}
 ];
