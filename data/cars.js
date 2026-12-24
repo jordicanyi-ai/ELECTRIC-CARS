@@ -31040,4 +31040,371 @@ const carsData = [
     "trunk": "401 L VDA + 14,5 L delantero catálogo España."
   }
 }
+,
+{
+  "id": 153,
+  "brand": "Hyundai",
+  "model": "IONIQ 9",
+  "type": "SUV",
+  "launchYear": 2025,
+  "seats": "6–7",
+  "priceMin": 70080,
+  "priceMax": 88980,
+  "priceText": "70.080–88.980 €",
+  "minRangeVal": 600,
+  "maxRangeVal": 620,
+  "rangeText": "600–620 km",
+  "batteryText": "110,3 kWh",
+  "batteryType": "NMC",
+  "powerText": "218–435 CV",
+  "trunk": 338,
+  "frunkText": "52–88 L",
+  "weightKg": 2474,
+  "weightText": "2.474–2.610 kg (tara mínima)",
+  "acceleration": "4,9–9,4 s",
+  "dimensions": "5,060 × 1,980 × 1,790 m",
+  "charging": "257 kW CC · 10–80 % en 24 min",
+  "description": "El Hyundai IONIQ 9 es el SUV eléctrico de tres filas más grande de Hyundai. Sobre la plataforma E-GMP de 800 V, combina una batería de 110,3 kWh con tracción trasera o integral y configuraciones de seis o siete plazas. El maletero ofrece 338 L con todas las plazas desplegadas y 908 L con la tercera fila plegada.",
+  "highlights": [
+    "Seis o siete plazas y tres filas de asientos.",
+    "600–620 km de autonomía homologada WLTP.",
+    "Carga del 10 al 80 % en 24 minutos.",
+    "908 L de maletero con la tercera fila plegada y 2.419 L con dos filas plegadas.",
+    "Versiones AWD con capacidad de remolque de 2.500 kg."
+  ],
+  "considerations": [
+    "Longitud de 5,06 metros y peso superior a 2.400 kg.",
+    "El maletero se reduce a 338 L cuando están ocupadas las tres filas.",
+    "La versión Performance tiene mayor consumo y precio."
+  ],
+  "idealFor": [
+    "Familias numerosas",
+    "Viajes",
+    "Remolque"
+  ],
+  "trims": [
+    {
+      "name": "Star RWD · 7 plazas",
+      "price": "70.080 €",
+      "priceValue": 70080,
+      "battery": "110,3 kWh",
+      "batteryType": "NMC",
+      "power": "160 kW (218 CV)",
+      "range": "620 km WLTP",
+      "rangeValue": 620,
+      "weightKg": 2474,
+      "accel": "9,4 s",
+      "charging": "257 kW CC / 10,5 kW CA",
+      "trunk": 338,
+      "traction": "Tracción trasera",
+      "source": "https://www.carwow.es/hyundai/ioniq-9/caracteristicas-tecnicas"
+    },
+    {
+      "name": "Energy AWD · 7 plazas",
+      "price": "81.880 €",
+      "priceValue": 81880,
+      "battery": "110,3 kWh",
+      "batteryType": "NMC",
+      "power": "230 kW (313 CV)",
+      "range": "606 km WLTP",
+      "rangeValue": 606,
+      "weightKg": 2582,
+      "accel": "6,7 s",
+      "charging": "257 kW CC / 10,5 kW CA",
+      "trunk": 338,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/hyundai/ioniq-9/caracteristicas-tecnicas"
+    },
+    {
+      "name": "Ecalligraphy AWD · 7 plazas",
+      "price": "87.380 €",
+      "priceValue": 87380,
+      "battery": "110,3 kWh",
+      "batteryType": "NMC",
+      "power": "320 kW (435 CV)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "weightKg": 2610,
+      "accel": "4,9 s",
+      "charging": "257 kW CC / 10,5 kW CA",
+      "trunk": 338,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/hyundai/ioniq-9/caracteristicas-tecnicas"
+    },
+    {
+      "name": "Ecalligraphy Black Ink AWD · 7 plazas",
+      "price": "87.980 €",
+      "priceValue": 87980,
+      "battery": "110,3 kWh",
+      "batteryType": "NMC",
+      "power": "320 kW (435 CV)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "weightKg": 2610,
+      "accel": "4,9 s",
+      "charging": "257 kW CC / 10,5 kW CA",
+      "trunk": 338,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/hyundai/ioniq-9/caracteristicas-tecnicas"
+    },
+    {
+      "name": "Ecalligraphy AWD · 6 plazas 360",
+      "price": "88.380 €",
+      "priceValue": 88380,
+      "battery": "110,3 kWh",
+      "batteryType": "NMC",
+      "power": "320 kW (435 CV)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "weightKg": 2610,
+      "accel": "4,9 s",
+      "charging": "257 kW CC / 10,5 kW CA",
+      "trunk": 338,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/hyundai/ioniq-9/caracteristicas-tecnicas"
+    },
+    {
+      "name": "Ecalligraphy AWD · 6 plazas Relax",
+      "price": "88.380 €",
+      "priceValue": 88380,
+      "battery": "110,3 kWh",
+      "batteryType": "NMC",
+      "power": "320 kW (435 CV)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "weightKg": 2610,
+      "accel": "4,9 s",
+      "charging": "257 kW CC / 10,5 kW CA",
+      "trunk": 338,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/hyundai/ioniq-9/caracteristicas-tecnicas"
+    },
+    {
+      "name": "Ecalligraphy Black Ink AWD · 6 plazas 360",
+      "price": "88.980 €",
+      "priceValue": 88980,
+      "battery": "110,3 kWh",
+      "batteryType": "NMC",
+      "power": "320 kW (435 CV)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "weightKg": 2610,
+      "accel": "4,9 s",
+      "charging": "257 kW CC / 10,5 kW CA",
+      "trunk": 338,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/hyundai/ioniq-9/caracteristicas-tecnicas"
+    },
+    {
+      "name": "Ecalligraphy Black Ink AWD · 6 plazas Relax",
+      "price": "88.980 €",
+      "priceValue": 88980,
+      "battery": "110,3 kWh",
+      "batteryType": "NMC",
+      "power": "320 kW (435 CV)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "weightKg": 2610,
+      "accel": "4,9 s",
+      "charging": "257 kW CC / 10,5 kW CA",
+      "trunk": 338,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/hyundai/ioniq-9/caracteristicas-tecnicas"
+    }
+  ],
+  "images": [
+    "img/cars/hyundai-ioniq-9/hyundai_ioniq_9_01.webp",
+    "img/cars/hyundai-ioniq-9/hyundai_ioniq_9_02.webp",
+    "img/cars/hyundai-ioniq-9/hyundai_ioniq_9_03.webp",
+    "img/cars/hyundai-ioniq-9/hyundai_ioniq_9_04.webp",
+    "img/cars/hyundai-ioniq-9/hyundai_ioniq_9_05.webp",
+    "img/cars/hyundai-ioniq-9/hyundai_ioniq_9_06.webp",
+    "img/cars/hyundai-ioniq-9/hyundai_ioniq_9_07.webp",
+    "img/cars/hyundai-ioniq-9/hyundai_ioniq_9_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/hyundai-ioniq-9/hyundai_ioniq_9_01.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_9_Auto_Zuerich_2026_IMG_8733.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista delantera tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-9/hyundai_ioniq_9_02.webp",
+      "author": "JustAnotherCarDesigner",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_9_001.jpg",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Vista lateral. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-9/hyundai_ioniq_9_03.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_9_Auto_Zuerich_2025_DSC_3335.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista trasera. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-9/hyundai_ioniq_9_04.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_9_Calligraphy_ME1_Dark_Teal_Light_Gray_Two-tone_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Puesto de conducción. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-9/hyundai_ioniq_9_05.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_9_Calligraphy_ME1_Dark_Teal_Light_Gray_Two-tone_(20).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Asientos delanteros. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-9/hyundai_ioniq_9_06.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_9_Calligraphy_ME1_Dark_Teal_Light_Gray_Two-tone_(22).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Segunda fila de asientos. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-9/hyundai_ioniq_9_07.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_9_Calligraphy_ME1_Dark_Teal_Light_Gray_Two-tone_(15).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Detalle de la consola. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-9/hyundai_ioniq_9_08.webp",
+      "author": "Elise240SX",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_Hyundai_IONIQ_9_Preferred_AWD%2B_Ultimate_Calligraphy_Package_in_Celadon_Grey,_front_right,_2025-09-07.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista exterior tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_9_Auto_Zuerich_2026_IMG_8733.jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_9_001.jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_9_Auto_Zuerich_2025_DSC_3335.jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_9_Calligraphy_ME1_Dark_Teal_Light_Gray_Two-tone_(1).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_9_Calligraphy_ME1_Dark_Teal_Light_Gray_Two-tone_(20).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_9_Calligraphy_ME1_Dark_Teal_Light_Gray_Two-tone_(22).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_9_Calligraphy_ME1_Dark_Teal_Light_Gray_Two-tone_(15).jpg",
+    "https://commons.wikimedia.org/wiki/File:2026_Hyundai_IONIQ_9_Preferred_AWD%2B_Ultimate_Calligraphy_Package_in_Celadon_Grey,_front_right,_2025-09-07.jpg"
+  ],
+  "photoSourceNote": "Fotografías reales IONIQ 9, CC BY-SA 4.0 y CC0 1.0.",
+  "colors": [
+    {
+      "name": "Serenity White",
+      "hex": "#F0F0EA"
+    },
+    {
+      "name": "Celadon Gray",
+      "hex": "#A1AAA6"
+    },
+    {
+      "name": "Nocturne Gray",
+      "hex": "#53585E"
+    },
+    {
+      "name": "Ionosphere Green",
+      "hex": "#697F70"
+    },
+    {
+      "name": "Sunset Brown",
+      "hex": "#765B52"
+    },
+    {
+      "name": "Biophilic Blue",
+      "hex": "#3D5362"
+    },
+    {
+      "name": "Abyss Black",
+      "hex": "#202124"
+    },
+    {
+      "name": "Celadon Gray Matte",
+      "hex": "#A2AAA5"
+    },
+    {
+      "name": "Gravity Gold Matte",
+      "hex": "#9D9788"
+    },
+    {
+      "name": "Nocturne Gray Matte",
+      "hex": "#555B60"
+    }
+  ],
+  "colorSources": [
+    "https://dmassets.hyundai.com/is/content/hyundaiautoever/IONIQ9_0126pdf"
+  ],
+  "colorResearchNote": "Diez colores del catálogo español, tonos orientativos.",
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Hyundai+IONIQ+9+prueba",
+      "thumb": "img/cars/hyundai-ioniq-9/hyundai_ioniq_9_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/hyundai.png",
+    "group": "Hyundai Motor Group",
+    "relation": "Marca del grupo",
+    "note": "Hyundai es un fabricante surcoreano integrado en Hyundai Motor Group."
+  },
+  "countryOrigin": "Corea del Sur",
+  "automotiveGroup": "Hyundai Motor Group",
+  "brandUrl": "https://www.hyundai.com/es/es/modelos/ioniq9.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia al contado, IVA incluido.",
+    "source": "https://www.carwow.es/hyundai/ioniq-9/ofertas"
+  },
+  "chargingInfo": {
+    "dcMax": "257 kW",
+    "acMax": "10,5 kW",
+    "fastChargeText": "10–80 % en 24 min",
+    "connector": "CCS2",
+    "v2l": "Hasta 3,6 kW"
+  },
+  "warranty": {
+    "vehicle": "5 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "sources": [
+    "https://www.carwow.es/hyundai/ioniq-9/ofertas",
+    "https://www.carwow.es/hyundai/ioniq-9/caracteristicas-tecnicas",
+    "https://dmassets.hyundai.com/is/content/hyundaiautoever/IONIQ9_0126pdf",
+    "https://www.hyundai.com/es/es/modelos/ioniq9.html",
+    "https://www.hyundai.com/es/es/modelos/ioniq9/rendimiento.html",
+    "https://www.hyundai.com/es/es/modelos/ioniq9/acabados.html",
+    "https://www.hyundai.com/eu/en/models/ioniq-9/technical-data-downloads.html",
+    "https://www.hyundai.news/es/articles/press-releases/hyundai-ioniq-9-precios-0625.html",
+    "https://ev-database.org/car/3067/Hyundai-IONIQ-9-Long-Range-RWD",
+    "https://ev-database.org/car/3068/Hyundai-IONIQ-9-Long-Range-AWD",
+    "https://ev-database.org/car/3069/Hyundai-IONIQ-9-Performance-AWD",
+    "https://www.hyundai.com/es/es/posventa/myHyundaiCare/garantia.html"
+  ],
+  "dataStatus": {
+    "status": "Gama y datos técnicos contrastados. PVP de referencia.",
+    "checkedAt": "24/12/2026"
+  },
+  "technicalNotes": {
+    "battery": "110,3 kWh nominal oficial España; 106 kWh útiles estimados EV Database, química NMC.",
+    "weight": "Tara mínima catálogo España 2474/2582/2610kg.",
+    "range": "620/606/600 WLTP oficial España por motor.",
+    "price": "PVP actuales del intermediario Carwow en HTML consultado el 24/12/2026, 8 configuraciones con Black Ink; ofertas y lanzamiento antiguos excluidos.",
+    "charging": "257 kW máximo declarado en web España, 24 min en cargador de 350 kW; catálogo PDF 23min y 10,5 CA. Europa 230kW antiguo, EVDB 250kW.",
+    "power": "España 160/230/320 kW, nombres 218/313/435CV, 9.4/6.7/4.9s según catálogo español y Carwow. Europa 226.1/304.6kW y 5.2s no mezclados.",
+    "trunk": "338 L VDA tres filas, 908 L dos filas, 2419 L una fila, frunk 88 RWD/52 AWD."
+  }
+}
 ];
