@@ -27335,4 +27335,282 @@ const carsData = [
     "https://commons.wikimedia.org/wiki/File:Porsche_Wordmark_Logo_Black.svg"
   ]
 }
+,
+{
+  "id": 141,
+  "brand": "BMW",
+  "model": "iX3",
+  "type": "SUV",
+  "launchYear": 2026,
+  "seats": 5,
+  "priceMin": 64250,
+  "priceMax": 73150,
+  "priceText": "64.250–73.150 €",
+  "rangeText": "549–805 km",
+  "minRangeVal": 549,
+  "maxRangeVal": 805,
+  "batteryText": "82,6–108,7 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "320–469 CV",
+  "trunk": 520,
+  "frunkText": "58 L",
+  "weightKg": 2160,
+  "weightText": "2.160–2.360 kg (CE)",
+  "acceleration": "4,9–5,9 s",
+  "dimensions": "4,782 × 1,895 × 1,635 m",
+  "charging": "300–400 kW CC · 10–80 % en 21 min",
+  "description": "El BMW iX3 de segunda generación (NA5) inaugura la Neue Klasse con arquitectura eléctrica de 800 V, tres motorizaciones y dos capacidades de batería. El 40 es de propulsión trasera; las versiones xDrive tienen tracción integral. Dispone de cinco plazas, 520 litros de maletero y 58 litros adicionales delante.",
+  "highlights": [
+    "Autonomía WLTP de 549–805 km.",
+    "Carga rápida de 300–400 kW: 10–80 % en 21 min.",
+    "Maletero de 520 L y compartimento delantero de 58 L.",
+    "Pantalla central de 17,9 pulgadas y BMW Panoramic iDrive."
+  ],
+  "considerations": [
+    "La versión 50 xDrive es la de mayor autonomía y capacidad de batería.",
+    "Carga en CA de 22 kW opcional.",
+    "La carga bidireccional requiere equipamiento opcional."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes largos",
+    "SUV premium"
+  ],
+  "trims": [
+    {
+      "name": "40",
+      "price": "64.250 €",
+      "priceValue": 64250,
+      "battery": "82,6 kWh útiles",
+      "batteryType": "NMC",
+      "power": "235 kW (320 CV)",
+      "range": "569–645 km WLTP",
+      "rangeValue": 645,
+      "weightKg": 2160,
+      "accel": "5,9 s",
+      "charging": "300 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 520,
+      "traction": "Propulsión trasera",
+      "source": "https://www.bmw.es/es/coches-bmw/x/ix3/bmw-ix3-datos-tecnicos.html"
+    },
+    {
+      "name": "40 xDrive",
+      "price": "66.800 €",
+      "priceValue": 66800,
+      "battery": "82,6 kWh útiles",
+      "batteryType": "NMC",
+      "power": "275 kW (374 CV)",
+      "range": "549–621 km WLTP",
+      "rangeValue": 621,
+      "weightKg": 2240,
+      "accel": "5,6 s",
+      "charging": "300 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 520,
+      "traction": "Tracción integral",
+      "source": "https://www.bmw.es/es/coches-bmw/x/ix3/bmw-ix3-datos-tecnicos.html"
+    },
+    {
+      "name": "50 xDrive",
+      "price": "73.150 €",
+      "priceValue": 73150,
+      "battery": "108,7 kWh útiles",
+      "batteryType": "NMC",
+      "power": "345 kW (469 CV)",
+      "range": "678–805 km WLTP",
+      "rangeValue": 805,
+      "weightKg": 2360,
+      "accel": "4,9 s",
+      "charging": "400 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 520,
+      "traction": "Tracción integral",
+      "source": "https://www.bmw.es/es/coches-bmw/x/ix3/bmw-ix3-datos-tecnicos.html"
+    }
+  ],
+  "images": [
+    "img/cars/bmw-ix3/bmw-ix3_01.webp",
+    "img/cars/bmw-ix3/bmw-ix3_02.webp",
+    "img/cars/bmw-ix3/bmw-ix3_03.webp",
+    "img/cars/bmw-ix3/bmw-ix3_04.webp",
+    "img/cars/bmw-ix3/bmw-ix3_05.webp",
+    "img/cars/bmw-ix3/bmw-ix3_06.webp",
+    "img/cars/bmw-ix3/bmw-ix3_07.webp",
+    "img/cars/bmw-ix3/bmw-ix3_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/bmw-ix3/bmw-ix3_01.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_iX3_NA5_IMG_6546.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista delantera tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/bmw-ix3/bmw-ix3_02.webp",
+      "author": "Strubbl",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_iX3_50_xDrive_in_der_BMW_Welt_Bild_3_2026-10-18.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista lateral. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/bmw-ix3/bmw-ix3_03.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_iX3_NA5_IMG_4674.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista trasera tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/bmw-ix3/bmw-ix3_04.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_iX3_NA5_Auto_Zuerich_2025_DSC_3640.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista general del habitáculo. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/bmw-ix3/bmw-ix3_05.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_iX3_NA5_Auto_Zuerich_2025_DSC_3641.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Detalle del puesto de conducción y consola. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/bmw-ix3/bmw-ix3_06.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_iX3_NA5_Ditzingen_Mobil_2026_IMG_5455.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Maletero delantero. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/bmw-ix3/bmw-ix3_07.webp",
+      "author": "Strubbl",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_iX3_50_xDrive_in_der_BMW_Welt_Bild_3_2026-06-27.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Detalle de la toma de carga. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/bmw-ix3/bmw-ix3_08.webp",
+      "author": "Strubbl",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_iX3_50_xDrive_in_der_BMW_Welt_Bild_2_2026-06-27.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista frontal. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:BMW_iX3_NA5_IMG_6546.jpg",
+    "https://commons.wikimedia.org/wiki/File:BMW_iX3_50_xDrive_in_der_BMW_Welt_Bild_3_2026-10-18.jpg",
+    "https://commons.wikimedia.org/wiki/File:BMW_iX3_NA5_IMG_4674.jpg",
+    "https://commons.wikimedia.org/wiki/File:BMW_iX3_NA5_Auto_Zuerich_2025_DSC_3640.jpg",
+    "https://commons.wikimedia.org/wiki/File:BMW_iX3_NA5_Auto_Zuerich_2025_DSC_3641.jpg",
+    "https://commons.wikimedia.org/wiki/File:BMW_iX3_NA5_Ditzingen_Mobil_2026_IMG_5455.jpg",
+    "https://commons.wikimedia.org/wiki/File:BMW_iX3_50_xDrive_in_der_BMW_Welt_Bild_3_2026-06-27.jpg",
+    "https://commons.wikimedia.org/wiki/File:BMW_iX3_50_xDrive_in_der_BMW_Welt_Bild_2_2026-06-27.jpg"
+  ],
+  "photoSourceNote": "Fotografías reales de la generación NA5 bajo CC BY-SA 4.0, de distintos acabados.",
+  "colors": [
+    {
+      "name": "Alpine White",
+      "hex": "#F5F5F2"
+    },
+    {
+      "name": "Space Silver",
+      "hex": "#B6BBBF"
+    },
+    {
+      "name": "Polarised Grey",
+      "hex": "#666B6B"
+    },
+    {
+      "name": "Ocean Wave Blue",
+      "hex": "#54788F"
+    },
+    {
+      "name": "Fire Red",
+      "hex": "#A62F35"
+    },
+    {
+      "name": "Eucalyptus Green",
+      "hex": "#6E897D"
+    },
+    {
+      "name": "Black Sapphire",
+      "hex": "#202225"
+    },
+    {
+      "name": "M Brooklyn Grey",
+      "hex": "#A1A7AA"
+    },
+    {
+      "name": "Frozen Space Silver",
+      "hex": "#C3C7C6"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/bmw/ix3/colores",
+    "https://www.bmw.de/de/neufahrzeuge/x/ix3/bmw-ix3.html"
+  ],
+  "colorResearchNote": "Paleta de colores de serie y metalizados según referencias europeas y españolas; pinturas Individual por encargo no exhaustivas.",
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=BMW+iX3+Neue+Klasse+prueba",
+      "thumb": "img/cars/bmw-ix3/bmw-ix3_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/bmw.svg",
+    "group": "BMW Group",
+    "relation": "Marca del grupo",
+    "note": "BMW es una marca alemana del BMW Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "BMW Group",
+  "brandUrl": "https://www.bmw.es/es/coches-bmw/x/ix3/bmw-ix3.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie al contado, IVA incluido (referencia de tarifa).",
+    "source": "https://ev.guru/es-es/coches-electricos/bmw-ix3/"
+  },
+  "chargingInfo": {
+    "dcMax": "300–400 kW",
+    "acMax": "11 kW (22 opcional)",
+    "fastChargeText": "10–80 % en 21 min",
+    "connector": "CCS2",
+    "v2l": "Opcional (3,7 kW)"
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "sources": [
+    "https://www.bmw.es/es/coches-bmw/x/ix3/bmw-ix3.html",
+    "https://www.bmw.es/es/coches-bmw/x/ix3/bmw-ix3-datos-tecnicos.html",
+    "https://ev.guru/es-es/coches-electricos/bmw-ix3/",
+    "https://www.km77.com/coches/bmw/ix3/2026/estandar/estandar/informacion",
+    "https://www.bmw.es/es/topics/accessories-services/service-workshop/servicios-exclusivos-garantia-bmw.html",
+    "https://ev-database.org/car/3505/BMW-iX3-40",
+    "https://ev-database.org/car/3823/BMW-iX3-40-xDrive",
+    "https://paultan.org/2026/04/01/2026-bmw-ix3-40-revealed/",
+    "https://newsroom.bmwgroup.com/emea/new-entry-level-bmw-ix3-added-to-the-range/"
+  ],
+  "dataStatus": {
+    "status": "Gama y datos técnicos verificados; precios de referencia.",
+    "checkedAt": "24/12/2026"
+  },
+  "technicalNotes": {
+    "weight": "Peso en vacío CE con conductor de 75 kg, por versión.",
+    "battery": "Capacidad útil de BMW España; química NMC de referencias técnicas exactas, composición de celdas no detallada por fabricante.",
+    "range": "Intervalos WLTP del fabricante, por versión y equipamiento.",
+    "price": "PVP base sin opciones, IVA incluido, contrastado con tarifa de km77 y desglose de configurador español publicado por ev.guru (18/12/2026); no incluye campaña al contado de 63.486,35 € del 40. Confirmación directa del PVP en configurador pendiente.",
+    "availability": "M60 xDrive anunciado, apertura de pedidos a finales de enero 2027; no incluido."
+  }
+}
 ];
