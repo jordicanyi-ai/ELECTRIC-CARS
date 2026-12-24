@@ -27864,4 +27864,283 @@ const carsData = [
     "availability": "GLC 250 y 300 4MATIC disponibles en Alemania: no se confirma PVP ni pedidos España; no incluidos."
   }
 }
+,
+{
+  "id": 143,
+  "brand": "Mercedes-Benz",
+  "model": "CLA Eléctrico",
+  "type": "Berlina",
+  "launchYear": 2025,
+  "seats": 5,
+  "priceMin": 48286,
+  "priceMax": 59361,
+  "priceText": "48.286–59.361 €",
+  "rangeText": "541–789 km",
+  "minRangeVal": 541,
+  "maxRangeVal": 789,
+  "batteryText": "58–85 kWh útiles",
+  "batteryType": "LFP / NMC",
+  "powerText": "224–354 CV",
+  "trunk": 405,
+  "frunkText": "101 L",
+  "weightKg": 2045,
+  "weightText": "2.045–2.135 kg (MOM)",
+  "acceleration": "4,9–7,5 s",
+  "dimensions": "4,723 × 1,855 × 1,468 m",
+  "charging": "200–320 kW CC · 10–80 % en 20–22 min",
+  "description": "La nueva generación del CLA eléctrico (C174) es una berlina de cuatro puertas y cinco plazas con arquitectura de 800 V. El 200 monta 58 kWh y química LFP; los 250+ y 350 4MATIC utilizan una batería NMC de 85 kWh. La transmisión trasera de dos velocidades favorece la eficiencia en carretera.",
+  "highlights": [
+    "541–789 km WLTP según versión.",
+    "Carga rápida de 200–320 kW: 10–80 % en 20–22 min.",
+    "405 L de maletero y 101 L delante.",
+    "Bomba de calor de serie y transmisión de dos velocidades."
+  ],
+  "considerations": [
+    "La carga rápida en estaciones de 400 V requiere equipamiento opcional.",
+    "El CLA 350 4MATIC tiene tracción integral y mayor peso.",
+    "Carga en CA de 22 kW opcional."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Uso mixto",
+    "Berlina premium"
+  ],
+  "trims": [
+    {
+      "name": "200",
+      "price": "48.286 €",
+      "priceValue": 48286,
+      "battery": "58 kWh útiles",
+      "batteryType": "LFP",
+      "power": "165 kW (224 CV)",
+      "range": "541 km WLTP",
+      "rangeValue": 541,
+      "weightKg": 2045,
+      "accel": "7,5 s",
+      "charging": "200 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 405,
+      "traction": "Propulsión trasera",
+      "source": "https://www.mercedes-benz.es/passengercars/models/saloon/cla-electric/overview.html"
+    },
+    {
+      "name": "250+",
+      "price": "54.746 €",
+      "priceValue": 54746,
+      "battery": "85 kWh útiles",
+      "batteryType": "NMC",
+      "power": "200 kW (272 CV)",
+      "range": "789 km WLTP",
+      "rangeValue": 789,
+      "weightKg": 2055,
+      "accel": "6,7 s",
+      "charging": "320 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 405,
+      "traction": "Propulsión trasera",
+      "source": "https://www.mercedes-benz.es/passengercars/models/saloon/cla-electric/overview.html"
+    },
+    {
+      "name": "350 4MATIC",
+      "price": "59.361 €",
+      "priceValue": 59361,
+      "battery": "85 kWh útiles",
+      "batteryType": "NMC",
+      "power": "260 kW (354 CV)",
+      "range": "768 km WLTP",
+      "rangeValue": 768,
+      "weightKg": 2135,
+      "accel": "4,9 s",
+      "charging": "320 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 405,
+      "traction": "Tracción integral",
+      "source": "https://www.mercedes-benz.es/passengercars/models/saloon/cla-electric/overview.html"
+    }
+  ],
+  "images": [
+    "img/cars/mercedes-cla-electrico/mercedes-cla-electrico_01.webp",
+    "img/cars/mercedes-cla-electrico/mercedes-cla-electrico_02.webp",
+    "img/cars/mercedes-cla-electrico/mercedes-cla-electrico_03.webp",
+    "img/cars/mercedes-cla-electrico/mercedes-cla-electrico_04.webp",
+    "img/cars/mercedes-cla-electrico/mercedes-cla-electrico_05.webp",
+    "img/cars/mercedes-cla-electrico/mercedes-cla-electrico_06.webp",
+    "img/cars/mercedes-cla-electrico/mercedes-cla-electrico_07.webp",
+    "img/cars/mercedes-cla-electrico/mercedes-cla-electrico_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-cla-electrico/mercedes-cla-electrico_01.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C174_350_4Matic_autoMOBIL_T%C3%BCbingen_2025_DSC_2757.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista delantera tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/mercedes-cla-electrico/mercedes-cla-electrico_02.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C174_350_4Matic_DSC_8532.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista lateral. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/mercedes-cla-electrico/mercedes-cla-electrico_03.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C174_250%2B_DSC_0676.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista trasera tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/mercedes-cla-electrico/mercedes-cla-electrico_04.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C174_350_4Matic_autoMOBIL_T%C3%BCbingen_2025_DSC_2774.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista general del habitáculo. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/mercedes-cla-electrico/mercedes-cla-electrico_05.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C174_350_4Matic_autoMOBIL_T%C3%BCbingen_2025_DSC_2776.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Puesto de conducción y consola. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/mercedes-cla-electrico/mercedes-cla-electrico_06.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C174_IAA_2025_DSC_1826.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Habitáculo con pantalla de navegación encendida. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/mercedes-cla-electrico/mercedes-cla-electrico_07.webp",
+      "author": "Matti Blume",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLA_250%2B,_Heddesheim_(P1048671).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista posterior en circulación. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/mercedes-cla-electrico/mercedes-cla-electrico_08.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C174_350_4Matic_DSC_8529.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista exterior delantera. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C174_350_4Matic_autoMOBIL_T%C3%BCbingen_2025_DSC_2757.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C174_350_4Matic_DSC_8532.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C174_250%2B_DSC_0676.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C174_350_4Matic_autoMOBIL_T%C3%BCbingen_2025_DSC_2774.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C174_350_4Matic_autoMOBIL_T%C3%BCbingen_2025_DSC_2776.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C174_IAA_2025_DSC_1826.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLA_250%2B,_Heddesheim_(P1048671).jpg",
+    "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C174_350_4Matic_DSC_8529.jpg"
+  ],
+  "photoSourceNote": "Fotografías reales europeas C174 bajo CC BY-SA 4.0, distintas versiones y equipamientos.",
+  "colors": [
+    {
+      "name": "Negro noche",
+      "hex": "#1D1F21"
+    },
+    {
+      "name": "Negro cosmos magno",
+      "hex": "#313235"
+    },
+    {
+      "name": "Aquamint",
+      "hex": "#A7C9B9"
+    },
+    {
+      "name": "Blanco polar",
+      "hex": "#F4F4EF"
+    },
+    {
+      "name": "Azul claro metalizado",
+      "hex": "#8FAFC2"
+    },
+    {
+      "name": "Negro cosmos metalizado",
+      "hex": "#25282B"
+    },
+    {
+      "name": "Plata Hightech metalizado",
+      "hex": "#B4B7B8"
+    },
+    {
+      "name": "MANUFAKTUR rojo Patagonia metalizado",
+      "hex": "#9D252D"
+    },
+    {
+      "name": "MANUFAKTUR gris alpino",
+      "hex": "#74787A"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/mercedes/cla-electrico/colores",
+    "https://dam.oneweb.mercedes-benz.com/api/public/content/belgium-passengercars-pricelist-2026-july-2026_07_14_cx174_cla-sedan-shooting-brake-pricelist_my807-057_befr.pdf"
+  ],
+  "colorResearchNote": "Paleta de nueve pinturas contrastada con listado español y tarifa oficial belga de julio, hex aproximados.",
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Mercedes+CLA+electrico+2026+prueba",
+      "thumb": "img/cars/mercedes-cla-electrico/mercedes-cla-electrico_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Mercedes-Benz es una marca alemana de Mercedes-Benz Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "brandUrl": "https://www.mercedes-benz.es/passengercars/models/saloon/cla-electric/overview.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie al contado, IVA incluido (referencia de tarifa).",
+    "source": "https://ev.guru/es-es/coches-electricos/mercedes-benz-cla/"
+  },
+  "chargingInfo": {
+    "dcMax": "200–320 kW",
+    "acMax": "11 kW (22 opcional)",
+    "fastChargeText": "10–80 % en 20–22 min",
+    "connector": "CCS2",
+    "v2l": null
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "sources": [
+    "https://www.mercedes-benz.es/passengercars/models/saloon/cla-electric/overview.html",
+    "https://ev.guru/es-es/coches-electricos/mercedes-benz-cla/",
+    "https://www.mercedes-benz.es/passengercars/models/electric.html",
+    "https://media.mercedes-benz.com/en/press-kit/512dd185-9ea7-49cb-89b5-c24a2be1b257/article/667e9d5b-f25a-47aa-b9a7-5c1459633360",
+    "https://www.drivek.es/mercedes-benz/cla-electrico/versiones/",
+    "https://www.carwow.es/mercedes/cla-electrico",
+    "https://www.mercedes-benz.es/passengercars/services/warranty.html",
+    "https://media.mercedes-benz.com/en/press-kit/512dd185-9ea7-49cb-89b5-c24a2be1b257/article/58a34f5f-60a3-433b-8a7c-4c9f160a0471"
+  ],
+  "dataStatus": {
+    "status": "Gama y datos técnicos verificados; precios de referencia.",
+    "checkedAt": "24/12/2026"
+  },
+  "technicalNotes": {
+    "weight": "MOM fabricante España por motorización.",
+    "trunk": "España página técnica 405 L, comunicado oficial 101 L adicionales delante.",
+    "battery": "LFP 58/NMC 85 kWh según comunicado oficial, capacidades útiles.",
+    "range": "Valores WLTP de configuración base por versión según ficha oficial española; no máximos de titular promocional.",
+    "warranty": "España confirma 3 años sin límite y certificado batería 8 años/160.000 km; comunicado oficial CLA garantiza 70%.",
+    "price": "PVP de tarifa español registrado por ev.guru diciembre 48.286,30/54.746,45/59.361,31 €, contrastado con DriveK y Carwow, redondeado; sin descuentos/ayudas. Confirmación directa del detalle por motorización pendiente.",
+    "availability": "La gama estándar 200/250+/350 4MATIC está en la página española; AMG CLA 45 4MATIC+ tiene página y gama propias y se tratará como ficha independiente. CLA 250 71 kWh disponible en otros mercados, no incluido sin PVP España confirmado."
+  }
+}
 ];
