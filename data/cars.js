@@ -423,7 +423,7 @@ const carsData = [
         "range": "380 km WLTP (provisional Ford MY27.25)",
         "seats": 3,
         "rangeValue": 380,
-        "accel": "12,8 s (referencia)",
+        "accel": "12,8 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2173,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -437,7 +437,7 @@ const carsData = [
         "range": "376 km WLTP (provisional Ford MY27.25)",
         "seats": 3,
         "rangeValue": 376,
-        "accel": "12,8 s (referencia)",
+        "accel": "12,8 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2219,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -451,7 +451,7 @@ const carsData = [
         "range": "376 km WLTP (provisional Ford MY27.25)",
         "seats": "5–6 según configuración",
         "rangeValue": 376,
-        "accel": "12,8 s (referencia)",
+        "accel": "12,8 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2275,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -465,7 +465,7 @@ const carsData = [
         "range": "378 km WLTP (provisional Ford MY27.25)",
         "seats": 5,
         "rangeValue": 378,
-        "accel": "12,8 s (referencia)",
+        "accel": "12,8 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2320,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -479,7 +479,7 @@ const carsData = [
         "range": "373 km WLTP (provisional Ford MY27.25)",
         "seats": "5–6 según configuración",
         "rangeValue": 373,
-        "accel": "12,8 s (referencia)",
+        "accel": "12,8 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2321,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -493,7 +493,7 @@ const carsData = [
         "range": "375 km WLTP (provisional Ford MY27.25)",
         "seats": 5,
         "rangeValue": 375,
-        "accel": "12,8 s (referencia)",
+        "accel": "12,8 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2365,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -507,7 +507,7 @@ const carsData = [
         "range": "370 km WLTP (provisional Ford MY27.25)",
         "seats": 5,
         "rangeValue": 370,
-        "accel": "12,8 s (referencia)",
+        "accel": "12,8 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2377,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -521,7 +521,7 @@ const carsData = [
         "range": "363 km WLTP (provisional Ford MY27.25)",
         "seats": 3,
         "rangeValue": 363,
-        "accel": "≈8,6 s (referencia)",
+        "accel": "≈8,6 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2173,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -535,7 +535,7 @@ const carsData = [
         "range": "368 km WLTP (provisional Ford MY27.25)",
         "seats": 5,
         "rangeValue": 368,
-        "accel": "12,8 s (referencia)",
+        "accel": "12,8 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2418,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -549,7 +549,7 @@ const carsData = [
         "range": "358 km WLTP (provisional Ford MY27.25)",
         "seats": 3,
         "rangeValue": 358,
-        "accel": "≈8,6 s (referencia)",
+        "accel": "≈8,6 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2219,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -563,7 +563,7 @@ const carsData = [
         "range": "377 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
         "rangeValue": 377,
-        "accel": "12,8 s (referencia)",
+        "accel": "12,8 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2346,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -577,7 +577,7 @@ const carsData = [
         "range": "342 km WLTP (provisional Ford MY27.25)",
         "seats": 3,
         "rangeValue": 342,
-        "accel": "12,8 s (referencia)",
+        "accel": "12,8 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2342,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -591,7 +591,7 @@ const carsData = [
         "range": "373 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
         "rangeValue": 373,
-        "accel": "12,8 s (referencia)",
+        "accel": "12,8 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2391,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -605,7 +605,7 @@ const carsData = [
         "range": "338 km WLTP (provisional Ford MY27.25)",
         "seats": 3,
         "rangeValue": 338,
-        "accel": "12,8 s (referencia)",
+        "accel": "12,8 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2388,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -619,7 +619,7 @@ const carsData = [
         "range": "376 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
         "rangeValue": 376,
-        "accel": "12,8 s (referencia)",
+        "accel": "12,8 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2363,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -633,7 +633,7 @@ const carsData = [
         "range": "359 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
         "rangeValue": 359,
-        "accel": "≈8,6 s (referencia)",
+        "accel": "≈8,6 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2346,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -647,7 +647,7 @@ const carsData = [
         "range": "372 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
         "rangeValue": 372,
-        "accel": "12,8 s (referencia)",
+        "accel": "12,8 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2409,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -661,7 +661,7 @@ const carsData = [
         "range": "355 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
         "rangeValue": 355,
-        "accel": "≈8,6 s (referencia)",
+        "accel": "≈8,6 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2391,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -675,7 +675,7 @@ const carsData = [
         "range": "337 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
         "rangeValue": 337,
-        "accel": "12,8 s (referencia)",
+        "accel": "12,8 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2515,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -689,7 +689,7 @@ const carsData = [
         "range": "334 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
         "rangeValue": 334,
-        "accel": "12,8 s (referencia)",
+        "accel": "12,8 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2560,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -703,7 +703,7 @@ const carsData = [
         "range": "358 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
         "rangeValue": 358,
-        "accel": "≈8,6 s (referencia)",
+        "accel": "≈8,6 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2363,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -717,7 +717,7 @@ const carsData = [
         "range": "354 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
         "rangeValue": 354,
-        "accel": "≈8,6 s (referencia)",
+        "accel": "≈8,6 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2409,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -731,7 +731,7 @@ const carsData = [
         "range": "336 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
         "rangeValue": 336,
-        "accel": "12,8 s (referencia)",
+        "accel": "12,8 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2532,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -745,7 +745,7 @@ const carsData = [
         "range": "362 km WLTP (provisional Ford MY27.25)",
         "seats": 3,
         "rangeValue": 362,
-        "accel": "7,4 s (referencia AWD)",
+        "accel": "7,4 s (ref. AWD)",
         "batteryType": "NMC",
         "weightKg": 2209,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -759,7 +759,7 @@ const carsData = [
         "range": "334 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
         "rangeValue": 334,
-        "accel": "12,8 s (referencia)",
+        "accel": "12,8 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2578,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -770,10 +770,10 @@ const carsData = [
         "priceValue": 63105,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "218 CV",
-        "range": "348 km WLTP (máximo AWD de referencia; variante exacta pendiente)",
+        "range": "348 km WLTP (máx. AWD)",
         "seats": 3,
         "rangeValue": null,
-        "accel": "≈8,6 s (referencia)",
+        "accel": "≈8,6 s (ref.)",
         "batteryType": "NMC",
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
@@ -783,10 +783,10 @@ const carsData = [
         "priceValue": 63605,
         "battery": "83 kWh brutos / 71 kWh útiles",
         "power": "218 CV",
-        "range": "348 km WLTP (máximo AWD de referencia; variante exacta pendiente)",
+        "range": "348 km WLTP (máx. AWD)",
         "seats": 3,
         "rangeValue": null,
-        "accel": "≈8,6 s (referencia)",
+        "accel": "≈8,6 s (ref.)",
         "batteryType": "NMC",
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
       },
@@ -799,7 +799,7 @@ const carsData = [
         "range": "327 km WLTP (provisional Ford MY27.25)",
         "seats": 3,
         "rangeValue": 327,
-        "accel": "7,4 s (referencia AWD)",
+        "accel": "7,4 s (ref. AWD)",
         "batteryType": "NMC",
         "weightKg": 2378,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -813,7 +813,7 @@ const carsData = [
         "range": "320 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
         "rangeValue": 320,
-        "accel": "≈8,6 s (referencia)",
+        "accel": "≈8,6 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2526,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -827,7 +827,7 @@ const carsData = [
         "range": "316 km WLTP (provisional Ford MY27.25)",
         "seats": 8,
         "rangeValue": 316,
-        "accel": "≈8,6 s (referencia)",
+        "accel": "≈8,6 s (ref.)",
         "batteryType": "NMC",
         "weightKg": 2572,
         "charging": "125 kW CC · 10–80 % aprox. 29 min"
@@ -908,7 +908,8 @@ const carsData = [
       "acMax": "Consultar por versión",
       "fastChargeText": "10–80 % aprox. 29 min",
       "connector": "CCS2"
-    }
+    },
+    "trimResearchNotes": [{"version":"Van 320 L1 · 136 CV · Trend","field":"accel","original":"12,8 s (referencia)"},{"version":"Van 340 L2 · 136 CV · Trend","field":"accel","original":"12,8 s (referencia)"},{"version":"Van D.Cabina 320 L1 · 136 CV · Trend","field":"accel","original":"12,8 s (referencia)"},{"version":"Mixta 320 L1 · 136 CV · Trend","field":"accel","original":"12,8 s (referencia)"},{"version":"Van D.Cabina 320 L2 · 136 CV · Trend","field":"accel","original":"12,8 s (referencia)"},{"version":"Mixta 320 L2 · 136 CV · Trend","field":"accel","original":"12,8 s (referencia)"},{"version":"MultiCab 320 L1 · 136 CV · Trend","field":"accel","original":"12,8 s (referencia)"},{"version":"Van 320 L1 · 218 CV · Trend","field":"accel","original":"≈8,6 s (referencia)"},{"version":"MultiCab 320 L2 · 136 CV · Trend","field":"accel","original":"12,8 s (referencia)"},{"version":"Van 340 L2 · 218 CV · Trend","field":"accel","original":"≈8,6 s (referencia)"},{"version":"Kombi 340 L1 · 136 CV · Trend","field":"accel","original":"12,8 s (referencia)"},{"version":"Van 320 L1 · 136 CV · Trend AWD","field":"accel","original":"12,8 s (referencia)"},{"version":"Kombi 340 L2 · 136 CV · Trend","field":"accel","original":"12,8 s (referencia)"},{"version":"Van 340 L2 · 136 CV · Trend AWD","field":"accel","original":"12,8 s (referencia)"},{"version":"Kombi 340 L1 · 136 CV · Limited","field":"accel","original":"12,8 s (referencia)"},{"version":"Kombi 340 L1 · 218 CV · Trend","field":"accel","original":"≈8,6 s (referencia)"},{"version":"Kombi 340 L2 · 136 CV · Limited","field":"accel","original":"12,8 s (referencia)"},{"version":"Kombi 340 L2 · 218 CV · Trend","field":"accel","original":"≈8,6 s (referencia)"},{"version":"Kombi 340 L1 · 136 CV · Trend AWD","field":"accel","original":"12,8 s (referencia)"},{"version":"Kombi 340 L2 · 136 CV · Trend AWD","field":"accel","original":"12,8 s (referencia)"},{"version":"Kombi 340 L1 · 218 CV · Limited","field":"accel","original":"≈8,6 s (referencia)"},{"version":"Kombi 340 L2 · 218 CV · Limited","field":"accel","original":"≈8,6 s (referencia)"},{"version":"Kombi 340 L1 · 136 CV · Limited AWD","field":"accel","original":"12,8 s (referencia)"},{"version":"Van 320 L1 · 286 CV · Sport","field":"accel","original":"7,4 s (referencia AWD)"},{"version":"Kombi 340 L2 · 136 CV · Limited AWD","field":"accel","original":"12,8 s (referencia)"},{"version":"Van 320 L1 · 218 CV · Trend AWD","field":"range","original":"348 km WLTP (máximo AWD de referencia; variante exacta pendiente)"},{"version":"Van 320 L1 · 218 CV · Trend AWD","field":"accel","original":"≈8,6 s (referencia)"},{"version":"Van 340 L2 · 218 CV · Trend AWD","field":"range","original":"348 km WLTP (máximo AWD de referencia; variante exacta pendiente)"},{"version":"Van 340 L2 · 218 CV · Trend AWD","field":"accel","original":"≈8,6 s (referencia)"},{"version":"Van 320 L1 · 286 CV · Sport AWD","field":"accel","original":"7,4 s (referencia AWD)"},{"version":"Kombi 340 L1 · 218 CV · Trail AWD","field":"accel","original":"≈8,6 s (referencia)"},{"version":"Kombi 340 L2 · 218 CV · Trail AWD","field":"accel","original":"≈8,6 s (referencia)"}]
   },
   {
     "id": 64,
@@ -968,7 +969,7 @@ const carsData = [
         "priceValue": 72515,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo chasis: 230 km WLTP · configuración exacta pendiente",
+        "range": "230 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "10,8 s",
@@ -981,7 +982,7 @@ const carsData = [
         "priceValue": 73515,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo chasis: 230 km WLTP · configuración exacta pendiente",
+        "range": "230 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "10,8 s",
@@ -994,7 +995,7 @@ const carsData = [
         "priceValue": 73615,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
+        "range": "317 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "10,8 s",
@@ -1007,7 +1008,7 @@ const carsData = [
         "priceValue": 74115,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
+        "range": "317 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "10,8 s",
@@ -1020,7 +1021,7 @@ const carsData = [
         "priceValue": 74645,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo chasis: 230 km WLTP · configuración exacta pendiente",
+        "range": "230 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "7,2 s",
@@ -1033,7 +1034,7 @@ const carsData = [
         "priceValue": 75116,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
+        "range": "317 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "10,8 s",
@@ -1046,7 +1047,7 @@ const carsData = [
         "priceValue": 75646,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo chasis: 230 km WLTP · configuración exacta pendiente",
+        "range": "230 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "7,2 s",
@@ -1059,7 +1060,7 @@ const carsData = [
         "priceValue": 75745,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
+        "range": "317 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "7,2 s",
@@ -1072,7 +1073,7 @@ const carsData = [
         "priceValue": 75901,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
+        "range": "317 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "10,8 s",
@@ -1085,7 +1086,7 @@ const carsData = [
         "priceValue": 75971,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo chasis: 230 km WLTP · configuración exacta pendiente",
+        "range": "230 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "10,8 s",
@@ -1098,7 +1099,7 @@ const carsData = [
         "priceValue": 76246,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
+        "range": "317 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "7,2 s",
@@ -1111,7 +1112,7 @@ const carsData = [
         "priceValue": 76970,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo chasis: 230 km WLTP · configuración exacta pendiente",
+        "range": "230 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "10,8 s",
@@ -1124,7 +1125,7 @@ const carsData = [
         "priceValue": 77071,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
+        "range": "317 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "10,8 s",
@@ -1137,7 +1138,7 @@ const carsData = [
         "priceValue": 77245,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
+        "range": "317 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "7,2 s",
@@ -1150,7 +1151,7 @@ const carsData = [
         "priceValue": 77571,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
+        "range": "317 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "10,8 s",
@@ -1163,7 +1164,7 @@ const carsData = [
         "priceValue": 78031,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
+        "range": "317 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "7,2 s",
@@ -1176,7 +1177,7 @@ const carsData = [
         "priceValue": 78101,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo chasis: 230 km WLTP · configuración exacta pendiente",
+        "range": "230 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "7,2 s",
@@ -1189,7 +1190,7 @@ const carsData = [
         "priceValue": 78570,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
+        "range": "317 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "10,8 s",
@@ -1202,7 +1203,7 @@ const carsData = [
         "priceValue": 79100,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo chasis: 230 km WLTP · configuración exacta pendiente",
+        "range": "230 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "7,2 s",
@@ -1215,7 +1216,7 @@ const carsData = [
         "priceValue": 79200,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
+        "range": "317 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "7,2 s",
@@ -1228,7 +1229,7 @@ const carsData = [
         "priceValue": 79221,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
+        "range": "317 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 7,
         "accel": "10,8 s",
@@ -1241,7 +1242,7 @@ const carsData = [
         "priceValue": 79701,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
+        "range": "317 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "7,2 s",
@@ -1254,7 +1255,7 @@ const carsData = [
         "priceValue": 80700,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
+        "range": "317 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "7,2 s",
@@ -1268,10 +1269,10 @@ const carsData = [
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "batteryType": "NMC (ref.)",
         "power": "184 CV",
-        "range": "Máximo chasis: 300 km WLTP · configuración exacta pendiente",
+        "range": "300 km WLTP (máx.)",
         "rangeValue": null,
         "seats": 3,
-        "accel": "Pendiente por carrocería",
+        "accel": "Por confirmar",
         "charging": "180 kW CC / 28 min 10–80 %"
       },
       {
@@ -1280,7 +1281,7 @@ const carsData = [
         "priceValue": 81351,
         "battery": "75 kWh (denominación comercial; 68 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo furgón: 317 km WLTP · configuración exacta pendiente",
+        "range": "317 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 7,
         "accel": "7,2 s",
@@ -1294,10 +1295,10 @@ const carsData = [
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "batteryType": "NMC (ref.)",
         "power": "184 CV",
-        "range": "Máximo chasis: 300 km WLTP · configuración exacta pendiente",
+        "range": "300 km WLTP (máx.)",
         "rangeValue": null,
         "seats": 3,
-        "accel": "Pendiente por carrocería",
+        "accel": "Por confirmar",
         "charging": "180 kW CC / 28 min 10–80 %"
       },
       {
@@ -1306,7 +1307,7 @@ const carsData = [
         "priceValue": 82416,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
+        "range": "402 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "11,8 s",
@@ -1320,10 +1321,10 @@ const carsData = [
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "batteryType": "NMC (ref.)",
         "power": "269 CV",
-        "range": "Máximo chasis: 300 km WLTP · configuración exacta pendiente",
+        "range": "300 km WLTP (máx.)",
         "rangeValue": null,
         "seats": 3,
-        "accel": "Pendiente por carrocería",
+        "accel": "Por confirmar",
         "charging": "180 kW CC / 28 min 10–80 %"
       },
       {
@@ -1332,7 +1333,7 @@ const carsData = [
         "priceValue": 83415,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
+        "range": "402 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "11,8 s",
@@ -1346,10 +1347,10 @@ const carsData = [
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "batteryType": "NMC (ref.)",
         "power": "269 CV",
-        "range": "Máximo chasis: 300 km WLTP · configuración exacta pendiente",
+        "range": "300 km WLTP (máx.)",
         "rangeValue": null,
         "seats": 3,
-        "accel": "Pendiente por carrocería",
+        "accel": "Por confirmar",
         "charging": "180 kW CC / 28 min 10–80 %"
       },
       {
@@ -1358,7 +1359,7 @@ const carsData = [
         "priceValue": 84545,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
+        "range": "402 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "8,2 s",
@@ -1371,7 +1372,7 @@ const carsData = [
         "priceValue": 84700,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
+        "range": "402 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "11,8 s",
@@ -1384,7 +1385,7 @@ const carsData = [
         "priceValue": 85546,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
+        "range": "402 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "8,2 s",
@@ -1397,7 +1398,7 @@ const carsData = [
         "priceValue": 85871,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
+        "range": "402 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "11,8 s",
@@ -1410,7 +1411,7 @@ const carsData = [
         "priceValue": 86830,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
+        "range": "402 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "8,2 s",
@@ -1423,7 +1424,7 @@ const carsData = [
         "priceValue": 86870,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
+        "range": "402 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "11,8 s",
@@ -1436,7 +1437,7 @@ const carsData = [
         "priceValue": 87520,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "power": "184 CV",
-        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
+        "range": "402 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 7,
         "accel": "11,8 s",
@@ -1449,7 +1450,7 @@ const carsData = [
         "priceValue": 88001,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
+        "range": "402 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 3,
         "accel": "8,2 s",
@@ -1462,7 +1463,7 @@ const carsData = [
         "priceValue": 89650,
         "battery": "116 kWh (denominación comercial; 89 kWh útiles)",
         "power": "269 CV",
-        "range": "Máximo furgón: 402 km WLTP · configuración exacta pendiente",
+        "range": "402 km WLTP (máx.)",
         "batteryType": "NMC",
         "seats": 7,
         "accel": "8,2 s",
@@ -1552,8 +1553,10 @@ const carsData = [
     "warranty": {
       "vehicle": "3 años sin límite de kilómetros",
       "battery": "8 años o 160.000 km",
-      "capacity": "70 % furgón y doble cabina; 65 % chasis cabina, durante 8 años/160.000 km (guía contractual Ford España)"
-    }
+      "capacity": "70 % furgón/doble cabina · 65 % chasis cabina"
+    },
+    "trimResearchNotes": [{"version":"350 L3 Chasis cabina · 184 CV · 75 kWh","field":"range","original":"Máximo chasis: 230 km WLTP · configuración exacta pendiente"},{"version":"350 L4 Chasis cabina · 184 CV · 75 kWh","field":"range","original":"Máximo chasis: 230 km WLTP · configuración exacta pendiente"},{"version":"350 L2 Furgón · 184 CV · 75 kWh","field":"range","original":"Máximo furgón: 317 km WLTP · configuración exacta pendiente"},{"version":"350 L3 Furgón · 184 CV · 75 kWh","field":"range","original":"Máximo furgón: 317 km WLTP · configuración exacta pendiente"},{"version":"350 L3 Chasis cabina · 269 CV · 75 kWh","field":"range","original":"Máximo chasis: 230 km WLTP · configuración exacta pendiente"},{"version":"350 L4 Furgón · 184 CV · 75 kWh","field":"range","original":"Máximo furgón: 317 km WLTP · configuración exacta pendiente"},{"version":"350 L4 Chasis cabina · 269 CV · 75 kWh","field":"range","original":"Máximo chasis: 230 km WLTP · configuración exacta pendiente"},{"version":"350 L2 Furgón · 269 CV · 75 kWh","field":"range","original":"Máximo furgón: 317 km WLTP · configuración exacta pendiente"},{"version":"390 L2 Furgón · 184 CV · 75 kWh","field":"range","original":"Máximo furgón: 317 km WLTP · configuración exacta pendiente"},{"version":"425 L3 Chasis cabina · 184 CV · 75 kWh","field":"range","original":"Máximo chasis: 230 km WLTP · configuración exacta pendiente"},{"version":"350 L3 Furgón · 269 CV · 75 kWh","field":"range","original":"Máximo furgón: 317 km WLTP · configuración exacta pendiente"},{"version":"425 L4 Chasis cabina · 184 CV · 75 kWh","field":"range","original":"Máximo chasis: 230 km WLTP · configuración exacta pendiente"},{"version":"425 L2 Furgón · 184 CV · 75 kWh","field":"range","original":"Máximo furgón: 317 km WLTP · configuración exacta pendiente"},{"version":"350 L4 Furgón · 269 CV · 75 kWh","field":"range","original":"Máximo furgón: 317 km WLTP · configuración exacta pendiente"},{"version":"425 L3 Furgón · 184 CV · 75 kWh","field":"range","original":"Máximo furgón: 317 km WLTP · configuración exacta pendiente"},{"version":"390 L2 Furgón · 269 CV · 75 kWh","field":"range","original":"Máximo furgón: 317 km WLTP · configuración exacta pendiente"},{"version":"425 L3 Chasis cabina · 269 CV · 75 kWh","field":"range","original":"Máximo chasis: 230 km WLTP · configuración exacta pendiente"},{"version":"425 L4 Furgón · 184 CV · 75 kWh","field":"range","original":"Máximo furgón: 317 km WLTP · configuración exacta pendiente"},{"version":"425 L4 Chasis cabina · 269 CV · 75 kWh","field":"range","original":"Máximo chasis: 230 km WLTP · configuración exacta pendiente"},{"version":"425 L2 Furgón · 269 CV · 75 kWh","field":"range","original":"Máximo furgón: 317 km WLTP · configuración exacta pendiente"},{"version":"425 L3 Doble cabina · 184 CV · 75 kWh","field":"range","original":"Máximo furgón: 317 km WLTP · configuración exacta pendiente"},{"version":"425 L3 Furgón · 269 CV · 75 kWh","field":"range","original":"Máximo furgón: 317 km WLTP · configuración exacta pendiente"},{"version":"425 L4 Furgón · 269 CV · 75 kWh","field":"range","original":"Máximo furgón: 317 km WLTP · configuración exacta pendiente"},{"version":"350 L3 Chasis cabina · 184 CV · 116 kWh","field":"range","original":"Máximo chasis: 300 km WLTP · configuración exacta pendiente"},{"version":"350 L3 Chasis cabina · 184 CV · 116 kWh","field":"accel","original":"Pendiente por carrocería"},{"version":"425 L3 Doble cabina · 269 CV · 75 kWh","field":"range","original":"Máximo furgón: 317 km WLTP · configuración exacta pendiente"},{"version":"350 L4 Chasis cabina · 184 CV · 116 kWh","field":"range","original":"Máximo chasis: 300 km WLTP · configuración exacta pendiente"},{"version":"350 L4 Chasis cabina · 184 CV · 116 kWh","field":"accel","original":"Pendiente por carrocería"},{"version":"350 L3 Furgón · 184 CV · 116 kWh","field":"range","original":"Máximo furgón: 402 km WLTP · configuración exacta pendiente"},{"version":"350 L3 Chasis cabina · 269 CV · 116 kWh","field":"range","original":"Máximo chasis: 300 km WLTP · configuración exacta pendiente"},{"version":"350 L3 Chasis cabina · 269 CV · 116 kWh","field":"accel","original":"Pendiente por carrocería"},{"version":"350 L4 Furgón · 184 CV · 116 kWh","field":"range","original":"Máximo furgón: 402 km WLTP · configuración exacta pendiente"},{"version":"350 L4 Chasis cabina · 269 CV · 116 kWh","field":"range","original":"Máximo chasis: 300 km WLTP · configuración exacta pendiente"},{"version":"350 L4 Chasis cabina · 269 CV · 116 kWh","field":"accel","original":"Pendiente por carrocería"},{"version":"350 L3 Furgón · 269 CV · 116 kWh","field":"range","original":"Máximo furgón: 402 km WLTP · configuración exacta pendiente"},{"version":"390 L3 Furgón · 184 CV · 116 kWh","field":"range","original":"Máximo furgón: 402 km WLTP · configuración exacta pendiente"},{"version":"350 L4 Furgón · 269 CV · 116 kWh","field":"range","original":"Máximo furgón: 402 km WLTP · configuración exacta pendiente"},{"version":"425 L3 Furgón · 184 CV · 116 kWh","field":"range","original":"Máximo furgón: 402 km WLTP · configuración exacta pendiente"},{"version":"390 L3 Furgón · 269 CV · 116 kWh","field":"range","original":"Máximo furgón: 402 km WLTP · configuración exacta pendiente"},{"version":"425 L4 Furgón · 184 CV · 116 kWh","field":"range","original":"Máximo furgón: 402 km WLTP · configuración exacta pendiente"},{"version":"425 L3 Doble cabina · 184 CV · 116 kWh","field":"range","original":"Máximo furgón: 402 km WLTP · configuración exacta pendiente"},{"version":"425 L3 Furgón · 269 CV · 116 kWh","field":"range","original":"Máximo furgón: 402 km WLTP · configuración exacta pendiente"},{"version":"425 L3 Doble cabina · 269 CV · 116 kWh","field":"range","original":"Máximo furgón: 402 km WLTP · configuración exacta pendiente"}],
+    "warrantyResearchNotes": {"capacity":"70 % furgón y doble cabina; 65 % chasis cabina, durante 8 años/160.000 km (guía contractual Ford España)"}
   },
   {
     "id": 63,
@@ -1802,9 +1805,9 @@ const carsData = [
       "Viajes"
     ],
     "warranty": {
-      "vehicle": "5 años sin límite de kilometraje, según condiciones de Hyundai España",
+      "vehicle": "5 años · km ilimitados",
       "battery": "8 años o 160.000 km, según condiciones de Hyundai España",
-      "capacity": "Capacidad mínima del 70 % según condiciones de garantía de batería Hyundai"
+      "capacity": "70 %"
     },
     "priceInfo": {
       "includesVat": true,
@@ -1947,7 +1950,8 @@ const carsData = [
     "sources": [
       "https://www.hyundai.com/es/es/modelos/kona-electrico/configuracion.html",
       "https://www.hyundai.com/es/es/modelos/kona-electrico.html"
-    ]
+    ],
+    "warrantyResearchNotes": {"vehicle":"5 años sin límite de kilometraje, según condiciones de Hyundai España","capacity":"Capacidad mínima del 70 % según condiciones de garantía de batería Hyundai"}
   },
   {
     "id": 61,
@@ -1994,7 +1998,7 @@ const carsData = [
     "warranty": {
       "vehicle": "3 años sin límite de kilometraje, según condiciones de BMW España",
       "battery": "8 años o 160.000 km, según condiciones de BMW España",
-      "capacity": "Capacidad mínima del 70 % según condiciones de garantía de batería"
+      "capacity": "70 %"
     },
     "priceInfo": {
       "includesVat": true,
@@ -2015,7 +2019,7 @@ const carsData = [
         "battery": "65,2 kWh",
         "batteryType": "NMC (ref.)",
         "power": "204 CV",
-        "range": "460–516 km WLTP (ficha técnica)",
+        "range": "460–516 km WLTP",
         "rangeValue": 516,
         "accel": "8,6 s",
         "weightKg": 1940,
@@ -2027,7 +2031,7 @@ const carsData = [
         "battery": "65 kWh",
         "batteryType": "NMC (ref.)",
         "power": "313 CV",
-        "range": "466–514 km WLTP (ficha técnica)",
+        "range": "466–514 km WLTP",
         "accel": "5,6 s",
         "priceValue": 58150,
         "rangeValue": 514,
@@ -2137,7 +2141,9 @@ const carsData = [
       "https://configure.bmw.es/es_ES/configure/U11E/21HM/FKUMY,P0A96,S01EA,S0230,S02PA,S02VB,S02VF,S0428,S0478,S04GN,S04T3,S04T4,S04U9,S04V1,S0548,S05DM,S0654,S06AE,S06AF,S06AK,S06C4,S06WC,S0801,S0851,S0879,S08R9,S08TF,S08WQ,CTRLLIGHTSON",
       "https://www.bmw.es/content/bmw/marketES/bmw_es/es/coches-bmw/bmw-i/ix1/datos-tecnicos-bmw-ix1.html",
       "https://www.bmw.es/es/topics/accesorios-servicios/bmw-service/servicios-exclusivos-garantia-bmw.html"
-    ]
+    ],
+    "trimResearchNotes": [{"version":"eDrive20","field":"range","original":"460–516 km WLTP (ficha técnica)"},{"version":"xDrive30","field":"range","original":"466–514 km WLTP (ficha técnica)"}],
+    "warrantyResearchNotes": {"capacity":"Capacidad mínima del 70 % según condiciones de garantía de batería"}
   },
   {
     "id": 60,
@@ -2182,8 +2188,8 @@ const carsData = [
     ],
     "warranty": {
       "vehicle": "3 años de garantía oficial Audi para vehículos nuevos",
-      "battery": "8 años o 160.000 km (lo que ocurra primero), según condiciones de Audi España",
-      "capacity": "70 % mínimo de energía útil en 8 años / 160.000 km según condiciones Audi"
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 %"
     },
     "priceInfo": {
       "includesVat": true,
@@ -2367,7 +2373,8 @@ const carsData = [
       "https://www.audi.es/content/dam/nemo/es/servicios-cliente/garantias/Garantia_baterias_Audi-2024.pdf#page=2",
       "https://web-api.audi.com/dpu/v1/DE/de/pdf-ng?audicode=AX05RKDD#page=8",
       "https://fichasyprecios.motor.elpais.com/audi/a2-e-tron/"
-    ]
+    ],
+    "warrantyResearchNotes": {"battery":"8 años o 160.000 km (lo que ocurra primero), según condiciones de Audi España","capacity":"70 % mínimo de energía útil en 8 años / 160.000 km según condiciones Audi"}
   },
   {
     "id": 59,
@@ -2619,7 +2626,7 @@ const carsData = [
         "battery": "58 útiles / 61 brutos kWh",
         "batteryType": "LFP",
         "power": "190 CV",
-        "range": "413–484 km WLTP (catálogo)",
+        "range": "413–484 km WLTP",
         "rangeValue": 484,
         "accel": "8,0 s",
         "weightKg": 1899,
@@ -2632,7 +2639,7 @@ const carsData = [
         "battery": "79 útiles / 84 brutos kWh",
         "batteryType": "NMC",
         "power": "231 CV",
-        "range": "538–627 km WLTP (catálogo)",
+        "range": "538–627 km WLTP",
         "rangeValue": 627,
         "accel": "7,0 s",
         "weightKg": 1964,
@@ -2645,7 +2652,7 @@ const carsData = [
         "battery": "79 útiles / 84 brutos kWh",
         "batteryType": "NMC",
         "power": "326 CV",
-        "range": "552–631 km WLTP (catálogo)",
+        "range": "552–631 km WLTP",
         "rangeValue": 631,
         "accel": "5,6 s",
         "weightKg": 2004,
@@ -2718,7 +2725,8 @@ const carsData = [
       "https://www.cupra.com/content/dam/public/cupra-website/cars/born-2026/pdf/new-cupra-born-catalogue-october2026.pdf#page=33",
       "https://www.cupra.com/es-es/propietarios/garantias-de-coche",
       "https://www.cupra.com/es-es/ofertas/cupra-born-140kw-190cv-59kwh"
-    ]
+    ],
+    "trimResearchNotes": [{"version":"Born+ 58 kWh","field":"range","original":"413–484 km WLTP (catálogo)"},{"version":"Born Endurance 79 kWh","field":"range","original":"538–627 km WLTP (catálogo)"},{"version":"Born VZ 79 kWh","field":"range","original":"552–631 km WLTP (catálogo)"}]
   },
   {
     "id": 57,
@@ -3316,7 +3324,7 @@ const carsData = [
     "warranty": {
       "vehicle": "Hasta 8 años / 200.000 km (según condiciones Geely España)",
       "battery": "8 años / 200.000 km",
-      "capacity": "70 % mínimo de estado de salud (SoH) según garantía de Geely España",
+      "capacity": "70 %",
       "source": "https://www.geelyauto.es/propietarios"
     },
     "priceMin": 37490,
@@ -3458,7 +3466,8 @@ const carsData = [
         "https://www.datocms-assets.com/185491/1770213883-geely-auto-france-geely-e5-flyer.pdf#page=2",
         "https://www.geelyauto.es/offers/precio-e5"
       ]
-    }
+    },
+    "warrantyResearchNotes": {"capacity":"70 % mínimo de estado de salud (SoH) según garantía de Geely España"}
   },
   {
     "id": 53,
@@ -3469,7 +3478,7 @@ const carsData = [
     "warranty": {
       "vehicle": "Hasta 8 años / 200.000 km (según condiciones Geely España)",
       "battery": "8 años / 200.000 km",
-      "capacity": "70 % mínimo de estado de salud (SoH) según garantía de Geely España",
+      "capacity": "70 %",
       "source": "https://www.geelyauto.es/propietarios"
     },
     "priceMin": 20990,
@@ -3619,7 +3628,8 @@ const carsData = [
         "https://grupomgallego.com/coche-nuevo/geely-e2/"
       ]
     },
-    "weightKg": 1290
+    "weightKg": 1290,
+    "warrantyResearchNotes": {"capacity":"70 % mínimo de estado de salud (SoH) según garantía de Geely España"}
   },
   {
     "id": 52,
@@ -4899,10 +4909,11 @@ const carsData = [
       ]
     },
     "warranty": {
-      "vehicle": "3 años de garantía del fabricante; Citroën We Care hasta 8 años / 160.000 km para componentes esenciales, sujeto a mantenimiento oficial y condiciones del programa",
+      "vehicle": "3 años · We Care hasta 8 años / 160.000 km (condiciones)",
       "battery": "8 años / 160.000 km",
       "capacity": "70 %"
-    }
+    },
+    "warrantyResearchNotes": {"vehicle":"3 años de garantía del fabricante; Citroën We Care hasta 8 años / 160.000 km para componentes esenciales, sujeto a mantenimiento oficial y condiciones del programa"}
   },
   {
     "id": 46,
@@ -4961,7 +4972,7 @@ const carsData = [
         "battery": "52 kWh",
         "batteryType": "NMC",
         "power": "177 CV",
-        "range": "440 km WLTP (ficha Nissan Francia)",
+        "range": "440 km WLTP (ref. UE)",
         "priceValue": 38580,
         "price": "38.580 €",
         "rangeValue": 440,
@@ -4974,7 +4985,7 @@ const carsData = [
         "battery": "52 kWh",
         "batteryType": "NMC",
         "power": "177 CV",
-        "range": "Pendiente de dato WLTP específico",
+        "range": "Por confirmar",
         "priceValue": 42560,
         "price": "42.560 €",
         "rangeValue": null,
@@ -4986,7 +4997,7 @@ const carsData = [
         "battery": "52 kWh",
         "batteryType": "NMC",
         "power": "177 CV",
-        "range": "Pendiente de dato WLTP específico",
+        "range": "Por confirmar",
         "priceValue": 44480,
         "price": "44.480 €",
         "rangeValue": null,
@@ -5011,7 +5022,7 @@ const carsData = [
         "battery": "75 kWh",
         "batteryType": "NMC",
         "power": "218 CV",
-        "range": "605 km WLTP (ficha Nissan Francia)",
+        "range": "605 km WLTP (ref. UE)",
         "priceValue": 43580,
         "price": "43.580 €",
         "rangeValue": 605,
@@ -5024,7 +5035,7 @@ const carsData = [
         "battery": "75 kWh",
         "batteryType": "NMC",
         "power": "218 CV",
-        "range": "596 km WLTP (ficha Nissan Francia)",
+        "range": "596 km WLTP (ref. UE)",
         "priceValue": 46960,
         "price": "46.960 €",
         "rangeValue": 596,
@@ -5037,7 +5048,7 @@ const carsData = [
         "battery": "75 kWh",
         "batteryType": "NMC",
         "power": "218 CV",
-        "range": "585 km WLTP (ficha Nissan Francia)",
+        "range": "585 km WLTP (ref. UE)",
         "priceValue": 48880,
         "price": "48.880 €",
         "rangeValue": 585,
@@ -5060,9 +5071,9 @@ const carsData = [
       "v2l": true
     },
     "warranty": {
-      "vehicle": "3 años / 100.000 km; Nissan+ renovable hasta 10 años / 200.000 km para componentes cubiertos, con mantenimiento en red y condiciones",
-      "battery": "8 años / 160.000 km para pérdida gradual de capacidad de la batería de alto voltaje",
-      "capacity": "Umbral específico de capacidad no publicado en las condiciones españolas consultadas",
+      "vehicle": "3 años / 100.000 km · Nissan+ hasta 10 años / 200.000 km (condiciones)",
+      "battery": "8 años / 160.000 km",
+      "capacity": "No publicado",
       "source": "https://www.nissan.es/electrificacion/coches-electricos.html"
     },
     "colors": [
@@ -5140,7 +5151,9 @@ const carsData = [
       ]
     },
     "colorNotes": "Colores mostrados en la web oficial española de Nissan; varias configuraciones con techo negro. Disponibilidad por acabado.",
-    "weightKg": 1864
+    "weightKg": 1864,
+    "trimResearchNotes": [{"version":"Engage+ 52 kWh","field":"range","original":"440 km WLTP (ficha Nissan Francia)"},{"version":"Advance 52 kWh","field":"range","original":"Pendiente de dato WLTP específico"},{"version":"Evolve 52 kWh","field":"range","original":"Pendiente de dato WLTP específico"},{"version":"Engage+ 75 kWh","field":"range","original":"605 km WLTP (ficha Nissan Francia)"},{"version":"Advance 75 kWh","field":"range","original":"596 km WLTP (ficha Nissan Francia)"},{"version":"Evolve 75 kWh","field":"range","original":"585 km WLTP (ficha Nissan Francia)"}],
+    "warrantyResearchNotes": {"vehicle":"3 años / 100.000 km; Nissan+ renovable hasta 10 años / 200.000 km para componentes cubiertos, con mantenimiento en red y condiciones","battery":"8 años / 160.000 km para pérdida gradual de capacidad de la batería de alto voltaje","capacity":"Umbral específico de capacidad no publicado en las condiciones españolas consultadas"}
   },
   {
     "brand": "smart",
@@ -6263,7 +6276,7 @@ const carsData = [
         "battery": "55 kWh brutos / 51,7 útiles",
         "batteryType": "NMC",
         "power": "210 CV",
-        "range": "431–437 km WLTP (catálogo)",
+        "range": "431–437 km WLTP",
         "rangeValue": 437,
         "accel": "7,1 s",
         "charging": "105 kW CC / 11 kW CA; 24 min 10–80 %"
@@ -6275,7 +6288,7 @@ const carsData = [
         "battery": "55 kWh brutos / 51,7 útiles",
         "batteryType": "NMC",
         "power": "210 CV",
-        "range": "431–437 km WLTP (catálogo)",
+        "range": "431–437 km WLTP",
         "rangeValue": 437,
         "accel": "7,1 s",
         "charging": "105 kW CC / 11 kW CA; 24 min 10–80 %"
@@ -6287,7 +6300,7 @@ const carsData = [
         "battery": "55 kWh brutos / 51,7 útiles",
         "batteryType": "NMC",
         "power": "210 CV",
-        "range": "431–437 km WLTP (catálogo)",
+        "range": "431–437 km WLTP",
         "rangeValue": 437,
         "accel": "7,1 s",
         "charging": "105 kW CC / 11 kW CA; 24 min 10–80 %"
@@ -6382,7 +6395,8 @@ const carsData = [
         "hex": "#6C8066"
       }
     ],
-    "weightText": "1.543–1.637 kg (55 sin conductor); Sportline 1.602–1.712 kg CE"
+    "weightText": "1.543–1.637 kg (55 sin conductor); Sportline 1.602–1.712 kg CE",
+    "trimResearchNotes": [{"version":"Epiq 55 Urban · 210 CV","field":"range","original":"431–437 km WLTP (catálogo)"},{"version":"Epiq 55 Selection · 210 CV","field":"range","original":"431–437 km WLTP (catálogo)"},{"version":"Epiq 55 First Edition · 210 CV","field":"range","original":"431–437 km WLTP (catálogo)"}]
   },
   {
     "id": 39,
@@ -6887,7 +6901,7 @@ const carsData = [
         "batteryType": "NMC",
         "power": "325 CV",
         "accel": "5,3 s",
-        "range": "533 km WLTP (referencia MY27 de concesionario; catálogo MY26: 522 km)",
+        "range": "533 km WLTP (MY27, ref.)",
         "weightKg": 2075,
         "rangeValue": 533
       },
@@ -6944,7 +6958,8 @@ const carsData = [
       "https://www.grupodelasheras.com/coches/nuevos/kia/ev6/electrico/84kwh-168kw-rwd-long-range-gt-line/2025/1000536274/?ref_brand=kia%2F",
       "https://www.kia.com/content/dam/kwcms/kme/es/es/assets/contents/catalogos/EV6/Catalogo_EV6_MY26.pdf#page=23"
     ],
-    "weightKg": 1880
+    "weightKg": 1880,
+    "trimResearchNotes": [{"version":"GT-Line AWD 84 kWh","field":"range","original":"533 km WLTP (referencia MY27 de concesionario; catálogo MY26: 522 km)"}]
   },
   {
     "type": "SUV",
@@ -7394,9 +7409,9 @@ const carsData = [
       "v2l": true
     },
     "warranty": {
-      "vehicle": "3 años / 100.000 km; Nissan+ renovable hasta 10 años / 200.000 km para componentes cubiertos, con mantenimiento en red y condiciones",
-      "battery": "8 años / 160.000 km para pérdida gradual de capacidad de la batería de alto voltaje",
-      "capacity": "Umbral específico de capacidad no publicado en las condiciones españolas consultadas",
+      "vehicle": "3 años / 100.000 km · Nissan+ hasta 10 años / 200.000 km (condiciones)",
+      "battery": "8 años / 160.000 km",
+      "capacity": "No publicado",
       "source": "https://www.nissan.es/electrificacion/coches-electricos.html"
     },
     "trims": [
@@ -7407,7 +7422,7 @@ const carsData = [
         "battery": "40 kWh",
         "batteryType": "NMC",
         "power": "120 CV",
-        "range": "317 km WLTP (máximo según batería; catálogo ES)",
+        "range": "317 km WLTP (máx.)",
         "rangeValue": 317,
         "accel": "9,0 s",
         "charging": "80 kW CC · 11 kW CA"
@@ -7419,7 +7434,7 @@ const carsData = [
         "battery": "40 kWh",
         "batteryType": "NMC",
         "power": "120 CV",
-        "range": "317 km WLTP (máximo según batería; catálogo ES)",
+        "range": "317 km WLTP (máx.)",
         "rangeValue": 317,
         "accel": "9,0 s",
         "charging": "80 kW CC · 11 kW CA"
@@ -7431,7 +7446,7 @@ const carsData = [
         "battery": "52 kWh",
         "batteryType": "NMC",
         "power": "150 CV",
-        "range": "415 km WLTP (máximo según batería; catálogo ES)",
+        "range": "415 km WLTP (máx.)",
         "rangeValue": 415,
         "accel": "8,0 s",
         "charging": "100 kW CC · 11 kW CA"
@@ -7443,7 +7458,7 @@ const carsData = [
         "battery": "52 kWh",
         "batteryType": "NMC",
         "power": "150 CV",
-        "range": "415 km WLTP (máximo según batería; catálogo ES)",
+        "range": "415 km WLTP (máx.)",
         "rangeValue": 415,
         "accel": "8,0 s",
         "charging": "100 kW CC · 11 kW CA"
@@ -7559,7 +7574,9 @@ const carsData = [
       "https://www.nissan.es/electrificacion/coches-electricos.html",
       "https://www.nissan.es/propietarios/garantia-10-nissan.html"
     ],
-    "weightKg": 1377
+    "weightKg": 1377,
+    "trimResearchNotes": [{"version":"Acenta 40 kWh","field":"range","original":"317 km WLTP (máximo según batería; catálogo ES)"},{"version":"N-Connecta 40 kWh","field":"range","original":"317 km WLTP (máximo según batería; catálogo ES)"},{"version":"N-Connecta 52 kWh","field":"range","original":"415 km WLTP (máximo según batería; catálogo ES)"},{"version":"Tekna 52 kWh","field":"range","original":"415 km WLTP (máximo según batería; catálogo ES)"}],
+    "warrantyResearchNotes": {"vehicle":"3 años / 100.000 km; Nissan+ renovable hasta 10 años / 200.000 km para componentes cubiertos, con mantenimiento en red y condiciones","battery":"8 años / 160.000 km para pérdida gradual de capacidad de la batería de alto voltaje","capacity":"Umbral específico de capacidad no publicado en las condiciones españolas consultadas"}
   },
   {
     "id": 33,
@@ -7864,7 +7881,7 @@ const carsData = [
         "power": "113 CV",
         "rangeValue": 318,
         "range": "318 km WLTP",
-        "accel": "11,5 s (referencia 44 kWh)",
+        "accel": "11,5 s (ref. 44 kWh)",
         "charging": "100 kW CC · 20–80 % en 27 min"
       },
       {
@@ -7876,7 +7893,7 @@ const carsData = [
         "power": "113 CV",
         "rangeValue": 326,
         "range": "326 km WLTP",
-        "accel": "11,5 s (referencia 44 kWh)",
+        "accel": "11,5 s (ref. 44 kWh)",
         "charging": "100 kW CC · 20–80 % en 27 min"
       },
       {
@@ -7888,7 +7905,7 @@ const carsData = [
         "power": "113 CV",
         "rangeValue": 326,
         "range": "326 km WLTP",
-        "accel": "11,5 s (referencia 44 kWh)",
+        "accel": "11,5 s (ref. 44 kWh)",
         "charging": "100 kW CC · 20–80 % en 27 min"
       },
       {
@@ -7978,7 +7995,8 @@ const carsData = [
       "https://www.fiat.es/omni/configurador",
       "https://www.fiat.es/content/dam/fiat2023/cross/models/grande-panda-electric/model/trim-comparison/es/FIAT_Grande_PandaBEV_Comparativa-Acabados.pdf",
       "https://www.fiat.es/mundo-fiat/noticias-y-eventos/gran-panda-a-la-conquista-del-segmento-b"
-    ]
+    ],
+    "trimResearchNotes": [{"version":"Pop","field":"accel","original":"11,5 s (referencia 44 kWh)"},{"version":"Icon","field":"accel","original":"11,5 s (referencia 44 kWh)"},{"version":"Business","field":"accel","original":"11,5 s (referencia 44 kWh)"}]
   },
   {
     "id": 31,
@@ -8955,7 +8973,7 @@ const carsData = [
         "battery": "81,4 kWh",
         "batteryType": "NMC",
         "power": "204 CV",
-        "range": "633 km WLTP (referencia de gama; catálogo MY26: 632/623 según llanta)",
+        "range": "633 km WLTP (ref.)",
         "rangeValue": 633,
         "accel": "7,7 s",
         "weightKg": 1825
@@ -8967,7 +8985,7 @@ const carsData = [
         "battery": "81,4 kWh",
         "batteryType": "NMC",
         "power": "204 CV",
-        "range": "612–616 km WLTP (según fuente y llanta)",
+        "range": "612–616 km WLTP",
         "rangeValue": 612,
         "accel": "7,8 s",
         "weightKg": 1839
@@ -9042,7 +9060,8 @@ const carsData = [
       "https://www.kia.com/content/dam/kwcms/kme/at/de/assets/contents/utility/Pricelist/aktuell/Kia-Pricelist-EV4_MY27.pdf#page=10",
       "https://kwp2.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/battery_info/battery_info.pdf#page=1"
     ],
-    "weightKg": 1740
+    "weightKg": 1740,
+    "trimResearchNotes": [{"version":"Earth Launch Edition 81,4 kWh","field":"range","original":"633 km WLTP (referencia de gama; catálogo MY26: 632/623 según llanta)"},{"version":"GT-Line 81,4 kWh","field":"range","original":"612–616 km WLTP (según fuente y llanta)"}]
   },
   {
     "id": 25,
@@ -11680,7 +11699,7 @@ const carsData = [
         "battery": "49 kWh",
         "batteryType": "NMC",
         "power": "84,5 kW (115 CV)",
-        "range": "360–370 km WLTP (gama 49 kWh; cifra por acabado pendiente)",
+        "range": "360–370 km WLTP (gama)",
         "rangeValue": 360,
         "accel": "10,6 s",
         "seats": 4
@@ -11692,7 +11711,7 @@ const carsData = [
         "battery": "49 kWh",
         "batteryType": "NMC",
         "power": "84,5 kW (115 CV)",
-        "range": "360–370 km WLTP (gama 49 kWh; cifra por acabado pendiente)",
+        "range": "360–370 km WLTP (gama)",
         "rangeValue": 360,
         "accel": "10,6 s",
         "seats": 4
@@ -11704,7 +11723,7 @@ const carsData = [
         "battery": "49 kWh",
         "batteryType": "NMC",
         "power": "84,5 kW (115 CV)",
-        "range": "360–370 km WLTP (gama 49 kWh; cifra por acabado pendiente)",
+        "range": "360–370 km WLTP (gama)",
         "rangeValue": 360,
         "accel": "10,6 s",
         "seats": 4
@@ -11716,7 +11735,7 @@ const carsData = [
         "battery": "49 kWh",
         "batteryType": "NMC",
         "power": "84,5 kW (115 CV)",
-        "range": "360–370 km WLTP (gama 49 kWh; cifra por acabado pendiente)",
+        "range": "360–370 km WLTP (gama)",
         "rangeValue": 360,
         "accel": "10,6 s",
         "seats": 4
@@ -11788,7 +11807,8 @@ const carsData = [
     "sources": [
       "https://www.hyundai.com/es/es/modelos/inster/configurador.html#/powertrain",
       "https://www.hyundai.com/es/es/modelos/inster.html"
-    ]
+    ],
+    "trimResearchNotes": [{"version":"TECNO MY27 49 kWh","field":"range","original":"360–370 km WLTP (gama 49 kWh; cifra por acabado pendiente)"},{"version":"LOUNGE MY27 49 kWh","field":"range","original":"360–370 km WLTP (gama 49 kWh; cifra por acabado pendiente)"},{"version":"TECNO CROSS MY27 49 kWh","field":"range","original":"360–370 km WLTP (gama 49 kWh; cifra por acabado pendiente)"},{"version":"TECNO CROSS MY27 V2X 49 kWh","field":"range","original":"360–370 km WLTP (gama 49 kWh; cifra por acabado pendiente)"}]
   },
   {
     "id": 5,
@@ -12755,7 +12775,7 @@ const carsData = [
     "warranty": {
       "vehicle": "5 años / 120.000 km (ampliación opcional a 7 años / 160.000 km)",
       "battery": "8 años / 160.000 km",
-      "capacity": "70 % según garantía oficial XPENG Francia; confirmar condiciones específicas de España",
+      "capacity": "70 % (España por confirmar)",
       "source": "https://www.xpeng-auto.es/g6"
     },
     "chargingInfo": {
@@ -12887,7 +12907,8 @@ const carsData = [
       "https://s-cdn.xpeng.com/commoncms/prod/2026-11-11/a6130a4e376b4711806b741f07b2f4ca.pdf#page=1",
       "https://www.xpeng.com/news/0197f776723197e8d9368a02811e0074"
     ],
-    "weightKg": 2065
+    "weightKg": 2065,
+    "warrantyResearchNotes": {"capacity":"70 % según garantía oficial XPENG Francia; confirmar condiciones específicas de España"}
   },
   {
     "id": 11,
@@ -13319,7 +13340,7 @@ const carsData = [
         "priceValue": null,
         "battery": "103,36 kWh",
         "batteryType": "LFP",
-        "power": "313 CV (referencia internacional)",
+        "power": "313 CV (ref. internacional)",
         "range": "520 km WLTC (Singapur/Australia)",
         "rangeValue": null,
         "accel": "9,5 s",
@@ -13332,7 +13353,7 @@ const carsData = [
         "priceValue": null,
         "battery": "103,36 kWh",
         "batteryType": "LFP",
-        "power": "374 CV (referencia internacional)",
+        "power": "374 CV (ref. internacional)",
         "range": "480 km WLTC (Singapur/Australia)",
         "rangeValue": null,
         "accel": "6,9 s",
@@ -13404,7 +13425,8 @@ const carsData = [
       "https://www.denza.com/es/configurador/d9",
       "https://www.denza.com/sg/save-config",
       "https://www.denza.com/material/__CN/denza-site/au/spec-sheet/MY26_DENZAD9_SpecSheetAU_260922.pdf#page=8"
-    ]
+    ],
+    "trimResearchNotes": [{"version":"ELITE FWD (mercados asiáticos)","field":"power","original":"313 CV (referencia internacional)"},{"version":"GRANDEUR AWD (mercados asiáticos)","field":"power","original":"374 CV (referencia internacional)"}]
   },
   {
     "brand": "Kia",
@@ -13716,7 +13738,7 @@ const carsData = [
     "warranty": {
       "vehicle": "6 años / 150.000 km (según condiciones de Mazda España)",
       "battery": "8 años / 160.000 km",
-      "capacity": "70 % de la capacidad original durante 8 años / 160.000 km, según condiciones Mazda España",
+      "capacity": "70 %",
       "source": "https://media-assets.mazda.eu/raw/upload/mazdaes/globalassets/owners/warranty/wib-spain_c605-81-25j17b.pdf#page=13"
     },
     "trims": [
@@ -13826,7 +13848,8 @@ const carsData = [
         "https://es.mazda-press.com/news/2026/plan_mazda-plus/"
       ]
     },
-    "weightKg": 2090
+    "weightKg": 2090,
+    "warrantyResearchNotes": {"capacity":"70 % de la capacidad original durante 8 años / 160.000 km, según condiciones Mazda España"}
   },
   {
     "id": 72,
@@ -13882,7 +13905,7 @@ const carsData = [
     "warranty": {
       "vehicle": "6 años / 150.000 km (según condiciones de Mazda España)",
       "battery": "8 años / 160.000 km",
-      "capacity": "70 % de la capacidad original durante 8 años / 160.000 km, según condiciones Mazda España",
+      "capacity": "70 %",
       "source": "https://media-assets.mazda.eu/raw/upload/mazdaes/globalassets/owners/warranty/wib-spain_c605-81-25j17b.pdf#page=13"
     },
     "trims": [
@@ -13968,7 +13991,8 @@ const carsData = [
         "https://es.mazda-press.com/news/2026/plan_mazda-plus/"
       ]
     },
-    "weightKg": 2130
+    "weightKg": 2130,
+    "warrantyResearchNotes": {"capacity":"70 % de la capacidad original durante 8 años / 160.000 km, según condiciones Mazda España"}
   },
   {
     "id": 73,
@@ -14031,7 +14055,7 @@ const carsData = [
         "price": "Pendiente (ref. anterior 42.000 €)",
         "priceValue": null,
         "battery": "73,1 kWh",
-        "power": "227 CV anunciados (versión exacta pendiente)",
+        "power": "227 CV (anunciados)",
         "range": "550 km (máximo anunciado de gama)",
         "rangeValue": 550,
         "accel": "Por confirmar",
@@ -14114,7 +14138,8 @@ const carsData = [
         "https://www.subaru.es/finance/multiopcion",
         "https://www.subaru.eu/docs/default-source/media-documents-gallery/26my-bev-press-release_final.pdf#page=2"
       ]
-    }
+    },
+    "trimResearchNotes": [{"version":"Field 4x2","field":"power","original":"227 CV anunciados (versión exacta pendiente)"}]
   },
   {
     "id": 74,
@@ -14169,7 +14194,7 @@ const carsData = [
     "warranty": {
       "vehicle": "3 años / 100.000 km de fábrica; hasta 15 años / 250.000 km con Lexus Relax, sujeto a revisiones oficiales",
       "battery": "8 años / 160.000 km de fábrica; hasta 10 años / 1.000.000 km con programa de mantenimiento oficial, sujeto a condiciones",
-      "capacity": "Capacidad mínima garantizada del 70 % durante la garantía de batería, según condiciones Lexus"
+      "capacity": "70 %"
     },
     "trims": [
       {
@@ -14360,7 +14385,8 @@ const carsData = [
       "https://www.lexusauto.es/modelos/rz/acabados",
       "https://www.lexusauto.es/content/dam/lexus/nmsc/spain/catalogos/Catalogo_RZ_MY26_Equipamiento.pdf#page=4",
       "https://www.lexusauto.es/propietarios/garantia/garantia-del-fabricante"
-    ]
+    ],
+    "warrantyResearchNotes": {"capacity":"Capacidad mínima garantizada del 70 % durante la garantía de batería, según condiciones Lexus"}
   },
   {
     "id": 75,
@@ -14625,7 +14651,7 @@ const carsData = [
     "warranty": {
       "vehicle": "3 años (confirmar condiciones Abarth España)",
       "battery": "8 años o 160.000 km (lo que ocurra primero)",
-      "capacity": "Umbral mínimo de capacidad no confirmado en las fuentes facilitadas"
+      "capacity": "Por confirmar"
     },
     "trims": [
       {
@@ -14694,7 +14720,8 @@ const carsData = [
     "weightKg": 1625,
     "sources": [
       "https://www.abarth.es/omni/configurador"
-    ]
+    ],
+    "warrantyResearchNotes": {"capacity":"Umbral mínimo de capacidad no confirmado en las fuentes facilitadas"}
   },
   {
     "id": 77,
@@ -14900,9 +14927,9 @@ const carsData = [
       "connector": "CCS2"
     },
     "warranty": {
-      "vehicle": "3 años de garantía contractual. DS Serenity: hasta 8 años o 160.000 km para componentes cubiertos, realizando las revisiones prescritas en la red oficial.",
+      "vehicle": "3 años · DS Serenity hasta 8 años / 160.000 km (condiciones)",
       "battery": "8 años / 160.000 km",
-      "capacity": "70 % según condiciones generales DS; consultar contrato específico",
+      "capacity": "70 % (por confirmar)",
       "source": "https://www.dsautomobiles.es/electricos-hibridos/100-electricos.html"
     },
     "trims": [
@@ -15027,7 +15054,8 @@ const carsData = [
       "https://www.dsautomobiles.es/electricos-hibridos/100-electricos.html",
       "https://www.dsautomobiles.es/universo-ds/electricos-e-hibridos/faq.html",
       "https://store.dsautomobiles.es/selector/configurable/no8-berlina-5-puertas?channel=b2c"
-    ]
+    ],
+    "warrantyResearchNotes": {"vehicle":"3 años de garantía contractual. DS Serenity: hasta 8 años o 160.000 km para componentes cubiertos, realizando las revisiones prescritas en la red oficial.","capacity":"70 % según condiciones generales DS; consultar contrato específico"}
   },
   {
     "id": 79,
@@ -15616,9 +15644,9 @@ const carsData = [
       "connector": "CCS2"
     },
     "warranty": {
-      "vehicle": "3 años de garantía del fabricante; DS Serenity ampliable a 8 años / 160.000 km con condiciones.",
+      "vehicle": "3 años · DS Serenity hasta 8 años / 160.000 km (condiciones)",
       "battery": "8 años / 160.000 km según DS España",
-      "capacity": "70 % según condiciones generales para la mayoría de eléctricos DS; confirmar condiciones específicas del vehículo",
+      "capacity": "70 % (por confirmar)",
       "source": "https://www.dsautomobiles.es/electricos-hibridos/100-electricos.html"
     },
     "trims": [
@@ -15751,7 +15779,8 @@ const carsData = [
       "https://www.dsautomobiles.es/modelos/ds3/electrico.html",
       "https://www.dsautomobiles.es/electricos-hibridos/100-electricos.html",
       "https://www.dsautomobiles.es/propietarios/mantenimiento/mantenimiento-electrico.html"
-    ]
+    ],
+    "warrantyResearchNotes": {"vehicle":"3 años de garantía del fabricante; DS Serenity ampliable a 8 años / 160.000 km con condiciones.","capacity":"70 % según condiciones generales para la mayoría de eléctricos DS; confirmar condiciones específicas del vehículo"}
   },
   {
     "id": 83,
@@ -16083,7 +16112,7 @@ const carsData = [
     "warranty": {
       "vehicle": "5 años / 120.000 km (ampliación opcional a 7 años / 160.000 km)",
       "battery": "8 años / 160.000 km",
-      "capacity": "70 % según garantía oficial XPENG Francia; confirmar condiciones específicas de España",
+      "capacity": "70 % (España por confirmar)",
       "source": "https://www.xpeng-auto.es/g9"
     },
     "trims": [
@@ -16203,7 +16232,8 @@ const carsData = [
       "https://www.xpeng.com/fr/service",
       "https://store.xpeng.com/fr/configurator/NEW_G9"
     ],
-    "weightKg": 2235
+    "weightKg": 2235,
+    "warrantyResearchNotes": {"capacity":"70 % según garantía oficial XPENG Francia; confirmar condiciones específicas de España"}
   },
   {
     "id": 86,
@@ -16255,7 +16285,7 @@ const carsData = [
     "warranty": {
       "vehicle": "5 años / 120.000 km (ampliación opcional a 7 años / 160.000 km)",
       "battery": "8 años / 160.000 km",
-      "capacity": "70 % según garantía oficial XPENG Francia; confirmar condiciones específicas de España",
+      "capacity": "70 % (España por confirmar)",
       "source": "https://www.xpeng-auto.es/p7"
     },
     "trims": [
@@ -16354,7 +16384,8 @@ const carsData = [
       "https://www.xpeng.com/fr/service",
       "https://s-cdn.xpeng.com/commoncms/prod/2026-11-06/103da1d9faea4257ba5bb6e6647b5f4f.pdf?name=Austria_P7%2B_TechSpecs_112026#page=2",
       "https://www.xpeng.com/pressroom/news/019bd2c886339bc16cb78a028c710048"
-    ]
+    ],
+    "warrantyResearchNotes": {"capacity":"70 % según garantía oficial XPENG Francia; confirmar condiciones específicas de España"}
   },
   {
     "id": 87,
@@ -17254,7 +17285,7 @@ const carsData = [
         "battery": "92 kWh",
         "batteryType": "NMC",
         "power": "333 CV",
-        "range": "564 km WLTP (referencia)",
+        "range": "564 km WLTP (ref.)",
         "rangeValue": 564,
         "accel": "6,8 s",
         "charging": "310 kW CC · 11 kW CA",
@@ -17267,7 +17298,7 @@ const carsData = [
         "battery": "106 kWh",
         "batteryType": "NMC",
         "power": "456 CV",
-        "range": "617 km WLTP (referencia)",
+        "range": "617 km WLTP (ref.)",
         "rangeValue": 617,
         "accel": "5,5 s",
         "charging": "350 kW CC · 11 kW CA",
@@ -17280,7 +17311,7 @@ const carsData = [
         "battery": "106 kWh",
         "batteryType": "NMC",
         "power": "680 CV",
-        "range": "617 km WLTP (referencia)",
+        "range": "617 km WLTP (ref.)",
         "rangeValue": 617,
         "accel": "4,2 s",
         "charging": "350 kW CC · 11 kW CA",
@@ -17319,7 +17350,7 @@ const carsData = [
         "battery": "106 kWh",
         "batteryType": "NMC",
         "power": "456 CV",
-        "range": "607 km WLTP (referencia)",
+        "range": "607 km WLTP (ref.)",
         "rangeValue": 607,
         "accel": "5,5 s",
         "charging": "350 kW CC · 11 kW CA",
@@ -17345,7 +17376,7 @@ const carsData = [
         "battery": "106 kWh",
         "batteryType": "NMC",
         "power": "456 CV",
-        "range": "607 km WLTP (referencia)",
+        "range": "607 km WLTP (ref.)",
         "rangeValue": 607,
         "accel": "5,5 s",
         "charging": "350 kW CC · 11 kW CA",
@@ -17434,7 +17465,8 @@ const carsData = [
       "https://www.volvocars.com/es/cars/ex90-electric/specifications/",
       "https://www.volvocars.com/es/cars/electrification/battery/",
       "https://www.volvocars.com/es/l/service-maintenance/ownership-benefits/"
-    ]
+    ],
+    "trimResearchNotes": [{"version":"Plus Single Motor","field":"range","original":"564 km WLTP (referencia)"},{"version":"Plus Twin Motor","field":"range","original":"617 km WLTP (referencia)"},{"version":"Plus Twin Motor Performance","field":"range","original":"617 km WLTP (referencia)"},{"version":"Black Edition Plus Twin Motor","field":"range","original":"607 km WLTP (referencia)"},{"version":"Black Edition Ultra Twin Motor","field":"range","original":"607 km WLTP (referencia)"}]
   },
   {
     "id": 91,
@@ -17939,7 +17971,7 @@ const carsData = [
         "price": "61.498 €",
         "rangeValue": 527,
         "range": "527 km WLTP",
-        "battery": "79 kWh útiles (referencia)",
+        "battery": "79 kWh útiles (ref.)",
         "batteryType": "NMC",
         "power": "340 CV",
         "accel": "5,4 s",
@@ -18016,7 +18048,8 @@ const carsData = [
     "dataStatus": {
       "checkedAt": "23/12/2026",
       "status": "No aparece entre los modelos configurables de fábrica en Volkswagen España (23/12/2026). No implica descatalogación; confirmar stock, tarifas vigentes, colores y equipamiento. Autonomías y prestaciones corresponden a las versiones de referencia."
-    }
+    },
+    "trimResearchNotes": [{"version":"GTX","field":"battery","original":"79 kWh útiles (referencia)"}]
   },
   {
     "id": 94,
@@ -18581,13 +18614,14 @@ const carsData = [
       "connector": "CCS2"
     },
     "warranty": {
-      "vehicle": "3 años de garantía legal para consumidores en España. Citroën We Care hasta 8 años / 160.000 km, sujeto al mantenimiento y a las condiciones del programa.",
+      "vehicle": "3 años · We Care hasta 8 años / 160.000 km (condiciones)",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de capacidad",
       "source": "https://www.citroen.es/posventa/citroen-we-care.html"
     },
     "colorAvailability": "Colores del configurador español. La disponibilidad depende del acabado.",
-    "frunkText": "Sin maletero delantero"
+    "frunkText": "Sin maletero delantero",
+    "warrantyResearchNotes": {"vehicle":"3 años de garantía legal para consumidores en España. Citroën We Care hasta 8 años / 160.000 km, sujeto al mantenimiento y a las condiciones del programa."}
   },
   {
     "id": 97,
@@ -18769,12 +18803,13 @@ const carsData = [
       "connector": "CCS2"
     },
     "warranty": {
-      "vehicle": "3 años de garantía legal para consumidores en España. Citroën We Care hasta 8 años / 160.000 km, sujeto al mantenimiento y a las condiciones del programa.",
+      "vehicle": "3 años · We Care hasta 8 años / 160.000 km (condiciones)",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de capacidad",
       "source": "https://www.citroen.es/posventa/citroen-we-care.html"
     },
-    "colorAvailability": "Colores del configurador español. La disponibilidad depende del acabado."
+    "colorAvailability": "Colores del configurador español. La disponibilidad depende del acabado.",
+    "warrantyResearchNotes": {"vehicle":"3 años de garantía legal para consumidores en España. Citroën We Care hasta 8 años / 160.000 km, sujeto al mantenimiento y a las condiciones del programa."}
   },
   {
     "id": 98,
@@ -18986,12 +19021,13 @@ const carsData = [
       "connector": "CCS2"
     },
     "warranty": {
-      "vehicle": "3 años de garantía legal para consumidores en España. Citroën We Care hasta 8 años / 160.000 km, sujeto al mantenimiento y a las condiciones del programa.",
+      "vehicle": "3 años · We Care hasta 8 años / 160.000 km (condiciones)",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de capacidad",
       "source": "https://www.citroen.es/posventa/citroen-we-care.html"
     },
-    "colorAvailability": "Colores del configurador español. La disponibilidad depende del acabado."
+    "colorAvailability": "Colores del configurador español. La disponibilidad depende del acabado.",
+    "warrantyResearchNotes": {"vehicle":"3 años de garantía legal para consumidores en España. Citroën We Care hasta 8 años / 160.000 km, sujeto al mantenimiento y a las condiciones del programa."}
   },
   {
     "id": 99,
@@ -19035,7 +19071,7 @@ const carsData = [
         "battery": "49 kWh (50 kWh denominación comercial)",
         "batteryType": "NMC811",
         "power": "136 CV (100 kW)",
-        "range": "220 km WLTP (Store; ficha 219)",
+        "range": "220 km WLTP",
         "rangeValue": 220,
         "weightKg": 1952,
         "accel": "13,1 s",
@@ -19048,7 +19084,7 @@ const carsData = [
         "battery": "75 kWh",
         "batteryType": "NMC622",
         "power": "136 CV (100 kW)",
-        "range": "346 km WLTP (Store; ficha 345)",
+        "range": "346 km WLTP",
         "rangeValue": 346,
         "weightKg": 2136,
         "accel": "14,3 s",
@@ -19168,7 +19204,7 @@ const carsData = [
     "weightKg": 1952,
     "frunkText": "Sin maletero delantero",
     "warranty": {
-      "vehicle": "3 años de garantía legal para consumidores en España. Citroën We Care hasta 8 años / 160.000 km, sujeto al mantenimiento y a las condiciones del programa.",
+      "vehicle": "3 años · We Care hasta 8 años / 160.000 km (condiciones)",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de capacidad",
       "source": "https://www.citroen.es/posventa/citroen-we-care.html"
@@ -19183,7 +19219,9 @@ const carsData = [
       "acMax": "11 kW trifásica",
       "connector": "CCS2"
     },
-    "colorAvailability": "Colores anunciados por Citroën España, sujetos a disponibilidad."
+    "colorAvailability": "Colores anunciados por Citroën España, sujetos a disponibilidad.",
+    "trimResearchNotes": [{"version":"PLUS M · 50 kWh","field":"range","original":"220 km WLTP (Store; ficha 219)"},{"version":"PLUS M · 75 kWh","field":"range","original":"346 km WLTP (Store; ficha 345)"}],
+    "warrantyResearchNotes": {"vehicle":"3 años de garantía legal para consumidores en España. Citroën We Care hasta 8 años / 160.000 km, sujeto al mantenimiento y a las condiciones del programa."}
   },
   {
     "id": 100,
@@ -19380,7 +19418,7 @@ const carsData = [
     "batteryType": "LFP (50 kWh) · 42 kWh por confirmar",
     "frunkText": "Sin maletero delantero",
     "warranty": {
-      "vehicle": "3 años de garantía legal para consumidores en España. Citroën We Care hasta 8 años / 160.000 km, sujeto al mantenimiento y a las condiciones del programa.",
+      "vehicle": "3 años · We Care hasta 8 años / 160.000 km (condiciones)",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de capacidad",
       "source": "https://www.citroen.es/posventa/citroen-we-care.html"
@@ -19400,7 +19438,8 @@ const carsData = [
     "cargoVolumeM3": "3,3–4,4",
     "cargoVolumeLitres": "3.300–4.400 L (furgón)",
     "payloadKgMax": 745,
-    "cargoLengthMm": 3440
+    "cargoLengthMm": 3440,
+    "warrantyResearchNotes": {"vehicle":"3 años de garantía legal para consumidores en España. Citroën We Care hasta 8 años / 160.000 km, sujeto al mantenimiento y a las condiciones del programa."}
   },
   {
     "id": 101,
@@ -19535,7 +19574,7 @@ const carsData = [
       },
       {
         "name": "Furgón M · 49 kWh · PLUS",
-        "price": "Precio por acabado pendiente",
+        "price": "Por confirmar",
         "priceValue": null,
         "battery": "49 kWh brutos · 42 kWh útiles",
         "batteryType": "NMC811",
@@ -19551,7 +19590,7 @@ const carsData = [
       },
       {
         "name": "Furgón XL · 49 kWh · PLUS",
-        "price": "Precio por acabado pendiente",
+        "price": "Por confirmar",
         "priceValue": null,
         "battery": "49 kWh brutos · 42 kWh útiles",
         "batteryType": "NMC811",
@@ -19567,7 +19606,7 @@ const carsData = [
       },
       {
         "name": "Furgón M · 75 kWh · PLUS",
-        "price": "Precio por acabado pendiente",
+        "price": "Por confirmar",
         "priceValue": null,
         "battery": "75 kWh brutos · 69 kWh útiles",
         "batteryType": "NMC622",
@@ -19583,7 +19622,7 @@ const carsData = [
       },
       {
         "name": "Furgón XL · 75 kWh · PLUS",
-        "price": "Precio por acabado pendiente",
+        "price": "Por confirmar",
         "priceValue": null,
         "battery": "75 kWh brutos · 69 kWh útiles",
         "batteryType": "NMC622",
@@ -19599,7 +19638,7 @@ const carsData = [
       },
       {
         "name": "Doble cabina fija M · 75 kWh · PLUS",
-        "price": "Precio por acabado pendiente",
+        "price": "Por confirmar",
         "priceValue": null,
         "battery": "75 kWh brutos · 69 kWh útiles",
         "batteryType": "NMC622",
@@ -19615,7 +19654,7 @@ const carsData = [
       },
       {
         "name": "Furgón M · 49 kWh · MAX",
-        "price": "Precio por acabado pendiente",
+        "price": "Por confirmar",
         "priceValue": null,
         "battery": "49 kWh brutos · 42 kWh útiles",
         "batteryType": "NMC811",
@@ -19631,7 +19670,7 @@ const carsData = [
       },
       {
         "name": "Furgón XL · 49 kWh · MAX",
-        "price": "Precio por acabado pendiente",
+        "price": "Por confirmar",
         "priceValue": null,
         "battery": "49 kWh brutos · 42 kWh útiles",
         "batteryType": "NMC811",
@@ -19647,7 +19686,7 @@ const carsData = [
       },
       {
         "name": "Furgón M · 75 kWh · MAX",
-        "price": "Precio por acabado pendiente",
+        "price": "Por confirmar",
         "priceValue": null,
         "battery": "75 kWh brutos · 69 kWh útiles",
         "batteryType": "NMC622",
@@ -19663,7 +19702,7 @@ const carsData = [
       },
       {
         "name": "Furgón XL · 75 kWh · MAX",
-        "price": "Precio por acabado pendiente",
+        "price": "Por confirmar",
         "priceValue": null,
         "battery": "75 kWh brutos · 69 kWh útiles",
         "batteryType": "NMC622",
@@ -19679,7 +19718,7 @@ const carsData = [
       },
       {
         "name": "Doble cabina fija M · 75 kWh · MAX",
-        "price": "Precio por acabado pendiente",
+        "price": "Por confirmar",
         "priceValue": null,
         "battery": "75 kWh brutos · 69 kWh útiles",
         "batteryType": "NMC622",
@@ -19750,7 +19789,7 @@ const carsData = [
     "batteryType": "NMC",
     "frunkText": "Sin maletero delantero",
     "warranty": {
-      "vehicle": "3 años de garantía legal para consumidores en España. Citroën We Care hasta 8 años / 160.000 km, sujeto al mantenimiento y a las condiciones del programa.",
+      "vehicle": "3 años · We Care hasta 8 años / 160.000 km (condiciones)",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de capacidad",
       "source": "https://www.citroen.es/posventa/citroen-we-care.html"
@@ -19770,7 +19809,9 @@ const carsData = [
     "cargoVolumeM3": "5,3–6,6",
     "cargoVolumeLitres": "5.300–6.600 L (furgón)",
     "payloadKgMax": 903,
-    "cargoLengthMm": 4024
+    "cargoLengthMm": 4024,
+    "trimResearchNotes": [{"version":"Furgón M · 49 kWh · PLUS","field":"price","original":"Precio por acabado pendiente"},{"version":"Furgón XL · 49 kWh · PLUS","field":"price","original":"Precio por acabado pendiente"},{"version":"Furgón M · 75 kWh · PLUS","field":"price","original":"Precio por acabado pendiente"},{"version":"Furgón XL · 75 kWh · PLUS","field":"price","original":"Precio por acabado pendiente"},{"version":"Doble cabina fija M · 75 kWh · PLUS","field":"price","original":"Precio por acabado pendiente"},{"version":"Furgón M · 49 kWh · MAX","field":"price","original":"Precio por acabado pendiente"},{"version":"Furgón XL · 49 kWh · MAX","field":"price","original":"Precio por acabado pendiente"},{"version":"Furgón M · 75 kWh · MAX","field":"price","original":"Precio por acabado pendiente"},{"version":"Furgón XL · 75 kWh · MAX","field":"price","original":"Precio por acabado pendiente"},{"version":"Doble cabina fija M · 75 kWh · MAX","field":"price","original":"Precio por acabado pendiente"}],
+    "warrantyResearchNotes": {"vehicle":"3 años de garantía legal para consumidores en España. Citroën We Care hasta 8 años / 160.000 km, sujeto al mantenimiento y a las condiciones del programa."}
   },
   {
     "id": 102,
@@ -19883,7 +19924,7 @@ const carsData = [
         "battery": "110 kWh",
         "batteryType": "NMC",
         "power": "270 CV (200 kW)",
-        "range": "260 km WLTP (ficha técnica)",
+        "range": "260 km WLTP",
         "rangeValue": 260,
         "weightKg": 2555,
         "charging": "150 kW CC · 0–80 % en 55 min · 22 kW CA",
@@ -19897,7 +19938,7 @@ const carsData = [
         "battery": "110 kWh",
         "batteryType": "NMC",
         "power": "270 CV (200 kW)",
-        "range": "260 km WLTP (ficha técnica)",
+        "range": "260 km WLTP",
         "rangeValue": 260,
         "weightKg": 2570,
         "charging": "150 kW CC · 0–80 % en 55 min · 22 kW CA",
@@ -19911,7 +19952,7 @@ const carsData = [
         "battery": "110 kWh",
         "batteryType": "NMC",
         "power": "270 CV (200 kW)",
-        "range": "292 km WLTP (ficha técnica)",
+        "range": "292 km WLTP",
         "rangeValue": 292,
         "weightKg": 2555,
         "charging": "150 kW CC · 0–80 % en 55 min · 22 kW CA",
@@ -19925,7 +19966,7 @@ const carsData = [
         "battery": "110 kWh",
         "batteryType": "NMC",
         "power": "270 CV (200 kW)",
-        "range": "292 km WLTP (ficha técnica)",
+        "range": "292 km WLTP",
         "rangeValue": 292,
         "weightKg": 2570,
         "charging": "150 kW CC · 0–80 % en 55 min · 22 kW CA",
@@ -19939,7 +19980,7 @@ const carsData = [
         "battery": "110 kWh",
         "batteryType": "NMC",
         "power": "270 CV (200 kW)",
-        "range": "304 km WLTP (ficha técnica)",
+        "range": "304 km WLTP",
         "rangeValue": 304,
         "weightKg": 2795,
         "charging": "150 kW CC · 0–80 % en 55 min · 22 kW CA",
@@ -20003,7 +20044,7 @@ const carsData = [
     "batteryType": "NMC",
     "frunkText": "Sin maletero delantero",
     "warranty": {
-      "vehicle": "3 años de garantía legal para consumidores en España. Citroën We Care hasta 8 años / 160.000 km, sujeto al mantenimiento y a las condiciones del programa.",
+      "vehicle": "3 años · We Care hasta 8 años / 160.000 km (condiciones)",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de capacidad",
       "source": "https://www.citroen.es/posventa/citroen-we-care.html"
@@ -20023,7 +20064,9 @@ const carsData = [
     "cargoVolumeM3": "13–17",
     "cargoVolumeLitres": "13.000–17.000 L (furgón)",
     "cargoLengthMm": 4070,
-    "payloadKgMax": 1770
+    "payloadKgMax": 1770,
+    "trimResearchNotes": [{"version":"Chasis cabina L3 H1 · 3,5 t","field":"range","original":"260 km WLTP (ficha técnica)"},{"version":"Chasis cabina L4 H1 · 3,5 t","field":"range","original":"260 km WLTP (ficha técnica)"},{"version":"Chasis cabina L3 H1 · 4,25 t","field":"range","original":"292 km WLTP (ficha técnica)"},{"version":"Chasis cabina L4 H1 · 4,25 t","field":"range","original":"292 km WLTP (ficha técnica)"},{"version":"Caja cabina L3 H1 · 3,5 t","field":"range","original":"304 km WLTP (ficha técnica)"}],
+    "warrantyResearchNotes": {"vehicle":"3 años de garantía legal para consumidores en España. Citroën We Care hasta 8 años / 160.000 km, sujeto al mantenimiento y a las condiciones del programa."}
   },
   {
     "id": 103,
@@ -20193,7 +20236,7 @@ const carsData = [
       "vehicle": "2 años de garantía comercial sin límite de kilometraje; garantía legal de conformidad para consumidor aplicable",
       "battery": "3 años / 40.000 km",
       "source": "https://www.citroen.es/vehiculos-citroen/ami.html",
-      "capacity": "70 % a los 8 años es conservación prevista, no garantía contractual de capacidad"
+      "capacity": "No especificada"
     },
     "priceInfo": {
       "includesVat": true,
@@ -20204,7 +20247,8 @@ const carsData = [
       "acMax": "Toma doméstica de 230 V",
       "fastChargeText": "0–100 % en unas 4 h en toma doméstica"
     },
-    "colorAvailability": "Los colores y la decoración dependen del acabado."
+    "colorAvailability": "Los colores y la decoración dependen del acabado.",
+    "warrantyResearchNotes": {"capacity":"70 % a los 8 años es conservación prevista, no garantía contractual de capacidad"}
   },
   {
     "id": 104,
@@ -20356,7 +20400,7 @@ const carsData = [
     "batteryType": "NMC811",
     "frunkText": "Sin maletero delantero",
     "warranty": {
-      "vehicle": "Peugeot Care: cobertura adicional hasta 8 años / 160.000 km, según mantenimiento y condiciones del programa",
+      "vehicle": "Peugeot Care: hasta 8 años / 160.000 km (condiciones)",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de capacidad",
       "source": "https://www.peugeot.es/gama/peugeot-2008/electrico.html"
@@ -20373,7 +20417,8 @@ const carsData = [
       "fastChargeText": "27 min en carga rápida, según Peugeot",
       "connector": "CCS2"
     },
-    "colorAvailability": "Disponibilidad según acabado y configurador."
+    "colorAvailability": "Disponibilidad según acabado y configurador.",
+    "warrantyResearchNotes": {"vehicle":"Peugeot Care: cobertura adicional hasta 8 años / 160.000 km, según mantenimiento y condiciones del programa"}
   },
   {
     "id": 105,
@@ -20526,7 +20571,7 @@ const carsData = [
     "batteryType": "NMC811",
     "frunkText": "Sin maletero delantero",
     "warranty": {
-      "vehicle": "Peugeot Care: cobertura adicional hasta 8 años / 160.000 km, según mantenimiento y condiciones del programa",
+      "vehicle": "Peugeot Care: hasta 8 años / 160.000 km (condiciones)",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de capacidad",
       "source": "https://www.peugeot.es/gama/nuevo-peugeot-308/electrico.html"
@@ -20543,7 +20588,8 @@ const carsData = [
       "fastChargeText": "20–80 % en 32 min, según Peugeot",
       "connector": "CCS2"
     },
-    "colorAvailability": "Colores del catálogo español. Disponibilidad según acabado."
+    "colorAvailability": "Colores del catálogo español. Disponibilidad según acabado.",
+    "warrantyResearchNotes": {"vehicle":"Peugeot Care: cobertura adicional hasta 8 años / 160.000 km, según mantenimiento y condiciones del programa"}
   },
   {
     "id": 106,
@@ -20697,7 +20743,7 @@ const carsData = [
     "batteryType": "NMC811",
     "frunkText": "Sin maletero delantero",
     "warranty": {
-      "vehicle": "Peugeot Care: cobertura adicional hasta 8 años / 160.000 km, según mantenimiento y condiciones del programa",
+      "vehicle": "Peugeot Care: hasta 8 años / 160.000 km (condiciones)",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de capacidad",
       "source": "https://www.peugeot.es/gama/nuevo-peugeot-308-sw/electrico.html"
@@ -20714,7 +20760,8 @@ const carsData = [
       "fastChargeText": "20–80 % en 32 min, según Peugeot",
       "connector": "CCS2"
     },
-    "colorAvailability": "Colores del catálogo español. Disponibilidad según acabado."
+    "colorAvailability": "Colores del catálogo español. Disponibilidad según acabado.",
+    "warrantyResearchNotes": {"vehicle":"Peugeot Care: cobertura adicional hasta 8 años / 160.000 km, según mantenimiento y condiciones del programa"}
   },
   {
     "id": 107,
@@ -21173,7 +21220,7 @@ const carsData = [
         "price": "40.500 €",
         "priceValue": 40500,
         "battery": "75 kWh",
-        "range": "345 km WLTP (Store; ficha 346)",
+        "range": "345 km WLTP",
         "rangeValue": 345,
         "weightKg": 2211,
         "trunk": 699
@@ -21187,7 +21234,7 @@ const carsData = [
         "price": "41.500 €",
         "priceValue": 41500,
         "battery": "75 kWh",
-        "range": "342 km WLTP (Store; ficha 341)",
+        "range": "342 km WLTP",
         "rangeValue": 342,
         "weightKg": 2240,
         "trunk": 1384
@@ -21201,7 +21248,7 @@ const carsData = [
         "price": "47.800 €",
         "priceValue": 47800,
         "battery": "75 kWh",
-        "range": "346 km WLTP (ficha técnica)",
+        "range": "346 km WLTP",
         "rangeValue": 346,
         "weightKg": 2211,
         "trunk": 699
@@ -21280,7 +21327,8 @@ const carsData = [
     "dataStatus": {
       "checkedAt": "24/12/2026",
       "status": "Catálogo español vigente noviembre 2026 y Peugeot Store revisados. La tarifa VIP Long actual y la discrepancia del nombre de motor 75 kWh quedan pendientes; se conserva potencia técnica 100 kW. Tara publicada por Peugeot."
-    }
+    },
+    "trimResearchNotes": [{"version":"Business Standard · 75 kWh","field":"range","original":"345 km WLTP (Store; ficha 346)"},{"version":"Business Long · 75 kWh","field":"range","original":"342 km WLTP (Store; ficha 341)"},{"version":"Business VIP Standard · 75 kWh","field":"range","original":"346 km WLTP (ficha técnica)"}]
   },
   {
     "id": 110,
@@ -22112,7 +22160,7 @@ const carsData = [
       "note": "Precios al contado de Opel España, IVA incluido, sin ayudas públicas ni financiación; Edition y GS seleccionados con pintura de serie, GSE listado a 42.250 €."
     },
     "warranty": {
-      "vehicle": "3 años; cobertura especial Opel hasta 8 años / 160.000 km sujeta a condiciones de mantenimiento",
+      "vehicle": "3 años · ampliable a 8 años / 160.000 km (condiciones)",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
     },
@@ -22123,7 +22171,8 @@ const carsData = [
       "acMax": "11 kW",
       "fastChargeText": "20–80 % en unos 27 min",
       "connector": "CCS2"
-    }
+    },
+    "warrantyResearchNotes": {"vehicle":"3 años; cobertura especial Opel hasta 8 años / 160.000 km sujeta a condiciones de mantenimiento"}
   },
   {
     "id": 114,
@@ -22175,7 +22224,7 @@ const carsData = [
       "v2l": "Hasta 3,6 kW con adaptador"
     },
     "warranty": {
-      "vehicle": "3 años; cobertura especial Opel hasta 8 años / 160.000 km sujeta a condiciones de mantenimiento",
+      "vehicle": "3 años · ampliable a 8 años / 160.000 km (condiciones)",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
     },
@@ -22276,7 +22325,8 @@ const carsData = [
     "dataStatus": {
       "checkedAt": "23/12/2026",
       "status": "Edition y GS confirmados en el configurador español, autonomía y PVP al contado actualizados. La ficha MY26 indica 1.679 kg con conductor, frente a la referencia anterior del configurador de 1.733 kg; se conserva esta última para las configuraciones hasta aclararlo. Química NMC según EV Database."
-    }
+    },
+    "warrantyResearchNotes": {"vehicle":"3 años; cobertura especial Opel hasta 8 años / 160.000 km sujeta a condiciones de mantenimiento"}
   },
   {
     "id": 115,
@@ -22328,7 +22378,7 @@ const carsData = [
       "v2l": "Hasta 3,6 kW con adaptador"
     },
     "warranty": {
-      "vehicle": "3 años; cobertura especial Opel hasta 8 años / 160.000 km sujeta a condiciones de mantenimiento",
+      "vehicle": "3 años · ampliable a 8 años / 160.000 km (condiciones)",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
     },
@@ -22427,7 +22477,8 @@ const carsData = [
     "dataStatus": {
       "checkedAt": "23/12/2026",
       "status": "Edition y GS eléctricos MY26, PVP al contado y autonomías reconfirmados. La ficha oficial indica 1.785 kg con conductor en Edition y 1.679 kg en GS (dato de GS coincidente con 5 puertas); se conserva la referencia previa del configurador de 1.765 kg hasta resolver la discrepancia. Química NMC según EV Database."
-    }
+    },
+    "warrantyResearchNotes": {"vehicle":"3 años; cobertura especial Opel hasta 8 años / 160.000 km sujeta a condiciones de mantenimiento"}
   },
   {
     "id": 116,
@@ -22789,7 +22840,7 @@ const carsData = [
       "note": "Seis configuraciones seleccionadas en Opel Store España el 23/12/2026, precios al contado con IVA sin ayudas ni financiación."
     },
     "warranty": {
-      "vehicle": "3 años; cobertura especial Opel hasta 8 años / 160.000 km sujeta a condiciones de mantenimiento",
+      "vehicle": "3 años · ampliable a 8 años / 160.000 km (condiciones)",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
     },
@@ -22800,7 +22851,8 @@ const carsData = [
       "acMax": "11 kW",
       "fastChargeText": "20–80 % en 29 min en el Electric 213",
       "connector": "CCS2"
-    }
+    },
+    "warrantyResearchNotes": {"vehicle":"3 años; cobertura especial Opel hasta 8 años / 160.000 km sujeta a condiciones de mantenimiento"}
   },
   {
     "id": 118,
@@ -22962,10 +23014,11 @@ const carsData = [
       "connector": "CCS2"
     },
     "warranty": {
-      "vehicle": "3 años; cobertura especial Opel hasta 8 años / 160.000 km sujeta a condiciones de mantenimiento",
+      "vehicle": "3 años · ampliable a 8 años / 160.000 km (condiciones)",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
-    }
+    },
+    "warrantyResearchNotes": {"vehicle":"3 años; cobertura especial Opel hasta 8 años / 160.000 km sujeta a condiciones de mantenimiento"}
   },
   {
     "id": 119,
@@ -23322,7 +23375,7 @@ const carsData = [
       "connector": "CCS2"
     },
     "warranty": {
-      "vehicle": "3 años; cobertura especial Opel hasta 8 años / 160.000 km sujeta a condiciones de mantenimiento",
+      "vehicle": "3 años · ampliable a 8 años / 160.000 km (condiciones)",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
     },
@@ -23330,7 +23383,8 @@ const carsData = [
       "includesVat": true,
       "includesAid": false,
       "note": "Precios al contado de las configuraciones con tarifa visible en Opel Store España. El configurador muestra las ayudas por separado y sin ecobonificación aplicada. Precio de la carrocería XL por confirmar."
-    }
+    },
+    "warrantyResearchNotes": {"vehicle":"3 años; cobertura especial Opel hasta 8 años / 160.000 km sujeta a condiciones de mantenimiento"}
   },
   {
     "id": 121,
@@ -23655,7 +23709,7 @@ const carsData = [
         "battery": "110 kWh (97,8 útiles)",
         "batteryType": "NMC",
         "power": "279 CV (ref. europea)",
-        "range": "Pendiente de homologación del carrozado",
+        "range": "Por confirmar",
         "rangeValue": null,
         "weightKg": 2555,
         "accel": "—",
@@ -23670,7 +23724,7 @@ const carsData = [
         "battery": "110 kWh (97,8 útiles)",
         "batteryType": "NMC",
         "power": "279 CV (ref. europea)",
-        "range": "Pendiente de homologación del carrozado",
+        "range": "Por confirmar",
         "rangeValue": null,
         "weightKg": 2570,
         "accel": "—",
@@ -23685,7 +23739,7 @@ const carsData = [
         "battery": "110 kWh (97,8 útiles)",
         "batteryType": "NMC",
         "power": "279 CV (ref. europea)",
-        "range": "Pendiente de homologación del carrozado",
+        "range": "Por confirmar",
         "rangeValue": null,
         "weightKg": 2555,
         "accel": "—",
@@ -23700,7 +23754,7 @@ const carsData = [
         "battery": "110 kWh (97,8 útiles)",
         "batteryType": "NMC",
         "power": "279 CV (ref. europea)",
-        "range": "Pendiente de homologación del carrozado",
+        "range": "Por confirmar",
         "rangeValue": null,
         "weightKg": 2570,
         "accel": "—",
@@ -23715,7 +23769,7 @@ const carsData = [
         "battery": "110 kWh (97,8 útiles)",
         "batteryType": "NMC",
         "power": "279 CV (ref. europea)",
-        "range": "Pendiente de homologación del carrozado",
+        "range": "Por confirmar",
         "rangeValue": null,
         "weightKg": 2795,
         "accel": "—",
@@ -23807,7 +23861,8 @@ const carsData = [
       "vehicle": "3 años (consultar contrato profesional)",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
-    }
+    },
+    "trimResearchNotes": [{"version":"Chasis Cabina L3H1 Heavy · 3,5 t","field":"range","original":"Pendiente de homologación del carrozado"},{"version":"Chasis Cabina L4H1 Heavy · 3,5 t","field":"range","original":"Pendiente de homologación del carrozado"},{"version":"Chasis Cabina L3H1 Heavy · 4,25 t","field":"range","original":"Pendiente de homologación del carrozado"},{"version":"Chasis Cabina L4H1 Heavy · 4,25 t","field":"range","original":"Pendiente de homologación del carrozado"},{"version":"Caja Cabina L3H1 Dropside · 3,5 t","field":"range","original":"Pendiente de homologación del carrozado"}]
   },
   {
     "id": 123,
@@ -24088,7 +24143,7 @@ const carsData = [
     },
     "batteryType": "Iones de litio (química exacta por confirmar)",
     "warranty": {
-      "vehicle": "3 años sin límite de kilometraje, según las condiciones de venta al contado en España",
+      "vehicle": "3 años · km ilimitados",
       "battery": "3 años o 40.000 km",
       "capacity": "Umbral de capacidad no publicado en las condiciones consultadas",
       "source": "https://store.fiat.es/media/pdf/Topolino_Condiciones_Generales_Venta_Al_Contado.pdf"
@@ -24097,7 +24152,8 @@ const carsData = [
       "includesVat": true,
       "includesAid": false,
       "note": "Precio al contado anunciado en la promoción vigente de Fiat España (Península y Baleares) hasta el 31/12/2026; no se ha confirmado el precio del Dolcevita. Sustituye la referencia anterior de 8.706 €."
-    }
+    },
+    "warrantyResearchNotes": {"vehicle":"3 años sin límite de kilometraje, según las condiciones de venta al contado en España"}
   },
   {
     "id": 125,
@@ -24981,7 +25037,7 @@ const carsData = [
         "battery": "49 kWh",
         "batteryType": "NMC",
         "power": "136 CV",
-        "range": "Pendiente según carrozado",
+        "range": "Por confirmar",
         "rangeValue": null,
         "charging": "100 kW CC",
         "cargoVolumeLitres": "Según carrozado"
@@ -24993,7 +25049,7 @@ const carsData = [
         "battery": "75 kWh",
         "batteryType": "NMC",
         "power": "136 CV",
-        "range": "Pendiente según carrozado",
+        "range": "Por confirmar",
         "rangeValue": null,
         "charging": "100 kW CC",
         "cargoVolumeLitres": "Según carrozado"
@@ -25073,7 +25129,8 @@ const carsData = [
       "capacity": "70 % de la capacidad original"
     },
     "cargoVolumeM3": "5,3–6,6",
-    "cargoLengthMm": 4024
+    "cargoLengthMm": 4024,
+    "trimResearchNotes": [{"version":"Plataforma Cabina M · 49 kWh","field":"range","original":"Pendiente según carrozado"},{"version":"Plataforma Cabina M · 75 kWh","field":"range","original":"Pendiente según carrozado"}]
   },
   {
     "id": 129,
@@ -25774,7 +25831,7 @@ const carsData = [
         "priceValue": 44609.56,
         "battery": "61 kWh brutos · 58,3 kWh útiles",
         "power": "213 CV",
-        "range": "450 km WLTP (referencia de gama)",
+        "range": "450 km WLTP (ref.)",
         "accel": "7,1 s",
         "weightKg": 1793,
         "charging": "120 kW CC",
@@ -25861,7 +25918,8 @@ const carsData = [
       "capacity": "70 % según condiciones DS aplicables",
       "source": "https://www.dsautomobiles.es/propietarios/garantia-asistencia/ds-serenity.html"
     },
-    "colorAvailability": "Colores de carrocería anunciados para España. Disponibilidad según acabado. Tonos de pantalla orientativos."
+    "colorAvailability": "Colores de carrocería anunciados para España. Disponibilidad según acabado. Tonos de pantalla orientativos.",
+    "trimResearchNotes": [{"version":"Pallas · 213 CV","field":"range","original":"450 km WLTP (referencia de gama)"}]
   },
   {
     "id": 133,
@@ -26131,7 +26189,7 @@ const carsData = [
         "battery": "105 kWh",
         "batteryType": "NMC",
         "power": "550 CV",
-        "range": "572 km WLTP (ref. km77); 580 km anunciados, pendientes",
+        "range": "572 km WLTP (ref.)",
         "rangeValue": 572,
         "weightKg": 2480,
         "accel": "4,1 s",
@@ -26222,7 +26280,8 @@ const carsData = [
       "vehicle": "3 años / kilometraje ilimitado",
       "battery": "8 años / 160.000 km",
       "capacity": "70 % de la capacidad original"
-    }
+    },
+    "trimResearchNotes": [{"version":"Grecale Folgore AWD MY27","field":"range","original":"572 km WLTP (ref. km77); 580 km anunciados, pendientes"}]
   },
   {
     "id": 135,
@@ -26555,7 +26614,7 @@ const carsData = [
         "battery": "69,9 kWh",
         "batteryType": "LFP",
         "power": "225 CV (165 kW)",
-        "range": "430 km WLTP (catálogo)",
+        "range": "430 km WLTP",
         "rangeValue": 430,
         "weightKg": 1980,
         "accel": "7,5 s",
@@ -26568,7 +26627,7 @@ const carsData = [
         "battery": "69,9 kWh",
         "batteryType": "LFP",
         "power": "225 CV (165 kW)",
-        "range": "430 km WLTP (catálogo)",
+        "range": "430 km WLTP",
         "rangeValue": 430,
         "weightKg": 1980,
         "accel": "7,5 s",
@@ -26581,7 +26640,7 @@ const carsData = [
         "battery": "81,9 kWh",
         "batteryType": "LFP",
         "power": "300 CV (220 kW)",
-        "range": "510 km WLTP (catálogo)",
+        "range": "510 km WLTP",
         "rangeValue": 510,
         "weightKg": 2055,
         "accel": "6,8 s",
@@ -26594,7 +26653,7 @@ const carsData = [
         "battery": "81,9 kWh",
         "batteryType": "LFP",
         "power": "572 CV (420 kW)",
-        "range": "460 km WLTP (catálogo)",
+        "range": "460 km WLTP",
         "rangeValue": 460,
         "weightKg": 2189,
         "accel": "4,0 s",
@@ -26688,7 +26747,8 @@ const carsData = [
       "includesAid": false,
       "note": "PVP recomendado con IVA sin opciones, publicado por concesionario oficial Leapmotor Aramóvil, comprobado el 23/12/2026. Sin campañas condicionadas, Plan Auto+, CAE ni financiación.",
       "source": "https://www.aramovil.es/coches/nuevos/leapmotor/c10/electrico/c10-bev-81-9kwh-design-pro-max-awd/2024/1000480561/"
-    }
+    },
+    "trimResearchNotes": [{"version":"Look Pro RWD","field":"range","original":"430 km WLTP (catálogo)"},{"version":"Design Pro RWD","field":"range","original":"430 km WLTP (catálogo)"},{"version":"Design ProMax RWD","field":"range","original":"510 km WLTP (catálogo)"},{"version":"Design ProMax AWD","field":"range","original":"460 km WLTP (catálogo)"}]
   },
   {
     "id": 138,
@@ -26828,12 +26888,13 @@ const carsData = [
       "connector": "Consultar adaptación europea con importador"
     },
     "warranty": {
-      "vehicle": "2 años / 100.000 km de garantía comercial KW Auto (sin perjuicio de garantía legal española; Amencars publica 36 meses)",
+      "vehicle": "2 años / 100.000 km (garantía comercial)",
       "battery": "8 años / 160.000 km (red oficial KW Auto)",
       "capacity": "No publicada",
       "source": "https://kwauto.com/es/service/"
     },
-    "colorAvailability": "Colores del Scat Pack según el configurador europeo. Disponibilidad según mercado y paquete."
+    "colorAvailability": "Colores del Scat Pack según el configurador europeo. Disponibilidad según mercado y paquete.",
+    "warrantyResearchNotes": {"vehicle":"2 años / 100.000 km de garantía comercial KW Auto (sin perjuicio de garantía legal española; Amencars publica 36 meses)"}
   },
   {
     "id": 139,
@@ -26886,8 +26947,8 @@ const carsData = [
     },
     "warranty": {
       "vehicle": "6 años / 150.000 km (Concesur y Carwow)",
-      "battery": "8 años / kilometraje por confirmar (150.000 km Concesur; 200.000 km Carwow)",
-      "capacity": "70 % según ficha Carwow; confirmar condiciones contractuales españolas",
+      "battery": "8 años · km por confirmar",
+      "capacity": "70 % (España por confirmar)",
       "source": "https://www.carwow.es/denza/z9gt-ev/caracteristicas-tecnicas"
     },
     "trims": [
@@ -26942,6 +27003,7 @@ const carsData = [
       "checkedAt": "24/12/2026",
       "status": "Motorización eléctrica AWD española; medidas, autonomía y prestaciones confirmadas por BYD. PVP ref. 115.000 € sin descuentos según km77 y Quadis; peso en vacío de referencia 2.930 kg según Concesur y Carwow. Garantía exacta de batería y paleta española pendientes de confirmación."
     },
-    "weightKg": 2930
+    "weightKg": 2930,
+    "warrantyResearchNotes": {"battery":"8 años / kilometraje por confirmar (150.000 km Concesur; 200.000 km Carwow)","capacity":"70 % según ficha Carwow; confirmar condiciones contractuales españolas"}
   }
 ];

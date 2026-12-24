@@ -120,12 +120,12 @@ function changeMotoSlide(i,delta,event){event?.stopPropagation();const list=wind
 
 function openMotoModal(model){
 const parts=decodeURIComponent(model).split('|');const m=motorcycles.find(x=>x.brand===parts[0]&&(x.model===parts[1]||x.versions?.some(version=>version.model===parts[1])))||motorcycles.find(x=>x.model===model);if(!m)return;window.activeMoto=m;
-const car={id:0,brand:m.brand,model:m.model,type:'Scooter',images:m.images,priceText:m.priceEur?.toLocaleString('es-ES')+' €',rangeText:m.rangeKm+' km',batteryText:m.batteryKwh+' kWh',powerText:m.powerKw+' kW',topSpeed:m.topSpeedKmh+' km/h',seats:m.seats||2,description:'Scooter eléctrico urbano equivalente a 125 cc, con batería extraíble tipo trolley. Dispone de soluciones de carga doméstica e intercambio de batería en estaciones compatibles.',idealFor:['Movilidad urbana','Batería extraíble','Carnet A1 o B con más de 3 años'],trims:[{name:'S01 · batería en propiedad',price:m.priceEur?.toLocaleString('es-ES')+' €',battery:m.batteryKwh+' kWh',range:m.rangeKm+' km WMTC',power:m.powerKw+' kW',accel:m.accel0050Sec+' s'}],warranty:{vehicle:'3 años (España)',battery:'3 años o 360 ciclos, lo que ocurra primero',capacity:'No especificada por el fabricante'},colors:[],highlights:['Batería extraíble con ruedas para facilitar el transporte.','Autonomía homologada de 133 km WMTC.','Disponible el intercambio de batería donde exista una estación compatible.'],considerations:['La batería pesa aproximadamente 41 kg.','La carga doméstica puede requerir entre 7 y 9 horas.','Las condiciones de compra y suscripción de batería son diferentes.'],dataStatus:{status:'Datos técnicos pendientes de revisión final',checkedAt:'18/11/2026'},brandUrl:'https://www.silence.eco/es'};
+const car={id:0,brand:m.brand,model:m.model,type:'Scooter',images:m.images,priceText:m.priceEur?.toLocaleString('es-ES')+' €',rangeText:m.rangeKm+' km',batteryText:m.batteryKwh+' kWh',powerText:m.powerKw+' kW',topSpeed:m.topSpeedKmh+' km/h',seats:m.seats||2,description:'Scooter eléctrico urbano equivalente a 125 cc, con batería extraíble tipo trolley. Dispone de soluciones de carga doméstica e intercambio de batería en estaciones compatibles.',idealFor:['Movilidad urbana','Batería extraíble','Carnet A1 o B con más de 3 años'],trims:[{name:'S01 · batería en propiedad',price:m.priceEur?.toLocaleString('es-ES')+' €',battery:m.batteryKwh+' kWh',range:m.rangeKm+' km',power:m.powerKw+' kW',accel:m.accel0050Sec+' s'}],warranty:{vehicle:'3 años (España)',battery:'3 años o 360 ciclos, lo que ocurra primero',capacity:'No especificada por el fabricante'},colors:[],highlights:['Batería extraíble con ruedas para facilitar el transporte.','Autonomía homologada de 133 km WMTC.','Disponible el intercambio de batería donde exista una estación compatible.'],considerations:['La batería pesa aproximadamente 41 kg.','La carga doméstica puede requerir entre 7 y 9 horas.','Las condiciones de compra y suscripción de batería son diferentes.'],dataStatus:{status:'Datos técnicos pendientes de revisión final',checkedAt:'18/11/2026'},brandUrl:'https://www.silence.eco/es'};
 if(!m.description&&m.brand!=='Silence'){car.type=m.category;car.images=m.images||[];car.description=m.brand==='BMW'?'El BMW CE 04 es un scooter eléctrico de diseño futurista pensado para desplazamientos urbanos y metropolitanos. Combina una potencia nominal de 15 kW con picos de 31 kW, alcanza los 120 km/h y anuncia hasta 130 km de autonomía. Su batería integrada de 8,9 kWh no es extraíble: se recarga conectando la moto a la corriente, con una opción de carga AC de 6,9 kW. Ofrece aceleraciones ágiles, equipamiento tecnológico y un enfoque práctico para el día a día, aunque su precio y la necesidad de disponer de un punto de carga son aspectos a valorar.':'La Zero SR/F es una moto eléctrica naked orientada a quienes buscan prestaciones y sensaciones deportivas sin renunciar a la movilidad eléctrica. Su motor entrega hasta 83 kW de potencia máxima y permite alcanzar los 200 km/h. Equipa una batería integrada de 17,3 kWh, no extraíble, y declara hasta 283 km de autonomía en ciudad; fuera de ella, especialmente a velocidades de autopista, la autonomía es inferior. Admite carga en corriente alterna y destaca por su respuesta inmediata al acelerador. Antes de elegirla conviene valorar el precio, el tipo de trayectos habituales y el acceso a un punto de carga.';car.idealFor=m.brand==='BMW'?['Ciudad','Scooter premium','Carnet A2 o A']:['Conducción deportiva','Moto naked','Carnet A'];car.trims=[{name:m.brand+' '+m.model,price:m.priceEur?.toLocaleString('es-ES')+' €',battery:m.batteryKwh+' kWh',range:m.rangeKm+' km',power:m.powerKw+' kW',accel:m.accel0050Sec?m.accel0050Sec+' s':'No disponible'}];car.warranty=m.brand==='BMW'?{vehicle:'5 años, km ilimitados',battery:'5 años o 40.000 km',capacity:'Consultar condiciones'}:{vehicle:'5 años, km ilimitados',battery:'5 años sin límite de kilometraje',capacity:'Consultar condiciones'};car.highlights=m.brand==='BMW'?['Potencia máxima de 31 kW.','Carga AC de hasta 6,9 kW opcional.']:['Potencia máxima de 83 kW.','Autonomía urbana declarada de 283 km.'];car.considerations=m.brand==='BMW'?['La batería no es extraíble.','La carga rápida AC es opcional.']:['La autonomía declarada corresponde a uso urbano.','La autonomía real depende del recorrido.'];car.brandUrl=m.source;}
 if(m.brand==='BMW'&&m.model==='CE 02'){
  car.description='El BMW CE 02 es un eléctrico urbano con asiento a 750 mm y marcha atrás eléctrica. Esta ficha corresponde a la versión A1, con 6 kW nominales, 11 kW de pico y dos módulos de batería extraíbles.';
  car.idealFor=['Trayectos urbanos','Carga en enchufe doméstico','Carnet A1'];
- car.trims[0].range=m.rangeKm+' km WMTC';
+ car.trims[0].range=m.rangeKm+' km';
  car.warranty={vehicle:'Consultar condiciones de la unidad',battery:'Consultar condiciones de la unidad',capacity:'Consultar condiciones'};
  car.highlights=['Acelera de 0 a 50 km/h en 3 segundos.','Asiento a 750 mm y marcha atrás eléctrica.'];
  car.considerations=['La variante AM tiene otras prestaciones.','El cargador de 1,5 kW es opcional.'];
@@ -142,7 +142,7 @@ if(m.description){
  car.type=m.category;
  car.description=m.description;
  car.idealFor=[];
- car.trims=[{name:m.variant||m.model,price:car.priceText,battery:car.batteryText,range:car.rangeText+(m.rangeCycle?' · '+m.rangeCycle:''),power:car.powerText,accel:unit(m.accel0050Sec,'s'),source:m.priceSource}];
+ car.trims=[{name:m.variant||m.model,price:car.priceText,battery:car.batteryText,range:car.rangeText,power:car.powerText,accel:unit(m.accel0050Sec,'s'),source:m.priceSource}];
  car.warranty={vehicle:'Consultar condiciones del distribuidor',battery:'Consultar condiciones del distribuidor',capacity:'Consultar condiciones del distribuidor',...m.warranty};
  car.highlights=m.highlights||[];
  car.considerations=m.considerations||[];
@@ -160,7 +160,7 @@ if (m.versions) {
         name: version.name,
         price: motoStat(version, 'priceEur', '€'),
         battery: motoStat(version, 'batteryKwh', 'kWh'),
-        range: motoStat(version, 'rangeKm', 'km') + ' · ' + m.rangeCycle,
+        range: motoStat(version, 'rangeKm', 'km'),
         power: version.powerKw == null ? car.powerText : motoStat(version, 'powerKw', 'kW'),
         speed: version.topSpeedKmh == null ? '' : motoStat(version, 'topSpeedKmh', 'km/h'),
         license: version.licenses ? minimumMotoLicense(version) : '',
@@ -197,8 +197,8 @@ const technicalValue = (field, unit, fallback = 'No publicado') => {
 };
 const cleanChargeText = (text) => {
     if (!text) return text;
-    if (m.brand === 'LiveWire' && m.model === 'S2 Mulholland') return 'CA tipo 2: 20–80 % en 78 min, 0–100 % en 142 min. En enchufe doméstico: 9–9,1 h aprox.';
-    if (m.brand === 'Nerva' && m.model === 'Lift') return 'AC 1,8 kW integrada · 3 h 20 min–3 h 42 min completa / 2 h 40 min–3 h al 80 %.';
+    if (m.brand === 'LiveWire' && m.model === 'S2 Mulholland') return 'CA tipo 2: 78 min (20–80 %) · 142 min (0–100 %) · enchufe doméstico: 9 h';
+    if (m.brand === 'Nerva' && m.model === 'Lift') return 'AC 1,8 kW · 3 h 42 min (0–100 %) · 3 h (0–80 %)';
     return text.replace(/,?\s+según\s+(?!versión\b)[^;,.()]+(?=[;,.()]|$)/gi, '').replace(/\s*\(ficha técnica\)/gi, '').replace(/\s+de referencia MY24\b/g, ' (MY24)');
 };
 const acceleration = (speed, field) => {
@@ -314,7 +314,7 @@ const modal=document.getElementById('modal-content');modal.innerHTML=`
                 <div class="p-5 sm:p-8 space-y-12">
 
                     <!-- MAIN DATA --><section><div class="grid grid-cols-2 lg:grid-cols-5 gap-3">
-<div class="detail-range-stat col-span-2 lg:col-span-1 bg-blue-600 text-white rounded-2xl p-5"><i class="fa-solid fa-road opacity-70"></i><div class="text-2xl font-black mt-2">${car.rangeText}</div><div class="text-xs opacity-80">${m.rangeCycle ? 'Autonomía · '+m.rangeCycle : 'Autonomía declarada'}</div></div>
+<div class="detail-range-stat col-span-2 lg:col-span-1 bg-blue-600 text-white rounded-2xl p-5"><i class="fa-solid fa-road opacity-70"></i><div class="text-2xl font-black mt-2">${car.rangeText}</div><div class="text-xs opacity-80">${m.rangeCycle === 'WMTC' || m.rangeCycle === 'WMTC (ref.)' ? 'Autonomía WMTC' : m.rangeCycle ? 'Autonomía · '+m.rangeCycle : 'Autonomía declarada'}</div></div>
 <div class="bg-slate-50 rounded-2xl p-5"><i class="fa-solid fa-battery-full text-blue-600"></i><div class="text-xl font-black mt-2">${car.batteryText}</div><div class="text-xs text-slate-400">Capacidad de batería</div></div>
 <div class="bg-slate-50 rounded-2xl p-5"><i class="fa-solid fa-bolt text-blue-600"></i><div class="text-xl font-black mt-2">${displayedPower.text}</div><div class="text-xs text-slate-400">${displayedPower.label}</div></div>
 <div class="bg-slate-50 rounded-2xl p-5"><i class="fa-solid fa-gauge-high text-blue-600"></i><div class="text-xl font-black mt-2">${car.topSpeed}</div><div class="text-xs text-slate-400">Velocidad máxima</div></div>
