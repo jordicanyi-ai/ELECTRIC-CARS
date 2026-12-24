@@ -19200,14 +19200,14 @@ const carsData = [
     "batteryText": "42 / 50 kWh",
     "powerText": "136 CV",
     "trunk": 3300,
-    "acceleration": "11,2 s (50 kWh)",
+    "acceleration": "9,7–11,2 s (ref. Carwow)",
     "dimensions": "4.403 mm (M) / 4.753 mm (XL) de largo",
-    "charging": "100 kW CC · 11 kW CA con cargador trifásico",
+    "charging": "100 kW CC (opcional First) · 7,4 / 11 kW CA",
     "description": "La furgoneta eléctrica compacta de Citroën para reparto y oficios. Se ofrece en dos longitudes, M y XL, y también en XL con doble cabina de cinco plazas. Las versiones First montan 42 kWh y las Plus y Max, 50 kWh.",
     "highlights": [
-      "Volumen de carga de 3,3 m³ en M y 3,9 m³ en XL. Con Extenso: 3,8 y 4,4 m³, respectivamente.",
+      "3.300 L en M y 3.900 L en XL. Con Extenso: 3.800 y 4.400 L, respectivamente.",
       "El furgón M First ofrece 745 kg de carga útil según la ficha técnica española.",
-      "Las dos baterías admiten carga rápida de 100 kW."
+      "La carga rápida de 100 kW CC es opcional en First y de serie en Plus/Max; V2L opcional en First y de serie en Plus/Max."
     ],
     "considerations": [
       "La doble cabina XL homologa 325 km WLTP y ofrece menos espacio de carga con la segunda fila en uso.",
@@ -19225,9 +19225,12 @@ const carsData = [
         "power": "136 CV (100 kW)",
         "range": "271 km WLTP",
         "rangeValue": 271,
-        "weightKg": 1685,
-        "charging": "100 kW CC",
-        "priceValue": 34329
+        "weightKg": 1609,
+        "charging": "100 kW CC opcional · 7,4 kW CA (11 opc.)",
+        "priceValue": 34329,
+        "payloadKg": 745,
+        "cargoVolumeLitres": "3.300–3.800 L",
+        "accel": "9,7 s (ref. Carwow)"
       },
       {
         "name": "First XL",
@@ -19236,9 +19239,12 @@ const carsData = [
         "power": "136 CV (100 kW)",
         "range": "269 km WLTP",
         "rangeValue": 269,
-        "weightKg": 1719,
-        "charging": "100 kW CC",
-        "priceValue": 35478
+        "weightKg": 1643,
+        "charging": "100 kW CC opcional · 7,4 kW CA (11 opc.)",
+        "priceValue": 35478,
+        "payloadKg": 711,
+        "cargoVolumeLitres": "3.900–4.400 L",
+        "accel": "9,7 s (ref. Carwow)"
       },
       {
         "name": "Plus M",
@@ -19249,9 +19255,11 @@ const carsData = [
         "power": "136 CV (100 kW)",
         "range": "337 km WLTP",
         "rangeValue": 337,
-        "weightKg": 1782,
-        "charging": "100 kW CC",
-        "priceValue": 37959
+        "weightKg": 1674,
+        "charging": "100 kW CC · 7,4 / 11 kW CA según cargador",
+        "priceValue": 37959,
+        "payloadKg": 673,
+        "cargoVolumeLitres": "3.300–3.800 L"
       },
       {
         "name": "Max M",
@@ -19262,9 +19270,11 @@ const carsData = [
         "power": "136 CV (100 kW)",
         "range": "337 km WLTP",
         "rangeValue": 337,
-        "weightKg": 1781,
-        "charging": "100 kW CC",
-        "priceValue": 40923
+        "weightKg": 1674,
+        "charging": "100 kW CC · 7,4 / 11 kW CA según cargador",
+        "priceValue": 40923,
+        "payloadKg": 674,
+        "cargoVolumeLitres": "3.300–3.800 L"
       },
       {
         "name": "Plus XL",
@@ -19275,9 +19285,11 @@ const carsData = [
         "power": "136 CV (100 kW)",
         "range": "332 km WLTP",
         "rangeValue": 332,
-        "weightKg": 1820,
-        "charging": "100 kW CC",
-        "priceValue": 39108
+        "weightKg": 1741,
+        "charging": "100 kW CC · 7,4 / 11 kW CA según cargador",
+        "priceValue": 39108,
+        "payloadKg": 630,
+        "cargoVolumeLitres": "3.900–4.400 L"
       },
       {
         "name": "Max XL",
@@ -19288,9 +19300,11 @@ const carsData = [
         "power": "136 CV (100 kW)",
         "range": "332 km WLTP",
         "rangeValue": 332,
-        "weightKg": 1819,
-        "charging": "100 kW CC",
-        "priceValue": 42073
+        "weightKg": 1741,
+        "charging": "100 kW CC · 7,4 / 11 kW CA según cargador",
+        "priceValue": 42073,
+        "payloadKg": 631,
+        "cargoVolumeLitres": "3.900–4.400 L"
       },
       {
         "name": "Plus XL · Doble cabina",
@@ -19301,9 +19315,11 @@ const carsData = [
         "power": "136 CV (100 kW)",
         "range": "325 km WLTP",
         "rangeValue": 325,
-        "weightKg": 1895,
-        "charging": "100 kW CC",
-        "priceValue": 41044
+        "weightKg": 1813,
+        "charging": "100 kW CC · 7,4 / 11 kW CA según cargador",
+        "priceValue": 41044,
+        "payloadKg": 560,
+        "cargoVolumeLitres": "Según posición de los asientos"
       }
     ],
     "images": [
@@ -19349,14 +19365,18 @@ const carsData = [
       "https://www.citroen.es/content/dam/citroen/spain/pdf/caracteristicas-tecnicas/CT_NUEVO_BERLINGO_VAN.pdf",
       "https://www.citroen.es/vehiculos-citroen/comerciales/e-berlingo-van.html",
       "https://www.media.stellantis.com/fr-fr/download-model-document/167#page=32",
-      "https://www.carwow.es/citroen/e-berlingo-furgon"
+      "https://www.carwow.es/citroen/e-berlingo-furgon",
+      "https://www.carwow.es/citroen/e-berlingo-furgon/ofertas",
+      "https://www.carwow.es/citroen/e-berlingo-furgon/caracteristicas-tecnicas",
+      "https://www.espaciofurgo.com/ficha/citroen-e-berlingo-van/",
+      "https://www.media.stellantis.com/uploads/fr/model-document/ctcitroenberlingovaneteberlingovanmars2026-69aaa5d6ebd09.pdf#page=32"
     ],
     "dataStatus": {
-      "checkedAt": "30/11/2026",
-      "status": "Autonomías y pesos de las variantes de referencia del catálogo español de octubre de 2026. Química de la batería de 42 kWh pendiente de confirmar."
+      "checkedAt": "24/12/2026",
+      "status": "Siete PVP de Carwow reconfirmados, contrastados con referencias Fleetdata diciembre. Pesos en vacío sin conductor (1.609–1.813 kg) y carga útil por versión de ficha técnica española de octubre; corregida carga rápida opcional en First. Química 42 kWh pendiente; 50 kWh LFP documentada. Galería pendiente."
     },
     "launchYear": 2024,
-    "weightKg": 1685,
+    "weightKg": 1609,
     "batteryType": "LFP (50 kWh) · 42 kWh por confirmar",
     "frunkText": "Sin maletero delantero",
     "warranty": {
@@ -19368,15 +19388,19 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de referencia en España con IVA, sin ofertas, financiación ni ayudas, según Carwow. Los precios de stock pueden variar."
+      "note": "Siete PVP sin oferta de Carwow reconfirmados en diciembre (IVA incluido, sin ayudas ni financiación). Fleetdata diciembre confirma tarifas genéricas 50 kWh M 37.267 €, XL 38.416 €, doble cabina 40.352 €, sin identificar acabado ni transporte; no sustituyen los PVP por acabado."
     },
     "chargingInfo": {
-      "dcMax": "100 kW",
-      "acMax": "11 kW con cargador trifásico",
-      "fastChargeText": "0–80 % en unos 30 min, según Citroën",
+      "dcMax": "100 kW (opcional First, de serie Plus/Max)",
+      "acMax": "7,4 kW monofásico / 11 kW trifásico según equipamiento",
+      "fastChargeText": "0–80 % en unos 30 min (con carga rápida de 100 kW)",
       "connector": "CCS2"
     },
-    "colorAvailability": "Disponibilidad según talla y acabado."
+    "colorAvailability": "Disponibilidad según talla y acabado.",
+    "cargoVolumeM3": "3,3–4,4",
+    "cargoVolumeLitres": "3.300–4.400 L (furgón)",
+    "payloadKgMax": 745,
+    "cargoLengthMm": 3440
   },
   {
     "id": 101,
@@ -19384,11 +19408,11 @@ const carsData = [
     "model": "ë-Jumpy",
     "type": "Furgoneta de carga",
     "seats": "3 (6 en doble cabina)",
-    "priceMin": 47283,
-    "priceMax": 54241,
-    "priceText": "47.283–54.241 €",
-    "rangeText": "227–360 km WLTP",
-    "minRangeVal": 227,
+    "priceMin": 46584,
+    "priceMax": 56264,
+    "priceText": "46.584–56.264 € (ref.)",
+    "rangeText": "213–360 km WLTP (piso cabina/furgón)",
+    "minRangeVal": 213,
     "maxRangeVal": 360,
     "batteryText": "49 / 75 kWh",
     "powerText": "136 CV",
@@ -19396,16 +19420,17 @@ const carsData = [
     "acceleration": "10,5–13,6 s",
     "dimensions": "4.981–5.331 × 1.924 × 1.910 mm",
     "charging": "100 kW CC · 11 kW CA",
-    "description": "La furgoneta eléctrica mediana de Citroën, entre la ë-Berlingo Van y la ë-Jumper. El furgón tiene tres plazas y se ofrece en tallas M y XL. La doble cabina fija añade una segunda fila y lleva la batería de 75 kWh.",
+    "description": "La furgoneta eléctrica mediana de Citroën, entre la ë-Berlingo Van y la ë-Jumper. El furgón tiene tres plazas y se ofrece en tallas M y XL. La doble cabina fija añade una segunda fila y lleva la batería de 75 kWh. La gama también incluye piso cabina M para transformación y acabados First, Plus y Max.",
     "highlights": [
-      "El furgón M ofrece 5,3 m³ y el XL, 6,1 m³. Con Moduwork, 5,8 y 6,6 m³, respectivamente.",
+      "5.300 L en furgón M y 6.100 L en XL; con Moduwork, 5.800 y 6.600 L.",
       "El furgón M de 75 kWh homologa 360 km WLTP.",
-      "La gama admite carga rápida de 100 kW CC y carga trifásica de 11 kW CA."
+      "100 kW CC, 20–80 % en 31/35 min según batería, y 11 kW CA."
     ],
     "considerations": [
       "La dupla de baterías ofrece 42 o 69 kWh útiles.",
       "La doble cabina fija tiene seis plazas y reduce el espacio de carga.",
-      "Los PVP publicados son referencias de tarifa para los furgones."
+      "El precio de tarifa por acabado está pendiente; referencias Fleetdata por carrocería y batería, con IVA.",
+      "Piso cabina M: 213 km WLTP, carga útil antes de carrozar 1.307 kg; el resultado final depende de la transformación."
     ],
     "idealFor": [
       "Distribución urbana y regional",
@@ -19413,68 +19438,260 @@ const carsData = [
     ],
     "trims": [
       {
-        "name": "Furgón M · 49 kWh",
-        "price": "47.283 €",
-        "priceValue": 47283,
+        "name": "Furgón M · 49 kWh (tarifa genérica)",
+        "price": "46.584 € (ref.)",
+        "priceValue": 46584,
         "battery": "49 kWh brutos · 42 kWh útiles",
         "batteryType": "NMC811",
         "power": "136 CV (100 kW)",
         "range": "228 km WLTP",
         "rangeValue": 228,
-        "weightKg": 1920,
+        "weightKg": 1845,
         "accel": "10,5–12,7 s",
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 20–80 % en 31 min · 11 kW CA",
+        "seats": 3,
+        "payloadKg": 902,
+        "cargoVolumeLitres": "5.300–5.800 L"
       },
       {
-        "name": "Furgón XL · 49 kWh",
-        "price": "48.191 €",
-        "priceValue": 48191,
+        "name": "Furgón XL · 49 kWh (tarifa genérica)",
+        "price": "47.491 € (ref.)",
+        "priceValue": 47491,
         "battery": "49 kWh brutos · 42 kWh útiles",
         "batteryType": "NMC811",
         "power": "136 CV (100 kW)",
         "range": "227 km WLTP",
         "rangeValue": 227,
-        "weightKg": 1942,
+        "weightKg": 1867,
         "accel": "10,5–12,7 s",
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 20–80 % en 31 min · 11 kW CA",
+        "seats": 3,
+        "payloadKg": 902,
+        "cargoVolumeLitres": "6.100–6.600 L"
       },
       {
-        "name": "Furgón M · 75 kWh",
-        "price": "53.333 €",
-        "priceValue": 53333,
+        "name": "Furgón M · 75 kWh (tarifa genérica)",
+        "price": "52.634 € (ref.)",
+        "priceValue": 52634,
         "battery": "75 kWh brutos · 69 kWh útiles",
         "batteryType": "NMC622",
         "power": "136 CV (100 kW)",
         "range": "360 km WLTP",
         "rangeValue": 360,
-        "weightKg": 2095,
+        "weightKg": 2020,
         "accel": "11,2–13,6 s",
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 20–80 % en 35 min · 11 kW CA",
+        "seats": 3,
+        "payloadKg": 903,
+        "cargoVolumeLitres": "5.300–5.800 L"
       },
       {
-        "name": "Furgón XL · 75 kWh",
-        "price": "54.241 €",
-        "priceValue": 54241,
+        "name": "Furgón XL · 75 kWh (tarifa genérica)",
+        "price": "53.541 € (ref.)",
+        "priceValue": 53541,
         "battery": "75 kWh brutos · 69 kWh útiles",
         "batteryType": "NMC622",
         "power": "136 CV (100 kW)",
         "range": "357 km WLTP",
         "rangeValue": 357,
-        "weightKg": 2127,
+        "weightKg": 2052,
         "accel": "11,2–13,6 s",
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 20–80 % en 35 min · 11 kW CA",
+        "seats": 3,
+        "payloadKg": 903,
+        "cargoVolumeLitres": "6.100–6.600 L"
       },
       {
-        "name": "Doble cabina fija M · 75 kWh",
-        "price": "Consultar tarifa",
+        "name": "Doble cabina fija M · 75 kWh (tarifa genérica)",
+        "price": "56.264 € (ref.)",
+        "priceValue": 56264,
         "battery": "75 kWh brutos · 69 kWh útiles",
         "batteryType": "NMC622",
         "power": "136 CV (100 kW)",
         "range": "351 km WLTP",
         "rangeValue": 351,
-        "weightKg": 2238,
+        "weightKg": 2163,
         "accel": "11,2–13,6 s",
-        "charging": "100 kW CC · 11 kW CA"
+        "charging": "100 kW CC · 20–80 % en 35 min · 11 kW CA",
+        "seats": 6,
+        "payloadKg": 839,
+        "cargoVolumeLitres": "Según segunda fila"
+      },
+      {
+        "name": "Piso cabina M · 75 kWh (tarifa genérica)",
+        "price": "52.392 € (ref.)",
+        "priceValue": 52392,
+        "battery": "75 kWh brutos · 69 kWh útiles",
+        "batteryType": "NMC622",
+        "power": "136 CV (100 kW)",
+        "range": "213 km WLTP",
+        "rangeValue": 213,
+        "weightKg": 1810,
+        "accel": "Por confirmar",
+        "charging": "100 kW CC · 20–80 % en 35 min · 11 kW CA",
+        "seats": 3,
+        "payloadKg": 1307,
+        "cargoVolumeLitres": "Según transformación"
+      },
+      {
+        "name": "Furgón M · 49 kWh · PLUS",
+        "price": "Precio por acabado pendiente",
+        "priceValue": null,
+        "battery": "49 kWh brutos · 42 kWh útiles",
+        "batteryType": "NMC811",
+        "power": "136 CV (100 kW)",
+        "range": "228 km WLTP",
+        "rangeValue": 228,
+        "weightKg": 1845,
+        "accel": "10,5–12,7 s",
+        "charging": "100 kW CC · 20–80 % en 31 min · 11 kW CA",
+        "seats": 3,
+        "payloadKg": 902,
+        "cargoVolumeLitres": "5.300–5.800 L"
+      },
+      {
+        "name": "Furgón XL · 49 kWh · PLUS",
+        "price": "Precio por acabado pendiente",
+        "priceValue": null,
+        "battery": "49 kWh brutos · 42 kWh útiles",
+        "batteryType": "NMC811",
+        "power": "136 CV (100 kW)",
+        "range": "227 km WLTP",
+        "rangeValue": 227,
+        "weightKg": 1867,
+        "accel": "10,5–12,7 s",
+        "charging": "100 kW CC · 20–80 % en 31 min · 11 kW CA",
+        "seats": 3,
+        "payloadKg": 901,
+        "cargoVolumeLitres": "6.100–6.600 L"
+      },
+      {
+        "name": "Furgón M · 75 kWh · PLUS",
+        "price": "Precio por acabado pendiente",
+        "priceValue": null,
+        "battery": "75 kWh brutos · 69 kWh útiles",
+        "batteryType": "NMC622",
+        "power": "136 CV (100 kW)",
+        "range": "360 km WLTP",
+        "rangeValue": 360,
+        "weightKg": 2020,
+        "accel": "11,2–13,6 s",
+        "charging": "100 kW CC · 20–80 % en 35 min · 11 kW CA",
+        "seats": 3,
+        "payloadKg": 902,
+        "cargoVolumeLitres": "5.300–5.800 L"
+      },
+      {
+        "name": "Furgón XL · 75 kWh · PLUS",
+        "price": "Precio por acabado pendiente",
+        "priceValue": null,
+        "battery": "75 kWh brutos · 69 kWh útiles",
+        "batteryType": "NMC622",
+        "power": "136 CV (100 kW)",
+        "range": "356 km WLTP",
+        "rangeValue": 356,
+        "weightKg": 2052,
+        "accel": "11,2–13,6 s",
+        "charging": "100 kW CC · 20–80 % en 35 min · 11 kW CA",
+        "seats": 3,
+        "payloadKg": 902,
+        "cargoVolumeLitres": "6.100–6.600 L"
+      },
+      {
+        "name": "Doble cabina fija M · 75 kWh · PLUS",
+        "price": "Precio por acabado pendiente",
+        "priceValue": null,
+        "battery": "75 kWh brutos · 69 kWh útiles",
+        "batteryType": "NMC622",
+        "power": "136 CV (100 kW)",
+        "range": "350 km WLTP",
+        "rangeValue": 350,
+        "weightKg": 2163,
+        "accel": "11,2–13,6 s",
+        "charging": "100 kW CC · 20–80 % en 35 min · 11 kW CA",
+        "seats": 6,
+        "payloadKg": 838,
+        "cargoVolumeLitres": "Según segunda fila"
+      },
+      {
+        "name": "Furgón M · 49 kWh · MAX",
+        "price": "Precio por acabado pendiente",
+        "priceValue": null,
+        "battery": "49 kWh brutos · 42 kWh útiles",
+        "batteryType": "NMC811",
+        "power": "136 CV (100 kW)",
+        "range": "228 km WLTP",
+        "rangeValue": 228,
+        "weightKg": 1845,
+        "accel": "10,5–12,7 s",
+        "charging": "100 kW CC · 20–80 % en 31 min · 11 kW CA",
+        "seats": 3,
+        "payloadKg": 900,
+        "cargoVolumeLitres": "5.300–5.800 L"
+      },
+      {
+        "name": "Furgón XL · 49 kWh · MAX",
+        "price": "Precio por acabado pendiente",
+        "priceValue": null,
+        "battery": "49 kWh brutos · 42 kWh útiles",
+        "batteryType": "NMC811",
+        "power": "136 CV (100 kW)",
+        "range": "226 km WLTP",
+        "rangeValue": 226,
+        "weightKg": 1867,
+        "accel": "10,5–12,7 s",
+        "charging": "100 kW CC · 20–80 % en 31 min · 11 kW CA",
+        "seats": 3,
+        "payloadKg": 899,
+        "cargoVolumeLitres": "6.100–6.600 L"
+      },
+      {
+        "name": "Furgón M · 75 kWh · MAX",
+        "price": "Precio por acabado pendiente",
+        "priceValue": null,
+        "battery": "75 kWh brutos · 69 kWh útiles",
+        "batteryType": "NMC622",
+        "power": "136 CV (100 kW)",
+        "range": "360 km WLTP",
+        "rangeValue": 360,
+        "weightKg": 2020,
+        "accel": "11,2–13,6 s",
+        "charging": "100 kW CC · 20–80 % en 35 min · 11 kW CA",
+        "seats": 3,
+        "payloadKg": 900,
+        "cargoVolumeLitres": "5.300–5.800 L"
+      },
+      {
+        "name": "Furgón XL · 75 kWh · MAX",
+        "price": "Precio por acabado pendiente",
+        "priceValue": null,
+        "battery": "75 kWh brutos · 69 kWh útiles",
+        "batteryType": "NMC622",
+        "power": "136 CV (100 kW)",
+        "range": "356 km WLTP",
+        "rangeValue": 356,
+        "weightKg": 2052,
+        "accel": "11,2–13,6 s",
+        "charging": "100 kW CC · 20–80 % en 35 min · 11 kW CA",
+        "seats": 3,
+        "payloadKg": 900,
+        "cargoVolumeLitres": "6.100–6.600 L"
+      },
+      {
+        "name": "Doble cabina fija M · 75 kWh · MAX",
+        "price": "Precio por acabado pendiente",
+        "priceValue": null,
+        "battery": "75 kWh brutos · 69 kWh útiles",
+        "batteryType": "NMC622",
+        "power": "136 CV (100 kW)",
+        "range": "348 km WLTP",
+        "rangeValue": 348,
+        "weightKg": 2163,
+        "accel": "11,2–13,6 s",
+        "charging": "100 kW CC · 20–80 % en 35 min · 11 kW CA",
+        "seats": 6,
+        "payloadKg": 805,
+        "cargoVolumeLitres": "Según segunda fila"
       }
     ],
     "images": [
@@ -19521,14 +19738,15 @@ const carsData = [
       "https://www.citroen.es/vehiculos-citroen/comerciales/e-jumpy.html",
       "https://www.citroen.es/content/dam/citroen/spain/pdf/caracteristicas-tecnicas/CT_Jumpy.pdf",
       "https://www.citroen.de/content/dam/citroen/germany/b2c/pricelists/05-26/Preisliste_Citroen_Jumpy_30-04-2026.pdf",
-      "https://www.carwow.es/citroen/e-jumpy/ofertas"
+      "https://www.carwow.es/citroen/e-jumpy/ofertas",
+      "https://www.espaciofurgo.com/ficha/citroen-e-jumpy/"
     ],
     "dataStatus": {
-      "checkedAt": "30/11/2026",
-      "status": "Autonomías de las configuraciones First de la ficha técnica española de noviembre de 2026. Rangos de aceleración y química por batería según documentación técnica Citroën."
+      "checkedAt": "24/12/2026",
+      "status": "Seis tarifas de diciembre por carrocería/batería y 10 configuraciones Plus/Max de ficha española desde producción noviembre (precios exactos pendientes). Pesos en vacío sin conductor: 1.845–2.163 kg furgón/doble, 1.810 piso cabina. Autonomías 213–360 km según carrocería, carga 31/35 min oficial. Galería pendiente."
     },
     "launchYear": 2024,
-    "weightKg": 1920,
+    "weightKg": 1845,
     "batteryType": "NMC",
     "frunkText": "Sin maletero delantero",
     "warranty": {
@@ -19540,14 +19758,19 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de referencia para los furgones en España, sin ofertas, financiación ni ayudas, según Carwow. Precio de la doble cabina pendiente de verificar."
+      "note": "Fleetdata diciembre: seis tarifas genéricas de furgón, doble cabina y piso cabina con 21 % de IVA añadido, sin campañas, ayudas ni financiación. No identifica acabado; PLUS/MAX exactos pendientes. Se excluye la gama Combi de pasajeros y las variantes de hidrógeno."
     },
     "chargingInfo": {
       "dcMax": "100 kW",
       "acMax": "11 kW trifásica",
-      "connector": "CCS2"
+      "connector": "CCS2",
+      "fastChargeText": "20–80 % en 31 min (49 kWh) / 35 min (75 kWh); 0–100 % CA 11 kW en 4 h 50 / 7 h 30"
     },
-    "colorAvailability": "Colores anunciados por Citroën España. Disponibilidad según acabado."
+    "colorAvailability": "Colores anunciados por Citroën España. Disponibilidad según acabado.",
+    "cargoVolumeM3": "5,3–6,6",
+    "cargoVolumeLitres": "5.300–6.600 L (furgón)",
+    "payloadKgMax": 903,
+    "cargoLengthMm": 4024
   },
   {
     "id": 102,
@@ -19555,11 +19778,11 @@ const carsData = [
     "model": "ë-Jumper",
     "type": "Furgoneta de carga",
     "seats": 3,
-    "priceMin": 64372,
+    "priceMin": 61105,
     "priceMax": 67639,
-    "priceText": "64.372–67.639 €",
-    "rangeText": "356–409 km WLTP",
-    "minRangeVal": 356,
+    "priceText": "61.105–67.639 € (ref. noviembre)",
+    "rangeText": "260–409 km WLTP (según carrocería)",
+    "minRangeVal": 260,
     "maxRangeVal": 409,
     "batteryText": "110 kWh",
     "powerText": "270 CV",
@@ -19567,15 +19790,16 @@ const carsData = [
     "acceleration": "Sin dato oficial publicado",
     "dimensions": "5.998–6.363 × 2.050 × 2.612–2.850 mm",
     "charging": "150 kW CC · 22 kW CA",
-    "description": "La furgoneta eléctrica más grande de Citroën. El furgón tiene tres plazas y se ofrece en tres tamaños de caja, de 13 a 17 m³, con una batería de 110 kWh y versiones de 3,5 o 4,25 t de masa máxima autorizada.",
+    "description": "La furgoneta eléctrica más grande de Citroën. El furgón tiene tres plazas y se ofrece en tres tamaños de caja, de 13 a 17 m³, con una batería de 110 kWh y versiones de 3,5 o 4,25 t de masa máxima autorizada. La ficha técnica española incluye cuatro chasis cabina y una caja abierta, con autonomía y carga útil propias.",
     "highlights": [
-      "El L3H2 ofrece 13 m³, el L3H3 15 m³ y el L4H3 17 m³.",
-      "Los furgones de 4,25 t admiten hasta 1.435 kg de carga útil según la configuración española.",
+      "Furgón L3H2: 13.000 L; L3H3: 15.000 L; L4H3: 17.000 L.",
+      "Furgones de 4,25 t con hasta 1.435 kg de carga útil; chasis antes de carrozar, hasta 1.770 kg.",
       "Carga trifásica de 22 kW en CA y rápida de 150 kW en CC."
     ],
     "considerations": [
-      "Las autonomías de esta ficha corresponden a los furgones Max del catálogo técnico español.",
-      "La carga útil varía de 635 a 1.435 kg según la carrocería y la masa máxima autorizada."
+      "Autonomía oficial por carrocería: furgones 356–409 km, chasis cabina 260–292 km, caja abierta 304 km. Web comercial anuncia máximos generales de 424–430 km.",
+      "La carga útil varía de 635 a 1.435 kg según la carrocería y la masa máxima autorizada.",
+      "Pesos en orden de marcha con conductor, según ficha española de marzo; la transformación del chasis puede cambiar la autonomía y carga útil."
     ],
     "idealFor": [
       "Distribución de mercancías voluminosas",
@@ -19584,7 +19808,7 @@ const carsData = [
     "trims": [
       {
         "name": "Max L3H2 · 3,5 t · 13 m³",
-        "price": "64.372 €",
+        "price": "64.372 € (ref. noviembre)",
         "priceValue": 64372,
         "battery": "110 kWh",
         "batteryType": "NMC",
@@ -19592,11 +19816,13 @@ const carsData = [
         "range": "378 km WLTP",
         "rangeValue": 378,
         "weightKg": 2865,
-        "charging": "150 kW CC · 22 kW CA"
+        "charging": "150 kW CC · 0–80 % en 55 min · 22 kW CA",
+        "payloadKg": 710,
+        "cargoVolumeLitres": "13.000 L"
       },
       {
         "name": "Max L3H3 · 3,5 t · 15 m³",
-        "price": "65.461 €",
+        "price": "65.461 € (ref. noviembre)",
         "priceValue": 65461,
         "battery": "110 kWh",
         "batteryType": "NMC",
@@ -19604,11 +19830,13 @@ const carsData = [
         "range": "358 km WLTP",
         "rangeValue": 358,
         "weightKg": 2890,
-        "charging": "150 kW CC · 22 kW CA"
+        "charging": "150 kW CC · 0–80 % en 55 min · 22 kW CA",
+        "payloadKg": 685,
+        "cargoVolumeLitres": "15.000 L"
       },
       {
         "name": "Max L4H3 · 3,5 t · 17 m³",
-        "price": "66.550 €",
+        "price": "66.550 € (ref. noviembre)",
         "priceValue": 66550,
         "battery": "110 kWh",
         "batteryType": "NMC",
@@ -19616,11 +19844,13 @@ const carsData = [
         "range": "356 km WLTP",
         "rangeValue": 356,
         "weightKg": 2940,
-        "charging": "150 kW CC · 22 kW CA"
+        "charging": "150 kW CC · 0–80 % en 55 min · 22 kW CA",
+        "payloadKg": 635,
+        "cargoVolumeLitres": "17.000 L"
       },
       {
         "name": "Max L3H3 · 4,25 t · 15 m³",
-        "price": "66.550 €",
+        "price": "66.550 € (ref. noviembre)",
         "priceValue": 66550,
         "battery": "110 kWh",
         "batteryType": "NMC",
@@ -19628,11 +19858,13 @@ const carsData = [
         "range": "409 km WLTP",
         "rangeValue": 409,
         "weightKg": 2890,
-        "charging": "150 kW CC · 22 kW CA"
+        "charging": "150 kW CC · 0–80 % en 55 min · 22 kW CA",
+        "payloadKg": 1435,
+        "cargoVolumeLitres": "15.000 L"
       },
       {
         "name": "Max L4H3 · 4,25 t · 17 m³",
-        "price": "67.639 €",
+        "price": "67.639 € (ref. noviembre)",
         "priceValue": 67639,
         "battery": "110 kWh",
         "batteryType": "NMC",
@@ -19640,7 +19872,79 @@ const carsData = [
         "range": "406 km WLTP",
         "rangeValue": 406,
         "weightKg": 2940,
-        "charging": "150 kW CC · 22 kW CA"
+        "charging": "150 kW CC · 0–80 % en 55 min · 22 kW CA",
+        "payloadKg": 1385,
+        "cargoVolumeLitres": "17.000 L"
+      },
+      {
+        "name": "Chasis cabina L3 H1 · 3,5 t",
+        "price": "61.105 € (ref. noviembre)",
+        "priceValue": 61105,
+        "battery": "110 kWh",
+        "batteryType": "NMC",
+        "power": "270 CV (200 kW)",
+        "range": "260 km WLTP (ficha técnica)",
+        "rangeValue": 260,
+        "weightKg": 2555,
+        "charging": "150 kW CC · 0–80 % en 55 min · 22 kW CA",
+        "payloadKg": 1020,
+        "cargoVolumeLitres": "Según transformación"
+      },
+      {
+        "name": "Chasis cabina L4 H1 · 3,5 t",
+        "price": "61.468 € (ref. noviembre)",
+        "priceValue": 61468,
+        "battery": "110 kWh",
+        "batteryType": "NMC",
+        "power": "270 CV (200 kW)",
+        "range": "260 km WLTP (ficha técnica)",
+        "rangeValue": 260,
+        "weightKg": 2570,
+        "charging": "150 kW CC · 0–80 % en 55 min · 22 kW CA",
+        "payloadKg": 1005,
+        "cargoVolumeLitres": "Según transformación"
+      },
+      {
+        "name": "Chasis cabina L3 H1 · 4,25 t",
+        "price": "62.194 € (ref. noviembre)",
+        "priceValue": 62194,
+        "battery": "110 kWh",
+        "batteryType": "NMC",
+        "power": "270 CV (200 kW)",
+        "range": "292 km WLTP (ficha técnica)",
+        "rangeValue": 292,
+        "weightKg": 2555,
+        "charging": "150 kW CC · 0–80 % en 55 min · 22 kW CA",
+        "payloadKg": 1770,
+        "cargoVolumeLitres": "Según transformación"
+      },
+      {
+        "name": "Chasis cabina L4 H1 · 4,25 t",
+        "price": "62.557 € (ref. noviembre)",
+        "priceValue": 62557,
+        "battery": "110 kWh",
+        "batteryType": "NMC",
+        "power": "270 CV (200 kW)",
+        "range": "292 km WLTP (ficha técnica)",
+        "rangeValue": 292,
+        "weightKg": 2570,
+        "charging": "150 kW CC · 0–80 % en 55 min · 22 kW CA",
+        "payloadKg": 1755,
+        "cargoVolumeLitres": "Según transformación"
+      },
+      {
+        "name": "Caja cabina L3 H1 · 3,5 t",
+        "price": "64.735 € (ref. noviembre)",
+        "priceValue": 64735,
+        "battery": "110 kWh",
+        "batteryType": "NMC",
+        "power": "270 CV (200 kW)",
+        "range": "304 km WLTP (ficha técnica)",
+        "rangeValue": 304,
+        "weightKg": 2795,
+        "charging": "150 kW CC · 0–80 % en 55 min · 22 kW CA",
+        "payloadKg": 780,
+        "cargoVolumeLitres": "Caja abierta (superficie 7,8 m²)"
       }
     ],
     "images": [
@@ -19686,11 +19990,13 @@ const carsData = [
       "https://www.citroen.es/vehiculos-citroen/comerciales/e-jumper.html",
       "https://www.citroen.es/content/dam/citroen/spain/pdf/caracteristicas-tecnicas/CT_Jumper.pdf",
       "https://www.citroen.de/content/dam/citroen/germany/b2b/pricelist-brochure/Preisliste-Citroen-e-Jumper-Kastenwagen-18.03.2026.pdf",
-      "https://www.coches.net/s/citroen/jumper/"
+      "https://www.coches.net/s/citroen/jumper/",
+      "https://www.citroen.es/universo-citroen/noticias/citroen-jumper.html",
+      "https://www.espaciofurgo.com/ficha/citroen-e-jumper/"
     ],
     "dataStatus": {
-      "checkedAt": "30/11/2026",
-      "status": "Ficha de los furgones de 200 kW del catálogo español de marzo de 2026. Potencia comercial de Citroën España: 270 CV."
+      "checkedAt": "24/12/2026",
+      "status": "Diez variantes (5 furgones, 4 chasis y caja cabina) según ficha técnica oficial española de marzo. Peso con conductor, 2.555–2.940 kg, carga y WLTP por carrocería. PVP de referencia noviembre de Coches.net, diciembre sin tarifa confirmada. 200 kW/270 CV en ficha y 205 kW en web comercial (se mantiene ficha). Carga oficial 0–80 % 55 min; galería pendiente."
     },
     "launchYear": 2024,
     "weightKg": 2865,
@@ -19705,14 +20011,19 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP de referencia por carrocería y masa máxima en España según Coches.net, sin aplicar promociones ni ayudas."
+      "note": "Diez PVP de referencia con IVA de Coches.net, última tabla localizada noviembre 2026; no se ha podido confirmar una tarifa oficial de diciembre. Los furgones conservan la referencia anterior y se añaden los chasis/caja. Sin financiación ni ayudas."
     },
     "chargingInfo": {
       "dcMax": "150 kW",
       "acMax": "22 kW trifásica",
-      "connector": "CCS2"
+      "connector": "CCS2",
+      "fastChargeText": "0–80 % en 55 min (150 kW CC), 0–100 % en 6 h (22 kW CA) según Citroën"
     },
-    "colorAvailability": "Colores anunciados por Citroën España. Disponibilidad según carrocería."
+    "colorAvailability": "Colores anunciados por Citroën España. Disponibilidad según carrocería.",
+    "cargoVolumeM3": "13–17",
+    "cargoVolumeLitres": "13.000–17.000 L (furgón)",
+    "cargoLengthMm": 4070,
+    "payloadKgMax": 1770
   },
   {
     "id": 103,
