@@ -28444,4 +28444,275 @@ const carsData = [
     "availability": "Berlina G60, no incluye Touring G61."
   }
 }
+,
+{
+  "id": 145,
+  "brand": "BMW",
+  "model": "i3 Berlina",
+  "type": "Berlina",
+  "launchYear": 2026,
+  "seats": 5,
+  "priceMin": 58400,
+  "priceMax": 63900,
+  "priceText": "58.400–63.900 €",
+  "rangeText": "631–912 km",
+  "minRangeVal": 631,
+  "maxRangeVal": 912,
+  "batteryText": "82,8–108,7 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "374–469 CV",
+  "trunk": 420,
+  "frunkText": "31 L",
+  "weightKg": 2165,
+  "weightText": "2.165–2.280 kg (CE)",
+  "acceleration": "4,7–5,4 s",
+  "dimensions": "4,760 × 1,865 × 1,480 m",
+  "charging": "300–400 kW CC · 10–80 % en 21 min",
+  "description": "El BMW i3 Berlina (NA0) es el segundo modelo de la Neue Klasse, con arquitectura eléctrica de 800 V y celdas NMC de sexta generación. Las versiones 40 xDrive y 50 xDrive tienen dos motores, tracción integral y una autonomía WLTP de 631 a 912 km según configuración. No debe confundirse con el i3 compacto de 2013.",
+  "highlights": [
+    "Autonomía WLTP de 631–912 km según versión y equipamiento.",
+    "Carga rápida de 300–400 kW: 10–80 % en 21 min.",
+    "Maletero de 420 L y compartimento delantero de 31 L.",
+    "Tracción integral de serie y BMW Panoramic iDrive."
+  ],
+  "considerations": [
+    "El 50 xDrive ofrece la batería de mayor capacidad y autonomía.",
+    "Carga en CA de 22 kW opcional.",
+    "La carga bidireccional requiere equipamiento opcional."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Uso mixto",
+    "Berlina premium"
+  ],
+  "trims": [
+    {
+      "name": "40 xDrive",
+      "price": "58.400 €",
+      "priceValue": 58400,
+      "battery": "82,8 kWh útiles",
+      "batteryType": "NMC",
+      "power": "275 kW (374 CV)",
+      "range": "631–710 km WLTP",
+      "rangeValue": 710,
+      "weightKg": 2165,
+      "accel": "5,4 s",
+      "charging": "300 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 420,
+      "traction": "Tracción integral",
+      "source": "https://www.bmw.es/es/coches-bmw/serie-3/berlina/bmw-i3-berlina-datos-tecnicos.html"
+    },
+    {
+      "name": "50 xDrive",
+      "price": "63.900 €",
+      "priceValue": 63900,
+      "battery": "108,7 kWh útiles",
+      "batteryType": "NMC",
+      "power": "345 kW (469 CV)",
+      "range": "815–912 km WLTP",
+      "rangeValue": 912,
+      "weightKg": 2280,
+      "accel": "4,7 s",
+      "charging": "400 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 420,
+      "traction": "Tracción integral",
+      "source": "https://www.bmw.es/es/coches-bmw/serie-3/berlina/bmw-i3-berlina-datos-tecnicos.html"
+    }
+  ],
+  "images": [
+    "img/cars/bmw-i3/bmw_i3_01.webp",
+    "img/cars/bmw-i3/bmw_i3_02.webp",
+    "img/cars/bmw-i3/bmw_i3_03.webp",
+    "img/cars/bmw-i3/bmw_i3_04.webp",
+    "img/cars/bmw-i3/bmw_i3_05.webp",
+    "img/cars/bmw-i3/bmw_i3_06.webp",
+    "img/cars/bmw-i3/bmw_i3_07.webp",
+    "img/cars/bmw-i3/bmw_i3_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/bmw-i3/bmw_i3_01.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_NA0_IMG_9341.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista delantera tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/bmw-i3/bmw_i3_02.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_NA0_IMG_8485.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista lateral. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/bmw-i3/bmw_i3_03.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_NA0_Auto_Zuerich_2026_IMG_8838.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista trasera tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/bmw-i3/bmw_i3_04.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_NA0_Auto_Zuerich_2026_IMG_9250.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista general del habitáculo. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/bmw-i3/bmw_i3_05.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_NA0_Auto_Zuerich_2026_IMG_9248.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Puesto de conducción y consola. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/bmw-i3/bmw_i3_06.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_NA0_Auto_Zuerich_2026_IMG_9251.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Maletero trasero. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/bmw-i3/bmw_i3_07.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_NA0_Auto_Zuerich_2026_IMG_9152.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Compartimento delantero. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/bmw-i3/bmw_i3_08.webp",
+      "author": "Turning67",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_i3_2026.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista delantera exterior. Imagen redimensionada y convertida a WebP; equipamiento según versión."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:BMW_NA0_IMG_9341.jpg",
+    "https://commons.wikimedia.org/wiki/File:BMW_NA0_IMG_8485.jpg",
+    "https://commons.wikimedia.org/wiki/File:BMW_NA0_Auto_Zuerich_2026_IMG_8838.jpg",
+    "https://commons.wikimedia.org/wiki/File:BMW_NA0_Auto_Zuerich_2026_IMG_9250.jpg",
+    "https://commons.wikimedia.org/wiki/File:BMW_NA0_Auto_Zuerich_2026_IMG_9248.jpg",
+    "https://commons.wikimedia.org/wiki/File:BMW_NA0_Auto_Zuerich_2026_IMG_9251.jpg",
+    "https://commons.wikimedia.org/wiki/File:BMW_NA0_Auto_Zuerich_2026_IMG_9152.jpg",
+    "https://commons.wikimedia.org/wiki/File:BMW_i3_2026.jpg"
+  ],
+  "photoSourceNote": "Fotografías reales NA0 bajo CC BY-SA 4.0, distintas configuraciones.",
+  "colors": [
+    {
+      "name": "Alpine White",
+      "hex": "#F5F5EF"
+    },
+    {
+      "name": "Mineral White",
+      "hex": "#E5E4DD"
+    },
+    {
+      "name": "Black Sapphire",
+      "hex": "#202225"
+    },
+    {
+      "name": "Space Silver",
+      "hex": "#B6BBBF"
+    },
+    {
+      "name": "Fire Red",
+      "hex": "#A62F35"
+    },
+    {
+      "name": "Ocean Wave Blue",
+      "hex": "#54788F"
+    },
+    {
+      "name": "Polarised Grey",
+      "hex": "#666B6B"
+    },
+    {
+      "name": "Eucalyptus Green",
+      "hex": "#6E897D"
+    },
+    {
+      "name": "M Brooklyn Grey",
+      "hex": "#A1A7AA"
+    },
+    {
+      "name": "M Le Castellet Blue",
+      "hex": "#234E9C"
+    },
+    {
+      "name": "BMW Individual Frozen Space Silver",
+      "hex": "#C3C7C6"
+    }
+  ],
+  "colorSources": [
+    "https://www.bmw.es/es/coches-bmw/serie-3/berlina/bmw-i3-berlina.html",
+    "https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pricelists/preisliste-bmwi3.pdf.coredownload.inline.pdf",
+    "https://www.carwow.es/bmw/i3/colores"
+  ],
+  "colorResearchNote": "Cinco pinturas en página BMW España; gama de once contrastada con tarifa oficial alemana noviembre 2026 y referencias españolas. Hex orientativos.",
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=BMW+i3+Neue+Klasse+2026+prueba",
+      "thumb": "img/cars/bmw-i3/bmw_i3_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/bmw.svg",
+    "group": "BMW Group",
+    "relation": "Marca del grupo",
+    "note": "BMW es una marca alemana del BMW Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "BMW Group",
+  "brandUrl": "https://www.bmw.es/es/coches-bmw/serie-3/berlina/bmw-i3-berlina.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie al contado, IVA incluido.",
+    "source": "https://newsroom.bmwgroup.com/emea/es/precios-para-espana-nuevo-bmw-i3/"
+  },
+  "chargingInfo": {
+    "dcMax": "300–400 kW",
+    "acMax": "11 kW (22 opcional)",
+    "fastChargeText": "10–80 % en 21 min",
+    "connector": "CCS2",
+    "v2l": "Opcional (3,7 kW)"
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "sources": [
+    "https://www.bmw.es/es/coches-bmw/serie-3/berlina/bmw-i3-berlina-datos-tecnicos.html",
+    "https://www.bmw.es/es/coches-bmw/serie-3/berlina/bmw-i3-berlina.html",
+    "https://newsroom.bmwgroup.com/emea/es/precios-para-espana-nuevo-bmw-i3/",
+    "https://newsroom.bmwgroup.com/global/de/von-der-zellchemie-bis-ins-fahrzeug-so-entwickelt-die-bmw-group-ihre-gen6-hochvoltbatterie/",
+    "https://www.bmw.de/content/dam/bmw/marketDE/bmw_de/new-vehicles/pricelists/preisliste-bmwi3.pdf.coredownload.inline.pdf",
+    "https://www.bmw.es/es/topics/accesorios-servicios/bmw-service/servicios-exclusivos-garantia-bmw.html",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/i3/na0-za0/352889/",
+    "https://newsroom.bmwgroup.com/emea/the-bmw-i3-50-xdrive-first-edition---orders-now-open/"
+  ],
+  "dataStatus": {
+    "status": "Gama, precios y datos técnicos verificados.",
+    "checkedAt": "24/12/2026"
+  },
+  "technicalNotes": {
+    "weight": "Peso en vacío CE con conductor de 75 kg, por versión.",
+    "battery": "108,7 kWh netos BMW First Edition; 82,8 kWh netos ADAC. NMC Gen6 confirmado por BMW Group diciembre 2026.",
+    "range": "Intervalos WLTP de BMW España, por motorización y equipamiento.",
+    "price": "PVP confirmado comunicado BMW España 05/11/2026. Oferta al contado 57.433,04 € excluida.",
+    "availability": "40 y 50 xDrive disponibles; M60 anunciado para 2027, no incluido.",
+    "charging": "V2L/V2V/Home Backup requiere AC Charging Professional y adaptadores."
+  }
+}
 ];
