@@ -34342,4 +34342,497 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 165,
+  "brand": "Lexus",
+  "brandInfo": {
+    "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lexus_logo.svg",
+    "group": "Toyota Motor Corporation",
+    "relation": "Marca premium de Toyota",
+    "note": "Lexus es la división de vehículos premium del grupo Toyota, originaria de Japón."
+  },
+  "warranty": {
+    "vehicle": "3 años / 100.000 km · Lexus Relax hasta 15 años / 250.000 km con mantenimiento",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo",
+    "source": "https://www.lexusauto.es/propietarios/garantia/garantia-del-fabricante"
+  },
+  "frunkText": "No confirmado",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP al contado, IVA incluido, antes de descuentos."
+  },
+  "model": "ES",
+  "type": "Berlina grande",
+  "launchYear": 2026,
+  "seats": 5,
+  "priceMin": 61500,
+  "priceMax": 78500,
+  "priceText": "61.500–78.500 €",
+  "rangeText": "494–581 km",
+  "minRangeVal": 494,
+  "maxRangeVal": 581,
+  "batteryText": "75–77 kWh (71–72 útiles)",
+  "batteryType": "NMC",
+  "powerText": "224–343 CV",
+  "trunk": 517,
+  "trunkText": "517 L VDA",
+  "acceleration": "5,5–8,0 s",
+  "dimensions": "5,140 × 1,920 × 1,560 m",
+  "charging": "150 kW CC · 22 kW CA",
+  "weightText": "2.150–2.305 kg",
+  "description": "La octava generación del Lexus ES incorpora por primera vez dos motorizaciones 100 % eléctricas: 350e con tracción delantera y 500e con tracción total DIRECT4. Es una berlina de gran tamaño, con cinco plazas y especial atención al confort trasero.",
+  "highlights": [
+    "581 km WLTP en el 350e Signature Efficiency.",
+    "Maletero de 517 litros VDA con kit antipinchazos.",
+    "Cargador de corriente alterna de 22 kW de serie.",
+    "Acabado Omotenashi+ con opciones de confort para las plazas traseras."
+  ],
+  "considerations": [
+    "La versión de tracción total reduce la autonomía a 494 km.",
+    "Supera los cinco metros de longitud.",
+    "Con rueda de repuesto temporal el maletero se reduce a 462 litros."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Berlina premium",
+    "Confort de pasajeros"
+  ],
+  "chargingInfo": {
+    "dcMax": "150 kW",
+    "acMax": "22 kW",
+    "fastChargeText": "10–80 % en 28 min",
+    "connector": "CCS2"
+  },
+  "trims": [
+    {
+      "name": "350e Signature Efficiency FWD",
+      "price": "61.500 €",
+      "priceValue": 61500,
+      "battery": "77 kWh (72 útiles)",
+      "batteryType": "NMC",
+      "power": "224 CV (165 kW)",
+      "range": "581 km WLTP",
+      "rangeValue": 581,
+      "accel": "8,0 s",
+      "weightText": "2.150–2.270 kg",
+      "charging": "150 kW CC / 22 kW CA",
+      "seats": 5,
+      "trunk": 517
+    },
+    {
+      "name": "350e Signature FWD",
+      "price": "63.100 €",
+      "priceValue": 63100,
+      "battery": "77 kWh (72 útiles)",
+      "batteryType": "NMC",
+      "power": "224 CV (165 kW)",
+      "range": "538 km WLTP",
+      "rangeValue": 538,
+      "accel": "8,0 s",
+      "weightText": "2.150–2.270 kg",
+      "charging": "150 kW CC / 22 kW CA",
+      "seats": 5,
+      "trunk": 517
+    },
+    {
+      "name": "500e Signature AWD",
+      "price": "66.100 €",
+      "priceValue": 66100,
+      "battery": "75 kWh (71 útiles)",
+      "batteryType": "NMC",
+      "power": "343 CV (252 kW)",
+      "range": "494 km WLTP",
+      "rangeValue": 494,
+      "accel": "5,5 s",
+      "weightText": "2.205–2.305 kg",
+      "charging": "150 kW CC / 22 kW CA",
+      "seats": 5,
+      "trunk": 517
+    },
+    {
+      "name": "350e Omotenashi+ FWD",
+      "price": "78.500 €",
+      "priceValue": 78500,
+      "battery": "77 kWh (72 útiles)",
+      "batteryType": "NMC",
+      "power": "224 CV (165 kW)",
+      "range": "531 km WLTP",
+      "rangeValue": 531,
+      "accel": "8,0 s",
+      "weightText": "2.150–2.270 kg",
+      "charging": "150 kW CC / 22 kW CA",
+      "seats": 5,
+      "trunk": 517
+    }
+  ],
+  "colors": [
+    {
+      "name": "Blanco Nova",
+      "hex": "#F2F1ED"
+    },
+    {
+      "name": "Negro Graphite",
+      "hex": "#1B1C20"
+    },
+    {
+      "name": "Iridio Sonic",
+      "hex": "#B9BCC1"
+    },
+    {
+      "name": "Gris Berlín",
+      "hex": "#74787B"
+    },
+    {
+      "name": "Copper Petra",
+      "hex": "#B87559"
+    },
+    {
+      "name": "Azul Egeo",
+      "hex": "#577388"
+    },
+    {
+      "name": "Titanium",
+      "hex": "#A39F97"
+    }
+  ],
+  "brandUrl": "https://www.lexusauto.es/modelos/es",
+  "dataStatus": {
+    "status": "Tarifa oficial septiembre 2026 y cuatro acabados del configurador verificados. El configurador muestra 62.250 € para Efficiency en color especial; suplemento oficial 750 €, base 61.500 €. Catálogo técnico octubre 2026, 517 L VDA con kit, 462 L con rueda temporal. NMC referencia EV Database para ambas capacidades; frunk y pesos exactos por acabado sin confirmar. Fotos UK, volante a la derecha.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://prensa.lexusauto.es/gama-y-precios-para-el-nuevo-lexus-es-2026-hibrido-y-electrico/",
+    "https://www.lexusauto.es/modelos/es/acabados",
+    "https://www.lexusauto.es/content/dam/lexus/nmsc/spain/catalogos/AAFF-ES_WEST_ALT_MB_MY26_EQUIPAMIENTO_oct26_v3.pdf",
+    "https://www.lexusauto.es/modelos/es",
+    "https://www.lexusauto.es/propietarios/garantia/garantia-del-fabricante",
+    "https://ev-database.org/uk/car/3492/Lexus-ES-350e",
+    "https://ev-database.org/car/3493/Lexus-ES-500e-DIRECT-4"
+  ],
+  "images": [
+    "img/cars/lexus-es/lexus_es_01.webp",
+    "img/cars/lexus-es/lexus_es_02.webp",
+    "img/cars/lexus-es/lexus_es_03.webp",
+    "img/cars/lexus-es/lexus_es_04.webp",
+    "img/cars/lexus-es/lexus_es_05.webp",
+    "img/cars/lexus-es/lexus_es_06.webp",
+    "img/cars/lexus-es/lexus_es_07.webp",
+    "img/cars/lexus-es/lexus_es_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Lexus ES eléctrico: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Lexus+ES+electrico+prueba",
+      "thumb": "img/cars/lexus-es/lexus_es_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/lexus-es/lexus_es_01.webp",
+      "author": "© Lexus UK Media / Toyota (GB) PLC",
+      "source": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2026/08/Lexus-ES350e-Statics-1-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.lexus.co.uk/images/lexus-es-350e-premium-plus-exterior-static-2026/",
+      "note": "Tres cuartos delantero. Fotografía oficial de prensa ES 350e UK, volante a la derecha según imagen. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/lexus-es/lexus_es_02.webp",
+      "author": "© Lexus UK Media / Toyota (GB) PLC",
+      "source": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2026/07/Lexus-ES350e-Statics-6-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.lexus.co.uk/images/lexus-es-350e-premium-plus-exterior-static-2026/",
+      "note": "Vista lateral. Fotografía oficial de prensa ES 350e UK, volante a la derecha según imagen. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/lexus-es/lexus_es_03.webp",
+      "author": "© Lexus UK Media / Toyota (GB) PLC",
+      "source": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2026/08/Lexus-ES350e-Statics-5-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.lexus.co.uk/images/lexus-es-350e-premium-plus-exterior-static-2026/",
+      "note": "Tres cuartos trasero. Fotografía oficial de prensa ES 350e UK, volante a la derecha según imagen. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/lexus-es/lexus_es_04.webp",
+      "author": "© Lexus UK Media / Toyota (GB) PLC",
+      "source": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2026/07/Lexus-ES350e-Interiors-1-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.lexus.co.uk/images/lexus-es-350e-premium-plus-interior-2026/",
+      "note": "Habitáculo. Fotografía oficial de prensa ES 350e UK, volante a la derecha según imagen. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/lexus-es/lexus_es_05.webp",
+      "author": "© Lexus UK Media / Toyota (GB) PLC",
+      "source": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2026/07/Lexus-ES350e-Interiors-7-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.lexus.co.uk/images/lexus-es-350e-premium-plus-interior-2026/",
+      "note": "Asientos delanteros. Fotografía oficial de prensa ES 350e UK, volante a la derecha según imagen. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/lexus-es/lexus_es_06.webp",
+      "author": "© Lexus UK Media / Toyota (GB) PLC",
+      "source": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2026/07/Lexus-ES350e-Interiors-10-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.lexus.co.uk/images/lexus-es-350e-premium-plus-interior-2026/",
+      "note": "Plazas traseras. Fotografía oficial de prensa ES 350e UK, volante a la derecha según imagen. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/lexus-es/lexus_es_07.webp",
+      "author": "© Lexus UK Media / Toyota (GB) PLC",
+      "source": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2026/07/Lexus-ES350e-Statics-20-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.lexus.co.uk/images/lexus-es-350e-premium-plus-exterior-static-2026/",
+      "note": "Maletero. Fotografía oficial de prensa ES 350e UK, volante a la derecha según imagen. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/lexus-es/lexus_es_08.webp",
+      "author": "© Lexus UK Media / Toyota (GB) PLC",
+      "source": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2026/07/Lexus-ES350e-Dynamics-10-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.lexus.co.uk/images/lexus-es-350e-premium-plus-exterior-dynamic-2026/",
+      "note": "Exterior dinámico. Fotografía oficial de prensa ES 350e UK, volante a la derecha según imagen. Convertida a WebP sin recortes."
+    }
+  ]
+},
+{
+  "id": 166,
+  "brand": "Lexus",
+  "brandInfo": {
+    "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lexus_logo.svg",
+    "group": "Toyota Motor Corporation",
+    "relation": "Marca premium de Toyota",
+    "note": "Lexus es la división de vehículos premium del grupo Toyota, originaria de Japón."
+  },
+  "warranty": {
+    "vehicle": "3 años / 100.000 km · Lexus Relax hasta 15 años / 250.000 km con mantenimiento",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo",
+    "source": "https://www.lexusauto.es/propietarios/garantia/garantia-del-fabricante"
+  },
+  "frunkText": "No confirmado",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP al contado, IVA incluido, antes de descuentos."
+  },
+  "model": "TZ",
+  "type": "SUV grande",
+  "launchYear": 2027,
+  "seats": 6,
+  "priceMin": 88000,
+  "priceMax": 105000,
+  "priceText": "88.000–105.000 €",
+  "rangeText": "480–530 km (prev.)",
+  "minRangeVal": null,
+  "maxRangeVal": null,
+  "batteryText": "95,8 kWh",
+  "batteryType": "NMC (ref.)",
+  "powerText": "313–408 CV",
+  "trunk": 257,
+  "trunkText": "257 L (6 plazas)",
+  "acceleration": "5,2–6,6 s (prev.)",
+  "dimensions": "5,100 × 1,990 × 1,705 m",
+  "charging": "150 kW CC · 22 kW CA",
+  "weightText": "2.610–2.630 kg (prev.)",
+  "description": "El Lexus TZ es un SUV eléctrico de lujo de seis plazas y tres filas, con batería de 95,8 kWh y tracción total DIRECT4. Los pedidos de la gama española están abiertos, con llegada prevista en 2027; las prestaciones y la autonomía aún están pendientes de homologación definitiva.",
+  "highlights": [
+    "Seis plazas individuales distribuidas en tres filas.",
+    "Batería de 95,8 kWh y tracción total en ambas motorizaciones.",
+    "257 litros con las seis plazas en uso; 1.987 L con filas traseras abatidas.",
+    "Carga trifásica de 22 kW y dirección trasera dinámica según versión."
+  ],
+  "considerations": [
+    "Autonomía y prestaciones pendientes de homologación final.",
+    "Longitud de 5,10 m y anchura de 1,99 m.",
+    "Con todas las plazas en uso el maletero se reduce a 257 L."
+  ],
+  "idealFor": [
+    "Familias numerosas",
+    "Viajes de seis pasajeros",
+    "SUV de lujo"
+  ],
+  "chargingInfo": {
+    "dcMax": "150 kW",
+    "acMax": "22 kW",
+    "fastChargeText": "10–80 % en 30–35 min (prev.)",
+    "connector": "CCS2"
+  },
+  "trims": [
+    {
+      "name": "450e Executive AWD",
+      "price": "88.000 €",
+      "priceValue": 88000,
+      "battery": "95,8 kWh",
+      "batteryType": "NMC",
+      "power": "313 CV (230 kW)",
+      "range": "530 km (prev.)",
+      "rangeValue": null,
+      "accel": "6,6 s (prev.)",
+      "weightText": "2.610 kg (prev.)",
+      "charging": "150 kW CC / 22 kW CA",
+      "seats": 6,
+      "trunk": 257
+    },
+    {
+      "name": "550e Luxury AWD",
+      "price": "103.000 €",
+      "priceValue": 103000,
+      "battery": "95,8 kWh",
+      "batteryType": "NMC",
+      "power": "408 CV (300 kW)",
+      "range": "480 km (prev.)",
+      "rangeValue": null,
+      "accel": "5,2 s (prev.)",
+      "weightText": "2.630 kg (prev.)",
+      "charging": "150 kW CC / 22 kW CA",
+      "seats": 6,
+      "trunk": 257
+    },
+    {
+      "name": "550e Luxury Bitono AWD",
+      "price": "105.000 €",
+      "priceValue": 105000,
+      "battery": "95,8 kWh",
+      "batteryType": "NMC",
+      "power": "408 CV (300 kW)",
+      "range": "480 km (prev.)",
+      "rangeValue": null,
+      "accel": "5,2 s (prev.)",
+      "weightText": "2.630 kg (prev.)",
+      "charging": "150 kW CC / 22 kW CA",
+      "seats": 6,
+      "trunk": 257
+    }
+  ],
+  "colors": [
+    {
+      "name": "Blanco Nova",
+      "hex": "#F2F1ED"
+    },
+    {
+      "name": "Negro Graphite",
+      "hex": "#1B1C20"
+    },
+    {
+      "name": "Iridio Sonic",
+      "hex": "#B9BCC1"
+    },
+    {
+      "name": "Gris Berlín",
+      "hex": "#74787B"
+    },
+    {
+      "name": "Copper Petra",
+      "hex": "#B87559"
+    },
+    {
+      "name": "Azul Egeo",
+      "hex": "#577388"
+    },
+    {
+      "name": "Verde Gaia",
+      "hex": "#747E6E"
+    }
+  ],
+  "brandUrl": "https://www.lexusauto.es/modelos/tz",
+  "dataStatus": {
+    "status": "Pedidos abiertos en centros españoles según tarifa 21/10/2026; llegada 2027. Tres PVP oficiales, pintura metalizada 1.400 € adicional; promoción al contado excluida. Ficha prototipo España 95,8 kWh, 530/480 km, 6,6/5,2 s, 2610/2630 kg aún no homologados. NMC referencia EV Database; no valor numérico WLTP en ranking hasta homologación. Fotos reales del vehículo de presentación; faltan fotografías de las plazas traseras, próximas a sustituir cuando disponibles.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://prensa.lexusauto.es/lexus-desvela-la-gama-y-precios-del-nuevo-tz/",
+    "https://www.lexusauto.es/modelos/tz-world-premiere",
+    "https://www.lexusauto.es/modelos/tz/rendimiento",
+    "https://www.lexusauto.es/modelos/tz/promociones-particulares-tz",
+    "https://newsroom.lexus.eu/lexus-unveils-the-tz-an-all-new-all-electric-six-seat-suv/",
+    "https://www.lexusauto.es/propietarios/garantia/garantia-del-fabricante",
+    "https://ev-database.org/car/3820/Lexus-TZ-450e-Long-Range",
+    "https://ev-database.org/car/3821/Lexus-TZ-550e-Long-Range"
+  ],
+  "images": [
+    "img/cars/lexus-tz/lexus_tz_01.webp",
+    "img/cars/lexus-tz/lexus_tz_02.webp",
+    "img/cars/lexus-tz/lexus_tz_03.webp",
+    "img/cars/lexus-tz/lexus_tz_04.webp",
+    "img/cars/lexus-tz/lexus_tz_05.webp",
+    "img/cars/lexus-tz/lexus_tz_06.webp",
+    "img/cars/lexus-tz/lexus_tz_07.webp",
+    "img/cars/lexus-tz/lexus_tz_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Lexus TZ eléctrico: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Lexus+TZ+electrico+prueba",
+      "thumb": "img/cars/lexus-tz/lexus_tz_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/lexus-tz/lexus_tz_01.webp",
+      "author": "© Lexus UK Media / Toyota (GB) PLC",
+      "source": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2026/05/DSC01232-%E6%8B%B7%E8%B4%9D-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.lexus.co.uk/images/lexus-tz-images-2026/",
+      "note": "Tres cuartos delantero. Fotografía oficial de prensa del vehículo de presentación TZ. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/lexus-tz/lexus_tz_02.webp",
+      "author": "© Lexus UK Media / Toyota (GB) PLC",
+      "source": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2026/05/DSC01276-%E6%8B%B7%E8%B4%9D-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.lexus.co.uk/images/lexus-tz-images-2026/",
+      "note": "Vista lateral. Fotografía oficial de prensa del vehículo de presentación TZ. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/lexus-tz/lexus_tz_03.webp",
+      "author": "© Lexus UK Media / Toyota (GB) PLC",
+      "source": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2026/05/DSC01273-%E6%8B%B7%E8%B4%9D-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.lexus.co.uk/images/lexus-tz-images-2026/",
+      "note": "Vista trasera. Fotografía oficial de prensa del vehículo de presentación TZ. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/lexus-tz/lexus_tz_04.webp",
+      "author": "© Lexus UK Media / Toyota (GB) PLC",
+      "source": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2026/05/DSC01164-%E6%8B%B7%E8%B4%9D-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.lexus.co.uk/images/lexus-tz-images-2026/",
+      "note": "Habitáculo. Fotografía oficial de prensa del vehículo de presentación TZ. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/lexus-tz/lexus_tz_05.webp",
+      "author": "© Lexus UK Media / Toyota (GB) PLC",
+      "source": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2026/05/DSC0480-%E6%8B%B7%E8%B4%9D-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.lexus.co.uk/images/lexus-tz-images-2026/",
+      "note": "Consola central. Fotografía oficial de prensa del vehículo de presentación TZ. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/lexus-tz/lexus_tz_06.webp",
+      "author": "© Lexus UK Media / Toyota (GB) PLC",
+      "source": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2026/05/DSC_0532-%E6%8B%B7%E8%B4%9D-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.lexus.co.uk/images/lexus-tz-images-2026/",
+      "note": "Detalle de acabados interiores. Fotografía oficial de prensa del vehículo de presentación TZ. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/lexus-tz/lexus_tz_07.webp",
+      "author": "© Lexus UK Media / Toyota (GB) PLC",
+      "source": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2026/05/DSC_0448-%E6%8B%B7%E8%B4%9D-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.lexus.co.uk/images/lexus-tz-images-2026/",
+      "note": "Detalle trasero. Fotografía oficial de prensa del vehículo de presentación TZ. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/lexus-tz/lexus_tz_08.webp",
+      "author": "© Lexus UK Media / Toyota (GB) PLC",
+      "source": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2026/05/DSC01214-%E6%8B%B7%E8%B4%9D-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.lexus.co.uk/images/lexus-tz-images-2026/",
+      "note": "Exterior desde arriba. Fotografía oficial de prensa del vehículo de presentación TZ. Convertida a WebP sin recortes."
+    }
+  ]
+}
 ];

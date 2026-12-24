@@ -40,10 +40,10 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
         </div>
     </header>
 <main class="brand-main"><a class="brand-back" href="/marcas/">← Todas las marcas</a><div class="brand-hero"><img id="brand-logo" class="brand-logo" alt="Logo de LEXUS" hidden><div><h1>LEXUS</h1><p class="brand-intro">Fabricante de coches eléctricos · Japón</p></div></div>
-<div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Japón</strong></div><div class="brand-fact"><small>Fundación</small><strong>1989</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>Lexus Motor Corporation</strong></div></div>
-<section class="brand-section"><h2>Sobre LEXUS</h2><p>Lexus es la marca premium del grupo Toyota, fundada en 1989. El RZ es su SUV totalmente eléctrico, con una gama renovada en 2026.</p><h2>Grupo y alianzas</h2><p>Lexus forma parte de Toyota Motor Corporation y comparte tecnologías eléctricas con el grupo.</p></section>
+<div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Japón</strong></div><div class="brand-fact"><small>Fundación</small><strong>1989</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>Toyota Motor Corporation</strong></div></div>
+<section class="brand-section"><h2>Sobre LEXUS</h2><p>Lexus es la marca premium del grupo Toyota, fundada en 1989. La gama eléctrica incluye el SUV RZ, la berlina ES y el SUV de seis plazas TZ.</p><h2>Grupo y alianzas</h2><p>Lexus forma parte de Toyota Motor Corporation y comparte tecnologías eléctricas con el grupo.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de LEXUS</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de LEXUS" loading="lazy" src="/comparador/?marca=LEXUS&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=LEXUS">Ver y comparar todos los LEXUS</a></section></main>
-<script src="/data/cars.js"></script><script>
+<script src="/data/cars.js?v=20261225-lexus"></script><script>
 const name="LEXUS";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";
