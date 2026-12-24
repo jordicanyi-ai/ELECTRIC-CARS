@@ -1283,14 +1283,6 @@ let currentImageIndexes = {};
 
                                 </p>
 
-                                <p class="text-xs text-slate-400 mt-1">
-
-                                    ${car.underReview
-                                        ? car.sources.map((url, index) => `<a class="text-blue-600 underline mr-3" href="${url}" target="_blank" rel="noopener noreferrer">Fuente ${index + 1} ↗</a>`).join('')
-                                        : 'Datos obtenidos de fuentes oficiales de los fabricantes y organismos europeos de referencia.'}
-
-                                </p>
-
                             </div>
 
                             <a href="${car.brandUrl}"
