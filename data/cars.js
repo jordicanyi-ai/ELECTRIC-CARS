@@ -29847,4 +29847,360 @@ const carsData = [
     "warranty": "3 años, promoción +1 año/60.000 condicionada no se incluye."
   }
 }
+,
+{
+  "id": 149,
+  "brand": "Hyundai",
+  "model": "IONIQ 5",
+  "type": "SUV",
+  "launchYear": 2021,
+  "seats": 5,
+  "priceMin": 44790,
+  "priceMax": 63790,
+  "priceText": "44.790–63.790 €",
+  "minRangeVal": 440,
+  "maxRangeVal": 570,
+  "rangeText": "440–570 km",
+  "batteryText": "63–84 kWh",
+  "batteryType": "NMC",
+  "powerText": "170–325 CV",
+  "trunk": 520,
+  "frunkText": "24–57 L",
+  "weightKg": 1880,
+  "weightText": "1.880–2.100 kg (sin conductor)",
+  "acceleration": "5,3–8,5 s",
+  "dimensions": "4,655 × 1,890 × 1,605 m",
+  "charging": "180–240 kW CC · 10–80 % en 18 min",
+  "description": "El Hyundai IONIQ 5 es un SUV eléctrico sobre la plataforma E-GMP de 800 V, con tres metros de batalla y un habitáculo espacioso. La actualización de 2024 incorpora baterías de 63 y 84 kWh, limpiaparabrisas trasero y una consola interior renovada. Ofrece propulsión trasera o integral y versiones N Line de aspecto deportivo.",
+  "highlights": [
+    "Carga rápida del 10 al 80 % en 18 minutos.",
+    "Autonomía WLTP de 440–570 km.",
+    "Maletero de 520 L y hasta 57 L delanteros.",
+    "V2L de hasta 3,6 kW según acabado."
+  ],
+  "considerations": [
+    "El 84 kWh ofrece mayor autonomía que la batería de 63 kWh.",
+    "La tracción integral reduce la autonomía y capacidad del frunk.",
+    "Los acabados N Line tienen neumáticos de mayor tamaño."
+  ],
+  "idealFor": [
+    "Uso familiar",
+    "Viajes",
+    "Carga rápida"
+  ],
+  "trims": [
+    {
+      "name": "Light 63 kWh RWD",
+      "price": "44.790 €",
+      "priceValue": 44790,
+      "battery": "63 kWh",
+      "batteryType": "NMC",
+      "power": "125 kW (170 CV)",
+      "range": "440 km WLTP",
+      "rangeValue": 440,
+      "weightKg": 1880,
+      "accel": "8,5 s",
+      "charging": "180 kW CC / 10,5 kW CA",
+      "trunk": 520,
+      "traction": "Tracción trasera",
+      "source": "https://www.carwow.es/hyundai/ioniq-5/caracteristicas-tecnicas"
+    },
+    {
+      "name": "Light 84 kWh RWD",
+      "price": "48.790 €",
+      "priceValue": 48790,
+      "battery": "84 kWh",
+      "batteryType": "NMC",
+      "power": "168 kW (228 CV)",
+      "range": "570 km WLTP",
+      "rangeValue": 570,
+      "weightKg": 1985,
+      "accel": "7,5 s",
+      "charging": "240 kW CC / 10,5 kW CA",
+      "trunk": 520,
+      "traction": "Tracción trasera",
+      "source": "https://www.carwow.es/hyundai/ioniq-5/caracteristicas-tecnicas"
+    },
+    {
+      "name": "Star 84 kWh RWD",
+      "price": "52.190 €",
+      "priceValue": 52190,
+      "battery": "84 kWh",
+      "batteryType": "NMC",
+      "power": "168 kW (228 CV)",
+      "range": "570 km WLTP",
+      "rangeValue": 570,
+      "weightKg": 1985,
+      "accel": "7,5 s",
+      "charging": "240 kW CC / 10,5 kW CA",
+      "trunk": 520,
+      "traction": "Tracción trasera",
+      "source": "https://www.carwow.es/hyundai/ioniq-5/caracteristicas-tecnicas"
+    },
+    {
+      "name": "N Line 84 kWh RWD",
+      "price": "54.690 €",
+      "priceValue": 54690,
+      "battery": "84 kWh",
+      "batteryType": "NMC",
+      "power": "168 kW (228 CV)",
+      "range": "515 km WLTP",
+      "rangeValue": 515,
+      "weightKg": 1995,
+      "accel": "7,5 s",
+      "charging": "240 kW CC / 10,5 kW CA",
+      "trunk": 520,
+      "traction": "Tracción trasera",
+      "source": "https://www.carwow.es/hyundai/ioniq-5/caracteristicas-tecnicas"
+    },
+    {
+      "name": "Energy 84 kWh RWD",
+      "price": "57.690 €",
+      "priceValue": 57690,
+      "battery": "84 kWh",
+      "batteryType": "NMC",
+      "power": "168 kW (228 CV)",
+      "range": "570 km WLTP",
+      "rangeValue": 570,
+      "weightKg": 1985,
+      "accel": "7,5 s",
+      "charging": "240 kW CC / 10,5 kW CA",
+      "trunk": 520,
+      "traction": "Tracción trasera",
+      "source": "https://www.carwow.es/hyundai/ioniq-5/caracteristicas-tecnicas"
+    },
+    {
+      "name": "Energy 84 kWh AWD",
+      "price": "61.790 €",
+      "priceValue": 61790,
+      "battery": "84 kWh",
+      "batteryType": "NMC",
+      "power": "239 kW (325 CV)",
+      "range": "500 km WLTP",
+      "rangeValue": 500,
+      "weightKg": 2100,
+      "accel": "5,3 s",
+      "charging": "240 kW CC / 10,5 kW CA",
+      "trunk": 520,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/hyundai/ioniq-5/caracteristicas-tecnicas"
+    },
+    {
+      "name": "N Line X 84 kWh AWD",
+      "price": "63.790 €",
+      "priceValue": 63790,
+      "battery": "84 kWh",
+      "batteryType": "NMC",
+      "power": "239 kW (325 CV)",
+      "range": "500 km WLTP",
+      "rangeValue": 500,
+      "weightKg": 2100,
+      "accel": "5,3 s",
+      "charging": "240 kW CC / 10,5 kW CA",
+      "trunk": 520,
+      "traction": "Tracción integral",
+      "source": "https://www.carwow.es/hyundai/ioniq-5/caracteristicas-tecnicas"
+    }
+  ],
+  "images": [
+    "img/cars/hyundai-ioniq-5/hyundai_ioniq_5_01.webp",
+    "img/cars/hyundai-ioniq-5/hyundai_ioniq_5_02.webp",
+    "img/cars/hyundai-ioniq-5/hyundai_ioniq_5_03.webp",
+    "img/cars/hyundai-ioniq-5/hyundai_ioniq_5_04.webp",
+    "img/cars/hyundai-ioniq-5/hyundai_ioniq_5_05.webp",
+    "img/cars/hyundai-ioniq-5/hyundai_ioniq_5_06.webp",
+    "img/cars/hyundai-ioniq-5/hyundai_ioniq_5_07.webp",
+    "img/cars/hyundai-ioniq-5/hyundai_ioniq_5_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/hyundai-ioniq-5/hyundai_ioniq_5_01.webp",
+      "author": "© M 93",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_f_31122024.jpg",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "note": "Vista delantera tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-5/hyundai_ioniq_5_02.webp",
+      "author": "Cutlass",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_Hyundai_IONIQ_5_SEL_in_Lucid_Blue,_front_right,_07-02-2026.jpg",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Vista exterior lateral tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-5/hyundai_ioniq_5_03.webp",
+      "author": "© M 93",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_h_31122024.jpg",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "note": "Vista trasera. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-5/hyundai_ioniq_5_04.webp",
+      "author": "© M 93",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_i_31122024.jpg",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "note": "Puesto de conducción. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-5/hyundai_ioniq_5_05.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_5_Modern_NE1_PE_Black_One-tone_(15).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Asientos delanteros. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-5/hyundai_ioniq_5_06.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_5_Modern_NE1_PE_Black_One-tone_(20).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Plazas traseras. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-5/hyundai_ioniq_5_07.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_5_Long_Range_Prestige_NE_PE_Cyber_Gray_Metallic_(2).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Portón abierto en exposición. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-ioniq-5/hyundai_ioniq_5_08.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_5_NE_PE_Digital_Teal_Green_Pearl_(2).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista exterior tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_f_31122024.jpg",
+    "https://commons.wikimedia.org/wiki/File:2026_Hyundai_IONIQ_5_SEL_in_Lucid_Blue,_front_right,_07-02-2026.jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_h_31122024.jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_i_31122024.jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_5_Modern_NE1_PE_Black_One-tone_(15).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_5_Modern_NE1_PE_Black_One-tone_(20).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_5_Long_Range_Prestige_NE_PE_Cyber_Gray_Metallic_(2).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_5_NE_PE_Digital_Teal_Green_Pearl_(2).jpg"
+  ],
+  "photoSourceNote": "Fotografías reales IONIQ 5 NE1 PE facelift, licencias CC BY-SA 3.0 DE, CC BY-SA 4.0 y CC0 1.0; distintos acabados y mercados.",
+  "colors": [
+    {
+      "name": "Lucid Blue",
+      "hex": "#68899D"
+    },
+    {
+      "name": "Atlas White",
+      "hex": "#F0F0E9"
+    },
+    {
+      "name": "Abyss Black",
+      "hex": "#202124"
+    },
+    {
+      "name": "Cyber Gray",
+      "hex": "#B0B1B0"
+    },
+    {
+      "name": "Digital Teal Green",
+      "hex": "#3E6766"
+    },
+    {
+      "name": "Ecotronic Gray",
+      "hex": "#626668"
+    },
+    {
+      "name": "Meta Blue",
+      "hex": "#637D9D"
+    },
+    {
+      "name": "Ultimate Red",
+      "hex": "#9E202B"
+    },
+    {
+      "name": "Atlas White Matte",
+      "hex": "#E1E2DB"
+    },
+    {
+      "name": "Celadon Gray Matte",
+      "hex": "#A2AAA5"
+    },
+    {
+      "name": "Ecotronic Gray Matte",
+      "hex": "#555B60"
+    },
+    {
+      "name": "Gravity Gold Matte",
+      "hex": "#9D9788"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/hyundai/ioniq-5/colores"
+  ],
+  "colorResearchNote": "Paleta española de referencia, tonos orientativos.",
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Hyundai+IONIQ+5+facelift+prueba",
+      "thumb": "img/cars/hyundai-ioniq-5/hyundai_ioniq_5_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/hyundai.png",
+    "group": "Hyundai Motor Group",
+    "relation": "Marca del grupo",
+    "note": "Hyundai es un fabricante surcoreano integrado en Hyundai Motor Group."
+  },
+  "countryOrigin": "Corea del Sur",
+  "automotiveGroup": "Hyundai Motor Group",
+  "brandUrl": "https://www.hyundai.com/es/es/modelos/ioniq5.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia al contado, IVA incluido.",
+    "source": "https://www.carwow.es/hyundai/ioniq-5/caracteristicas-tecnicas"
+  },
+  "chargingInfo": {
+    "dcMax": "180–240 kW",
+    "acMax": "10,5 kW",
+    "fastChargeText": "10–80 % en 18 min",
+    "connector": "CCS2",
+    "v2l": "Hasta 3,6 kW (según acabado)"
+  },
+  "warranty": {
+    "vehicle": "5 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "sources": [
+    "https://www.hyundai.com/es/es/modelos/ioniq5.html",
+    "https://dmassets.hyundai.com/is/content/hyundaiautoever/ioniq5_my25_202501pdf",
+    "https://dmassets.hyundai.com/is/content/hyundaiautoever/be-fr-brochure-ioniq-5pdf",
+    "https://www.hyundai.com/es/es/modelos/ioniq5/n-line.html",
+    "https://www.carwow.es/hyundai/ioniq-5/caracteristicas-tecnicas",
+    "https://www.carwow.es/hyundai/ioniq-5/colores",
+    "https://www.hyundai.com/es/es/posventa/myHyundaiCare/garantia.html",
+    "https://www.hyundai.com/es/es/modelos/ioniq5/rendimiento.html",
+    "https://ev-database.org/car/2235/Hyundai-IONIQ-5-63-kWh-RWD",
+    "https://ev-database.org/car/2236/Hyundai-IONIQ-5-84-kWh-RWD",
+    "https://ev-database.org/car/2237/Hyundai-IONIQ-5-84-kWh-AWD"
+  ],
+  "dataStatus": {
+    "status": "Gama y datos técnicos contrastados. PVP de referencia.",
+    "checkedAt": "24/12/2026"
+  },
+  "technicalNotes": {
+    "battery": "Capacidad nominal oficial Hyundai 63/84 kWh, útil estimada 60/80 EV DB; química NMC.",
+    "weight": "Tara mínima oficial España enero 2025 por motor y tamaño llanta, Carwow actual Energy RWD 19 pulgadas 1985 kg.",
+    "range": "440/570/500 España; N Line 515 página Hyundai España específica vs 530 Carwow. N Line X 500 tarifa de referencia España vs 495 dato europeo.",
+    "price": "PVP sin oferta de Carwow 7 combinaciones; N Line X presente en catálogo intermediario actual, no en resumen oficial España.",
+    "charging": "Potencia CC 180/240 ficha Bélgica MY26; España confirma 18min con cargador de 350 kW, no potencia del vehículo. 10,5 CA España.",
+    "availability": "IONIQ 5 N 650 CV es modelo separado, no se mezcla."
+  }
+}
 ];
