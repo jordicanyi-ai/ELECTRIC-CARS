@@ -216,17 +216,6 @@ const technicalSources = [...new Set(m.checkedAt ? [m.source,...(m.technicalSour
 const trimsHtml=car.trims.map(trim=>`<div class="border border-slate-200 rounded-2xl p-5 bg-white"><div class="text-xs text-blue-600 font-extrabold uppercase">${trim.name}</div><div class="text-xl font-black mt-1">${trim.price}</div><div class="text-[10px] text-slate-500">${m.priceNote || (m.priceEur == null ? 'Consultar precio al contado' : 'IVA incluido · Sin ayudas')}</div><div class="grid grid-cols-2 gap-3 mt-5 text-sm">${[['Batería',trim.battery],['Autonomía',trim.range],[m.versions ? 'Potencia nominal' : displayedPower.label, m.versions ? trim.power : displayedPower.text],['Velocidad máxima',trim.speed],['Carnet mínimo',trim.license],['También con carnet B',trim.carLicense],['0–50 km/h',trim.accel]].filter(([, value]) => value).map(([k,v])=>'<div><span class="text-slate-400 text-xs block">'+k+'</span><strong>'+v+'</strong></div>').join('')}</div>${trim.source ? `<a class="text-xs font-bold text-blue-600 mt-4 inline-block" href="${trim.source}" target="_blank" rel="noopener noreferrer">Ver fuente oficial ↗</a>` : ''}</div>`).join('');
 const colorsHtml=(m.checkedAt&&!m.colorSwatches ? (m.colors?.join(' · ') || '<span class="text-sm text-slate-500">Colores por confirmar</span>') : (m.colorSwatches||(m.brand==='Silence'&&m.model==='S01'?[['Blanco','#f5f5f3'],['Negro','#181818'],['Rojo','#a41f35']]:m.brand==='BMW'?[['Light White','#f5f5f3'],['Gravity Blue','#54637a'],['Spacesilver','#a9adb3']]:[['Limited Edition','#444444']])).map(([name,hex])=>`<span class="inline-flex items-center gap-3 text-sm font-medium text-slate-700"><span class="w-8 h-8 rounded-full border border-slate-300 shadow-sm" style="background:${hex}"></span>${name}</span>`).join(''));
 const galleryHtml=car.images.map((img,index)=>`<button type="button" onclick="openMotoLightbox(${index})" aria-label="Ampliar fotografía ${index+1}" class="block w-full min-w-0 text-left rounded-2xl overflow-hidden bg-slate-100 aspect-[4/3] cursor-zoom-in group"><img src="${img}" alt="${car.brand} ${car.model}" class="w-full h-full ${index<3?'object-contain':'object-cover'} group-hover:scale-105 transition duration-500"></button>`).join('');
-const photoCreditEscape = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
-const photoCreditLink = (url, label) => {
-    try {
-        const parsed = new URL(url);
-        if (parsed.protocol !== 'https:') return photoCreditEscape(label);
-        return '<a class="text-blue-600 hover:underline" href="' + photoCreditEscape(parsed.href) + '" target="_blank" rel="noopener noreferrer">' + photoCreditEscape(label) + ' ↗</a>';
-    } catch { return photoCreditEscape(label); }
-};
-const photoCreditsHtml = Array.isArray(m.photoCredits) ? m.photoCredits.filter(credit => car.images.includes(credit.path)).map(credit =>
-    '<li>Foto ' + (car.images.indexOf(credit.path)+1) + ': ' + photoCreditLink(credit.source,credit.author) + ' · ' + photoCreditLink(credit.licenseUrl,credit.license) + (credit.note ? ' · ' + photoCreditEscape(credit.note) : '') + '</li>'
-).join('') : '';
 const positives=car.highlights.map(item=>'<li class="flex gap-3"><span class="text-blue-600 font-black text-base leading-5">+</span><span>'+item+'</span></li>').join('');
 const considerations=car.considerations.map(item=>'<li class="flex gap-3"><span class="text-slate-400 font-black text-base leading-5">−</span><span>'+item+'</span></li>').join('');
 const idealFor=car.idealFor.map(item=>'<span class="bg-slate-100 text-slate-600 border border-slate-200 px-3 py-1.5 rounded-full text-[11px] font-bold">'+item+'</span>').join('');
@@ -430,7 +419,6 @@ const modal=document.getElementById('modal-content');modal.innerHTML=`
                         <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
                             ${galleryHtml || '<p class="text-sm text-slate-500">Galería pendiente</p>'}
                         </div>
-                        ${photoCreditsHtml ? '<div class="mt-3 text-xs text-slate-500"><span class="font-semibold">Créditos fotográficos</span><ul class="mt-1 space-y-1">'+photoCreditsHtml+'</ul></div>' : ''}
 
                     </section>
 
@@ -537,6 +525,7 @@ const modal=document.getElementById('modal-content');modal.innerHTML=`
                                     Datos obtenidos de fuentes oficiales de los fabricantes y organismos europeos de referencia.
 
                                 </p>
+                                ${Array.isArray(m.photoCredits) && m.photoCredits.length ? '<p class="mt-2 text-xs text-slate-400"><a href="/creditos-fotograficos/" target="_blank" rel="noopener noreferrer" class="hover:underline">Créditos de imágenes</a></p>' : ''}
 
                             </div>
 

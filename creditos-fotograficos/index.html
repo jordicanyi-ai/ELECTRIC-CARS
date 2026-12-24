@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Créditos fotográficos | electricos.eu</title><meta name="description" content="Autores, fuentes y licencias de las fotografías de terceros de electricos.eu."><link rel="canonical" href="https://electricos.eu/creditos-fotograficos/">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8fafc;color:#0f172a;font:16px/1.6 system-ui,-apple-system,sans-serif}header,main,footer{max-width:880px;margin:auto;padding:20px}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e2e8f0}a{color:#2563eb;text-underline-offset:3px}header a:first-child{font-size:23px;font-weight:800;text-decoration:none;color:#0f172a}header a:first-child span{color:#2563eb}h1{font-size:clamp(28px,5vw,40px);line-height:1.15;letter-spacing:-.03em;margin:28px 0 12px}h2{font-size:18px;margin:0}p{margin:6px 0}article{display:flex;gap:20px;border:1px solid #e2e8f0;background:white;border-radius:16px;padding:20px;margin-top:16px}article img{width:150px;height:120px;object-fit:contain;background:#f1f5f9;border-radius:8px}article p:last-of-type{font-size:14px;color:#475569}footer{font-size:13px;color:#64748b} @media(max-width:520px){header{gap:12px}article{display:block}article img{width:100%;height:180px;margin-bottom:12px}}
+</style></head>
+<body><header><a href="/">electricos<span>.eu</span></a><a href="/motos/">Volver al catálogo</a></header><main><h1>Créditos fotográficos</h1><p>Fotografías de terceros utilizadas bajo licencia. Aquí se identifican cada imagen, su autor, la fuente original, la licencia y las modificaciones realizadas.</p>
+<div id="credits"><article><img src="/img/motos/niu-nqix-300/niu-nqix-300_03.webp" alt="NIU NQiX 300" loading="lazy"><div><h2>NIU NQiX 300</h2><p>Foto: <a href="https://commons.wikimedia.org/wiki/File:Niu_NQIX300.jpg">802xr</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p><p>EICMA 2026 · imagen redimensionada y convertida a WebP; accesorios mostrados no necesariamente de serie</p><a href="/img/motos/niu-nqix-300/niu-nqix-300_03.webp">Ver fotografía</a></div></article>
+<article><img src="/img/motos/niu-fqi-500/niu-fqi-500_02.webp" alt="NIU FQi 500" loading="lazy"><div><h2>NIU FQi 500</h2><p>Foto: <a href="https://commons.wikimedia.org/wiki/File:NIU_FQi_500.jpg">MotorideSA</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p><p>EICMA 2025 · imagen redimensionada y convertida a WebP; accesorios mostrados no necesariamente de serie</p><a href="/img/motos/niu-fqi-500/niu-fqi-500_02.webp">Ver fotografía</a></div></article></div></main><footer>© 2026 electricos.eu. Las fotografías de terceros conservan sus licencias respectivas.</footer>
+<script src="/data/motos.js?v=20261224-creditos"></script><script>
+(function(){
+if(typeof motorcycles==='undefined')return;
+const root=document.getElementById('credits'),fragment=document.createDocumentFragment();
+const link=(url,label)=>{const a=document.createElement('a');a.textContent=label;a.href=url;return a;};
+for(const m of motorcycles){
+for(const c of (Array.isArray(m.photoCredits)?m.photoCredits:[])){
+if(!m.images?.includes(c.path)||!c.path.startsWith('/img/'))continue;
+let source,license;try{source=new URL(c.source);license=new URL(c.licenseUrl);if(source.protocol!=='https:'||license.protocol!=='https:')continue;}catch{continue;}
+const article=document.createElement('article'),img=document.createElement('img'),div=document.createElement('div'),h2=document.createElement('h2'),p=document.createElement('p'),note=document.createElement('p');
+const name=m.brand+' '+m.model;img.src=c.path;img.alt=name;img.loading='lazy';h2.textContent=name;p.append('Foto: ',link(source.href,c.author),' · ',link(license.href,c.license));note.textContent=c.note||'';div.append(h2,p,note,link(c.path,'Ver fotografía'));article.append(img,div);fragment.append(article);
+}}
+if(fragment.childNodes.length)root.replaceChildren(fragment);
+})();
+</script></body></html>
