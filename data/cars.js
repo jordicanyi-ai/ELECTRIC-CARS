@@ -33043,4 +33043,486 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 160,
+  "brand": "Toyota",
+  "model": "Proace City EV",
+  "type": "Furgoneta de carga",
+  "launchYear": 2024,
+  "priceMin": 34500,
+  "priceMax": 37500,
+  "priceText": "34.500–37.500 €",
+  "rangeText": "289–352 km WLTP",
+  "minRangeVal": 289,
+  "maxRangeVal": 352,
+  "batteryText": "50 kWh útiles",
+  "batteryType": "LFP",
+  "powerText": "136 CV",
+  "trunk": null,
+  "frunkText": "No dispone",
+  "seats": "2–5",
+  "acceleration": "11,2 s (ref.)",
+  "dimensions": "4,403–4,753 × 1,848 × 1,880 m",
+  "charging": "100 kW CC · 0–80 % en 30 min",
+  "weightKg": 1759,
+  "weightText": "1.759–1.884 kg (ref.)",
+  "cargoVolumeLitres": "3.300–4.400 L (Van)",
+  "description": "La Proace City EV es la furgoneta compacta de Toyota Professional, disponible en dos longitudes y con versiones Van de dos o tres plazas y Combi N1 de cinco plazas. La gama MY27 incorpora batería LFP de 50 kWh útiles y motor delantero de 136 CV. Comparte arquitectura con las Citroën ë-Berlingo y Peugeot E-Partner.",
+  "highlights": [
+    "Volumen de carga de 3.300 a 4.400 litros en la carrocería Van, según longitud y Smart Cargo.",
+    "Batería LFP de 50 kWh útiles y recarga trifásica de 11 kW.",
+    "Sistema e-PTO de serie para alimentar equipos auxiliares en el Van MY27.",
+    "Dos longitudes: 4,403 y 4,753 m."
+  ],
+  "considerations": [
+    "Una única capacidad de batería.",
+    "La versión Combi de cinco plazas reduce el espacio de carga respecto al Van.",
+    "La autonomía real depende de la carga transportada y la velocidad."
+  ],
+  "idealFor": [
+    "Autónomos",
+    "Reparto urbano",
+    "Flotas",
+    "Profesionales"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Tarifa oficial MY27, IVA incluido, antes de descuentos, sin financiación ni ayudas.",
+    "source": "https://toyotaprofessional.es/files/ficha_precios_octubre_2026.pdf"
+  },
+  "warranty": {
+    "vehicle": "3 años / 100.000 km · Toyota Relax hasta 15 años / 250.000 km con mantenimiento",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo",
+    "source": "https://prensa.toyota.es/toyota-garantiza-la-cobertura-de-las-baterias-de-los-modelos-electricos-hasta-10-anos-o-1-millon-de-kilometros/"
+  },
+  "chargingInfo": {
+    "dcMax": "100 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "0–80 % en 30 min",
+    "connector": "CCS2"
+  },
+  "trims": [
+    {
+      "name": "Van L1 GX",
+      "price": "34.500 €",
+      "priceValue": 34500,
+      "battery": "50 kWh útiles",
+      "batteryType": "LFP",
+      "power": "100 kW (136 CV)",
+      "range": "Por confirmar",
+      "seats": 2,
+      "cargoVolumeLitres": "3.300 L",
+      "charging": "100 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Van L1 GX Plus",
+      "price": "35.500 €",
+      "priceValue": 35500,
+      "battery": "50 kWh útiles",
+      "batteryType": "LFP",
+      "power": "100 kW (136 CV)",
+      "range": "Por confirmar",
+      "seats": 2,
+      "cargoVolumeLitres": "3.300 L",
+      "charging": "100 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Van L2 GX-L",
+      "price": "35.900 €",
+      "priceValue": 35900,
+      "battery": "50 kWh útiles",
+      "batteryType": "LFP",
+      "power": "100 kW (136 CV)",
+      "range": "Por confirmar",
+      "seats": 3,
+      "cargoVolumeLitres": "3.900–4.400 L",
+      "charging": "100 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Van L2 GX-L Plus",
+      "price": "36.900 €",
+      "priceValue": 36900,
+      "battery": "50 kWh útiles",
+      "batteryType": "LFP",
+      "power": "100 kW (136 CV)",
+      "range": "Por confirmar",
+      "seats": 3,
+      "cargoVolumeLitres": "3.900–4.400 L",
+      "charging": "100 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Combi N1 L2 GX-L",
+      "price": "36.500 €",
+      "priceValue": 36500,
+      "battery": "50 kWh útiles",
+      "batteryType": "LFP",
+      "power": "100 kW (136 CV)",
+      "range": "Por confirmar",
+      "seats": 5,
+      "cargoVolumeLitres": "Por confirmar",
+      "charging": "100 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Combi N1 L2 GX-L Plus",
+      "price": "37.500 €",
+      "priceValue": 37500,
+      "battery": "50 kWh útiles",
+      "batteryType": "LFP",
+      "power": "100 kW (136 CV)",
+      "range": "Por confirmar",
+      "seats": 5,
+      "cargoVolumeLitres": "Por confirmar",
+      "charging": "100 kW CC / 11 kW CA"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Blanco Polar",
+      "hex": "#F0F0EE",
+      "code": "EPR"
+    },
+    {
+      "name": "Plata Atomium",
+      "hex": "#B8BABD",
+      "code": "KCA"
+    },
+    {
+      "name": "Negro Misty",
+      "hex": "#242427",
+      "code": "KTV"
+    }
+  ],
+  "images": [
+    "img/cars/toyota-proace-city-ev/toyota_proace_city_ev_01.webp",
+    "img/cars/toyota-proace-city-ev/toyota_proace_city_ev_02.webp",
+    "img/cars/toyota-proace-city-ev/toyota_proace_city_ev_03.webp",
+    "img/cars/toyota-proace-city-ev/toyota_proace_city_ev_04.webp",
+    "img/cars/toyota-proace-city-ev/toyota_proace_city_ev_05.webp",
+    "img/cars/toyota-proace-city-ev/toyota_proace_city_ev_06.webp",
+    "img/cars/toyota-proace-city-ev/toyota_proace_city_ev_07.webp",
+    "img/cars/toyota-proace-city-ev/toyota_proace_city_ev_08.webp"
+  ],
+  "brandInfo": {
+    "logo": "img/brands/toyota.svg",
+    "group": "Toyota Motor Corporation",
+    "relation": "Fabricante",
+    "note": "Toyota es un fabricante japonés de automóviles y forma parte de Toyota Motor Corporation."
+  },
+  "brandUrl": "https://www.toyota.es/empresas/coches/proace-city",
+  "videos": [
+    {
+      "title": "Toyota Proace City EV: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Toyota%20Proace%20City%20EV%20prueba",
+      "thumb": "img/cars/toyota-proace-city-ev/toyota_proace_city_ev_01.webp"
+    }
+  ],
+  "dataStatus": {
+    "status": "Tarifa española MY27 oficial de octubre; autonomía 289–352 km WLTP del catálogo MY27 (página comercial 330 km máximo genérico); falta homologación específica por acabado y masa individual. LFP confirmado prensa España y ficha alemana actual (52 kWh brutos, 50 útiles). Peso de referencia europeo, aceleración 11,2 s como referencia del fabricante. Maletero Verso con 5 plazas en uso; volumen con 7 plazas por verificar. La galería oficial británica incluye volante a la derecha. Carga útil máxima 800 kg de referencia de fabricante europeo; no confirmada por acabado español MY27.",
+    "checkedAt": "24/12/2026"
+  },
+  "sources": [
+    "https://toyotaprofessional.es/files/ficha_precios_octubre_2026.pdf",
+    "https://www.toyota.es/content/dam/toyota/nmsc/spain/cross-model/new-cars/catalogos-precios/pdf/proace-city/Catalogo-PROACE-CITY-MY27.pdf",
+    "https://www.toyota.es/empresas/coches/proace-city",
+    "https://www.toyota.es/empresas/coches/proace-city/powertrains",
+    "https://prensa.toyota.es/toyota-professional-se-renueva-en-toda-la-gama-y-motorizaciones/",
+    "https://www.toyota-media.de/blog/toyota-modelle/thema/proace-city-ab-2020/technische-daten",
+    "https://prensa.toyota.es/toyota-garantiza-la-cobertura-de-las-baterias-de-los-modelos-electricos-hasta-10-anos-o-1-millon-de-kilometros/",
+    "https://newsroom.toyota.eu/toyota-proace-city-electric-delivers-practicality-with-zero-emissions/"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/toyota-proace-city-ev/toyota_proace_city_ev_01.webp",
+      "author": "© Toyota UK Media",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/01/Toyota-Proace-City-CDV-044-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-city-ev-exterior-dynamic-2024-current/",
+      "note": "Tres cuartos delantero. Fotografía oficial de prensa; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-city-ev/toyota_proace_city_ev_02.webp",
+      "author": "© Toyota UK Media",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/01/Toyota-Proace-City-CDV-030-1124x843.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-city-ev-exterior-static-2024-current/",
+      "note": "Vista lateral. Fotografía oficial de prensa; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-city-ev/toyota_proace_city_ev_03.webp",
+      "author": "© Toyota UK Media",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/01/Toyota-Proace-City-CDV-051-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-city-ev-exterior-dynamic-2024-current/",
+      "note": "Tres cuartos trasero. Fotografía oficial de prensa; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-city-ev/toyota_proace_city_ev_04.webp",
+      "author": "© Toyota UK Media",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/01/Toyota-Proace-City-CDV-098-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-city-ev-interior-2024-current/",
+      "note": "Habitáculo (volante británico). Fotografía oficial de prensa; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-city-ev/toyota_proace_city_ev_05.webp",
+      "author": "© Toyota UK Media",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/01/Toyota-Proace-City-CDV-107-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-city-ev-interior-2024-current/",
+      "note": "Mandos de conducción eléctrica. Fotografía oficial de prensa; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-city-ev/toyota_proace_city_ev_06.webp",
+      "author": "© Toyota UK Media",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/01/Toyota-Proace-City-CDV-095-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-city-ev-interior-2024-current/",
+      "note": "Zona de carga vacía. Fotografía oficial de prensa; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-city-ev/toyota_proace_city_ev_07.webp",
+      "author": "© Toyota UK Media",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/01/Toyota-Proace-City-CDV-014-1124x843.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-city-ev-exterior-static-2024-current/",
+      "note": "Zona de carga con bultos. Fotografía oficial de prensa; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-city-ev/toyota_proace_city_ev_08.webp",
+      "author": "© Toyota UK Media",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/01/Toyota-Proace-City-CDV-048-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-city-ev-exterior-dynamic-2024-current/",
+      "note": "Vista frontal. Fotografía oficial de prensa; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    }
+  ],
+  "payloadKgMax": 800
+},
+{
+  "id": 161,
+  "brand": "Toyota",
+  "model": "Proace City Verso EV",
+  "type": "Furgoneta / Monovolumen",
+  "launchYear": 2024,
+  "priceMin": 38500,
+  "priceMax": 46000,
+  "priceText": "38.500–46.000 €",
+  "rangeText": "289–352 km WLTP",
+  "minRangeVal": 289,
+  "maxRangeVal": 352,
+  "batteryText": "50 kWh útiles",
+  "batteryType": "LFP",
+  "powerText": "136 CV",
+  "trunk": 775,
+  "trunkText": "775–1.050 L (5 plazas en uso)",
+  "frunkText": "No dispone",
+  "seats": "5–7",
+  "acceleration": "11,2 s (ref.)",
+  "dimensions": "4,403–4,753 × 1,848 × 1,880 m",
+  "charging": "100 kW CC · 0–80 % en 30 min",
+  "weightKg": 1806,
+  "weightText": "1.806–1.947 kg (ref.)",
+  "description": "La Toyota Proace City Verso EV es el monovolumen compacto 100 % eléctrico de Toyota, orientado al transporte de pasajeros. La gama MY27 dispone de cinco plazas en carrocería L1 y siete en la L2 Family, con puertas deslizantes y una batería LFP de 50 kWh útiles. Comparte arquitectura con la Citroën ë-Berlingo y la Peugeot E-Rifter.",
+  "highlights": [
+    "Dos carrocerías y cinco o siete plazas.",
+    "Maletero de 775 a 1.050 litros con cinco plazas en uso.",
+    "Batería LFP de 50 kWh útiles, 11 kW CA y 100 kW CC.",
+    "Acceso lateral y asientos traseros modulables."
+  ],
+  "considerations": [
+    "La tercera fila de la versión L2 reduce el espacio de equipaje cuando se utiliza.",
+    "Una única capacidad de batería.",
+    "La altura de 1,88 m puede limitar el acceso a algunos garajes."
+  ],
+  "idealFor": [
+    "Familias",
+    "Transporte de pasajeros",
+    "Ocio"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Tarifa oficial MY27, IVA incluido, antes de descuentos, sin financiación ni ayudas.",
+    "source": "https://toyotaprofessional.es/files/ficha_precios_octubre_2026.pdf"
+  },
+  "warranty": {
+    "vehicle": "3 años / 100.000 km · Toyota Relax hasta 15 años / 250.000 km con mantenimiento",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo",
+    "source": "https://prensa.toyota.es/toyota-garantiza-la-cobertura-de-las-baterias-de-los-modelos-electricos-hasta-10-anos-o-1-millon-de-kilometros/"
+  },
+  "chargingInfo": {
+    "dcMax": "100 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "0–80 % en 30 min",
+    "connector": "CCS2"
+  },
+  "trims": [
+    {
+      "name": "Business L1",
+      "price": "38.500 €",
+      "priceValue": 38500,
+      "battery": "50 kWh útiles",
+      "batteryType": "LFP",
+      "power": "100 kW (136 CV)",
+      "range": "Por confirmar",
+      "seats": 5,
+      "trunkText": "775 L",
+      "charging": "100 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Family L1 Active",
+      "price": "44.000 €",
+      "priceValue": 44000,
+      "battery": "50 kWh útiles",
+      "batteryType": "LFP",
+      "power": "100 kW (136 CV)",
+      "range": "Por confirmar",
+      "seats": 5,
+      "trunkText": "775 L",
+      "charging": "100 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Family L2 Active-L",
+      "price": "46.000 €",
+      "priceValue": 46000,
+      "battery": "50 kWh útiles",
+      "batteryType": "LFP",
+      "power": "100 kW (136 CV)",
+      "range": "Por confirmar",
+      "seats": 7,
+      "trunkText": "1.050 L (5 plazas en uso)",
+      "charging": "100 kW CC / 11 kW CA"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Blanco Polar",
+      "hex": "#F0F0EE",
+      "code": "EPR"
+    },
+    {
+      "name": "Plata Atomium",
+      "hex": "#B8BABD",
+      "code": "KCA"
+    },
+    {
+      "name": "Negro Misty",
+      "hex": "#242427",
+      "code": "KTV"
+    },
+    {
+      "name": "Azul Bondi",
+      "hex": "#375C74",
+      "code": "KJW"
+    }
+  ],
+  "images": [
+    "img/cars/toyota-proace-city-verso-ev/toyota_proace_city_verso_ev_01.webp",
+    "img/cars/toyota-proace-city-verso-ev/toyota_proace_city_verso_ev_02.webp",
+    "img/cars/toyota-proace-city-verso-ev/toyota_proace_city_verso_ev_03.webp",
+    "img/cars/toyota-proace-city-verso-ev/toyota_proace_city_verso_ev_04.webp",
+    "img/cars/toyota-proace-city-verso-ev/toyota_proace_city_verso_ev_05.webp",
+    "img/cars/toyota-proace-city-verso-ev/toyota_proace_city_verso_ev_06.webp",
+    "img/cars/toyota-proace-city-verso-ev/toyota_proace_city_verso_ev_07.webp",
+    "img/cars/toyota-proace-city-verso-ev/toyota_proace_city_verso_ev_08.webp"
+  ],
+  "brandInfo": {
+    "logo": "img/brands/toyota.svg",
+    "group": "Toyota Motor Corporation",
+    "relation": "Fabricante",
+    "note": "Toyota es un fabricante japonés de automóviles y forma parte de Toyota Motor Corporation."
+  },
+  "brandUrl": "https://www.toyota.es/coches/proace-city-verso",
+  "videos": [
+    {
+      "title": "Toyota Proace City Verso EV: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Toyota%20Proace%20City%20Verso%20EV%20prueba",
+      "thumb": "img/cars/toyota-proace-city-verso-ev/toyota_proace_city_verso_ev_01.webp"
+    }
+  ],
+  "dataStatus": {
+    "status": "Tarifa española MY27 oficial de octubre; autonomía 289–352 km WLTP del catálogo MY27 (página comercial 330 km máximo genérico); falta homologación específica por acabado y masa individual. LFP confirmado prensa España y ficha alemana actual (52 kWh brutos, 50 útiles). Peso de referencia europeo, aceleración 11,2 s como referencia del fabricante. Maletero Verso con 5 plazas en uso; volumen con 7 plazas por verificar. La galería oficial británica incluye volante a la derecha.",
+    "checkedAt": "24/12/2026"
+  },
+  "sources": [
+    "https://toyotaprofessional.es/files/ficha_precios_octubre_2026.pdf",
+    "https://www.toyota.es/content/dam/toyota/nmsc/spain/cross-model/new-cars/catalogos-precios/pdf/proace-city-verso/Catalogo-PROACE-CITY-VERSO-MY27.pdf",
+    "https://www.toyota.es/coches/proace-city-verso",
+    "https://www.toyota.es/coches/proace-city-verso/powertrains",
+    "https://prensa.toyota.es/toyota-professional-se-renueva-en-toda-la-gama-y-motorizaciones/",
+    "https://www.toyota-media.de/technische-daten?brand=toyota&model=42",
+    "https://prensa.toyota.es/toyota-garantiza-la-cobertura-de-las-baterias-de-los-modelos-electricos-hasta-10-anos-o-1-millon-de-kilometros/",
+    "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/241209-Proace-City-Verso-Tech-Specs.pdf"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/toyota-proace-city-verso-ev/toyota_proace_city_verso_ev_01.webp",
+      "author": "© Toyota UK Media / Sims Images",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/04/Proace-City-Verso-062-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-city-verso-ev-exterior-dynamic-2024-current/",
+      "note": "Tres cuartos delantero. Fotografía oficial de prensa; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-city-verso-ev/toyota_proace_city_verso_ev_02.webp",
+      "author": "© Toyota UK Media / Sims Images",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/04/Proace-City-Verso-018-1124x843.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-city-verso-ev-exterior-static-2024-current/",
+      "note": "Vista lateral. Fotografía oficial de prensa; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-city-verso-ev/toyota_proace_city_verso_ev_03.webp",
+      "author": "© Toyota UK Media / Sims Images",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/04/Proace-City-Verso-009-1124x843.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-city-verso-ev-exterior-static-2024-current/",
+      "note": "Tres cuartos trasero. Fotografía oficial de prensa; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-city-verso-ev/toyota_proace_city_verso_ev_04.webp",
+      "author": "© Toyota UK Media / Sims Images",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/04/Proace-City-Verso-089-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-city-verso-ev-interior-2024-current/",
+      "note": "Habitáculo (volante británico). Fotografía oficial de prensa; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-city-verso-ev/toyota_proace_city_verso_ev_05.webp",
+      "author": "© Toyota UK Media / Sims Images",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/04/Proace-City-Verso-093-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-city-verso-ev-interior-2024-current/",
+      "note": "Mandos de conducción eléctrica. Fotografía oficial de prensa; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-city-verso-ev/toyota_proace_city_verso_ev_06.webp",
+      "author": "© Toyota UK Media / Sims Images",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/04/Proace-City-Verso-041-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-city-verso-ev-exterior-static-2024-current/",
+      "note": "Asientos traseros vistos desde el maletero. Fotografía oficial de prensa; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-city-verso-ev/toyota_proace_city_verso_ev_07.webp",
+      "author": "© Toyota UK Media / Sims Images",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/04/Proace-City-Verso-011-1124x843.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-city-verso-ev-exterior-static-2024-current/",
+      "note": "Maletero con portón abierto. Fotografía oficial de prensa; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-proace-city-verso-ev/toyota_proace_city_verso_ev_08.webp",
+      "author": "© Toyota UK Media / Sims Images",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/04/Proace-City-Verso-083-1124x750.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/images/proace-city-verso-ev-exterior-dynamic-2024-current/",
+      "note": "Vista exterior en marcha. Fotografía oficial de prensa; equipamiento y volante según mercado, convertida a WebP sin recortes."
+    }
+  ]
+}
 ];
