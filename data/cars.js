@@ -31814,4 +31814,319 @@ const carsData = [
     "photoUsage": "Fotografías oficiales licenciadas exclusivamente para uso editorial por Hyundai Motor Europe. Solo ficha informativa y comparador independiente. No reutilizar para anuncios, promoción, ventas o publicidad."
   }
 }
+,
+{
+  "id": 155,
+  "brand": "Hyundai",
+  "model": "STARIA ELÉCTRICO",
+  "type": "Monovolumen",
+  "launchYear": 2026,
+  "seats": "7–9",
+  "priceMin": 59880,
+  "priceMax": 83480,
+  "priceText": "59.880–83.480 €",
+  "minRangeVal": 430,
+  "maxRangeVal": 430,
+  "rangeText": "430 km",
+  "batteryText": "84 kWh",
+  "batteryType": "NMC",
+  "powerText": "218 CV",
+  "trunk": 831,
+  "frunkText": "24 L",
+  "weightKg": 2525,
+  "weightText": "2.525–2.650 kg (tara mínima)",
+  "acceleration": "9,5 s",
+  "dimensions": "5,253 × 1,997 × 1,990 m",
+  "charging": "256 kW CC · 10–80 % en 20 min",
+  "description": "El Hyundai STARIA Eléctrico es un monovolumen de gran tamaño con siete o nueve plazas y tres filas de asientos. Equipa una batería de 84 kWh, tracción delantera y una arquitectura de 800 V. El Wagon de nueve plazas ofrece 831–1.303 L de maletero; las variantes Luxury de siete plazas, 117–431 L, en función de la posición de los asientos.",
+  "highlights": [
+    "Siete o nueve plazas y puertas laterales correderas.",
+    "430 km de autonomía homologada WLTP.",
+    "Carga del 10 al 80 % en 20 minutos.",
+    "Maletero delantero de 24 L y remolque de 2.000 kg."
+  ],
+  "considerations": [
+    "Longitud de 5,25 m y altura de 1,99 m.",
+    "En las versiones de siete plazas, el maletero puede reducirse a 117 L.",
+    "Las versiones Select y Trend no incluyen V2L de serie."
+  ],
+  "idealFor": [
+    "Familias numerosas",
+    "Viajes en grupo",
+    "Transporte de pasajeros"
+  ],
+  "trims": [
+    {
+      "name": "Select Wagon · 9 plazas",
+      "price": "59.880 €",
+      "priceValue": 59880,
+      "battery": "84 kWh",
+      "batteryType": "NMC",
+      "power": "160 kW (218 CV)",
+      "range": "430 km WLTP",
+      "rangeValue": 430,
+      "weightKg": 2525,
+      "accel": "9,5 s",
+      "charging": "256 kW CC / 11 kW CA",
+      "trunk": 831,
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/hyundai/staria-ev/ofertas"
+    },
+    {
+      "name": "Trend Wagon · 9 plazas",
+      "price": "62.480 €",
+      "priceValue": 62480,
+      "battery": "84 kWh",
+      "batteryType": "NMC",
+      "power": "160 kW (218 CV)",
+      "range": "430 km WLTP",
+      "rangeValue": 430,
+      "weightKg": 2525,
+      "accel": "9,5 s",
+      "charging": "256 kW CC / 11 kW CA",
+      "trunk": 831,
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/hyundai/staria-ev/ofertas"
+    },
+    {
+      "name": "Prime Wagon · 9 plazas",
+      "price": "66.480 €",
+      "priceValue": 66480,
+      "battery": "84 kWh",
+      "batteryType": "NMC",
+      "power": "160 kW (218 CV)",
+      "range": "430 km WLTP",
+      "rangeValue": 430,
+      "weightKg": 2525,
+      "accel": "9,5 s",
+      "charging": "256 kW CC / 11 kW CA",
+      "trunk": 831,
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/hyundai/staria-ev/ofertas"
+    },
+    {
+      "name": "Lux · 7 plazas",
+      "price": "74.480 €",
+      "priceValue": 74480,
+      "battery": "84 kWh",
+      "batteryType": "NMC",
+      "power": "160 kW (218 CV)",
+      "range": "430 km WLTP",
+      "rangeValue": 430,
+      "weightKg": 2585,
+      "accel": "9,5 s",
+      "charging": "256 kW CC / 11 kW CA",
+      "trunk": 117,
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/hyundai/staria-ev/ofertas"
+    },
+    {
+      "name": "VIP · 7 plazas",
+      "price": "83.480 €",
+      "priceValue": 83480,
+      "battery": "84 kWh",
+      "batteryType": "NMC",
+      "power": "160 kW (218 CV)",
+      "range": "430 km WLTP",
+      "rangeValue": 430,
+      "weightKg": 2650,
+      "accel": "9,5 s",
+      "charging": "256 kW CC / 11 kW CA",
+      "trunk": 117,
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/hyundai/staria-ev/ofertas"
+    }
+  ],
+  "images": [
+    "img/cars/hyundai-staria-electrico/hyundai_staria_electrico_01.webp",
+    "img/cars/hyundai-staria-electrico/hyundai_staria_electrico_02.webp",
+    "img/cars/hyundai-staria-electrico/hyundai_staria_electrico_03.webp",
+    "img/cars/hyundai-staria-electrico/hyundai_staria_electrico_04.webp",
+    "img/cars/hyundai-staria-electrico/hyundai_staria_electrico_05.webp",
+    "img/cars/hyundai-staria-electrico/hyundai_staria_electrico_06.webp",
+    "img/cars/hyundai-staria-electrico/hyundai_staria_electrico_07.webp",
+    "img/cars/hyundai-staria-electrico/hyundai_staria_electrico_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/hyundai-staria-electrico/hyundai_staria_electrico_01.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Staria_Elektro_IMG_7039.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista delantera tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-staria-electrico/hyundai_staria_electrico_02.webp",
+      "author": "Damian B Oh",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Staria_Electric_US4_EV_Creamy_White_(1).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista exterior en circulación. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-staria-electrico/hyundai_staria_electrico_03.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Staria_Elektro_IMG_7043.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista trasera. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    },
+    {
+      "path": "/img/cars/hyundai-staria-electrico/hyundai_staria_electrico_04.webp",
+      "author": "© Hyundai Motor Europe",
+      "source": "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-staria-electric-0126-interior-01?wid=1024&bfc=off",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.hyundai.news/eu/terms-of-use.html",
+      "note": "Puesto de conducción. Imagen redimensionada y convertida a WebP; fotografía oficial de prensa exclusivamente para uso editorial, no para publicidad ni promoción."
+    },
+    {
+      "path": "/img/cars/hyundai-staria-electrico/hyundai_staria_electrico_05.webp",
+      "author": "© Hyundai Motor Europe",
+      "source": "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-staria-electric-0126-interior-05?wid=1024&bfc=off",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.hyundai.news/eu/terms-of-use.html",
+      "note": "Segunda fila Luxury. Imagen redimensionada y convertida a WebP; fotografía oficial de prensa exclusivamente para uso editorial, no para publicidad ni promoción."
+    },
+    {
+      "path": "/img/cars/hyundai-staria-electrico/hyundai_staria_electrico_06.webp",
+      "author": "© Hyundai Motor Europe",
+      "source": "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-staria-electric-0126-interior-04?wid=1024&bfc=off",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.hyundai.news/eu/terms-of-use.html",
+      "note": "Tercera fila. Imagen redimensionada y convertida a WebP; fotografía oficial de prensa exclusivamente para uso editorial, no para publicidad ni promoción."
+    },
+    {
+      "path": "/img/cars/hyundai-staria-electrico/hyundai_staria_electrico_07.webp",
+      "author": "© Hyundai Motor Europe",
+      "source": "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-staria-electric-0126-details-04?wid=1024&bfc=off",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.hyundai.news/eu/terms-of-use.html",
+      "note": "Toma de carga delantera. Imagen redimensionada y convertida a WebP; fotografía oficial de prensa exclusivamente para uso editorial, no para publicidad ni promoción."
+    },
+    {
+      "path": "/img/cars/hyundai-staria-electrico/hyundai_staria_electrico_08.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Staria_Elektro_IMG_7047.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista exterior tres cuartos. Imagen redimensionada y convertida a WebP; equipamiento según versión y mercado."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Hyundai_Staria_Elektro_IMG_7039.jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_Staria_Electric_US4_EV_Creamy_White_(1).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_Staria_Elektro_IMG_7043.jpg",
+    "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-staria-electric-0126-interior-01?wid=1024&bfc=off",
+    "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-staria-electric-0126-interior-05?wid=1024&bfc=off",
+    "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-staria-electric-0126-interior-04?wid=1024&bfc=off",
+    "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai-staria-electric-0126-details-04?wid=1024&bfc=off",
+    "https://commons.wikimedia.org/wiki/File:Hyundai_Staria_Elektro_IMG_7047.jpg",
+    "https://www.hyundai.news/eu/articles/press-releases/hyundai-staria-electric-debut/images.html"
+  ],
+  "photoSourceNote": "Fotografías reales STARIA Electric, CC BY-SA 4.0 y prensa oficial autorizada para uso exclusivamente editorial.",
+  "colors": [
+    {
+      "name": "Abyss Black Pearl",
+      "hex": "#202124"
+    },
+    {
+      "name": "Creamy White",
+      "hex": "#EEEAE1"
+    },
+    {
+      "name": "Classy Blue Pearl",
+      "hex": "#354C62"
+    },
+    {
+      "name": "Shimmering Silver Metallic",
+      "hex": "#B7BBC1"
+    },
+    {
+      "name": "Ecotronic Gray Pearl",
+      "hex": "#616669"
+    },
+    {
+      "name": "Cast Iron Brown Pearl",
+      "hex": "#65564A"
+    },
+    {
+      "name": "Dynamic Yellow",
+      "hex": "#E4B51D"
+    },
+    {
+      "name": "Galaxy Maroon Pearl",
+      "hex": "#5B333B"
+    },
+    {
+      "name": "Emerald Green Pearl",
+      "hex": "#234C41"
+    }
+  ],
+  "colorSources": [
+    "https://www.hyundai.news/es/articles/press-releases/hyundai-staria-electrico-debuta.html",
+    "https://www.hyundai.com/es/es/modelos/staria-electrico/vip.html"
+  ],
+  "colorResearchNote": "Ocho colores de lanzamiento y Emerald Green exclusivo VIP, disponibilidad según acabado.",
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Hyundai+STARIA+Electrico+prueba",
+      "thumb": "img/cars/hyundai-staria-electrico/hyundai_staria_electrico_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/hyundai.png",
+    "group": "Hyundai Motor Group",
+    "relation": "Marca del grupo",
+    "note": "Hyundai es un fabricante surcoreano integrado en Hyundai Motor Group."
+  },
+  "countryOrigin": "Corea del Sur",
+  "automotiveGroup": "Hyundai Motor Group",
+  "brandUrl": "https://www.hyundai.com/es/es/modelos/staria-electrico.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia al contado, IVA incluido.",
+    "source": "https://www.carwow.es/hyundai/staria-ev/ofertas"
+  },
+  "chargingInfo": {
+    "dcMax": "256 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 20 min",
+    "connector": "CCS2",
+    "v2l": "3,5 kW (Prime, Lux y VIP)"
+  },
+  "warranty": {
+    "vehicle": "5 años sin límite de kilometraje (uso privado)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "sources": [
+    "https://www.carwow.es/hyundai/staria-ev/ofertas",
+    "https://dmassets.hyundai.com/is/content/hyundaiautoever/STARIAEV_1126pdf",
+    "https://www.hyundai.news/newsroom/dam/de/Pressemappen/hyundai-staria-elektro-technische-daten-1126.pdf",
+    "https://www.hyundai.com/es/es/modelos/staria-electrico.html",
+    "https://www.hyundai.com/es/es/modelos/staria-electrico/descargas.html",
+    "https://www.hyundai.com/es/es/modelos/staria-electrico/vip.html",
+    "https://www.hyundai.com/de/de/modelle/staria-elektro/technische-daten.html",
+    "https://ev-database.org/car/3724/Hyundai-STARIA-Electric-84-kWh",
+    "https://www.hyundai.news/es/articles/press-releases/hyundai-staria-electrico-debuta.html",
+    "https://www.hyundai.com/es/es/posventa/myHyundaiCare/garantia.html"
+  ],
+  "dataStatus": {
+    "status": "Gama y datos técnicos contrastados. PVP de referencia.",
+    "checkedAt": "24/12/2026"
+  },
+  "technicalNotes": {
+    "battery": "84 kWh nominal oficial España, 80 útiles estimados EVDB, química NMC.",
+    "weight": "Tara mínima España 2525–2650 kg. Alemania DIN/EG 2600–2670 9p, 2660–2730 Lux, 2725–2787 VIP; mínimos descontando 75 kg conductor 2525/2585/2650, coinciden límites España.",
+    "range": "430 km WLTP homologado catálogo España noviembre 2026.",
+    "price": "PVP actual Carwow de cinco versiones consultado 24/12; web Hyundai España título 74.480 corresponde a Luxury 7 plazas, no base Wagon. Tarifa antigua noviembre 59.093–82.693 no usada.",
+    "charging": "256 kW máximo confirmado ficha alemana actual. 11 CA, 20 min España. V2L 3,5 kW disponible Prime, Lux, VIP según catálogo España.",
+    "trunk": "831–1303 L Wagon 9p y 117–431 L Luxury 7p VDA según asiento; valor de catálogo 831 L corresponde Wagon con asientos en uso, 117 L versiones 7p. Frunk 24 L ficha Alemania. No usar 4935/5462 cargo de tabla de página genérica.",
+    "warranty": "5 años sin límite para uso privado. Vehículo taxi/VTC/alquiler condiciones específicas, no garantía 5 años.",
+    "photoUsage": "Cuatro imágenes Wikimedia CC BY-SA4 y cuatro oficiales Hyundai Motor Europe solo uso editorial en ficha independiente. No reutilizar imágenes oficiales en publicidad, promoción o anuncios de venta."
+  }
+}
 ];
