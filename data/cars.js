@@ -26698,7 +26698,7 @@ const carsData = [
     "seats": 5,
     "priceMin": null,
     "priceMax": null,
-    "priceText": "Consultar precio en España",
+    "priceText": "79.900–85.900 € (ref. concesionario)",
     "rangeText": "WLTP pendiente · 418–510 km EPA",
     "minRangeVal": null,
     "maxRangeVal": null,
@@ -26707,7 +26707,7 @@ const carsData = [
     "trunk": 643,
     "acceleration": "0–100 km/h pendiente",
     "dimensions": "5,248 × 2,030 × 1,496 m",
-    "charging": "11 kW CA",
+    "charging": "183 kW CC · 20–80 % en 27 min · 11 kW CA",
     "description": "El Charger Daytona lleva el muscle car de Dodge a la era eléctrica. Usa dos motores y tracción total, con un botón PowerShot que añade temporalmente 30 kW. El Scat Pack se puede configurar en Europa como cupé de dos puertas o como berlina de cuatro, con portón trasero en ambos casos.",
     "highlights": [
       "93,9 kWh útiles y tracción total de serie",
@@ -26717,7 +26717,8 @@ const carsData = [
     "considerations": [
       "Mide 5,25 m de largo y pesa 2.681 kg en vacío según el importador europeo.",
       "KW Auto publica autonomías EPA de referencia. La homologación WLTP y el 0–100 km/h europeo están pendientes.",
-      "El R/T figura en la ficha técnica del importador. El configurador europeo ofrece el Scat Pack con paquetes Launch y Track."
+      "El R/T figura en la ficha técnica del importador. El configurador europeo ofrece el Scat Pack con paquetes Launch y Track.",
+      "Carga rápida de 183 kW; verificar el conector/adaptación para Europa en la unidad concreta. Los precios de Amencars son referencias, no tarifas europeas oficiales confirmadas."
     ],
     "idealFor": [
       "Quien busca un muscle car eléctrico con tracción total",
@@ -26726,33 +26727,36 @@ const carsData = [
     "trims": [
       {
         "name": "R/T · disponibilidad por confirmar",
-        "price": "Consultar disponibilidad y precio",
+        "price": "79.900 € (ref. Amencars)",
         "battery": "100,5 kWh brutos · 93,9 kWh útiles",
         "power": "503 CV / 370 kW · PowerShot 544 CV / 400 kW",
         "range": "510 km EPA",
-        "accel": "0–100 km/h pendiente",
+        "accel": "4,7 s (0–60 mph; ref. KW Auto)",
         "weightKg": 2681,
-        "charging": "11 kW CA"
+        "charging": "183 kW CC · 11 kW CA",
+        "batteryType": "NCA"
       },
       {
         "name": "Scat Pack · 2 puertas",
-        "price": "Consultar precio en España",
+        "price": "85.900 € (ref. Amencars; carrocería no desglosada)",
         "battery": "100,5 kWh brutos · 93,9 kWh útiles",
         "power": "639 CV / 470 kW · PowerShot 680 CV / 500 kW",
         "range": "418 km EPA",
-        "accel": "0–100 km/h pendiente",
+        "accel": "3,3 s (0–60 mph; ref. KW Auto)",
         "weightKg": 2681,
-        "charging": "11 kW CA"
+        "charging": "183 kW CC · 11 kW CA",
+        "batteryType": "NCA"
       },
       {
         "name": "Scat Pack · 4 puertas",
-        "price": "Consultar precio en España",
+        "price": "85.900 € (ref. Amencars; carrocería no desglosada)",
         "battery": "100,5 kWh brutos · 93,9 kWh útiles",
         "power": "639 CV / 470 kW · PowerShot 680 CV / 500 kW",
         "range": "418 km EPA",
-        "accel": "0–100 km/h pendiente",
+        "accel": "3,3 s (0–60 mph; ref. KW Auto)",
         "weightKg": 2681,
-        "charging": "11 kW CA"
+        "charging": "183 kW CC · 11 kW CA",
+        "batteryType": "NCA"
       }
     ],
     "images": [
@@ -26799,28 +26803,35 @@ const carsData = [
       "https://kwauto.com/es/",
       "https://kwauto.com/charger-daytona/",
       "https://www.amencars.es/vehiculos-detalle/dodge-charger-daytona-scat-pack",
-      "https://stellantis-wn2025-assetlib.s3.amazonaws.com/resources/2025_DG_Charger_SP.pdf"
+      "https://stellantis-wn2025-assetlib.s3.amazonaws.com/resources/2025_DG_Charger_SP.pdf",
+      "https://www.amencars.es/vehiculos-detalle/dodge-charger-daytona-r-t",
+      "https://www.amencars.es/catalogo-vehiculos-nuevos-detalle/charger",
+      "https://www.dodge.com/eu-shared/next-gen-charger.html",
+      "https://kwauto.com/es/service/"
     ],
     "dataStatus": {
-      "checkedAt": "03/12/2026",
-      "status": "Especificaciones europeas MY2026 de KW Auto. Capacidad bruta y plazas según ficha Dodge. Autonomías EPA y aceleración 0–60 mph para referencia."
+      "checkedAt": "24/12/2026",
+      "status": "Gama y datos técnicos MY26 comprobados en KW Auto; química NCA y carga de 183 kW confirmadas por Dodge/Stellantis. Precios españoles orientativos de Amencars, IVA y condiciones pendientes; autonomía EPA no comparable con WLTP. R/T sin configuración directa en KW Auto."
     },
     "launchYear": 2026,
-    "batteryType": "Iones de litio",
+    "batteryType": "NCA (níquel, cobalto y aluminio; Dodge)",
     "frunkText": "42 L",
     "weightKg": 2681,
     "priceInfo": {
-      "note": "Amencars anuncia un Scat Pack por 85.900 €. Referencia de una unidad de concesionario. IVA, condiciones de pago y tarifa española por carrocería y paquete pendientes de confirmar.",
-      "source": "https://www.amencars.es/vehiculos-detalle/dodge-charger-daytona-scat-pack"
+      "note": "Referencias anunciadas por Amencars: R/T 79.900 €, Scat Pack 85.900 €, en dos o cuatro puertas, sin desglose por carrocería. No indican expresamente IVA, condiciones de pago ni canal de homologación, por lo que no se incorpora al filtro de precios confirmados. KW Auto solicita ofertas individualizadas y mantiene R/T pendiente en su configurador.",
+      "source": "https://www.amencars.es/catalogo-vehiculos-nuevos-detalle/charger"
     },
     "chargingInfo": {
-      "acMax": "11 kW"
+      "dcMax": "183 kW",
+      "acMax": "11 kW",
+      "fastChargeText": "20–80 % en unos 27 min (estación de 350 kW)",
+      "connector": "Consultar adaptación europea con importador"
     },
     "warranty": {
-      "vehicle": "Consultar condiciones del distribuidor en España",
+      "vehicle": "2 años / 100.000 km de garantía comercial KW Auto (sin perjuicio de garantía legal española; Amencars publica 36 meses)",
       "battery": "8 años / 160.000 km (red oficial KW Auto)",
       "capacity": "No publicada",
-      "source": "https://kwauto.com/charger-daytona/"
+      "source": "https://kwauto.com/es/service/"
     },
     "colorAvailability": "Colores del Scat Pack según el configurador europeo. Disponibilidad según mercado y paquete."
   },
@@ -26831,9 +26842,9 @@ const carsData = [
     "type": "Familiar",
     "launchYear": 2026,
     "seats": 5,
-    "priceMin": 118700,
-    "priceMax": 118700,
-    "priceText": "118.700 €",
+    "priceMin": 115000,
+    "priceMax": 115000,
+    "priceText": "115.000 € (ref. PVP)",
     "rangeText": "600 km WLTP",
     "minRangeVal": 600,
     "maxRangeVal": 600,
@@ -26854,7 +26865,9 @@ const carsData = [
     ],
     "considerations": [
       "Mide 5,18 m de largo y 1,99 m de ancho, sin retrovisores.",
-      "Los tiempos de FLASH Charging requieren infraestructura compatible. La cifra de 1.500 kW del dossier corresponde al mercado chino."
+      "Los tiempos de FLASH Charging requieren infraestructura compatible. La cifra de 1.500 kW del dossier corresponde al mercado chino.",
+      "Peso en vacío de referencia 2.930 kg según Concesur y Carwow; comprobar configuración y método de pesaje.",
+      "El precio de tarifa de referencia no incluye los extras de una unidad particular. La garantía de batería difiere entre fuentes y debe verificarse en contrato."
     ],
     "idealFor": [
       "Viajes largos en un gran turismo eléctrico de cinco plazas"
@@ -26862,29 +26875,32 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precio al contado anunciado por Grupo Concesur para una unidad nueva en España, con IVA deducible. Precio de stock sujeto a disponibilidad.",
-      "source": "https://www.grupoconcesur.es/vehiculo/denza-z9-gt-bev-122kwh-260027/"
+      "note": "PVP de referencia sin descuentos de 115.000 € (tarifa 06/2026, IVA 21 %, según km77); coincide con Quadis, concesionario español. Concesur publica 118.700 € y 120.300 € al contado para unidades concretas con equipamiento y 1.200 € de preentrega/matriculación/transporte incluidos; sujetas a campañas. Tarifa actual directa del configurador español aún no reproducida.",
+      "source": "https://www.km77.com/coches/denza/z9gt/2025/estandar/electrico/z9gt-ev/datos"
     },
     "chargingInfo": {
       "dcMax": "FLASH Charging",
       "acMax": "11 kW",
-      "fastChargeText": "10–70 % en 5 min y 10–97 % en 9 min con FLASH Charging compatible"
+      "fastChargeText": "10–70 % en 5 min y 10–97 % en 9 min con FLASH Charging compatible",
+      "connector": "Tipo 2 / CCS Combo 2"
     },
     "warranty": {
-      "vehicle": "6 años / 150.000 km (oferta del concesionario)",
-      "battery": "8 años / 150.000 km (oferta del concesionario)",
-      "source": "https://www.grupoconcesur.es/vehiculo/denza-z9-gt-bev-122kwh-260027/"
+      "vehicle": "6 años / 150.000 km (Concesur y Carwow)",
+      "battery": "8 años / kilometraje por confirmar (150.000 km Concesur; 200.000 km Carwow)",
+      "capacity": "70 % según ficha Carwow; confirmar condiciones contractuales españolas",
+      "source": "https://www.carwow.es/denza/z9gt-ev/caracteristicas-tecnicas"
     },
     "trims": [
       {
         "name": "AWD-EV · 122,49 kWh",
-        "price": "118.700 €",
-        "priceValue": 118700,
+        "price": "115.000 € (ref. PVP)",
+        "priceValue": 115000,
         "battery": "122,49 kWh · Blade LFP",
         "power": "1.156 CV / 850 kW",
         "range": "600 km WLTP",
         "accel": "2,7 s",
-        "charging": "FLASH Charging CC · 11 kW CA"
+        "charging": "FLASH Charging CC · 11 kW CA",
+        "weightKg": 2930
       }
     ],
     "images": [
@@ -26915,11 +26931,17 @@ const carsData = [
       "https://cdn.uc.assets.prezly.com/640dd1ed-dc80-47d8-8fcc-27064417256e/-/inline/no/DENZA%20Z9GT%20product%20release_EN.pdf",
       "https://www.grupoconcesur.es/vehiculo/denza-z9-gt-bev-122kwh-260027/",
       "https://www.km77.com/coches/denza/z9gt/2025/estandar/electrico/z9gt-ev/datos",
-      "https://newsroom.flowcube.ch/en/assets/235751/"
+      "https://newsroom.flowcube.ch/en/assets/235751/",
+      "https://www.quadis.es/precios/denza/z9gt-ev/version/z9gt-ev-awd/88103",
+      "https://www.carwow.es/denza/z9gt-ev/caracteristicas-tecnicas",
+      "https://media.byd.com/denza-z9gt-arrives-in-europe-to-inspire-through-technology/?lang=eng",
+      "https://www.grupoconcesur.es/vehiculo/denza-z9-gt-bev-122kwh-260029/",
+      "https://www.denza.com/es/configurador/z9gt"
     ],
     "dataStatus": {
-      "checkedAt": "03/12/2026",
-      "status": "Ficha de la motorización eléctrica AWD comercializada en España. Las medidas y prestaciones corresponden al dossier europeo. Peso y paleta española por confirmar."
-    }
+      "checkedAt": "24/12/2026",
+      "status": "Motorización eléctrica AWD española; medidas, autonomía y prestaciones confirmadas por BYD. PVP ref. 115.000 € sin descuentos según km77 y Quadis; peso en vacío de referencia 2.930 kg según Concesur y Carwow. Garantía exacta de batería y paleta española pendientes de confirmación."
+    },
+    "weightKg": 2930
   }
 ];
