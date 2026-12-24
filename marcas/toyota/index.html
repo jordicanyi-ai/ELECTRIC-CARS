@@ -43,7 +43,7 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
 <div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Japón</strong></div><div class="brand-fact"><small>Fundación</small><strong>1937</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>Toyota, Inc.</strong></div></div>
 <section class="brand-section"><h2>Sobre Toyota</h2><p>Toyota es uno de los mayores fabricantes de automóviles del mundo, conocido por su sistema de producción y su papel pionero en la difusión de la tecnología híbrida.</p><h2>Grupo y alianzas</h2><p>Toyota Motor Corporation incluye Lexus y mantiene colaboraciones industriales con Suzuki y Subaru.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de Toyota</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de Toyota" loading="lazy" src="/comparador/?marca=Toyota&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=Toyota">Ver y comparar todos los Toyota</a></section></main>
-<script src="/data/cars.js"></script><script>
+<script src="/data/cars.js?v=20261224-bz4x"></script><script>
 const name="Toyota";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";

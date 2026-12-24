@@ -32577,4 +32577,249 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 158,
+  "brand": "Toyota",
+  "model": "bZ4X",
+  "type": "SUV",
+  "launchYear": 2026,
+  "priceMin": 43000,
+  "priceMax": 51000,
+  "priceText": "43.000–51.000 €",
+  "rangeText": "468–569 km WLTP",
+  "minRangeVal": 468,
+  "maxRangeVal": 569,
+  "batteryText": "73,1 kWh",
+  "batteryType": "NMC",
+  "powerText": "224–343 CV",
+  "trunk": 452,
+  "frunkText": "No dispone",
+  "seats": 5,
+  "acceleration": "5,1–7,4 s",
+  "dimensions": "4,690 × 1,860 × 1,650 m",
+  "charging": "150 kW CC · 10–80 % en 28 min",
+  "weightKg": 1925,
+  "description": "El Toyota bZ4X es un SUV eléctrico de cinco plazas. La renovación 2026 aumenta la capacidad de su batería, la potencia y la autonomía, e incorpora preacondicionamiento de batería y una pantalla de 14 pulgadas. En España ofrece los acabados Advance de tracción delantera y Spirit con tracción total AWD-i.",
+  "highlights": [
+    "569 km WLTP en Advance con llantas de 18 pulgadas.",
+    "Carga rápida de 150 kW con preacondicionamiento de batería.",
+    "Spirit AWD-i: 343 CV, 5,1 s de 0 a 100 y remolque de 1.500 kg.",
+    "Carga AC de 22 kW en Spirit.",
+    "Programa Battery Care ampliable hasta 10 años o un millón de kilómetros."
+  ],
+  "considerations": [
+    "El Spirit AWD-i con llantas de 20 pulgadas reduce la autonomía a 468 km.",
+    "Maletero de 452 L sin compartimento delantero.",
+    "La carga rápida de 150 kW es inferior a la de algunos rivales de 800 V."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes",
+    "SUV de cinco plazas",
+    "Tracción total opcional"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa español antes de descuentos, IVA incluido, sin ayudas ni financiación.",
+    "source": "https://prensa.toyota.es/precios-toyota-bz4x/"
+  },
+  "warranty": {
+    "vehicle": "3 años / 100.000 km · Toyota Relax hasta 15 años / 250.000 km con mantenimiento",
+    "battery": "8 años / 160.000 km · Battery Care hasta 10 años / 1.000.000 km con revisiones",
+    "capacity": "70 % mínimo; defectos de batería: 5 años / 150.000 km",
+    "source": "https://prensa.toyota.es/toyota-garantiza-la-cobertura-de-las-baterias-de-los-modelos-electricos-hasta-10-anos-o-1-millon-de-kilometros/"
+  },
+  "chargingInfo": {
+    "dcMax": "150 kW",
+    "acMax": "11 kW Advance / 22 kW Spirit",
+    "fastChargeText": "10–80 % en 28 min con preacondicionamiento",
+    "connector": "CCS2"
+  },
+  "trims": [
+    {
+      "name": "Advance 250 4x2",
+      "price": "43.000 €",
+      "priceValue": 43000,
+      "battery": "73,1 kWh",
+      "batteryType": "NMC",
+      "power": "224 CV",
+      "range": "569 km WLTP",
+      "rangeValue": 569,
+      "accel": "7,4 s",
+      "weightKg": 1925,
+      "trunk": 452,
+      "charging": "150 kW CC / 11 kW CA",
+      "seats": 5
+    },
+    {
+      "name": "Spirit 350 AWD-i",
+      "price": "51.000 €",
+      "priceValue": 51000,
+      "battery": "73,1 kWh",
+      "batteryType": "NMC",
+      "power": "343 CV",
+      "range": "468 km WLTP",
+      "rangeValue": 468,
+      "accel": "5,1 s",
+      "weightKg": 2025,
+      "trunk": 452,
+      "charging": "150 kW CC / 22 kW CA",
+      "seats": 5
+    }
+  ],
+  "colors": [
+    {
+      "name": "Rojo Emoción",
+      "hex": "#AB2733",
+      "code": "3U5"
+    },
+    {
+      "name": "Negro Cosmo",
+      "hex": "#202124",
+      "code": "218"
+    },
+    {
+      "name": "Gris Átomo",
+      "hex": "#777B7D",
+      "code": "1L5"
+    },
+    {
+      "name": "Blanco Perlado Iceberg",
+      "hex": "#F1F0EB",
+      "code": "089"
+    },
+    {
+      "name": "Azul Orión",
+      "hex": "#153D61",
+      "code": "8X8"
+    },
+    {
+      "name": "Bi-tono Rojo Emoción",
+      "hex": "#AB2733",
+      "code": "2SC",
+      "secondaryHex": "#202124"
+    },
+    {
+      "name": "Bi-tono Blanco Perlado Iceberg",
+      "hex": "#F1F0EB",
+      "code": "2PS",
+      "secondaryHex": "#202124"
+    },
+    {
+      "name": "Bi-tono Gris Átomo",
+      "hex": "#777B7D",
+      "code": "2YJ",
+      "secondaryHex": "#202124"
+    }
+  ],
+  "colorAvailability": {
+    "note": "Cinco colores en Advance y tres combinaciones bitono en Spirit."
+  },
+  "images": [
+    "img/cars/toyota-bz4x/toyota_bz4x_01.webp",
+    "img/cars/toyota-bz4x/toyota_bz4x_02.webp",
+    "img/cars/toyota-bz4x/toyota_bz4x_03.webp",
+    "img/cars/toyota-bz4x/toyota_bz4x_04.webp",
+    "img/cars/toyota-bz4x/toyota_bz4x_05.webp",
+    "img/cars/toyota-bz4x/toyota_bz4x_06.webp",
+    "img/cars/toyota-bz4x/toyota_bz4x_07.webp",
+    "img/cars/toyota-bz4x/toyota_bz4x_08.webp"
+  ],
+  "brandInfo": {
+    "logo": "img/brands/toyota.svg",
+    "group": "Toyota Motor Corporation",
+    "relation": "Fabricante",
+    "note": "Toyota es un fabricante japonés de automóviles y forma parte de Toyota Motor Corporation."
+  },
+  "brandUrl": "https://www.toyota.es/coches/bz4x",
+  "videos": [
+    {
+      "title": "Toyota bZ4X: pruebas y análisis",
+      "url": "https://www.youtube.com/results?search_query=Toyota+bZ4X+2026+prueba",
+      "thumb": "img/cars/toyota-bz4x/toyota_bz4x_01.webp"
+    }
+  ],
+  "dataStatus": {
+    "status": "Tarifa oficial y catálogo español contrastados; NMC según EV Database (fabricante confirma ion-litio). Masas mínimas según ficha de concesionario oficial; 1925–2000 y 2025–2110 kg. Gama española dos versiones.",
+    "checkedAt": "24/12/2026"
+  },
+  "sources": [
+    "https://prensa.toyota.es/precios-toyota-bz4x/",
+    "https://www.toyota.es/content/dam/toyota/nmsc/spain/cross-model/new-cars/catalogos-precios/pdf/bz4x/Catalogo_Toyota_bZ4X_v2.pdf",
+    "https://newsroom.toyota.eu/the-new-toyota-bz4x-more-power-more-efficiency-and-more-comfort/",
+    "https://kobemotor.es/fichas-tecnicas/bz4x/pesos/",
+    "https://ev-database.org/car/3134/Toyota-bZ4X-FWD-731-kWh",
+    "https://ev-database.org/car/3135/Toyota-bZ4X-AWD-731-kWh",
+    "https://prensa.toyota.es/toyota-garantiza-la-cobertura-de-las-baterias-de-los-modelos-electricos-hasta-10-anos-o-1-millon-de-kilometros/",
+    "https://www.toyota.es/service-and-accessories/warranty-and-assistance/garantia-toyota"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/toyota-bz4x/toyota_bz4x_01.webp",
+      "author": "© Toyota Motor Europe / Toyota UK Media",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/12/2026_bZ4X-FWD_Deep-Blue-Metallic_Static_002-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/toyota-news-features/",
+      "note": "Tres cuartos delantero. Fotografía oficial de prensa de la versión europea 2026; redimensionada y convertida a WebP, sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-bz4x/toyota_bz4x_02.webp",
+      "author": "© Toyota Motor Europe / Toyota UK Media",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/12/2026_bZ4X-FWD_Deep-Blue-Metallic_Static_003-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/toyota-news-features/",
+      "note": "Vista lateral. Fotografía oficial de prensa de la versión europea 2026; redimensionada y convertida a WebP, sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-bz4x/toyota_bz4x_03.webp",
+      "author": "© Toyota Motor Europe / Toyota UK Media",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/12/2026_bZ4X-FWD_Deep-Blue-Metallic_Static_008-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/toyota-news-features/",
+      "note": "Vista trasera. Fotografía oficial de prensa de la versión europea 2026; redimensionada y convertida a WebP, sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-bz4x/toyota_bz4x_04.webp",
+      "author": "© Toyota Motor Europe / Toyota UK Media",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/12/2026_bZ4X_Interior_014-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/toyota-news-features/",
+      "note": "Puesto de conducción. Fotografía oficial de prensa de la versión europea 2026; redimensionada y convertida a WebP, sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-bz4x/toyota_bz4x_05.webp",
+      "author": "© Toyota Motor Europe / Toyota UK Media",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/12/2026_bZ4X_Interior_022-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/toyota-news-features/",
+      "note": "Asientos delanteros. Fotografía oficial de prensa de la versión europea 2026; redimensionada y convertida a WebP, sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-bz4x/toyota_bz4x_06.webp",
+      "author": "© Toyota Motor Europe / Toyota UK Media",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/12/2026_bZ4X_Interior_023-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/toyota-news-features/",
+      "note": "Asientos traseros. Fotografía oficial de prensa de la versión europea 2026; redimensionada y convertida a WebP, sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-bz4x/toyota_bz4x_07.webp",
+      "author": "© Toyota Motor Europe / Toyota UK Media",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/12/2026_bZ4X_Interior_029-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/toyota-news-features/",
+      "note": "Maletero. Fotografía oficial de prensa de la versión europea 2026; redimensionada y convertida a WebP, sin recortes."
+    },
+    {
+      "path": "/img/cars/toyota-bz4x/toyota_bz4x_08.webp",
+      "author": "© Toyota Motor Europe / Toyota UK Media",
+      "source": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2025/12/2026_bZ4X-FWD_Deep-Blue-Metallic_Dynamic_013-scaled.jpg",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.toyota.co.uk/toyota-news-features/",
+      "note": "Vista exterior en carretera. Fotografía oficial de prensa de la versión europea 2026; redimensionada y convertida a WebP, sin recortes."
+    }
+  ]
+}
 ];
