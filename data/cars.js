@@ -18383,9 +18383,9 @@ const carsData = [
     "model": "ë-C4",
     "type": "Compacto",
     "seats": 5,
-    "priceMin": 31540,
-    "priceMax": 32540,
-    "priceText": "31.540–32.540 €",
+    "priceMin": 30890,
+    "priceMax": 37230,
+    "priceText": "30.890–37.230 €",
     "rangeText": "342–416 km WLTP",
     "minRangeVal": 342,
     "maxRangeVal": 416,
@@ -18413,28 +18413,95 @@ const carsData = [
     ],
     "trims": [
       {
-        "name": "136 CV · Autonomía estándar",
-        "price": "31.540 €",
-        "priceValue": 31540,
+        "name": "YOU · 136 CV",
+        "price": "30.890 €",
+        "priceValue": 30890,
         "battery": "50 kWh",
         "batteryType": "NMC",
         "power": "136 CV (100 kW)",
-        "range": "342–354 km WLTP",
-        "rangeValue": 354,
+        "range": "342 km WLTP",
+        "rangeValue": 342,
         "accel": "9,9 s",
-        "charging": "100 kW CC · 20–80 % en 25 min"
+        "charging": "100 kW CC · 20–80 % en 25 min",
+        "weightKg": 1571
       },
       {
-        "name": "156 CV · Autonomía ampliada",
-        "price": "32.540 €",
-        "priceValue": 32540,
+        "name": "PLUS · 136 CV",
+        "price": "32.340 €",
+        "priceValue": 32340,
+        "battery": "50 kWh",
+        "batteryType": "NMC",
+        "power": "136 CV (100 kW)",
+        "range": "354 km WLTP",
+        "rangeValue": 354,
+        "accel": "9,9 s",
+        "charging": "100 kW CC · 20–80 % en 25 min",
+        "weightKg": 1571
+      },
+      {
+        "name": "PLUS · 156 CV",
+        "price": "33.340 €",
+        "priceValue": 33340,
         "battery": "54 kWh",
         "batteryType": "NMC",
         "power": "156 CV (115 kW)",
-        "range": "414–416 km WLTP",
+        "range": "416 km WLTP",
         "rangeValue": 416,
         "accel": "9,1 s",
-        "charging": "100 kW CC · 20–80 % en 27 min"
+        "charging": "100 kW CC · 20–80 % en 27 min",
+        "weightKg": 1571
+      },
+      {
+        "name": "BUSINESS EDITION · 156 CV",
+        "price": "34.240 €",
+        "priceValue": 34240,
+        "battery": "54 kWh",
+        "batteryType": "NMC",
+        "power": "156 CV (115 kW)",
+        "range": "414–416 km WLTP (por motor)",
+        "rangeValue": 416,
+        "accel": "9,1 s",
+        "charging": "100 kW CC · 20–80 % en 27 min",
+        "weightKg": 1571
+      },
+      {
+        "name": "COLLECTION · 156 CV",
+        "price": "34.340 €",
+        "priceValue": 34340,
+        "battery": "54 kWh",
+        "batteryType": "NMC",
+        "power": "156 CV (115 kW)",
+        "range": "414–416 km WLTP (por motor)",
+        "rangeValue": 416,
+        "accel": "9,1 s",
+        "charging": "100 kW CC · 20–80 % en 27 min",
+        "weightKg": 1571
+      },
+      {
+        "name": "MAX · 156 CV",
+        "price": "34.930 €",
+        "priceValue": 34930,
+        "battery": "54 kWh",
+        "batteryType": "NMC",
+        "power": "156 CV (115 kW)",
+        "range": "414–416 km WLTP (por motor)",
+        "rangeValue": 416,
+        "accel": "9,1 s",
+        "charging": "100 kW CC · 20–80 % en 27 min",
+        "weightKg": 1571
+      },
+      {
+        "name": "PRIME · 156 CV",
+        "price": "37.230 €",
+        "priceValue": 37230,
+        "battery": "54 kWh",
+        "batteryType": "NMC",
+        "power": "156 CV (115 kW)",
+        "range": "414–416 km WLTP (por motor)",
+        "rangeValue": 416,
+        "accel": "9,1 s",
+        "charging": "100 kW CC · 20–80 % en 27 min",
+        "weightKg": 1571
       }
     ],
     "images": [
@@ -18492,18 +18559,20 @@ const carsData = [
       "https://store.citroen.es/selector/configurable/c4-berlina-5-p?channel=b2c",
       "https://www.citroen.es/vehiculos-citroen/e-c4/gallery-fall-in-love.modalwindow.html",
       "https://www.citroen.es/posventa/citroen-we-care.html",
-      "https://www.citroen.es/gama-electrificada.html"
+      "https://www.citroen.es/gama-electrificada.html",
+      "https://www.citroen.es/comprar/promociones.html",
+      "https://store.citroen.es/selector/configurable/c4-berlina-5-p/plus/electrico-156cv-automatica-electrico"
     ],
     "dataStatus": {
-      "checkedAt": "26/11/2026",
-      "status": "Ficha contrastada con la documentación y el configurador de Citroën España."
+      "checkedAt": "24/12/2026",
+      "status": "Precios de 7 configuraciones al contado contrastados en la web y Store de Citroën España. Masa mínima en vacío sin conductor según ficha técnica oficial (1571 kg). Autonomías YOU y PLUS según configurador; otros acabados, intervalo homologado por motor (no exacto por acabado). Galería pendiente de revisión."
     },
     "launchYear": 2025,
     "batteryType": "NMC",
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Referencias al contado con IVA del configurador español, consultado el 26/11/2026 para las dos motorizaciones. La horquilla muestra esas configuraciones de referencia y puede variar por acabado y opciones."
+      "note": "Precios al contado publicados por Citroën España (Península y Baleares), con IVA y campaña comercial, sin descontar financiación, Auto+ ni CAE. La oferta de diciembre vence el 31/12/2026; precios por acabado y equipamiento sujetos a cambios."
     },
     "chargingInfo": {
       "dcMax": "100 kW",
@@ -18517,7 +18586,8 @@ const carsData = [
       "capacity": "70 % de capacidad",
       "source": "https://www.citroen.es/posventa/citroen-we-care.html"
     },
-    "colorAvailability": "Colores del configurador español. La disponibilidad depende del acabado."
+    "colorAvailability": "Colores del configurador español. La disponibilidad depende del acabado.",
+    "frunkText": "Sin maletero delantero"
   },
   {
     "id": 97,
@@ -18525,9 +18595,9 @@ const carsData = [
     "model": "ë-C4 X",
     "type": "Berlina fastback",
     "seats": 5,
-    "priceMin": 30090,
-    "priceMax": 32540,
-    "priceText": "30.090–32.540 €",
+    "priceMin": 30890,
+    "priceMax": 37230,
+    "priceText": "30.890–37.230 €",
     "rangeText": "352–427 km WLTP",
     "minRangeVal": 352,
     "maxRangeVal": 427,
@@ -18541,7 +18611,7 @@ const carsData = [
     "highlights": [
       "Maletero de 510 litros y buen espacio para las piernas en la segunda fila.",
       "Suspensión con amortiguadores progresivos hidráulicos.",
-      "La batería de 54 kWh ofrece entre 424 y 427 km de autonomía homologada."
+      "La batería de 54 kWh ofrece entre 423 y 427 km de autonomía homologada según ficha técnica española."
     ],
     "considerations": [
       "La tapa del maletero abre por debajo de la luneta.",
@@ -18555,26 +18625,65 @@ const carsData = [
     ],
     "trims": [
       {
-        "name": "136 CV · Autonomía estándar",
-        "price": "30.090 €",
-        "priceValue": 30090,
+        "name": "YOU · 136 CV",
+        "price": "30.890 €",
+        "priceValue": 30890,
         "battery": "50 kWh brutos · 46,2 kWh útiles",
         "batteryType": "NMC",
         "power": "136 CV (100 kW)",
-        "range": "352–360 km WLTP",
+        "range": "352 km WLTP",
+        "rangeValue": 352,
+        "accel": "10,0 s",
+        "charging": "100 kW CC · 20–80 % en 25 min",
+        "weightKg": 1577
+      },
+      {
+        "name": "PLUS · 136 CV",
+        "price": "32.340 €",
+        "priceValue": 32340,
+        "battery": "50 kWh brutos · 46,2 kWh útiles",
+        "batteryType": "NMC",
+        "power": "136 CV (100 kW)",
+        "range": "360 km WLTP",
         "rangeValue": 360,
         "accel": "10,0 s",
         "charging": "100 kW CC · 20–80 % en 25 min",
         "weightKg": 1577
       },
       {
-        "name": "156 CV · Autonomía ampliada",
-        "price": "32.540 €",
-        "priceValue": 32540,
+        "name": "PLUS · 156 CV",
+        "price": "33.340 €",
+        "priceValue": 33340,
         "battery": "54 kWh brutos · 50,8 kWh útiles",
         "batteryType": "NMC",
         "power": "156 CV (115 kW)",
-        "range": "424–427 km WLTP",
+        "range": "427 km WLTP",
+        "rangeValue": 427,
+        "accel": "9,2 s",
+        "charging": "100 kW CC · 20–80 % en 27 min",
+        "weightKg": 1577
+      },
+      {
+        "name": "MAX · 156 CV",
+        "price": "34.930 €",
+        "priceValue": 34930,
+        "battery": "54 kWh brutos · 50,8 kWh útiles",
+        "batteryType": "NMC",
+        "power": "156 CV (115 kW)",
+        "range": "423–427 km WLTP (por motor)",
+        "rangeValue": 427,
+        "accel": "9,2 s",
+        "charging": "100 kW CC · 20–80 % en 27 min",
+        "weightKg": 1577
+      },
+      {
+        "name": "PRIME · 156 CV",
+        "price": "37.230 €",
+        "priceValue": 37230,
+        "battery": "54 kWh brutos · 50,8 kWh útiles",
+        "batteryType": "NMC",
+        "power": "156 CV (115 kW)",
+        "range": "423–427 km WLTP (por motor)",
         "rangeValue": 427,
         "accel": "9,2 s",
         "charging": "100 kW CC · 20–80 % en 27 min",
@@ -18636,11 +18745,13 @@ const carsData = [
       "https://www.citroen.fr/content/dam/citroen/france/showroom/b2c/technical-file/11-25/CT-Nouvelle-C4-X-Nouvelle-e-C4X.pdf",
       "https://store.citroen.es/selector/configurable/nuevo-c4-x-4-puertas/plus/electrico-136cv-autonomia-estandar-automatica-electrico/negro-perla-nera/urban-grey",
       "https://www.citroen.es/vehiculos-citroen/e-c4-x/gallery-fall-in-love.modalwindow.html",
-      "https://www.citroen.es/posventa/citroen-we-care.html"
+      "https://www.citroen.es/posventa/citroen-we-care.html",
+      "https://www.citroen.es/comprar/promociones.html",
+      "https://store.citroen.es/selector/configurable/nuevo-c4-x-4-puertas/plus/electrico-156cv-automatica-electrico?channel=b2c"
     ],
     "dataStatus": {
-      "checkedAt": "27/11/2026",
-      "status": "Datos contrastados con Citroën. Peso mínimo en vacío sin conductor. Autonomía WLTP y peso sujetos al equipamiento."
+      "checkedAt": "24/12/2026",
+      "status": "Precios de 5 configuraciones al contado contrastados en la web y Store de Citroën España. Masa mínima en vacío sin conductor según ficha técnica oficial (1577 kg). Autonomías YOU y PLUS según configurador; otros acabados, intervalo homologado por motor (no exacto por acabado). Galería pendiente de revisión."
     },
     "weightKg": 1577,
     "launchYear": 2025,
@@ -18649,7 +18760,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Referencias al contado del configurador español para el 136 CV y el 156 CV. El importe varía con el acabado, el color y el equipamiento."
+      "note": "Precios al contado publicados por Citroën España (Península y Baleares), con IVA y campaña comercial, sin descontar financiación, Auto+ ni CAE. La oferta de diciembre vence el 31/12/2026; precios por acabado y equipamiento sujetos a cambios."
     },
     "chargingInfo": {
       "dcMax": "100 kW",
@@ -18671,9 +18782,9 @@ const carsData = [
     "model": "ë-C5 Aircross",
     "type": "SUV",
     "seats": 5,
-    "priceMin": 36890,
-    "priceMax": 47590,
-    "priceText": "36.890–47.590 €",
+    "priceMin": 37690,
+    "priceMax": 48690,
+    "priceText": "37.690–48.690 €",
     "rangeText": "517–678 km WLTP",
     "minRangeVal": 517,
     "maxRangeVal": 678,
@@ -18700,27 +18811,92 @@ const carsData = [
     ],
     "trims": [
       {
-        "name": "210 CV · Comfort Range",
-        "price": "36.890 €",
-        "priceValue": 36890,
+        "name": "YOU · 210 CV",
+        "price": "37.690 €",
+        "priceValue": 37690,
         "battery": "73 kWh útiles",
         "batteryType": "NMC",
         "power": "210 CV (157 kW)",
-        "range": "517–520 km WLTP",
+        "range": "520 km WLTP",
         "rangeValue": 520,
         "weightKg": 2184,
         "accel": "8,9 s",
         "charging": "160 kW CC · 20–80 % en 30 min"
       },
       {
-        "name": "230 CV · Long Range",
-        "price": "47.590 €",
-        "priceValue": 47590,
+        "name": "PLUS · 210 CV",
+        "price": "40.790 €",
+        "priceValue": 40790,
+        "battery": "73 kWh útiles",
+        "batteryType": "NMC",
+        "power": "210 CV (157 kW)",
+        "range": "517–520 km WLTP (por motor)",
+        "rangeValue": 520,
+        "weightKg": null,
+        "accel": "8,9 s",
+        "charging": "160 kW CC · 20–80 % en 30 min"
+      },
+      {
+        "name": "BUSINESS · 210 CV",
+        "price": "41.790 €",
+        "priceValue": 41790,
+        "battery": "73 kWh útiles",
+        "batteryType": "NMC",
+        "power": "210 CV (157 kW)",
+        "range": "517–520 km WLTP (por motor)",
+        "rangeValue": 520,
+        "weightKg": null,
+        "accel": "8,9 s",
+        "charging": "160 kW CC · 20–80 % en 30 min"
+      },
+      {
+        "name": "EMERAUDE · 210 CV",
+        "price": "43.490 €",
+        "priceValue": 43490,
+        "battery": "73 kWh útiles",
+        "batteryType": "NMC",
+        "power": "210 CV (157 kW)",
+        "range": "517–520 km WLTP (por motor)",
+        "rangeValue": 520,
+        "weightKg": null,
+        "accel": "8,9 s",
+        "charging": "160 kW CC · 20–80 % en 30 min"
+      },
+      {
+        "name": "MAX · 210 CV",
+        "price": "43.790 €",
+        "priceValue": 43790,
+        "battery": "73 kWh útiles",
+        "batteryType": "NMC",
+        "power": "210 CV (157 kW)",
+        "range": "517 km WLTP",
+        "rangeValue": 517,
+        "weightKg": null,
+        "accel": "8,9 s",
+        "charging": "160 kW CC · 20–80 % en 30 min"
+      },
+      {
+        "name": "PRIME · 210 CV",
+        "price": "46.790 €",
+        "priceValue": 46790,
+        "battery": "73 kWh útiles",
+        "batteryType": "NMC",
+        "power": "210 CV (157 kW)",
+        "range": "517–520 km WLTP (por motor)",
+        "rangeValue": 520,
+        "weightKg": null,
+        "accel": "8,9 s",
+        "charging": "160 kW CC · 20–80 % en 30 min"
+      },
+      {
+        "name": "MAX · 230 CV Long Range",
+        "price": "48.690 €",
+        "priceValue": 48690,
         "battery": "97 kWh útiles",
         "batteryType": "NMC",
         "power": "230 CV (170 kW)",
-        "range": "677–678 km WLTP",
-        "rangeValue": 678,
+        "range": "677 km WLTP",
+        "rangeValue": 677,
         "weightKg": 2246,
         "accel": "8,8 s",
         "charging": "160 kW CC · 20–80 % en 27 min"
@@ -18760,6 +18936,10 @@ const carsData = [
       {
         "name": "Verde Astoria",
         "hex": "#687061"
+      },
+      {
+        "name": "Azul Esmeralda",
+        "hex": "#47716e"
       }
     ],
     "videos": [
@@ -18783,11 +18963,12 @@ const carsData = [
       "https://www.km77.com/coches/citroen/c5-aircross/2026/estandar/electrico/e-c5-aircross-210-cv-73-kwh/datos",
       "https://www.km77.com/coches/citroen/c5-aircross/2026/estandar/electrico/e-c5-aircross-230-cv-97-kwh/datos",
       "https://ev-database.org/car/3231/Citroen-C5-Aircross-Long-Range",
-      "https://ev-database.org/uk/car/3230/Citroen-C5-Aircross-Comfort-Range"
+      "https://ev-database.org/uk/car/3230/Citroen-C5-Aircross-Comfort-Range",
+      "https://store.citroen.es/selector/configurable/nuevo-c5-aircross-suv/max/electrico-170-kw-230-cv-97-kwh-autonomia-extendida-automatica-electrico?channel=b2c"
     ],
     "dataStatus": {
-      "checkedAt": "27/11/2026",
-      "status": "Autonomía WLTP contrastada por acabado. Para el 73 kWh se utiliza el dato homologado de Citroën (520 km en el You), ya que otra pantalla del configurador muestra 582 km. Los pesos corresponden al You de 73 kWh y al Max de 97 kWh."
+      "checkedAt": "24/12/2026",
+      "status": "Seis acabados de 73 kWh con precio al contado oficial de diciembre; MAX 97 kWh confirmado en Store (48.690 €, 677 km). Autonomías por acabado cuando disponibles; pesos de referencia YOU 73 y MAX 97. La cifra de 582 km de otra pantalla del configurador de 73 kWh no se considera homologada. Otros 97 kWh y galería pendientes."
     },
     "launchYear": 2025,
     "weightKg": 2184,
@@ -18796,7 +18977,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Precios de referencia al contado del configurador español. Incluyen el descuento comercial y no se han aplicado las ayudas anunciadas por separado. Varían según acabado y equipamiento."
+      "note": "Precios al contado publicados por Citroën España (Península y Baleares), con IVA y campaña comercial, sin descontar financiación, Auto+ ni CAE. La oferta de diciembre vence el 31/12/2026; precios por acabado y equipamiento sujetos a cambios. El MAX Long Range se ha verificado en Citroën Store, resto de versiones Long Range por confirmar."
     },
     "chargingInfo": {
       "dcMax": "160 kW",
@@ -18818,12 +18999,12 @@ const carsData = [
     "model": "ë-SpaceTourer",
     "type": "Monovolumen",
     "seats": "5–8 (9 en configuración profesional)",
-    "priceMin": 34400,
-    "priceMax": 43981,
-    "priceText": "34.400–43.981 €",
-    "rangeText": "220–348 km WLTP",
-    "minRangeVal": 220,
-    "maxRangeVal": 348,
+    "priceMin": 34234,
+    "priceMax": 37764,
+    "priceText": "34.234–37.764 €",
+    "rangeText": "216–346 km WLTP",
+    "minRangeVal": 216,
+    "maxRangeVal": 346,
     "batteryText": "49 / 75 kWh",
     "batteryType": "NMC",
     "powerText": "136 CV",
@@ -18848,28 +19029,80 @@ const carsData = [
     ],
     "trims": [
       {
-        "name": "PLUS M · Autonomía estándar",
-        "price": "34.400 €",
-        "priceValue": 34400,
-        "battery": "49 kWh",
+        "name": "PLUS M · 50 kWh",
+        "price": "34.234 €",
+        "priceValue": 34234,
+        "battery": "49 kWh (50 kWh denominación comercial)",
         "batteryType": "NMC811",
         "power": "136 CV (100 kW)",
-        "range": "220 km WLTP",
+        "range": "220 km WLTP (Store; ficha 219)",
         "rangeValue": 220,
-        "weightKg": 2156,
+        "weightKg": 1952,
         "accel": "13,1 s",
         "charging": "100 kW CC · 11 kW CA"
       },
       {
-        "name": "MAX XL · Autonomía ampliada",
-        "price": "43.981 €",
-        "priceValue": 43981,
+        "name": "PLUS M · 75 kWh",
+        "price": "37.764 €",
+        "priceValue": 37764,
+        "battery": "75 kWh",
+        "batteryType": "NMC622",
+        "power": "136 CV (100 kW)",
+        "range": "346 km WLTP (Store; ficha 345)",
+        "rangeValue": 346,
+        "weightKg": 2136,
+        "accel": "14,3 s",
+        "charging": "100 kW CC · 11 kW CA"
+      },
+      {
+        "name": "MAX M · 75 kWh",
+        "price": "Precio actual por confirmar",
+        "priceValue": null,
+        "battery": "75 kWh",
+        "batteryType": "NMC622",
+        "power": "136 CV (100 kW)",
+        "range": "346 km WLTP",
+        "rangeValue": 346,
+        "weightKg": 2136,
+        "accel": "14,3 s",
+        "charging": "100 kW CC · 11 kW CA"
+      },
+      {
+        "name": "PLUS XL · 50 kWh",
+        "price": "Precio actual por confirmar",
+        "priceValue": null,
+        "battery": "49 kWh (50 kWh denominación comercial)",
+        "batteryType": "NMC811",
+        "power": "136 CV (100 kW)",
+        "range": "216 km WLTP",
+        "rangeValue": 216,
+        "weightKg": 1981,
+        "accel": "13,1 s",
+        "charging": "100 kW CC · 11 kW CA"
+      },
+      {
+        "name": "PLUS XL · 75 kWh",
+        "price": "Precio actual por confirmar",
+        "priceValue": null,
         "battery": "75 kWh",
         "batteryType": "NMC622",
         "power": "136 CV (100 kW)",
         "range": "341 km WLTP",
         "rangeValue": 341,
-        "weightKg": 2376,
+        "weightKg": 2165,
+        "accel": "14,3 s",
+        "charging": "100 kW CC · 11 kW CA"
+      },
+      {
+        "name": "MAX XL · 75 kWh",
+        "price": "43.981 € (ref. noviembre, caducada)",
+        "priceValue": null,
+        "battery": "75 kWh",
+        "batteryType": "NMC622",
+        "power": "136 CV (100 kW)",
+        "range": "342 km WLTP",
+        "rangeValue": 342,
+        "weightKg": 2165,
         "accel": "14,3 s",
         "charging": "100 kW CC · 11 kW CA"
       }
@@ -18923,14 +19156,16 @@ const carsData = [
       "https://www.citroen.es/vehiculos-citroen/e-spacetourer.html",
       "https://www.citroen.es/content/dam/citroen/spain/pdf/caracteristicas-tecnicas/CT_SpaceTourer.pdf",
       "https://business.citroen.be/content/dam/citroen/austria/downloads/preislisten/01_2026/SpaceTourer_Produktblatt_01_2026_new.pdf",
-      "https://www.citroen.de/content/dam/citroen/germany/b2c/pricelists/05-26/Preisliste_Spacetourer_22.04.2026.pdf"
+      "https://www.citroen.de/content/dam/citroen/germany/b2c/pricelists/05-26/Preisliste_Spacetourer_22.04.2026.pdf",
+      "https://store.citroen.es/selector/configurable/spacetourer-combispace-m-spacetourer-talla-m?channel=b2c",
+      "https://www.citroen.es/comprar/promociones.html"
     ],
     "dataStatus": {
-      "checkedAt": "30/11/2026",
-      "status": "Autonomías de referencia de la gama española. Los pesos corresponden a las configuraciones PLUS M y MAX XL del documento técnico. Citroën identifica la batería estándar como 49 kWh en su ficha comercial y 50 kWh en el PVP."
+      "checkedAt": "24/12/2026",
+      "status": "Seis configuraciones de ficha técnica española (25/02/2026), pesos en vacío sin conductor corregidos: 1.952–2.165 kg. Dos PLUS M con precio actual en Store, MAX y XL pendientes; no se confunden con Jumpy Combi de nueve plazas. Autonomías 216–346 km WLTP, de Store y ficha oficial. Galería pendiente."
     },
     "launchYear": 2024,
-    "weightKg": 2156,
+    "weightKg": 1952,
     "frunkText": "Sin maletero delantero",
     "warranty": {
       "vehicle": "3 años de garantía legal para consumidores en España. Citroën We Care hasta 8 años / 160.000 km, sujeto al mantenimiento y a las condiciones del programa.",
@@ -18941,7 +19176,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP recomendado al contado de dos configuraciones de referencia de Citroën España (Península y Baleares), con IVA y promoción comercial, válido para pedidos hasta el 30/11/2026. Gastos de preentrega y tasas de matriculación aparte."
+      "note": "Citroën Store, PLUS M 50 kWh 34.233,60 € y 75 kWh 37.763,60 € al contado; web de promociones muestra 34.400,30 € para PLUS M 50 kWh hasta 31/12. Horquilla solo de las dos configuraciones verificadas; MAX y XL pendientes de precio actual. Referencia anterior MAX XL 43.981 € caducada. No se descuentan ayudas, CAE ni financiación; pueden variar gastos de matriculación."
     },
     "chargingInfo": {
       "dcMax": "100 kW",
