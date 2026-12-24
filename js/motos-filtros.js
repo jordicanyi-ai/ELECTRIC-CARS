@@ -529,12 +529,6 @@ const modal=document.getElementById('modal-content');modal.innerHTML=`
                                     ${car.dataStatus.checkedAt}
 
                                 </p>
-
-                                <p class="text-xs text-slate-400 mt-1">
-
-                                    Datos obtenidos de fuentes oficiales de los fabricantes y organismos europeos de referencia.
-
-                                </p>
                                 ${Array.isArray(m.photoCredits) && m.photoCredits.length ? '<p class="mt-2 text-xs text-slate-400"><a href="/creditos-fotograficos/" target="_blank" rel="noopener noreferrer" class="hover:underline">Créditos de imágenes</a></p>' : ''}
 
                             </div>
