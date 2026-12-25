@@ -11029,16 +11029,16 @@ const carsData = [
     "batteryText": "39,8 - 53 kWh",
     "batteryType": "LFP",
     "powerText": "177 - 197 CV",
-    "trunk": 405,
+    "trunk": 510,
     "frunkText": "No disponible",
     "seats": 5,
     "acceleration": "8,6 s",
     "dimensions": "4,27 × 1,81 × 1,62 m",
     "charging": "100 / 133 kW · 30-80% en 16 min",
-    "description": "SUV compacto de 4,27 m con dos baterías LFP de 39,8 y 53 kWh, tracción delantera, 292–382 km WLTP. Maletero de 405 L, ampliable a 510 L con Giga Box.",
+    "description": "SUV compacto de 4,27 m con dos baterías LFP de 39,8 y 53 kWh, tracción delantera, 292–382 km WLTP. Maletero de 510 L en total, incluidos 105 L bajo el piso (Giga Box).",
     "highlights": [
       "Relación precio/equipamiento",
-      "405 L de maletero; 510 L con Giga Box",
+      "510 L de maletero (405 L + Giga Box de 105 L)",
       "Dos tamaños de batería",
       "Formato SUV compacto"
     ],
@@ -11077,7 +11077,8 @@ const carsData = [
         "range": "292 km WLTP",
         "rangeValue": 292,
         "accel": "8,6 s",
-        "charging": "100 kW CC; 11 kW CA"
+        "charging": "100 kW CC; 11 kW CA",
+        "trunk": 510
       },
       {
         "name": "Design ProMax",
@@ -11089,7 +11090,8 @@ const carsData = [
         "range": "382 km WLTP",
         "rangeValue": 382,
         "accel": "8,6 s",
-        "charging": "133 kW CC; 11 kW CA"
+        "charging": "133 kW CC; 11 kW CA",
+        "trunk": 510
       }
     ],
     "colors": [
@@ -11155,6 +11157,7 @@ const carsData = [
       ]
     },
     "sources": [
+      "https://www.media.stellantis.com/es-es/leapmotor/press/leapmotor-b03x-un-nuevo-capitulo-en-la-movilidad-urbana-por-las-carreteras-de-andalucia",
       "https://www.aramovil.es/coches/nuevos/leapmotor/b03x/electrico/bev-39-8kwh-auto-look-pro/2026/1000521473/",
       "https://www.leapmotor.net/es-es/modelos/b03x",
       "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/legal-docs/garantia.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=10",
