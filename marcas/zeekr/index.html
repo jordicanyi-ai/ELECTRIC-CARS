@@ -43,7 +43,7 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
 <div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>China</strong></div><div class="brand-fact"><small>Fundación</small><strong>2021</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>Geely Holding</strong></div></div>
 <section class="brand-section"><h2>Sobre Zeekr</h2><p>Zeekr es una marca china de vehículos eléctricos premium creada en 2021 dentro del grupo Geely. Desarrolla vehículos sobre la plataforma SEA y cuenta con centros de diseño e ingeniería en Gotemburgo y China. En España la distribuye Salvador Caetano Auto.</p><h2>Grupo y alianzas</h2><p>Pertenece a Geely Holding, grupo con marcas como Volvo Cars, Polestar, Lynk & Co y Lotus.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de Zeekr</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de Zeekr" loading="lazy" src="/comparador/?marca=Zeekr&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=Zeekr">Ver y comparar todos los Zeekr</a></section></main>
-<script src="/data/cars.js?v=20261225-zeekr"></script><script>
+<script src="/data/cars.js?v=20261225-zeekr-gama"></script><script>
 const name="Zeekr";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";

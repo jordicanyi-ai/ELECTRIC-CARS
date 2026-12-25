@@ -37769,4 +37769,816 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 180,
+  "brand": "Zeekr",
+  "model": "7X",
+  "type": "SUV",
+  "launchYear": 2026,
+  "brandInfo": {
+    "logo": "img/brands/zeekr.png",
+    "group": "Geely Holding",
+    "relation": "Volvo Cars, Polestar, Lynk & Co, Lotus y smart (alianza con Mercedes-Benz)",
+    "note": "Marca china de vehículos eléctricos premium creada en 2021 dentro del grupo Geely. Desarrollo y diseño también en Gotemburgo, Suecia."
+  },
+  "priceMin": 52990,
+  "priceMax": 62990,
+  "priceText": "52.990–62.990 € (ref. PVP)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Referencia de PVP con IVA, sin descuentos, financiación ni ayudas."
+  },
+  "rangeText": "480–615 km",
+  "minRangeVal": 480,
+  "maxRangeVal": 615,
+  "batteryText": "75–100 kWh",
+  "batteryType": "LFP / NMC",
+  "powerText": "421–646 CV",
+  "trunk": 539,
+  "trunkText": "539 L",
+  "frunkText": "42–66 L",
+  "seats": 5,
+  "acceleration": "3,8–6 s",
+  "dimensions": "4,787 × 1,930 × 1,650 m",
+  "charging": "450 kW CC · 22 kW CA",
+  "weightText": "2.395–2.535 kg (orden de marcha)",
+  "weightKg": 2395,
+  "description": "El Zeekr 7X es un SUV eléctrico de cinco plazas con arquitectura de 800 V, una amplia zona de carga y tres motorizaciones. La versión Long Range RWD prioriza la autonomía y la Privilege AWD combina dos motores con suspensión neumática.",
+  "highlights": [
+    "615 km WLTP en Long Range RWD.",
+    "Carga rápida de 450 kW y cargador de CA de 22 kW.",
+    "539 L de maletero y 42–66 L delanteros.",
+    "Capacidad de remolque de 2.000 kg."
+  ],
+  "considerations": [
+    "Peso superior a 2,3 toneladas.",
+    "El acabado Core tiene 480 km WLTP.",
+    "La versión AWD reduce la autonomía a 543 km."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes largos",
+    "Remolque"
+  ],
+  "chargingInfo": {
+    "dcMax": "450 kW",
+    "acMax": "22 kW",
+    "fastChargeText": "10–80 % en 13–16 min (360 kW)",
+    "connector": "CCS2"
+  },
+  "warranty": {
+    "vehicle": "5 años / 100.000 km (ampliable a 10 años / 200.000 km con mantenimiento oficial)",
+    "battery": "8 años / 200.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "colors": [
+    {
+      "name": "Crystal White",
+      "hex": "#F1F1ED"
+    },
+    {
+      "name": "Tech Grey",
+      "hex": "#777C80"
+    },
+    {
+      "name": "Forest Green",
+      "hex": "#384E42"
+    },
+    {
+      "name": "Onyx Black",
+      "hex": "#202324"
+    }
+  ],
+  "colorAvailability": {
+    "note": "Según versión y disponibilidad."
+  },
+  "trims": [
+    {
+      "name": "Core RWD",
+      "price": "52.990 €",
+      "priceValue": 52990,
+      "battery": "75 kWh",
+      "batteryType": "LFP",
+      "power": "421 CV (310 kW)",
+      "range": "480 km WLTP",
+      "rangeValue": 480,
+      "accel": "6 s",
+      "weightKg": 2395,
+      "weightText": "2.395 kg (orden de marcha)",
+      "trunk": 539,
+      "frunkText": "66 L",
+      "seats": 5,
+      "charging": "450 kW CC / 22 kW CA"
+    },
+    {
+      "name": "Long Range RWD",
+      "price": "55.990 €",
+      "priceValue": 55990,
+      "battery": "100 kWh",
+      "batteryType": "NMC",
+      "power": "421 CV (310 kW)",
+      "range": "615 km WLTP",
+      "rangeValue": 615,
+      "accel": "6 s",
+      "weightKg": 2415,
+      "weightText": "2.415 kg (orden de marcha)",
+      "trunk": 539,
+      "frunkText": "66 L",
+      "seats": 5,
+      "charging": "450 kW CC / 22 kW CA"
+    },
+    {
+      "name": "Privilege AWD",
+      "price": "62.990 €",
+      "priceValue": 62990,
+      "battery": "100 kWh",
+      "batteryType": "NMC",
+      "power": "646 CV (475 kW)",
+      "range": "543 km WLTP",
+      "rangeValue": 543,
+      "accel": "3,8 s",
+      "weightKg": 2535,
+      "weightText": "2.535 kg (orden de marcha)",
+      "trunk": 539,
+      "frunkText": "42 L",
+      "seats": 5,
+      "charging": "450 kW CC / 22 kW CA"
+    }
+  ],
+  "brandUrl": "https://zeekr.es/zeekr-7x",
+  "dataStatus": {
+    "status": "Ficha oficial España mayo 2026: 75/100/100 kWh LFP/NMC/NMC; 450 kW CC por versión, 22 CA, 13/16/16 min a 360 kW. La página menciona estación de 480 kW, no potencia del vehículo. 480/615/543 WLTP; 2395/2415/2535 kg orden de marcha; 539 L, frunk 66/66/42 L. PVP tarifa ES diciembre 2026. No mezclar MY27 posterior. Garantía comercial con mantenimiento oficial.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://zeekr.es/zeekr-7x",
+    "https://stwfccmsprodwesteurope01.blob.core.windows.net/zeekres-69b7c0be91a7e24f107ad356-prod/zeekr-7xficha-de-productoesp.pdf",
+    "https://www.quecochemecompro.com/precios/zeekr-7x/acabados/",
+    "https://press-de.zeekr.eu/media/album/c9b02454-0d85-4857-a0ad-30f40e93456a",
+    "https://zeekr.es/empresas"
+  ],
+  "images": [
+    "img/cars/zeekr-7x/zeekr_7x_01.webp",
+    "img/cars/zeekr-7x/zeekr_7x_02.webp",
+    "img/cars/zeekr-7x/zeekr_7x_03.webp",
+    "img/cars/zeekr-7x/zeekr_7x_04.webp",
+    "img/cars/zeekr-7x/zeekr_7x_05.webp",
+    "img/cars/zeekr-7x/zeekr_7x_06.webp",
+    "img/cars/zeekr-7x/zeekr_7x_07.webp",
+    "img/cars/zeekr-7x/zeekr_7x_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Zeekr 7X: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Zeekr+7X+prueba",
+      "thumb": "img/cars/zeekr-7x/zeekr_7x_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/zeekr-7x/zeekr_7x_01.webp",
+      "source": "https://cdn.assets.prezly.com/249b84cc-b30c-452e-bed2-f8fd3a69986d/-/preview/1500x1200/-/format/auto/Zeekr_7X_Tech%20Grey_002.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/c9b02454-0d85-4857-a0ad-30f40e93456a",
+      "note": "Tres cuartos delantero. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-7x/zeekr_7x_02.webp",
+      "source": "https://cdn.assets.prezly.com/da2516f0-bf00-44cc-9017-c2db4002ed4a/-/preview/1500x1200/-/format/auto/Zeekr%207X%20highres-8.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/c9b02454-0d85-4857-a0ad-30f40e93456a",
+      "note": "Perfil lateral. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-7x/zeekr_7x_03.webp",
+      "source": "https://cdn.assets.prezly.com/24f3d5ce-3a06-48a0-bf13-68e03196ba45/-/preview/1500x1200/-/format/auto/Zeekr%207X%20highres-6.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/c9b02454-0d85-4857-a0ad-30f40e93456a",
+      "note": "Vista trasera. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-7x/zeekr_7x_04.webp",
+      "source": "https://cdn.assets.prezly.com/67762c0a-a0a2-4e8e-bcd9-86ca623a87de/-/preview/1500x1200/-/format/auto/Zeekr_7X_Interior_001.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/c9b02454-0d85-4857-a0ad-30f40e93456a",
+      "note": "Puesto de conducción. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-7x/zeekr_7x_05.webp",
+      "source": "https://cdn.assets.prezly.com/1091bfb6-c34f-45fc-bb46-245f9e03fd66/-/preview/1500x1200/-/format/auto/Zeekr_7X_Interior_010.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/c9b02454-0d85-4857-a0ad-30f40e93456a",
+      "note": "Plazas delanteras. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-7x/zeekr_7x_06.webp",
+      "source": "https://cdn.assets.prezly.com/dd097ceb-3564-42bf-a267-a02a4600b40d/-/preview/1500x1200/-/format/auto/Zeekr_7X_Interior_004.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/c9b02454-0d85-4857-a0ad-30f40e93456a",
+      "note": "Plazas traseras. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-7x/zeekr_7x_07.webp",
+      "source": "https://cdn.assets.prezly.com/ca6f6907-09f2-4739-94ad-5f99daf29c50/-/preview/1500x1200/-/format/auto/Experience%20Days%20Gothenburg%20-207.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/c9b02454-0d85-4857-a0ad-30f40e93456a",
+      "note": "Detalle exterior. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-7x/zeekr_7x_08.webp",
+      "source": "https://cdn.assets.prezly.com/9f4b1f8d-cb69-4c56-8b45-8efa16d71086/-/preview/1500x1200/-/format/auto/Zeekr_7X_Tech%20Grey_075.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/c9b02454-0d85-4857-a0ad-30f40e93456a",
+      "note": "Vista exterior. Convertida a WebP sin recortes."
+    }
+  ]
+},
+{
+  "id": 181,
+  "brand": "Zeekr",
+  "model": "7GT",
+  "type": "Familiar",
+  "launchYear": 2026,
+  "brandInfo": {
+    "logo": "img/brands/zeekr.png",
+    "group": "Geely Holding",
+    "relation": "Volvo Cars, Polestar, Lynk & Co, Lotus y smart (alianza con Mercedes-Benz)",
+    "note": "Marca china de vehículos eléctricos premium creada en 2021 dentro del grupo Geely. Desarrollo y diseño también en Gotemburgo, Suecia."
+  },
+  "priceMin": 45990,
+  "priceMax": 62890,
+  "priceText": "45.990–62.890 € (ref. PVP)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Referencia de PVP con IVA, sin descuentos, financiación ni ayudas."
+  },
+  "rangeText": "519–655 km",
+  "minRangeVal": 519,
+  "maxRangeVal": 655,
+  "batteryText": "75–100 kWh",
+  "batteryType": "LFP / NMC",
+  "powerText": "421–646 CV",
+  "trunk": 456,
+  "trunkText": "456 L",
+  "frunkText": "32–65 L",
+  "seats": 5,
+  "acceleration": "3,3–5,3 s",
+  "dimensions": "4,817 × 1,910 × 1,456 m",
+  "charging": "420–450 kW CC · 22 kW CA",
+  "weightText": "2.265–2.405 kg (orden de marcha)",
+  "weightKg": 2265,
+  "description": "El Zeekr 7GT es un familiar eléctrico de estilo shooting brake con arquitectura de 800 V y cinco plazas. Combina una carrocería baja, un maletero de 456 litros, baterías de 75 o 100 kWh y versiones de tracción trasera e integral.",
+  "highlights": [
+    "655 km WLTP en Long Range RWD.",
+    "Carga rápida de 420–450 kW y cargador de CA de 22 kW.",
+    "456 L de maletero y 32–65 L adicionales delante.",
+    "646 CV y suspensión neumática activa en Privilege AWD."
+  ],
+  "considerations": [
+    "Peso en orden de marcha superior a 2,2 toneladas.",
+    "La versión AWD pierde autonomía frente al Long Range.",
+    "La potencia máxima de carga requiere infraestructura de alta potencia."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Familias",
+    "Gran turismo"
+  ],
+  "chargingInfo": {
+    "dcMax": "420–450 kW",
+    "acMax": "22 kW",
+    "fastChargeText": "10–80 % en 13–16 min (360 kW)",
+    "connector": "CCS2"
+  },
+  "warranty": {
+    "vehicle": "5 años / 100.000 km (ampliable a 10 años / 200.000 km con mantenimiento oficial)",
+    "battery": "8 años / 200.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "colors": [
+    {
+      "name": "Crystal White",
+      "hex": "#F1F1ED"
+    },
+    {
+      "name": "Onyx Black",
+      "hex": "#202324"
+    },
+    {
+      "name": "Tech Grey",
+      "hex": "#777C80"
+    },
+    {
+      "name": "Mystic Lilac",
+      "hex": "#A29AAE"
+    },
+    {
+      "name": "Glacier Silver",
+      "hex": "#BEC3C6"
+    }
+  ],
+  "colorAvailability": {
+    "note": "Según versión y disponibilidad."
+  },
+  "trims": [
+    {
+      "name": "Core Aero RWD",
+      "price": "45.990 €",
+      "priceValue": 45990,
+      "battery": "75 kWh",
+      "batteryType": "LFP",
+      "power": "421 CV (310 kW)",
+      "range": "519 km WLTP",
+      "rangeValue": 519,
+      "accel": "5,3 s",
+      "weightKg": 2265,
+      "weightText": "2.265 kg (orden de marcha)",
+      "trunk": 456,
+      "frunkText": "65 L",
+      "seats": 5,
+      "charging": "450 kW CC / 22 kW CA"
+    },
+    {
+      "name": "Core Multispoke RWD",
+      "price": "46.390 €",
+      "priceValue": 46390,
+      "battery": "75 kWh",
+      "batteryType": "LFP",
+      "power": "421 CV (310 kW)",
+      "range": "519 km WLTP",
+      "rangeValue": 519,
+      "accel": "5,3 s",
+      "weightKg": 2265,
+      "weightText": "2.265 kg (orden de marcha)",
+      "trunk": 456,
+      "frunkText": "65 L",
+      "seats": 5,
+      "charging": "450 kW CC / 22 kW CA"
+    },
+    {
+      "name": "Long Range RWD",
+      "price": "53.390 €",
+      "priceValue": 53390,
+      "battery": "100 kWh",
+      "batteryType": "NMC",
+      "power": "421 CV (310 kW)",
+      "range": "655 km WLTP",
+      "rangeValue": 655,
+      "accel": "5,3 s",
+      "weightKg": 2285,
+      "weightText": "2.285 kg (orden de marcha)",
+      "trunk": 456,
+      "frunkText": "65 L",
+      "seats": 5,
+      "charging": "420 kW CC / 22 kW CA"
+    },
+    {
+      "name": "Privilege AWD",
+      "price": "59.190 €",
+      "priceValue": 59190,
+      "battery": "100 kWh",
+      "batteryType": "NMC",
+      "power": "646 CV (475 kW)",
+      "range": "558 km WLTP",
+      "rangeValue": 558,
+      "accel": "3,3 s",
+      "weightKg": 2405,
+      "weightText": "2.405 kg (orden de marcha)",
+      "trunk": 456,
+      "frunkText": "32 L",
+      "seats": 5,
+      "charging": "420 kW CC / 22 kW CA"
+    },
+    {
+      "name": "Privilege Launch Edition AWD",
+      "price": "59.990 €",
+      "priceValue": 59990,
+      "battery": "100 kWh",
+      "batteryType": "NMC",
+      "power": "646 CV (475 kW)",
+      "range": "558 km WLTP",
+      "rangeValue": 558,
+      "accel": "3,3 s",
+      "weightKg": 2405,
+      "weightText": "2.405 kg (orden de marcha)",
+      "trunk": 456,
+      "frunkText": "32 L",
+      "seats": 5,
+      "charging": "420 kW CC / 22 kW CA"
+    },
+    {
+      "name": "Privilege CBW AWD",
+      "price": "60.690 €",
+      "priceValue": 60690,
+      "battery": "100 kWh",
+      "batteryType": "NMC",
+      "power": "646 CV (475 kW)",
+      "range": "558 km WLTP",
+      "rangeValue": 558,
+      "accel": "3,3 s",
+      "weightKg": 2405,
+      "weightText": "2.405 kg (orden de marcha)",
+      "trunk": 456,
+      "frunkText": "32 L",
+      "seats": 5,
+      "charging": "420 kW CC / 22 kW CA"
+    },
+    {
+      "name": "Privilege EDR AWD",
+      "price": "61.390 €",
+      "priceValue": 61390,
+      "battery": "100 kWh",
+      "batteryType": "NMC",
+      "power": "646 CV (475 kW)",
+      "range": "558 km WLTP",
+      "rangeValue": 558,
+      "accel": "3,3 s",
+      "weightKg": 2405,
+      "weightText": "2.405 kg (orden de marcha)",
+      "trunk": 456,
+      "frunkText": "32 L",
+      "seats": 5,
+      "charging": "420 kW CC / 22 kW CA"
+    },
+    {
+      "name": "Privilege Launch Edition CBW AWD",
+      "price": "61.490 €",
+      "priceValue": 61490,
+      "battery": "100 kWh",
+      "batteryType": "NMC",
+      "power": "646 CV (475 kW)",
+      "range": "558 km WLTP",
+      "rangeValue": 558,
+      "accel": "3,3 s",
+      "weightKg": 2405,
+      "weightText": "2.405 kg (orden de marcha)",
+      "trunk": 456,
+      "frunkText": "32 L",
+      "seats": 5,
+      "charging": "420 kW CC / 22 kW CA"
+    },
+    {
+      "name": "Privilege CBW EDR AWD",
+      "price": "62.890 €",
+      "priceValue": 62890,
+      "battery": "100 kWh",
+      "batteryType": "NMC",
+      "power": "646 CV (475 kW)",
+      "range": "558 km WLTP",
+      "rangeValue": 558,
+      "accel": "3,3 s",
+      "weightKg": 2405,
+      "weightText": "2.405 kg (orden de marcha)",
+      "trunk": 456,
+      "frunkText": "32 L",
+      "seats": 5,
+      "charging": "420 kW CC / 22 kW CA"
+    }
+  ],
+  "brandUrl": "https://zeekr.es/zeekr-7gt",
+  "dataStatus": {
+    "status": "Ficha oficial europea junio 2026 y nota de prensa ES junio: 75 LFP/100 NMC, 800 V, 450/420/420 CC, 22 CA, 13/16/16 min a 360 kW, 519/655/558 WLTP, 2265/2285/2405 kg orden de marcha, frunk 65/65/32. PVP referencias españolas diciembre nueve combinaciones; no incorporar precios promocionados. Las variantes de equipamiento del mismo tren motriz comparten datos base. Garantía ES 5+5/100+100k, batería 8/200k/70%.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://zeekr.es/zeekr-7gt",
+    "https://press-es.zeekr.eu/nuevo-zeekr-7gt-prestaciones-y-artesania-revolucionarias",
+    "https://www.datocms-assets.com/128969/1781509879-zeekr-7gt-a4-product-leaflet-launch-edition-12-06-26-en.pdf",
+    "https://www.quecochemecompro.com/precios/zeekr-7gt/acabados/",
+    "https://press-de.zeekr.eu/media/album/4ac77684-d374-4359-9570-ab4ce3c57694",
+    "https://zeekr.es/empresas"
+  ],
+  "images": [
+    "img/cars/zeekr-7gt/zeekr_7gt_01.webp",
+    "img/cars/zeekr-7gt/zeekr_7gt_02.webp",
+    "img/cars/zeekr-7gt/zeekr_7gt_03.webp",
+    "img/cars/zeekr-7gt/zeekr_7gt_04.webp",
+    "img/cars/zeekr-7gt/zeekr_7gt_05.webp",
+    "img/cars/zeekr-7gt/zeekr_7gt_06.webp",
+    "img/cars/zeekr-7gt/zeekr_7gt_07.webp",
+    "img/cars/zeekr-7gt/zeekr_7gt_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Zeekr 7GT: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Zeekr+7GT+prueba",
+      "thumb": "img/cars/zeekr-7gt/zeekr_7gt_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/zeekr-7gt/zeekr_7gt_01.webp",
+      "source": "https://cdn.assets.prezly.com/45731f41-7d63-4f24-8c78-50d6642066cf/-/preview/1500x1200/-/format/auto/Zeekr7GT_GlacierSilver_%200075.JPG",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/4ac77684-d374-4359-9570-ab4ce3c57694",
+      "note": "Tres cuartos delantero. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-7gt/zeekr_7gt_02.webp",
+      "source": "https://cdn.assets.prezly.com/346566ed-3959-4044-b39d-921fba1634f3/-/preview/1500x1200/-/format/auto/Zeekr7GT_GlacierSilver_%200088.JPG",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/4ac77684-d374-4359-9570-ab4ce3c57694",
+      "note": "Perfil lateral. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-7gt/zeekr_7gt_03.webp",
+      "source": "https://cdn.assets.prezly.com/54c847ce-1745-4752-b9ff-5da0066727cb/-/preview/1500x1200/-/format/auto/Zeekr7GT_GlacierSilver_%200063.JPG",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/4ac77684-d374-4359-9570-ab4ce3c57694",
+      "note": "Vista trasera. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-7gt/zeekr_7gt_04.webp",
+      "source": "https://cdn.assets.prezly.com/4eac2704-79ca-4d42-95e2-bae13c4cfde8/-/preview/1500x1200/-/format/auto/Zeekr7GT_GlacierSilver_%200120.JPG",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/4ac77684-d374-4359-9570-ab4ce3c57694",
+      "note": "Puesto de conducción. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-7gt/zeekr_7gt_05.webp",
+      "source": "https://cdn.assets.prezly.com/4fd430b5-b472-41ae-9ca5-d4a51a9b6dd2/-/preview/1500x1200/-/format/auto/Zeekr7GT_GlacierSilver_%200143.JPG",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/4ac77684-d374-4359-9570-ab4ce3c57694",
+      "note": "Plazas delanteras. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-7gt/zeekr_7gt_06.webp",
+      "source": "https://cdn.assets.prezly.com/3a7ca884-908f-460e-b6a5-3e675c5b9fc2/-/preview/1500x1200/-/format/auto/Zeekr_7GT_356A5742.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/4ac77684-d374-4359-9570-ab4ce3c57694",
+      "note": "Plazas traseras. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-7gt/zeekr_7gt_07.webp",
+      "source": "https://cdn.assets.prezly.com/f24511e0-3590-471c-b639-5aa22afb4feb/-/preview/1500x1200/-/format/auto/Zeekr_7GT_356A5548.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/4ac77684-d374-4359-9570-ab4ce3c57694",
+      "note": "Maletero. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-7gt/zeekr_7gt_08.webp",
+      "source": "https://cdn.assets.prezly.com/73596e3f-ad70-4ce5-9152-68650b981f22/-/preview/1500x1200/-/format/auto/Zeekr7GT_GlacierSilver_%200035.JPG",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/4ac77684-d374-4359-9570-ab4ce3c57694",
+      "note": "Vista exterior. Convertida a WebP sin recortes."
+    }
+  ]
+},
+{
+  "id": 182,
+  "brand": "Zeekr",
+  "model": "X",
+  "type": "SUV",
+  "launchYear": 2026,
+  "brandInfo": {
+    "logo": "img/brands/zeekr.png",
+    "group": "Geely Holding",
+    "relation": "Volvo Cars, Polestar, Lynk & Co, Lotus y smart (alianza con Mercedes-Benz)",
+    "note": "Marca china de vehículos eléctricos premium creada en 2021 dentro del grupo Geely. Desarrollo y diseño también en Gotemburgo, Suecia."
+  },
+  "priceMin": 37990,
+  "priceMax": 47990,
+  "priceText": "37.990–47.990 € (ref. PVP)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Referencia de PVP con IVA, sin descuentos, financiación ni ayudas."
+  },
+  "rangeText": "330–415 km",
+  "minRangeVal": 330,
+  "maxRangeVal": 415,
+  "batteryText": "49–69 kWh",
+  "batteryType": "LFP / NMC",
+  "powerText": "272–496 CV",
+  "trunk": 404,
+  "trunkText": "404 L",
+  "frunkText": "15 L aprox.",
+  "seats": 5,
+  "acceleration": "3,7–5,9 s",
+  "dimensions": "4,432 × 1,836 × 1,566 m",
+  "charging": "130–230 kW CC · 11–22 kW CA",
+  "weightText": "1.855–1.960 kg (orden de marcha)",
+  "weightKg": 1855,
+  "description": "El Zeekr X es un SUV compacto eléctrico de cinco plazas basado en la plataforma SEA del grupo Geely. Comparte arquitectura con el Volvo EX30 y el smart #1. La gama ofrece tres baterías de distinta capacidad, dos versiones de tracción trasera y una integral.",
+  "highlights": [
+    "Carga rápida de 230 kW en Long Range RWD.",
+    "Bomba de calor y V2L de 3,3 kW de serie.",
+    "496 CV en Privilege AWD.",
+    "404 L de capacidad de carga declarada."
+  ],
+  "considerations": [
+    "330 km WLTP en Core RWD.",
+    "La versión AWD carga a 150 kW frente a los 230 kW del Long Range.",
+    "El techo panorámico fijo no incorpora cortinilla."
+  ],
+  "idealFor": [
+    "Uso urbano",
+    "Parejas",
+    "Familias pequeñas"
+  ],
+  "chargingInfo": {
+    "dcMax": "130–230 kW",
+    "acMax": "11–22 kW",
+    "fastChargeText": "10–80 % en 18–30 min",
+    "connector": "CCS2"
+  },
+  "warranty": {
+    "vehicle": "5 años / 100.000 km (ampliable a 10 años / 200.000 km con mantenimiento oficial)",
+    "battery": "8 años / 200.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "colors": [
+    {
+      "name": "Crystal White",
+      "hex": "#F1F1ED"
+    },
+    {
+      "name": "Grid Grey",
+      "hex": "#70767B"
+    },
+    {
+      "name": "Palace Beige",
+      "hex": "#C1B4A3"
+    },
+    {
+      "name": "Onyx Black",
+      "hex": "#222526"
+    },
+    {
+      "name": "Pine Green",
+      "hex": "#476455"
+    }
+  ],
+  "colorAvailability": {
+    "note": "Según versión y disponibilidad."
+  },
+  "trims": [
+    {
+      "name": "Core RWD",
+      "price": "37.990 €",
+      "priceValue": 37990,
+      "battery": "49 kWh",
+      "batteryType": "LFP",
+      "power": "272 CV (200 kW)",
+      "range": "330 km WLTP",
+      "rangeValue": 330,
+      "accel": "5,9 s",
+      "weightKg": 1855,
+      "weightText": "1.855 kg (orden de marcha)",
+      "trunk": 404,
+      "frunkText": "15 L aprox.",
+      "seats": 5,
+      "charging": "130 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Long Range RWD",
+      "price": "42.990 €",
+      "priceValue": 42990,
+      "battery": "61 kWh",
+      "batteryType": "LFP",
+      "power": "340 CV (250 kW)",
+      "range": "405 km WLTP",
+      "rangeValue": 405,
+      "accel": "5,5 s",
+      "weightKg": 1950,
+      "weightText": "1.950 kg (orden de marcha)",
+      "trunk": 404,
+      "frunkText": "15 L aprox.",
+      "seats": 5,
+      "charging": "230 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Privilege AWD",
+      "price": "47.990 €",
+      "priceValue": 47990,
+      "battery": "69 kWh",
+      "batteryType": "NMC",
+      "power": "496 CV (365 kW)",
+      "range": "415 km WLTP",
+      "rangeValue": 415,
+      "accel": "3,7 s",
+      "weightKg": 1960,
+      "weightText": "1.960 kg (orden de marcha)",
+      "trunk": 404,
+      "frunkText": "15 L aprox.",
+      "seats": 5,
+      "charging": "150 kW CC / 22 kW CA"
+    }
+  ],
+  "brandUrl": "https://zeekr.es/zeekr-x",
+  "dataStatus": {
+    "status": "Ficha oficial ES mayo 2026: 49/61/69 kWh (la ficha etiqueta bruta; JATO reporta 51/63,4 bruta y 49/61,47 neta; se conserva ficha fabricante), LFP/LFP/NMC, 330/405/415 WLTP, 130/230/150 CC, 11/11/22 CA; 1855/1950/1960 kg, 404L ISO V215, frente a 362 L de otras mediciones. Frunk aproximado 15 L km77 prueba ES actual. PVP referencia mercado español diciembre, no incluye oferta contado 36.185 € hasta 31/12. Fotos prensa y una foto CC BY-SA 4.0 Auto Zürich noviembre 2026. Colores ES.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://zeekr.es/zeekr-x",
+    "https://stwfccmsprodwesteurope01.blob.core.windows.net/zeekres-69b7c0be91a7e24f107ad356-prod/zeekr-xficha-de-productoesp.pdf",
+    "https://www.quecochemecompro.com/precios/zeekr-x/acabados/",
+    "https://www.km77.com/coches/zeekr/x/informacion/zeekr-x-2026-impresiones-del-interior",
+    "https://zeekr.es/empresas",
+    "https://press-es.zeekr.eu/media/album/3223ca37-2fc3-48fa-9e9d-1defb63d6d2c"
+  ],
+  "images": [
+    "img/cars/zeekr-x/zeekr_x_01.webp",
+    "img/cars/zeekr-x/zeekr_x_02.webp",
+    "img/cars/zeekr-x/zeekr_x_03.webp",
+    "img/cars/zeekr-x/zeekr_x_04.webp",
+    "img/cars/zeekr-x/zeekr_x_05.webp",
+    "img/cars/zeekr-x/zeekr_x_06.webp",
+    "img/cars/zeekr-x/zeekr_x_07.webp",
+    "img/cars/zeekr-x/zeekr_x_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Zeekr X: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Zeekr+X+prueba",
+      "thumb": "img/cars/zeekr-x/zeekr_x_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/zeekr-x/zeekr_x_01.webp",
+      "source": "https://cdn.assets.prezly.com/8bff6c30-65cf-45c7-bc31-7302081dea3d/-/preview/1500x1200/-/format/auto/_SMH1485.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-es.zeekr.eu/media/album/3223ca37-2fc3-48fa-9e9d-1defb63d6d2c",
+      "note": "Tres cuartos delantero. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-x/zeekr_x_02.webp",
+      "source": "https://cdn.assets.prezly.com/8a1cfbff-9c2e-4aa4-a21d-f17be3fa3223/-/preview/1500x1200/-/format/auto/_SMH1737.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-es.zeekr.eu/media/album/3223ca37-2fc3-48fa-9e9d-1defb63d6d2c",
+      "note": "Perfil lateral. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-x/zeekr_x_03.webp",
+      "source": "https://cdn.assets.prezly.com/550ae201-d3f5-477d-b36a-bcdf546e2030/-/preview/1500x1200/-/format/auto/_SMH0949.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-es.zeekr.eu/media/album/3223ca37-2fc3-48fa-9e9d-1defb63d6d2c",
+      "note": "Vista trasera. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-x/zeekr_x_04.webp",
+      "source": "https://cdn.assets.prezly.com/a0101d78-aa5a-48b0-98dc-1412902f7bdf/-/preview/1500x1200/-/format/auto/12311d05c9aa67765703984239511212.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-es.zeekr.eu/media/album/3223ca37-2fc3-48fa-9e9d-1defb63d6d2c",
+      "note": "Puesto de conducción desde plazas traseras. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-x/zeekr_x_05.webp",
+      "source": "https://cdn.assets.prezly.com/b25056f8-f8e2-4b92-a698-1ba8d0b48d7d/-/preview/1500x1200/-/format/auto/3574cbb1010b32b07dd7f645153ee35c.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-es.zeekr.eu/media/album/3223ca37-2fc3-48fa-9e9d-1defb63d6d2c",
+      "note": "Asientos delanteros. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-x/zeekr_x_06.webp",
+      "source": "https://cdn.assets.prezly.com/9600e262-5968-408f-9230-8f9498dcbe10/-/preview/1500x1200/-/format/auto/9752d873fa71c19dc602bf2a0696f9b5.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-es.zeekr.eu/media/album/3223ca37-2fc3-48fa-9e9d-1defb63d6d2c",
+      "note": "Plazas traseras. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-x/zeekr_x_07.webp",
+      "source": "https://cdn.assets.prezly.com/250312eb-837e-4e1d-9fa6-53a986b987ea/-/preview/1500x1200/-/format/auto/_SMH1804.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-es.zeekr.eu/media/album/3223ca37-2fc3-48fa-9e9d-1defb63d6d2c",
+      "note": "Detalle de llanta. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-x/zeekr_x_08.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Zeekr_X_Auto_Zuerich_2026_IMG_9242.jpg",
+      "author": "Alexander Migl / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Auto Zürich, 4/11/2026. Convertida a WebP sin recortes; misma licencia."
+    }
+  ]
+}
 ];
