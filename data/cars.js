@@ -46516,4 +46516,790 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 212,
+  "brand": "Audi",
+  "model": "Q4 SUV e-tron",
+  "type": "SUV compacto",
+  "launchYear": 2026,
+  "brandInfo": {
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Audi es un fabricante alemán del Grupo Volkswagen.",
+    "logo": "img/brands/audi.svg"
+  },
+  "brandUrl": "https://www.audi.es/es/modelos/q4-e-tron/q4-suv-e-tron/",
+  "priceMin": 49970,
+  "priceMax": 65170,
+  "priceText": "49.970–65.170 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa en España, IVA incluido, sin ayudas ni financiación."
+  },
+  "rangeText": "426–578 km WLTP",
+  "minRangeVal": 426,
+  "maxRangeVal": 578,
+  "batteryText": "59–77 kWh útiles (63–82 kWh brutos)",
+  "batteryType": "NMC",
+  "powerText": "204–299 CV",
+  "trunk": 515,
+  "frunkText": "No",
+  "seats": 5,
+  "weightText": "1965–2165 kg (sin conductor, según motor)",
+  "weightKg": 1965,
+  "acceleration": "6,2–8,1 s",
+  "dimensions": "4,603 × 1,865 × 1,632 m",
+  "charging": "160–165 kW CC · 11 kW CA",
+  "chargingInfo": {
+    "dcMax": "160–165 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 27–28 min",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "description": "El Audi Q4 SUV e-tron renovado en 2026 es el SUV eléctrico compacto de Audi, situado por debajo del Q6 e-tron. Estrena un habitáculo con pantallas panorámicas y una nueva motorización de acceso más eficiente. Ofrece dos baterías, tracción trasera o quattro y 515 litros de maletero.",
+  "highlights": [
+    "Autonomía de 426–578 km WLTP",
+    "Maletero de 515 L",
+    "Habitáculo renovado con pantalla panorámica",
+    "Carga bidireccional V2L disponible"
+  ],
+  "considerations": [
+    "Sin maletero delantero",
+    "Carga rápida de 160–165 kW, inferior a la del Q6 e-tron",
+    "Equipamiento opcional puede incrementar el precio"
+  ],
+  "idealFor": [
+    "Uso familiar",
+    "Viajes y carretera",
+    "Desplazamientos diarios"
+  ],
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Gris Balasto",
+      "hex": "#787B7A"
+    },
+    {
+      "name": "Negro Mito",
+      "hex": "#202125"
+    },
+    {
+      "name": "Blanco Glaciar",
+      "hex": "#EEEFEF"
+    },
+    {
+      "name": "Azul Plasma",
+      "hex": "#35485F"
+    },
+    {
+      "name": "Gris Tambora",
+      "hex": "#626566"
+    },
+    {
+      "name": "Verde Sage",
+      "hex": "#69756A"
+    }
+  ],
+  "trims": [
+    {
+      "name": "e-tron Business",
+      "price": "49.970 €",
+      "priceValue": 49970,
+      "battery": "59 kWh útiles",
+      "batteryType": "NMC",
+      "power": "204 CV",
+      "range": "440 km WLTP",
+      "rangeValue": 440,
+      "accel": "8,1 s",
+      "weightKg": 1965,
+      "charging": "160 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 515,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron Advanced",
+      "price": "50.970 €",
+      "priceValue": 50970,
+      "battery": "59 kWh útiles",
+      "batteryType": "NMC",
+      "power": "204 CV",
+      "range": "439 km WLTP",
+      "rangeValue": 439,
+      "accel": "8,1 s",
+      "weightKg": 1965,
+      "charging": "160 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 515,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron S line",
+      "price": "53.720 €",
+      "priceValue": 53720,
+      "battery": "59 kWh útiles",
+      "batteryType": "NMC",
+      "power": "204 CV",
+      "range": "426 km WLTP",
+      "rangeValue": 426,
+      "accel": "8,1 s",
+      "weightKg": 1965,
+      "charging": "160 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 515,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron Black line",
+      "price": "56.570 €",
+      "priceValue": 56570,
+      "battery": "59 kWh útiles",
+      "batteryType": "NMC",
+      "power": "204 CV",
+      "range": "426 km WLTP",
+      "rangeValue": 426,
+      "accel": "8,1 s",
+      "weightKg": 1965,
+      "charging": "160 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 515,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron performance Business",
+      "price": "55.570 €",
+      "priceValue": 55570,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV",
+      "range": "578 km WLTP",
+      "rangeValue": 578,
+      "accel": "6,6 s",
+      "weightKg": 2090,
+      "charging": "165 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 515,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron performance Advanced",
+      "price": "56.570 €",
+      "priceValue": 56570,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV",
+      "range": "576 km WLTP",
+      "rangeValue": 576,
+      "accel": "6,6 s",
+      "weightKg": 2090,
+      "charging": "165 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 515,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron performance S line",
+      "price": "59.320 €",
+      "priceValue": 59320,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV",
+      "range": "560 km WLTP",
+      "rangeValue": 560,
+      "accel": "6,6 s",
+      "weightKg": 2090,
+      "charging": "165 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 515,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron performance Black line",
+      "price": "62.170 €",
+      "priceValue": 62170,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV",
+      "range": "559 km WLTP",
+      "rangeValue": 559,
+      "accel": "6,6 s",
+      "weightKg": 2090,
+      "charging": "165 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 515,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron quattro Business",
+      "price": "58.570 €",
+      "priceValue": 58570,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "299 CV",
+      "range": "558 km WLTP",
+      "rangeValue": 558,
+      "accel": "6,2 s",
+      "weightKg": 2165,
+      "charging": "165 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 515,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron quattro Advanced",
+      "price": "59.570 €",
+      "priceValue": 59570,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "299 CV",
+      "range": "556 km WLTP",
+      "rangeValue": 556,
+      "accel": "6,2 s",
+      "weightKg": 2165,
+      "charging": "165 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 515,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron quattro S line",
+      "price": "62.320 €",
+      "priceValue": 62320,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "299 CV",
+      "range": "539 km WLTP",
+      "rangeValue": 539,
+      "accel": "6,2 s",
+      "weightKg": 2165,
+      "charging": "165 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 515,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron quattro Black line",
+      "price": "65.170 €",
+      "priceValue": 65170,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "299 CV",
+      "range": "539 km WLTP",
+      "rangeValue": 539,
+      "accel": "6,2 s",
+      "weightKg": 2165,
+      "charging": "165 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 515,
+      "frunkText": "No"
+    }
+  ],
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama y datos técnicos contrastados.",
+    "sources": [
+      "https://www.audi.es/es/modelos/q4-e-tron/q4-suv-e-tron/",
+      "https://www.audi.es/es/modelos/q4-e-tron/q4-suv-e-tron/diseno/",
+      "https://www.audi.es/es/modelos/q4-e-tron/q4-suv-e-tron/configurador/",
+      "https://www.audi.com/en/media-releases/audi-q4-e-tron-the-electric-bestseller-gets-an-upgrade-17102",
+      "https://media.audi.com/is/content/audi/country/de/de/neuwagen/preislisten/my-2027/preislisten/preisliste_q4-suv-e-tron_q4-sportback-e-tron.pdf",
+      "https://www.km77.com/coches/audi/q4/2026/datos?amp=1&market%5B%5D=available",
+      "https://www.audi.es/es/servicios-cliente/garantias/",
+      "https://www.electrive.com/2026/04/27/audi-updates-the-q4-e-tron/"
+    ]
+  },
+  "technicalNotes": "Facelift MY27, presentado abril de 2026. Tarifas españolas sin descuentos verificadas por acabado; autonomías por versión coinciden con máximos del comunicado Audi (el dato comercial español genérico es provisional). Peso sin conductor, descontados 75 kg conforme a nota 83 de tarifa técnica Audi Alemania. Química NMC mantenida. No se incluye variante quattro performance de 250 kW de otros mercados. V2H aún limitado a Alemania, Austria y Suiza.",
+  "sources": [
+    "https://www.audi.es/es/modelos/q4-e-tron/q4-suv-e-tron/",
+    "https://www.audi.es/es/modelos/q4-e-tron/q4-suv-e-tron/diseno/",
+    "https://www.audi.es/es/modelos/q4-e-tron/q4-suv-e-tron/configurador/",
+    "https://www.audi.com/en/media-releases/audi-q4-e-tron-the-electric-bestseller-gets-an-upgrade-17102",
+    "https://media.audi.com/is/content/audi/country/de/de/neuwagen/preislisten/my-2027/preislisten/preisliste_q4-suv-e-tron_q4-sportback-e-tron.pdf",
+    "https://www.km77.com/coches/audi/q4/2026/datos?amp=1&market%5B%5D=available",
+    "https://www.audi.es/es/servicios-cliente/garantias/",
+    "https://www.electrive.com/2026/04/27/audi-updates-the-q4-e-tron/"
+  ],
+  "images": [
+    "img/cars/audi-q4-suv-e-tron/audi_q4_suv_e_tron_01.webp",
+    "img/cars/audi-q4-suv-e-tron/audi_q4_suv_e_tron_02.webp",
+    "img/cars/audi-q4-suv-e-tron/audi_q4_suv_e_tron_03.webp",
+    "img/cars/audi-q4-suv-e-tron/audi_q4_suv_e_tron_04.webp",
+    "img/cars/audi-q4-suv-e-tron/audi_q4_suv_e_tron_05.webp",
+    "img/cars/audi-q4-suv-e-tron/audi_q4_suv_e_tron_06.webp",
+    "img/cars/audi-q4-suv-e-tron/audi_q4_suv_e_tron_07.webp",
+    "img/cars/audi-q4-suv-e-tron/audi_q4_suv_e_tron_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Audi Q4 SUV e-tron — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Audi%20Q4%20SUV%20e-tron%202026%20prueba",
+      "thumb": "img/cars/audi-q4-suv-e-tron/audi_q4_suv_e_tron_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/audi-q4-suv-e-tron/audi_q4_suv_e_tron_01.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-q4-suv-e-tron-129964",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q4-suv-e-tron-129964",
+      "note": "Audi Q4 SUV e-tron · A260689 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-q4-suv-e-tron/audi_q4_suv_e_tron_02.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-q4-suv-e-tron-129965",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q4-suv-e-tron-129965",
+      "note": "Audi Q4 SUV e-tron · A260690 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-q4-suv-e-tron/audi_q4_suv_e_tron_03.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-q4-suv-e-tron-129966",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q4-suv-e-tron-129966",
+      "note": "Audi Q4 SUV e-tron · A260691 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-q4-suv-e-tron/audi_q4_suv_e_tron_04.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-q4-suv-e-tron-129982",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q4-suv-e-tron-129982",
+      "note": "Audi Q4 SUV e-tron · A260707 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-q4-suv-e-tron/audi_q4_suv_e_tron_05.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-q4-e-tron-129983",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q4-e-tron-129983",
+      "note": "Audi Q4 SUV e-tron · A260708 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-q4-suv-e-tron/audi_q4_suv_e_tron_06.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-q4-e-tron-129984",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q4-e-tron-129984",
+      "note": "Audi Q4 SUV e-tron · A260709 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-q4-suv-e-tron/audi_q4_suv_e_tron_07.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-q4-e-tron-129987",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q4-e-tron-129987",
+      "note": "Audi Q4 SUV e-tron · A260712 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-q4-suv-e-tron/audi_q4_suv_e_tron_08.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-q4-e-tron-129971",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q4-e-tron-129971",
+      "note": "Audi Q4 SUV e-tron · A260696 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    }
+  ]
+},
+{
+  "id": 213,
+  "brand": "Audi",
+  "model": "Q4 Sportback e-tron",
+  "type": "SUV coupé",
+  "launchYear": 2026,
+  "brandInfo": {
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Audi es un fabricante alemán del Grupo Volkswagen.",
+    "logo": "img/brands/audi.svg"
+  },
+  "brandUrl": "https://www.audi.es/es/modelos/q4-e-tron/q4-sportback-e-tron/",
+  "priceMin": 52070,
+  "priceMax": 67270,
+  "priceText": "52.070–67.270 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa en España, IVA incluido, sin ayudas ni financiación."
+  },
+  "rangeText": "440–592 km WLTP",
+  "minRangeVal": 440,
+  "maxRangeVal": 592,
+  "batteryText": "59–77 kWh útiles (63–82 kWh brutos)",
+  "batteryType": "NMC",
+  "powerText": "204–299 CV",
+  "trunk": 527,
+  "frunkText": "No",
+  "seats": 5,
+  "weightText": "1965–2165 kg (sin conductor, según motor)",
+  "weightKg": 1965,
+  "acceleration": "6,2–8,1 s",
+  "dimensions": "4,603 × 1,865 × 1,614 m",
+  "charging": "160–165 kW CC · 11 kW CA",
+  "chargingInfo": {
+    "dcMax": "160–165 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 27–28 min",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "description": "El Audi Q4 Sportback e-tron renovado en 2026 es la variante de techo descendente del SUV compacto eléctrico de Audi, con una aerodinámica más eficiente. Estrena un habitáculo con pantallas panorámicas y una nueva motorización de acceso más eficiente. Ofrece dos baterías, tracción trasera o quattro y 527 litros de maletero.",
+  "highlights": [
+    "Autonomía de 440–592 km WLTP",
+    "Maletero de 527 L",
+    "Habitáculo renovado con pantalla panorámica",
+    "Carga bidireccional V2L disponible"
+  ],
+  "considerations": [
+    "Sin maletero delantero",
+    "Carga rápida de 160–165 kW, inferior a la del Q6 e-tron",
+    "Equipamiento opcional puede incrementar el precio",
+    "Techo descendente, menor altura detrás"
+  ],
+  "idealFor": [
+    "Uso familiar",
+    "Viajes y carretera",
+    "Desplazamientos diarios"
+  ],
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Gris Balasto",
+      "hex": "#787B7A"
+    },
+    {
+      "name": "Negro Mito",
+      "hex": "#202125"
+    },
+    {
+      "name": "Blanco Glaciar",
+      "hex": "#EEEFEF"
+    },
+    {
+      "name": "Azul Plasma",
+      "hex": "#35485F"
+    },
+    {
+      "name": "Gris Tambora",
+      "hex": "#626566"
+    },
+    {
+      "name": "Verde Sage",
+      "hex": "#69756A"
+    }
+  ],
+  "trims": [
+    {
+      "name": "e-tron Business",
+      "price": "52.070 €",
+      "priceValue": 52070,
+      "battery": "59 kWh útiles",
+      "batteryType": "NMC",
+      "power": "204 CV",
+      "range": "450 km WLTP",
+      "rangeValue": 450,
+      "accel": "8,1 s",
+      "weightKg": 1965,
+      "charging": "160 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 527,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron Advanced",
+      "price": "53.070 €",
+      "priceValue": 53070,
+      "battery": "59 kWh útiles",
+      "batteryType": "NMC",
+      "power": "204 CV",
+      "range": "449 km WLTP",
+      "rangeValue": 449,
+      "accel": "8,1 s",
+      "weightKg": 1965,
+      "charging": "160 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 527,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron S line",
+      "price": "55.820 €",
+      "priceValue": 55820,
+      "battery": "59 kWh útiles",
+      "batteryType": "NMC",
+      "power": "204 CV",
+      "range": "440 km WLTP",
+      "rangeValue": 440,
+      "accel": "8,1 s",
+      "weightKg": 1965,
+      "charging": "160 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 527,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron Black line",
+      "price": "58.670 €",
+      "priceValue": 58670,
+      "battery": "59 kWh útiles",
+      "batteryType": "NMC",
+      "power": "204 CV",
+      "range": "440 km WLTP",
+      "rangeValue": 440,
+      "accel": "8,1 s",
+      "weightKg": 1965,
+      "charging": "160 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 527,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron performance Business",
+      "price": "57.670 €",
+      "priceValue": 57670,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV",
+      "range": "592 km WLTP",
+      "rangeValue": 592,
+      "accel": "6,6 s",
+      "weightKg": 2090,
+      "charging": "165 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 527,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron performance Advanced",
+      "price": "58.670 €",
+      "priceValue": 58670,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV",
+      "range": "591 km WLTP",
+      "rangeValue": 591,
+      "accel": "6,6 s",
+      "weightKg": 2090,
+      "charging": "165 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 527,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron performance S line",
+      "price": "61.420 €",
+      "priceValue": 61420,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV",
+      "range": "578 km WLTP",
+      "rangeValue": 578,
+      "accel": "6,6 s",
+      "weightKg": 2090,
+      "charging": "165 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 527,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron performance Black line",
+      "price": "64.270 €",
+      "priceValue": 64270,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV",
+      "range": "578 km WLTP",
+      "rangeValue": 578,
+      "accel": "6,6 s",
+      "weightKg": 2090,
+      "charging": "165 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 527,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron quattro Business",
+      "price": "60.670 €",
+      "priceValue": 60670,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "299 CV",
+      "range": "573 km WLTP",
+      "rangeValue": 573,
+      "accel": "6,2 s",
+      "weightKg": 2165,
+      "charging": "165 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 527,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron quattro Advanced",
+      "price": "61.670 €",
+      "priceValue": 61670,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "299 CV",
+      "range": "571 km WLTP",
+      "rangeValue": 571,
+      "accel": "6,2 s",
+      "weightKg": 2165,
+      "charging": "165 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 527,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron quattro S line",
+      "price": "64.420 €",
+      "priceValue": 64420,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "299 CV",
+      "range": "558 km WLTP",
+      "rangeValue": 558,
+      "accel": "6,2 s",
+      "weightKg": 2165,
+      "charging": "165 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 527,
+      "frunkText": "No"
+    },
+    {
+      "name": "e-tron quattro Black line",
+      "price": "67.270 €",
+      "priceValue": 67270,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "299 CV",
+      "range": "558 km WLTP",
+      "rangeValue": 558,
+      "accel": "6,2 s",
+      "weightKg": 2165,
+      "charging": "165 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 527,
+      "frunkText": "No"
+    }
+  ],
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama y datos técnicos contrastados.",
+    "sources": [
+      "https://www.audi.es/es/modelos/q4-e-tron/q4-sportback-e-tron/",
+      "https://www.audi.es/es/modelos/q4-e-tron/q4-sportback-e-tron/diseno/",
+      "https://www.audi.es/es/modelos/q4-e-tron/q4-sportback-e-tron/configurador/",
+      "https://www.audi.com/en/media-releases/audi-q4-e-tron-the-electric-bestseller-gets-an-upgrade-17102",
+      "https://media.audi.com/is/content/audi/country/de/de/neuwagen/preislisten/my-2027/preislisten/preisliste_q4-suv-e-tron_q4-sportback-e-tron.pdf",
+      "https://www.km77.com/coches/audi/q4/2026/datos?amp=1&market%5B%5D=available",
+      "https://www.audi.es/es/servicios-cliente/garantias/",
+      "https://www.electrive.com/2026/04/27/audi-updates-the-q4-e-tron/"
+    ]
+  },
+  "technicalNotes": "Facelift MY27, presentado abril de 2026. Tarifas españolas sin descuentos verificadas por acabado; autonomías por versión coinciden con máximos del comunicado Audi (el dato comercial español genérico es provisional). Peso sin conductor, descontados 75 kg conforme a nota 83 de tarifa técnica Audi Alemania. Química NMC mantenida. No se incluye variante quattro performance de 250 kW de otros mercados. V2H aún limitado a Alemania, Austria y Suiza.",
+  "sources": [
+    "https://www.audi.es/es/modelos/q4-e-tron/q4-sportback-e-tron/",
+    "https://www.audi.es/es/modelos/q4-e-tron/q4-sportback-e-tron/diseno/",
+    "https://www.audi.es/es/modelos/q4-e-tron/q4-sportback-e-tron/configurador/",
+    "https://www.audi.com/en/media-releases/audi-q4-e-tron-the-electric-bestseller-gets-an-upgrade-17102",
+    "https://media.audi.com/is/content/audi/country/de/de/neuwagen/preislisten/my-2027/preislisten/preisliste_q4-suv-e-tron_q4-sportback-e-tron.pdf",
+    "https://www.km77.com/coches/audi/q4/2026/datos?amp=1&market%5B%5D=available",
+    "https://www.audi.es/es/servicios-cliente/garantias/",
+    "https://www.electrive.com/2026/04/27/audi-updates-the-q4-e-tron/"
+  ],
+  "images": [
+    "img/cars/audi-q4-sportback-e-tron/audi_q4_sportback_e_tron_01.webp",
+    "img/cars/audi-q4-sportback-e-tron/audi_q4_sportback_e_tron_02.webp",
+    "img/cars/audi-q4-sportback-e-tron/audi_q4_sportback_e_tron_03.webp",
+    "img/cars/audi-q4-sportback-e-tron/audi_q4_sportback_e_tron_04.webp",
+    "img/cars/audi-q4-sportback-e-tron/audi_q4_sportback_e_tron_05.webp",
+    "img/cars/audi-q4-sportback-e-tron/audi_q4_sportback_e_tron_06.webp",
+    "img/cars/audi-q4-sportback-e-tron/audi_q4_sportback_e_tron_07.webp",
+    "img/cars/audi-q4-sportback-e-tron/audi_q4_sportback_e_tron_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Audi Q4 Sportback e-tron — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Audi%20Q4%20Sportback%20e-tron%202026%20prueba",
+      "thumb": "img/cars/audi-q4-sportback-e-tron/audi_q4_sportback_e_tron_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/audi-q4-sportback-e-tron/audi_q4_sportback_e_tron_01.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-q4-sportback-e-tron-129945",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q4-sportback-e-tron-129945",
+      "note": "Audi Q4 Sportback e-tron · A260670 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-q4-sportback-e-tron/audi_q4_sportback_e_tron_02.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-q4-e-tron-129950",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q4-e-tron-129950",
+      "note": "Audi Q4 Sportback e-tron · A260675 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-q4-sportback-e-tron/audi_q4_sportback_e_tron_03.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-q4-sportback-e-tron-129946",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q4-sportback-e-tron-129946",
+      "note": "Audi Q4 Sportback e-tron · A260671 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-q4-sportback-e-tron/audi_q4_sportback_e_tron_04.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-q4-e-tron-129961",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q4-e-tron-129961",
+      "note": "Audi Q4 Sportback e-tron · A260686 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-q4-sportback-e-tron/audi_q4_sportback_e_tron_05.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-q4-e-tron-129962",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q4-e-tron-129962",
+      "note": "Audi Q4 Sportback e-tron · A260687 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-q4-sportback-e-tron/audi_q4_sportback_e_tron_06.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-q4-e-tron-129960",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q4-e-tron-129960",
+      "note": "Audi Q4 Sportback e-tron · A260685 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-q4-sportback-e-tron/audi_q4_sportback_e_tron_07.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-q4-e-tron-129957",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q4-e-tron-129957",
+      "note": "Audi Q4 Sportback e-tron · A260682 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-q4-sportback-e-tron/audi_q4_sportback_e_tron_08.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-q4-sportback-e-tron-129947",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q4-sportback-e-tron-129947",
+      "note": "Audi Q4 Sportback e-tron · A260672 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    }
+  ]
+}
 ];
