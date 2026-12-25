@@ -38812,4 +38812,477 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 184,
+  "brand": "GAC",
+  "model": "AION UT",
+  "type": "Compacto",
+  "launchYear": 2026,
+  "brandInfo": {
+    "logo": "img/brands/gac.png",
+    "group": "Guangzhou Automobile Group",
+    "relation": "AION, HYPTEC; alianzas industriales con Toyota y Honda",
+    "note": "Grupo chino fundado en 1997 en Guangzhou. Sus AION UT y V europeos se ensamblan en Graz, Austria."
+  },
+  "priceMin": 30995,
+  "priceMax": 31995,
+  "priceText": "30.995–31.995 € (ref. PVP)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Referencia de PVP con IVA, sin descuentos, financiación ni ayudas."
+  },
+  "rangeText": "430 km",
+  "minRangeVal": 430,
+  "maxRangeVal": 430,
+  "batteryText": "60 kWh",
+  "batteryType": "LFP",
+  "powerText": "204 CV",
+  "trunk": 440,
+  "trunkText": "440 L",
+  "frunkText": "No",
+  "seats": 5,
+  "acceleration": "7,3 s",
+  "dimensions": "4,270 × 1,850 × 1,575 m",
+  "charging": "87 kW CC · 11 kW CA",
+  "weightText": "1.745–1.775 kg (orden de marcha)",
+  "weightKg": 1745,
+  "description": "El GAC AION UT es un compacto eléctrico de cinco plazas diseñado en Milán y ensamblado en Graz (Austria). Cuenta con motor delantero de 204 CV, batería LFP de 60 kWh y dos acabados con la misma autonomía homologada.",
+  "highlights": [
+    "440 L de maletero y amplia segunda fila.",
+    "430 km WLTP con batería LFP.",
+    "Bomba de calor y V2L de serie.",
+    "Garantía de 8 años para vehículo y batería."
+  ],
+  "considerations": [
+    "Carga rápida limitada a 87 kW.",
+    "No dispone de maletero delantero.",
+    "Una sola capacidad de batería."
+  ],
+  "idealFor": [
+    "Uso urbano",
+    "Familias pequeñas",
+    "Desplazamientos diarios"
+  ],
+  "chargingInfo": {
+    "dcMax": "87 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 32 min",
+    "connector": "CCS2"
+  },
+  "warranty": {
+    "vehicle": "8 años / 160.000 km",
+    "battery": "8 años / 200.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "colors": [
+    {
+      "name": "Monet Purple",
+      "hex": "#ADA0C7"
+    },
+    {
+      "name": "Shadow Black",
+      "hex": "#232528"
+    },
+    {
+      "name": "Titian Red",
+      "hex": "#B32C36"
+    },
+    {
+      "name": "Beige",
+      "hex": "#D9CBB4"
+    },
+    {
+      "name": "Seine Silver",
+      "hex": "#B6BDC2"
+    },
+    {
+      "name": "Rococo White",
+      "hex": "#F2F1EE"
+    },
+    {
+      "name": "Jadeite",
+      "hex": "#769E91"
+    }
+  ],
+  "colorAvailability": {
+    "note": "Según versión y disponibilidad."
+  },
+  "trims": [
+    {
+      "name": "Premium",
+      "price": "30.995 €",
+      "priceValue": 30995,
+      "battery": "60 kWh",
+      "batteryType": "LFP",
+      "power": "204 CV (150 kW)",
+      "range": "430 km WLTP",
+      "rangeValue": 430,
+      "accel": "7,3 s",
+      "weightKg": 1745,
+      "weightText": "1.745 kg (orden de marcha)",
+      "trunk": 440,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "87 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Luxury",
+      "price": "31.995 €",
+      "priceValue": 31995,
+      "battery": "60 kWh",
+      "batteryType": "LFP",
+      "power": "204 CV (150 kW)",
+      "range": "430 km WLTP",
+      "rangeValue": 430,
+      "accel": "7,3 s",
+      "weightKg": 1775,
+      "weightText": "1.775 kg (orden de marcha)",
+      "trunk": 440,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "87 kW CC / 11 kW CA"
+    }
+  ],
+  "brandUrl": "https://gacspain.es/aion-ut/",
+  "dataStatus": {
+    "status": "Catálogo oficial español 17 páginas, p. 14: 60 kWh LFP (referencia de lanzamiento 62 brutos), 435,2V, 430 WLTP, 150kW/204CV, 7,3s, 87CC/11CA, 30–80% 24min (10–80% 32 min referencia de presentación), peso vacío 1670/1700 y orden marcha 1745/1775, 440L. Catálogo ES paleta 7 colores. Precios tarifa ES 30.995/31.995 con IVA sin descuentos; 70% garantía batería referencia presentación ES; 8a160k vehículo, 8a200k batería oficial. Fotos press kit Portugal mayo 2026.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://gacspain.es/aion-ut/",
+    "https://cdnm.heyzine.com/flip-book/pdf/fb8c2c1b4b93130722160dff159e7d46d8d6ad80-10.pdf",
+    "https://www.km77.com/coches/gac/aion-ut/2025/estandar/estandar/aion-ut/datos",
+    "https://www.km77.com/coches/gac/aion-ut/2025/estandar/estandar/aion-ut-luxury/datos",
+    "https://www.carwow.es/noticias/7546/gac-llega-espana-aion-v-aion-ut-precios-lanzamiento",
+    "https://gacspain.es/garantia/",
+    "https://ev-database.org/car/3518/GAC-AION-UT-60-kWh",
+    "https://drive.google.com/drive/folders/1Zu-y2r1WPWGAbQwS4BZWsM5G5TT22Nx7"
+  ],
+  "images": [
+    "img/cars/gac-aion-ut/gac_aion_ut_01.webp",
+    "img/cars/gac-aion-ut/gac_aion_ut_02.webp",
+    "img/cars/gac-aion-ut/gac_aion_ut_03.webp",
+    "img/cars/gac-aion-ut/gac_aion_ut_04.webp",
+    "img/cars/gac-aion-ut/gac_aion_ut_05.webp",
+    "img/cars/gac-aion-ut/gac_aion_ut_06.webp",
+    "img/cars/gac-aion-ut/gac_aion_ut_07.webp",
+    "img/cars/gac-aion-ut/gac_aion_ut_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "GAC AION UT: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=GAC+AION+UT+prueba",
+      "thumb": "img/cars/gac-aion-ut/gac_aion_ut_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/gac-aion-ut/gac_aion_ut_01.webp",
+      "source": "https://drive.google.com/file/d/14jAGwCtgdo41yhKqh8okIC88ptt2B-U6/view",
+      "author": "© GAC Portugal",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://drive.google.com/drive/folders/1Zu-y2r1WPWGAbQwS4BZWsM5G5TT22Nx7",
+      "note": "Tres cuartos delantero. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/gac-aion-ut/gac_aion_ut_02.webp",
+      "source": "https://drive.google.com/file/d/1bEmotcl2JSlzaKedUJWg5Gf1-vGia4AB/view",
+      "author": "© GAC Portugal",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://drive.google.com/drive/folders/1Zu-y2r1WPWGAbQwS4BZWsM5G5TT22Nx7",
+      "note": "Perfil lateral. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/gac-aion-ut/gac_aion_ut_03.webp",
+      "source": "https://drive.google.com/file/d/1Ht5j7_WmuPkZtXtse9zGNIKJar61P5Yv/view",
+      "author": "© GAC Portugal",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://drive.google.com/drive/folders/1Zu-y2r1WPWGAbQwS4BZWsM5G5TT22Nx7",
+      "note": "Vista trasera. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/gac-aion-ut/gac_aion_ut_04.webp",
+      "source": "https://drive.google.com/file/d/188CKB9CtEczrRABvqPhohaBCFvlOTRTj/view",
+      "author": "© GAC Portugal",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://drive.google.com/drive/folders/1Zu-y2r1WPWGAbQwS4BZWsM5G5TT22Nx7",
+      "note": "Puesto de conducción. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/gac-aion-ut/gac_aion_ut_05.webp",
+      "source": "https://drive.google.com/file/d/1BXgmlGiMeCfizNOafxiqkzyA3DhOAapc/view",
+      "author": "© GAC Portugal",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://drive.google.com/drive/folders/1Zu-y2r1WPWGAbQwS4BZWsM5G5TT22Nx7",
+      "note": "Plazas delanteras. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/gac-aion-ut/gac_aion_ut_06.webp",
+      "source": "https://drive.google.com/file/d/1ov3C9VI4oK4N1wmdtlHg8w_Ka68f_hUa/view",
+      "author": "© GAC Portugal",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://drive.google.com/drive/folders/1Zu-y2r1WPWGAbQwS4BZWsM5G5TT22Nx7",
+      "note": "Plazas traseras. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/gac-aion-ut/gac_aion_ut_07.webp",
+      "source": "https://drive.google.com/file/d/186cghBECPx9vmIfkW7lKVY7jBYyM4NQ5/view",
+      "author": "© GAC Portugal",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://drive.google.com/drive/folders/1Zu-y2r1WPWGAbQwS4BZWsM5G5TT22Nx7",
+      "note": "Detalle consola central. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/gac-aion-ut/gac_aion_ut_08.webp",
+      "source": "https://drive.google.com/file/d/14Ega-W2qOTaZsZPJpjqEM7OWTJRUzLBm/view",
+      "author": "© GAC Portugal",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://drive.google.com/drive/folders/1Zu-y2r1WPWGAbQwS4BZWsM5G5TT22Nx7",
+      "note": "Vista exterior. Convertida a WebP sin recortes."
+    }
+  ]
+},
+{
+  "id": 185,
+  "brand": "GAC",
+  "model": "AION V",
+  "type": "SUV",
+  "launchYear": 2026,
+  "brandInfo": {
+    "logo": "img/brands/gac.png",
+    "group": "Guangzhou Automobile Group",
+    "relation": "AION, HYPTEC; alianzas industriales con Toyota y Honda",
+    "note": "Grupo chino fundado en 1997 en Guangzhou. Sus AION UT y V europeos se ensamblan en Graz, Austria."
+  },
+  "priceMin": 37995,
+  "priceMax": 40595,
+  "priceText": "37.995–40.595 € (ref. PVP)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Referencia de PVP con IVA, sin descuentos, financiación ni ayudas."
+  },
+  "rangeText": "510 km",
+  "minRangeVal": 510,
+  "maxRangeVal": 510,
+  "batteryText": "75,26 kWh",
+  "batteryType": "LFP",
+  "powerText": "204 CV",
+  "trunk": 427,
+  "trunkText": "427 L",
+  "frunkText": "No",
+  "seats": 5,
+  "acceleration": "7,9 s",
+  "dimensions": "4,605 × 1,854 × 1,686 m",
+  "charging": "180 kW CC · 11 kW CA",
+  "weightText": "1.955 kg (orden de marcha)",
+  "weightKg": 1955,
+  "description": "El GAC AION V es un SUV eléctrico familiar de cinco plazas ensamblado en Austria. Tiene una batería LFP de 75,26 kWh, motor delantero de 204 CV y dos acabados, Premium y Luxury. Prioriza el espacio interior, la comodidad y la autonomía.",
+  "highlights": [
+    "510 km WLTP y carga rápida de 180 kW.",
+    "Amplia segunda fila reclinable y 427 L de maletero.",
+    "Bomba de calor y V2L de serie.",
+    "Garantía de 8 años para vehículo y batería."
+  ],
+  "considerations": [
+    "Una única motorización de tracción delantera.",
+    "No dispone de maletero delantero.",
+    "Peso en orden de marcha cercano a dos toneladas."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes largos",
+    "Uso diario"
+  ],
+  "chargingInfo": {
+    "dcMax": "180 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 24 min",
+    "connector": "CCS2"
+  },
+  "warranty": {
+    "vehicle": "8 años / 160.000 km",
+    "battery": "8 años / 200.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "colors": [
+    {
+      "name": "Holographic Silver",
+      "hex": "#BEC6CC"
+    },
+    {
+      "name": "Sunset Orange",
+      "hex": "#C97A45"
+    },
+    {
+      "name": "Sunset Orange / techo blanco",
+      "hex": "#C97A45",
+      "secondaryHex": "#F1F1EF"
+    },
+    {
+      "name": "Galaxy Blue",
+      "hex": "#2F5674"
+    },
+    {
+      "name": "Galaxy Blue / techo blanco",
+      "hex": "#2F5674",
+      "secondaryHex": "#F1F1EF"
+    },
+    {
+      "name": "Wilderness Sand",
+      "hex": "#C2B49F"
+    },
+    {
+      "name": "Sea Fluorescent Gray",
+      "hex": "#687A7E"
+    },
+    {
+      "name": "Arctic White",
+      "hex": "#F1F1EF"
+    },
+    {
+      "name": "Night Shadow Black",
+      "hex": "#222326"
+    }
+  ],
+  "colorAvailability": {
+    "note": "Según versión y disponibilidad."
+  },
+  "trims": [
+    {
+      "name": "Premium",
+      "price": "37.995 €",
+      "priceValue": 37995,
+      "battery": "75,26 kWh",
+      "batteryType": "LFP",
+      "power": "204 CV (150 kW)",
+      "range": "510 km WLTP",
+      "rangeValue": 510,
+      "accel": "7,9 s",
+      "weightKg": 1955,
+      "weightText": "1.955 kg (orden de marcha)",
+      "trunk": 427,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "180 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Luxury",
+      "price": "40.595 €",
+      "priceValue": 40595,
+      "battery": "75,26 kWh",
+      "batteryType": "LFP",
+      "power": "204 CV (150 kW)",
+      "range": "510 km WLTP",
+      "rangeValue": 510,
+      "accel": "7,9 s",
+      "weightKg": 1955,
+      "weightText": "1.955 kg (orden de marcha)",
+      "trunk": 427,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "180 kW CC / 11 kW CA"
+    }
+  ],
+  "brandUrl": "https://gacspain.es/aion-v/",
+  "dataStatus": {
+    "status": "Catálogo oficial ES 19 páginas p.17: 75.26 LFP, 351.7V, 510 WLTP, 150kW/204CV, 7.9s, 180CC/11CA, 10–80% 24 min, 1880 vacío/1955 orden marcha, 427/978L, 5 plazas. Par 210 Nm oficial ES (240 lanzamiento UK/ES prensa). Paleta oficial ES 7 colores, dos combinaciones techo blanco. PVP ES tarifa 37.995/40.595 (km77 y presentación), sin ayudas. Garantía oficial 8a160k vehículo, 8a200k batería, 70% referencia presentación. Fotos originales AION Auto UK para uso editorial, exteriores y detalles sin volante derecho visible, cockpit LHD IAA 2025 CC BY-SA 4.0.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://gacspain.es/aion-v/",
+    "https://cdnm.heyzine.com/flip-book/pdf/0e63c0e2787c3d1f489711bd56b2062b610f248c-7.pdf",
+    "https://www.km77.com/coches/gac/aion-v/2024/estandar/estandar/aion-v/datos",
+    "https://www.km77.com/coches/gac/aion-v/2024/estandar/estandar/aion-v-luxury/datos",
+    "https://www.carwow.es/noticias/7546/gac-llega-espana-aion-v-aion-ut-precios-lanzamiento",
+    "https://gacspain.es/garantia/",
+    "https://ev-database.org/car/3559/GAC-AION-V-75-kWh",
+    "https://media.aionauto.co.uk/en/aion-v.html#sectionImages"
+  ],
+  "images": [
+    "img/cars/gac-aion-v/gac_aion_v_01.webp",
+    "img/cars/gac-aion-v/gac_aion_v_02.webp",
+    "img/cars/gac-aion-v/gac_aion_v_03.webp",
+    "img/cars/gac-aion-v/gac_aion_v_04.webp",
+    "img/cars/gac-aion-v/gac_aion_v_05.webp",
+    "img/cars/gac-aion-v/gac_aion_v_06.webp",
+    "img/cars/gac-aion-v/gac_aion_v_07.webp",
+    "img/cars/gac-aion-v/gac_aion_v_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "GAC AION V: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=GAC+AION+V+prueba",
+      "thumb": "img/cars/gac-aion-v/gac_aion_v_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/gac-aion-v/gac_aion_v_01.webp",
+      "source": "https://s3-eu-west-2.amazonaws.com/aionauto.repo.shadowdm.com/epa/44a2025355abdafb/images/preview/IMG_4926.jpg",
+      "author": "© AION Auto UK",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://media.aionauto.co.uk/en/aion-v.html#sectionImages",
+      "note": "Tres cuartos delantero. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/gac-aion-v/gac_aion_v_02.webp",
+      "source": "https://s3-eu-west-2.amazonaws.com/aionauto.repo.shadowdm.com/epa/fcb01f80ba632557/images/preview/IMG_5081.jpg",
+      "author": "© AION Auto UK",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://media.aionauto.co.uk/en/aion-v.html#sectionImages",
+      "note": "Perfil lateral. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/gac-aion-v/gac_aion_v_03.webp",
+      "source": "https://s3-eu-west-2.amazonaws.com/aionauto.repo.shadowdm.com/epa/1944562d1944238a/images/preview/IMG_5456.jpg",
+      "author": "© AION Auto UK",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://media.aionauto.co.uk/en/aion-v.html#sectionImages",
+      "note": "Vista trasera. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/gac-aion-v/gac_aion_v_04.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:GAC_Aion_V_(second_generation)_IAA_2025_DSC_1411.jpg",
+      "author": "Alexander Migl / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Puesto de conducción LHD, IAA 2025. Convertida a WebP sin recortes; misma licencia."
+    },
+    {
+      "path": "/img/cars/gac-aion-v/gac_aion_v_05.webp",
+      "source": "https://s3-eu-west-2.amazonaws.com/aionauto.repo.shadowdm.com/epa/2e6d19fbe37c639e/images/preview/IMG_4555.jpg",
+      "author": "© AION Auto UK",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://media.aionauto.co.uk/en/aion-v.html#sectionImages",
+      "note": "Plazas delanteras. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/gac-aion-v/gac_aion_v_06.webp",
+      "source": "https://s3-eu-west-2.amazonaws.com/aionauto.repo.shadowdm.com/epa/2e6d19fbe37c639e/images/preview/IMG_4567.jpg",
+      "author": "© AION Auto UK",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://media.aionauto.co.uk/en/aion-v.html#sectionImages",
+      "note": "Plazas traseras. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/gac-aion-v/gac_aion_v_07.webp",
+      "source": "https://s3-eu-west-2.amazonaws.com/aionauto.repo.shadowdm.com/epa/2e6d19fbe37c639e/images/preview/IMG_4536.jpg",
+      "author": "© AION Auto UK",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://media.aionauto.co.uk/en/aion-v.html#sectionImages",
+      "note": "Detalle refrigerador central. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/gac-aion-v/gac_aion_v_08.webp",
+      "source": "https://s3-eu-west-2.amazonaws.com/aionauto.repo.shadowdm.com/epa/1bc16bbfb9ccfe88/images/preview/IMG_4994.jpg",
+      "author": "© AION Auto UK",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://media.aionauto.co.uk/en/aion-v.html#sectionImages",
+      "note": "Vista exterior. Convertida a WebP sin recortes."
+    }
+  ]
+}
 ];
