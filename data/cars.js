@@ -51033,4 +51033,357 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "brand": "Mercedes-Benz",
+  "launchYear": 2024,
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Mercedes-Benz es una marca alemana de Mercedes-Benz Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "dataStatus": {
+    "status": "Gama y datos técnicos verificados.",
+    "checkedAt": "25/12/2026"
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % (ref.)"
+  },
+  "id": 228,
+  "model": "Clase G 580 Eléctrico",
+  "type": "SUV",
+  "seats": 5,
+  "priceMin": 165747,
+  "priceMax": 165747,
+  "priceText": "165.747 €",
+  "rangeText": "468 km",
+  "minRangeVal": 468,
+  "maxRangeVal": 468,
+  "batteryText": "117 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "587 CV",
+  "trunk": 555,
+  "frunkText": "No",
+  "weightKg": 3085,
+  "weightText": "3.085 kg (MOM)",
+  "acceleration": "4,7 s",
+  "dimensions": "4,624 × 1,931 × 1,986 m",
+  "charging": "210 kW CC · 10–80 % en 29 min",
+  "description": "El G 580 con tecnología EQ conserva la estructura de bastidor y el diseño de la Clase G, pero incorpora cuatro motores eléctricos independientes y una batería de 117 kWh útiles en la gama actualizada de 2026. La tracción integral y la reductora electrónica permiten gestionar el par de cada rueda por separado. Su maletero ofrece 555 litros.",
+  "highlights": [
+    "Cuatro motores eléctricos, 587 CV y 1.164 Nm de par.",
+    "Capacidad de vadeo de 850 mm y funciones G-TURN y G-STEERING para terreno suelto.",
+    "Batería útil de 117 kWh y carga rápida de 210 kW.",
+    "555 L de maletero y caja exterior opcional para cables."
+  ],
+  "considerations": [
+    "Consumo homologado de 28,6 kWh/100 km.",
+    "Peso de 3.085 kg y carga útil de 415 kg.",
+    "Precio elevado y dimensiones poco prácticas en ciudad."
+  ],
+  "idealFor": [
+    "Conducción todoterreno",
+    "SUV de lujo",
+    "Uso fuera del asfalto"
+  ],
+  "trims": [
+    {
+      "name": "G 580 con tecnología EQ",
+      "price": "165.747 €",
+      "priceValue": 165747,
+      "battery": "117 kWh útiles",
+      "batteryType": "NMC",
+      "power": "432 kW (587 CV)",
+      "range": "468 km WLTP",
+      "rangeValue": 468,
+      "weightKg": 3085,
+      "accel": "4,7 s",
+      "charging": "210 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 555,
+      "frunkText": "No",
+      "traction": "Tracción integral",
+      "source": "https://www.mercedes-benz.es/passengercars/models/suv/g-class-electric/overview.html"
+    }
+  ],
+  "images": [
+    "img/cars/mercedes-g580-electrico/mercedes_g580_01.webp",
+    "img/cars/mercedes-g580-electrico/mercedes_g580_02.webp",
+    "img/cars/mercedes-g580-electrico/mercedes_g580_03.webp",
+    "img/cars/mercedes-g580-electrico/mercedes_g580_04.webp",
+    "img/cars/mercedes-g580-electrico/mercedes_g580_05.webp",
+    "img/cars/mercedes-g580-electrico/mercedes_g580_06.webp",
+    "img/cars/mercedes-g580-electrico/mercedes_g580_07.webp",
+    "img/cars/mercedes-g580-electrico/mercedes_g580_08.webp"
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-g-580-with-eq-technology-3012334",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/pre-media-24c0077-017-punktum-jpg-3012878",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-g-580-with-eq-technology-3012331",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-g-580-with-eq-technology-3012337",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-g-580-with-eq-technology-3012339",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-g-580-with-eq-technology-3012340",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/pre-media-24c0076-017-punktum-jpg-3012864",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-g-580-with-eq-technology-3012333"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-g580-electrico/mercedes_g580_01.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-g-580-with-eq-technology-3012334",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-g-580-with-eq-technology-3012334",
+      "note": "Mercedes-Benz G 580 con tecnología EQ N465, fotografía oficial de lanzamiento del mismo modelo. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-g580-electrico/mercedes_g580_02.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/pre-media-24c0077-017-punktum-jpg-3012878",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/pre-media-24c0077-017-punktum-jpg-3012878",
+      "note": "Mercedes-Benz G 580 con tecnología EQ N465, fotografía oficial de lanzamiento del mismo modelo. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-g580-electrico/mercedes_g580_03.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-g-580-with-eq-technology-3012331",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-g-580-with-eq-technology-3012331",
+      "note": "Mercedes-Benz G 580 con tecnología EQ N465, fotografía oficial de lanzamiento del mismo modelo. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-g580-electrico/mercedes_g580_04.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-g-580-with-eq-technology-3012337",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-g-580-with-eq-technology-3012337",
+      "note": "Mercedes-Benz G 580 con tecnología EQ N465, fotografía oficial de lanzamiento del mismo modelo. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-g580-electrico/mercedes_g580_05.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-g-580-with-eq-technology-3012339",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-g-580-with-eq-technology-3012339",
+      "note": "Mercedes-Benz G 580 con tecnología EQ N465, fotografía oficial de lanzamiento del mismo modelo. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-g580-electrico/mercedes_g580_06.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-g-580-with-eq-technology-3012340",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-g-580-with-eq-technology-3012340",
+      "note": "Mercedes-Benz G 580 con tecnología EQ N465, fotografía oficial de lanzamiento del mismo modelo. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-g580-electrico/mercedes_g580_07.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/pre-media-24c0076-017-punktum-jpg-3012864",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/pre-media-24c0076-017-punktum-jpg-3012864",
+      "note": "Mercedes-Benz G 580 con tecnología EQ N465, fotografía oficial de lanzamiento del mismo modelo. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-g580-electrico/mercedes_g580_08.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-g-580-with-eq-technology-3012333",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-g-580-with-eq-technology-3012333",
+      "note": "Mercedes-Benz G 580 con tecnología EQ N465, fotografía oficial de lanzamiento del mismo modelo. Redimensionada y convertida a WEBP sin recorte."
+    }
+  ],
+  "colors": [
+    {
+      "name": "Verde Esmeralda metalizado",
+      "hex": "#24483D"
+    },
+    {
+      "name": "Plata Mojave metalizado",
+      "hex": "#B4A99B"
+    },
+    {
+      "name": "Plata Iridio metalizado",
+      "hex": "#B9BDBE"
+    },
+    {
+      "name": "Negro Obsidiana metalizado",
+      "hex": "#25282A"
+    },
+    {
+      "name": "Negro",
+      "hex": "#181A1B"
+    },
+    {
+      "name": "Gris Selenita metalizado",
+      "hex": "#65696C"
+    },
+    {
+      "name": "Blanco Polar",
+      "hex": "#F4F3ED"
+    },
+    {
+      "name": "Aqua mint uni",
+      "hex": "#A7C9C0"
+    },
+    {
+      "name": "Azul Brillante metalizado",
+      "hex": "#235F9A"
+    },
+    {
+      "name": "Azul sodalita metalizado",
+      "hex": "#263F59"
+    },
+    {
+      "name": "Rojo Jacinto G MANUFAKTUR metalizado",
+      "hex": "#9D2F37"
+    },
+    {
+      "name": "Azul Mar del Sur G MANUFAKTUR metalizado",
+      "hex": "#366B86"
+    },
+    {
+      "name": "Oliva G MANUFAKTUR metalizado",
+      "hex": "#64694B"
+    },
+    {
+      "name": "Azul Marino G MANUFAKTUR metalizado",
+      "hex": "#253449"
+    },
+    {
+      "name": "Azul Oscuro G MANUFAKTUR",
+      "hex": "#192B43"
+    },
+    {
+      "name": "MANUFAKTUR verde intenso",
+      "hex": "#234738"
+    },
+    {
+      "name": "MANUFAKTUR rojo rubelita",
+      "hex": "#722B40"
+    },
+    {
+      "name": "MANUFAKTUR blanco opalita",
+      "hex": "#E9E8E2"
+    },
+    {
+      "name": "Beige Travertino G MANUFAKTUR metalizado",
+      "hex": "#BCAD97"
+    },
+    {
+      "name": "Grafito G MANUFAKTUR metalizado",
+      "hex": "#46484B"
+    },
+    {
+      "name": "Gris Clásico G MANUFAKTUR",
+      "hex": "#73777A"
+    },
+    {
+      "name": "Gris indio G MANUFAKTUR metalizado",
+      "hex": "#77736D"
+    },
+    {
+      "name": "MANUFAKTUR amarillo sol",
+      "hex": "#E7BD31"
+    },
+    {
+      "name": "MANUFAKTUR arena desértica",
+      "hex": "#BFA686"
+    },
+    {
+      "name": "MANUFAKTUR azul vintage",
+      "hex": "#8298A7"
+    },
+    {
+      "name": "MANUFAKTUR magno oliva",
+      "hex": "#60684A"
+    },
+    {
+      "name": "MANUFAKTUR magno naranja cobre",
+      "hex": "#AD683F"
+    },
+    {
+      "name": "MANUFAKTUR magno dorado Kalahari",
+      "hex": "#B09C72"
+    },
+    {
+      "name": "Marrón Citrina G MANUFAKTUR magno",
+      "hex": "#86725E"
+    },
+    {
+      "name": "Negro Noche G MANUFAKTUR magno",
+      "hex": "#343638"
+    },
+    {
+      "name": "Gris Monza MANUFAKTUR magno",
+      "hex": "#74787C"
+    },
+    {
+      "name": "Oliva Oscuro G MANUFAKTUR magno",
+      "hex": "#4A503C"
+    },
+    {
+      "name": "Gris Manganita G MANUFAKTUR magno",
+      "hex": "#686B6D"
+    },
+    {
+      "name": "Platino G MANUFAKTUR magno",
+      "hex": "#A8A9A6"
+    },
+    {
+      "name": "MANUFAKTUR azul Mar del Sur magno",
+      "hex": "#447B95"
+    },
+    {
+      "name": "MANUFAKTUR rojo jacinto",
+      "hex": "#A12E35"
+    },
+    {
+      "name": "MANUFAKTUR azul brillante",
+      "hex": "#25649C"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/mercedes/clase-g-electrico/colores"
+  ],
+  "brandUrl": "https://www.mercedes-benz.es/passengercars/models/suv/g-class-electric/overview.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie al contado, IVA incluido.",
+    "source": "https://ev.guru/es-es/coches-electricos/mercedes-benz-g-580/"
+  },
+  "chargingInfo": {
+    "dcMax": "210 kW",
+    "acMax": "11 kW (22 opcional)",
+    "fastChargeText": "10–80 % en 29 min",
+    "connector": "CCS2",
+    "v2l": null
+  },
+  "sources": [
+    "https://www.mercedes-benz.es/passengercars/models/suv/g-class-electric/overview.html",
+    "https://www.mercedes-benz.es/passengercars/models/electric.html",
+    "https://ev.guru/es-es/coches-electricos/mercedes-benz-g-580/",
+    "https://www.carwow.es/mercedes/clase-g-electrico/colores",
+    "https://www.mercedes-benz.es/passengercars/services/warranty.html",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/g-klasse/465/350506/"
+  ],
+  "technicalNotes": {
+    "availability": "G 580 actualizado MY26 en configurador España 16/12/26. PVP 165.747,16 €.",
+    "warranty": "España certificado de batería 8 años / 160.000 km; 70 % referencia ADAC N465, que en Alemania cita 10 años / 250.000 km. Confirmar umbral contractual español.",
+    "battery": "117 kWh útiles y NMC de la gama actualizada, no los 116 kWh del lanzamiento.",
+    "charging": "210 kW CC actual; 11 CA serie, 22 opcional.",
+    "photos": "Imágenes oficiales del mismo modelo N465 de lanzamiento; datos técnicos actualizados MY26."
+  },
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Mercedes-Benz%20G%20580%20El%C3%A9ctrico%20prueba",
+      "thumb": "img/cars/mercedes-g580-electrico/mercedes_g580_01.webp"
+    }
+  ]
+}
 ];
