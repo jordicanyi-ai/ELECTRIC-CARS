@@ -171,13 +171,21 @@ let currentImageIndexes = {};
             return format(min) + (max > min ? '–' + format(max) : '') + ' kg';
         }
 
+        // Cargo volume data may be numeric litres or already formatted text.
+        function formatCargoVolume(value) {
+            if (value == null || value === '') return '';
+            return typeof value === 'number' && Number.isFinite(value)
+                ? value.toLocaleString('es-ES', {useGrouping: 'always'}) + ' L'
+                : String(value);
+        }
+
         function getCompareSelection(car, trimIndex) {
             if (trimIndex === 'range' || trimIndex === undefined || trimIndex === null) {
                 return {
                     price: car.priceText || '—', range: car.rangeText || '—',
                     battery: car.batteryText || '—', batteryType: car.batteryType || '—',
                     power: car.powerText || '—', accel: car.acceleration || '—',
-                    trunk: car.cargoVolumeLitres || (car.trunk != null ? `${car.trunk} L` : '—'),
+                    trunk: formatCargoVolume(car.cargoVolumeLitres) || (car.trunk != null ? `${car.trunk} L` : '—'),
                     seats: car.seats != null ? `${car.seats}` : '—',
                     charging: compactCompareCharging(car.chargingInfo?.dcMax || car.charging || '—'),
                     dimensions: car.dimensions || '—', weight: compareVehicleWeight(car),
@@ -192,7 +200,7 @@ let currentImageIndexes = {};
                 price: trim.price || '—', range: trim.range || '—',
                 battery: trim.battery || '—', batteryType: trim.batteryType || car.batteryType || '—',
                 power: trim.power || '—', accel: trim.accel || '—',
-                trunk: trim.cargoVolumeLitres || car.cargoVolumeLitres || ((trim.trunk ?? car.trunk) != null ? `${trim.trunk ?? car.trunk} L` : '—'),
+                trunk: formatCargoVolume(trim.cargoVolumeLitres) || formatCargoVolume(car.cargoVolumeLitres) || ((trim.trunk ?? car.trunk) != null ? `${trim.trunk ?? car.trunk} L` : '—'),
                 seats: car.seats != null ? `${car.seats}` : '—',
                 charging: compactCompareCharging(trim.charging || car.chargingInfo?.dcMax || car.charging || '—'),
                 dimensions: car.dimensions || '—', weight: compareVehicleWeight(car, trim),
@@ -471,7 +479,7 @@ let currentImageIndexes = {};
                 const name = `${car.brand.toLocaleUpperCase('es-ES')} ${car.model.toLocaleUpperCase('es-ES')}`;
                 const priceText = car.priceMin == null ? car.priceText : car.priceText.replace(/€/g, '').trim().replace(/\s*[-–]\s*/g, '–').replace(/\s+/g, ' ') + ' €';
                 const rangeText = car.rangeText.replace(/\s*WLTP/gi, '').replace(/\s*[-–]\s*/g, '–');
-                const trunk = car.cargoVolumeLitres || (car.trunk != null && Number.isFinite(Number(car.trunk)) && car.frunkText && /\d/.test(car.frunkText) && !/^(no|sin|pendiente)/i.test(car.frunkText.trim())
+                const trunk = formatCargoVolume(car.cargoVolumeLitres) || (car.trunk != null && Number.isFinite(Number(car.trunk)) && car.frunkText && /\d/.test(car.frunkText) && !/^(no|sin|pendiente)/i.test(car.frunkText.trim())
                     ? `${car.trunk} + ${car.frunkText.match(/\d+(?:\s*-\s*\d+)?/)?.[0] || ''} L`
                     : (car.trunk == null || !Number.isFinite(Number(car.trunk)) ? 'Pendiente de confirmar' : `${car.trunk} L`));
                 return `<article class="car-card${car.discontinued ? ' is-discontinued' : ''}">
@@ -943,7 +951,7 @@ let currentImageIndexes = {};
                                 <i class="fa-solid fa-suitcase text-blue-600"></i>
 
                                 <div class="text-xl font-black mt-2">
-                                    ${car.cargoVolumeLitres || (car.trunk != null && Number.isFinite(Number(car.trunk)) && car.frunkText && /\d/.test(car.frunkText) && !/^(no|sin|no disponible|pendiente)/i.test(car.frunkText.trim())
+                                    ${formatCargoVolume(car.cargoVolumeLitres) || (car.trunk != null && Number.isFinite(Number(car.trunk)) && car.frunkText && /\d/.test(car.frunkText) && !/^(no|sin|no disponible|pendiente)/i.test(car.frunkText.trim())
     ? `${car.trunk} + ${car.frunkText}`
     : (car.trunk == null || !Number.isFinite(Number(car.trunk)) ? 'Pendiente de confirmar' : `${car.trunk} L`))}
                                 </div>
