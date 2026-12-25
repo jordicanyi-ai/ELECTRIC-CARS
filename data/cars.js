@@ -35080,4 +35080,458 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 168,
+  "brand": "Subaru",
+  "brandInfo": {
+    "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Subaru_logo.svg",
+    "group": "Subaru Corporation",
+    "relation": "Fabricante japonés; alianza industrial con Toyota",
+    "note": "Subaru es una marca japonesa conocida por sus vehículos de tracción total."
+  },
+  "seats": 5,
+  "launchYear": 2026,
+  "batteryType": "NMC",
+  "frunkText": "No dispone",
+  "warranty": {
+    "vehicle": "3 años / kilometraje ilimitado · Safe10 hasta 10 años / 200.000 km con mantenimiento",
+    "battery": "8 años / 160.000 km · Safe10 hasta 10 años / 200.000 km con mantenimiento",
+    "capacity": "70 % (ref.)"
+  },
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia al contado, IVA incluido, antes de descuentos."
+  },
+  "model": "Uncharted",
+  "type": "SUV compacto",
+  "priceMin": 38000,
+  "priceMax": 47400,
+  "priceText": "38.000–47.400 € (ref. PVP)",
+  "rangeText": "451–588 km",
+  "minRangeVal": 451,
+  "maxRangeVal": 588,
+  "batteryText": "57,7–77 kWh",
+  "powerText": "169–343 CV",
+  "trunk": 404,
+  "trunkText": "403–404 L VDA",
+  "acceleration": "5,0–8,4 s",
+  "dimensions": "4,515 × 1,870 × 1,625 m",
+  "charging": "150 kW CC · 22 kW CA",
+  "weightText": "1.815–2.025 kg",
+  "weightKg": 1815,
+  "description": "El Subaru Uncharted es un SUV compacto eléctrico de cinco plazas desarrollado junto al Toyota C-HR+. Ofrece dos versiones de tracción delantera y una de tracción total permanente. La preventa está abierta en España, con primeras entregas previstas en 2027.",
+  "highlights": [
+    "588 km WLTP en el Field de 77 kWh.",
+    "Cargador de corriente alterna de 22 kW de serie en las tres versiones.",
+    "211 mm de altura libre al suelo y X-MODE en el Touring AWD.",
+    "Doble cargador inalámbrico y pantalla de 14 pulgadas."
+  ],
+  "considerations": [
+    "El Touring AWD reduce la autonomía a 490 km.",
+    "El maletero de 403–404 L es ajustado para su tamaño.",
+    "Las versiones Active y Field no disponen de tracción integral."
+  ],
+  "idealFor": [
+    "Uso diario y escapadas",
+    "Conductores que buscan autonomía",
+    "Familias"
+  ],
+  "chargingInfo": {
+    "dcMax": "150 kW",
+    "acMax": "22 kW",
+    "fastChargeText": "10–80 % en 28 min",
+    "connector": "CCS2"
+  },
+  "trims": [
+    {
+      "name": "Active 57,7 kWh FWD",
+      "price": "38.000 €",
+      "priceValue": 38000,
+      "battery": "57,7 kWh",
+      "batteryType": "NMC",
+      "power": "169 CV (124 kW)",
+      "range": "451 km WLTP",
+      "rangeValue": 451,
+      "accel": "8,4 s",
+      "weightText": "1815 kg",
+      "weightKg": 1815,
+      "trunk": 404,
+      "charging": "150 kW CC / 22 kW CA"
+    },
+    {
+      "name": "Field 77 kWh FWD",
+      "price": "42.250 €",
+      "priceValue": 42250,
+      "battery": "77 kWh",
+      "batteryType": "NMC",
+      "power": "227 CV (167 kW)",
+      "range": "588 km WLTP",
+      "rangeValue": 588,
+      "accel": "7,3 s",
+      "weightText": "1915 kg",
+      "weightKg": 1915,
+      "trunk": 403,
+      "charging": "150 kW CC / 22 kW CA"
+    },
+    {
+      "name": "Touring 77 kWh AWD",
+      "price": "47.400 €",
+      "priceValue": 47400,
+      "battery": "77 kWh",
+      "batteryType": "NMC",
+      "power": "343 CV (252 kW)",
+      "range": "490 km WLTP",
+      "rangeValue": 490,
+      "accel": "5,0 s",
+      "weightText": "2025 kg",
+      "weightKg": 2025,
+      "trunk": 403,
+      "charging": "150 kW CC / 22 kW CA"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Attitude Black Mica",
+      "hex": "#191B1D"
+    },
+    {
+      "name": "Cement Grey Metallic",
+      "hex": "#91958F"
+    },
+    {
+      "name": "Flare Orange Metallic",
+      "hex": "#D05527"
+    },
+    {
+      "name": "Mineral Metallic",
+      "hex": "#606567"
+    },
+    {
+      "name": "Platinum White Pearl",
+      "hex": "#EFEFEA"
+    }
+  ],
+  "brandUrl": "https://www.subaru.es/vehiculos/uncharted",
+  "dataStatus": {
+    "status": "Preventa España; primeras entregas 2027. PVP recomendado referencia de concesionario autorizado 38.000/42.250/47.400 IVA incluido, antes de campaña, no confundir oferta al contado 33.500 ni Auto+. Ficha técnica española exacta cinco plazas, tres versiones, 451/588/490 km WLTP; 592 es máximo publicitario. NMC referencia EV Database para tres motorizaciones, 54/72 útiles de referencia no publicado en ficha oficial. Colores españoles de los tres acabados confirmados. Touring toma 220 V 1,5 kW; condiciones Safe10 y 70% referencia prensa España. Dos fotos de interior, pendiente tercera vista de asientos/maletero con licencia.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://www.subaru.es/upload/modelos/uncharted/Ficha_Tecnica_Uncharted.pdf",
+    "https://www.subaru.es/blog/nuestra-marca/subaru-presenta-la-nueva-gama-electrica-uncharted-solterra-y-e-outback/",
+    "https://autovidal.es/coches/nuevos/subaru/uncharted/todoterreno-5-puertas/2026/?ref_brand=subaru",
+    "https://www.subaru.es/vehiculos/uncharted",
+    "https://www.subaru.es/upload/Propietarios/guia-subaru-2025.pdf",
+    "https://www.subaru.es/upload/Propietarios/guia-subaru-2022.pdf",
+    "https://www.motor16.com/las-ultimas-noticias/subaru-safe10-garantia-10-ev/",
+    "https://ev-database.org/car/3435/Subaru-Uncharted-577-kWh",
+    "https://ev-database.org/car/3436/Subaru-Uncharted-77-kWh",
+    "https://ev-database.org/car/3437/Subaru-Uncharted-77-kWh-AWD"
+  ],
+  "images": [
+    "img/cars/subaru-uncharted/subaru_uncharted_01.webp",
+    "img/cars/subaru-uncharted/subaru_uncharted_02.webp",
+    "img/cars/subaru-uncharted/subaru_uncharted_03.webp",
+    "img/cars/subaru-uncharted/subaru_uncharted_04.webp",
+    "img/cars/subaru-uncharted/subaru_uncharted_05.webp",
+    "img/cars/subaru-uncharted/subaru_uncharted_06.webp",
+    "img/cars/subaru-uncharted/subaru_uncharted_07.webp",
+    "img/cars/subaru-uncharted/subaru_uncharted_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Subaru Uncharted eléctrico: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Subaru+Uncharted+electrico+prueba",
+      "thumb": "img/cars/subaru-uncharted/subaru_uncharted_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/subaru-uncharted/subaru_uncharted_01.webp",
+      "source": "https://www.mynewsdesk.com/se/subaru/images/subaru-uncharted-awd-grey-49-punkt-jpg-3341745",
+      "author": "© Subaru Nordic AB / Subaru",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/se/subaru/images/subaru-uncharted-awd-grey-49-punkt-jpg-3341745",
+      "note": "Tres cuartos delantero. Fotografía oficial de prensa, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/subaru-uncharted/subaru_uncharted_02.webp",
+      "source": "https://www.mynewsdesk.com/se/subaru/images/subaru-uncharted-251015-128983-punkt-jpg-3547548",
+      "author": "© Subaru Nordic AB / Subaru",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/se/subaru/images/subaru-uncharted-251015-128983-punkt-jpg-3547548",
+      "note": "Exterior en carretera. Fotografía oficial de prensa, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/subaru-uncharted/subaru_uncharted_03.webp",
+      "source": "https://www.mynewsdesk.com/se/subaru/images/subaru-uncharted-awd-grey-04-punkt-jpg-3341743",
+      "author": "© Subaru Nordic AB / Subaru",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/se/subaru/images/subaru-uncharted-awd-grey-04-punkt-jpg-3341743",
+      "note": "Vista trasera. Fotografía oficial de prensa, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/subaru-uncharted/subaru_uncharted_04.webp",
+      "source": "https://www.mynewsdesk.com/se/subaru/images/subaru-uncharted-awd-black-20-punkt-jpg-3341741",
+      "author": "© Subaru Nordic AB / Subaru",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/se/subaru/images/subaru-uncharted-awd-black-20-punkt-jpg-3341741",
+      "note": "Habitáculo. Fotografía oficial de prensa, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/subaru-uncharted/subaru_uncharted_05.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Subaru_Uncharted_Auto_Zuerich_2025_DSC_3442.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Detalle de la consola y mandos. Fotografía real del modelo. Convertida a WebP sin recortes; conserva CC BY-SA 4.0."
+    },
+    {
+      "path": "/img/cars/subaru-uncharted/subaru_uncharted_06.webp",
+      "source": "https://www.mynewsdesk.com/se/subaru/images/subaru-uncharted-awd-grey-22-punkt-jpg-3341744",
+      "author": "© Subaru Nordic AB / Subaru",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/se/subaru/images/subaru-uncharted-awd-grey-22-punkt-jpg-3341744",
+      "note": "Vista frontal. Fotografía oficial de prensa, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/subaru-uncharted/subaru_uncharted_07.webp",
+      "source": "https://www.mynewsdesk.com/se/subaru/images/subaru-uncharted-awd-black-38-punkt-jpg-3341742",
+      "author": "© Subaru Nordic AB / Subaru",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/se/subaru/images/subaru-uncharted-awd-black-38-punkt-jpg-3341742",
+      "note": "Tres cuartos trasero. Fotografía oficial de prensa, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/subaru-uncharted/subaru_uncharted_08.webp",
+      "source": "https://www.mynewsdesk.com/se/subaru/images/subaru-uncharted-punkt-jpg-3579129",
+      "author": "© Subaru Nordic AB / Subaru",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/se/subaru/images/subaru-uncharted-punkt-jpg-3579129",
+      "note": "Exterior dinámico. Fotografía oficial de prensa, convertida a WebP sin recortes."
+    }
+  ]
+},
+{
+  "id": 169,
+  "brand": "Subaru",
+  "brandInfo": {
+    "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Subaru_logo.svg",
+    "group": "Subaru Corporation",
+    "relation": "Fabricante japonés; alianza industrial con Toyota",
+    "note": "Subaru es una marca japonesa conocida por sus vehículos de tracción total."
+  },
+  "seats": 5,
+  "launchYear": 2026,
+  "batteryType": "NMC",
+  "frunkText": "No dispone",
+  "warranty": {
+    "vehicle": "3 años / kilometraje ilimitado · Safe10 hasta 10 años / 200.000 km con mantenimiento",
+    "battery": "8 años / 160.000 km · Safe10 hasta 10 años / 200.000 km con mantenimiento",
+    "capacity": "70 % (ref.)"
+  },
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia al contado, IVA incluido, antes de descuentos."
+  },
+  "model": "E-Outback",
+  "type": "SUV familiar",
+  "priceMin": 57016,
+  "priceMax": 57016,
+  "priceText": "57.016 € (ref. PVP)",
+  "rangeText": "523 km",
+  "minRangeVal": 523,
+  "maxRangeVal": 523,
+  "batteryText": "74,7 kWh",
+  "powerText": "381 CV",
+  "trunk": 633,
+  "trunkText": "633 L VDA",
+  "acceleration": "4,5 s",
+  "dimensions": "4,845 × 1,860 × 1,675 m",
+  "charging": "150 kW CC · 11 kW CA",
+  "weightText": "2.010 kg",
+  "weightKg": 2010,
+  "description": "El Subaru E-Outback traslada el concepto del Outback a una carrocería familiar elevada completamente eléctrica, desarrollada junto al Toyota bZ4X Touring. La versión Limited de la preventa española ofrece tracción total permanente y 381 CV. Las primeras entregas están previstas en 2027.",
+  "highlights": [
+    "633 litros de maletero VDA.",
+    "381 CV y tracción total permanente.",
+    "211 mm de altura libre al suelo y capacidad de remolque de 1.500 kg.",
+    "Carga rápida del 10 al 80 % en 28 minutos."
+  ],
+  "considerations": [
+    "La versión de acceso con tracción delantera aún no está disponible en la gama española confirmada.",
+    "La potencia de carga CA de la versión Limited española es 11 kW.",
+    "Longitud de casi 4,85 m."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes y escapadas",
+    "Uso en terrenos de baja adherencia"
+  ],
+  "chargingInfo": {
+    "dcMax": "150 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 28 min",
+    "connector": "CCS2",
+    "v2l": true
+  },
+  "trims": [
+    {
+      "name": "Limited 74,7 kWh AWD",
+      "price": "57.016 €",
+      "priceValue": 57016,
+      "battery": "74,7 kWh",
+      "batteryType": "NMC",
+      "power": "381 CV (280 kW)",
+      "range": "523 km WLTP",
+      "rangeValue": 523,
+      "accel": "4,5 s",
+      "weightText": "2010 kg",
+      "weightKg": 2010,
+      "trunk": 633,
+      "charging": "150 kW CC / 11 kW CA"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Sapphire Blue Pearl",
+      "hex": "#204A83"
+    },
+    {
+      "name": "Daybreak Blue Pearl",
+      "hex": "#5488AB"
+    },
+    {
+      "name": "Crystal White Pearl",
+      "hex": "#F5F4F0"
+    },
+    {
+      "name": "Crystal Black Silica",
+      "hex": "#1C1D1F"
+    },
+    {
+      "name": "Magnetite Grey Metallic",
+      "hex": "#63666C"
+    },
+    {
+      "name": "Brilliant Bronze Metallic",
+      "hex": "#87735D"
+    },
+    {
+      "name": "Crystal White Pearl / Black",
+      "hex": "#F5F4F0",
+      "secondaryHex": "#191B1D"
+    },
+    {
+      "name": "Brilliant Bronze Metallic / Black",
+      "hex": "#87735D",
+      "secondaryHex": "#191B1D"
+    }
+  ],
+  "colorPaletteStatus": "reference",
+  "brandUrl": "https://www.subaru.es/blog/nuestra-marca/subaru-presenta-la-nueva-gama-electrica-uncharted-solterra-y-e-outback/",
+  "dataStatus": {
+    "status": "Limited AWD única versión exacta actualmente confirmada por ficha técnica española y oferta fabricante (preventa, entrega 2027). PVP de referencia sin descuentos 57.016 corroborado por dos publicaciones; oferta oficial al contado 52.000 hasta 31/12/26 excluida. Field 4x2 anunciado para mediados de 2027 no incluido. 74,7 bruto NMC (ref. EV Database; 71 útil ref.), 523 WLTP, 4,5 s, 2.010kg, 633L, 11CA/150DC; toma 220V 1500W. Paleta europea oficial Alemania de 8 colores; disponibilidad España por confirmar. Safe10 y 70% referencia prensa España. Dos interiores reales, pendiente tercera vista de asientos o maletero.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://www.subaru.es/upload/modelos/eoutback/Ficha_Tecnica_E-Outback.pdf",
+    "https://www.subaru.es/blog/nuestra-marca/subaru-presenta-la-nueva-gama-electrica-uncharted-solterra-y-e-outback/",
+    "https://www.quecochemecompro.com/precios/subaru-e-outback/limited/",
+    "https://www.motor.es/subaru/e-outback/",
+    "https://www.subaru.es/finance/multiopcion",
+    "https://www.subaru.eu/awd-electric/e-outback",
+    "https://www.subaru.de/hubfs/Preise-Technische_Daten-Ausstattung-Subaru_E-OUTBACK-MY26_web-pta_PDFUA_WCAG_final-10.pdf?hsLang=de",
+    "https://www.subaru.es/upload/Propietarios/guia-subaru-2025.pdf",
+    "https://www.subaru.es/upload/Propietarios/guia-subaru-2022.pdf",
+    "https://www.motor16.com/las-ultimas-noticias/subaru-safe10-garantia-10-ev/",
+    "https://ev-database.org/car/3506/Subaru-E-Outback-AWD"
+  ],
+  "images": [
+    "img/cars/subaru-e-outback/subaru_e_outback_01.webp",
+    "img/cars/subaru-e-outback/subaru_e_outback_02.webp",
+    "img/cars/subaru-e-outback/subaru_e_outback_03.webp",
+    "img/cars/subaru-e-outback/subaru_e_outback_04.webp",
+    "img/cars/subaru-e-outback/subaru_e_outback_05.webp",
+    "img/cars/subaru-e-outback/subaru_e_outback_06.webp",
+    "img/cars/subaru-e-outback/subaru_e_outback_07.webp",
+    "img/cars/subaru-e-outback/subaru_e_outback_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Subaru E-Outback eléctrico: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Subaru+E-Outback+electrico+prueba",
+      "thumb": "img/cars/subaru-e-outback/subaru_e_outback_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/subaru-e-outback/subaru_e_outback_01.webp",
+      "source": "https://www.mynewsdesk.com/se/subaru/images/e-outback-incidental-image-004-punkt-jpg-3446002",
+      "author": "© Subaru Nordic AB / Subaru",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/se/subaru/images/e-outback-incidental-image-004-punkt-jpg-3446002",
+      "note": "Tres cuartos delantero. Fotografía oficial de prensa, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/subaru-e-outback/subaru_e_outback_02.webp",
+      "source": "https://www.mynewsdesk.com/se/subaru/images/subaru-e-outback-260601-d111010-lr-punkt-jpg-3505910",
+      "author": "© Subaru Nordic AB / Subaru",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/se/subaru/images/subaru-e-outback-260601-d111010-lr-punkt-jpg-3505910",
+      "note": "Vista lateral. Fotografía oficial de prensa, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/subaru-e-outback/subaru_e_outback_03.webp",
+      "source": "https://www.mynewsdesk.com/se/subaru/images/subaru-e-outback-106381-lr-punkt-jpg-3507476",
+      "author": "© Subaru Nordic AB / Subaru",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/se/subaru/images/subaru-e-outback-106381-lr-punkt-jpg-3507476",
+      "note": "Tres cuartos trasero. Fotografía oficial de prensa, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/subaru-e-outback/subaru_e_outback_04.webp",
+      "source": "https://www.mynewsdesk.com/se/subaru/images/subaru-e-outback-interior-260601-d111246-lr-punkt-jpg-3505904",
+      "author": "© Subaru Nordic AB / Subaru",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/se/subaru/images/subaru-e-outback-interior-260601-d111246-lr-punkt-jpg-3505904",
+      "note": "Habitáculo. Fotografía oficial de prensa, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/subaru-e-outback/subaru_e_outback_05.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Subaru_E-Outback_Interior_Singapore_030526.jpg",
+      "author": "Leongyy02",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Vista del puesto de conducción, volante a la derecha. Fotografía real del modelo. Convertida a WebP sin recortes; conserva CC BY-SA 4.0."
+    },
+    {
+      "path": "/img/cars/subaru-e-outback/subaru_e_outback_06.webp",
+      "source": "https://www.mynewsdesk.com/se/subaru/images/e-outback-incidental-image-018-punkt-jpg-3446023",
+      "author": "© Subaru Nordic AB / Subaru",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/se/subaru/images/e-outback-incidental-image-018-punkt-jpg-3446023",
+      "note": "Detalle piloto trasero. Fotografía oficial de prensa, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/subaru-e-outback/subaru_e_outback_07.webp",
+      "source": "https://www.mynewsdesk.com/se/subaru/images/e-outback-blu-offroad-image-031-punkt-jpg-3446019",
+      "author": "© Subaru Nordic AB / Subaru",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/se/subaru/images/e-outback-blu-offroad-image-031-punkt-jpg-3446019",
+      "note": "Vista todoterreno. Fotografía oficial de prensa, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/subaru-e-outback/subaru_e_outback_08.webp",
+      "source": "https://www.mynewsdesk.com/se/subaru/images/subaru-e-outback-260601-d111170-punkt-jpg-3529225",
+      "author": "© Subaru Nordic AB / Subaru",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/se/subaru/images/subaru-e-outback-260601-d111170-punkt-jpg-3529225",
+      "note": "Exterior en otro color. Fotografía oficial de prensa, convertida a WebP sin recortes."
+    }
+  ]
+}
 ];

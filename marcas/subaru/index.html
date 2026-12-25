@@ -40,10 +40,10 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
         </div>
     </header>
 <main class="brand-main"><a class="brand-back" href="/marcas/">← Todas las marcas</a><div class="brand-hero"><img id="brand-logo" class="brand-logo" alt="Logo de SUBARU" hidden><div><h1>SUBARU</h1><p class="brand-intro">Fabricante de coches eléctricos · Japón</p></div></div>
-<div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Japón</strong></div><div class="brand-fact"><small>Fundación</small><strong>1953</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>Subaru Motor Corporation</strong></div></div>
-<section class="brand-section"><h2>Sobre SUBARU</h2><p>Subaru es un fabricante japonés reconocido por sus sistemas de tracción total y su tradición de ingeniería. El Solterra es su SUV completamente eléctrico.</p><h2>Grupo y alianzas</h2><p>Subaru Corporation mantiene una alianza industrial y tecnológica con Toyota, con la que ha colaborado en el desarrollo del Solterra.</p></section>
+<div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Japón</strong></div><div class="brand-fact"><small>Fundación</small><strong>1953</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>Subaru Corporation</strong></div></div>
+<section class="brand-section"><h2>Sobre SUBARU</h2><p>Subaru es un fabricante japonés reconocido por sus sistemas de tracción total y su tradición de ingeniería. Su gama eléctrica incluye el Solterra, el Uncharted y el E-Outback.</p><h2>Grupo y alianzas</h2><p>Subaru Corporation mantiene una alianza industrial y tecnológica con Toyota, con la que ha colaborado en el desarrollo de su gama eléctrica.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de SUBARU</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de SUBARU" loading="lazy" src="/comparador/?marca=SUBARU&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=SUBARU">Ver y comparar todos los SUBARU</a></section></main>
-<script src="/data/cars.js"></script><script>
+<script src="/data/cars.js?v=20261225-subaru"></script><script>
 const name="SUBARU";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";
