@@ -48752,4 +48752,367 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 220,
+  "brand": "BMW",
+  "model": "i7",
+  "type": "Berlina grande",
+  "launchYear": 2026,
+  "brandInfo": {
+    "logo": "img/brands/bmw.svg",
+    "group": "BMW Group",
+    "relation": "Marca del grupo",
+    "note": "BMW es una marca alemana del BMW Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "BMW Group",
+  "brandUrl": "https://www.bmw.es/es/coches-bmw/serie-7/berlina/bmw-i7-berlina.html",
+  "priceMin": 121400,
+  "priceMax": 190600,
+  "priceText": "121.400–190.600 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie al contado, IVA incluido, sin ayudas, financiación ni promociones."
+  },
+  "rangeText": "601–726 km WLTP",
+  "minRangeVal": 601,
+  "maxRangeVal": 726,
+  "batteryText": "112,4–112,5 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "455–680 CV",
+  "trunk": 500,
+  "frunkText": "No",
+  "seats": 5,
+  "weightKg": 2695,
+  "weightText": "2.695–2.770 kg (sin conductor, según motor)",
+  "acceleration": "3,8–5,5 s",
+  "dimensions": "5,395 × 1,950 × 1,558 m",
+  "charging": "250 kW CC · 22 kW CA",
+  "chargingInfo": {
+    "dcMax": "250 kW",
+    "acMax": "22 kW",
+    "fastChargeText": "10–80 % en 28 min",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "description": "El BMW i7 (G70 renovado en 2026) es la berlina eléctrica de representación de BMW. Incorpora las celdas cilíndricas de sexta generación y Panoramic iDrive, con tres versiones de tracción integral. Su habitáculo de cinco plazas prioriza el confort de los pasajeros traseros.",
+  "highlights": [
+    "Autonomía WLTP de 601–726 km",
+    "Suspensión neumática adaptativa en ambos ejes",
+    "Carga de 250 kW CC y 22 kW CA de serie",
+    "Pantalla panorámica y opciones de confort Executive Lounge"
+  ],
+  "considerations": [
+    "Longitud de casi 5,4 m y peso superior a 2,6 toneladas",
+    "Precio alto, especialmente en M70 xDrive",
+    "Maletero de 500 L sin compartimento delantero"
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Berlina de representación",
+    "Confort de pasajeros"
+  ],
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Alpine White",
+      "hex": "#F5F5EF"
+    },
+    {
+      "name": "Vancouver Green",
+      "hex": "#354C46"
+    },
+    {
+      "name": "Oxide Grey",
+      "hex": "#807D73"
+    },
+    {
+      "name": "Mineral White",
+      "hex": "#E5E4DD"
+    },
+    {
+      "name": "M Carbon Black",
+      "hex": "#20252C"
+    },
+    {
+      "name": "M Brooklyn Grey",
+      "hex": "#A1A7AA"
+    },
+    {
+      "name": "Black Sapphire",
+      "hex": "#202225"
+    },
+    {
+      "name": "Aventurine Red",
+      "hex": "#742629"
+    },
+    {
+      "name": "BMW Individual Dravit Grey",
+      "hex": "#716C5E"
+    },
+    {
+      "name": "BMW Individual Tanzanite Blue",
+      "hex": "#253B60"
+    },
+    {
+      "name": "BMW Individual Frozen Deep Grey",
+      "hex": "#555959"
+    },
+    {
+      "name": "BMW Individual Frozen Tanzanite Blue",
+      "hex": "#30465B"
+    },
+    {
+      "name": "Frozen Space Silver",
+      "hex": "#A9A9AA"
+    },
+    {
+      "name": "BMW Individual Dravit Grey / Oxide Grey II",
+      "hex": "#716C5E",
+      "secondaryHex": "#807D73"
+    },
+    {
+      "name": "BMW Individual Dravit Grey / Black Sapphire",
+      "hex": "#716C5E",
+      "secondaryHex": "#202225"
+    },
+    {
+      "name": "BMW Individual Oxide Grey II / Black Sapphire",
+      "hex": "#807D73",
+      "secondaryHex": "#202225"
+    },
+    {
+      "name": "BMW Individual Black Sapphire / Oxide Grey II",
+      "hex": "#202225",
+      "secondaryHex": "#807D73"
+    },
+    {
+      "name": "BMW Individual Black Sapphire / Space Silver",
+      "hex": "#202225",
+      "secondaryHex": "#B5B6B7"
+    },
+    {
+      "name": "BMW Individual Aventurine Red III / Black Sapphire",
+      "hex": "#742629",
+      "secondaryHex": "#202225"
+    },
+    {
+      "name": "BMW Individual Aventurine Red III / Space Silver",
+      "hex": "#742629",
+      "secondaryHex": "#B5B6B7"
+    },
+    {
+      "name": "BMW Individual Vancouver Green / Black Sapphire",
+      "hex": "#354C46",
+      "secondaryHex": "#202225"
+    },
+    {
+      "name": "BMW Individual Vancouver Green / Space Silver",
+      "hex": "#354C46",
+      "secondaryHex": "#B5B6B7"
+    },
+    {
+      "name": "BMW Individual Tanzanite Blue II / Black Sapphire",
+      "hex": "#253B60",
+      "secondaryHex": "#202225"
+    },
+    {
+      "name": "BMW Individual Tanzanite Blue II / Space Silver",
+      "hex": "#253B60",
+      "secondaryHex": "#B5B6B7"
+    },
+    {
+      "name": "BMW Individual Frozen Tanzanite Blue III / Tanzanite Blue II",
+      "hex": "#30465B",
+      "secondaryHex": "#253B60"
+    },
+    {
+      "name": "BMW Individual Frozen Space Silver / Space Silver",
+      "hex": "#A9A9AA",
+      "secondaryHex": "#B5B6B7"
+    },
+    {
+      "name": "BMW Individual Frozen Black / Black Sapphire",
+      "hex": "#393A3D",
+      "secondaryHex": "#202225"
+    },
+    {
+      "name": "BMW Individual Frozen Tanzanite Blue III / Frozen Space Silver",
+      "hex": "#30465B",
+      "secondaryHex": "#A9A9AA"
+    },
+    {
+      "name": "BMW Individual Frozen Space Silver / Frozen Tanzanite Blue III",
+      "hex": "#A9A9AA",
+      "secondaryHex": "#30465B"
+    }
+  ],
+  "trims": [
+    {
+      "name": "50 xDrive",
+      "price": "121.400 €",
+      "priceValue": 121400,
+      "battery": "112,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "455 CV",
+      "range": "620–726 km WLTP",
+      "rangeValue": 726,
+      "accel": "5,5 s",
+      "weightKg": 2695,
+      "charging": "250 kW CC / 22 kW CA",
+      "traction": "Integral",
+      "trunk": 500,
+      "frunkText": "No"
+    },
+    {
+      "name": "60 xDrive",
+      "price": "141.750 €",
+      "priceValue": 141750,
+      "battery": "112,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "544 CV",
+      "range": "608–725 km WLTP",
+      "rangeValue": 725,
+      "accel": "4,8 s",
+      "weightKg": 2695,
+      "charging": "250 kW CC / 22 kW CA",
+      "traction": "Integral",
+      "trunk": 500,
+      "frunkText": "No"
+    },
+    {
+      "name": "M70 xDrive",
+      "price": "190.600 €",
+      "priceValue": 190600,
+      "battery": "112,4 kWh útiles",
+      "batteryType": "NMC",
+      "power": "680 CV",
+      "range": "601–686 km WLTP",
+      "rangeValue": 686,
+      "accel": "3,8 s",
+      "weightKg": 2770,
+      "charging": "250 kW CC / 22 kW CA",
+      "traction": "Integral",
+      "trunk": 500,
+      "frunkText": "No"
+    }
+  ],
+  "sources": [
+    "https://www.bmw.es/es/coches-bmw/serie-7/berlina/bmw-i7-berlina-datos-tecnicos.html",
+    "https://www.bmw.es/es/coches-bmw/serie-7/berlina/bmw-i7-berlina.html",
+    "https://ev.guru/es-es/coches-electricos/bmw-i7/",
+    "https://www.carwow.es/bmw/i7/colores",
+    "https://www.bmw.es/es/comparar-modelos-bmw.html/7/G70/81HY/A/content.q",
+    "https://www.bmw.es/es/comparar-modelos-bmw.html/7/G70/71HY/A/content.q",
+    "https://newsroom.bmwgroup.com/emea/the-new-bmw-7-series_20261020104448711",
+    "https://ev-database.org/car/3557/BMW-i7-60-xDrive",
+    "https://ev-database.org/car/3556/BMW-i7-50-xDrive",
+    "https://www.bmw.es/es/topics/accessories-services/service-workshop/servicios-exclusivos-garantia-bmw.html"
+  ],
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama y datos técnicos contrastados.",
+    "sources": [
+      "https://www.bmw.es/es/coches-bmw/serie-7/berlina/bmw-i7-berlina-datos-tecnicos.html",
+      "https://www.bmw.es/es/coches-bmw/serie-7/berlina/bmw-i7-berlina.html",
+      "https://ev.guru/es-es/coches-electricos/bmw-i7/",
+      "https://www.carwow.es/bmw/i7/colores",
+      "https://www.bmw.es/es/comparar-modelos-bmw.html/7/G70/81HY/A/content.q",
+      "https://www.bmw.es/es/comparar-modelos-bmw.html/7/G70/71HY/A/content.q",
+      "https://newsroom.bmwgroup.com/emea/the-new-bmw-7-series_20261020104448711",
+      "https://ev-database.org/car/3557/BMW-i7-60-xDrive",
+      "https://ev-database.org/car/3556/BMW-i7-50-xDrive",
+      "https://www.bmw.es/es/topics/accessories-services/service-workshop/servicios-exclusivos-garantia-bmw.html"
+    ]
+  },
+  "technicalNotes": "G70 LCI MY27. PVP configurador España consultado 18/12/2026, 121.400/141.750/190.600 €. BMW ES: WLTP 620–726/608–725/601–686; peso CE 2770/2770/2845 menos 75 kg conductor. M70 ficha indica 112,4 kWh, resto 112,5 kWh. Nueva batería Gen6 NMC, sin confundir con anterior 101,7 kWh. Las combinaciones de colores anunciadas para marzo de 2027 no se han incluido.",
+  "images": [
+    "img/cars/bmw-i7/bmw_i7_01.webp",
+    "img/cars/bmw-i7/bmw_i7_02.webp",
+    "img/cars/bmw-i7/bmw_i7_03.webp",
+    "img/cars/bmw-i7/bmw_i7_04.webp",
+    "img/cars/bmw-i7/bmw_i7_05.webp",
+    "img/cars/bmw-i7/bmw_i7_06.webp",
+    "img/cars/bmw-i7/bmw_i7_07.webp",
+    "img/cars/bmw-i7/bmw_i7_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "BMW i7 — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=BMW+i7+2027+prueba",
+      "thumb": "img/cars/bmw-i7/bmw_i7_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/bmw-i7/bmw_i7_01.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i7-neue-klasse-3457513",
+      "author": "BMW AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i7-neue-klasse-3457513",
+      "note": "BMW i7 G70 LCI · fotografía oficial 2026. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/bmw-i7/bmw_i7_02.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i7-neue-klasse-3457510",
+      "author": "Daniel Kraus / BMW AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i7-neue-klasse-3457510",
+      "note": "BMW i7 G70 LCI · fotografía oficial 2026. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/bmw-i7/bmw_i7_03.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i7-neue-klasse-3457511",
+      "author": "Daniel Kraus / BMW AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i7-neue-klasse-3457511",
+      "note": "BMW i7 G70 LCI · fotografía oficial 2026. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/bmw-i7/bmw_i7_04.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i7-neue-klasse-3457509",
+      "author": "Daniel Kraus / BMW AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i7-neue-klasse-3457509",
+      "note": "BMW i7 G70 LCI · fotografía oficial 2026. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/bmw-i7/bmw_i7_05.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i7-neue-klasse-3457678",
+      "author": "Daniel Kraus / BMW AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i7-neue-klasse-3457678",
+      "note": "BMW i7 G70 LCI · fotografía oficial 2026. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/bmw-i7/bmw_i7_06.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_i7_M70_xDrive_(facelift)_(interior)_at_EV_LIFE_KOBE_2026.jpg",
+      "author": "Aos.1905",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "BMW i7 M70 xDrive renovado, habitáculo japonés con volante a la derecha; imagen redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/bmw-i7/bmw_i7_07.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2027_BMW_i7_M70_IMG_7303.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "BMW i7 M70 xDrive MY27. Imagen redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/bmw-i7/bmw_i7_08.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i7-neue-klasse-3457512",
+      "author": "Daniel Kraus / BMW AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i7-neue-klasse-3457512",
+      "note": "BMW i7 G70 LCI · fotografía oficial 2026. Redimensionada y convertida a WEBP sin recorte."
+    }
+  ]
+}
 ];
