@@ -54909,5 +54909,313 @@ const carsData = [
     "checkedAt": "25/12/2026",
     "status": "Seis versiones, precios y datos técnicos contrastados. Peso global, ocho fotos reales y colores."
   }
+},
+{
+  "id": 241,
+  "brand": "Lotus",
+  "model": "Emeya",
+  "slug": "lotus-emeya",
+  "type": "Berlina",
+  "launchYear": 2024,
+  "seats": 5,
+  "priceMin": 110690,
+  "priceMax": 164590,
+  "priceText": "110.690–164.590 €",
+  "rangeText": "485–580 km WLTP",
+  "minRangeVal": 485,
+  "maxRangeVal": 580,
+  "batteryText": "102 kWh brutos · 98,9 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "612–918 CV (450–675 kW)",
+  "trunk": 509,
+  "trunkText": "509 L (1.388 L abatidos)",
+  "frunk": 34,
+  "frunkText": "34 L",
+  "weightKg": 2555,
+  "weightText": "2.555–2.650 kg (según versión)",
+  "acceleration": "2,78–4,15 s",
+  "dimensions": "5,139 × 2,005 × 1,459–1,464 m",
+  "charging": "420 kW CC · 22 kW CA",
+  "description": "El Lotus Emeya es una berlina eléctrica deportiva de gran turismo con tracción total y arquitectura de 800 V. La serie 600 entrega 612 CV, mientras que los 900 alcanzan 918 CV y aceleran de 0 a 100 km/h en 2,78 segundos. Frente al Eletre, apuesta por una carrocería más baja y aerodinámica, con un maletero de 509 litros y recarga de hasta 420 kW.",
+  "highlights": [
+    "Carga rápida de 420 kW y alterna de 22 kW",
+    "Tracción total y suspensión neumática activa en toda la gama",
+    "Hasta 918 CV y 580 km WLTP según versión",
+    "Maletero de 509 L y compartimento delantero de 34 L"
+  ],
+  "considerations": [
+    "Más de 5,1 metros de longitud y 2 metros de anchura",
+    "Peso de 2.555–2.650 kg",
+    "La serie 900 tiene menos autonomía que la 600",
+    "Precio de acceso superior a 110.000 €"
+  ],
+  "idealFor": [
+    "Viajes largos en una berlina deportiva de lujo",
+    "Quien prioriza potencia, confort y recarga rápida"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia en España con IVA, sin ayudas ni financiación."
+  },
+  "chargingInfo": {
+    "dcMax": "420 kW",
+    "acMax": "22 kW",
+    "fastChargeText": "10–80 % en 15 min",
+    "connector": "CCS2",
+    "v2l": "No publicado"
+  },
+  "warranty": {
+    "vehicle": "5 años / 150.000 km",
+    "battery": "8 años / 200.000 km",
+    "capacity": "70 % de capacidad"
+  },
+  "trims": [
+    {
+      "name": "600 GT",
+      "price": "110.690 €",
+      "priceValue": 110690,
+      "battery": "102 kWh brutos · 98,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "450 kW (612 CV)",
+      "range": "580 km WLTP",
+      "rangeValue": 580,
+      "weightKg": 2555,
+      "weightText": "2555 kg",
+      "accel": "4,15 s",
+      "charging": "420 kW CC · 22 kW CA",
+      "trunk": "509 L",
+      "frunkText": "34 L",
+      "traction": "AWD",
+      "seats": 5,
+      "source": "https://www.km77.com/coches/lotus/emeya/2025/estandar/estandar/emeya-600-gt/datos"
+    },
+    {
+      "name": "600 GT SE",
+      "price": "119.790 €",
+      "priceValue": 119790,
+      "battery": "102 kWh brutos · 98,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "450 kW (612 CV)",
+      "range": "580 km WLTP",
+      "rangeValue": 580,
+      "weightKg": 2555,
+      "weightText": "2555 kg",
+      "accel": "4,15 s",
+      "charging": "420 kW CC · 22 kW CA",
+      "trunk": "509 L",
+      "frunkText": "34 L",
+      "traction": "AWD",
+      "seats": 5,
+      "source": "https://www.km77.com/coches/lotus/emeya/2025/estandar/estandar/emeya-600-gt-se/datos"
+    },
+    {
+      "name": "600 Sport SE",
+      "price": "133.090 €",
+      "priceValue": 133090,
+      "battery": "102 kWh brutos · 98,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "450 kW (612 CV)",
+      "range": "580 km WLTP",
+      "rangeValue": 580,
+      "weightKg": 2580,
+      "weightText": "2580 kg",
+      "accel": "4,15 s",
+      "charging": "420 kW CC · 22 kW CA",
+      "trunk": "509 L",
+      "frunkText": "34 L",
+      "traction": "AWD",
+      "seats": 5,
+      "source": "https://www.km77.com/coches/lotus/emeya/2025/estandar/estandar/emeya-600-sport-se/datos"
+    },
+    {
+      "name": "900 Sport",
+      "price": "149.290 €",
+      "priceValue": 149290,
+      "battery": "102 kWh brutos · 98,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "675 kW (918 CV)",
+      "range": "485 km WLTP",
+      "rangeValue": 485,
+      "weightKg": 2650,
+      "weightText": "2650 kg",
+      "accel": "2,78 s",
+      "charging": "420 kW CC · 22 kW CA",
+      "trunk": "509 L",
+      "frunkText": "34 L",
+      "traction": "AWD",
+      "seats": 5,
+      "source": "https://www.km77.com/coches/lotus/emeya/2025/estandar/estandar/emeya-900-sport/datos"
+    },
+    {
+      "name": "900 Sport Carbon",
+      "price": "164.590 €",
+      "priceValue": 164590,
+      "battery": "102 kWh brutos · 98,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "675 kW (918 CV)",
+      "range": "485 km WLTP",
+      "rangeValue": 485,
+      "weightKg": 2650,
+      "weightText": "2650 kg",
+      "accel": "2,78 s",
+      "charging": "420 kW CC · 22 kW CA",
+      "trunk": "509 L",
+      "frunkText": "34 L",
+      "traction": "AWD",
+      "seats": 5,
+      "source": "https://www.km77.com/coches/lotus/emeya/2025/estandar/estandar/emeya-900-sport-carbon/datos"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Zenith White",
+      "hex": "#F8F8F0"
+    },
+    {
+      "name": "Stellar Black",
+      "hex": "#17191A"
+    },
+    {
+      "name": "Akoya White",
+      "hex": "#E6E4DF"
+    },
+    {
+      "name": "Kaimu Grey",
+      "hex": "#787B80"
+    },
+    {
+      "name": "Solar Yellow",
+      "hex": "#EEC316"
+    },
+    {
+      "name": "Boreal Grey",
+      "hex": "#B6BBBA"
+    },
+    {
+      "name": "Fireglow Orange",
+      "hex": "#BC552B"
+    }
+  ],
+  "colorSources": [
+    "https://www.lotus-cars.jp/our-cars/current-range/emeya/pdf/emeya_600_spec_list_20250620a.pdf#page=8",
+    "https://www.lotus-cars.jp/our-cars/current-range/emeya/pdf/emeya_900_spec_list_20250620a.pdf#page=8",
+    "https://www.lotuscars.com/en/emeya/models"
+  ],
+  "images": [
+    "img/cars/lotus-emeya/lotus_emeya_01.webp",
+    "img/cars/lotus-emeya/lotus_emeya_02.webp",
+    "img/cars/lotus-emeya/lotus_emeya_03.webp",
+    "img/cars/lotus-emeya/lotus_emeya_04.webp",
+    "img/cars/lotus-emeya/lotus_emeya_05.webp",
+    "img/cars/lotus-emeya/lotus_emeya_06.webp",
+    "img/cars/lotus-emeya/lotus_emeya_07.webp",
+    "img/cars/lotus-emeya/lotus_emeya_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/lotus-emeya/lotus_emeya_01.webp",
+      "source": "https://wlt-p-001.sitecorecontenthub.cloud/collections/emeya",
+      "author": "Lotus Cars",
+      "license": "Uso editorial y medios",
+      "licenseUrl": "https://wlt-p-001.sitecorecontenthub.cloud/collections/emeya",
+      "note": "Lotus Emeya. Fotografía oficial de prensa (Lotus-Emeya-600-Sport-SE (1).jpg). Convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/lotus-emeya/lotus_emeya_02.webp",
+      "source": "https://wlt-p-001.sitecorecontenthub.cloud/collections/emeya",
+      "author": "Lotus Cars",
+      "license": "Uso editorial y medios",
+      "licenseUrl": "https://wlt-p-001.sitecorecontenthub.cloud/collections/emeya",
+      "note": "Lotus Emeya. Fotografía oficial de prensa (Lotus-Emeya-600-Sport-SE-Static.jpg). Convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/lotus-emeya/lotus_emeya_03.webp",
+      "source": "https://wlt-p-001.sitecorecontenthub.cloud/collections/emeya",
+      "author": "Lotus Cars",
+      "license": "Uso editorial y medios",
+      "licenseUrl": "https://wlt-p-001.sitecorecontenthub.cloud/collections/emeya",
+      "note": "Lotus Emeya. Fotografía oficial de prensa (Lotus-Emeya-600-Sport-SE (11).jpg). Convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/lotus-emeya/lotus_emeya_04.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lotus_Emeya_Auto_Zuerich_2024_DSC_6791.jpg",
+      "author": "Alexander-93",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Lotus Emeya, fotografía real del habitáculo. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/lotus-emeya/lotus_emeya_05.webp",
+      "source": "https://wlt-p-001.sitecorecontenthub.cloud/collections/emeya",
+      "author": "Lotus Cars",
+      "license": "Uso editorial y medios",
+      "licenseUrl": "https://wlt-p-001.sitecorecontenthub.cloud/collections/emeya",
+      "note": "Lotus Emeya. Fotografía oficial de prensa (Lotus-Emeya-600-Sport-SE-Magnetite-Interior (1).jpg). Convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/lotus-emeya/lotus_emeya_06.webp",
+      "source": "https://wlt-p-001.sitecorecontenthub.cloud/collections/emeya",
+      "author": "Lotus Cars",
+      "license": "Uso editorial y medios",
+      "licenseUrl": "https://wlt-p-001.sitecorecontenthub.cloud/collections/emeya",
+      "note": "Lotus Emeya. Fotografía oficial de prensa (Lotus-Emeya-600-Sport-SE-Interior (6).jpg). Convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/lotus-emeya/lotus_emeya_07.webp",
+      "source": "https://wlt-p-001.sitecorecontenthub.cloud/collections/emeya",
+      "author": "Lotus Cars",
+      "license": "Uso editorial y medios",
+      "licenseUrl": "https://wlt-p-001.sitecorecontenthub.cloud/collections/emeya",
+      "note": "Lotus Emeya. Fotografía oficial de prensa (Lotus-Emeya_Cold_Weather_Fireglow-Orange_08.jpg). Convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/lotus-emeya/lotus_emeya_08.webp",
+      "source": "https://wlt-p-001.sitecorecontenthub.cloud/collections/emeya",
+      "author": "Lotus Cars",
+      "license": "Uso editorial y medios",
+      "licenseUrl": "https://wlt-p-001.sitecorecontenthub.cloud/collections/emeya",
+      "note": "Lotus Emeya. Fotografía oficial de prensa (Lotus-Emeya_Cold_Weather_Fireglow-Orange_04.jpg). Convertida a WebP sin recorte."
+    }
+  ],
+  "photoSources": [
+    "https://www.lotuscars.com/en/press/galleries/emeya",
+    "https://wlt-p-001.sitecorecontenthub.cloud/collections/emeya",
+    "https://commons.wikimedia.org/wiki/File:Lotus_Emeya_Auto_Zuerich_2024_DSC_6791.jpg"
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos del Lotus Emeya en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Lotus+Emeya+600+900",
+      "thumb": "img/cars/lotus-emeya/lotus_emeya_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/logos/lotus.webp",
+    "group": "Geely Holding Group",
+    "relation": "Marca británica de deportivos; actividad eléctrica en Lotus Technology",
+    "note": "Lotus nace en el Reino Unido; su centro histórico es Hethel. La gama eléctrica Eletre y Emeya se fabrica en Wuhan."
+  },
+  "countryOrigin": "Reino Unido",
+  "automotiveGroup": "Geely Holding Group",
+  "brandUrl": "https://www.lotuscars.com/en-ES/emeya",
+  "sources": [
+    "https://www.km77.com/coches/lotus/emeya/2025/estandar/estandar/emeya-600-gt/datos",
+    "https://www.km77.com/coches/lotus/emeya/2025/estandar/estandar/emeya-600-gt-se/datos",
+    "https://www.km77.com/coches/lotus/emeya/2025/estandar/estandar/emeya-600-sport-se/datos",
+    "https://www.km77.com/coches/lotus/emeya/2025/estandar/estandar/emeya-900-sport/datos",
+    "https://www.km77.com/coches/lotus/emeya/2025/estandar/estandar/emeya-900-sport-carbon/datos",
+    "https://www.lotuscars.com/en/press/news/lotus-revamps-eletre-and-emeya-line-up?channel=app",
+    "https://www.lotuscars.com/en-ES/emeya/models",
+    "https://www.lotuscars.com/en/emeya/models",
+    "https://www.lotuscars.co.kr/EMEYA",
+    "https://www.lotuscars.com/en-ES/lotus-warranty/emeya",
+    "https://www.lotuscars.com/en/press/news/lotus-technology-announces-delivery-updates-of-first-nine-months-of-2024"
+  ],
+  "technicalNotes": "PVP de las cinco versiones españolas con IVA, sin ayudas ni financiación. WLTP de las fichas españolas por versión (el fabricante indica intervalos según configuración, en particular máximo 570 km Sport SE en documentación alemana; se conserva ficha española 580 km). Maletero trasero 509 L y delantero 34 L por separado, no 543 L como volumen combinado. Primeras entregas en Europa en 2024. Química NMC CATL según Lotus Corea; colores de catálogo de fabricante. Siete fotografías de prensa y una fotografía real CC BY-SA 4.0.",
+  "dataStatus": {
+    "checkedAt": "26/12/2026",
+    "status": "Cinco versiones, precios, pesos y datos técnicos contrastados. Ocho fotografías reales y siete colores."
+  }
 }
 ];
