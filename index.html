@@ -488,6 +488,72 @@ body.home-only .catalogue-main,body.home-only #compare-bar,body.home-only #car-m
 body.catalogue-only .homepage-hero,body.catalogue-only .homepage-explore{display:none!important}
 </style>
 <style id="bike-coming-soon">.homepage-explore-grid .homepage-explore-bike[aria-disabled="true"]{cursor:default!important;pointer-events:none!important}.homepage-explore-grid .homepage-explore-bike .explore-heading-copy small{display:block!important;visibility:visible!important;opacity:1!important;font-size:clamp(11px,1.2vw,16px)!important;font-weight:800!important;color:#fff!important;text-shadow:0 1px 4px #000!important;background:#20364b;border-radius:5px;padding:3px 7px;width:max-content;max-width:100%}</style>
+
+<style id="homepage-discover-20261225">
+/* Home-only enhancements; keep the approved hero and the six navigation tiles intact. */
+.homepage-hero-copy p{margin-bottom:20px}
+.homepage-search{display:flex;align-items:center;gap:8px;max-width:535px;padding:5px 5px 5px 16px;margin:0 0 15px;background:#fff;border:1px solid #d5e0ed;border-radius:14px;box-shadow:0 7px 22px #091a2b33;color:#173451}
+.homepage-search>i{color:#165bc1;font-size:17px}
+.homepage-search input{font-family:inherit;min-width:0;width:100%;flex:1;background:transparent;padding:10px 0;color:#173451;font-size:16px;border:0;outline:none}
+.homepage-search input::placeholder{color:#6a7c8e}
+.homepage-search:focus-within{outline:2px solid #9ac7ff;outline-offset:3px}
+.homepage-search button{flex:none;padding:11px 20px;background:#095ad8;color:#fff;border:0;border-radius:10px;font:inherit;font-weight:800;cursor:pointer}
+.homepage-search button:hover{background:#0049bd}
+.homepage-hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:11px 20px}
+.homepage-hero-actions .homepage-hero-button{gap:10px;font-size:15px;padding:11px 16px;border-radius:12px}
+.homepage-live-counts{display:flex;flex-wrap:wrap;align-items:center;gap:6px 15px;color:#fff;font-size:13px;font-weight:600;line-height:1.2}
+.homepage-live-counts span{white-space:nowrap;display:flex;align-items:center;gap:6px;text-shadow:0 1px 5px #000b}
+.homepage-live-counts span[hidden]{display:none}
+.homepage-live-counts strong{font-size:21px;font-weight:800}
+.homepage-live-counts i{font-size:14px;color:#d4e5ff}
+.homepage-discover{width:min(1540px,100%);display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);gap:24px;padding-top:18px;padding-bottom:24px}
+.homepage-discover section{min-width:0;padding:20px;background:#fff;border:1px solid #dce5f1;border-radius:20px;box-shadow:0 5px 18px rgba(24,58,106,.05)}
+.homepage-discover-heading{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px 14px;margin-bottom:16px}
+.homepage-discover-heading h2{color:#142a45;font-size:clamp(20px,1.6vw,27px);font-weight:850;line-height:1.2;letter-spacing:-.65px;margin:0}
+.homepage-discover-heading>a{font-size:13px;font-weight:750;color:#1459bc;text-decoration:none}
+.homepage-discover-heading>a:hover{text-decoration:underline}
+.homepage-model-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.homepage-model{display:block;min-width:0;overflow:hidden;border:1px solid #e0e7f1;border-radius:13px;color:#172e47;text-decoration:none;background:#fff;transition:border-color .18s,box-shadow .18s}
+.homepage-model:hover,.homepage-model:focus-visible{border-color:#2463d9;box-shadow:0 4px 12px #164e9622}
+.homepage-model img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#f3f6fb}
+.homepage-model-info{display:flex;flex-direction:column;gap:4px;padding:11px 12px}
+.homepage-model-brand{color:#1557bc;font-size:11px;letter-spacing:.6px;text-transform:uppercase;font-weight:800}
+.homepage-model-name{font-size:16px;line-height:1.15;font-weight:800}
+.homepage-model-stats{display:flex;flex-wrap:wrap;gap:2px 12px;color:#586e87;font-size:13px;font-weight:650;line-height:1.3}
+.homepage-sales-period{font-size:12px;font-weight:600;color:#60758e;margin:-7px 0 12px}
+.homepage-sales-list{list-style:none;padding:0;margin:0;display:grid;gap:7px}
+.homepage-sales-row{display:flex;align-items:center;gap:10px;padding:10px 12px;min-height:65px;border:1px solid #e0e7f1;border-radius:12px;background:#fff;color:#172e47;text-decoration:none}
+.homepage-sales-list li:first-child .homepage-sales-row{background:#eef5ff;border-color:#d6e5fc}
+.homepage-sales-row:hover,.homepage-sales-row:focus-visible{border-color:#2463d9}
+.homepage-sales-position{color:#175dcd;font-weight:850;font-size:17px;text-align:center;flex:0 0 20px}
+.homepage-sales-thumb{width:80px;height:38px;object-fit:contain;flex:0 0 80px}
+.homepage-sales-name{font-weight:750;line-height:1.2;min-width:0;flex:1;font-size:14px}
+.homepage-sales-units{flex:none;font-weight:800;white-space:nowrap;font-size:14px}
+.homepage-sales-units small{font-weight:500;color:#60758e;font-size:11px}
+.homepage-discover-fallback{margin:0;color:#60758e;font-size:14px;line-height:1.5}
+@media(max-width:900px){.homepage-discover{grid-template-columns:1fr;gap:15px}}
+@media(max-width:700px){
+ .homepage-hero-copy p{margin-bottom:16px}
+ .homepage-hero-actions{gap:12px}
+ .homepage-hero-actions .homepage-hero-button{font-size:14px;padding:10px 13px}
+ .homepage-live-counts{font-size:12px;gap:7px 12px}
+ .homepage-live-counts strong{font-size:19px}
+ .homepage-search{max-width:100%;padding-left:12px}
+ .homepage-search button{padding:10px 13px}
+ .homepage-discover{padding-top:2px;padding-bottom:10px}
+ .homepage-discover section{padding:14px;border-radius:16px}
+ .homepage-discover-heading{gap:5px 10px;margin-bottom:13px}
+ .homepage-discover-heading h2{font-size:20px}
+ .homepage-model-grid{gap:9px}
+ .homepage-model-info{padding:10px 9px}
+ .homepage-model-name{font-size:14px}
+ .homepage-model-stats{font-size:12px}
+ .homepage-sales-row{gap:7px;padding:8px;min-height:55px}
+ .homepage-sales-thumb{width:65px;height:34px;flex-basis:65px}
+ .homepage-sales-name,.homepage-sales-units{font-size:13px}
+}
+</style>
+
 </head>
 <body class="home-only antialiased min-h-screen flex flex-col" data-catalogue-view="catalogue"><svg aria-hidden="true" width="0" height="0" style="position:absolute;pointer-events:none"><filter id="tile-alpha-boost" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncA type="linear" slope="9" intercept="0"/></feComponentTransfer></filter><filter id="tile-color-recover" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="linear" slope="5" intercept="-4"/><feFuncG type="linear" slope="5" intercept="-4"/><feFuncB type="linear" slope="5" intercept="-4"/><feFuncA type="linear" slope="12" intercept="0"/></feComponentTransfer></filter></svg>
     <a href="/comparador/" class="skip-link">Ir al buscador</a>
@@ -507,8 +573,41 @@ body.catalogue-only .homepage-hero,body.catalogue-only .homepage-explore{display
             </nav>
         </div>
     </header>
-    <section class="homepage-hero" aria-label="Comparadores de vehículos eléctricos"><div class="homepage-hero-inner"><div class="homepage-hero-copy"><h2>COMPARADOR DE<br>COCHES ELÉCTRICOS</h2><p>Sin opiniones. Solo datos.</p><a href="/comparador/" class="homepage-hero-button">Comparar coches <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div><div class="homepage-hero-car" role="img" aria-label="Tesla Model Y eléctrico"></div></div></section>
-<section class="homepage-explore site-width" aria-label="Explora electricos.eu"><div class="homepage-explore-grid"><a href="/comparador/"><span class="explore-heading"><i class="fa-solid fa-car-side" aria-hidden="true"></i><span class="explore-heading-copy"><strong>Coches<br>eléctricos</strong></span></span><img class="explore-car-image" src="/img/tesla-model-y-portada.webp" alt="" loading="lazy" decoding="async"></a><a href="/motos/" class="homepage-explore-moto"><span class="explore-heading"><i class="fa-solid fa-motorcycle" aria-hidden="true"></i><span class="explore-heading-copy"><strong>Motos<br>eléctricas</strong><small>Próximamente</small></span></span><img class="explore-moto-image" src="/img/silence-ombra-portada-TRANSPARENT.webp" alt="" loading="lazy" decoding="async"></a><a class="homepage-explore-bike" aria-disabled="true" role="link"><span class="explore-heading"><i class="fa-solid fa-bicycle" aria-hidden="true"></i><span class="explore-heading-copy"><strong>Bicicletas<br>eléctricas</strong><small>Próximamente</small></span></span><img class="explore-bike-image" src="/img/bicicleta-sworks-ombra-fosca-transparent.webp" alt="" loading="lazy" decoding="async"></a><a href="/mercado-electrico/"><span class="explore-heading"><i class="fa-solid fa-chart-column" aria-hidden="true"></i><span class="explore-heading-copy"><strong>Mercado<br>eléctrico</strong></span></span></a><a href="/ranking/"><span class="explore-heading"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="explore-heading-copy"><strong>Ranking<br>de coches</strong></span></span></a><a href="/comparador/"><span class="explore-heading"><i class="fa-solid fa-code-compare" aria-hidden="true"></i><span class="explore-heading-copy"><strong>Comparar<br>hasta 4 coches</strong></span></span></a></div></section>
+    <section class="homepage-hero" aria-label="Comparadores de vehículos eléctricos"><div class="homepage-hero-inner"><div class="homepage-hero-copy"><h2>COMPARADOR DE<br>COCHES ELÉCTRICOS</h2><p>Sin opiniones. Solo datos.</p><form class="homepage-search" action="/comparador/" method="get" role="search" aria-label="Buscar coches eléctricos">
+    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+    <input type="search" name="q" aria-label="Marca o modelo" placeholder="Busca por marca o modelo" autocomplete="off">
+    <button type="submit">Buscar</button>
+</form>
+<div class="homepage-hero-actions">
+    <a href="/comparador/" class="homepage-hero-button">Comparar coches <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    <div class="homepage-live-counts" aria-label="Vehículos del catálogo">
+        <span id="home-car-count" hidden><i class="fa-solid fa-car-side" aria-hidden="true"></i><strong></strong> coches eléctricos</span>
+        <span id="home-moto-count" hidden><i class="fa-solid fa-motorcycle" aria-hidden="true"></i><strong></strong> motos eléctricas</span>
+    </div>
+</div></div><div class="homepage-hero-car" role="img" aria-label="Tesla Model Y eléctrico"></div></div></section>
+<section class="homepage-explore site-width" aria-label="Explora electricos.eu"><div class="homepage-explore-grid"><a href="/comparador/"><span class="explore-heading"><i class="fa-solid fa-car-side" aria-hidden="true"></i><span class="explore-heading-copy"><strong>Coches<br>eléctricos</strong></span></span><img class="explore-car-image" src="/img/tesla-model-y-portada.webp" alt="" loading="lazy" decoding="async"></a><a href="/motos/" class="homepage-explore-moto"><span class="explore-heading"><i class="fa-solid fa-motorcycle" aria-hidden="true"></i><span class="explore-heading-copy"><strong>Motos<br>eléctricas</strong></span></span><img class="explore-moto-image" src="/img/silence-ombra-portada-TRANSPARENT.webp" alt="" loading="lazy" decoding="async"></a><a class="homepage-explore-bike" aria-disabled="true" role="link"><span class="explore-heading"><i class="fa-solid fa-bicycle" aria-hidden="true"></i><span class="explore-heading-copy"><strong>Bicicletas<br>eléctricas</strong><small>Próximamente</small></span></span><img class="explore-bike-image" src="/img/bicicleta-sworks-ombra-fosca-transparent.webp" alt="" loading="lazy" decoding="async"></a><a href="/mercado-electrico/"><span class="explore-heading"><i class="fa-solid fa-chart-column" aria-hidden="true"></i><span class="explore-heading-copy"><strong>Mercado<br>eléctrico</strong></span></span></a><a href="/ranking/"><span class="explore-heading"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="explore-heading-copy"><strong>Ranking<br>de coches</strong></span></span></a><a href="/comparador/"><span class="explore-heading"><i class="fa-solid fa-code-compare" aria-hidden="true"></i><span class="explore-heading-copy"><strong>Comparar<br>hasta 4 coches</strong></span></span></a></div></section>
+
+<section class="homepage-discover site-width" aria-label="Novedades y mercado">
+    <section aria-labelledby="homepage-latest-title">
+        <div class="homepage-discover-heading">
+            <h2 id="homepage-latest-title">Últimos modelos incorporados</h2>
+            <a href="/comparador/">Ver catálogo <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <div id="home-latest-models" class="homepage-model-grid">
+            <p class="homepage-discover-fallback">Consulta todos los modelos en el comparador.</p>
+        </div>
+    </section>
+    <section aria-labelledby="homepage-sales-title">
+        <div class="homepage-discover-heading">
+            <h2 id="homepage-sales-title">Los coches más vendidos</h2>
+            <a href="/mercado-electrico/">Ver mercado <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <p id="home-sales-period" class="homepage-sales-period">Matriculaciones oficiales en España</p>
+        <ol id="home-sales-ranking" class="homepage-sales-list">
+            <li class="homepage-discover-fallback">Consulta las últimas matriculaciones en Mercado eléctrico.</li>
+        </ol>
+    </section>
+</section>
     <!-- FOOTER -->
     <footer class="site-footer bg-white border-t border-slate-200 mt-16">
 
@@ -534,6 +633,93 @@ body.catalogue-only .homepage-hero,body.catalogue-only .homepage-explore{display
         </div>
 
     <nav aria-label="Información legal y editorial" style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;padding:16px;font-size:13px"><a href="/privacidad/">Privacidad</a><a href="/cookies/">Cookies</a><a href="/contacto/">Contacto</a><a href="/quienes-somos/">Quiénes somos</a><a href="/metodologia/">Metodología</a></nav><p style="text-align:center"><a href="/coches/">Todas las fichas de coches eléctricos</a></p><p style="text-align:center;font-size:14px;color:#64748b;padding:12px 16px;margin:0">Para comentarios, sugerencias o peticiones, escríbenos a <a href="mailto:electricos.eu@gmail.com" style="color:#2563eb;font-weight:600;overflow-wrap:anywhere">electricos.eu@gmail.com</a>.</p></footer>
+
+<script defer src="/data/cars.js?v=20261225-vw-tiguan-cross-gti"></script>
+<script defer src="/data/motos.js?v=20261224-colores-revision"></script>
+<script defer src="/data/sales-ranking.js?v=20261201-noviembre"></script>
+<script id="homepage-catalogue-summary">
+document.addEventListener('DOMContentLoaded', function () {
+    const cars = typeof carsData !== 'undefined' && Array.isArray(carsData) ? carsData : [];
+    const motos = typeof motorcycles !== 'undefined' && Array.isArray(motorcycles) ? motorcycles : [];
+    const fmt = new Intl.NumberFormat('es-ES');
+    const el = (tag, cls, content) => {
+        const node = document.createElement(tag);
+        if (cls) node.className = cls;
+        if (content !== undefined && content !== null) node.textContent = String(content);
+        return node;
+    };
+    const count = (id, items) => {
+        const container = document.getElementById(id);
+        if (!items.length || !container) return;
+        container.querySelector('strong').textContent = fmt.format(items.length);
+        container.hidden = false;
+    };
+    count('home-car-count', cars);
+    count('home-moto-count', motos);
+
+    const latest = cars.filter(car => Number.isFinite(Number(car.id)) && car.brand && car.model && car.images?.[0])
+        .sort((a, b) => Number(b.id) - Number(a.id)).slice(0, 4);
+    if (latest.length) {
+        const cards = latest.map(car => {
+            const link = el('a', 'homepage-model');
+            link.href = '/comparador/?car=' + encodeURIComponent(car.id);
+            const image = el('img');
+            image.src = '/' + String(car.images[0]).replace(/^\/+/, '');
+            image.alt = car.brand + ' ' + car.model;
+            image.loading = 'lazy';
+            image.decoding = 'async';
+            const details = el('div', 'homepage-model-info');
+            details.append(el('span', 'homepage-model-brand', car.brand), el('strong', 'homepage-model-name', car.model));
+            const stats = el('span', 'homepage-model-stats');
+            if (car.priceText) stats.append(el('span', '', car.priceText));
+            if (car.rangeText) stats.append(el('span', '', car.rangeText));
+            details.append(stats);
+            link.append(image, details);
+            return link;
+        });
+        document.getElementById('home-latest-models').replaceChildren(...cards);
+    }
+    const monthly = window.electricosSalesRanking?.monthly;
+    const rows = Array.isArray(monthly?.models) ? monthly.models
+        .filter(row => row?.model && Number.isFinite(Number(row.units)) && Number(row.units) >= 0).slice(0, 5) : [];
+    if (!rows.length) return;
+    if (monthly.label) document.getElementById('home-sales-period').textContent = monthly.label;
+    const normalize = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+    const thumbs = {
+        teslamodel3: 'MODEL3.png', teslamodely: 'MODELY.png',
+        leapmotorb05: 'leapmotor-b05-miniatura.webp', leapmotorb10: 'leapmotor-b10-miniatura.webp',
+        geelye2: 'geelyE2.png', toyotachr: 'CHR%2B.png', kiaev3: 'EV3.png',
+        byddolphinsurf: 'DOLPHINSURF.png', bydatto2:'byd-atto2.png',
+        bydatto3evo:'ATTO3.png', bydseal:'byd-seal-miniatura.webp',
+        xpengg6:'xpeng-g6-miniatura.webp', renault5etechelect:'renault-5-miniatura.webp',
+        volvoex30:'volvo-ex30-miniatura.webp'
+    };
+    const items = rows.map((row, i) => {
+        const key = normalize(row.model);
+        const car = cars.find(item => normalize(item.brand + ' ' + item.model) === key);
+        const listItem = el('li');
+        const link = el('a', 'homepage-sales-row');
+        link.href = car ? '/comparador/?car=' + encodeURIComponent(car.id) : '/mercado-electrico/';
+        link.append(el('span', 'homepage-sales-position', i + 1));
+        if (thumbs[key]) {
+            const image = el('img', 'homepage-sales-thumb');
+            image.src = '/img/ranking/' + thumbs[key];
+            image.alt = '';
+            image.loading = 'lazy';
+            image.decoding = 'async';
+            image.addEventListener('error', () => image.remove(), {once:true});
+            link.append(image);
+        }
+        link.append(el('span', 'homepage-sales-name', row.model));
+        const units = el('span', 'homepage-sales-units', fmt.format(Number(row.units)) + ' ');
+        units.append(el('small', '', 'uds.'));
+        link.append(units);
+        listItem.append(link);
+        return listItem;
+    });
+    document.getElementById('home-sales-ranking').replaceChildren(...items);
+});
+</script>
 
 </body>
 
