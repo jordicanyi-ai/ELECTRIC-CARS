@@ -48465,4 +48465,291 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 219,
+  "brand": "BMW",
+  "model": "i5 Touring",
+  "type": "Familiar",
+  "launchYear": 2024,
+  "brandInfo": {
+    "logo": "img/brands/bmw.svg",
+    "group": "BMW Group",
+    "relation": "Marca del grupo",
+    "note": "BMW es una marca alemana del BMW Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "BMW Group",
+  "brandUrl": "https://www.bmw.es/es/coches-bmw/bmw-i/i5/bmw-i5-touring.html",
+  "priceMin": 80450,
+  "priceMax": 118300,
+  "priceText": "80.450–118.300 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie al contado, IVA incluido, sin ayudas, financiación ni promociones."
+  },
+  "rangeText": "455–598 km WLTP",
+  "minRangeVal": 455,
+  "maxRangeVal": 598,
+  "batteryText": "81,2 kWh útiles (83,9 kWh brutos)",
+  "batteryType": "NMC",
+  "powerText": "340–601 CV",
+  "trunk": 570,
+  "frunkText": "No",
+  "seats": 5,
+  "weightKg": 2180,
+  "weightText": "2.180–2.350 kg (sin conductor, según motor)",
+  "acceleration": "3,9–6,1 s",
+  "dimensions": "5,060 × 1,900 × 1,505–1,515 m",
+  "charging": "205 kW CC · 11–22 kW CA",
+  "chargingInfo": {
+    "dcMax": "205 kW",
+    "acMax": "11–22 kW",
+    "fastChargeText": "10–80 % en 30 min",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "description": "El BMW i5 Touring (G61) es la variante familiar eléctrica de la Serie 5. Con 570 litros de maletero y hasta 1.700 con los respaldos abatidos, ofrece más capacidad de carga que la berlina. Comparte la batería de 81,2 kWh útiles y las tres motorizaciones eDrive40, xDrive40 y M60 xDrive.",
+  "highlights": [
+    "Maletero de 570 L ampliable a 1.700 L",
+    "Autonomía WLTP de 455–598 km",
+    "Tres motorizaciones, incluida la M60 xDrive de 601 CV",
+    "Capacidad de remolque de 1.500–2.000 kg según versión"
+  ],
+  "considerations": [
+    "Longitud de 5,06 m, a tener en cuenta al aparcar",
+    "Peso superior a 2.180 kg",
+    "Sin maletero delantero ni carga bidireccional V2L anunciada"
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Uso familiar",
+    "Remolque y equipaje"
+  ],
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Alpine White",
+      "hex": "#F5F5EF"
+    },
+    {
+      "name": "Mineral White",
+      "hex": "#E5E4DD"
+    },
+    {
+      "name": "M Carbon Black",
+      "hex": "#20252C"
+    },
+    {
+      "name": "M Brooklyn Grey",
+      "hex": "#A1A7AA"
+    },
+    {
+      "name": "Oxide Grey",
+      "hex": "#807D73"
+    },
+    {
+      "name": "Fire Red",
+      "hex": "#A62F35"
+    },
+    {
+      "name": "Cape York Green",
+      "hex": "#4F6A66"
+    },
+    {
+      "name": "Black Sapphire",
+      "hex": "#202225"
+    },
+    {
+      "name": "Phytonic Blue",
+      "hex": "#244C6B"
+    },
+    {
+      "name": "Sophisto Grey",
+      "hex": "#555759"
+    },
+    {
+      "name": "BMW Individual Tanzanite Blue",
+      "hex": "#253B60"
+    },
+    {
+      "name": "BMW Individual Frozen Pure Grey",
+      "hex": "#868D90"
+    },
+    {
+      "name": "BMW Individual Frozen Deep Grey",
+      "hex": "#555959"
+    },
+    {
+      "name": "BMW Individual Frozen Portimao Blue",
+      "hex": "#3D5A80"
+    }
+  ],
+  "trims": [
+    {
+      "name": "eDrive40",
+      "price": "80.450 €",
+      "priceValue": 80450,
+      "battery": "81,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "340 CV",
+      "range": "495–598 km WLTP",
+      "rangeValue": 598,
+      "accel": "6,1 s",
+      "weightKg": 2180,
+      "charging": "205 kW CC / 11 kW CA (22 opcional)",
+      "traction": "Propulsión trasera",
+      "trunk": 570,
+      "frunkText": "No"
+    },
+    {
+      "name": "xDrive40",
+      "price": "83.000 €",
+      "priceValue": 83000,
+      "battery": "81,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "394 CV",
+      "range": "474–561 km WLTP",
+      "rangeValue": 561,
+      "accel": "5,5 s",
+      "weightKg": 2320,
+      "charging": "205 kW CC / 11 kW CA (22 opcional)",
+      "traction": "Integral",
+      "trunk": 570,
+      "frunkText": "No"
+    },
+    {
+      "name": "M60 xDrive",
+      "price": "118.300 €",
+      "priceValue": 118300,
+      "battery": "81,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "601 CV",
+      "range": "455–522 km WLTP",
+      "rangeValue": 522,
+      "accel": "3,9 s",
+      "weightKg": 2350,
+      "charging": "205 kW CC / 22 kW CA",
+      "traction": "Integral",
+      "trunk": 570,
+      "frunkText": "No"
+    }
+  ],
+  "sources": [
+    "https://www.bmw.es/es/coches-bmw/bmw-i/i5/bmw-i5-touring-datos-tecnicos.html",
+    "https://www.bmw.es/es/coches-bmw/bmw-i/i5/bmw-i5-touring.html",
+    "https://ev.guru/es-es/coches-electricos/bmw-i5-touring/",
+    "https://www.carwow.es/bmw/i5-touring/ofertas",
+    "https://www.bmw.es/es/coches-bmw/m/i5-m60/caracteristicas.html",
+    "https://www.carwow.es/bmw/i5-touring/colores",
+    "https://www.mynewsdesk.com/no/bmw-no/pressreleases/helt-nye-bmw-i5-touring-den-foerste-elektriske-stasjonsvognen-fra-bmw-3302253",
+    "https://www.bmw.es/content/dam/bmw/marketES/bmw_es/es/brochures-pricelist-2024/Serie-5.pdf",
+    "https://www.bmw.es/content/dam/bmw/marketES/bmw_es/all-models/i-series/i5/BMW_Vehicle_Footprint_i5_eDrive40_ES_11HH.pdf.asset.1726212844599.pdf",
+    "https://www.bmw.es/es/topics/accessories-services/service-workshop/servicios-exclusivos-garantia-bmw.html"
+  ],
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama y datos técnicos contrastados.",
+    "sources": [
+      "https://www.bmw.es/es/coches-bmw/bmw-i/i5/bmw-i5-touring-datos-tecnicos.html",
+      "https://www.bmw.es/es/coches-bmw/bmw-i/i5/bmw-i5-touring.html",
+      "https://ev.guru/es-es/coches-electricos/bmw-i5-touring/",
+      "https://www.carwow.es/bmw/i5-touring/ofertas",
+      "https://www.bmw.es/es/coches-bmw/m/i5-m60/caracteristicas.html",
+      "https://www.carwow.es/bmw/i5-touring/colores",
+      "https://www.mynewsdesk.com/no/bmw-no/pressreleases/helt-nye-bmw-i5-touring-den-foerste-elektriske-stasjonsvognen-fra-bmw-3302253",
+      "https://www.bmw.es/content/dam/bmw/marketES/bmw_es/es/brochures-pricelist-2024/Serie-5.pdf",
+      "https://www.bmw.es/content/dam/bmw/marketES/bmw_es/all-models/i-series/i5/BMW_Vehicle_Footprint_i5_eDrive40_ES_11HH.pdf.asset.1726212844599.pdf",
+      "https://www.bmw.es/es/topics/accessories-services/service-workshop/servicios-exclusivos-garantia-bmw.html"
+    ]
+  },
+  "technicalNotes": "G61 MY26. BMW España: 495–598/474–561/455–522 WLTP, peso CE 2255/2395/2425 menos 75 kg conductor. eDrive40 y xDrive40 PVP de configurador España consultado 18/12/2026, 80.450/83.000. M60 referencia tarifa Carwow y AutoCasion 118.300; listado general BMW muestra 119.609,60, posible diferencia de configuración. No se aplica promoción M Sport de 73.624,93. Galería de carrocería G61 2024, sin cambio exterior MY26.",
+  "images": [
+    "img/cars/bmw-i5-touring/bmw_i5_touring_01.webp",
+    "img/cars/bmw-i5-touring/bmw_i5_touring_02.webp",
+    "img/cars/bmw-i5-touring/bmw_i5_touring_03.webp",
+    "img/cars/bmw-i5-touring/bmw_i5_touring_04.webp",
+    "img/cars/bmw-i5-touring/bmw_i5_touring_05.webp",
+    "img/cars/bmw-i5-touring/bmw_i5_touring_06.webp",
+    "img/cars/bmw-i5-touring/bmw_i5_touring_07.webp",
+    "img/cars/bmw-i5-touring/bmw_i5_touring_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "BMW i5 Touring — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=BMW+i5+Touring+G61+prueba",
+      "thumb": "img/cars/bmw-i5-touring/bmw_i5_touring_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/bmw-i5-touring/bmw_i5_touring_01.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i5-edrive40-touring-2957126",
+      "author": "Fabian Kirchbauer / BMW AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i5-edrive40-touring-2957126",
+      "note": "BMW i5 Touring G61 · fotografía oficial de 2024; conversión WEBP y reducción de tamaño sin recorte. Misma carrocería y habitáculo del MY26."
+    },
+    {
+      "path": "/img/cars/bmw-i5-touring/bmw_i5_touring_02.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i5-edrive40-touring-2957131",
+      "author": "Fabian Kirchbauer / BMW AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i5-edrive40-touring-2957131",
+      "note": "BMW i5 Touring G61 · fotografía oficial de 2024; conversión WEBP y reducción de tamaño sin recorte. Misma carrocería y habitáculo del MY26."
+    },
+    {
+      "path": "/img/cars/bmw-i5-touring/bmw_i5_touring_03.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i5-edrive40-touring-2957125",
+      "author": "Fabian Kirchbauer / BMW AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i5-edrive40-touring-2957125",
+      "note": "BMW i5 Touring G61 · fotografía oficial de 2024; conversión WEBP y reducción de tamaño sin recorte. Misma carrocería y habitáculo del MY26."
+    },
+    {
+      "path": "/img/cars/bmw-i5-touring/bmw_i5_touring_04.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i5-edrive40-touring-2957121",
+      "author": "BMW AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i5-edrive40-touring-2957121",
+      "note": "BMW i5 Touring G61 · fotografía oficial de 2024; conversión WEBP y reducción de tamaño sin recorte. Misma carrocería y habitáculo del MY26."
+    },
+    {
+      "path": "/img/cars/bmw-i5-touring/bmw_i5_touring_05.webp",
+      "source": "https://www.mynewsdesk.com/no/bmw-no/images/helt-nye-bmw-i5-touring-2957690",
+      "author": "BMW Group Norge",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://www.mynewsdesk.com/no/bmw-no/images/helt-nye-bmw-i5-touring-2957690",
+      "note": "BMW i5 Touring G61 · fotografía oficial de 2024; conversión WEBP y reducción de tamaño sin recorte. Misma carrocería y habitáculo del MY26."
+    },
+    {
+      "path": "/img/cars/bmw-i5-touring/bmw_i5_touring_06.webp",
+      "source": "https://www.mynewsdesk.com/no/bmw-no/images/helt-nye-bmw-i5-touring-2957691",
+      "author": "BMW Group Norge",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://www.mynewsdesk.com/no/bmw-no/images/helt-nye-bmw-i5-touring-2957691",
+      "note": "BMW i5 Touring G61 · fotografía oficial de 2024; conversión WEBP y reducción de tamaño sin recorte. Misma carrocería y habitáculo del MY26."
+    },
+    {
+      "path": "/img/cars/bmw-i5-touring/bmw_i5_touring_07.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i5-edrive40-touring-2957122",
+      "author": "BMW AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-i5-edrive40-touring-2957122",
+      "note": "BMW i5 Touring G61 · fotografía oficial de 2024; conversión WEBP y reducción de tamaño sin recorte. Misma carrocería y habitáculo del MY26."
+    },
+    {
+      "path": "/img/cars/bmw-i5-touring/bmw_i5_touring_08.webp",
+      "source": "https://www.mynewsdesk.com/no/bmw-no/images/helt-nye-bmw-i5-touring-2957697",
+      "author": "Fabian Kirchbauer / BMW AG",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://www.mynewsdesk.com/no/bmw-no/images/helt-nye-bmw-i5-touring-2957697",
+      "note": "BMW i5 Touring G61 · fotografía oficial de 2024; conversión WEBP y reducción de tamaño sin recorte. Misma carrocería y habitáculo del MY26."
+    }
+  ]
+}
 ];
