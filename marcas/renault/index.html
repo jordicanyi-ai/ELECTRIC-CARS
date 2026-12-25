@@ -43,7 +43,7 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
 <div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Francia</strong></div><div class="brand-fact"><small>Fundación</small><strong>1899</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>Renault, Inc.</strong></div></div>
 <section class="brand-section"><h2>Sobre Renault</h2><p>Renault es uno de los fabricantes europeos con mayor trayectoria en movilidad eléctrica, desde el ZOE hasta sus nuevas plataformas y modelos urbanos.</p><h2>Grupo y alianzas</h2><p>Renault Group incluye Dacia y Alpine; Renault mantiene una alianza estratégica con Nissan y Mitsubishi.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de Renault</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de Renault" loading="lazy" src="/comparador/?marca=Renault&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=Renault">Ver y comparar todos los Renault</a></section></main>
-<script src="/data/cars.js?v=20261225-megane"></script><script>
+<script src="/data/cars.js?v=20261225-renault-scenic-kangoo"></script><script>
 const name="Renault";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";

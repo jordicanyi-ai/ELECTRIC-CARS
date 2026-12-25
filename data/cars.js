@@ -52876,4 +52876,608 @@ const carsData = [
     "source": "https://www.polestar.com/es/polestar-5/specifications/"
   }
 }
+,
+{
+  "brand": "Renault",
+  "brandInfo": {
+    "logo": "img/brands/renault.png",
+    "group": "Renault Group",
+    "relation": "Marca del grupo",
+    "note": "Renault es un fabricante francés de automóviles y la marca principal de Renault Group, con una amplia trayectoria en vehículos eléctricos."
+  },
+  "countryOrigin": "Francia",
+  "automotiveGroup": "Renault Group",
+  "seats": 5,
+  "warranty": {
+    "vehicle": "3 años (garantía legal)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "launchYear": 2024,
+  "id": 235,
+  "model": "Scenic E-Tech eléctrico",
+  "slug": "renault-scenic-electrico",
+  "type": "SUV",
+  "priceMin": 39900,
+  "priceMax": 47685,
+  "priceText": "39.900–47.685 €",
+  "rangeText": "467–642 km",
+  "minRangeVal": 467,
+  "maxRangeVal": 642,
+  "batteryText": "67–89 kWh útiles",
+  "batteryType": "LFP / NMC",
+  "powerText": "220 CV",
+  "trunk": 545,
+  "trunkText": "545 L (478 L VDA)",
+  "frunkText": "No",
+  "weightKg": 1917,
+  "weightText": "1.917–1.923 kg (según versión)",
+  "acceleration": "7,9 s",
+  "dimensions": "4,470 × 1,864 × 1,571 m",
+  "charging": "150–165 kW CC · 11 kW CA",
+  "description": "El Scenic E-Tech eléctrico es el SUV familiar de cinco plazas de Renault, situado por encima del Megane y construido sobre la plataforma AmpR Medium. La gama 2026 incorpora una batería LFP de 67 kWh y una NMC de 89 kWh, ambas con motor de 220 CV. Ofrece 545 litros de maletero y entre 467 y 642 km WLTP.",
+  "highlights": [
+    "Autonomía de 467–642 km WLTP.",
+    "Batería LFP de 67 kWh o NMC de 89 kWh.",
+    "Maletero de 545 L y habitáculo de cinco plazas.",
+    "OpenR Link con Google, bomba de calor y posibilidad de carga bidireccional V2L."
+  ],
+  "considerations": [
+    "No dispone de maletero delantero ni tracción total.",
+    "La versión de gran autonomía carga a 150 kW frente a 165 kW de la LFP.",
+    "El cargador trifásico de 22 kW es opcional."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes largos",
+    "Uso diario"
+  ],
+  "trims": [
+    {
+      "name": "techno autonomía confort",
+      "price": "39.900 €",
+      "priceValue": 39900,
+      "battery": "67 kWh útiles",
+      "batteryType": "LFP",
+      "power": "160 kW (220 CV)",
+      "range": "467 km WLTP",
+      "rangeValue": 467,
+      "weightKg": 1917,
+      "accel": "7,9 s",
+      "charging": "165 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 545,
+      "frunkText": "No",
+      "traction": "Tracción delantera",
+      "source": "https://prensa.renault.es/renault-scenic-e-tech-electrico-mejorado-para-ofrecer-mas-comodidad-conectividad-y-rendimiento-electrico-desde-30660eur/?lang=spa"
+    },
+    {
+      "name": "techno gran autonomía",
+      "price": "45.085 €",
+      "priceValue": 45085,
+      "battery": "89 kWh útiles",
+      "batteryType": "NMC",
+      "power": "160 kW (220 CV)",
+      "range": "642 km WLTP",
+      "rangeValue": 642,
+      "weightKg": 1923,
+      "accel": "7,9 s",
+      "charging": "150 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 545,
+      "frunkText": "No",
+      "traction": "Tracción delantera",
+      "source": "https://prensa.renault.es/renault-scenic-e-tech-electrico-mejorado-para-ofrecer-mas-comodidad-conectividad-y-rendimiento-electrico-desde-30660eur/?lang=spa"
+    },
+    {
+      "name": "esprit Alpine gran autonomía",
+      "price": "47.685 €",
+      "priceValue": 47685,
+      "battery": "89 kWh útiles",
+      "batteryType": "NMC",
+      "power": "160 kW (220 CV)",
+      "range": "631 km WLTP",
+      "rangeValue": 631,
+      "weightKg": 1923,
+      "accel": "7,9 s",
+      "charging": "150 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 545,
+      "frunkText": "No",
+      "traction": "Tracción delantera",
+      "source": "https://prensa.renault.es/renault-scenic-e-tech-electrico-mejorado-para-ofrecer-mas-comodidad-conectividad-y-rendimiento-electrico-desde-30660eur/?lang=spa"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Rojo deseo",
+      "hex": "#A52D39"
+    },
+    {
+      "name": "Gris pizarra",
+      "hex": "#777B7E"
+    },
+    {
+      "name": "Negro brillante",
+      "hex": "#202124"
+    },
+    {
+      "name": "Blanco nacarado",
+      "hex": "#F0EFEC"
+    },
+    {
+      "name": "Negro brillante / techo gris pizarra",
+      "hex": "linear-gradient(#777B7E 0 50%,#202124 50% 100%)"
+    },
+    {
+      "name": "Gris pizarra / techo negro brillante",
+      "hex": "linear-gradient(#202124 0 50%,#777B7E 50% 100%)"
+    },
+    {
+      "name": "Blanco nacarado / techo negro brillante",
+      "hex": "linear-gradient(#202124 0 50%,#F0EFEC 50% 100%)"
+    },
+    {
+      "name": "Rojo deseo / techo negro brillante",
+      "hex": "linear-gradient(#202124 0 50%,#A52D39 50% 100%)"
+    },
+    {
+      "name": "Azul antracita satinado / techo negro",
+      "hex": "linear-gradient(#202124 0 50%,#4D6173 50% 100%)"
+    },
+    {
+      "name": "Gris pizarra satinado / techo negro brillante",
+      "hex": "linear-gradient(#202124 0 50%,#8A8D8D 50% 100%)"
+    }
+  ],
+  "colorSources": [
+    "https://www.renault.es/electricos/scenic/configurador.html"
+  ],
+  "brandUrl": "https://www.renault.es/electricos/scenic.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP oficial al contado, IVA y transporte incluidos, sin ayudas, CAE ni financiación.",
+    "source": "https://prensa.renault.es/renault-scenic-e-tech-electrico-mejorado-para-ofrecer-mas-comodidad-conectividad-y-rendimiento-electrico-desde-30660eur/?lang=spa"
+  },
+  "chargingInfo": {
+    "dcMax": "165 kW",
+    "acMax": "11 kW (22 kW opcional)",
+    "fastChargeText": "15–80 % en 24–28 min",
+    "connector": "CCS2",
+    "v2l": "3,7 kW (adaptador opcional)"
+  },
+  "sources": [
+    "https://www.renault.es/electricos/scenic/configurador.html",
+    "https://prensa.renault.es/renault-scenic-e-tech-electrico-mejorado-para-ofrecer-mas-comodidad-conectividad-y-rendimiento-electrico-desde-30660eur/?lang=spa",
+    "https://www.km77.com/coches/renault/scenic/2024/estandar/electric/scenic-e-tech-electrico-160-kw-220-cv-gran-autonomia-my27/datos",
+    "https://www.km77.com/coches/renault/scenic/2024/estandar/electric/scenic-e-tech-electrico-esprit-alpine-220-cv-gran-autonomia-89-kwh/datos",
+    "https://www.renault.es/e-tech-electrico/bateria.html"
+  ],
+  "technicalNotes": "MY26/27 España, 67 LFP disponible configurador 25/12. Masa confort calculada 2335 MMA menos 418 carga útil; gran autonomía 1923 km77. Renault indica 545 L geométricos y 478 dm³ VDA (configurador), km77 440 VDA según versión; se prioriza dato fabricante. Galería real de la misma generación presentada en 2023; acabados/tapicerías pueden diferir de MY26; actualización de galería pendiente de fotos reales de la nueva tapicería, no usar renders del dossier 2026.",
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama española MY26/27 verificada; fotos de lanzamiento de la misma generación.",
+    "source": "https://prensa.renault.es/renault-scenic-e-tech-electrico-mejorado-para-ofrecer-mas-comodidad-conectividad-y-rendimiento-electrico-desde-30660eur/?lang=spa"
+  },
+  "images": [
+    "img/cars/renault-scenic-electrico/renault_scenic_01.webp",
+    "img/cars/renault-scenic-electrico/renault_scenic_02.webp",
+    "img/cars/renault-scenic-electrico/renault_scenic_03.webp",
+    "img/cars/renault-scenic-electrico/renault_scenic_04.webp",
+    "img/cars/renault-scenic-electrico/renault_scenic_05.webp",
+    "img/cars/renault-scenic-electrico/renault_scenic_06.webp",
+    "img/cars/renault-scenic-electrico/renault_scenic_07.webp",
+    "img/cars/renault-scenic-electrico/renault_scenic_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "name": "renault_scenic_01.webp",
+      "source": "https://www.mynewsdesk.com/dk/renault-danmark/images/renault-scenic-electric-dynamisk-87-punktum-jpeg-3017966",
+      "author": "Lars Krogsgaard",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/renault-danmark/images/renault-scenic-electric-dynamisk-87-punktum-jpeg-3017966",
+      "path": "/img/cars/renault-scenic-electrico/renault_scenic_01.webp",
+      "note": "Renault Scenic E-Tech eléctrico, fotografía real de lanzamiento de la misma generación (2023–2024); el acabado puede diferir del MY26. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_scenic_02.webp",
+      "source": "https://www.mynewsdesk.com/se/renault/images/scenic5-2847177",
+      "author": "Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/renault/images/scenic5-2847177",
+      "path": "/img/cars/renault-scenic-electrico/renault_scenic_02.webp",
+      "note": "Renault Scenic E-Tech eléctrico, fotografía real de lanzamiento de la misma generación (2023–2024); el acabado puede diferir del MY26. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_scenic_03.webp",
+      "source": "https://www.mynewsdesk.com/se/renault/images/scenic3-2847178",
+      "author": "Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/renault/images/scenic3-2847178",
+      "path": "/img/cars/renault-scenic-electrico/renault_scenic_03.webp",
+      "note": "Renault Scenic E-Tech eléctrico, fotografía real de lanzamiento de la misma generación (2023–2024); el acabado puede diferir del MY26. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_scenic_04.webp",
+      "source": "https://www.mynewsdesk.com/dk/renault-danmark/images/renaultscenicespritalpine-029-2847336",
+      "author": "Clememt Choulot",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/renault-danmark/images/renaultscenicespritalpine-029-2847336",
+      "path": "/img/cars/renault-scenic-electrico/renault_scenic_04.webp",
+      "note": "Renault Scenic E-Tech eléctrico, fotografía real de lanzamiento de la misma generación (2023–2024); el acabado puede diferir del MY26. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_scenic_05.webp",
+      "source": "https://www.mynewsdesk.com/se/renault/images/scenic9-2847176",
+      "author": "Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/renault/images/scenic9-2847176",
+      "path": "/img/cars/renault-scenic-electrico/renault_scenic_05.webp",
+      "note": "Renault Scenic E-Tech eléctrico, fotografía real de lanzamiento de la misma generación (2023–2024); el acabado puede diferir del MY26. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_scenic_06.webp",
+      "source": "https://www.mynewsdesk.com/se/renault/images/scenic8-2847173",
+      "author": "Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/renault/images/scenic8-2847173",
+      "path": "/img/cars/renault-scenic-electrico/renault_scenic_06.webp",
+      "note": "Renault Scenic E-Tech eléctrico, fotografía real de lanzamiento de la misma generación (2023–2024); el acabado puede diferir del MY26. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_scenic_07.webp",
+      "source": "https://www.mynewsdesk.com/se/renault/images/scenic4-2847171",
+      "author": "Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/renault/images/scenic4-2847171",
+      "path": "/img/cars/renault-scenic-electrico/renault_scenic_07.webp",
+      "note": "Renault Scenic E-Tech eléctrico, fotografía real de lanzamiento de la misma generación (2023–2024); el acabado puede diferir del MY26. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_scenic_08.webp",
+      "source": "https://www.mynewsdesk.com/dk/renault-danmark/images/all-new-renault-scenic-e-tech-electric-2848507",
+      "author": "Renault",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/renault-danmark/images/all-new-renault-scenic-e-tech-electric-2848507",
+      "path": "/img/cars/renault-scenic-electrico/renault_scenic_08.webp",
+      "note": "Renault Scenic E-Tech eléctrico, fotografía real de lanzamiento de la misma generación (2023–2024); el acabado puede diferir del MY26. Redimensionada y convertida a WEBP sin recorte."
+    }
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/dk/renault-danmark/images/renault-scenic-electric-dynamisk-87-punktum-jpeg-3017966",
+    "https://www.mynewsdesk.com/se/renault/images/scenic5-2847177",
+    "https://www.mynewsdesk.com/se/renault/images/scenic3-2847178",
+    "https://www.mynewsdesk.com/dk/renault-danmark/images/renaultscenicespritalpine-029-2847336",
+    "https://www.mynewsdesk.com/se/renault/images/scenic9-2847176",
+    "https://www.mynewsdesk.com/se/renault/images/scenic8-2847173",
+    "https://www.mynewsdesk.com/se/renault/images/scenic4-2847171",
+    "https://www.mynewsdesk.com/dk/renault-danmark/images/all-new-renault-scenic-e-tech-electric-2848507"
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Renault%20Scenic%20E-Tech%20el%C3%A9ctrico%20prueba",
+      "thumb": "img/cars/renault-scenic-electrico/renault_scenic_01.webp"
+    }
+  ]
+},
+{
+  "brand": "Renault",
+  "brandInfo": {
+    "logo": "img/brands/renault.png",
+    "group": "Renault Group",
+    "relation": "Marca del grupo",
+    "note": "Renault es un fabricante francés de automóviles y la marca principal de Renault Group, con una amplia trayectoria en vehículos eléctricos."
+  },
+  "countryOrigin": "Francia",
+  "automotiveGroup": "Renault Group",
+  "seats": 5,
+  "warranty": {
+    "vehicle": "3 años (garantía legal)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "launchYear": 2023,
+  "id": 236,
+  "model": "Kangoo Combi E-Tech eléctrico",
+  "slug": "renault-kangoo-combi-electrico",
+  "type": "Monovolumen",
+  "priceMin": 38330,
+  "priceMax": 41030,
+  "priceText": "38.330–41.030 €",
+  "rangeText": "291–296 km",
+  "minRangeVal": 291,
+  "maxRangeVal": 296,
+  "batteryText": "45 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "121 CV",
+  "trunk": 850,
+  "trunkText": "850 L bajo bandeja",
+  "frunkText": "No",
+  "weightKg": 1882,
+  "weightText": "Desde 1.882 kg",
+  "acceleration": "12,6 s",
+  "dimensions": "4,486 × 1,860 × 1,838 m",
+  "charging": "80 kW CC (según versión) · 11–22 kW CA",
+  "description": "El Kangoo Combi E-Tech eléctrico de cinco plazas es la versión familiar del Kangoo, con puertas traseras correderas y una gran zona de carga. La gama de 45 kWh y 90 kW aún figura en el configurador y el stock español; el fabricante ha anunciado una evolución de 52 kWh.",
+  "highlights": [
+    "Maletero de 850 litros bajo bandeja.",
+    "Puertas correderas y cinco plazas.",
+    "Cargador de 11 o 22 kW CA; opción de 80 kW CC.",
+    "Comparte arquitectura con Mercedes-Benz EQT y Nissan Townstar."
+  ],
+  "considerations": [
+    "La carga rápida DC no está presente en todas las versiones.",
+    "Autonomía de 291–296 km WLTP, inferior a la de la actualización anunciada.",
+    "La gama de 52 kWh aún no tiene tarifa por versión confirmada en configurador español."
+  ],
+  "idealFor": [
+    "Familias",
+    "Transporte de equipaje",
+    "Uso urbano y periurbano"
+  ],
+  "trims": [
+    {
+      "name": "Equilibre 11 kW AC",
+      "price": "38.330 €",
+      "priceValue": 38330,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "90 kW (121 CV)",
+      "range": "296 km WLTP",
+      "rangeValue": 296,
+      "weightKg": 1882,
+      "accel": "12,6 s",
+      "charging": "11 kW CA · sin CC",
+      "trunk": 850,
+      "frunkText": "No",
+      "traction": "Tracción delantera",
+      "source": "https://www.renault.es/turismos/kangoo/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHOm0AhhAiIvIw%2FAws&stepType=engines"
+    },
+    {
+      "name": "Equilibre 22 kW AC",
+      "price": "38.830 €",
+      "priceValue": 38830,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "90 kW (121 CV)",
+      "range": "296 km WLTP",
+      "rangeValue": 296,
+      "weightKg": null,
+      "accel": "12,6 s",
+      "charging": "22 kW CA · sin CC",
+      "trunk": 850,
+      "frunkText": "No",
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/renault/kangoo-combi-e-tech"
+    },
+    {
+      "name": "Equilibre 22 kW AC + 80 kW DC",
+      "price": "39.830 €",
+      "priceValue": 39830,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "90 kW (121 CV)",
+      "range": "291 km WLTP",
+      "rangeValue": 291,
+      "weightKg": null,
+      "accel": "12,6 s",
+      "charging": "80 kW CC / 22 kW CA",
+      "trunk": 850,
+      "frunkText": "No",
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/renault/kangoo-combi-e-tech"
+    },
+    {
+      "name": "Techno 11 kW AC",
+      "price": "39.530 €",
+      "priceValue": 39530,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "90 kW (121 CV)",
+      "range": "291 km WLTP",
+      "rangeValue": 291,
+      "weightKg": 1907,
+      "accel": "12,6 s",
+      "charging": "11 kW CA · sin CC",
+      "trunk": 850,
+      "frunkText": "No",
+      "traction": "Tracción delantera",
+      "source": "https://www.renault.es/turismos/kangoo/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHOm0AhhAiIvIw%2FAwt&stepType=engines"
+    },
+    {
+      "name": "Techno 22 kW AC",
+      "price": "40.031 €",
+      "priceValue": 40031,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "90 kW (121 CV)",
+      "range": "296 km WLTP",
+      "rangeValue": 296,
+      "weightKg": null,
+      "accel": "12,6 s",
+      "charging": "22 kW CA · sin CC",
+      "trunk": 850,
+      "frunkText": "No",
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/renault/kangoo-combi-e-tech"
+    },
+    {
+      "name": "Techno 22 kW AC + 80 kW DC",
+      "price": "41.030 €",
+      "priceValue": 41030,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "90 kW (121 CV)",
+      "range": "291 km WLTP",
+      "rangeValue": 291,
+      "weightKg": null,
+      "accel": "12,6 s",
+      "charging": "80 kW CC / 22 kW CA",
+      "trunk": 850,
+      "frunkText": "No",
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/renault/kangoo-combi-e-tech"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Blanco mineral",
+      "hex": "#EEEEEB"
+    },
+    {
+      "name": "Azul sodalita",
+      "hex": "#294A70"
+    },
+    {
+      "name": "Gris highland",
+      "hex": "#A3A6A7"
+    },
+    {
+      "name": "Gris casiopea",
+      "hex": "#66696B"
+    },
+    {
+      "name": "Negro brillante",
+      "hex": "#202124"
+    },
+    {
+      "name": "Marrón terracota",
+      "hex": "#876659"
+    }
+  ],
+  "colorSources": [
+    "https://www.renault.es/turismos/kangoo/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHOm0AhhAiIvIw%2FAws&stepType=engines",
+    "https://www.renault.es/turismos/kangoo/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHOm0AhhAiIvIw%2FAwt&stepType=engines"
+  ],
+  "brandUrl": "https://www.renault.es/turismos/kangoo-electrico.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP al contado, IVA incluido, sin ayudas ni financiación. Tarifas de 22 kW de referencia.",
+    "source": "https://www.renault.es/turismos/kangoo/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHOm0AhhAiIvIw%2FAws&stepType=engines"
+  },
+  "chargingInfo": {
+    "dcMax": "80 kW (según versión)",
+    "acMax": "11–22 kW",
+    "fastChargeText": "15–80 % en 40 min (80 kW CC)",
+    "connector": "Tipo 2 / CCS2 según versión",
+    "v2l": null
+  },
+  "sources": [
+    "https://www.renault.es/turismos/kangoo-electrico.html",
+    "https://www.renault.es/turismos/kangoo/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHOm0AhhAiIvIw%2FAws&stepType=engines",
+    "https://www.renault.es/turismos/kangoo/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHOm0AhhAiIvIw%2FAwt&stepType=engines",
+    "https://www.carwow.es/renault/kangoo-combi-e-tech",
+    "https://www.renault.es/turismos/kangoo/medidas.html",
+    "https://cdn.group.renault.com/ren/nl/brochures-en-prijslijsten/prijslijsten/kangoo-etech-electric-prijslijst.pdf.asset.pdf/6fbda086ff.pdf",
+    "https://prensa.renault.es/renault-kangoo-van-y-renault-kangoo-mejoras-en-autonomia-y-prestaciones-gracias-a-las-nuevas-tecnologias-a-bordo/?lang=spa",
+    "https://www.renault.es/e-tech-electrico/bateria.html"
+  ],
+  "technicalNotes": "Gama L1 45 kWh efectivamente disponible en configurador/stock. PVP 11 AC oficiales; demás PVP ref. Carwow/UsuarioGeek. Masa 1882 y 1907 calculadas de MMA 2370 menos carga útil oficial 488/463; otros pesos no confirmados. 52 kWh NMC 135/155 CV 100 DC anunciada, no mezclar con precios de 45 hasta tarifa confirmada.",
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama 45 kWh disponible y verificada. Evolución 52 kWh pendiente de tarifa española.",
+    "source": "https://www.renault.es/turismos/kangoo-electrico.html"
+  },
+  "images": [
+    "img/cars/renault-kangoo-combi-electrico/renault_kangoo_01.webp",
+    "img/cars/renault-kangoo-combi-electrico/renault_kangoo_02.webp",
+    "img/cars/renault-kangoo-combi-electrico/renault_kangoo_03.webp",
+    "img/cars/renault-kangoo-combi-electrico/renault_kangoo_04.webp",
+    "img/cars/renault-kangoo-combi-electrico/renault_kangoo_05.webp",
+    "img/cars/renault-kangoo-combi-electrico/renault_kangoo_06.webp",
+    "img/cars/renault-kangoo-combi-electrico/renault_kangoo_07.webp",
+    "img/cars/renault-kangoo-combi-electrico/renault_kangoo_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "name": "renault_kangoo_01.webp",
+      "source": "https://www.mynewsdesk.com/se/renault/images/kangoo2-2615760",
+      "author": "Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/renault/images/kangoo2-2615760",
+      "path": "/img/cars/renault-kangoo-combi-electrico/renault_kangoo_01.webp",
+      "note": "Renault Kangoo Combi E-Tech eléctrico L1 de 45 kWh, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_kangoo_02.webp",
+      "source": "https://www.mynewsdesk.com/se/renault/images/all-new-renault-kangoo-e-tech-electric-1-2755177",
+      "author": "Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/renault/images/all-new-renault-kangoo-e-tech-electric-1-2755177",
+      "path": "/img/cars/renault-kangoo-combi-electrico/renault_kangoo_02.webp",
+      "note": "Renault Kangoo Combi E-Tech eléctrico L1 de 45 kWh, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_kangoo_03.webp",
+      "source": "https://www.mynewsdesk.com/se/renault/images/all-new-renault-kangoo-e-tech-electric-9-2615776",
+      "author": "Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/renault/images/all-new-renault-kangoo-e-tech-electric-9-2615776",
+      "path": "/img/cars/renault-kangoo-combi-electrico/renault_kangoo_03.webp",
+      "note": "Renault Kangoo Combi E-Tech eléctrico L1 de 45 kWh, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_kangoo_04.webp",
+      "source": "https://www.mynewsdesk.com/se/renault/images/all-new-renault-kangoo-e-tech-electric-12-2615782",
+      "author": "Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/renault/images/all-new-renault-kangoo-e-tech-electric-12-2615782",
+      "path": "/img/cars/renault-kangoo-combi-electrico/renault_kangoo_04.webp",
+      "note": "Renault Kangoo Combi E-Tech eléctrico L1 de 45 kWh, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_kangoo_05.webp",
+      "source": "https://www.mynewsdesk.com/se/renault/images/kangoo5-2615778",
+      "author": "Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/renault/images/kangoo5-2615778",
+      "path": "/img/cars/renault-kangoo-combi-electrico/renault_kangoo_05.webp",
+      "note": "Renault Kangoo Combi E-Tech eléctrico L1 de 45 kWh, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_kangoo_06.webp",
+      "source": "https://www.mynewsdesk.com/se/renault/images/all-new-renault-kangoo-e-tech-electric-6-2755188",
+      "author": "Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/renault/images/all-new-renault-kangoo-e-tech-electric-6-2755188",
+      "path": "/img/cars/renault-kangoo-combi-electrico/renault_kangoo_06.webp",
+      "note": "Renault Kangoo Combi E-Tech eléctrico L1 de 45 kWh, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_kangoo_07.webp",
+      "source": "https://www.mynewsdesk.com/se/renault/images/all-new-renault-kangoo-e-tech-electric-5-2755191",
+      "author": "Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/renault/images/all-new-renault-kangoo-e-tech-electric-5-2755191",
+      "path": "/img/cars/renault-kangoo-combi-electrico/renault_kangoo_07.webp",
+      "note": "Renault Kangoo Combi E-Tech eléctrico L1 de 45 kWh, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_kangoo_08.webp",
+      "source": "https://www.mynewsdesk.com/se/renault/images/kangoo3-2615777",
+      "author": "Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/renault/images/kangoo3-2615777",
+      "path": "/img/cars/renault-kangoo-combi-electrico/renault_kangoo_08.webp",
+      "note": "Renault Kangoo Combi E-Tech eléctrico L1 de 45 kWh, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    }
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/se/renault/images/kangoo2-2615760",
+    "https://www.mynewsdesk.com/se/renault/images/all-new-renault-kangoo-e-tech-electric-1-2755177",
+    "https://www.mynewsdesk.com/se/renault/images/all-new-renault-kangoo-e-tech-electric-9-2615776",
+    "https://www.mynewsdesk.com/se/renault/images/all-new-renault-kangoo-e-tech-electric-12-2615782",
+    "https://www.mynewsdesk.com/se/renault/images/kangoo5-2615778",
+    "https://www.mynewsdesk.com/se/renault/images/all-new-renault-kangoo-e-tech-electric-6-2755188",
+    "https://www.mynewsdesk.com/se/renault/images/all-new-renault-kangoo-e-tech-electric-5-2755191",
+    "https://www.mynewsdesk.com/se/renault/images/kangoo3-2615777"
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Renault%20Kangoo%20Combi%20E-Tech%20el%C3%A9ctrico%20prueba",
+      "thumb": "img/cars/renault-kangoo-combi-electrico/renault_kangoo_01.webp"
+    }
+  ]
+}
 ];
