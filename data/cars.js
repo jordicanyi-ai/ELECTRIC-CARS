@@ -47302,4 +47302,449 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 214,
+  "brand": "Audi",
+  "model": "e-tron GT quattro",
+  "type": "Berlina",
+  "launchYear": 2025,
+  "brandInfo": {
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Audi es un fabricante alemán del Grupo Volkswagen.",
+    "logo": "img/brands/audi.svg"
+  },
+  "brandUrl": "https://www.audi.es/es/modelos/e-tron-gt/e-tron-gt/",
+  "priceMin": 111700,
+  "priceMax": 111700,
+  "priceText": "111.700 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa en España, IVA incluido, sin ayudas ni financiación."
+  },
+  "rangeText": "577–622 km WLTP",
+  "minRangeVal": 577,
+  "maxRangeVal": 622,
+  "batteryText": "97 kWh útiles (105 kWh brutos)",
+  "batteryType": "NMC",
+  "powerText": "503 CV (585 CV Launch Control)",
+  "trunk": 405,
+  "frunkText": "77 L",
+  "seats": 5,
+  "weightText": "2280 kg (sin conductor)",
+  "weightKg": 2280,
+  "acceleration": "4,0 s (Launch Control)",
+  "dimensions": "4,997–5,004 × 1,964 × 1,369–1,402 m",
+  "charging": "320 kW CC · 11 kW CA",
+  "chargingInfo": {
+    "dcMax": "320 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 18 min",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "description": "El Audi e-tron GT quattro de 2025 es la versión de acceso del gran turismo eléctrico de Audi. Su carrocería baja de cuatro puertas combina cinco plazas, tracción total y una batería de 97 kWh útiles con arquitectura de 800 V. Prioriza el equilibrio entre prestaciones, confort y autonomía.",
+  "highlights": [
+    "Arquitectura de 800 V y recarga del 10 al 80 % en 18 min",
+    "Autonomía de 577–622 km WLTP",
+    "Tracción total quattro y suspensión neumática",
+    "Maletero de 405 L más 77 L delanteros"
+  ],
+  "considerations": [
+    "Precio de acceso elevado",
+    "Peso en vacío superior a dos toneladas",
+    "Carrocería baja y acceso trasero menos cómodo que un SUV"
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Conducción deportiva",
+    "Uso diario de gran turismo"
+  ],
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Blanco Arkona",
+      "hex": "#F2F1EE"
+    },
+    {
+      "name": "Azul Ascari",
+      "hex": "#25486A"
+    },
+    {
+      "name": "Gris Daytona",
+      "hex": "#56585D"
+    },
+    {
+      "name": "Plata Florete",
+      "hex": "#B7BABB"
+    },
+    {
+      "name": "Gris Kemora",
+      "hex": "#68727B"
+    },
+    {
+      "name": "Negro Mito",
+      "hex": "#202125"
+    },
+    {
+      "name": "Rojo Progresivo",
+      "hex": "#A9292D"
+    }
+  ],
+  "trims": [
+    {
+      "name": "e-tron GT quattro",
+      "price": "111.700 €",
+      "priceValue": 111700,
+      "battery": "97 kWh útiles",
+      "batteryType": "NMC",
+      "power": "503 CV (585 CV Launch Control)",
+      "range": "577–622 km WLTP",
+      "rangeValue": 622,
+      "accel": "4,0 s (Launch Control)",
+      "weightKg": 2280,
+      "charging": "320 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 405,
+      "frunkText": "77 L"
+    }
+  ],
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama y datos técnicos contrastados.",
+    "sources": [
+      "https://www.audi.es/es/modelos/e-tron-gt/e-tron-gt/",
+      "https://www.audi.es/es/electromovilidad/preguntas-frecuentes/autonomia/",
+      "https://www.audi.es/es/servicios-cliente/garantias/",
+      "https://www.audi.com/en/media-releases/the-new-audi-e-tron-gtan-electrifying-masterpiece-16054",
+      "https://www.audi.com/en/media-releases/audis-most-powerful-production-vehicle-the-new-rs-e-tron-gt-performance-16222",
+      "https://www.audi.com/en/media-releases/entering-the-premium-class-audi-e-tron-gt-quattro-combines-emotional-design-performance-and-comfort-16660",
+      "https://uploads.audi.com/system/production/car_motorizations/1544/file_en/99b3ba2115bf1328f670ae087320f1022152ddcc/eTD-Audi-e-tron-GT-quattro-370kW_260618.pdf",
+      "https://www.carwow.es/audi/e-tron-gt/colores",
+      "https://emea-dam.audi.com/adobe/assets/urn%3Aaaid%3Aaem%3Aeb729582-158d-452a-b620-e581937df326/original/as/Tarif-e-tron-GT-MY26-15052025.pdf"
+    ]
+  },
+  "technicalNotes": "PVP oficial Audi España sin ayudas ni financiación. Autonomía homologada según FAQ España de 1/6/2026. Ficha alemana más reciente ofrece rango ligeramente diferente; se conserva dato español. Aceleración Launch Control; sin Launch Control 4,2 s. Peso sin conductor, dimensiones según suspensión. Química NMC acreditada por comunicado de la familia GT.",
+  "sources": [
+    "https://www.audi.es/es/modelos/e-tron-gt/e-tron-gt/",
+    "https://www.audi.es/es/electromovilidad/preguntas-frecuentes/autonomia/",
+    "https://www.audi.es/es/servicios-cliente/garantias/",
+    "https://www.audi.com/en/media-releases/the-new-audi-e-tron-gtan-electrifying-masterpiece-16054",
+    "https://www.audi.com/en/media-releases/audis-most-powerful-production-vehicle-the-new-rs-e-tron-gt-performance-16222",
+    "https://www.audi.com/en/media-releases/entering-the-premium-class-audi-e-tron-gt-quattro-combines-emotional-design-performance-and-comfort-16660",
+    "https://uploads.audi.com/system/production/car_motorizations/1544/file_en/99b3ba2115bf1328f670ae087320f1022152ddcc/eTD-Audi-e-tron-GT-quattro-370kW_260618.pdf",
+    "https://www.carwow.es/audi/e-tron-gt/colores",
+    "https://emea-dam.audi.com/adobe/assets/urn%3Aaaid%3Aaem%3Aeb729582-158d-452a-b620-e581937df326/original/as/Tarif-e-tron-GT-MY26-15052025.pdf"
+  ],
+  "images": [
+    "img/cars/audi-e-tron-gt-quattro/audi_e_tron_gt_quattro_01.webp",
+    "img/cars/audi-e-tron-gt-quattro/audi_e_tron_gt_quattro_02.webp",
+    "img/cars/audi-e-tron-gt-quattro/audi_e_tron_gt_quattro_03.webp",
+    "img/cars/audi-e-tron-gt-quattro/audi_e_tron_gt_quattro_04.webp",
+    "img/cars/audi-e-tron-gt-quattro/audi_e_tron_gt_quattro_05.webp",
+    "img/cars/audi-e-tron-gt-quattro/audi_e_tron_gt_quattro_06.webp",
+    "img/cars/audi-e-tron-gt-quattro/audi_e_tron_gt_quattro_07.webp",
+    "img/cars/audi-e-tron-gt-quattro/audi_e_tron_gt_quattro_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Audi e-tron GT quattro — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Audi%20e-tron%20GT%20quattro%20prueba",
+      "thumb": "img/cars/audi-e-tron-gt-quattro/audi_e_tron_gt_quattro_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/audi-e-tron-gt-quattro/audi_e_tron_gt_quattro_01.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-e-tron-gt-quattro-128561",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-e-tron-gt-quattro-128561",
+      "note": "Audi e-tron GT quattro · A251425 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-e-tron-gt-quattro/audi_e_tron_gt_quattro_02.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-e-tron-gt-quattro-128566",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-e-tron-gt-quattro-128566",
+      "note": "Audi e-tron GT quattro · A251430 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-e-tron-gt-quattro/audi_e_tron_gt_quattro_03.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-e-tron-gt-quattro-128567",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-e-tron-gt-quattro-128567",
+      "note": "Audi e-tron GT quattro · A251431 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-e-tron-gt-quattro/audi_e_tron_gt_quattro_04.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-e-tron-gt-quattro-128557",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-e-tron-gt-quattro-128557",
+      "note": "Audi e-tron GT quattro · A251421 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-e-tron-gt-quattro/audi_e_tron_gt_quattro_05.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-e-tron-gt-quattro-128559",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-e-tron-gt-quattro-128559",
+      "note": "Audi e-tron GT quattro · A251423 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-e-tron-gt-quattro/audi_e_tron_gt_quattro_06.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-e-tron-gt-quattro-128558",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-e-tron-gt-quattro-128558",
+      "note": "Audi e-tron GT quattro · A251422 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-e-tron-gt-quattro/audi_e_tron_gt_quattro_07.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-e-tron-gt-quattro-128562",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-e-tron-gt-quattro-128562",
+      "note": "Audi e-tron GT quattro · A251426 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-e-tron-gt-quattro/audi_e_tron_gt_quattro_08.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-e-tron-gt-quattro-128565",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-e-tron-gt-quattro-128565",
+      "note": "Audi e-tron GT quattro · A251429 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    }
+  ]
+},
+{
+  "id": 215,
+  "brand": "Audi",
+  "model": "S e-tron GT",
+  "type": "Berlina",
+  "launchYear": 2024,
+  "brandInfo": {
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Audi es un fabricante alemán del Grupo Volkswagen.",
+    "logo": "img/brands/audi.svg"
+  },
+  "brandUrl": "https://www.audi.es/es/modelos/e-tron-gt/s-e-tron-gt/",
+  "priceMin": 130280,
+  "priceMax": 130280,
+  "priceText": "130.280 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa en España, IVA incluido, sin ayudas ni financiación."
+  },
+  "rangeText": "564–608 km WLTP",
+  "minRangeVal": 564,
+  "maxRangeVal": 608,
+  "batteryText": "97 kWh útiles (105 kWh brutos)",
+  "batteryType": "NMC",
+  "powerText": "591 CV (680 CV Launch Control)",
+  "trunk": 405,
+  "frunkText": "77 L",
+  "seats": 5,
+  "weightText": "2310 kg (sin conductor)",
+  "weightKg": 2310,
+  "acceleration": "3,4 s (Launch Control)",
+  "dimensions": "4,997–5,004 × 1,964 × 1,369–1,402 m",
+  "charging": "320 kW CC · 11 kW CA",
+  "chargingInfo": {
+    "dcMax": "320 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 18 min",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "description": "El Audi S e-tron GT es la versión deportiva intermedia de la berlina gran turismo eléctrica. Combina una batería de 97 kWh útiles, tracción total y suspensión neumática adaptativa con una potencia de 680 CV en Launch Control. Su plataforma de 800 V facilita los viajes largos con recargas rápidas.",
+  "highlights": [
+    "Arquitectura de 800 V y recarga del 10 al 80 % en 18 min",
+    "Autonomía de 564–608 km WLTP",
+    "Tracción total quattro y suspensión neumática",
+    "Maletero de 405 L más 77 L delanteros"
+  ],
+  "considerations": [
+    "Precio de acceso elevado",
+    "Peso en vacío superior a dos toneladas",
+    "Carrocería baja y acceso trasero menos cómodo que un SUV"
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Conducción deportiva",
+    "Uso diario de gran turismo"
+  ],
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Blanco Arkona",
+      "hex": "#F2F1EE"
+    },
+    {
+      "name": "Azul Ascari",
+      "hex": "#25486A"
+    },
+    {
+      "name": "Gris Daytona",
+      "hex": "#56585D"
+    },
+    {
+      "name": "Plata Florete",
+      "hex": "#B7BABB"
+    },
+    {
+      "name": "Gris Kemora",
+      "hex": "#68727B"
+    },
+    {
+      "name": "Negro Mito",
+      "hex": "#202125"
+    },
+    {
+      "name": "Rojo Progresivo",
+      "hex": "#A9292D"
+    }
+  ],
+  "trims": [
+    {
+      "name": "S e-tron GT",
+      "price": "130.280 €",
+      "priceValue": 130280,
+      "battery": "97 kWh útiles",
+      "batteryType": "NMC",
+      "power": "591 CV (680 CV Launch Control)",
+      "range": "564–608 km WLTP",
+      "rangeValue": 608,
+      "accel": "3,4 s (Launch Control)",
+      "weightKg": 2310,
+      "charging": "320 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 405,
+      "frunkText": "77 L"
+    }
+  ],
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama y datos técnicos contrastados.",
+    "sources": [
+      "https://www.audi.es/es/modelos/e-tron-gt/s-e-tron-gt/",
+      "https://www.audi.es/es/electromovilidad/preguntas-frecuentes/autonomia/",
+      "https://www.audi.es/es/servicios-cliente/garantias/",
+      "https://www.audi.com/en/media-releases/the-new-audi-e-tron-gtan-electrifying-masterpiece-16054",
+      "https://www.audi.com/en/media-releases/audis-most-powerful-production-vehicle-the-new-rs-e-tron-gt-performance-16222",
+      "https://www.audi.com/en/media-releases/entering-the-premium-class-audi-e-tron-gt-quattro-combines-emotional-design-performance-and-comfort-16660",
+      "https://uploads.audi.com/system/production/car_motorizations/1391/file_en/086ccaba000dff5b2356c64762667387000f86a3/eTD-Audi-S_e-tron-GT-435kW_261001.pdf",
+      "https://www.carwow.es/audi/e-tron-gt/colores",
+      "https://emea-dam.audi.com/adobe/assets/urn%3Aaaid%3Aaem%3Aeb729582-158d-452a-b620-e581937df326/original/as/Tarif-e-tron-GT-MY26-15052025.pdf"
+    ]
+  },
+  "technicalNotes": "PVP oficial Audi España sin ayudas ni financiación. Autonomía homologada según FAQ España de 1/6/2026. Ficha alemana más reciente ofrece rango ligeramente diferente; se conserva dato español. Aceleración Launch Control; sin Launch Control 3,6 s. Peso sin conductor, dimensiones según suspensión. Química NMC acreditada por comunicado de la familia GT.",
+  "sources": [
+    "https://www.audi.es/es/modelos/e-tron-gt/s-e-tron-gt/",
+    "https://www.audi.es/es/electromovilidad/preguntas-frecuentes/autonomia/",
+    "https://www.audi.es/es/servicios-cliente/garantias/",
+    "https://www.audi.com/en/media-releases/the-new-audi-e-tron-gtan-electrifying-masterpiece-16054",
+    "https://www.audi.com/en/media-releases/audis-most-powerful-production-vehicle-the-new-rs-e-tron-gt-performance-16222",
+    "https://www.audi.com/en/media-releases/entering-the-premium-class-audi-e-tron-gt-quattro-combines-emotional-design-performance-and-comfort-16660",
+    "https://uploads.audi.com/system/production/car_motorizations/1391/file_en/086ccaba000dff5b2356c64762667387000f86a3/eTD-Audi-S_e-tron-GT-435kW_261001.pdf",
+    "https://www.carwow.es/audi/e-tron-gt/colores",
+    "https://emea-dam.audi.com/adobe/assets/urn%3Aaaid%3Aaem%3Aeb729582-158d-452a-b620-e581937df326/original/as/Tarif-e-tron-GT-MY26-15052025.pdf"
+  ],
+  "images": [
+    "img/cars/audi-s-e-tron-gt/audi_s_e_tron_gt_01.webp",
+    "img/cars/audi-s-e-tron-gt/audi_s_e_tron_gt_02.webp",
+    "img/cars/audi-s-e-tron-gt/audi_s_e_tron_gt_03.webp",
+    "img/cars/audi-s-e-tron-gt/audi_s_e_tron_gt_04.webp",
+    "img/cars/audi-s-e-tron-gt/audi_s_e_tron_gt_05.webp",
+    "img/cars/audi-s-e-tron-gt/audi_s_e_tron_gt_06.webp",
+    "img/cars/audi-s-e-tron-gt/audi_s_e_tron_gt_07.webp",
+    "img/cars/audi-s-e-tron-gt/audi_s_e_tron_gt_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Audi S e-tron GT — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Audi%20S%20e-tron%20GT%20prueba",
+      "thumb": "img/cars/audi-s-e-tron-gt/audi_s_e_tron_gt_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/audi-s-e-tron-gt/audi_s_e_tron_gt_01.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-s-e-tron-gt-124730",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-s-e-tron-gt-124730",
+      "note": "Audi S e-tron GT · A242619 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-s-e-tron-gt/audi_s_e_tron_gt_02.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-s-e-tron-gt-124726",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-s-e-tron-gt-124726",
+      "note": "Audi S e-tron GT · A242615 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-s-e-tron-gt/audi_s_e_tron_gt_03.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-s-e-tron-gt-124728",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-s-e-tron-gt-124728",
+      "note": "Audi S e-tron GT · A242617 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-s-e-tron-gt/audi_s_e_tron_gt_04.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-e-tron-gt-quattro-124741",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-e-tron-gt-quattro-124741",
+      "note": "Audi S e-tron GT · A242630 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-s-e-tron-gt/audi_s_e_tron_gt_05.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-e-tron-gt-quattro-124735",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-e-tron-gt-quattro-124735",
+      "note": "Audi S e-tron GT · A242624 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-s-e-tron-gt/audi_s_e_tron_gt_06.webp",
+      "source": "https://www.audi.com/en/photos/detail/audi-s-e-tron-gt-124725",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/photos/detail/audi-s-e-tron-gt-124725",
+      "note": "Audi S e-tron GT · A242614 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-s-e-tron-gt/audi_s_e_tron_gt_07.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-s-e-tron-gt-124733",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-s-e-tron-gt-124733",
+      "note": "Audi S e-tron GT · A242622 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-s-e-tron-gt/audi_s_e_tron_gt_08.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-s-e-tron-gt-126304",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-s-e-tron-gt-126304",
+      "note": "Audi S e-tron GT · A244152 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    }
+  ]
+}
 ];

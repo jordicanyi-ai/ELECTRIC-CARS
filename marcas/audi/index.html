@@ -43,7 +43,7 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
 <div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Alemania</strong></div><div class="brand-fact"><small>Fundación</small><strong>1909</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>Audi AG · Grupo Volkswagen</strong></div></div>
 <section class="brand-section"><h2>Sobre Audi</h2><p>Audi combina ingeniería alemana y una larga tradición en competición y tecnología quattro. Su gama eléctrica e-tron utiliza plataformas desarrolladas dentro del Grupo Volkswagen.</p><h2>Grupo y alianzas</h2><p>Forma parte del Grupo Volkswagen y comparte desarrollo de plataformas y tecnología con otras marcas del grupo.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de Audi</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de la marca" loading="lazy" src="/comparador/?marca=Audi&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=Audi">Ver y comparar todos los Audi</a></section></main>
-<script src="/data/cars.js?v=20261225-audi-q4"></script><script>
+<script src="/data/cars.js?v=20261225-audi-gt"></script><script>
 const name="Audi";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";
