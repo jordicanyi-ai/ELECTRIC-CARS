@@ -43,7 +43,7 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
 <div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Suecia</strong></div><div class="brand-fact"><small>Fundación</small><strong>2017</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>Geely</strong></div></div>
 <section class="brand-section"><h2>Sobre Polestar</h2><p>Polestar es una marca sueca especializada en vehículos eléctricos.</p><h2>Grupo y alianzas</h2><p>Polestar está vinculada a Geely y colabora con Volvo Cars en su red de servicio.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de Polestar</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de Polestar" loading="lazy" src="/comparador/?marca=Polestar&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=Polestar">Ver y comparar todos los Polestar</a></section></main>
-<script src="/data/cars.js?v=20261225-polestar-tarifa"></script><script>
+<script src="/data/cars.js?v=20261225-polestar-3-5"></script><script>
 const name="Polestar";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";

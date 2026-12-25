@@ -52363,4 +52363,517 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 233,
+  "brand": "Polestar",
+  "model": "3",
+  "type": "SUV grande",
+  "launchYear": 2024,
+  "seats": 5,
+  "priceMin": 81900,
+  "priceMax": 110300,
+  "priceText": "81.900–110.300 €",
+  "rangeText": "601–647 km",
+  "minRangeVal": 601,
+  "maxRangeVal": 647,
+  "batteryText": "92–106 kWh",
+  "batteryType": "NMC",
+  "powerText": "333–680 CV",
+  "trunk": 434,
+  "trunkText": "434 L (hasta respaldos) · 547 L hasta techo",
+  "frunkText": "23,8 L",
+  "weightKg": 2315,
+  "weightText": "2315–2605 kg (en vacío)",
+  "acceleration": "3,9–6,5 s",
+  "dimensions": "4,900 × 1,968 × 1,614–1,622 m",
+  "charging": "310–350 kW CC · 11 kW CA",
+  "description": "El Polestar 3 es un SUV eléctrico premium de cinco plazas. La gama de año modelo 2027 incorpora una arquitectura de 800 V, nuevas baterías y motores, con versiones de propulsión trasera y tracción total. La versión Dual motor homologa 647 km WLTP.",
+  "highlights": [
+    "Autonomía de 601–647 km WLTP.",
+    "Arquitectura de 800 V y carga de 310–350 kW CC.",
+    "Maletero de 434 L hasta respaldos y 23,8 L delante.",
+    "Versión Performance de 680 CV y suspensión neumática activa."
+  ],
+  "considerations": [
+    "Anchura cercana a dos metros y peso superior a 2.300 kg.",
+    "Precio elevado y potente infraestructura de carga necesaria para alcanzar la potencia máxima.",
+    "La suspensión neumática es opcional en Dual motor y de serie en Performance."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes largos",
+    "SUV premium"
+  ],
+  "trims": [
+    {
+      "name": "Rear motor",
+      "price": "81.900 €",
+      "priceValue": 81900,
+      "battery": "92 kWh",
+      "batteryType": "NMC",
+      "power": "245 kW (333 CV)",
+      "range": "603 km WLTP",
+      "rangeValue": 603,
+      "weightKg": 2315,
+      "accel": "6,5 s",
+      "charging": "310 kW CC / 11 kW CA",
+      "trunk": 434,
+      "frunkText": "23,8 L",
+      "traction": "Tracción trasera",
+      "source": "https://www.polestar.com/es/polestar-3/specifications/"
+    },
+    {
+      "name": "Dual motor",
+      "price": "91.900 €",
+      "priceValue": 91900,
+      "battery": "106 kWh",
+      "batteryType": "NMC",
+      "power": "400 kW (544 CV)",
+      "range": "647 km WLTP",
+      "rangeValue": 647,
+      "weightKg": 2490,
+      "accel": "4,7 s",
+      "charging": "350 kW CC / 11 kW CA",
+      "trunk": 434,
+      "frunkText": "23,8 L",
+      "traction": "Tracción total",
+      "source": "https://www.polestar.com/es/polestar-3/specifications/"
+    },
+    {
+      "name": "Performance",
+      "price": "110.300 €",
+      "priceValue": 110300,
+      "battery": "106 kWh",
+      "batteryType": "NMC",
+      "power": "500 kW (680 CV)",
+      "range": "601 km WLTP",
+      "rangeValue": 601,
+      "weightKg": 2525,
+      "accel": "3,9 s",
+      "charging": "350 kW CC / 11 kW CA",
+      "trunk": 434,
+      "frunkText": "23,8 L",
+      "traction": "Tracción total",
+      "source": "https://www.polestar.com/es/polestar-3/specifications/"
+    }
+  ],
+  "images": [
+    "img/cars/polestar-3/polestar_3_01.webp",
+    "img/cars/polestar-3/polestar_3_02.webp",
+    "img/cars/polestar-3/polestar_3_03.webp",
+    "img/cars/polestar-3/polestar_3_04.webp",
+    "img/cars/polestar-3/polestar_3_05.webp",
+    "img/cars/polestar-3/polestar_3_06.webp",
+    "img/cars/polestar-3/polestar_3_07.webp",
+    "img/cars/polestar-3/polestar_3_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "name": "polestar_3_01.webp",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250527-1293-v006-1-dot-jpg-3332228",
+      "author": "Polestar",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250527-1293-v006-1-dot-jpg-3332228",
+      "path": "/img/cars/polestar-3/polestar_3_01.webp",
+      "note": "Polestar 3, fotografía oficial de la gama. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "polestar_3_02.webp",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250526-1103-v006-dot-jpg-3332235",
+      "author": "Polestar",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250526-1103-v006-dot-jpg-3332235",
+      "path": "/img/cars/polestar-3/polestar_3_02.webp",
+      "note": "Polestar 3, fotografía oficial de la gama. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "polestar_3_03.webp",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250527-1219-v003-1-dot-jpg-3332239",
+      "author": "Polestar",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250527-1219-v003-1-dot-jpg-3332239",
+      "path": "/img/cars/polestar-3/polestar_3_03.webp",
+      "note": "Polestar 3, fotografía oficial de la gama. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "polestar_3_04.webp",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar-240919-4641-v004-1-dot-jpg-3332230",
+      "author": "Polestar",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar-240919-4641-v004-1-dot-jpg-3332230",
+      "path": "/img/cars/polestar-3/polestar_3_04.webp",
+      "note": "Polestar 3, fotografía oficial de la gama. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "polestar_3_05.webp",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar-240919-4824-my26-v001-dot-jpeg-3332231",
+      "author": "Polestar",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar-240919-4824-my26-v001-dot-jpeg-3332231",
+      "path": "/img/cars/polestar-3/polestar_3_05.webp",
+      "note": "Polestar 3, fotografía oficial de la gama. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "polestar_3_06.webp",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar-240919-4737-v001-1-dot-jpg-3332234",
+      "author": "Polestar",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar-240919-4737-v001-1-dot-jpg-3332234",
+      "path": "/img/cars/polestar-3/polestar_3_06.webp",
+      "note": "Polestar 3, fotografía oficial de la gama. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "polestar_3_07.webp",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250526-1136-v002-1-dot-jpg-3332237",
+      "author": "Polestar",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250526-1136-v002-1-dot-jpg-3332237",
+      "path": "/img/cars/polestar-3/polestar_3_07.webp",
+      "note": "Polestar 3, fotografía oficial de la gama. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "polestar_3_08.webp",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250527-1251-v004-dot-jpg-3332240",
+      "author": "Polestar",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250527-1251-v004-dot-jpg-3332240",
+      "path": "/img/cars/polestar-3/polestar_3_08.webp",
+      "note": "Polestar 3, fotografía oficial de la gama. Redimensionada y convertida a WEBP sin recorte."
+    }
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar-250527-1293-v006-1-dot-jpg-3332228",
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar-250526-1103-v006-dot-jpg-3332235",
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar-250527-1219-v003-1-dot-jpg-3332239",
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar-240919-4641-v004-1-dot-jpg-3332230",
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar-240919-4824-my26-v001-dot-jpeg-3332231",
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar-240919-4737-v001-1-dot-jpg-3332234",
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar-250526-1136-v002-1-dot-jpg-3332237",
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar-250527-1251-v004-dot-jpg-3332240"
+  ],
+  "colors": [
+    {
+      "name": "Magnesium",
+      "hex": "#BCC1C2"
+    },
+    {
+      "name": "Midnight",
+      "hex": "#2F3A4B"
+    },
+    {
+      "name": "Storm",
+      "hex": "#747B82"
+    },
+    {
+      "name": "Space",
+      "hex": "#242528"
+    },
+    {
+      "name": "Snow",
+      "hex": "#F1F1EE"
+    },
+    {
+      "name": "Krypton",
+      "hex": "#70786B"
+    }
+  ],
+  "colorSources": [
+    "https://www.polestar.com/dato-assets/11286/1778242070-polestar-3_brochure_fleet_my27_20260508.pdf",
+    "https://www.polestar.com/es/configure/polestar-3"
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Polestar+3+prueba",
+      "thumb": "img/cars/polestar-3/polestar_3_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "group": "Geely",
+    "relation": "Marca sueca vinculada al grupo Geely",
+    "note": "Colaboración con Volvo Cars.",
+    "logo": "img/brands/polestar.svg"
+  },
+  "countryOrigin": "Suecia",
+  "automotiveGroup": "Geely",
+  "brandUrl": "https://www.polestar.com/es/polestar-3/specifications/",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie al contado, IVA incluido, sin ayudas ni financiación.",
+    "source": "https://www.polestar.com/es/polestar-3/specifications/"
+  },
+  "chargingInfo": {
+    "dcMax": "350 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 22 min",
+    "connector": "CCS2",
+    "v2l": null
+  },
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %",
+    "corrosion": "12 años"
+  },
+  "sources": [
+    "https://www.polestar.com/es/polestar-3/specifications/",
+    "https://www.polestar.com/dato-assets/11286/1772704325-polestar-3_carbon-footprint_summary_260304.pdf"
+  ],
+  "technicalNotes": "MY27 oficial España; 434 L hasta respaldos, 547 L hasta techo, 1.361 L abatidos. Capacidad y pesos según ficha española. El valor de 597 L pertenece a otra definición anterior.",
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama y datos técnicos MY27 verificados.",
+    "source": "https://www.polestar.com/es/polestar-3/specifications/"
+  }
+},
+{
+  "id": 234,
+  "brand": "Polestar",
+  "model": "5",
+  "type": "Berlina",
+  "launchYear": 2026,
+  "seats": 5,
+  "priceMin": 121900,
+  "priceMax": 145300,
+  "priceText": "121.900–145.300 €",
+  "rangeText": "558–678 km (prev.)",
+  "minRangeVal": null,
+  "maxRangeVal": null,
+  "batteryText": "112 kWh",
+  "batteryType": "NMC",
+  "powerText": "748–884 CV",
+  "trunk": 365,
+  "trunkText": "365 L",
+  "frunkText": "62 L",
+  "weightKg": 2500,
+  "weightText": "2500 kg",
+  "acceleration": "3,2–3,9 s",
+  "dimensions": "5,087 × 1,979 × 1,419–1,425 m",
+  "charging": "350 kW CC · 11 kW CA",
+  "description": "El Polestar 5 es un gran turismo eléctrico de cinco plazas, construido sobre una arquitectura de aluminio específica de la marca. Se ofrece con dos versiones de tracción total, batería NMC de 112 kWh y sistema de 800 V. La autonomía indicada está pendiente de homologación definitiva.",
+  "highlights": [
+    "748–884 CV y tracción total.",
+    "Batería NMC de 112 kWh con carga de 350 kW CC.",
+    "Arquitectura de aluminio y 800 V.",
+    "365 L de maletero trasero y 62 L en el delantero."
+  ],
+  "considerations": [
+    "Autonomía WLTP pendiente de homologación definitiva.",
+    "Precio superior a 120.000 € y peso de 2.500 kg.",
+    "Longitud de 5,087 m y retrovisor interior digital sin luneta trasera."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Gran turismo",
+    "Conducción deportiva"
+  ],
+  "trims": [
+    {
+      "name": "Dual motor",
+      "price": "121.900 €",
+      "priceValue": 121900,
+      "battery": "112 kWh",
+      "batteryType": "NMC",
+      "power": "550 kW (748 CV)",
+      "range": "678 km (objetivo WLTP)",
+      "rangeValue": null,
+      "weightKg": 2500,
+      "accel": "3,9 s",
+      "charging": "350 kW CC / 11 kW CA",
+      "trunk": 365,
+      "frunkText": "62 L",
+      "traction": "Tracción total",
+      "source": "https://www.polestar.com/es/polestar-5/specifications/"
+    },
+    {
+      "name": "Performance",
+      "price": "145.300 €",
+      "priceValue": 145300,
+      "battery": "112 kWh",
+      "batteryType": "NMC",
+      "power": "650 kW (884 CV)",
+      "range": "558 km (objetivo WLTP)",
+      "rangeValue": null,
+      "weightKg": 2500,
+      "accel": "3,2 s",
+      "charging": "350 kW CC / 11 kW CA",
+      "trunk": 365,
+      "frunkText": "62 L",
+      "traction": "Tracción total",
+      "source": "https://www.polestar.com/es/polestar-5/specifications/"
+    }
+  ],
+  "images": [
+    "img/cars/polestar-5/polestar_5_01.webp",
+    "img/cars/polestar-5/polestar_5_02.webp",
+    "img/cars/polestar-5/polestar_5_03.webp",
+    "img/cars/polestar-5/polestar_5_04.webp",
+    "img/cars/polestar-5/polestar_5_05.webp",
+    "img/cars/polestar-5/polestar_5_06.webp",
+    "img/cars/polestar-5/polestar_5_07.webp",
+    "img/cars/polestar-5/polestar_5_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "name": "polestar_5_01.webp",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250507-5400-v002-punktum-tif-3314151",
+      "author": "Polestar",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250507-5400-v002-punktum-tif-3314151",
+      "path": "/img/cars/polestar-5/polestar_5_01.webp",
+      "note": "Polestar 5, fotografía oficial de la gama. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "polestar_5_02.webp",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250512-0254-v001-punktum-tif-3314148",
+      "author": "Polestar",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250512-0254-v001-punktum-tif-3314148",
+      "path": "/img/cars/polestar-5/polestar_5_02.webp",
+      "note": "Polestar 5, fotografía oficial de la gama. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "polestar_5_03.webp",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250513-0695-v002-punktum-tif-3314144",
+      "author": "Polestar",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250513-0695-v002-punktum-tif-3314144",
+      "path": "/img/cars/polestar-5/polestar_5_03.webp",
+      "note": "Polestar 5, fotografía oficial de la gama. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "polestar_5_04.webp",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250514-0024-v002-1-punktum-jpg-3314143",
+      "author": "STEFAN ISAKSSON",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250514-0024-v002-1-punktum-jpg-3314143",
+      "path": "/img/cars/polestar-5/polestar_5_04.webp",
+      "note": "Polestar 5, fotografía oficial de la gama. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "polestar_5_05.webp",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250515-0272-v002-1-punktum-jpg-3314140",
+      "author": "STEFAN ISAKSSON",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250515-0272-v002-1-punktum-jpg-3314140",
+      "path": "/img/cars/polestar-5/polestar_5_05.webp",
+      "note": "Polestar 5, fotografía oficial de la gama. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "polestar_5_06.webp",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250515-0206-v002-1-punktum-jpg-3314142",
+      "author": "STEFAN ISAKSSON",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250515-0206-v002-1-punktum-jpg-3314142",
+      "path": "/img/cars/polestar-5/polestar_5_06.webp",
+      "note": "Polestar 5, fotografía oficial de la gama. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "polestar_5_07.webp",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250512-0363-v001-punktum-tif-3314147",
+      "author": "Polestar",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar-250512-0363-v001-punktum-tif-3314147",
+      "path": "/img/cars/polestar-5/polestar_5_07.webp",
+      "note": "Polestar 5, fotografía oficial de la gama. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "polestar_5_08.webp",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar-241118-4042-16-9-v005-punktum-tif-3314152",
+      "author": "Polestar",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar-241118-4042-16-9-v005-punktum-tif-3314152",
+      "path": "/img/cars/polestar-5/polestar_5_08.webp",
+      "note": "Polestar 5, fotografía oficial de la gama. Redimensionada y convertida a WEBP sin recorte."
+    }
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar-250507-5400-v002-punktum-tif-3314151",
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar-250512-0254-v001-punktum-tif-3314148",
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar-250513-0695-v002-punktum-tif-3314144",
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar-250514-0024-v002-1-punktum-jpg-3314143",
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar-250515-0272-v002-1-punktum-jpg-3314140",
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar-250515-0206-v002-1-punktum-jpg-3314142",
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar-250512-0363-v001-punktum-tif-3314147",
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar-241118-4042-16-9-v005-punktum-tif-3314152"
+  ],
+  "colors": [
+    {
+      "name": "Storm Matte",
+      "hex": "#797D80"
+    },
+    {
+      "name": "Magnesium Matte",
+      "hex": "#BFC2C3"
+    },
+    {
+      "name": "Snow",
+      "hex": "#F1F1EE"
+    },
+    {
+      "name": "Space",
+      "hex": "#242528"
+    },
+    {
+      "name": "Storm",
+      "hex": "#747B82"
+    },
+    {
+      "name": "Magnesium",
+      "hex": "#BCC1C2"
+    }
+  ],
+  "colorSources": [
+    "https://www.polestar.com/es/polestar-5/",
+    "https://www.polestar.com/es/configure/polestar-5"
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Polestar+5+prueba",
+      "thumb": "img/cars/polestar-5/polestar_5_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "group": "Geely",
+    "relation": "Marca sueca vinculada al grupo Geely",
+    "note": "Colaboración con Volvo Cars.",
+    "logo": "img/brands/polestar.svg"
+  },
+  "countryOrigin": "Suecia",
+  "automotiveGroup": "Geely",
+  "brandUrl": "https://www.polestar.com/es/polestar-5/specifications/",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie al contado, IVA incluido, sin ayudas ni financiación.",
+    "source": "https://www.polestar.com/es/polestar-5/specifications/"
+  },
+  "chargingInfo": {
+    "dcMax": "350 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 22 min",
+    "connector": "CCS2",
+    "v2l": null
+  },
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %",
+    "corrosion": "12 años"
+  },
+  "sources": [
+    "https://www.polestar.com/es/polestar-5/specifications/",
+    "https://www.polestar.com/es/support/polestar-5/",
+    "https://www.polestar.com/es/stock-cars/polestar-5/"
+  ],
+  "technicalNotes": "Oferta de compra y stock publicados en España. El fabricante indica objetivos WLTP 678/558 km sujetos a certificación final; excluir valores numéricos de autonomía de ranking. Masa, potencia y prestaciones publicadas por fabricante.",
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Autonomía pendiente de homologación definitiva. PVP y demás especificaciones publicados por fabricante.",
+    "source": "https://www.polestar.com/es/polestar-5/specifications/"
+  }
+}
 ];
