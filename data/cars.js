@@ -2772,7 +2772,7 @@ const carsData = [
     "warranty": {
       "vehicle": "7 años / 150.000 km",
       "battery": "7 años / 150.000 km",
-      "capacity": "Consultar condiciones MG"
+      "capacity": "70 % mínimo"
     },
     "priceInfo": {
       "includesVat": true,
@@ -2886,8 +2886,9 @@ const carsData = [
     "brandUrl": "https://www.mgmotor.es/",
     "dataStatus": {
       "checkedAt": "23/12/2026",
-      "status": "Tres PVP verificados; autonomía, peso, química LFP, batería útil, potencia y carga según catálogo oficial. Maletero mide hasta techo e incluye 98 L bajo suelo. Colores vigentes y galería pendientes de sincronización, umbral garantía pendiente.",
+      "status": "Tres PVP verificados; autonomía, peso, química LFP, batería útil, potencia y carga según catálogo oficial. Maletero mide hasta techo e incluye 98 L bajo suelo. Umbral de garantía 70 % confirmado el 25/12/2026; colores y galería pendientes de sincronización.",
       "sources": [
+      "https://cdn.mgmotor.eu/files/Pol%C3%ADtica-de-garant%C3%ADas-de-MG-para-veh%C3%ADculos-matriculados-a-partir-del-1-de-enero-de_2022.pdf",
         "https://www.mgmotor.es/configurator/mg4-urban",
         "https://www.mgmotor.es/model/mg4-urban",
         "https://cdn.mgmotor.eu/files/Cata%CC%81logo_MG4-Urban_ES.pdf#page=34",
@@ -2946,7 +2947,7 @@ const carsData = [
     "warranty": {
       "vehicle": "7 años / 150.000 km",
       "battery": "7 años / 150.000 km",
-      "capacity": "Consultar porcentaje mínimo y condiciones de garantía de batería"
+      "capacity": "70 % mínimo"
     },
     "priceInfo": {
       "includesVat": true,
@@ -3057,8 +3058,9 @@ const carsData = [
     "brandUrl": "https://www.mgmotor.es/model/mg4",
     "dataStatus": {
       "checkedAt": "23/12/2026",
-      "status": "PVP actual de concesionario oficial, autonomías, peso, química, capacidad útil y carga del catálogo español. Umbral de capacidad de garantía pendiente; galería pendiente.",
+      "status": "PVP actual de concesionario oficial, autonomías, peso, química, capacidad útil y carga del catálogo español. Umbral de garantía 70 % confirmado el 25/12/2026; galería pendiente.",
       "sources": [
+      "https://cdn.mgmotor.eu/files/Pol%C3%ADtica-de-garant%C3%ADas-de-MG-para-veh%C3%ADculos-matriculados-a-partir-del-1-de-enero-de_2022.pdf",
         "https://www.mgmotor.es/model/mg4",
         "https://cdn.mgmotor.eu/files/MG4-MY26-ES.pdf#page=19",
         "https://www.grupodelasheras.com/coches/nuevos/mg/mg4/electrico/64kwh-premium/2026/1000495243/"
@@ -39282,6 +39284,692 @@ const carsData = [
       "license": "Material de prensa para uso editorial",
       "licenseUrl": "https://media.aionauto.co.uk/en/aion-v.html#sectionImages",
       "note": "Vista exterior. Convertida a WebP sin recortes."
+    }
+  ]
+}
+,
+{
+  "id": 186,
+  "model": "MGS5 EV",
+  "type": "SUV",
+  "launchYear": 2025,
+  "trims": [
+    {
+      "name": "Comfort 49 kWh",
+      "price": "33.340 €",
+      "priceValue": 33340,
+      "battery": "49 kWh (47,1 útiles)",
+      "batteryType": "LFP",
+      "power": "170 CV (125 kW)",
+      "range": "340 km WLTP",
+      "rangeValue": 340,
+      "accel": "8,0 s",
+      "weightKg": 1635,
+      "weightText": "1635 kg",
+      "charging": "120 kW CC / 7 kW CA · 24 min",
+      "trunk": 453,
+      "frunkText": "No",
+      "seats": 5
+    },
+    {
+      "name": "Comfort 64 kWh",
+      "price": "36.840 €",
+      "priceValue": 36840,
+      "battery": "64 kWh (62,1 útiles)",
+      "batteryType": "NMC",
+      "power": "231 CV (170 kW)",
+      "range": "480 km WLTP",
+      "rangeValue": 480,
+      "accel": "6,3 s",
+      "weightKg": 1680,
+      "weightText": "1680 kg",
+      "charging": "139 kW CC / 11 kW CA · 28 min",
+      "trunk": 453,
+      "frunkText": "No",
+      "seats": 5
+    },
+    {
+      "name": "Luxury 64 kWh",
+      "price": "38.990 €",
+      "priceValue": 38990,
+      "battery": "64 kWh (62,1 útiles)",
+      "batteryType": "NMC",
+      "power": "231 CV (170 kW)",
+      "range": "465 km WLTP",
+      "rangeValue": 465,
+      "accel": "6,3 s",
+      "weightKg": 1725,
+      "weightText": "1725 kg",
+      "charging": "139 kW CC / 11 kW CA · 28 min",
+      "trunk": 453,
+      "frunkText": "No",
+      "seats": 5
+    }
+  ],
+  "batteryText": "49–64 kWh",
+  "batteryType": "LFP / NMC según versión",
+  "powerText": "170–231 CV",
+  "trunk": 453,
+  "frunkText": "No",
+  "seats": 5,
+  "acceleration": "6,3–8,0 s",
+  "dimensions": "4,476 × 1,849 × 1,621–1,633 m",
+  "charging": "120–139 kW CC · 7–11 kW CA",
+  "weightText": "1.635–1.725 kg (en vacío)",
+  "description": "El MGS5 EV es un SUV compacto de cinco plazas con motor trasero, basado en la plataforma MSP. Se ofrece con dos baterías y tres versiones, desde la Comfort de 49 kWh hasta la Luxury de 64 kWh.",
+  "highlights": [
+    "Hasta 480 km WLTP en Comfort 64 kWh.",
+    "Maletero de 453 L y cinco plazas.",
+    "Carga del 10 al 80 % en 24–28 min.",
+    "V2L de serie y bomba de calor en Luxury."
+  ],
+  "considerations": [
+    "La versión de acceso homologa 340 km WLTP.",
+    "Bomba de calor exclusiva de Luxury.",
+    "No dispone de maletero delantero."
+  ],
+  "idealFor": [
+    "Familias",
+    "Uso diario",
+    "Viajes"
+  ],
+  "colors": [
+    {
+      "name": "Dover White",
+      "hex": "#F2F1EE"
+    },
+    {
+      "name": "Camden Grey",
+      "hex": "#666B70"
+    },
+    {
+      "name": "Piccadilly Blue",
+      "hex": "#386B8D"
+    },
+    {
+      "name": "Cosmic Silver",
+      "hex": "#BFC3C6"
+    },
+    {
+      "name": "Diamond Red",
+      "hex": "#B6283C"
+    },
+    {
+      "name": "Abington Black",
+      "hex": "#222326"
+    }
+  ],
+  "chargingInfo": {
+    "dcMax": "120–139 kW",
+    "acMax": "7–11 kW",
+    "fastChargeText": "10–80 % en 24–28 min",
+    "connector": "CCS2",
+    "v2l": true
+  },
+  "brandUrl": "https://www.mgmotor.es/model/mgs5",
+  "sources": [
+    "https://cdn.mgmotor.eu/files/ES_Brochure_MGS5EV_2026-12-24.pdf",
+    "https://www.grupodelasheras.com/mg/",
+    "https://www.km77.com/coches/mg/mgs5/2025/estandar/estandar/mgs5-170-cv-49-kwh/datos",
+    "https://www.km77.com/coches/mg/mgs5/2025/estandar/estandar/mgs5-231-cv-64-kwh/datos",
+    "https://www.km77.com/coches/mg/mgs5/2025/estandar/estandar/mgs5-luxury-64-kwh/datos",
+    "https://www.mgmotor.es/model/mgs5",
+    "https://cdn.mgmotor.eu/files/Pol%C3%ADtica-de-garant%C3%ADas-de-MG-para-veh%C3%ADculos-matriculados-a-partir-del-1-de-enero-de_2022.pdf",
+    "https://news.mgmotor.eu/es/image-bank/mgs5-ev/"
+  ],
+  "brand": "MG",
+  "brandInfo": {
+    "logo": "img/brands/mg.svg",
+    "group": "SAIC Motor",
+    "relation": "Marca del grupo",
+    "note": "MG Motor pertenece a SAIC Motor."
+  },
+  "priceMin": 33340,
+  "priceMax": 38990,
+  "priceText": "33.340–38.990 € (ref. PVP)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Referencia de PVP con IVA, sin descuentos, financiación ni ayudas."
+  },
+  "minRangeVal": 340,
+  "maxRangeVal": 480,
+  "rangeText": "340–480 km",
+  "weightKg": 1635,
+  "warranty": {
+    "vehicle": "7 años / 150.000 km",
+    "battery": "7 años / 150.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Catálogo ES, PVP base confirmado concesionario oficial; resto tarifa 09/2026 sin descuento oficial 4.125 €. Velocidad máxima en catálogo discrepa con km77, no mostrada. Fotos de prensa."
+  },
+  "images": [
+    "img/cars/mg-mgs5-ev/mg_mgs5_ev_01.webp",
+    "img/cars/mg-mgs5-ev/mg_mgs5_ev_02.webp",
+    "img/cars/mg-mgs5-ev/mg_mgs5_ev_03.webp",
+    "img/cars/mg-mgs5-ev/mg_mgs5_ev_04.webp",
+    "img/cars/mg-mgs5-ev/mg_mgs5_ev_05.webp",
+    "img/cars/mg-mgs5-ev/mg_mgs5_ev_06.webp",
+    "img/cars/mg-mgs5-ev/mg_mgs5_ev_07.webp",
+    "img/cars/mg-mgs5-ev/mg_mgs5_ev_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mg-mgs5-ev/mg_mgs5_ev_01.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2025/05/Right-front-45-degrees.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/mgs5-ev/",
+      "note": "Right-front-45-degrees.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mg-mgs5-ev/mg_mgs5_ev_02.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2025/05/Front-car-side.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/mgs5-ev/",
+      "note": "Front-car-side.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mg-mgs5-ev/mg_mgs5_ev_03.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2025/05/45-degrees-at-the-rear-of-the-car.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/mgs5-ev/",
+      "note": "45-degrees-at-the-rear-of-the-car.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mg-mgs5-ev/mg_mgs5_ev_04.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2025/05/Grand-interior-decor.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/mgs5-ev/",
+      "note": "Grand-interior-decor.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mg-mgs5-ev/mg_mgs5_ev_05.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2025/05/Front-seat-space.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/mgs5-ev/",
+      "note": "Front-seat-space.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mg-mgs5-ev/mg_mgs5_ev_06.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2025/05/Rear-seat1.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/mgs5-ev/",
+      "note": "Rear-seat1.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mg-mgs5-ev/mg_mgs5_ev_07.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2025/05/trunk1.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/mgs5-ev/",
+      "note": "trunk1.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mg-mgs5-ev/mg_mgs5_ev_08.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2025/05/Front-end-of-the-car.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/mgs5-ev/",
+      "note": "Front-end-of-the-car.jpg. Convertida a WebP sin recortes."
+    }
+  ],
+  "videos": [
+    {
+      "title": "MG MGS5 EV: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=MG%20MGS5%20EV%20prueba",
+      "thumb": "img/cars/mg-mgs5-ev/mg_mgs5_ev_01.webp"
+    }
+  ]
+},
+{
+  "id": 187,
+  "model": "MGS6 EV",
+  "type": "SUV",
+  "launchYear": 2026,
+  "trims": [
+    {
+      "name": "Luxury 77 kWh",
+      "price": "45.990 €",
+      "priceValue": 45990,
+      "battery": "77 kWh (74,3 útiles)",
+      "batteryType": "NMC",
+      "power": "244 CV (180 kW)",
+      "range": "530 km WLTP",
+      "rangeValue": 530,
+      "accel": "7,3 s",
+      "weightKg": 1908,
+      "weightText": "1908 kg",
+      "charging": "144 kW CC / 11 kW CA",
+      "trunk": 674,
+      "frunkText": "124 L",
+      "seats": 5
+    },
+    {
+      "name": "Luxury Dual Motor 77 kWh",
+      "price": "48.990 €",
+      "priceValue": 48990,
+      "battery": "77 kWh (74,3 útiles)",
+      "batteryType": "NMC",
+      "power": "361 CV (266 kW)",
+      "range": "485 km WLTP",
+      "rangeValue": 485,
+      "accel": "5,1 s",
+      "weightKg": 2005,
+      "weightText": "2005 kg",
+      "charging": "144 kW CC / 11 kW CA",
+      "trunk": 674,
+      "frunkText": "102 L",
+      "seats": 5
+    }
+  ],
+  "batteryText": "77 kWh",
+  "batteryType": "NMC",
+  "powerText": "244–361 CV",
+  "trunk": 674,
+  "frunkText": "102–124 L",
+  "seats": 5,
+  "acceleration": "5,1–7,3 s",
+  "dimensions": "4,708 × 1,912 × 1,672 m",
+  "charging": "144 kW CC · 11 kW CA",
+  "weightText": "1.908–2.005 kg (en vacío)",
+  "description": "El MGS6 EV es un SUV eléctrico familiar de 4,71 metros y cinco plazas. Su batería de 77 kWh alimenta una versión de propulsión trasera y otra de tracción integral, ambas con acabado Luxury.",
+  "highlights": [
+    "530 km WLTP en la versión de propulsión trasera.",
+    "674 L de maletero y entre 102 y 124 L delante.",
+    "Remolque con freno de 1.500 kg.",
+    "Equipamiento Luxury con bomba de calor, techo panorámico y V2L."
+  ],
+  "considerations": [
+    "Una sola capacidad de batería.",
+    "La versión AWD reduce la autonomía a 485 km.",
+    "Carga CC limitada a 144 kW; 38 min del 10 al 80 %."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes",
+    "Remolque"
+  ],
+  "colors": [
+    {
+      "name": "Dover White",
+      "hex": "#F2F1EE"
+    },
+    {
+      "name": "Camden Grey",
+      "hex": "#666B70"
+    },
+    {
+      "name": "Piccadilly Blue",
+      "hex": "#386B8D"
+    },
+    {
+      "name": "Cosmic Silver",
+      "hex": "#BFC3C6"
+    },
+    {
+      "name": "Diamond Red",
+      "hex": "#B6283C"
+    },
+    {
+      "name": "Pebble Black",
+      "hex": "#262629"
+    },
+    {
+      "name": "Stratford Gold",
+      "hex": "#C7B79C"
+    }
+  ],
+  "chargingInfo": {
+    "dcMax": "144 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 38 min",
+    "connector": "CCS2",
+    "v2l": true
+  },
+  "brandUrl": "https://www.mgmotor.es/model/mgs6",
+  "sources": [
+    "https://cdn.mgmotor.eu/files/MGS6-Cat%C3%A1logo-ES_2026-02-18-154657_zxqt.pdf",
+    "https://news.mgmotor.eu/es/press/nuevo-mgs6-ev/",
+    "https://www.grupodelasheras.com/mg/",
+    "https://www.mgmotor.es/model/mgs6",
+    "https://cdn.mgmotor.eu/files/Pol%C3%ADtica-de-garant%C3%ADas-de-MG-para-veh%C3%ADculos-matriculados-a-partir-del-1-de-enero-de_2022.pdf",
+    "https://news.mgmotor.eu/image-bank/mgs6-ev/"
+  ],
+  "brand": "MG",
+  "brandInfo": {
+    "logo": "img/brands/mg.svg",
+    "group": "SAIC Motor",
+    "relation": "Marca del grupo",
+    "note": "MG Motor pertenece a SAIC Motor."
+  },
+  "priceMin": 45990,
+  "priceMax": 48990,
+  "priceText": "45.990–48.990 € (ref. PVP)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Referencia de PVP con IVA, sin descuentos, financiación ni ayudas."
+  },
+  "minRangeVal": 485,
+  "maxRangeVal": 530,
+  "rangeText": "485–530 km",
+  "weightKg": 1908,
+  "warranty": {
+    "vehicle": "7 años / 150.000 km",
+    "battery": "7 años / 150.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Catálogo español febrero 2026 y nota de prensa oficial; PVP Luxury confirmado concesionario oficial, AWD tarifa oficial lanzamiento. Fotos de prensa."
+  },
+  "images": [
+    "img/cars/mg-mgs6-ev/mg_mgs6_ev_01.webp",
+    "img/cars/mg-mgs6-ev/mg_mgs6_ev_02.webp",
+    "img/cars/mg-mgs6-ev/mg_mgs6_ev_03.webp",
+    "img/cars/mg-mgs6-ev/mg_mgs6_ev_04.webp",
+    "img/cars/mg-mgs6-ev/mg_mgs6_ev_05.webp",
+    "img/cars/mg-mgs6-ev/mg_mgs6_ev_06.webp",
+    "img/cars/mg-mgs6-ev/mg_mgs6_ev_07.webp",
+    "img/cars/mg-mgs6-ev/mg_mgs6_ev_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mg-mgs6-ev/mg_mgs6_ev_01.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2026/02/Left-front.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/image-bank/mgs6-ev/",
+      "note": "Left-front.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mg-mgs6-ev/mg_mgs6_ev_02.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2026/02/Front-side.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/image-bank/mgs6-ev/",
+      "note": "Front-side.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mg-mgs6-ev/mg_mgs6_ev_03.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2026/02/Left-rear.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/image-bank/mgs6-ev/",
+      "note": "Left-rear.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mg-mgs6-ev/mg_mgs6_ev_04.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2026/02/Front-cabin1.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/image-bank/mgs6-ev/",
+      "note": "Front-cabin1.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mg-mgs6-ev/mg_mgs6_ev_05.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2026/02/Front-seats.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/image-bank/mgs6-ev/",
+      "note": "Front-seats.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mg-mgs6-ev/mg_mgs6_ev_06.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2026/02/Second-row-seats1.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/image-bank/mgs6-ev/",
+      "note": "Second-row-seats1.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mg-mgs6-ev/mg_mgs6_ev_07.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2026/02/Trunk-Normal.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/image-bank/mgs6-ev/",
+      "note": "Trunk-Normal.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mg-mgs6-ev/mg_mgs6_ev_08.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2026/02/Front-of-the-vehicle.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/image-bank/mgs6-ev/",
+      "note": "Front-of-the-vehicle.jpg. Convertida a WebP sin recortes."
+    }
+  ],
+  "videos": [
+    {
+      "title": "MG MGS6 EV: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=MG%20MGS6%20EV%20prueba",
+      "thumb": "img/cars/mg-mgs6-ev/mg_mgs6_ev_01.webp"
+    }
+  ]
+},
+{
+  "id": 188,
+  "model": "Cyberster",
+  "type": "Deportivo",
+  "launchYear": 2024,
+  "trims": [
+    {
+      "name": "Trophy Single Motor",
+      "price": "63.940 €",
+      "priceValue": 63940,
+      "battery": "77 kWh",
+      "batteryType": "NMC",
+      "power": "340 CV (250 kW)",
+      "range": "507 km WLTP",
+      "rangeValue": 507,
+      "accel": "5,0 s",
+      "weightKg": 1885,
+      "weightText": "1885 kg",
+      "charging": "144 kW CC / 11 kW CA",
+      "trunk": 249,
+      "frunkText": "No",
+      "seats": 2
+    },
+    {
+      "name": "GT Dual Motor",
+      "price": "68.940 €",
+      "priceValue": 68940,
+      "battery": "77 kWh",
+      "batteryType": "NMC",
+      "power": "510 CV (375 kW)",
+      "range": "443 km WLTP",
+      "rangeValue": 443,
+      "accel": "3,2 s",
+      "weightKg": 1985,
+      "weightText": "1985 kg",
+      "charging": "144 kW CC / 11 kW CA",
+      "trunk": 249,
+      "frunkText": "No",
+      "seats": 2
+    }
+  ],
+  "batteryText": "77 kWh",
+  "batteryType": "NMC",
+  "powerText": "340–510 CV",
+  "trunk": 249,
+  "frunkText": "No",
+  "seats": 2,
+  "acceleration": "3,2–5,0 s",
+  "dimensions": "4,535 × 1,913 × 1,329 m",
+  "charging": "144 kW CC · 11 kW CA",
+  "weightText": "1.885–1.985 kg (en vacío)",
+  "description": "El MG Cyberster es un roadster eléctrico biplaza de capota de lona eléctrica y puertas de tijera. Se comercializa en versión Trophy de propulsión trasera y GT Dual Motor de tracción integral.",
+  "highlights": [
+    "GT de 510 CV y 0–100 km/h en 3,2 s.",
+    "Hasta 507 km WLTP en Trophy.",
+    "Capota eléctrica y puertas de tijera.",
+    "Carga bidireccional V2L."
+  ],
+  "considerations": [
+    "Solo dos plazas.",
+    "Maletero de 249 L, sin maletero delantero.",
+    "Peso elevado para un roadster."
+  ],
+  "idealFor": [
+    "Conducción deportiva",
+    "Ocio",
+    "Descapotable"
+  ],
+  "colors": [
+    {
+      "name": "Andes Grey",
+      "hex": "#69717A"
+    },
+    {
+      "name": "Ivory White",
+      "hex": "#F0EEE8"
+    },
+    {
+      "name": "Diamond Red",
+      "hex": "#B6283C"
+    },
+    {
+      "name": "Inca Yellow",
+      "hex": "#ECC43B"
+    },
+    {
+      "name": "Cosmic Silver",
+      "hex": "#BFC3C6"
+    }
+  ],
+  "chargingInfo": {
+    "dcMax": "144 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 38 min",
+    "connector": "CCS2",
+    "v2l": true
+  },
+  "brandUrl": "https://www.mgmotor.es/model/cyberster",
+  "sources": [
+    "https://www.grupogamboa.com/img/gama/mg/cyberster/eeb517d7-48b3-46ec-9608-919e9dafb0ba.pdf",
+    "https://www.km77.com/coches/mg/cyberster/2024/estandar/estandar/cyberster/datos",
+    "https://www.km77.com/coches/mg/cyberster/2024/estandar/estandar/cyberster-awd/datos",
+    "https://www.mgmotor.es/model/cyberster",
+    "https://cdn.mgmotor.eu/files/Pol%C3%ADtica-de-garant%C3%ADas-de-MG-para-veh%C3%ADculos-matriculados-a-partir-del-1-de-enero-de_2022.pdf",
+    "https://news.mgmotor.eu/fr/image-bank/mg-cyberster-2024-corse/"
+  ],
+  "brand": "MG",
+  "brandInfo": {
+    "logo": "img/brands/mg.svg",
+    "group": "SAIC Motor",
+    "relation": "Marca del grupo",
+    "note": "MG Motor pertenece a SAIC Motor."
+  },
+  "priceMin": 63940,
+  "priceMax": 68940,
+  "priceText": "63.940–68.940 € (ref. PVP)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Referencia de PVP con IVA, sin descuentos, financiación ni ayudas."
+  },
+  "minRangeVal": 443,
+  "maxRangeVal": 507,
+  "rangeText": "443–507 km",
+  "weightKg": 1885,
+  "warranty": {
+    "vehicle": "7 años / 150.000 km",
+    "battery": "7 años / 150.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Catálogo oficial español noviembre 2024, PVP tarifa septiembre 2026 sin descuentos; peso en vacío 1885/1985, km77 incluye 75 kg conductor. Fotos de prensa Corse 2024."
+  },
+  "images": [
+    "img/cars/mg-cyberster/mg_cyberster_01.webp",
+    "img/cars/mg-cyberster/mg_cyberster_02.webp",
+    "img/cars/mg-cyberster/mg_cyberster_03.webp",
+    "img/cars/mg-cyberster/mg_cyberster_04.webp",
+    "img/cars/mg-cyberster/mg_cyberster_05.webp",
+    "img/cars/mg-cyberster/mg_cyberster_06.webp",
+    "img/cars/mg-cyberster/mg_cyberster_07.webp",
+    "img/cars/mg-cyberster/mg_cyberster_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mg-cyberster/mg_cyberster_01.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2024/11/I71A4168.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/fr/image-bank/mg-cyberster-2024-corse/",
+      "note": "I71A4168.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mg-cyberster/mg_cyberster_02.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2024/11/I71A4334.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/fr/image-bank/mg-cyberster-2024-corse/",
+      "note": "I71A4334.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mg-cyberster/mg_cyberster_03.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2024/11/I71A4930.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/fr/image-bank/mg-cyberster-2024-corse/",
+      "note": "I71A4930.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mg-cyberster/mg_cyberster_04.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2024/11/I71A4356.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/fr/image-bank/mg-cyberster-2024-corse/",
+      "note": "I71A4356.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mg-cyberster/mg_cyberster_05.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2024/11/I71A4406.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/fr/image-bank/mg-cyberster-2024-corse/",
+      "note": "I71A4406.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mg-cyberster/mg_cyberster_06.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2024/11/I71A4458.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/fr/image-bank/mg-cyberster-2024-corse/",
+      "note": "I71A4458.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mg-cyberster/mg_cyberster_07.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2024/11/I71A4444.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/fr/image-bank/mg-cyberster-2024-corse/",
+      "note": "I71A4444.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mg-cyberster/mg_cyberster_08.webp",
+      "source": "https://news.mgmotor.eu/wp-content/uploads/2024/11/I71A4203.jpg",
+      "author": "© MG Motor Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.mgmotor.eu/fr/image-bank/mg-cyberster-2024-corse/",
+      "note": "I71A4203.jpg. Convertida a WebP sin recortes."
+    }
+  ],
+  "videos": [
+    {
+      "title": "MG Cyberster: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=MG%20Cyberster%20prueba",
+      "thumb": "img/cars/mg-cyberster/mg_cyberster_01.webp"
     }
   ]
 }

@@ -40,10 +40,10 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
         </div>
     </header>
 <main class="brand-main"><a class="brand-back" href="/marcas/">← Todas las marcas</a><div class="brand-hero"><img id="brand-logo" class="brand-logo" alt="Logo de MG" hidden><div><h1>MG</h1><p class="brand-intro">Fabricante de coches eléctricos · Reino Unido</p></div></div>
-<div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Reino Unido</strong></div><div class="brand-fact"><small>Fundación</small><strong>1924</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>MG, Inc.</strong></div></div>
+<div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Reino Unido</strong></div><div class="brand-fact"><small>Fundación</small><strong>1924</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>SAIC Motor</strong></div></div>
 <section class="brand-section"><h2>Sobre MG</h2><p>MG nació en Reino Unido y conserva una identidad histórica ligada a deportivos compactos. Actualmente ofrece una gama de eléctricos con fuerte orientación al mercado europeo.</p><h2>Grupo y alianzas</h2><p>La marca pertenece al fabricante chino SAIC Motor, responsable de su desarrollo y producción actual.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de MG</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de MG" loading="lazy" src="/comparador/?marca=MG&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=MG">Ver y comparar todos los MG</a></section></main>
-<script src="/data/cars.js"></script><script>
+<script src="/data/cars.js?v=20261225-mg-gama"></script><script>
 const name="MG";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";
