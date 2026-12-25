@@ -40822,4 +40822,264 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 192,
+  "brand": "Ford",
+  "model": "Capri eléctrico",
+  "type": "SUV",
+  "launchYear": 2024,
+  "brandInfo": {
+    "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ford%20Motor%20Company%20Logo.svg",
+    "group": "Ford Motor Company",
+    "relation": "Fabricante estadounidense",
+    "note": "Ford fabrica vehículos comerciales y turismos."
+  },
+  "priceMin": 48928,
+  "priceMax": 62977,
+  "priceText": "48.928–62.977 € (ref.)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa de referencia en España, con IVA y sin descuentos ni ayudas."
+  },
+  "rangeText": "433–607 km",
+  "minRangeVal": 433,
+  "maxRangeVal": 607,
+  "batteryText": "58 / 77 / 79 kWh útiles",
+  "batteryType": "LFP / NMC",
+  "powerText": "190–340 CV",
+  "trunk": 572,
+  "trunkText": "572 L",
+  "frunkText": "No",
+  "seats": 5,
+  "acceleration": "5,3–8,0 s",
+  "dimensions": "4,634 × 1,872 × 1,627 m",
+  "charging": "105–185 kW CC · 11 kW CA",
+  "weightText": "2.001–2.206 kg (con conductor)",
+  "weightKg": 2001,
+  "description": "El Ford Capri eléctrico es un SUV coupé de cinco plazas fabricado en Colonia. Comparte la plataforma MEB con el Explorer eléctrico; su carrocería más larga y aerodinámica mejora el espacio de maletero y la eficiencia. La gama de nuevo pedido MY27.75 se concentra en Style y Premium.",
+  "highlights": [
+    "607 km WLTP con la batería de 79 kWh.",
+    "Maletero de 572 L con cinco plazas y 1.510 L abatiendo los asientos.",
+    "Pantalla SYNC Move de 14,6 pulgadas ajustable.",
+    "Hasta 185 kW de carga rápida en la versión AWD."
+  ],
+  "considerations": [
+    "Sin maletero delantero.",
+    "Bomba de calor opcional.",
+    "Select y Collection corresponden a gamas anteriores; disponibilidad según stock."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes",
+    "Uso diario"
+  ],
+  "chargingInfo": {
+    "dcMax": "105–185 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 26–29 min",
+    "connector": "CCS2",
+    "v2l": true
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "colors": [
+    {
+      "name": "Amarillo Vivid",
+      "hex": "#E2B600"
+    },
+    {
+      "name": "Blanco",
+      "hex": "#F3F4F2"
+    },
+    {
+      "name": "Negro Agate",
+      "hex": "#232629"
+    },
+    {
+      "name": "Gris Magnetic",
+      "hex": "#6C7174"
+    },
+    {
+      "name": "Azul My Mind",
+      "hex": "#224DB5"
+    },
+    {
+      "name": "Rojo Lucid",
+      "hex": "#AA2932"
+    }
+  ],
+  "trims": [
+    {
+      "name": "Style Rango Estándar RWD",
+      "price": "48.928 €",
+      "priceValue": 48928,
+      "battery": "58 kWh útiles",
+      "batteryType": "LFP",
+      "power": "190 CV (140 kW)",
+      "range": "462 km WLTP",
+      "rangeValue": 462,
+      "accel": "8,0 s",
+      "weightKg": 2001,
+      "weightText": "2001 kg",
+      "trunk": 572,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "105 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Premium Rango Estándar RWD",
+      "price": "51.328 €",
+      "priceValue": 51328,
+      "battery": "58 kWh útiles",
+      "batteryType": "LFP",
+      "power": "190 CV (140 kW)",
+      "range": "433 km WLTP",
+      "rangeValue": 433,
+      "accel": "8,0 s",
+      "weightKg": 2013,
+      "weightText": "2013 kg",
+      "trunk": 572,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "105 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Premium Rango Extendido RWD",
+      "price": "56.428 €",
+      "priceValue": 56428,
+      "battery": "79 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV (210 kW)",
+      "range": "607 km WLTP",
+      "rangeValue": 607,
+      "accel": "6,4 s",
+      "weightKg": 2129,
+      "weightText": "2129 kg",
+      "trunk": 572,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "183 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Premium Rango Extendido AWD",
+      "price": "62.977 €",
+      "priceValue": 62977,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "340 CV (250 kW)",
+      "range": "538 km WLTP",
+      "rangeValue": 538,
+      "accel": "5,3 s",
+      "weightKg": 2206,
+      "weightText": "2206 kg",
+      "trunk": 572,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "185 kW CC / 11 kW CA"
+    }
+  ],
+  "brandUrl": "https://www.ford.es/turismos/capri-electrico",
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama de nuevos pedidos MY27.75 Ford ES configurador Style/Premium; confirma Carwow diciembre y TodoEléctricos diciembre con PVP tarifa de referencia 48.928/51.328/56.428/62.977 y 462/433/607/538 WLTP. Select/Collection aún mostrados en stock MY27.25, no se incorporan precios antiguos sin confirmar. Business Países Bajos no confirmado España. Ford DE MY27.75 20/11 confirma química/motores/baterías, 105/183/185 DC, tiempos 26/29/27 min, pesos EC incl conductor, 4634×1872×1627; Ford España maletero 572L. Garantía Ford ES general 3 años sin límite, batería 8/160k70. Colores españoles confirmados en gama lanzamiento, amarillo/azul verificados en fotos exactas. Fotos oficiales Ford nórdico, Stan Papior cuando figura; no recortadas."
+  },
+  "sources": [
+    "https://www.ford.es/turismos/capri-electrico",
+    "https://www.ford.es/compra/comprar-online/build-your-ford/mec?catalogId=WAEEX-CFU-2024-CapriESP202775",
+    "https://www.todoelectricos.com/ford/capri/ofertas/",
+    "https://www.carwow.es/ford/capri",
+    "https://www.ford.de/content/dam/guxeu/de/documents/price-list/cars/capri/Technische_Daten_Ford_Capri_MY27.75_zur_Preisliste_vom_20.11.2026s.pdf",
+    "https://www.ford.es/propietario/tu-vehiculo/garantias",
+    "https://www.ford.es/hybrid-electric/all-electric",
+    "https://www.hibridosyelectricos.com/coches/pruebas-coches/ford-capri-electrico-2025-prueba_78406_102.html"
+  ],
+  "images": [
+    "img/cars/ford-capri-electrico/ford_capri_01.webp",
+    "img/cars/ford-capri-electrico/ford_capri_02.webp",
+    "img/cars/ford-capri-electrico/ford_capri_03.webp",
+    "img/cars/ford-capri-electrico/ford_capri_04.webp",
+    "img/cars/ford-capri-electrico/ford_capri_05.webp",
+    "img/cars/ford-capri-electrico/ford_capri_06.webp",
+    "img/cars/ford-capri-electrico/ford_capri_07.webp",
+    "img/cars/ford-capri-electrico/ford_capri_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Ford Capri eléctrico: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Ford+Capri+eléctrico+2026+prueba",
+      "thumb": "img/cars/ford-capri-electrico/ford_capri_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/ford-capri-electrico/ford_capri_01.webp",
+      "source": "https://ford-no.mynewsdesk.com/images/elektriske-ford-capri-media-event-2024-2-dot-jpg-3130125",
+      "author": "© Ford Motor Norge",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://ford-no.mynewsdesk.com/images/elektriske-ford-capri-media-event-2024-2-dot-jpg-3130125",
+      "note": "Elektriske Ford Capri Media event 2024 (2).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-capri-electrico/ford_capri_02.webp",
+      "source": "https://ford-no.mynewsdesk.com/images/elektriske-ford-capri-media-event-2024-7-dot-jpg-3130133",
+      "author": "© Ford Motor Norge",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://ford-no.mynewsdesk.com/images/elektriske-ford-capri-media-event-2024-7-dot-jpg-3130133",
+      "note": "Elektriske Ford Capri Media event 2024 (7).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-capri-electrico/ford_capri_03.webp",
+      "source": "https://ford-no.mynewsdesk.com/images/elektriske-ford-capri-media-event-2024-6-dot-jpg-3130130",
+      "author": "© Ford Motor Norge",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://ford-no.mynewsdesk.com/images/elektriske-ford-capri-media-event-2024-6-dot-jpg-3130130",
+      "note": "Elektriske Ford Capri Media event 2024 (6).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-capri-electrico/ford_capri_04.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2024ford-electriccapri-23-punkt-jpg-3064621",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2024ford-electriccapri-23-punkt-jpg-3064621",
+      "note": "2024Ford_ElectricCapri_23.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-capri-electrico/ford_capri_05.webp",
+      "source": "https://ford-no.mynewsdesk.com/images/2024-ford-elektrisk-capri-13-punktum-jpg-3064096",
+      "author": "© Ford Motor Norge",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://ford-no.mynewsdesk.com/images/2024-ford-elektrisk-capri-13-punktum-jpg-3064096",
+      "note": "2024 Ford Elektrisk Capri (13).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-capri-electrico/ford_capri_06.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2024ford-electriccapri-17-punkt-jpg-3064615",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2024ford-electriccapri-17-punkt-jpg-3064615",
+      "note": "2024Ford_ElectricCapri_17.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-capri-electrico/ford_capri_07.webp",
+      "source": "https://ford-no.mynewsdesk.com/images/elektriske-ford-capri-media-event-2024-15-dot-jpg-3130118",
+      "author": "© Stan Papior / Ford",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://ford-no.mynewsdesk.com/images/elektriske-ford-capri-media-event-2024-15-dot-jpg-3130118",
+      "note": "Elektriske Ford Capri Media event 2024 (15).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-capri-electrico/ford_capri_08.webp",
+      "source": "https://ford-no.mynewsdesk.com/images/elektriske-ford-capri-media-event-2024-17-dot-jpg-3130120",
+      "author": "© Stan Papior / Ford",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://ford-no.mynewsdesk.com/images/elektriske-ford-capri-media-event-2024-17-dot-jpg-3130120",
+      "note": "Elektriske Ford Capri Media event 2024 (17).jpg. Convertida a WebP sin recortes."
+    }
+  ]
+}
 ];
