@@ -43,7 +43,7 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
 <div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Francia</strong></div><div class="brand-fact"><small>Fundación</small><strong>1955</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>Alpine Motor Corporation</strong></div></div>
 <section class="brand-section"><h2>Sobre ALPINE</h2><p>Alpine es una marca francesa de automóviles deportivos fundada en 1955. El A290 es su compacto deportivo totalmente eléctrico.</p><h2>Grupo y alianzas</h2><p>Alpine forma parte de Renault Group y comparte tecnologías eléctricas con el grupo.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de ALPINE</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de ALPINE" loading="lazy" src="/comparador/?marca=ALPINE&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=ALPINE">Ver y comparar todos los ALPINE</a></section></main>
-<script src="/data/cars.js"></script><script>
+<script src="/data/cars.js?v=20261225-alpine-a390"></script><script>
 const name="ALPINE";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";

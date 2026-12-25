@@ -54332,4 +54332,251 @@ const carsData = [
     "source": "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html"
   }
 }
+,
+{
+  "id": 239,
+  "brand": "Alpine",
+  "model": "A390",
+  "slug": "alpine-a390",
+  "type": "SUV coupé deportivo",
+  "launchYear": 2025,
+  "seats": 5,
+  "priceMin": 67500,
+  "priceMax": 78000,
+  "priceText": "67.500–78.000 €",
+  "rangeText": "502–557 km WLTP",
+  "minRangeVal": 502,
+  "maxRangeVal": 557,
+  "batteryText": "89 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "400–470 CV (295–345 kW)",
+  "trunk": 532,
+  "trunkText": "532 L (1.643 L abatidos)",
+  "frunkText": "No disponible",
+  "weightKg": 2121,
+  "weightText": "2.121–2.124 kg (mínimo en orden de marcha)",
+  "acceleration": "3,9–4,8 s",
+  "dimensions": "4,615 × 1,885 × 1,525 m",
+  "charging": "150–190 kW CC · 11 kW CA (22 opc.)",
+  "description": "El Alpine A390 es un sport fastback eléctrico de cinco plazas con tres motores y tracción total. Sus dos versiones GT y GTS emplean una batería NMC de 89 kWh útiles y reparto vectorial activo del par en el eje trasero. El GT homologa 549 km con llantas de serie y 557 km con las opcionales de 20 pulgadas.",
+  "highlights": [
+    "Tres motores y tracción integral con reparto vectorial activo",
+    "400–470 CV y 0–100 km/h en 3,9–4,8 s",
+    "Maletero de 532 L y cinco plazas",
+    "Bomba de calor de serie y carga bidireccional de 11 kW"
+  ],
+  "considerations": [
+    "Masa mínima superior a 2.100 kg",
+    "GTS homologa 502 km con llantas de serie",
+    "No dispone de maletero delantero",
+    "Cargador de 22 kW CA y adaptador V2L opcionales"
+  ],
+  "idealFor": [
+    "Conducción deportiva y viajes diarios",
+    "Quien busca un fastback eléctrico de cinco plazas"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie en España, IVA incluido, antes de ayudas y financiación."
+  },
+  "chargingInfo": {
+    "dcMax": "190 kW",
+    "acMax": "11 kW (22 kW opcional)",
+    "fastChargeText": "15–80 %: 29 min GT / menos de 25 min GTS",
+    "connector": "CCS2",
+    "v2l": "3,7 kW (adaptador opcional)"
+  },
+  "warranty": {
+    "vehicle": "3 años (garantía legal)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % de capacidad"
+  },
+  "trims": [
+    {
+      "name": "GT",
+      "price": "67.500 €",
+      "priceValue": 67500,
+      "battery": "89 kWh útiles",
+      "batteryType": "NMC",
+      "power": "295 kW (400 CV)",
+      "range": "549 km (557 km con llantas opcionales)",
+      "rangeValue": 549,
+      "weightKg": 2124,
+      "weightText": "2.124 kg mínimo",
+      "accel": "4,8 s",
+      "charging": "150 kW CC · 11 kW CA (22 opc.)",
+      "trunk": "532 L",
+      "frunkText": "No",
+      "traction": "AWD",
+      "seats": 5,
+      "source": "https://www.alpinecars.es/modelos-electricos/a390/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHQ1%2FAlNKo%23this&stepType=summary"
+    },
+    {
+      "name": "GTS",
+      "price": "78.000 €",
+      "priceValue": 78000,
+      "battery": "89 kWh útiles",
+      "batteryType": "NMC",
+      "power": "345 kW (470 CV)",
+      "range": "502 km WLTP",
+      "rangeValue": 502,
+      "weightKg": 2121,
+      "weightText": "2.121 kg mínimo",
+      "accel": "3,9 s",
+      "charging": "190 kW CC · 11 kW CA (22 opc.)",
+      "trunk": "532 L",
+      "frunkText": "No",
+      "traction": "AWD",
+      "seats": 5,
+      "source": "https://www.alpinecars.es/modelos-electricos/a390/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHQ1%2FAlPKs%23this&stepType=summary"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Blanc Topaze",
+      "hex": "#F3F4EF"
+    },
+    {
+      "name": "Bleu Alpine Vision",
+      "hex": "#2163A9"
+    },
+    {
+      "name": "Bleu Abysse",
+      "hex": "#1B354C"
+    },
+    {
+      "name": "Gris Argent Mercure",
+      "hex": "#B9BDC0"
+    },
+    {
+      "name": "Noir Profond",
+      "hex": "#17191D"
+    },
+    {
+      "name": "Gris Tonnerre Mat",
+      "hex": "#737A7E"
+    }
+  ],
+  "colorSources": [
+    "https://www.alpinecars.es/modelos-electricos/a390/configurador.html"
+  ],
+  "images": [
+    "img/cars/alpine-a390/alpine_a390_01.webp",
+    "img/cars/alpine-a390/alpine_a390_02.webp",
+    "img/cars/alpine-a390/alpine_a390_03.webp",
+    "img/cars/alpine-a390/alpine_a390_04.webp",
+    "img/cars/alpine-a390/alpine_a390_05.webp",
+    "img/cars/alpine-a390/alpine_a390_06.webp",
+    "img/cars/alpine-a390/alpine_a390_07.webp",
+    "img/cars/alpine-a390/alpine_a390_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/alpine-a390/alpine_a390_01.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Alpine_A390_GT_%E2%80%93_f_11042026.jpg",
+      "author": "© M 93",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "note": "Alpine A390 GT o GTS, fotografía real. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/alpine-a390/alpine_a390_02.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Alpine_A390_Auto_Zuerich_2025_DSC_3211.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Alpine A390 GT o GTS, fotografía real. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/alpine-a390/alpine_a390_03.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Alpine_A390_GT_%E2%80%93_h_11042026.jpg",
+      "author": "© M 93",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "note": "Alpine A390 GT o GTS, fotografía real. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/alpine-a390/alpine_a390_04.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Alpine_A390_Auto_Zuerich_2025_DSC_3577.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Alpine A390 GT o GTS, fotografía real. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/alpine-a390/alpine_a390_05.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Alpine_A390_GTS_Auto_Zuerich_2026_IMG_8886.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Alpine A390 GT o GTS, fotografía real. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/alpine-a390/alpine_a390_06.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:24h_Le_Mans_2025_-_WGI_(62).jpg",
+      "author": "WikiGenesis",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Alpine A390 GT o GTS, fotografía real. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/alpine-a390/alpine_a390_07.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Alpine_A390,_Auto_2025,_Zurich_(20251029-P1074507).jpg",
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "note": "Alpine A390 GT o GTS, fotografía real. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/alpine-a390/alpine_a390_08.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Alpine_A390_Auto_Zuerich_2025_DSC_3623.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Alpine A390 GT o GTS, fotografía real. Redimensionada y convertida a WebP sin recorte."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Alpine_A390_GT_%E2%80%93_f_11042026.jpg",
+    "https://commons.wikimedia.org/wiki/File:Alpine_A390_Auto_Zuerich_2025_DSC_3211.jpg",
+    "https://commons.wikimedia.org/wiki/File:Alpine_A390_GT_%E2%80%93_h_11042026.jpg",
+    "https://commons.wikimedia.org/wiki/File:Alpine_A390_Auto_Zuerich_2025_DSC_3577.jpg",
+    "https://commons.wikimedia.org/wiki/File:Alpine_A390_GTS_Auto_Zuerich_2026_IMG_8886.jpg",
+    "https://commons.wikimedia.org/wiki/File:24h_Le_Mans_2025_-_WGI_(62).jpg",
+    "https://commons.wikimedia.org/wiki/File:Alpine_A390,_Auto_2025,_Zurich_(20251029-P1074507).jpg",
+    "https://commons.wikimedia.org/wiki/File:Alpine_A390_Auto_Zuerich_2025_DSC_3623.jpg"
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos del Alpine A390 en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Alpine+A390+GT+GTS",
+      "thumb": "img/cars/alpine-a390/alpine_a390_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Alpine_logo.svg",
+    "group": "Renault Group",
+    "relation": "Marca deportiva del grupo Renault",
+    "note": "Alpine es una marca francesa de deportivos perteneciente al grupo Renault."
+  },
+  "countryOrigin": "Francia",
+  "automotiveGroup": "Renault Group",
+  "brandUrl": "https://www.alpinecars.es/modelos-electricos/a390.html",
+  "sources": [
+    "https://www.alpinecars.es/modelos-electricos/a390/configurador.html",
+    "https://www.alpinecars.es/modelos-electricos/a390/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHQ1%2FAlNKo%23this&stepType=summary",
+    "https://www.alpinecars.es/modelos-electricos/a390/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHQ1%2FAlPKs%23this&stepType=summary",
+    "https://cdn.group.renault.com/alp/es/brochure/Alpine_A390_Brochure.pdf.asset.pdf/1771938429733.pdf",
+    "https://www.alpinecars.es/modelos-electricos/a390/dimensions.html",
+    "https://prensa.alpinecars.es/a390-apertura-de-pedidos-del-nuevo-sport-fastback-de-alpine-a-partir-del-4-de-noviembre/?lang=spa",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/alpine/alpine-a390-test/",
+    "https://www.electrive.com/es/2026/07/30/resena-del-alpine-a390-gt-un-crossover-electrico-que-se-mantiene-fiel-al-adn-de-alpine/"
+  ],
+  "technicalNotes": "Configurador 25/12/2026: GT 549 y GTS 502 WLTP con configuración base. 557 km GT con CRISTAL 20 opcionales según web oficial; brochure anterior 555/503. Pesos mínimos de brochure oficial, no equipamiento individual. Ocho fotos reales, dos vistas interiores; pendiente ampliar variedad de interior.",
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Dos versiones, PVP y autonomía del configurador oficial; datos técnicos del folleto, seis colores actuales. Ocho fotos con licencia."
+  }
+}
 ];
