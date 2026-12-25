@@ -71,8 +71,8 @@ let currentImageIndexes = {};
                 rangeDesc: 'Orden por autonomía máxima WLTP de cada modelo. No equivale a autonomía real en autopista y puede corresponder a la versión más cara.',
                 trunkDesc: 'Orden por capacidad del maletero trasero. No suma el frunk; comprueba el espacio con todas las plazas en uso.',
                 powerDesc: 'Orden por la potencia máxima anunciada en CV de cada modelo. Puede corresponder a una versión superior.',
-                accelerationAsc: 'Orden por el menor tiempo anunciado de 0 a 100 km/h. Puede corresponder a la versión más potente; los modelos sin dato aparecen al final.',
-                chargingDesc: 'Orden por potencia máxima de carga rápida en corriente continua (kW). Los modelos sin dato aparecen al final.'
+                accelerationAsc: 'Orden por el menor tiempo anunciado de 0 a 100 km/h. Puede corresponder a la versión más potente; solo se incluyen modelos con un tiempo válido de 0 a 100 km/h.',
+                chargingDesc: 'Orden por potencia máxima de carga rápida en corriente continua (kW). Solo se incluyen modelos con potencia DC/CC conocida.'
             };
             document.getElementById('ranking-explanation').textContent = explanations[metric] + ' Se muestran los modelos con fotos que cumplen tus filtros; los descatalogados están identificados.';
             filterCars();
@@ -460,22 +460,48 @@ let currentImageIndexes = {};
             return kw.length ? Math.round(Math.max(...kw) * 1.35962) : null;
         }
 
-        function maxDcChargingKw(car) {
-            const raw = String(car.chargingInfo?.dcMax || car.charging || '');
-            // Use the explicitly labelled DC figure, never AC or battery capacity.
-            const dc = car.chargingInfo?.dcMax ? raw : (raw.match(/(?:\d+(?:[.,]\d+)?\s*(?:[-–/]\s*)?)*\d+(?:[.,]\d+)?\s*kW\s*(?:CC|DC)/i)?.[0] || '');
-            const numbers = [...dc.matchAll(/(\d+(?:[.,]\d+)?)\s*(?=(?:kW|[-–/]\s*\d|$))/gi)].map(m => Number(m[1].replace(',', '.')));
-            if (!numbers.length) {
-                const kw = dc.match(/\d+(?:[.,]\d+)?/g);
-                return kw?.length ? Math.max(...kw.map(x => Number(x.replace(',', '.')))) : null;
+        // Extract only positive power values explicitly expressed in kW (not kWh).
+        function kwValues(text) {
+            const values = [];
+            for (const match of String(text || '').matchAll(/(\d+(?:[.,]\d+)?(?:\s*[-–/]\s*\d+(?:[.,]\d+)?)*)\s*kW\b/gi)) {
+                values.push(...match[1].split(/[-–/]/).map(value => Number(value.trim().replace(',', '.'))));
             }
-            return Math.max(...numbers);
+            return values.filter(value => Number.isFinite(value) && value > 0);
+        }
+
+        function labelledDcValues(text) {
+            const values = [];
+            const raw = String(text || '');
+            if (/^(?:sin|no|pendiente|consultar|por confirmar)\b/i.test(raw.trim())) return values;
+            // Accept explicitly labelled DC/CC power. Never use AC, voltage, battery kWh or charging time.
+            for (const match of raw.matchAll(/\b(?:CC|DC)\s*[:=]?\s*(\d+(?:[.,]\d+)?(?:\s*[-–/]\s*\d+(?:[.,]\d+)?)*)\s*kW\b|(\d+(?:[.,]\d+)?(?:\s*[-–/]\s*\d+(?:[.,]\d+)?)*)\s*kW\s*(?:CC|DC)\b/gi)) {
+                values.push(...kwValues((match[1] || match[2]) + ' kW'));
+            }
+            return values;
+        }
+
+        function maxDcChargingKw(car) {
+            const dc = String(car.chargingInfo?.dcMax || '').trim();
+            const known = /\b(?:pendiente|no confirmad[ao]|consultar|por confirmar|estaci[oó]n|cargador)\b/i.test(dc) ? [] : kwValues(dc);
+            if (known.length) return Math.max(...known);
+            const fallback = [
+                ...labelledDcValues(car.charging),
+                ...(car.trims || []).flatMap(trim => labelledDcValues(trim.charging))
+            ];
+            return fallback.length ? Math.max(...fallback) : null;
         }
 
         function bestAcceleration(car) {
-            const values = String(car.acceleration || '').match(/\d+(?:[.,]\d+)?/g);
-            if (!values) return null;
-            return Math.min(...values.map(value => Number(value.replace(',', '.'))));
+            const raw = String(car.acceleration || '').trim();
+            // The ranking is strictly 0–100 km/h, not 0–45, top speed, or placeholders.
+            if (/^(?:sin|no|pendiente|por confirmar|<|>|≤|≥)\b/i.test(raw) || /[<>≤≥]/.test(raw) || /\b(?:pendiente|no aplicable|por confirmar)\b/i.test(raw) || /0\s*[-–]\s*(?!100\b)\d+\s*km\/h/i.test(raw)) return null;
+            const values = [];
+            for (const match of raw.matchAll(/(\d+(?:[.,]\d+)?)(?:\s*[-–]\s*(\d+(?:[.,]\d+)?))?\s*s\b/gi)) {
+                values.push(Number(match[1].replace(',', '.')));
+                if (match[2]) values.push(Number(match[2].replace(',', '.')));
+            }
+            const positive = values.filter(value => Number.isFinite(value) && value > 0);
+            return positive.length ? Math.min(...positive) : null;
         }
 
         function renderCars(cars) {
@@ -509,7 +535,7 @@ let currentImageIndexes = {};
                     <div class="car-content">
                         <div class="car-brand">${car.brand.toLocaleUpperCase('es-ES')}</div>
                         <h2 class="car-title"><a href="${({"219":"/coches/bmw-i5-touring/","218":"/coches/bmw-ix2/","216":"/coches/audi-rs-e-tron-gt/","217":"/coches/audi-rs-e-tron-gt-performance/","214":"/coches/audi-e-tron-gt-quattro/","215":"/coches/audi-s-e-tron-gt/","212":"/coches/audi-q4-suv-e-tron/","213":"/coches/audi-q4-sportback-e-tron/","210":"/coches/audi-sq6-suv-e-tron/","211":"/coches/audi-sq6-sportback-e-tron/","208":"/coches/audi-q6-suv-e-tron/","209":"/coches/audi-q6-sportback-e-tron/","206":"/coches/audi-s6-sportback-e-tron/","207":"/coches/audi-s6-avant-e-tron/","204":"/coches/audi-a6-sportback-e-tron/","205":"/coches/audi-a6-avant-e-tron/","203":"/coches/skoda-peaq/","202":"/coches/cupra-raval/","199":"/coches/volkswagen-id-tiguan/","200":"/coches/volkswagen-id-cross/","201":"/coches/volkswagen-id-polo-gti/","198":"/coches/ford-e-tourneo-custom/","197":"/coches/ford-transit-city/","196":"/coches/ford-e-transit-courier/","195":"/coches/ford-e-tourneo-courier/","194":"/coches/ford-mustang-mach-e/","193":"/coches/ford-puma-gen-e/","192":"/coches/ford-capri-electrico/","191":"/coches/ford-explorer-electrico/","190":"/coches/renault-megane-e-tech-electrico/", "189":"/coches/kgm-musso-evx/", "186":"/coches/mg-mgs5-ev/","187":"/coches/mg-mgs6-ev/","188":"/coches/mg-cyberster/", "184":"/coches/gac-aion-ut/","185":"/coches/gac-aion-v/", "183":"/coches/gwm-ora-5/","180":"/coches/zeekr-7x/","181":"/coches/zeekr-7gt/","182":"/coches/zeekr-x/", "179":"/coches/zeekr-001/","178":"/coches/maxus-edeliver-5/","177":"/coches/maxus-eterron-9/","176":"/coches/voyah-dream/","175":"/coches/voyah-free/","174":"/coches/dongfeng-vigo/","173":"/coches/jaecoo-5-ev/","171":"/coches/changan-deepal-s05/","172":"/coches/changan-deepal-s07/","170":"/coches/mitsubishi-eclipse-cross-ev/","168":"/coches/subaru-uncharted/","169":"/coches/subaru-e-outback/","167":"/coches/nissan-ariya/","165":"/coches/lexus-es/","166":"/coches/lexus-tz/","162":"/coches/toyota-proace-ev/","163":"/coches/toyota-proace-verso-ev/","164":"/coches/toyota-proace-max-ev/","160":"/coches/toyota-proace-city-ev/","161":"/coches/toyota-proace-city-verso-ev/","159":"/coches/toyota-hilux-bev/","158":"/coches/toyota-bz4x/","157":"/coches/kia-pv5-chassis-cab/","156":"/coches/kia-ev5/","155":"/coches/hyundai-staria-electrico/","154":"/coches/hyundai-ioniq-3/","153":"/coches/hyundai-ioniq-9/","152":"/coches/hyundai-ioniq-6-n/","151":"/coches/hyundai-ioniq-6/","150":"/coches/hyundai-ioniq-5-n/","149":"/coches/hyundai-ioniq-5/","148":"/coches/skoda-enyaq/","147":"/coches/skoda-elroq/","146":"/coches/mini-countryman/","145":"/coches/bmw-i3/","144":"/coches/bmw-i5/","143":"/coches/mercedes-cla-electrico/","142":"/coches/mercedes-glc-electrico/","141":"/coches/bmw-ix3/","140":"/coches/porsche-macan-electric/","1":"/coches/leapmotor-b03x/","2":"/coches/citroen-e-c3/","3":"/coches/renault-5-e-tech-electrico/","4":"/coches/hyundai-inster/","5":"/coches/byd-dolphin-surf/","6":"/coches/kia-ev3/","7":"/coches/volvo-ex30/","9":"/coches/tesla-model-y/","10":"/coches/xpeng-g6/","11":"/coches/peugeot-e-5008/","12":"/coches/citroen-e-c3-outdoor/","13":"/coches/tesla-model-3/","14":"/coches/leapmotor-t03/","15":"/coches/renault-twingo-e-tech-electrico/","16":"/coches/byd-dolphin/","17":"/coches/byd-atto-2/","18":"/coches/byd-atto-3/","19":"/coches/byd-atto-3-evo/","20":"/coches/byd-seal/","21":"/coches/byd-seal-u-ev/","22":"/coches/byd-sealion-7/","23":"/coches/byd-tang/","24":"/coches/byd-han/","25":"/coches/toyota-c-hr/","26":"/coches/kia-ev4-hatchback/","27":"/coches/kia-ev4-fastback/","28":"/coches/dacia-spring-2027/","29":"/coches/peugeot-e-208/","30":"/coches/volkswagen-id-polo/","31":"/coches/opel-corsa-electric/","32":"/coches/fiat-grande-panda-electrico/","33":"/coches/fiat-500e/","34":"/coches/nissan-micra/","35":"/coches/lancia-ypsilon-electrico/","36":"/coches/kia-ev6/","37":"/coches/kia-ev9/","38":"/coches/leapmotor-b05/","39":"/coches/renault-4-e-tech-electrico/","40":"/coches/skoda-epiq/","41":"/coches/mini-cooper-electric/","42":"/coches/smart-5/","43":"/coches/smart-2/","44":"/coches/smart-1/","45":"/coches/smart-3/","46":"/coches/nissan-leaf/","47":"/coches/citroen-e-berlingo/","48":"/coches/volkswagen-id-buzz/","49":"/coches/volkswagen-id-buzz-cargo/","50":"/coches/kia-pv5-passenger/","51":"/coches/kia-pv5-cargo/","52":"/coches/citroen-e-c3-aircross/","53":"/coches/geely-e2/","54":"/coches/geely-e5/","55":"/coches/kia-ev2/","56":"/coches/mg-mg4-ev/","57":"/coches/mg-mg4-urban/","58":"/coches/cupra-born/","59":"/coches/volkswagen-id-3-neo/","60":"/coches/audi-a2-e-tron/","61":"/coches/bmw-ix1/","62":"/coches/hyundai-kona-electrico/","63":"/coches/suzuki-e-vitara/","64":"/coches/ford-e-transit/","65":"/coches/ford-e-transit-custom/","66":"/coches/peugeot-e-rifter/","67":"/coches/denza-d9/","68":"/coches/kia-pv7-passenger/","69":"/coches/kia-pv7-cargo/","70":"/coches/leapmotor-b10/","71":"/coches/mazda-6e/","72":"/coches/mazda-cx-6e/","73":"/coches/subaru-solterra/","74":"/coches/lexus-rz/","75":"/coches/alpine-a290/","76":"/coches/abarth-600e/","77":"/coches/kgm-torres-evx/","78":"/coches/ds-n-8/","79":"/coches/jeep-compass-electric/","80":"/coches/polestar-4-coupe/","81":"/coches/polestar-4-suv/","82":"/coches/ds-3-e-tense/","108":"/comparador/?car=108","109":"/comparador/?car=109","110":"/comparador/?car=110","111":"/comparador/?car=111","112":"/comparador/?car=112","114":"/comparador/?car=114","115":"/comparador/?car=115","118":"/comparador/?car=118","119":"/comparador/?car=119","122":"/comparador/?car=122","113":"/comparador/?car=113","117":"/comparador/?car=117"})[car.id] || (car.underReview ? '/comparador/?car=' + car.id : '/coches/')}" onclick="if(!event.ctrlKey&&!event.metaKey&&!event.shiftKey&&!event.altKey){event.preventDefault();openCarModal(${car.id});}">${car.model.toLocaleUpperCase('es-ES')}</a></h2>
-                        ${isRanking ? `<div class="ranking-featured-value"><span>${metric === 'priceAsc' ? 'PRECIO DESDE' : metric === 'rangeDesc' ? 'AUTONOMÍA MÁXIMA' : metric === 'trunkDesc' ? 'MALETERO' : metric === 'powerDesc' ? 'POTENCIA MÁXIMA' : '0–100 KM/H'}</span><strong>${metric === 'priceAsc' ? (car.priceMin == null ? 'Sin precio' : car.priceMin.toLocaleString('es-ES') + ' €') : metric === 'rangeDesc' ? car.maxRangeVal + ' km' : metric === 'trunkDesc' ? (car.trunk == null ? 'Sin datos' : car.trunk + ' L') : metric === 'powerDesc' ? (maxPowerCv(car) == null ? 'Sin datos' : maxPowerCv(car) + ' CV') : (bestAcceleration(car) == null ? 'Sin datos' : bestAcceleration(car).toLocaleString('es-ES') + ' s')}</strong></div>` : ''}
+                        ${isRanking ? `<div class="ranking-featured-value"><span>${metric === 'priceAsc' ? 'PRECIO DESDE' : metric === 'rangeDesc' ? 'AUTONOMÍA MÁXIMA' : metric === 'trunkDesc' ? 'MALETERO' : metric === 'powerDesc' ? 'POTENCIA MÁXIMA' : metric === 'chargingDesc' ? 'CARGA RÁPIDA MÁXIMA' : '0–100 KM/H'}</span><strong>${metric === 'priceAsc' ? (car.priceMin == null ? 'Sin precio' : car.priceMin.toLocaleString('es-ES') + ' €') : metric === 'rangeDesc' ? car.maxRangeVal + ' km' : metric === 'trunkDesc' ? (car.trunk == null ? 'Sin datos' : car.trunk + ' L') : metric === 'powerDesc' ? (maxPowerCv(car) == null ? 'Sin datos' : maxPowerCv(car) + ' CV') : metric === 'chargingDesc' ? (maxDcChargingKw(car) == null ? 'Sin datos' : maxDcChargingKw(car).toLocaleString('es-ES') + ' kW') : (bestAcceleration(car) == null ? 'Sin datos' : bestAcceleration(car).toLocaleString('es-ES') + ' s')}</strong></div>` : ''}
                         <div class="car-primary-specs">
                             <div><i class="fa-solid fa-tag" aria-hidden="true"></i><strong>${priceText}</strong><small>Precio sin ayudas</small></div>
                             <div><i class="fa-solid fa-road" aria-hidden="true"></i><strong>${rangeText}</strong><small>${car.rangeText.includes('WMTC') ? 'Autonomía WMTC' : 'Autonomía WLTP'}</small></div>
@@ -1543,11 +1569,14 @@ let currentImageIndexes = {};
             const minTrunk = Number(document.getElementById('trunk-filter').value);
             const category = document.getElementById('catalogue-category')?.value || '';
             const status = document.getElementById('catalogue-status')?.value || '';
+            const rankingMetric = document.body.dataset.catalogueView === 'ranking' ? document.getElementById('ranking-metric').value : null;
             const filtered = carsData.filter(car => {
                 if (category && catalogueCategory(car) !== category) return false;
                 if (status && catalogueStatus(car) !== status) return false;
                 if (!Array.isArray(car.images) || !car.images.length) return false;
                 if (document.body.dataset.catalogueView === 'ranking' && (car.upcoming || car.underReview)) return false;
+                if (rankingMetric === 'accelerationAsc' && bestAcceleration(car) == null) return false;
+                if (rankingMetric === 'chargingDesc' && maxDcChargingKw(car) == null) return false;
 
                 const selectedBrand = document.body.dataset.selectedBrand;
                 const brandMatch = !selectedBrand || normalizeCarSearch(car.brand) === selectedBrand;
