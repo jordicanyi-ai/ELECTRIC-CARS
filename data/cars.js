@@ -49914,4 +49914,878 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "brand": "Mercedes-Benz",
+  "launchYear": 2026,
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Mercedes-Benz es una marca alemana de Mercedes-Benz Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "dataStatus": {
+    "status": "Gama y datos técnicos verificados.",
+    "checkedAt": "25/12/2026"
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % (ref.)"
+  },
+  "id": 224,
+  "model": "GLA Eléctrico",
+  "type": "SUV",
+  "seats": 5,
+  "priceMin": 54750,
+  "priceMax": 59995,
+  "priceText": "54.750–59.995 €",
+  "rangeText": "640–654 km",
+  "minRangeVal": 640,
+  "maxRangeVal": 654,
+  "batteryText": "85 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "272–354 CV",
+  "trunk": 410,
+  "frunkText": "107 L",
+  "weightKg": 2155,
+  "weightText": "2.155–2.235 kg (MOM)",
+  "acceleration": "5,4–7,3 s",
+  "dimensions": "4,565 × 1,873 × 1,604 m",
+  "charging": "320 kW CC · 10–80 % en 22 min",
+  "description": "El GLA eléctrico de nueva generación (H244) es un SUV compacto de cinco plazas con arquitectura de 800 V. En España se ofrece con tracción trasera 250+ o integral 350 4MATIC y una batería de 85 kWh útiles en ambos casos. Combina 410 litros de maletero trasero con 107 litros bajo el capó.",
+  "highlights": [
+    "Autonomía WLTP de 640–654 km.",
+    "Carga de 320 kW CC: 10–80 % en 22 minutos.",
+    "Maletero delantero de 107 L.",
+    "Hasta 2.000 kg de remolque con la versión 4MATIC."
+  ],
+  "considerations": [
+    "Precio de acceso superior a 54.000 €.",
+    "El GLA 250+ pesa 2.155 kg en orden de marcha.",
+    "Carga CA de 22 kW opcional."
+  ],
+  "idealFor": [
+    "Familias",
+    "SUV compacto",
+    "Viajes largos"
+  ],
+  "trims": [
+    {
+      "name": "250+",
+      "price": "54.750 €",
+      "priceValue": 54750,
+      "battery": "85 kWh útiles",
+      "batteryType": "NMC",
+      "power": "200 kW (272 CV)",
+      "range": "654 km WLTP",
+      "rangeValue": 654,
+      "weightKg": 2155,
+      "accel": "7,3 s",
+      "charging": "320 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 410,
+      "frunkText": "107 L",
+      "traction": "Tracción trasera",
+      "source": "https://www.mercedes-benz.es/passengercars/models/suv/gla-electric/overview.html"
+    },
+    {
+      "name": "350 4MATIC",
+      "price": "59.995 €",
+      "priceValue": 59995,
+      "battery": "85 kWh útiles",
+      "batteryType": "NMC",
+      "power": "260 kW (354 CV)",
+      "range": "640 km WLTP",
+      "rangeValue": 640,
+      "weightKg": 2235,
+      "accel": "5,4 s",
+      "charging": "320 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 410,
+      "frunkText": "107 L",
+      "traction": "Tracción integral",
+      "source": "https://www.mercedes-benz.es/passengercars/models/suv/gla-electric/overview.html"
+    }
+  ],
+  "images": [
+    "img/cars/mercedes-gla-electrico/mercedes_gla_electrico_01.webp",
+    "img/cars/mercedes-gla-electrico/mercedes_gla_electrico_02.webp",
+    "img/cars/mercedes-gla-electrico/mercedes_gla_electrico_03.webp",
+    "img/cars/mercedes-gla-electrico/mercedes_gla_electrico_04.webp",
+    "img/cars/mercedes-gla-electrico/mercedes_gla_electrico_05.webp",
+    "img/cars/mercedes-gla-electrico/mercedes_gla_electrico_06.webp",
+    "img/cars/mercedes-gla-electrico/mercedes_gla_electrico_07.webp",
+    "img/cars/mercedes-gla-electrico/mercedes_gla_electrico_08.webp"
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-013-punktum-jpg-3512110",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-028-punktum-jpg-3512115",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-015-punktum-jpg-3512112",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-035-punktum-jpg-3512118",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-037-punktum-jpg-3512120",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-038-punktum-jpg-3512121",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-033-punktum-jpg-3512117",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-029-punktum-jpg-3512116"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-gla-electrico/mercedes_gla_electrico_01.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-013-punktum-jpg-3512110",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-013-punktum-jpg-3512110",
+      "note": "Mercedes-Benz GLA H244 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-gla-electrico/mercedes_gla_electrico_02.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-028-punktum-jpg-3512115",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-028-punktum-jpg-3512115",
+      "note": "Mercedes-Benz GLA H244 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-gla-electrico/mercedes_gla_electrico_03.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-015-punktum-jpg-3512112",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-015-punktum-jpg-3512112",
+      "note": "Mercedes-Benz GLA H244 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-gla-electrico/mercedes_gla_electrico_04.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-035-punktum-jpg-3512118",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-035-punktum-jpg-3512118",
+      "note": "Mercedes-Benz GLA H244 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-gla-electrico/mercedes_gla_electrico_05.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-037-punktum-jpg-3512120",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-037-punktum-jpg-3512120",
+      "note": "Mercedes-Benz GLA H244 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-gla-electrico/mercedes_gla_electrico_06.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-038-punktum-jpg-3512121",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-038-punktum-jpg-3512121",
+      "note": "Mercedes-Benz GLA H244 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-gla-electrico/mercedes_gla_electrico_07.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-033-punktum-jpg-3512117",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-033-punktum-jpg-3512117",
+      "note": "Mercedes-Benz GLA H244 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-gla-electrico/mercedes_gla_electrico_08.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-029-punktum-jpg-3512116",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/26c0228-029-punktum-jpg-3512116",
+      "note": "Mercedes-Benz GLA H244 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    }
+  ],
+  "colors": [
+    {
+      "name": "MANUFAKTUR negro cosmos magno",
+      "hex": "#303235"
+    },
+    {
+      "name": "Negro noche",
+      "hex": "#16191B"
+    },
+    {
+      "name": "Blanco polar",
+      "hex": "#F4F4EF"
+    },
+    {
+      "name": "Verde menta",
+      "hex": "#B8CFC0"
+    },
+    {
+      "name": "Azul claro metalizado",
+      "hex": "#8FAFC2"
+    },
+    {
+      "name": "Negro cosmos metalizado",
+      "hex": "#23272A"
+    },
+    {
+      "name": "Plata Hightech",
+      "hex": "#B8BDC1"
+    },
+    {
+      "name": "MANUFAKTUR rojo Patagonia",
+      "hex": "#9D252D"
+    },
+    {
+      "name": "MANUFAKTUR gris alpino",
+      "hex": "#74787A"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/mercedes/gla-ev/colores"
+  ],
+  "brandUrl": "https://www.mercedes-benz.es/passengercars/models/suv/gla-electric/overview.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie al contado, IVA incluido.",
+    "source": "https://ev.guru/es-es/coches-electricos/mercedes-benz-gla/"
+  },
+  "chargingInfo": {
+    "dcMax": "320 kW",
+    "acMax": "11 kW (22 opcional)",
+    "fastChargeText": "10–80 % en 22 min",
+    "connector": "CCS2",
+    "v2l": null
+  },
+  "sources": [
+    "https://www.mercedes-benz.es/passengercars/models/suv/gla-electric/overview.html",
+    "https://www.mercedes-benz.es/passengercars/models/electric.html",
+    "https://ev.guru/es-es/coches-electricos/mercedes-benz-gla/",
+    "https://www.carwow.es/mercedes/gla-ev/colores",
+    "https://www.mercedes-benz.es/passengercars/services/warranty.html",
+    "https://cocheselectricos.es/mercedes-gla-2026/"
+  ],
+  "technicalNotes": {
+    "price": "PVP configurador España: 54.750,00 y 59.994,99 euros; redondeados. No incluida la variante GLA 200 de otros países.",
+    "battery": "NMC 85 kWh en las versiones 250+/350.",
+    "weight": "MOM fabricante, con conductor.",
+    "warranty": "8 años/160.000 km de referencia para GLA y 70 % referencia Mercedes, condiciones España a confirmar."
+  },
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Mercedes-Benz%20GLA%20El%C3%A9ctrico%20prueba",
+      "thumb": "img/cars/mercedes-gla-electrico/mercedes_gla_electrico_01.webp"
+    }
+  ]
+},
+{
+  "brand": "Mercedes-Benz",
+  "launchYear": 2026,
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Mercedes-Benz es una marca alemana de Mercedes-Benz Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "dataStatus": {
+    "status": "Gama y datos técnicos verificados.",
+    "checkedAt": "25/12/2026"
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % (ref.)"
+  },
+  "id": 225,
+  "model": "AMG GT 4 Puertas Coupé Eléctrico",
+  "type": "Berlina deportiva",
+  "seats": "4–5",
+  "priceMin": 129500,
+  "priceMax": 206500,
+  "priceText": "129.500–206.500 €",
+  "rangeText": "678–787 km",
+  "minRangeVal": 678,
+  "maxRangeVal": 787,
+  "batteryText": "106 kWh útiles",
+  "batteryType": "NCMA",
+  "powerText": "544–1.169 CV",
+  "trunk": 400,
+  "frunkText": "41 L",
+  "weightKg": 2450,
+  "weightText": "2.450–2.535 kg (MOM)",
+  "acceleration": "2,4–3,9 s",
+  "dimensions": "5,092–5,093 × 1,958 × 1,413–1,420 m",
+  "charging": "600 kW CC · 10–80 % en 11 min",
+  "description": "El AMG GT eléctrico de cuatro puertas (C590) es un gran turismo sobre la plataforma de alto rendimiento AMG.EA. El GT 53 utiliza dos motores síncronos y los GT 55 y GT 63 incorporan tres motores de flujo axial. Sus tres versiones comparten una batería de 106 kWh útiles y tracción integral; tiene cuatro plazas de serie y una quinta opcional.",
+  "highlights": [
+    "Carga rápida de 600 kW, 10–80 % en 11 min con cargador compatible.",
+    "GT 63: 1.169 CV y 0–100 km/h en 2,4 s en configuración de referencia.",
+    "GT 53: 787 km de autonomía WLTP.",
+    "Batería NCMA de celdas refrigeradas directamente y plataforma de 800 V."
+  ],
+  "considerations": [
+    "Precio elevado y dimensiones superiores a cinco metros.",
+    "Para la máxima potencia de recarga necesita infraestructura compatible.",
+    "Peso en orden de marcha de 2.450–2.535 kg."
+  ],
+  "idealFor": [
+    "Gran turismo",
+    "Prestaciones",
+    "Viajes largos"
+  ],
+  "trims": [
+    {
+      "name": "GT 53",
+      "price": "129.500 €",
+      "priceValue": 129500,
+      "battery": "106 kWh útiles",
+      "batteryType": "NCMA",
+      "power": "400 kW (544 CV)",
+      "range": "787 km WLTP",
+      "rangeValue": 787,
+      "weightKg": 2450,
+      "accel": "3,9 s",
+      "charging": "600 kW CC / 11 kW CA",
+      "trunk": 400,
+      "frunkText": "41 L",
+      "traction": "Tracción integral",
+      "source": "https://ev.guru/es-es/coches-electricos/mercedes-amg-gt-4-puertas/"
+    },
+    {
+      "name": "GT 55",
+      "price": "160.500 €",
+      "priceValue": 160500,
+      "battery": "106 kWh útiles",
+      "batteryType": "NCMA",
+      "power": "600 kW (816 CV)",
+      "range": "684 km WLTP",
+      "rangeValue": 684,
+      "weightKg": 2535,
+      "accel": "2,8 s",
+      "charging": "600 kW CC / 11 kW CA",
+      "trunk": 400,
+      "frunkText": "41 L",
+      "traction": "Tracción integral",
+      "source": "https://ev.guru/es-es/coches-electricos/mercedes-amg-gt-4-puertas/"
+    },
+    {
+      "name": "GT 63",
+      "price": "206.500 €",
+      "priceValue": 206500,
+      "battery": "106 kWh útiles",
+      "batteryType": "NCMA",
+      "power": "860 kW (1.169 CV)",
+      "range": "678 km WLTP",
+      "rangeValue": 678,
+      "weightKg": 2535,
+      "accel": "2,4 s",
+      "charging": "600 kW CC / 11 kW CA",
+      "trunk": 400,
+      "frunkText": "41 L",
+      "traction": "Tracción integral",
+      "source": "https://ev.guru/es-es/coches-electricos/mercedes-amg-gt-4-puertas/"
+    }
+  ],
+  "images": [
+    "img/cars/mercedes-amg-gt-4-puertas/mercedes_amg_gt_4_puertas_01.webp",
+    "img/cars/mercedes-amg-gt-4-puertas/mercedes_amg_gt_4_puertas_02.webp",
+    "img/cars/mercedes-amg-gt-4-puertas/mercedes_amg_gt_4_puertas_03.webp",
+    "img/cars/mercedes-amg-gt-4-puertas/mercedes_amg_gt_4_puertas_04.webp",
+    "img/cars/mercedes-amg-gt-4-puertas/mercedes_amg_gt_4_puertas_05.webp",
+    "img/cars/mercedes-amg-gt-4-puertas/mercedes_amg_gt_4_puertas_06.webp",
+    "img/cars/mercedes-amg-gt-4-puertas/mercedes_amg_gt_4_puertas_07.webp",
+    "img/cars/mercedes-amg-gt-4-puertas/mercedes_amg_gt_4_puertas_08.webp"
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3474232",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3474234",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3474235",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3474230",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3474231",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3474228",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3474243",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3479950"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-amg-gt-4-puertas/mercedes_amg_gt_4_puertas_01.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3474232",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3474232",
+      "note": "Mercedes-AMG GT C590 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-amg-gt-4-puertas/mercedes_amg_gt_4_puertas_02.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3474234",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3474234",
+      "note": "Mercedes-AMG GT C590 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-amg-gt-4-puertas/mercedes_amg_gt_4_puertas_03.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3474235",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3474235",
+      "note": "Mercedes-AMG GT C590 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-amg-gt-4-puertas/mercedes_amg_gt_4_puertas_04.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3474230",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3474230",
+      "note": "Mercedes-AMG GT C590 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-amg-gt-4-puertas/mercedes_amg_gt_4_puertas_05.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3474231",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3474231",
+      "note": "Mercedes-AMG GT C590 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-amg-gt-4-puertas/mercedes_amg_gt_4_puertas_06.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3474228",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3474228",
+      "note": "Mercedes-AMG GT C590 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-amg-gt-4-puertas/mercedes_amg_gt_4_puertas_07.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3474243",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3474243",
+      "note": "Mercedes-AMG GT C590 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-amg-gt-4-puertas/mercedes_amg_gt_4_puertas_08.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3479950",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-4-door-coupe-3479950",
+      "note": "Mercedes-AMG GT C590 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    }
+  ],
+  "colors": [
+    {
+      "name": "Negro",
+      "hex": "#181A1C"
+    },
+    {
+      "name": "Negro obsidiana metalizado",
+      "hex": "#202326"
+    },
+    {
+      "name": "Plata lavanda metalizado",
+      "hex": "#B1AEB9"
+    },
+    {
+      "name": "Azul claro metalizado",
+      "hex": "#8FAFC2"
+    },
+    {
+      "name": "Gris grafito metalizado",
+      "hex": "#53575B"
+    },
+    {
+      "name": "Plata high-tech metalizado",
+      "hex": "#B4B8BC"
+    },
+    {
+      "name": "MANUFAKTUR blanco opalita bright",
+      "hex": "#EDECE6"
+    },
+    {
+      "name": "MANUFAKTUR olivo metalizado",
+      "hex": "#565C3D"
+    },
+    {
+      "name": "MANUFAKTUR solarbeam metalizado",
+      "hex": "#E8BD16"
+    },
+    {
+      "name": "MANUFAKTUR naranja flama metalizado",
+      "hex": "#DA6329"
+    },
+    {
+      "name": "MANUFAKTUR rojo rubelita metalizado",
+      "hex": "#7D2637"
+    },
+    {
+      "name": "MANUFAKTUR gris silicio",
+      "hex": "#8A8F96"
+    },
+    {
+      "name": "MANUFAKTUR gris alpino",
+      "hex": "#74787A"
+    },
+    {
+      "name": "MANUFAKTUR negro noche magno",
+      "hex": "#303235"
+    },
+    {
+      "name": "MANUFAKTUR Sunny Lime magno",
+      "hex": "#D0D929"
+    },
+    {
+      "name": "MANUFAKTUR Angel Blue magno",
+      "hex": "#82ABCC"
+    },
+    {
+      "name": "MANUFAKTUR blanco opalita magno",
+      "hex": "#E8E7DF"
+    },
+    {
+      "name": "MANUFAKTUR Miami silver magno",
+      "hex": "#ACB2B7"
+    },
+    {
+      "name": "MANUFAKTUR plata high-tech magno",
+      "hex": "#B5B8BB"
+    },
+    {
+      "name": "MANUFAKTUR gris grafito magno",
+      "hex": "#57595B"
+    },
+    {
+      "name": "MANUFAKTUR Orange Pearl",
+      "hex": "#F57823"
+    }
+  ],
+  "colorSources": [
+    "https://dam.oneweb.mercedes-benz.com/api/public/content/belgium-passengercars-pricelist-2026-august-tarif_amg_gt_4_door.pdf",
+    "https://www.carwow.es/mercedes/amg-gt/colores",
+    "https://media.mercedes-benz.com/en/article/889c82db-2382-4568-8338-50f261f8cdfb"
+  ],
+  "brandUrl": "https://www.mercedes-benz.es/passengercars/models/coupe/amg-gt-4-door/overview.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie al contado, IVA incluido.",
+    "source": "https://ev.guru/es-es/coches-electricos/mercedes-amg-gt-4-puertas/"
+  },
+  "chargingInfo": {
+    "dcMax": "600 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 11 min",
+    "connector": "CCS2",
+    "v2l": null
+  },
+  "sources": [
+    "https://www.mercedes-benz.es/passengercars/models/coupe/amg-gt-4-door/overview.html",
+    "https://www.mercedes-benz.es/passengercars/models/electric.html",
+    "https://ev.guru/es-es/coches-electricos/mercedes-amg-gt-4-puertas/",
+    "https://media.mercedes-benz.com/en/article/c8b7109f-2287-4070-b776-9204da1513ef",
+    "https://dam.oneweb.mercedes-benz.com/api/public/content/belgium-passengercars-pricelist-2026-august-tarif_amg_gt_4_door.pdf",
+    "https://www.mercedes-benz.es/passengercars/services/warranty.html",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/amg-gt-4-tuerer-coupe/293/351151/",
+    "https://www.km77.com/coches/mercedes/amg-gt/2026/4-puertas-coupe/estandar/amg-gt-55-4-puertas-coupe/datos/equipamiento"
+  ],
+  "technicalNotes": {
+    "price": "Tres configuraciones españolas verificadas 21/12/2026. GT 53 129.500, GT55 160.499,99, GT63 206.500,05.",
+    "range": "Valores base WLTP de configuración española.",
+    "acceleration": "0–100 km/h de referencia del configurador España; hasta 2,1 s en GT63 con paquete específico no se mezcla.",
+    "battery": "NCMA (níquel, cobalto, manganeso y aluminio) fabricante.",
+    "charging": "600 kW con AMG Performance Charging código 694 en configurador español; en otros mercados 350 kW de serie, 600 opcional. 11 kW CA oficial; comprobar opciones.",
+    "warranty": "8 años / 160.000 km 70 % referencia ADAC para C590 europeo; condiciones contractuales españolas por confirmar.",
+    "colors": "Paleta normal oficial del C590, más Orange Pearl desde 14/12. MANUFAKTUR Exclusivo ofrece adicionales según pedido."
+  },
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Mercedes-Benz%20AMG%20GT%204%20Puertas%20Coup%C3%A9%20El%C3%A9ctrico%20prueba",
+      "thumb": "img/cars/mercedes-amg-gt-4-puertas/mercedes_amg_gt_4_puertas_01.webp"
+    }
+  ]
+},
+{
+  "brand": "Mercedes-Benz",
+  "launchYear": 2026,
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Mercedes-Benz es una marca alemana de Mercedes-Benz Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "dataStatus": {
+    "status": "Gama y datos técnicos verificados.",
+    "checkedAt": "25/12/2026"
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % (ref.)"
+  },
+  "id": 226,
+  "model": "AMG GT SUV Eléctrico",
+  "type": "SUV grande",
+  "seats": 5,
+  "priceMin": 128000,
+  "priceMax": 128000,
+  "priceText": "128.000 €",
+  "rangeText": "663 km",
+  "minRangeVal": 663,
+  "maxRangeVal": 663,
+  "batteryText": "106 kWh útiles",
+  "batteryType": "NCMA",
+  "powerText": "544 CV",
+  "trunk": 607,
+  "frunkText": "78 L",
+  "weightKg": 2600,
+  "weightText": "2.600 kg (MOM)",
+  "acceleration": "4,2 s",
+  "dimensions": "5,084 × 2,001 × 1,653 m",
+  "charging": "600 kW CC · 10–80 % en 11 min",
+  "description": "El AMG GT SUV (X591) es el segundo eléctrico sobre la plataforma AMG.EA. El GT 53, única versión configurable en España a fecha de revisión, tiene dos motores síncronos, tracción integral y 106 kWh útiles de batería. Ofrece cinco plazas y 607 litros de maletero más un compartimento delantero de 78 litros. La galería incluye otros acabados de la misma gama.",
+  "highlights": [
+    "663 km de autonomía WLTP.",
+    "Carga CC de 600 kW con infraestructura compatible, 10–80 % en 11 minutos.",
+    "544 CV, tracción integral y dirección trasera.",
+    "Maletero de 607 L más 78 L delante."
+  ],
+  "considerations": [
+    "GT 55 y GT 63 todavía no tienen tarifa confirmada en España.",
+    "Peso de 2.600 kg y más de dos metros de ancho.",
+    "Disponibilidad de la máxima potencia de carga según configuración."
+  ],
+  "idealFor": [
+    "SUV deportivo",
+    "Viajes largos",
+    "Familias"
+  ],
+  "trims": [
+    {
+      "name": "GT 53",
+      "price": "128.000 €",
+      "priceValue": 128000,
+      "battery": "106 kWh útiles",
+      "batteryType": "NCMA",
+      "power": "400 kW (544 CV)",
+      "range": "663 km WLTP",
+      "rangeValue": 663,
+      "weightKg": 2600,
+      "accel": "4,2 s",
+      "charging": "600 kW CC / 11 kW CA",
+      "trunk": 607,
+      "frunkText": "78 L",
+      "traction": "Tracción integral",
+      "source": "https://www.mercedes-benz.es/passengercars/models/suv/amg-gt-suv/overview.html"
+    }
+  ],
+  "images": [
+    "img/cars/mercedes-amg-gt-suv/mercedes_amg_gt_suv_01.webp",
+    "img/cars/mercedes-amg-gt-suv/mercedes_amg_gt_suv_02.webp",
+    "img/cars/mercedes-amg-gt-suv/mercedes_amg_gt_suv_03.webp",
+    "img/cars/mercedes-amg-gt-suv/mercedes_amg_gt_suv_04.webp",
+    "img/cars/mercedes-amg-gt-suv/mercedes_amg_gt_suv_05.webp",
+    "img/cars/mercedes-amg-gt-suv/mercedes_amg_gt_suv_06.webp",
+    "img/cars/mercedes-amg-gt-suv/mercedes_amg_gt_suv_07.webp",
+    "img/cars/mercedes-amg-gt-suv/mercedes_amg_gt_suv_08.webp"
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-63-suv-3560091",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-63-suv-3560092",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-63-suv-3560094",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-suv-3560079",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-suv-3560085",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-suv-3560084",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-63-suv-3560087",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-55-suv-3560088"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-amg-gt-suv/mercedes_amg_gt_suv_01.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-63-suv-3560091",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-63-suv-3560091",
+      "note": "Mercedes-AMG GT X591 SUV eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte. Imágenes oficiales de la gama (incluyen GT 55/63); la versión ofertada actualmente en España es GT 53."
+    },
+    {
+      "path": "/img/cars/mercedes-amg-gt-suv/mercedes_amg_gt_suv_02.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-63-suv-3560092",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-63-suv-3560092",
+      "note": "Mercedes-AMG GT X591 SUV eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte. Imágenes oficiales de la gama (incluyen GT 55/63); la versión ofertada actualmente en España es GT 53."
+    },
+    {
+      "path": "/img/cars/mercedes-amg-gt-suv/mercedes_amg_gt_suv_03.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-63-suv-3560094",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-63-suv-3560094",
+      "note": "Mercedes-AMG GT X591 SUV eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte. Imágenes oficiales de la gama (incluyen GT 55/63); la versión ofertada actualmente en España es GT 53."
+    },
+    {
+      "path": "/img/cars/mercedes-amg-gt-suv/mercedes_amg_gt_suv_04.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-suv-3560079",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-suv-3560079",
+      "note": "Mercedes-AMG GT X591 SUV eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte. Imágenes oficiales de la gama (incluyen GT 55/63); la versión ofertada actualmente en España es GT 53."
+    },
+    {
+      "path": "/img/cars/mercedes-amg-gt-suv/mercedes_amg_gt_suv_05.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-suv-3560085",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-suv-3560085",
+      "note": "Mercedes-AMG GT X591 SUV eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte. Imágenes oficiales de la gama (incluyen GT 55/63); la versión ofertada actualmente en España es GT 53."
+    },
+    {
+      "path": "/img/cars/mercedes-amg-gt-suv/mercedes_amg_gt_suv_06.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-suv-3560084",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-suv-3560084",
+      "note": "Mercedes-AMG GT X591 SUV eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte. Imágenes oficiales de la gama (incluyen GT 55/63); la versión ofertada actualmente en España es GT 53."
+    },
+    {
+      "path": "/img/cars/mercedes-amg-gt-suv/mercedes_amg_gt_suv_07.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-63-suv-3560087",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-63-suv-3560087",
+      "note": "Mercedes-AMG GT X591 SUV eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte. Imágenes oficiales de la gama (incluyen GT 55/63); la versión ofertada actualmente en España es GT 53."
+    },
+    {
+      "path": "/img/cars/mercedes-amg-gt-suv/mercedes_amg_gt_suv_08.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-55-suv-3560088",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-amg-gt-55-suv-3560088",
+      "note": "Mercedes-AMG GT X591 SUV eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte. Imágenes oficiales de la gama (incluyen GT 55/63); la versión ofertada actualmente en España es GT 53."
+    }
+  ],
+  "colors": [
+    {
+      "name": "Negro",
+      "hex": "#181A1C"
+    },
+    {
+      "name": "Negro obsidiana metalizado",
+      "hex": "#202326"
+    },
+    {
+      "name": "Plata lavanda metalizado",
+      "hex": "#B1AEB9"
+    },
+    {
+      "name": "Azul claro metalizado",
+      "hex": "#8FAFC2"
+    },
+    {
+      "name": "Gris grafito metalizado",
+      "hex": "#53575B"
+    },
+    {
+      "name": "Plata high-tech metalizado",
+      "hex": "#B4B8BC"
+    },
+    {
+      "name": "MANUFAKTUR blanco opalita bright",
+      "hex": "#EDECE6"
+    },
+    {
+      "name": "MANUFAKTUR olivo metalizado",
+      "hex": "#565C3D"
+    },
+    {
+      "name": "MANUFAKTUR solarbeam metalizado",
+      "hex": "#E8BD16"
+    },
+    {
+      "name": "MANUFAKTUR naranja flama metalizado",
+      "hex": "#DA6329"
+    },
+    {
+      "name": "MANUFAKTUR rojo rubelita metalizado",
+      "hex": "#7D2637"
+    },
+    {
+      "name": "MANUFAKTUR gris silicio",
+      "hex": "#8A8F96"
+    },
+    {
+      "name": "MANUFAKTUR gris alpino",
+      "hex": "#74787A"
+    },
+    {
+      "name": "MANUFAKTUR negro noche magno",
+      "hex": "#303235"
+    },
+    {
+      "name": "MANUFAKTUR Sunny Lime magno",
+      "hex": "#D0D929"
+    },
+    {
+      "name": "MANUFAKTUR Angel Blue magno",
+      "hex": "#82ABCC"
+    },
+    {
+      "name": "MANUFAKTUR blanco opalita magno",
+      "hex": "#E8E7DF"
+    },
+    {
+      "name": "MANUFAKTUR Miami silver magno",
+      "hex": "#ACB2B7"
+    },
+    {
+      "name": "MANUFAKTUR plata high-tech magno",
+      "hex": "#B5B8BB"
+    },
+    {
+      "name": "MANUFAKTUR gris grafito magno",
+      "hex": "#57595B"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/mercedes/amg-gt-suv/colores",
+    "https://media.mercedes-benz.com/en/article/7d4d77de-1aad-4c4c-8a89-a3e140109495"
+  ],
+  "brandUrl": "https://www.mercedes-benz.es/passengercars/models/suv/amg-gt-suv/overview.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie al contado, IVA incluido.",
+    "source": "https://ev.guru/es-es/coches-electricos/mercedes-amg-gt-suv/"
+  },
+  "chargingInfo": {
+    "dcMax": "600 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 11 min",
+    "connector": "CCS2",
+    "v2l": null
+  },
+  "sources": [
+    "https://www.mercedes-benz.es/passengercars/models/suv/amg-gt-suv/overview.html",
+    "https://www.mercedes-benz.es/passengercars/models/electric.html",
+    "https://ev.guru/es-es/coches-electricos/mercedes-amg-gt-suv/",
+    "https://media.mercedes-benz.com/en/article/7d4d77de-1aad-4c4c-8a89-a3e140109495",
+    "https://www.carwow.es/mercedes/amg-gt-suv/colores",
+    "https://www.mercedes-benz.es/passengercars/services/warranty.html",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/amg-gt-suv/591/353266/"
+  ],
+  "technicalNotes": {
+    "availability": "GT53 configurador España 21/12; GT55 y GT63 aún sin PVP España, no incluir ni aplicar sus 710 kW/128 kWh.",
+    "price": "PVP 128.000 oficial España, sin promociones, IVA incluido.",
+    "charging": "España ficha 600 kW y 11 min; Alemania/Francia 350 kW estándar y 600 opcional. Ver configuración.",
+    "battery": "NCMA confirmado ADAC.",
+    "trunk": "607 L España, 78 L frunk ADAC mismo X591.",
+    "warranty": "8 años / 160.000 km 70 % referencia ADAC para X591 europeo; condiciones contractuales españolas por confirmar.",
+    "photos": "Fotografías oficiales X591, muestran GT55/63 y habitáculo compartido; no se atribuyen a la versión GT53.",
+    "colors": "Selección de la carta española; más de 60 pinturas personalizadas bajo pedido."
+  },
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Mercedes-Benz%20AMG%20GT%20SUV%20El%C3%A9ctrico%20prueba",
+      "thumb": "img/cars/mercedes-amg-gt-suv/mercedes_amg_gt_suv_01.webp"
+    }
+  ]
+}
 ];
