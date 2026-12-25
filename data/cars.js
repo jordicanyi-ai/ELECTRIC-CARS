@@ -55217,5 +55217,444 @@ const carsData = [
     "checkedAt": "26/12/2026",
     "status": "Cinco versiones, precios, pesos y datos técnicos contrastados. Ocho fotografías reales y siete colores."
   }
+},
+{
+  "id": 242,
+  "brand": "MINI",
+  "model": "Aceman",
+  "slug": "mini-aceman",
+  "type": "SUV",
+  "launchYear": 2024,
+  "seats": 5,
+  "priceMin": 32740,
+  "priceMax": 44820,
+  "priceText": "32.740–44.820 €",
+  "rangeText": "306–405 km WLTP",
+  "minRangeVal": 306,
+  "maxRangeVal": 405,
+  "batteryText": "38,5–49,2 kWh útiles (42,5–54,2 kWh brutos)",
+  "batteryType": "NMC",
+  "powerText": "184–258 CV (135–190 kW)",
+  "trunk": 300,
+  "trunkText": "300 L (1.005 L abatidos)",
+  "frunk": 0,
+  "frunkText": "No dispone",
+  "weightKg": 1720,
+  "weightText": "1.720–1.825 kg (según versión)",
+  "acceleration": "6,4–7,9 s",
+  "dimensions": "4,079 × 1,754 × 1,514 m (gama E/SE)",
+  "charging": "75–95 kW CC · 11 kW CA",
+  "description": "El MINI Aceman es un crossover 100 % eléctrico de cinco puertas y cinco plazas, situado entre el Cooper y el Countryman. Comparte su filosofía urbana con el Cooper, pero añade acceso más cómodo a las plazas traseras y un maletero de 300 litros. Las versiones E y SE ofrecen 184 y 218 CV, respectivamente, y el John Cooper Works lleva la potencia a 258 CV.",
+  "highlights": [
+    "Formato compacto de 4,08 metros y cinco plazas",
+    "Autonomía de 405 km WLTP en el SE Essential",
+    "Pantalla OLED circular y diseño interior personalizable",
+    "Hasta 258 CV en la versión John Cooper Works"
+  ],
+  "considerations": [
+    "Carga rápida limitada a 75–95 kW",
+    "Maletero de 300 litros sin compartimento delantero",
+    "Las versiones E tienen menos autonomía que las SE",
+    "El acabado JCW no equivale por sí solo al motor de 258 CV"
+  ],
+  "idealFor": [
+    "Uso urbano con cinco puertas y cinco plazas",
+    "Quien busca un crossover compacto y distintas opciones de potencia"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia en España con IVA, sin ayudas ni financiación.",
+    "source": "https://www.carwow.es/mini/aceman/caracteristicas-tecnicas"
+  },
+  "chargingInfo": {
+    "dcMax": "75–95 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 29–31 min",
+    "connector": "CCS2",
+    "v2l": "No disponible"
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "trims": [
+    {
+      "name": "E Essential",
+      "price": "32.740 €",
+      "priceValue": 32740,
+      "battery": "38,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "135 kW (184 CV)",
+      "range": "309 km WLTP",
+      "rangeValue": 309,
+      "weightKg": 1720,
+      "weightText": "1.720 kg",
+      "accel": "7,9 s",
+      "charging": "75 kW CC · 11 kW CA",
+      "trunk": 300,
+      "frunkText": "No dispone",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "source": "https://www.carwow.es/mini/aceman/caracteristicas-tecnicas"
+    },
+    {
+      "name": "E Blackyard",
+      "price": "33.730 €",
+      "priceValue": 33730,
+      "battery": "38,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "135 kW (184 CV)",
+      "range": "308 km WLTP",
+      "rangeValue": 308,
+      "weightKg": 1720,
+      "weightText": "1.720 kg",
+      "accel": "7,9 s",
+      "charging": "75 kW CC · 11 kW CA",
+      "trunk": 300,
+      "frunkText": "No dispone",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "source": "https://www.carwow.es/mini/aceman/caracteristicas-tecnicas"
+    },
+    {
+      "name": "E Classic",
+      "price": "34.320 €",
+      "priceValue": 34320,
+      "battery": "38,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "135 kW (184 CV)",
+      "range": "308 km WLTP",
+      "rangeValue": 308,
+      "weightKg": 1720,
+      "weightText": "1.720 kg",
+      "accel": "7,9 s",
+      "charging": "75 kW CC · 11 kW CA",
+      "trunk": 300,
+      "frunkText": "No dispone",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "source": "https://www.carwow.es/mini/aceman/caracteristicas-tecnicas"
+    },
+    {
+      "name": "E Favoured",
+      "price": "37.320 €",
+      "priceValue": 37320,
+      "battery": "38,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "135 kW (184 CV)",
+      "range": "307 km WLTP",
+      "rangeValue": 307,
+      "weightKg": 1720,
+      "weightText": "1.720 kg",
+      "accel": "7,9 s",
+      "charging": "75 kW CC · 11 kW CA",
+      "trunk": 300,
+      "frunkText": "No dispone",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "source": "https://www.carwow.es/mini/aceman/caracteristicas-tecnicas"
+    },
+    {
+      "name": "E JCW",
+      "price": "38.920 €",
+      "priceValue": 38920,
+      "battery": "38,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "135 kW (184 CV)",
+      "range": "306 km WLTP",
+      "rangeValue": 306,
+      "weightKg": 1720,
+      "weightText": "1.720 kg",
+      "accel": "7,9 s",
+      "charging": "75 kW CC · 11 kW CA",
+      "trunk": 300,
+      "frunkText": "No dispone",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "source": "https://www.carwow.es/mini/aceman/caracteristicas-tecnicas"
+    },
+    {
+      "name": "SE Essential",
+      "price": "35.740 €",
+      "priceValue": 35740,
+      "battery": "49,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "160 kW (218 CV)",
+      "range": "405 km WLTP",
+      "rangeValue": 405,
+      "weightKg": 1785,
+      "weightText": "1.785 kg",
+      "accel": "7,1 s",
+      "charging": "95 kW CC · 11 kW CA",
+      "trunk": 300,
+      "frunkText": "No dispone",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "source": "https://www.carwow.es/mini/aceman/caracteristicas-tecnicas"
+    },
+    {
+      "name": "SE Blackyard",
+      "price": "36.730 €",
+      "priceValue": 36730,
+      "battery": "49,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "160 kW (218 CV)",
+      "range": "401 km WLTP",
+      "rangeValue": 401,
+      "weightKg": 1785,
+      "weightText": "1.785 kg",
+      "accel": "7,1 s",
+      "charging": "95 kW CC · 11 kW CA",
+      "trunk": 300,
+      "frunkText": "No dispone",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "source": "https://www.carwow.es/mini/aceman/caracteristicas-tecnicas"
+    },
+    {
+      "name": "SE Classic",
+      "price": "38.610 €",
+      "priceValue": 38610,
+      "battery": "49,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "160 kW (218 CV)",
+      "range": "403 km WLTP",
+      "rangeValue": 403,
+      "weightKg": 1785,
+      "weightText": "1.785 kg",
+      "accel": "7,1 s",
+      "charging": "95 kW CC · 11 kW CA",
+      "trunk": 300,
+      "frunkText": "No dispone",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "source": "https://www.carwow.es/mini/aceman/caracteristicas-tecnicas"
+    },
+    {
+      "name": "SE Favoured",
+      "price": "40.320 €",
+      "priceValue": 40320,
+      "battery": "49,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "160 kW (218 CV)",
+      "range": "400 km WLTP",
+      "rangeValue": 400,
+      "weightKg": 1785,
+      "weightText": "1.785 kg",
+      "accel": "7,1 s",
+      "charging": "95 kW CC · 11 kW CA",
+      "trunk": 300,
+      "frunkText": "No dispone",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "source": "https://www.carwow.es/mini/aceman/caracteristicas-tecnicas"
+    },
+    {
+      "name": "SE JCW",
+      "price": "41.920 €",
+      "priceValue": 41920,
+      "battery": "49,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "160 kW (218 CV)",
+      "range": "398 km WLTP",
+      "rangeValue": 398,
+      "weightKg": 1785,
+      "weightText": "1.785 kg",
+      "accel": "7,1 s",
+      "charging": "95 kW CC · 11 kW CA",
+      "trunk": 300,
+      "frunkText": "No dispone",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "source": "https://www.carwow.es/mini/aceman/caracteristicas-tecnicas"
+    },
+    {
+      "name": "John Cooper Works",
+      "price": "44.820 €",
+      "priceValue": 44820,
+      "battery": "49,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "190 kW (258 CV)",
+      "range": "355 km WLTP",
+      "rangeValue": 355,
+      "weightKg": 1825,
+      "weightText": "1.825 kg",
+      "accel": "6,4 s",
+      "charging": "95 kW CC · 11 kW CA",
+      "trunk": 300,
+      "frunkText": "No dispone",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "source": "https://www.carwow.es/mini/aceman/caracteristicas-tecnicas"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Blazing Blue",
+      "hex": "#276D9D"
+    },
+    {
+      "name": "British Racing Green IV",
+      "hex": "#28493B"
+    },
+    {
+      "name": "Chili Red II",
+      "hex": "#BC3030"
+    },
+    {
+      "name": "Indigo Sunset Blue",
+      "hex": "#405A74"
+    },
+    {
+      "name": "Legend Grey",
+      "hex": "#6B6D6D"
+    },
+    {
+      "name": "Melting Silver III",
+      "hex": "#B9BDBD"
+    },
+    {
+      "name": "Midnight Black II",
+      "hex": "#212326"
+    },
+    {
+      "name": "Nanuq White",
+      "hex": "#EFEFE7"
+    },
+    {
+      "name": "Ocean Wave Green",
+      "hex": "#559B8D"
+    },
+    {
+      "name": "Rebel Red",
+      "hex": "#D8483C"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/mini/aceman/colores",
+    "https://www.mini.es/es_ES/home/range/mini-aceman.html"
+  ],
+  "images": [
+    "img/cars/mini-aceman/mini_aceman_01.webp",
+    "img/cars/mini-aceman/mini_aceman_02.webp",
+    "img/cars/mini-aceman/mini_aceman_03.webp",
+    "img/cars/mini-aceman/mini_aceman_04.webp",
+    "img/cars/mini-aceman/mini_aceman_05.webp",
+    "img/cars/mini-aceman/mini_aceman_06.webp",
+    "img/cars/mini-aceman/mini_aceman_07.webp",
+    "img/cars/mini-aceman/mini_aceman_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mini-aceman/mini_aceman_01.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mini_Aceman_DSC_7114.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "MINI Aceman J05, fotografía real. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/mini-aceman/mini_aceman_02.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Auto_2024,_Zurich_(PANA0985).jpg",
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "note": "MINI Aceman J05, fotografía real. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/mini-aceman/mini_aceman_03.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mini_Aceman_DSC_7115.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "MINI Aceman J05, fotografía real. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/mini-aceman/mini_aceman_04.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mini_Aceman_Auto_Zuerich_2024_DSC_6963.jpg",
+      "author": "Alexander-93",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "MINI Aceman J05, fotografía real. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/mini-aceman/mini_aceman_05.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_MINI_ACEMAN_SE_(J05)_interior.jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "note": "MINI Aceman SE J05, fotografía real del habitáculo con volante a la derecha (configuración de mercado japonés). Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/mini-aceman/mini_aceman_06.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mini_J05_Aceman_Favoured_Vescin_Beige_(3).jpg",
+      "author": "Damian B Oh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "MINI Aceman J05, fotografía real. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/mini-aceman/mini_aceman_07.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mini_Aceman_JCW_Trim_DSC_7053.jpg",
+      "author": "Alexander-93",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "MINI Aceman J05, fotografía real. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/mini-aceman/mini_aceman_08.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mini_J05_Aceman_SE_Favoured_Rebel_Red_(3).jpg",
+      "author": "Damian B Oh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "MINI Aceman J05, fotografía real. Redimensionada y convertida a WebP sin recorte."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Mini_Aceman_DSC_7114.jpg",
+    "https://commons.wikimedia.org/wiki/File:Auto_2024,_Zurich_(PANA0985).jpg",
+    "https://commons.wikimedia.org/wiki/File:Mini_Aceman_DSC_7115.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mini_Aceman_Auto_Zuerich_2024_DSC_6963.jpg",
+    "https://commons.wikimedia.org/wiki/File:BMW_MINI_ACEMAN_SE_(J05)_interior.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mini_J05_Aceman_Favoured_Vescin_Beige_(3).jpg",
+    "https://commons.wikimedia.org/wiki/File:Mini_Aceman_JCW_Trim_DSC_7053.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mini_J05_Aceman_SE_Favoured_Rebel_Red_(3).jpg"
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos del MINI Aceman en YouTube",
+      "url": "https://www.youtube.com/results?search_query=MINI+Aceman+E+SE+John+Cooper+Works",
+      "thumb": "img/cars/mini-aceman/mini_aceman_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/mini.svg",
+    "group": "BMW Group",
+    "relation": "Marca del grupo",
+    "note": "MINI es una marca de origen británico perteneciente al BMW Group, reconocida por sus vehículos compactos y su diseño característico."
+  },
+  "countryOrigin": "Reino Unido",
+  "automotiveGroup": "BMW Group",
+  "brandUrl": "https://www.mini.es/es_ES/home/range/mini-aceman.html",
+  "sources": [
+    "https://www.mini.es/es_ES/home/range/mini-aceman.html",
+    "https://www.mini.es/es_ES/home/range/mini-aceman/performance.html",
+    "https://www.mini.es/es_ES/home/range/all-electric-mini-aceman/technical-data.html",
+    "https://www.mini.at/content/dam/MINI/marketDSM_AT/mini_at/home/2026_PDFs/J05_MINI_Aceman_BEV_0526_online.pdf.asset.1774261043498.pdf#page=21",
+    "https://www.mini.it/content/dam/MINI/marketDSM_IT/mini_it/Offerpdf/Listino-All-Electric-MINI-Aceman-%28J05%29-Valido-dal-15-Gennaio-2026.pdf.asset.1768216176885.pdf#page=5",
+    "https://www.carwow.es/mini/aceman/caracteristicas-tecnicas",
+    "https://www.carwow.es/mini/aceman/colores",
+    "https://ev-database.org/car/2190/Mini-Aceman-E",
+    "https://ev-database.org/car/2191/Mini-Aceman-SE",
+    "https://ev-database.org/car/3059/Mini-Aceman-JCW",
+    "https://www.mini.es/es_ES/home/services/service-and-repair/warranties.html"
+  ],
+  "technicalNotes": "PVP de referencia español sin oferta, 11 combinaciones disponibles en Carwow; no se aplica precio promocional de MINI ni ayudas. Autonomías WLTP por acabado de la tarifa de referencia; MINI Austria indica 299–309/384–405/345–355 según opciones. 38,5/49,2 útiles y 42,5/54,2 brutos confirmados en documento MINI de mayo 2026. La FAQ española y ficha oficial austriaca confirman 75/95 kW, frente a errata 70 kW de tabla española; carga 29/31 min. Pesos CE con conductor de 75 kg contrastados en tarifa italiana y km77. Los 258 CV corresponden a motorización JCW, no al acabado E/SE JCW. Fotografías reales licenciadas, una de versión japonesa con volante a la derecha.",
+  "dataStatus": {
+    "checkedAt": "26/12/2026",
+    "status": "Once versiones, autonomía, batería, carga, garantía y diez colores contrastados. Ocho fotografías reales."
+  }
 }
 ];
