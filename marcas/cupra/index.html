@@ -40,10 +40,10 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
         </div>
     </header>
 <main class="brand-main"><a class="brand-back" href="/marcas/">← Todas las marcas</a><div class="brand-hero"><img id="brand-logo" class="brand-logo" alt="Logo de CUPRA" hidden><div><h1>CUPRA</h1><p class="brand-intro">Fabricante de coches eléctricos · España</p></div></div>
-<div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>España</strong></div><div class="brand-fact"><small>Fundación</small><strong>2018</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>CUPRA, Inc.</strong></div></div>
+<div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>España</strong></div><div class="brand-fact"><small>Fundación</small><strong>2018</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>SEAT S.A. · Volkswagen Group</strong></div></div>
 <section class="brand-section"><h2>Sobre CUPRA</h2><p>CUPRA nació en Barcelona como marca de orientación deportiva y diseño propio. Su oferta eléctrica combina modelos urbanos, compactos y SUV.</p><h2>Grupo y alianzas</h2><p>Pertenece a SEAT S.A., integrada en Volkswagen Group; comparte plataformas eléctricas con otras marcas del grupo.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de CUPRA</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de la marca" loading="lazy" src="/comparador/?marca=CUPRA&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=CUPRA">Ver y comparar todos los CUPRA</a></section></main>
-<script src="/data/cars.js"></script><script>
+<script src="/data/cars.js?v=20261225-cupra-raval"></script><script>
 const name="CUPRA";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";

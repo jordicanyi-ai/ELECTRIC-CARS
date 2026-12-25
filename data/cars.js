@@ -43484,4 +43484,301 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 202,
+  "brand": "CUPRA",
+  "model": "Raval",
+  "type": "Utilitario",
+  "launchYear": 2026,
+  "brandInfo": {
+    "logo": "img/brands/cupra.svg",
+    "group": "Volkswagen Group",
+    "relation": "Marca de SEAT S.A.",
+    "note": "CUPRA pertenece a SEAT S.A., empresa del Grupo Volkswagen."
+  },
+  "brandUrl": "https://www.cupra.com/es-es/coches/raval",
+  "priceMin": 29820,
+  "priceMax": 42030,
+  "priceText": "29.820–42.030 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa en España, IVA incluido, sin ayudas ni financiación."
+  },
+  "rangeText": "305–446 km WLTP",
+  "minRangeVal": 305,
+  "maxRangeVal": 446,
+  "batteryText": "37–51,5 kWh útiles",
+  "batteryType": "LFP (37 kWh) / NMC (51,5 kWh)",
+  "powerText": "135–226 CV",
+  "trunk": 441,
+  "frunkText": "No",
+  "seats": 5,
+  "weightText": "1.514–1.540 kg (sin conductor, según motor)",
+  "weightKg": 1514,
+  "acceleration": "6,8–9,5 s",
+  "dimensions": "4,046 × 1,784 × 1,514 m",
+  "charging": "88–105 kW CC · 11 kW CA",
+  "chargingInfo": {
+    "dcMax": "88 kW / 105 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 23–24 min",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "description": "El CUPRA Raval es un utilitario eléctrico de cinco plazas diseñado y fabricado en Martorell. Comparte la plataforma MEB+ de tracción delantera con el Volkswagen ID. Polo, pero cuenta con una puesta a punto propia y un chasis más bajo. La gama española ofrece baterías LFP y NMC y una versión deportiva VZ con 226 CV.",
+  "highlights": [
+    "441 L de maletero en poco más de cuatro metros",
+    "Baterías LFP de 37 kWh y NMC de 51,5 kWh",
+    "Versión Endurance con autonomía homologada de 446 km WLTP",
+    "VZ de 226 CV con diferencial autoblocante y suspensión adaptativa"
+  ],
+  "considerations": [
+    "La bomba de calor es opcional",
+    "Carga rápida de 88–105 kW",
+    "Las variantes Custom by ABT y las llantas deportivas reducen la autonomía"
+  ],
+  "idealFor": [
+    "Ciudad",
+    "Uso diario",
+    "Conducción deportiva"
+  ],
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Azul Fiord",
+      "hex": "#243B51"
+    },
+    {
+      "name": "Blanco Glacial",
+      "hex": "#ECECE9"
+    },
+    {
+      "name": "Negro Midnight",
+      "hex": "#1B1A1D"
+    },
+    {
+      "name": "Gris Magnetic",
+      "hex": "#5A6269"
+    },
+    {
+      "name": "Plasma",
+      "hex": "#6B626E"
+    },
+    {
+      "name": "Century Bronze",
+      "hex": "#83715C"
+    },
+    {
+      "name": "Verde Manganese Mate",
+      "hex": "#485649"
+    },
+    {
+      "name": "Azul Fiord / Negro Midnight",
+      "hex": "#243B51",
+      "secondaryHex": "#1B1A1D"
+    },
+    {
+      "name": "Blanco Glacial / Negro Midnight",
+      "hex": "#ECECE9",
+      "secondaryHex": "#1B1A1D"
+    },
+    {
+      "name": "Blanco Glacial / Gris Manhattan",
+      "hex": "#ECECE9",
+      "secondaryHex": "#839092"
+    },
+    {
+      "name": "Negro Midnight / Gris Manhattan",
+      "hex": "#1B1A1D",
+      "secondaryHex": "#839092"
+    },
+    {
+      "name": "Gris Magnetic / Negro Midnight",
+      "hex": "#5A6269",
+      "secondaryHex": "#1B1A1D"
+    },
+    {
+      "name": "Plasma / Negro Midnight",
+      "hex": "#6B626E",
+      "secondaryHex": "#1B1A1D"
+    },
+    {
+      "name": "Plasma / Gris Manhattan",
+      "hex": "#6B626E",
+      "secondaryHex": "#839092"
+    }
+  ],
+  "trims": [
+    {
+      "name": "Plus 135 CV",
+      "price": "29.820 €",
+      "priceValue": 29820,
+      "battery": "37 kWh útiles",
+      "batteryType": "LFP",
+      "power": "135 CV",
+      "range": "305–328 km WLTP",
+      "rangeValue": 328,
+      "accel": "9,5 s",
+      "weightKg": 1514,
+      "charging": "88 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Endurance 210 CV",
+      "price": "35.360 €",
+      "priceValue": 35360,
+      "battery": "51,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "210 CV",
+      "range": "413–446 km WLTP",
+      "rangeValue": 446,
+      "accel": "7,1 s",
+      "weightKg": 1535,
+      "charging": "105 kW CC / 11 kW CA"
+    },
+    {
+      "name": "VZ 226 CV",
+      "price": "39.460 €",
+      "priceValue": 39460,
+      "battery": "51,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "226 CV",
+      "range": "387–439 km WLTP",
+      "rangeValue": 439,
+      "accel": "6,8 s",
+      "weightKg": 1540,
+      "charging": "105 kW CC / 11 kW CA"
+    },
+    {
+      "name": "VZ Custom by ABT",
+      "price": "40.930 €",
+      "priceValue": 40930,
+      "battery": "51,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "226 CV",
+      "range": "385 km WLTP",
+      "rangeValue": 385,
+      "accel": "6,8 s",
+      "charging": "105 kW CC / 11 kW CA"
+    },
+    {
+      "name": "VZ Custom by ABT Ahead",
+      "price": "42.030 €",
+      "priceValue": 42030,
+      "battery": "51,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "226 CV",
+      "range": "384 km WLTP",
+      "rangeValue": 384,
+      "accel": "6,8 s",
+      "charging": "105 kW CC / 11 kW CA"
+    }
+  ],
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama y datos técnicos contrastados. PVP oficial.",
+    "sources": [
+      "https://www.seat-cupra-mediacenter.es/content/dam/seat-media-center/models-all-brands/cupra-models/cupra-raval/precios/Listado%20de%20precios%20%28PVP%29%20y%20equipamiento%20-%20Gama%20CUPRA%20Raval%20%28diciembre%202026%29.pdf",
+      "https://www.seat-cupra-mediacenter.es/content/dam/seat-media-center/models-all-brands/cupra-models/cupra-raval/caracteristicas-tecnicas/Ficha-tecnica-CUPRA-Raval-dec2026.pdf",
+      "https://www.seat-cupra-mediacenter.es/CUPRA-Brand/presskits-cupra/cupra-raval-endurance/cupra-raval-plus",
+      "https://www.cupra.com/es-es/coches/raval",
+      "https://www.cupra.com/es-es/propietarios/garantias-de-coche"
+    ]
+  },
+  "technicalNotes": "Peso mínimo sin conductor calculado restando 75 kg al peso en orden de marcha con conductor (1.589/1.610/1.615 kg); Custom by ABT peso de referencia del motor VZ. Potencia Endurance tarifa 210 CV, ficha 211 CV por redondeo. La tabla de tarifa VZ 387–439 km prevalece sobre el intervalo general técnico 379–440 km; no hay versión 85kW en tarifa diciembre.",
+  "sources": [
+    "https://www.seat-cupra-mediacenter.es/content/dam/seat-media-center/models-all-brands/cupra-models/cupra-raval/precios/Listado%20de%20precios%20%28PVP%29%20y%20equipamiento%20-%20Gama%20CUPRA%20Raval%20%28diciembre%202026%29.pdf",
+    "https://www.seat-cupra-mediacenter.es/content/dam/seat-media-center/models-all-brands/cupra-models/cupra-raval/caracteristicas-tecnicas/Ficha-tecnica-CUPRA-Raval-dec2026.pdf",
+    "https://www.seat-cupra-mediacenter.es/CUPRA-Brand/presskits-cupra/cupra-raval-endurance/cupra-raval-plus",
+    "https://www.cupra.com/es-es/coches/raval",
+    "https://www.cupra.com/es-es/propietarios/garantias-de-coche"
+  ],
+  "images": [
+    "img/cars/cupra-raval/cupra_raval_01.webp",
+    "img/cars/cupra-raval/cupra_raval_02.webp",
+    "img/cars/cupra-raval/cupra_raval_03.webp",
+    "img/cars/cupra-raval/cupra_raval_04.webp",
+    "img/cars/cupra-raval/cupra_raval_05.webp",
+    "img/cars/cupra-raval/cupra_raval_06.webp",
+    "img/cars/cupra-raval/cupra_raval_07.webp",
+    "img/cars/cupra-raval/cupra_raval_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "CUPRA Raval — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=CUPRA%20Raval%20el%C3%A9ctrico%20prueba",
+      "thumb": "img/cars/cupra-raval/cupra_raval_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/cupra-raval/cupra_raval_01.webp",
+      "source": "https://www.mynewsdesk.com/dk/seat-danmark/images/01-cupra-raval-plasma-punktum-jpg-3446259",
+      "author": "SEAT & CUPRA Danmark",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/seat-danmark/images/01-cupra-raval-plasma-punktum-jpg-3446259",
+      "note": "01_CUPRA Raval Plasma.jpg · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/cupra-raval/cupra_raval_02.webp",
+      "source": "https://www.mynewsdesk.com/dk/seat-danmark/images/02-cupra-raval-manganese-matt-punktum-jpg-3446275",
+      "author": "SEAT & CUPRA Danmark",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/seat-danmark/images/02-cupra-raval-manganese-matt-punktum-jpg-3446275",
+      "note": "02_CUPRA Raval Manganese Matt.jpg · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/cupra-raval/cupra_raval_03.webp",
+      "source": "https://www.mynewsdesk.com/dk/seat-danmark/images/14-cupra-raval-manganese-matt-punktum-jpg-3446282",
+      "author": "David Casas / SEAT & CUPRA Danmark",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/seat-danmark/images/14-cupra-raval-manganese-matt-punktum-jpg-3446282",
+      "note": "14_CUPRA Raval Manganese Matt.jpg · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/cupra-raval/cupra_raval_04.webp",
+      "source": "https://www.mynewsdesk.com/dk/seat-danmark/images/06-cupra-raval-plasma-punktum-jpg-3446264",
+      "author": "David Casas / SEAT & CUPRA Danmark",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/seat-danmark/images/06-cupra-raval-plasma-punktum-jpg-3446264",
+      "note": "06_CUPRA Raval Plasma.jpg · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/cupra-raval/cupra_raval_05.webp",
+      "source": "https://www.mynewsdesk.com/dk/seat-danmark/images/11-cupra-raval-manganese-matt-punktum-jpg-3446280",
+      "author": "David Casas / SEAT & CUPRA Danmark",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/seat-danmark/images/11-cupra-raval-manganese-matt-punktum-jpg-3446280",
+      "note": "11_CUPRA Raval Manganese Matt.jpg · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/cupra-raval/cupra_raval_06.webp",
+      "source": "https://www.mynewsdesk.com/dk/seat-danmark/images/15-cupra-raval-plasma-punktum-jpg-3446272",
+      "author": "David Casas / SEAT & CUPRA Danmark",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/seat-danmark/images/15-cupra-raval-plasma-punktum-jpg-3446272",
+      "note": "15_CUPRA Raval Plasma.jpg · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/cupra-raval/cupra_raval_07.webp",
+      "source": "https://www.mynewsdesk.com/dk/seat-danmark/images/10-cupra-raval-plasma-punktum-jpg-3446267",
+      "author": "SEAT & CUPRA Danmark",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/seat-danmark/images/10-cupra-raval-plasma-punktum-jpg-3446267",
+      "note": "10_CUPRA Raval Plasma.jpg · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/cupra-raval/cupra_raval_08.webp",
+      "source": "https://www.mynewsdesk.com/dk/seat-danmark/images/05-cupra-raval-plasma-punktum-jpg-3446263",
+      "author": "SEAT & CUPRA Danmark",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/seat-danmark/images/05-cupra-raval-plasma-punktum-jpg-3446263",
+      "note": "05_CUPRA Raval Plasma.jpg · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    }
+  ]
+}
 ];
