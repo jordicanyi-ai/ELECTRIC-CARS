@@ -53901,4 +53901,435 @@ const carsData = [
     "source": "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html"
   }
 }
+,
+{
+  "id": 238,
+  "brand": "Renault",
+  "model": "Kangoo Furgón E-Tech eléctrico",
+  "slug": "renault-kangoo-furgon-electrico",
+  "type": "Furgoneta de carga",
+  "launchYear": 2022,
+  "seats": "2–5",
+  "priceMin": 37764,
+  "priceMax": 44298,
+  "priceText": "37.764–44.298 €",
+  "rangeText": "269–301 km",
+  "minRangeVal": 269,
+  "maxRangeVal": 301,
+  "batteryText": "45 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "120 CV",
+  "trunk": 4300,
+  "trunkText": "3.000–4.300 L (zona de carga)",
+  "frunkText": "No",
+  "weightKg": 1683,
+  "weightText": "1.683–1.936 kg (L2 aprox.)",
+  "acceleration": "11,6–12,3 s",
+  "dimensions": "4,486–4,910 × 1,860 × 1,854–1,864 m",
+  "charging": "80 kW CC (según versión) · 11–22 kW CA",
+  "description": "El Renault Kangoo Furgón E-Tech eléctrico ofrece dos longitudes, versiones de dos plazas y una variante de doble cabina con cinco plazas. La gama de 45 kWh disponible en el configurador español permite elegir tres tipos de carga y una versión L1 de carga útil aumentada.",
+  "highlights": [
+    "Dos longitudes y doble cabina de cinco plazas.",
+    "Volumen de carga de 3.000 a 4.300 litros.",
+    "Hasta 301 km de autonomía WLTP.",
+    "Cargador de corriente alterna de 11 o 22 kW."
+  ],
+  "considerations": [
+    "La carga rápida en corriente continua sólo está disponible en las versiones equipadas con 80 kW CC.",
+    "La doble cabina reduce el espacio de carga.",
+    "Las cifras de carga útil varían con la masa máxima y los equipamientos."
+  ],
+  "idealFor": [
+    "Reparto urbano",
+    "Profesionales",
+    "Transporte de herramientas y personal"
+  ],
+  "trims": [
+    {
+      "name": "L1 2 plazas · 11 kW CA",
+      "price": "37.764 €",
+      "priceValue": 37764,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "90 kW (120 CV)",
+      "range": "301 km WLTP",
+      "rangeValue": 301,
+      "weightKg": 1683,
+      "weightText": "1.683 kg",
+      "payloadKg": 469,
+      "grossWeightKg": 2220,
+      "accel": "11,6 s",
+      "charging": "Sin carga CC / 11 kW CA",
+      "trunk": 3300,
+      "frunkText": "No",
+      "seats": 2,
+      "traction": "Tracción delantera",
+      "source": "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHPo0AhkAhGXAhH1AhGqAhHG%2FAp9LsR4_KJA&stepType=summary"
+    },
+    {
+      "name": "L1 2 plazas · 22 kW CA",
+      "price": "38.248 €",
+      "priceValue": 38248,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "90 kW (120 CV)",
+      "range": "301 km WLTP",
+      "rangeValue": 301,
+      "weightKg": 1683,
+      "weightText": "1.683 kg",
+      "payloadKg": 469,
+      "grossWeightKg": 2220,
+      "accel": "11,6 s",
+      "charging": "Sin carga CC / 22 kW CA",
+      "trunk": 3300,
+      "frunkText": "No",
+      "seats": 2,
+      "traction": "Tracción delantera",
+      "source": "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHPo0AhkAhGXAhH1AhGqAhHG%2FAp9LsR4_KJQ&stepType=summary"
+    },
+    {
+      "name": "L1 2 plazas · 22 kW CA + 80 kW CC",
+      "price": "39.216 €",
+      "priceValue": 39216,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "90 kW (120 CV)",
+      "range": "296 km WLTP",
+      "rangeValue": 296,
+      "weightKg": 1683,
+      "weightText": "1.683 kg",
+      "payloadKg": 445,
+      "grossWeightKg": 2220,
+      "accel": "11,6 s",
+      "charging": "80 kW CC / 22 kW CA",
+      "trunk": 3300,
+      "frunkText": "No",
+      "seats": 2,
+      "traction": "Tracción delantera",
+      "source": "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHPo0AhkAhGXAhH1AhGqAhHG%2FAp9LsR4_KJg&stepType=summary"
+    },
+    {
+      "name": "L1 2 plazas · 22 kW CA + 80 kW CC · carga aumentada",
+      "price": "39.597 €",
+      "priceValue": 39597,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "90 kW (120 CV)",
+      "range": "289 km WLTP",
+      "rangeValue": 289,
+      "weightKg": 1683,
+      "weightText": "1.683 kg",
+      "payloadKg": 659,
+      "grossWeightKg": 2440,
+      "accel": "11,6 s",
+      "charging": "80 kW CC / 22 kW CA",
+      "trunk": 3300,
+      "frunkText": "No",
+      "seats": 2,
+      "traction": "Tracción delantera",
+      "source": "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHPo0AhkAhGXAhH1AhGqAhHG%2FAp9LsR4_KJw&stepType=summary"
+    },
+    {
+      "name": "L2 2 plazas · 11 kW CA",
+      "price": "39.821 €",
+      "priceValue": 39821,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "90 kW (120 CV)",
+      "range": "282 km WLTP",
+      "rangeValue": 282,
+      "weightKg": 1813,
+      "weightText": "Aprox. 1.813 kg",
+      "payloadKg": 697,
+      "grossWeightKg": 2510,
+      "accel": "12,3 s",
+      "charging": "Sin carga CC / 11 kW CA",
+      "trunk": 4300,
+      "frunkText": "No",
+      "seats": 2,
+      "traction": "Tracción delantera",
+      "source": "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHPo0AhkAhGXAhH2AhGrAhHG%2FAp_H7LsR6JA&stepType=summary"
+    },
+    {
+      "name": "L2 2 plazas · 22 kW CA",
+      "price": "40.305 €",
+      "priceValue": 40305,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "90 kW (120 CV)",
+      "range": "282 km WLTP",
+      "rangeValue": 282,
+      "weightKg": 1813,
+      "weightText": "Aprox. 1.813 kg",
+      "payloadKg": 697,
+      "grossWeightKg": 2510,
+      "accel": "12,3 s",
+      "charging": "Sin carga CC / 22 kW CA",
+      "trunk": 4300,
+      "frunkText": "No",
+      "seats": 2,
+      "traction": "Tracción delantera",
+      "source": "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHPo0AhkAhGXAhH2AhGrAhHG%2FAp_H7LsR6JQ&stepType=summary"
+    },
+    {
+      "name": "L2 2 plazas · 22 kW CA + 80 kW CC",
+      "price": "41.273 €",
+      "priceValue": 41273,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "90 kW (120 CV)",
+      "range": "278 km WLTP",
+      "rangeValue": 278,
+      "weightKg": 1836,
+      "weightText": "Aprox. 1.836 kg",
+      "payloadKg": 674,
+      "grossWeightKg": 2510,
+      "accel": "12,3 s",
+      "charging": "80 kW CC / 22 kW CA",
+      "trunk": 4300,
+      "frunkText": "No",
+      "seats": 2,
+      "traction": "Tracción delantera",
+      "source": "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHPo0AhkAhGXAhH2AhGrAhHG%2FAp_H7LsR6Jg&stepType=summary"
+    },
+    {
+      "name": "L2 5 plazas · 11 kW CA",
+      "price": "42.846 €",
+      "priceValue": 42846,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "90 kW (120 CV)",
+      "range": "273 km WLTP",
+      "rangeValue": 273,
+      "weightKg": 1912,
+      "weightText": "Aprox. 1.912 kg",
+      "payloadKg": 668,
+      "grossWeightKg": 2580,
+      "accel": "12,3 s",
+      "charging": "Sin carga CC / 11 kW CA",
+      "trunk": 3000,
+      "frunkText": "No",
+      "seats": 5,
+      "traction": "Tracción delantera",
+      "source": "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHPo0AhkAhGWAhH2AhGsAhHG%2FAp_EaXY_qJA&stepType=summary"
+    },
+    {
+      "name": "L2 5 plazas · 22 kW CA",
+      "price": "43.330 €",
+      "priceValue": 43330,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "90 kW (120 CV)",
+      "range": "273 km WLTP",
+      "rangeValue": 273,
+      "weightKg": 1912,
+      "weightText": "Aprox. 1.912 kg",
+      "payloadKg": 668,
+      "grossWeightKg": 2580,
+      "accel": "12,3 s",
+      "charging": "Sin carga CC / 22 kW CA",
+      "trunk": 3000,
+      "frunkText": "No",
+      "seats": 5,
+      "traction": "Tracción delantera",
+      "source": "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHPo0AhkAhGWAhH2AhGsAhHG%2FAp_EaXY_qJQ&stepType=summary"
+    },
+    {
+      "name": "L2 5 plazas · 22 kW CA + 80 kW CC",
+      "price": "44.298 €",
+      "priceValue": 44298,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "90 kW (120 CV)",
+      "range": "269 km WLTP",
+      "rangeValue": 269,
+      "weightKg": 1936,
+      "weightText": "Aprox. 1.936 kg",
+      "payloadKg": 644,
+      "grossWeightKg": 2580,
+      "accel": "12,3 s",
+      "charging": "80 kW CC / 22 kW CA",
+      "trunk": 3000,
+      "frunkText": "No",
+      "seats": 5,
+      "traction": "Tracción delantera",
+      "source": "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHPo0AhkAhGWAhH2AhGsAhHG%2FAp_EaXY_qJg&stepType=summary"
+    }
+  ],
+  "images": [
+    "img/cars/renault-kangoo-furgon-electrico/renault_kangoo_van_01.webp",
+    "img/cars/renault-kangoo-furgon-electrico/renault_kangoo_van_02.webp",
+    "img/cars/renault-kangoo-furgon-electrico/renault_kangoo_van_03.webp",
+    "img/cars/renault-kangoo-furgon-electrico/renault_kangoo_van_04.webp",
+    "img/cars/renault-kangoo-furgon-electrico/renault_kangoo_van_05.webp",
+    "img/cars/renault-kangoo-furgon-electrico/renault_kangoo_van_06.webp",
+    "img/cars/renault-kangoo-furgon-electrico/renault_kangoo_van_07.webp",
+    "img/cars/renault-kangoo-furgon-electrico/renault_kangoo_van_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "name": "renault_kangoo_van_01.webp",
+      "source": "https://www.mynewsdesk.com/se/renault/images/nya-kangoo-e-tech-electric-2566396",
+      "author": "@GREG / Renault",
+      "license": "Uso editorial en medios",
+      "licenseUrl": "https://www.mynewsdesk.com/se/renault/images/nya-kangoo-e-tech-electric-2566396",
+      "path": "/img/cars/renault-kangoo-furgon-electrico/renault_kangoo_van_01.webp",
+      "note": "Renault Kangoo Furgón E-Tech eléctrico, fotografía oficial de la generación de 45 kWh. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_kangoo_van_02.webp",
+      "source": "https://www.mynewsdesk.com/dk/renault-danmark/images/kangoo3-2355640",
+      "author": "Renault",
+      "license": "Uso editorial en medios",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/renault-danmark/images/kangoo3-2355640",
+      "path": "/img/cars/renault-kangoo-furgon-electrico/renault_kangoo_van_02.webp",
+      "note": "Renault Kangoo Furgón E-Tech eléctrico, fotografía oficial de la generación de 45 kWh. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_kangoo_van_03.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Kangoo_III_Rapid_E-Tech_1X7A6134.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "path": "/img/cars/renault-kangoo-furgon-electrico/renault_kangoo_van_03.webp",
+      "note": "Renault Kangoo III Rapid E-Tech, foto de Alexander Migl; redimensionada y convertida a WEBP sin recorte. Copia bajo CC BY-SA 4.0."
+    },
+    {
+      "name": "renault_kangoo_van_04.webp",
+      "source": "https://www.mynewsdesk.com/se/renault/images/05a2535-2532470",
+      "author": "@GREG / Renault",
+      "license": "Uso editorial en medios",
+      "licenseUrl": "https://www.mynewsdesk.com/se/renault/images/05a2535-2532470",
+      "path": "/img/cars/renault-kangoo-furgon-electrico/renault_kangoo_van_04.webp",
+      "note": "Renault Kangoo Furgón E-Tech eléctrico, fotografía oficial de la generación de 45 kWh. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_kangoo_van_05.webp",
+      "source": "https://www.mynewsdesk.com/se/renault/images/r-dam-1172623-dot-jpg-2355676",
+      "author": "Renault",
+      "license": "Uso editorial en medios",
+      "licenseUrl": "https://www.mynewsdesk.com/se/renault/images/r-dam-1172623-dot-jpg-2355676",
+      "path": "/img/cars/renault-kangoo-furgon-electrico/renault_kangoo_van_05.webp",
+      "note": "Renault Kangoo Furgón E-Tech eléctrico, fotografía oficial de la generación de 45 kWh. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_kangoo_van_06.webp",
+      "source": "https://www.mynewsdesk.com/se/renault/images/renault-kangoo-best-seller-electric-vehicle-for-its-segment-since-2011-2810674",
+      "author": "Renault",
+      "license": "Uso editorial en medios",
+      "licenseUrl": "https://www.mynewsdesk.com/se/renault/images/renault-kangoo-best-seller-electric-vehicle-for-its-segment-since-2011-2810674",
+      "path": "/img/cars/renault-kangoo-furgon-electrico/renault_kangoo_van_06.webp",
+      "note": "Renault Kangoo Furgón E-Tech eléctrico, fotografía oficial de la generación de 45 kWh. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_kangoo_van_07.webp",
+      "source": "https://www.mynewsdesk.com/dk/renault-danmark/images/kangoo1-2355638",
+      "author": "Renault",
+      "license": "Uso editorial en medios",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/renault-danmark/images/kangoo1-2355638",
+      "path": "/img/cars/renault-kangoo-furgon-electrico/renault_kangoo_van_07.webp",
+      "note": "Renault Kangoo Furgón E-Tech eléctrico, fotografía oficial de la generación de 45 kWh. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_kangoo_van_08.webp",
+      "source": "https://www.mynewsdesk.com/dk/renault-danmark/images/2022-all-new-renault-kangoo-van-e-tech-electric-2-2517486",
+      "author": "@GREG / Renault",
+      "license": "Uso editorial en medios",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/renault-danmark/images/2022-all-new-renault-kangoo-van-e-tech-electric-2-2517486",
+      "path": "/img/cars/renault-kangoo-furgon-electrico/renault_kangoo_van_08.webp",
+      "note": "Renault Kangoo Furgón E-Tech eléctrico, fotografía oficial de la generación de 45 kWh. Redimensionada y convertida a WEBP sin recorte."
+    }
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/se/renault/images/nya-kangoo-e-tech-electric-2566396",
+    "https://www.mynewsdesk.com/dk/renault-danmark/images/kangoo3-2355640",
+    "https://commons.wikimedia.org/wiki/File:Renault_Kangoo_III_Rapid_E-Tech_1X7A6134.jpg",
+    "https://www.mynewsdesk.com/se/renault/images/05a2535-2532470",
+    "https://www.mynewsdesk.com/se/renault/images/r-dam-1172623-dot-jpg-2355676",
+    "https://www.mynewsdesk.com/se/renault/images/renault-kangoo-best-seller-electric-vehicle-for-its-segment-since-2011-2810674",
+    "https://www.mynewsdesk.com/dk/renault-danmark/images/kangoo1-2355638",
+    "https://www.mynewsdesk.com/dk/renault-danmark/images/2022-all-new-renault-kangoo-van-e-tech-electric-2-2517486"
+  ],
+  "colors": [
+    {
+      "name": "Blanco mineral",
+      "hex": "#EEEEEB"
+    },
+    {
+      "name": "Gris urbano",
+      "hex": "#727675"
+    },
+    {
+      "name": "Gris Highland",
+      "hex": "#929DA6"
+    },
+    {
+      "name": "Gris Casiopea",
+      "hex": "#55595D"
+    },
+    {
+      "name": "Negro brillante",
+      "hex": "#191A1B"
+    }
+  ],
+  "colorSources": [
+    "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html"
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Renault+Kangoo+Van+E-Tech+electric+prueba",
+      "thumb": "img/cars/renault-kangoo-furgon-electrico/renault_kangoo_van_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/renault.png",
+    "group": "Renault Group",
+    "relation": "Marca del grupo",
+    "note": "Renault es un fabricante francés de automóviles y la marca principal de Renault Group, con una amplia trayectoria en vehículos eléctricos."
+  },
+  "countryOrigin": "Francia",
+  "automotiveGroup": "Renault Group",
+  "brandUrl": "https://empresas.renault.es/comerciales/kangoo-furgon-electrico.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP oficial al contado, IVA incluido, sin ayudas, CAE ni financiación.",
+    "source": "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html"
+  },
+  "chargingInfo": {
+    "dcMax": "80 kW",
+    "acMax": "22 kW",
+    "fastChargeText": "80 kW CC (según versión)",
+    "connector": "Tipo 2 / CCS2 (según versión)",
+    "v2l": "No publicado"
+  },
+  "warranty": {
+    "vehicle": "3 años (según condiciones comerciales)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "sources": [
+    "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html",
+    "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHPo0AhkAhGXAhH1AhGqAhHG%2FAp9LsR4_KJA&stepType=summary",
+    "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHPo0AhkAhGXAhH1AhGqAhHG%2FAp9LsR4_KJQ&stepType=summary",
+    "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHPo0AhkAhGXAhH1AhGqAhHG%2FAp9LsR4_KJw&stepType=summary",
+    "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHPo0AhkAhGXAhH1AhGqAhHG%2FAp9LsR4_KJg&stepType=summary",
+    "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHPo0AhkAhGXAhH2AhGrAhHG%2FAp_H7LsR6JA&stepType=summary",
+    "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHPo0AhkAhGXAhH2AhGrAhHG%2FAp_H7LsR6JQ&stepType=summary",
+    "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHPo0AhkAhGXAhH2AhGrAhHG%2FAp_H7LsR6Jg&stepType=summary",
+    "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHPo0AhkAhGWAhH2AhGsAhHG%2FAp_EaXY_qJA&stepType=summary",
+    "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHPo0AhkAhGWAhH2AhGsAhHG%2FAp_EaXY_qJQ&stepType=summary",
+    "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHPo0AhkAhGWAhH2AhGsAhHG%2FAp_EaXY_qJg&stepType=summary",
+    "https://prensa.renault.es/renault-kangoo-van-y-renault-kangoo-mejoras-en-autonomia-y-prestaciones-gracias-a-las-nuevas-tecnologias-a-bordo/?lang=spa",
+    "https://www.renault.es/turismos/kangoo/recarga.html",
+    "https://www.renault.es/e-tech-electrico/bateria.html"
+  ],
+  "technicalNotes": "Diez configuraciones actuales verificadas directamente, incluida la L1 de carga aumentada 2440 kg MMA; usar el PVP contado con impuestos del resumen, no los precios promocionales ni los valores startingPrice. Volumen técnico L1 3300, L2 4300 y doble cabina 3000 L. Peso L1 publicado 1683 kg; L2 estimado por MMA menos carga útil de ficha técnica, no el peso en vacío confirmado. Nueva batería NMC 52 kWh y motores 135/155 CV anunciados, aún no disponibles en el configurador exacto español; no se mezclan. Cinco colores oficiales de L1. Galería de la generación de 45 kWh, fotos no de la doble cabina.",
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Diez configuraciones oficiales verificadas. Peso L2 estimado; nueva batería 52 kWh pendiente de tarifa.",
+    "source": "https://empresas.renault.es/comerciales/kangoo-furgon-electrico/configurador.html"
+  }
+}
 ];
