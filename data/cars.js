@@ -37515,4 +37515,258 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 179,
+  "brand": "Zeekr",
+  "model": "001",
+  "type": "Familiar",
+  "launchYear": 2026,
+  "brandInfo": {
+    "logo": "img/brands/zeekr.png",
+    "group": "Geely Holding",
+    "relation": "Volvo Cars, Polestar, Lynk & Co, Lotus y smart (alianza con Mercedes-Benz)",
+    "note": "Marca china de vehículos eléctricos premium creada en 2021 dentro del grupo Geely. Desarrollo y diseño también en Gotemburgo, Suecia."
+  },
+  "priceMin": 59990,
+  "priceMax": 72990,
+  "priceText": "59.990–72.990 € (ref. PVP)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Referencia de PVP con IVA, sin descuentos, financiación ni ayudas. Sport Edition disponible en stock."
+  },
+  "rangeText": "580–620 km",
+  "minRangeVal": 580,
+  "maxRangeVal": 620,
+  "batteryText": "100 kWh",
+  "batteryType": "NMC",
+  "powerText": "272–544 CV",
+  "trunk": 539,
+  "trunkText": "539 L",
+  "frunkText": "31 L",
+  "seats": 5,
+  "acceleration": "3,8–7,2 s",
+  "dimensions": "4,955 × 1,999 × 1,560 m",
+  "charging": "200 kW CC · 22 kW CA",
+  "weightText": "2.275–2.410 kg (orden de marcha)",
+  "weightKg": 2275,
+  "description": "El Zeekr 001 es un familiar eléctrico de estilo shooting brake con cinco plazas y casi cinco metros de longitud. Combina una batería NMC de 100 kWh con tracción trasera o integral, un maletero de 539 litros y un alto nivel de equipamiento. La versión Long Range prioriza la autonomía y las AWD, las prestaciones.",
+  "highlights": [
+    "620 km WLTP en Long Range RWD.",
+    "Carga trifásica de 22 kW y función V2L de 3,3 kW de serie.",
+    "Maletero de 539 L y espacio delantero de 31 L.",
+    "Versiones AWD de 544 CV; suspensión neumática en Privilege."
+  ],
+  "considerations": [
+    "Casi dos metros de anchura sin retrovisores.",
+    "Carga rápida de 200 kW en plataforma de 400 V.",
+    "Peso en orden de marcha superior a 2,2 toneladas."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes largos",
+    "Gran turismo",
+    "Conducción de altas prestaciones"
+  ],
+  "chargingInfo": {
+    "dcMax": "200 kW",
+    "acMax": "22 kW",
+    "fastChargeText": "10–80 % en 30 min",
+    "connector": "CCS2"
+  },
+  "warranty": {
+    "vehicle": "5 años / 100.000 km (ampliable a 10 años / 200.000 km con mantenimiento oficial)",
+    "battery": "8 años / 200.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "colors": [
+    {
+      "name": "Crystal White",
+      "hex": "#F2F1EE"
+    },
+    {
+      "name": "Tech Grey",
+      "hex": "#727A80"
+    },
+    {
+      "name": "Phantom Black",
+      "hex": "#222526"
+    },
+    {
+      "name": "Electric Blue",
+      "hex": "#6B9DBB"
+    }
+  ],
+  "colorAvailability": {
+    "note": "Según versión y disponibilidad."
+  },
+  "trims": [
+    {
+      "name": "Long Range RWD",
+      "price": "59.990 €",
+      "priceValue": 59990,
+      "battery": "100 kWh",
+      "batteryType": "NMC",
+      "power": "272 CV (200 kW)",
+      "range": "620 km WLTP",
+      "rangeValue": 620,
+      "accel": "7,2 s",
+      "weightKg": 2275,
+      "weightText": "2.275 kg (orden de marcha)",
+      "trunk": 539,
+      "frunkText": "31 L",
+      "seats": 5,
+      "charging": "200 kW CC / 22 kW CA"
+    },
+    {
+      "name": "Performance AWD",
+      "price": "65.990 €",
+      "priceValue": 65990,
+      "battery": "100 kWh",
+      "batteryType": "NMC",
+      "power": "544 CV (400 kW)",
+      "range": "594 km WLTP",
+      "rangeValue": 594,
+      "accel": "3,8 s",
+      "weightKg": 2410,
+      "weightText": "2.410 kg (orden de marcha)",
+      "trunk": 539,
+      "frunkText": "31 L",
+      "seats": 5,
+      "charging": "200 kW CC / 22 kW CA"
+    },
+    {
+      "name": "Privilege AWD",
+      "price": "70.990 €",
+      "priceValue": 70990,
+      "battery": "100 kWh",
+      "batteryType": "NMC",
+      "power": "544 CV (400 kW)",
+      "range": "585 km WLTP",
+      "rangeValue": 585,
+      "accel": "3,8 s",
+      "weightKg": 2410,
+      "weightText": "2.410 kg (orden de marcha)",
+      "trunk": 539,
+      "frunkText": "31 L",
+      "seats": 5,
+      "charging": "200 kW CC / 22 kW CA"
+    },
+    {
+      "name": "Sport Edition AWD (stock)",
+      "price": "72.990 €",
+      "priceValue": 72990,
+      "battery": "100 kWh",
+      "batteryType": "NMC",
+      "power": "544 CV (400 kW)",
+      "range": "580 km WLTP",
+      "rangeValue": 580,
+      "accel": "3,8 s",
+      "weightKg": 2350,
+      "weightText": "2.350 kg (orden de marcha)",
+      "trunk": 539,
+      "frunkText": "31 L",
+      "seats": 5,
+      "charging": "200 kW CC / 22 kW CA"
+    }
+  ],
+  "brandUrl": "https://zeekr.es/zeekr-001",
+  "dataStatus": {
+    "status": "Ficha oficial España mayo 2026: 3 versiones, 620/594/585 WLTP, 100 kWh NMC, 400 V, 200 CC/22 CA, 30 min 10–80, 2275/2410/2410 kg orden de marcha, 539 L. Frunk 31 L confirmado ficha oficial Alemania abril 2026. Sport Edition AWD en stock nuevo Madrid (Coches.net), 580 WLTP, 2350 con conductor, PVP referencia 72990; no está en la ficha oficial de tres versiones. Referencias tarifa PVP de mercados españoles diciembre 59.990/65.990/70.990/72.990 €; oferta contado base 58.490 € vigente hasta 31/12/2026, excluir del PVP. Garantía 5a100k + 5a100k mantenimiento, batería 8a200k/70% oficial ES. Colores ficha ES. Fotos prensa Zeekr Europa. Lanzamiento en España 2026, debut global 2021.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://zeekr.es/zeekr-001",
+    "https://stwfccmsprodwesteurope01.blob.core.windows.net/zeekres-69b7c0be91a7e24f107ad356-prod/zeekr-001ficha-de-productoesp.pdf",
+    "https://www.datocms-assets.com/128969/1776944720-zeekr-001-a4-product-leaflet-german-de-16-04-2026.pdf",
+    "https://zeekr.es/empresas",
+    "https://www.quecochemecompro.com/precios/zeekr-001/acabados/",
+    "https://www.coches.net/km-0/zeekr/001/madrid/nuevo-sport-edition-awd-electrico-hibrido-72164162-nuvn.aspx",
+    "https://press-es.zeekr.eu/media"
+  ],
+  "images": [
+    "img/cars/zeekr-001/zeekr_001_01.webp",
+    "img/cars/zeekr-001/zeekr_001_02.webp",
+    "img/cars/zeekr-001/zeekr_001_03.webp",
+    "img/cars/zeekr-001/zeekr_001_04.webp",
+    "img/cars/zeekr-001/zeekr_001_05.webp",
+    "img/cars/zeekr-001/zeekr_001_06.webp",
+    "img/cars/zeekr-001/zeekr_001_07.webp",
+    "img/cars/zeekr-001/zeekr_001_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Zeekr 001: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Zeekr+001+prueba",
+      "thumb": "img/cars/zeekr-001/zeekr_001_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/zeekr-001/zeekr_001_01.webp",
+      "source": "https://cdn.assets.prezly.com/297eb1d5-a7ae-4b0e-93db-77b67ed43535/-/preview/1500x1200/-/format/auto/001-10.png",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/8cc42046-a24e-4658-af5f-1d129a33f647",
+      "note": "Tres cuartos delantero en carretera. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-001/zeekr_001_02.webp",
+      "source": "https://cdn.assets.prezly.com/d925bbbe-b492-465d-8918-1d91025b6633/-/preview/1500x1200/-/format/auto/Zeekr%20001%20highres-11.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/8cc42046-a24e-4658-af5f-1d129a33f647",
+      "note": "Vista lateral. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-001/zeekr_001_03.webp",
+      "source": "https://cdn.assets.prezly.com/4f648b35-473f-46a4-b737-122eb8f230ba/-/preview/1500x1200/-/format/auto/Zeekr%20001%20highres-9.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/8cc42046-a24e-4658-af5f-1d129a33f647",
+      "note": "Tres cuartos trasero. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-001/zeekr_001_04.webp",
+      "source": "https://cdn.assets.prezly.com/9051e741-8564-4ce1-bba7-761313c79a43/-/preview/1500x1200/-/format/auto/carwow%20x%20ZEEKR%20S.A.%20December%2023%20Highres%20Adobe%20RGB%2016.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/8cc42046-a24e-4658-af5f-1d129a33f647",
+      "note": "Puesto de conducción. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-001/zeekr_001_05.webp",
+      "source": "https://cdn.assets.prezly.com/6de2804d-869e-42b3-b68a-67ed16a00bdc/-/preview/1500x1200/-/format/auto/AKP_Zeekr_001_electricblue_Interior_5636.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/8cc42046-a24e-4658-af5f-1d129a33f647",
+      "note": "Habitáculo delantero. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-001/zeekr_001_06.webp",
+      "source": "https://cdn.assets.prezly.com/1884f63f-0f45-4104-a0e4-866ccead7e78/-/preview/1500x1200/-/format/auto/Zeekr%20001%20highres-8.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/8cc42046-a24e-4658-af5f-1d129a33f647",
+      "note": "Plazas traseras. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-001/zeekr_001_07.webp",
+      "source": "https://cdn.assets.prezly.com/0c83d982-ffd7-4c0a-bb5f-d53f53447de0/-/preview/1500x1200/-/format/auto/Experience%20Days%20Gothenburg%20-185.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/8cc42046-a24e-4658-af5f-1d129a33f647",
+      "note": "Detalle de óptica trasera. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/zeekr-001/zeekr_001_08.webp",
+      "source": "https://cdn.assets.prezly.com/61c423b7-1b4b-4c3c-8aef-159f19136b01/-/preview/1500x1200/-/format/auto/carwow%20x%20ZEEKR%20S.A.%20December%2023%20Highres%20Adobe%20RGB%201%20No%20driver%20copy.jpg",
+      "author": "© Zeekr Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://press-de.zeekr.eu/media/album/8cc42046-a24e-4658-af5f-1d129a33f647",
+      "note": "Exterior en circulación. Convertida a WebP sin recortes."
+    }
+  ]
+}
 ];
