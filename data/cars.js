@@ -36618,4 +36618,436 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 175,
+  "brand": "Voyah",
+  "model": "Free",
+  "launchYear": 2024,
+  "brandInfo": {
+    "logo": "img/brands/voyah.png",
+    "group": "Dongfeng Motor Corporation",
+    "relation": "Marcas Dongfeng y M-Hero",
+    "note": "Marca premium china fundada en 2019, con sede en Wuhan."
+  },
+  "type": "SUV grande",
+  "priceMin": 81300,
+  "priceMax": 85550,
+  "priceText": "81.300–85.550 € (ref. PVP)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Referencia de PVP al contado, IVA incluido, antes de descuentos."
+  },
+  "rangeText": "500 km",
+  "minRangeVal": 500,
+  "maxRangeVal": 500,
+  "batteryText": "106 kWh",
+  "batteryType": "NMC",
+  "powerText": "489 CV",
+  "trunk": 560,
+  "trunkText": "560 L",
+  "frunkText": "72 L",
+  "seats": 5,
+  "acceleration": "4,4 s",
+  "dimensions": "4,905 × 1,950 × 1,645 m",
+  "charging": "100 kW CC · 11 kW CA",
+  "weightText": "2.310 kg",
+  "weightKg": 2310,
+  "description": "El Voyah Free es un SUV eléctrico de lujo de cinco plazas con dos motores y tracción total. Su batería de 106 kWh le permite homologar 500 km WLTP. Destaca por la suspensión neumática, las tres pantallas escamoteables y el amplio maletero delantero.",
+  "highlights": [
+    "489 CV y tracción integral de serie.",
+    "Suspensión neumática y asientos delanteros con masaje.",
+    "Maletero de 560 L más 72 L delanteros.",
+    "V2L de 3,6 kW."
+  ],
+  "considerations": [
+    "Carga rápida de 100 kW; 45 min del 20 al 80 %.",
+    "Casi 5 metros de longitud y más de 2,3 toneladas.",
+    "Disponibilidad de unidades según concesionario."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes largos",
+    "SUV premium"
+  ],
+  "chargingInfo": {
+    "dcMax": "100 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "20–80 % en 45 min",
+    "connector": "CCS2"
+  },
+  "colors": [
+    {
+      "name": "Star Night",
+      "hex": "#23262D"
+    },
+    {
+      "name": "Snow White",
+      "hex": "#EDECE6"
+    },
+    {
+      "name": "Cloud Blue",
+      "hex": "#7F9FAE"
+    },
+    {
+      "name": "Cloud Grey",
+      "hex": "#777C80"
+    },
+    {
+      "name": "Dark Green",
+      "hex": "#405B48"
+    }
+  ],
+  "trims": [
+    {
+      "name": "Luxury 106 kWh 4WD",
+      "price": "81.300 €",
+      "priceValue": 81300,
+      "battery": "106 kWh (100 útiles)",
+      "batteryType": "NMC",
+      "power": "489 CV (360 kW)",
+      "range": "500 km WLTP",
+      "rangeValue": 500,
+      "accel": "4,4 s",
+      "weightText": "2.310 kg",
+      "weightKg": 2310,
+      "trunk": 560,
+      "frunkText": "72 L",
+      "charging": "100 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Black Edition 106 kWh 4WD",
+      "price": "85.550 €",
+      "priceValue": 85550,
+      "battery": "106 kWh (100 útiles)",
+      "batteryType": "NMC",
+      "power": "489 CV (360 kW)",
+      "range": "500 km WLTP",
+      "rangeValue": 500,
+      "accel": "4,4 s",
+      "weightText": "2.310 kg",
+      "weightKg": 2310,
+      "trunk": 560,
+      "frunkText": "72 L",
+      "charging": "100 kW CC / 11 kW CA"
+    }
+  ],
+  "dataStatus": {
+    "status": "Referencia PVP ES de ambas versiones 81.300/85.550 sin descuentos; tarifa oficial directa actual no publicada (Caetano solo stock ocasión; Blendio oferta contado vehículos 2026). Folleto ES 2310kg, 560/72 L, 11 CA, 360 kW; concesionario Caetano 106/100 kWh bruto/útil (folleto llama 106 netos de modo discrepante), 100 CC, 20–80 45min, 5 colores ilustrados; Sky Blue antiguo listado no ilustrado excluido. Garantía oficial 5a100k/8a160k; 70% referencia secundaria. 4 fotografías de prensa y 4 CC BY-SA reales BEV.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://www.voyah.es/vehiculos/voyah-free",
+    "https://stwfccmsprodwesteurope01.blob.core.windows.net/voyahes-682d7fd0b82f93402ac0b97e-prod/voyah-free_brochure-v2_vf_sinazul.pdf",
+    "https://caetano.es/voyah/coches-nuevos/free/",
+    "https://www.quecochemecompro.com/precios/voyah-free-electrico/acabados/",
+    "https://www.blendio.es/voyah",
+    "https://www.voyah.es/servicios/garantia",
+    "https://www.carwow.es/voyah/free/caracteristicas-tecnicas"
+  ],
+  "brandUrl": "https://www.voyah.es/",
+  "warranty": {
+    "vehicle": "5 años / 100.000 km",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % (ref.)"
+  },
+  "images": [
+    "img/cars/voyah-free/voyah_free_01.webp",
+    "img/cars/voyah-free/voyah_free_02.webp",
+    "img/cars/voyah-free/voyah_free_03.webp",
+    "img/cars/voyah-free/voyah_free_04.webp",
+    "img/cars/voyah-free/voyah_free_05.webp",
+    "img/cars/voyah-free/voyah_free_06.webp",
+    "img/cars/voyah-free/voyah_free_07.webp",
+    "img/cars/voyah-free/voyah_free_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Voyah Free: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Voyah+Free+BEV+prueba",
+      "thumb": "img/cars/voyah-free/voyah_free_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/voyah-free/voyah_free_01.webp",
+      "source": "https://www.mynewsdesk.com/dk/wismogroup/images/1920x1080-1-punktum-jpg-3025581",
+      "author": "© Wismo Group / VOYAH",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/wismogroup/images/1920x1080-1-punktum-jpg-3025581",
+      "note": "Tres cuartos delantero, 1920x1080-1.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/voyah-free/voyah_free_02.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Voyah_Free_-_side_(2).jpg",
+      "author": "Ssu / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Perfil lateral. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/voyah-free/voyah_free_03.webp",
+      "source": "https://www.mynewsdesk.com/dk/wismogroup/images/1920x1080-2-punktum-jpg-3025582",
+      "author": "© Wismo Group / VOYAH",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/wismogroup/images/1920x1080-2-punktum-jpg-3025582",
+      "note": "Tres cuartos trasero, 1920x1080-2.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/voyah-free/voyah_free_04.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Voyah_Free_-_interior_(3).jpg",
+      "author": "Ssu / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Salpicadero y consola. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/voyah-free/voyah_free_05.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Voyah_Free_-_interior_(6).jpg",
+      "author": "Ssu / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Segunda fila. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/voyah-free/voyah_free_06.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Voyah_Free_-_interior_(5).jpg",
+      "author": "Ssu / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Asientos delanteros. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/voyah-free/voyah_free_07.webp",
+      "source": "https://kommunikasjon.ntb.no/files/17848079/17935445/00018/no",
+      "author": "© Electric Way / VOYAH",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://kommunikasjon.ntb.no/pressemelding/17935445/freedom-to-explore-voyah-free-endelig-til-salgs-i-norge?publisherId=17848079",
+      "note": "Vista frontal en carretera. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/voyah-free/voyah_free_08.webp",
+      "source": "https://kommunikasjon.ntb.no/files/17848079/17935445/00409/no",
+      "author": "© Electric Way / VOYAH",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://kommunikasjon.ntb.no/pressemelding/17935445/freedom-to-explore-voyah-free-endelig-til-salgs-i-norge?publisherId=17848079",
+      "note": "Exterior en paisaje nevado. Convertida a WebP sin recortes."
+    }
+  ]
+},
+{
+  "id": 176,
+  "brand": "Voyah",
+  "model": "Dream",
+  "launchYear": 2024,
+  "brandInfo": {
+    "logo": "img/brands/voyah.png",
+    "group": "Dongfeng Motor Corporation",
+    "relation": "Marcas Dongfeng y M-Hero",
+    "note": "Marca premium china fundada en 2019, con sede en Wuhan."
+  },
+  "type": "Monovolumen",
+  "priceMin": 99150,
+  "priceMax": 103400,
+  "priceText": "99.150–103.400 € (ref. PVP)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Referencia de PVP al contado, IVA incluido, antes de descuentos."
+  },
+  "rangeText": "482 km",
+  "minRangeVal": 482,
+  "maxRangeVal": 482,
+  "batteryText": "108,73 kWh",
+  "batteryType": "NMC",
+  "powerText": "435 CV",
+  "trunk": 427,
+  "trunkText": "427 L",
+  "frunkText": "40 L",
+  "seats": 7,
+  "acceleration": "5,9 s",
+  "dimensions": "5,315 × 1,985 × 1,800 m",
+  "charging": "125 kW CC · 11 kW CA",
+  "weightText": "2.666–2.692 kg",
+  "weightKg": 2666,
+  "description": "El Voyah Dream es un monovolumen eléctrico premium de siete plazas en configuración 2+2+3. Combina tracción integral, dos motores y una batería de 108,73 kWh. Sus dos butacas independientes en la segunda fila están diseñadas para viajes largos.",
+  "highlights": [
+    "Siete plazas, con butacas independientes en la segunda fila.",
+    "482 km WLTP y tracción integral.",
+    "Suspensión neumática y climatización trizona según acabado.",
+    "427 L con siete plazas y 40 L de maletero delantero."
+  ],
+  "considerations": [
+    "Longitud de 5,315 m; conviene comprobar el espacio de aparcamiento.",
+    "Peso superior a 2.600 kg.",
+    "Carga de 125 kW; 36 min del 20 al 80 %."
+  ],
+  "idealFor": [
+    "Familias numerosas",
+    "Traslados VIP",
+    "Viajes largos"
+  ],
+  "chargingInfo": {
+    "dcMax": "125 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "20–80 % en 36 min",
+    "connector": "CCS2"
+  },
+  "colors": [
+    {
+      "name": "White",
+      "hex": "#E8E8E3"
+    },
+    {
+      "name": "Gold",
+      "hex": "#B6A48A"
+    },
+    {
+      "name": "Basalt Black",
+      "hex": "#25282B"
+    },
+    {
+      "name": "Rising Purple",
+      "hex": "#62536D"
+    }
+  ],
+  "trims": [
+    {
+      "name": "Standard 108,73 kWh 4WD",
+      "price": "99.150 €",
+      "priceValue": 99150,
+      "battery": "108,73 kWh",
+      "batteryType": "NMC",
+      "power": "435 CV (320 kW)",
+      "range": "482 km WLTP",
+      "rangeValue": 482,
+      "accel": "5,9 s",
+      "weightText": "2666 kg",
+      "weightKg": 2666,
+      "trunk": 427,
+      "frunkText": "40 L",
+      "charging": "125 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Premium 108,73 kWh 4WD",
+      "price": "103.400 €",
+      "priceValue": 103400,
+      "battery": "108,73 kWh",
+      "batteryType": "NMC",
+      "power": "435 CV (320 kW)",
+      "range": "482 km WLTP",
+      "rangeValue": 482,
+      "accel": "5,9 s",
+      "weightText": "2692 kg",
+      "weightKg": 2692,
+      "trunk": 427,
+      "frunkText": "40 L",
+      "charging": "125 kW CC / 11 kW CA"
+    }
+  ],
+  "dataStatus": {
+    "status": "PVP ES 99.150/103.400 referencia sin descuentos; importador Caetano confirma gama Dream BEV, precio nuevo no disponible en página modelo (stock ocasión), catálogo concesionarios actual. Motor 320 kW = 435 CV según importador oficial de Eslovaquia y fichas ES; web ES usa 429 CV (conversión hp) y se prioriza kW. 482 WLTP, 5,9 s oficiales. 2666/2692 kg Standard/Premium Carwow, 427 L según fichas ES (km77 declara 452 L), 40 L frunk, 1,800 m altura oficial Caetano. 125 CC, 11 CA, 20–80 36 min fichas ES. 70% SoH referencia Carwow. 4 colores concesionario Autocyl ES, 7 imágenes prensa y 1 CC BY-SA de coche real.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://www.voyah.es/vehiculos/voyah-dream",
+    "https://caetano.es/voyah/coches-nuevos/dream/",
+    "https://www.quecochemecompro.com/precios/voyah-dream/",
+    "https://dfmotor.sk/voyah-dream/",
+    "https://www.carwow.es/voyah/dream/caracteristicas-tecnicas",
+    "https://www.coches.net/fichas_tecnicas/voyah/dream/monovolumen/5-puertas/109kw_premium_my24_435cv_electrico/112642/843621520240606/",
+    "https://www.autocyl.es/catalogo-vehiculos-nuevos-detalle-voyah/dream",
+    "https://www.voyah.es/servicios/garantia"
+  ],
+  "brandUrl": "https://www.voyah.es/",
+  "warranty": {
+    "vehicle": "5 años / 100.000 km",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % (ref.)"
+  },
+  "images": [
+    "img/cars/voyah-dream/voyah_dream_01.webp",
+    "img/cars/voyah-dream/voyah_dream_02.webp",
+    "img/cars/voyah-dream/voyah_dream_03.webp",
+    "img/cars/voyah-dream/voyah_dream_04.webp",
+    "img/cars/voyah-dream/voyah_dream_05.webp",
+    "img/cars/voyah-dream/voyah_dream_06.webp",
+    "img/cars/voyah-dream/voyah_dream_07.webp",
+    "img/cars/voyah-dream/voyah_dream_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Voyah Dream: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Voyah+Dream+BEV+prueba",
+      "thumb": "img/cars/voyah-dream/voyah_dream_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/voyah-dream/voyah_dream_01.webp",
+      "source": "https://kommunikasjon.ntb.no/files/17848079/18044399/42599/no",
+      "author": "© Electric Way / VOYAH",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://kommunikasjon.ntb.no/pressemelding/18044399/salgstart-for-voyah-dream-i-norge?lang=no&publisherId=17848079",
+      "note": "Tres cuartos delantero. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/voyah-dream/voyah_dream_02.webp",
+      "source": "https://kommunikasjon.ntb.no/files/17848079/18044399/42615/no",
+      "author": "© Electric Way / VOYAH",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://kommunikasjon.ntb.no/pressemelding/18044399/salgstart-for-voyah-dream-i-norge?lang=no&publisherId=17848079",
+      "note": "Perfil trasero en paisaje nevado. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/voyah-dream/voyah_dream_03.webp",
+      "source": "https://kommunikasjon.ntb.no/files/17848079/18044399/42606/no",
+      "author": "© Electric Way / VOYAH",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://kommunikasjon.ntb.no/pressemelding/18044399/salgstart-for-voyah-dream-i-norge?lang=no&publisherId=17848079",
+      "note": "Frontal. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/voyah-dream/voyah_dream_04.webp",
+      "source": "https://kommunikasjon.ntb.no/files/17848079/18044399/42602/no",
+      "author": "© Electric Way / VOYAH",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://kommunikasjon.ntb.no/pressemelding/18044399/salgstart-for-voyah-dream-i-norge?lang=no&publisherId=17848079",
+      "note": "Salpicadero con tapicería marrón. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/voyah-dream/voyah_dream_05.webp",
+      "source": "https://kommunikasjon.ntb.no/files/17848079/18044399/42603/no",
+      "author": "© Electric Way / VOYAH",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://kommunikasjon.ntb.no/pressemelding/18044399/salgstart-for-voyah-dream-i-norge?lang=no&publisherId=17848079",
+      "note": "Segunda fila y techo panorámico. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/voyah-dream/voyah_dream_06.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Voyah_Dream_Auto_Zuerich_2024_DSC_6889.jpg",
+      "author": "Alexander-93 / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Consola y puesto de conducción en tapicería clara. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/voyah-dream/voyah_dream_07.webp",
+      "source": "https://kommunikasjon.ntb.no/files/17848079/18044399/42611/no",
+      "author": "© Electric Way / VOYAH",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://kommunikasjon.ntb.no/pressemelding/18044399/salgstart-for-voyah-dream-i-norge?lang=no&publisherId=17848079",
+      "note": "Dream y Free en carretera. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/voyah-dream/voyah_dream_08.webp",
+      "source": "https://kommunikasjon.ntb.no/files/17848079/18044399/42609/no",
+      "author": "© Electric Way / VOYAH",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://kommunikasjon.ntb.no/pressemelding/18044399/salgstart-for-voyah-dream-i-norge?lang=no&publisherId=17848079",
+      "note": "Dream en circulación. Convertida a WebP sin recortes."
+    }
+  ]
+}
 ];
