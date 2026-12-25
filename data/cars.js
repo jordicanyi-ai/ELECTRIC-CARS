@@ -15315,9 +15315,9 @@ const carsData = [
     "type": "SUV coupé",
     "launchYear": 2024,
     "seats": 5,
-    "priceMin": 49900,
+    "priceMin": 65900,
     "priceMax": 72900,
-    "priceText": "49.900–72.900 €",
+    "priceText": "65.900–72.900 €",
     "rangeText": "590–620 km",
     "minRangeVal": 590,
     "maxRangeVal": 620,
@@ -15337,7 +15337,7 @@ const carsData = [
     ],
     "considerations": [
       "Anchura de casi dos metros",
-      "El precio de acceso es una oferta temporal al contado; el máximo corresponde a la tarifa de catálogo Dual motor, no a una oferta comprobada."
+      "Oferta al contado Rear motor: 49.900 € hasta el 31/12/2026 o fin de existencias."
     ],
     "idealFor": [
       "Viajes largos",
@@ -15346,8 +15346,13 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Tarifas de catálogo oficiales: 65.900–72.900 €. Oferta al contado Rear motor desde 49.900 € con IVA y descuento de marca, sin financiación ni ayudas públicas aplicadas, hasta el 31/12/2026 o fin de existencias. El precio final de Dual motor con descuentos queda por comprobar.",
-      "source": "https://www.polestar.com/es/polestar-4-models/polestar-4-coupe/specifications/"
+      "note": "PVP de tarifa, IVA incluido, sin ayudas ni financiación. Oferta al contado Rear motor: 49.900 € hasta el 31/12/2026 o fin de existencias.",
+      "source": "https://www.polestar.com/es/polestar-4-models/polestar-4-coupe/specifications/",
+      "cashOffer": {
+        "price": 49900,
+        "expires": "31/12/2026",
+        "note": "Descuento de marca, sin financiación ni ayudas públicas, sujeto a existencias."
+      }
     },
     "chargingInfo": {
       "dcMax": "200 kW",
@@ -15364,8 +15369,8 @@ const carsData = [
     "trims": [
       {
         "name": "Rear motor",
-        "price": "49.900 € (oferta al contado)",
-        "priceValue": 49900,
+        "price": "65.900 €",
+        "priceValue": 65900,
         "battery": "100 kWh",
         "batteryType": "NMC",
         "power": "272 CV",
@@ -15373,8 +15378,7 @@ const carsData = [
         "rangeValue": 620,
         "accel": "7,1 s",
         "charging": "200 kW CC · 11 kW CA",
-        "weightKg": 2230,
-        "listPrice": 65900
+        "weightKg": 2230
       },
       {
         "name": "Dual motor",
@@ -15441,9 +15445,9 @@ const carsData = [
     },
     "brandUrl": "https://www.polestar.com/es/",
     "dataStatus": {
-      "checkedAt": "23/12/2026",
+      "checkedAt": "25/12/2026",
       "source": "https://www.polestar.com/es/polestar-4-models/polestar-4-coupe/specifications/",
-      "status": "Tarifas oficiales de catálogo, oferta al contado Rear motor de diciembre sin ayudas, pesos y garantía confirmados en Polestar España. Precio promocional Dual motor, colores en configurador y galería pendientes.",
+      "status": "Tarifas de catálogo confirmadas; ofertas separadas. Galería pendiente de revisión.",
       "colorSource": "https://i.i-sgcm.com/new_cars/cars/21830/brochures/brochure_20260128113306.pdf",
       "batterySource": "https://www.polestar.com/dato-assets/11286/1772704325-polestar-4_carbon-footprint_summary_260304.pdf",
       "offerSource": "https://www.polestar.com/es/offers/private/polestar-4-coupe/"
@@ -15463,9 +15467,9 @@ const carsData = [
     "type": "SUV grande",
     "launchYear": 2026,
     "seats": 5,
-    "priceMin": 54390,
+    "priceMin": 55600,
     "priceMax": 58600,
-    "priceText": "54.390–58.600 €",
+    "priceText": "55.600–58.600 €",
     "rangeText": "600–630 km",
     "minRangeVal": 600,
     "maxRangeVal": 630,
@@ -15486,7 +15490,7 @@ const carsData = [
     ],
     "considerations": [
       "Anchura de casi dos metros",
-      "El precio de acceso es una oferta temporal al contado; el máximo corresponde a la tarifa de catálogo Dual motor, no a una oferta comprobada."
+      "Oferta al contado Rear motor Launch Edition: 54.390 € hasta el 31/12/2026 o fin de existencias."
     ],
     "idealFor": [
       "Viajes largos",
@@ -15495,8 +15499,13 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Tarifas de catálogo oficiales: 55.600–58.600 €. Oferta al contado Rear motor · Launch Edition desde 54.390 € con IVA y descuento de marca, sin financiación ni ayudas públicas aplicadas, hasta el 31/12/2026 o fin de existencias. El precio final de Dual motor con descuentos queda por comprobar.",
-      "source": "https://www.polestar.com/es/polestar-4-models/polestar-4-suv/specifications/"
+      "note": "PVP de tarifa, IVA incluido, sin ayudas ni financiación. Oferta al contado Rear motor Launch Edition: 54.390 € hasta el 31/12/2026 o fin de existencias.",
+      "source": "https://www.polestar.com/es/polestar-4-models/polestar-4-suv/specifications/",
+      "cashOffer": {
+        "price": 54390,
+        "expires": "31/12/2026",
+        "note": "Descuento de marca, sin financiación ni ayudas públicas, sujeto a existencias."
+      }
     },
     "chargingInfo": {
       "dcMax": "200 kW",
@@ -15511,19 +15520,6 @@ const carsData = [
       "corrosion": "12 años"
     },
     "trims": [
-      {
-        "name": "Rear motor · Launch Edition",
-        "price": "54.390 € (oferta)",
-        "priceValue": 54390,
-        "battery": "100 kWh",
-        "batteryType": "NMC",
-        "power": "272 CV",
-        "range": "630 km WLTP",
-        "rangeValue": 630,
-        "accel": "7,3 s",
-        "charging": "200 kW CC · 11 kW CA",
-        "weightKg": 2265
-      },
       {
         "name": "Rear motor",
         "price": "55.600 €",
@@ -15606,9 +15602,9 @@ const carsData = [
     },
     "brandUrl": "https://www.polestar.com/es/",
     "dataStatus": {
-      "checkedAt": "23/12/2026",
+      "checkedAt": "25/12/2026",
       "source": "https://www.polestar.com/es/polestar-4-models/polestar-4-suv/specifications/",
-      "status": "Tarifas oficiales de catálogo, oferta al contado Rear motor de diciembre sin ayudas, pesos y garantía confirmados en Polestar España. Precio promocional Dual motor, colores en configurador y galería pendientes.",
+      "status": "Tarifas de catálogo confirmadas; ofertas separadas. Galería pendiente de revisión.",
       "colorSource": "https://www.coches.net/fichas_tecnicas/polestar/4_suv/4x4/5-puertas/dual_motor_544cv_electrico/118156/853050920260710/",
       "batterySource": "https://www.polestar.com/dato-assets/11286/1772704325-polestar-4_carbon-footprint_summary_260304.pdf",
       "offerSource": "https://www.polestar.com/es/offers/polestar-4-suv-launch-edition/"
