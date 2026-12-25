@@ -35534,4 +35534,241 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 170,
+  "brand": "Mitsubishi",
+  "brandInfo": {
+    "logo": "img/brands/mitsubishi.svg",
+    "group": "Mitsubishi Motors Corporation",
+    "relation": "Alianza Renault-Nissan-Mitsubishi",
+    "note": "Fabricante japonés creado en 1970, con actividad automovilística desde 1917."
+  },
+  "seats": 5,
+  "launchYear": 2025,
+  "batteryType": "NMC",
+  "frunkText": "No dispone",
+  "warranty": {
+    "vehicle": "5 años / 100.000 km · ampliable a 8 años / 160.000 km con mantenimiento oficial",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP al contado, IVA incluido, antes de descuentos."
+  },
+  "model": "Eclipse Cross EV",
+  "type": "SUV compacto",
+  "priceMin": 49550,
+  "priceMax": 54400,
+  "priceText": "49.550–54.400 €",
+  "rangeText": "615–626 km",
+  "minRangeVal": 615,
+  "maxRangeVal": 626,
+  "batteryText": "92 kWh (87 útiles)",
+  "powerText": "220 CV",
+  "trunk": 545,
+  "trunkText": "545 L",
+  "acceleration": "7,9 s",
+  "dimensions": "4,489 × 1,864 × 1,571 m",
+  "charging": "150 kW CC · 11 kW CA",
+  "weightText": "1.826–1.839 kg (ref.)",
+  "weightKg": 1826,
+  "description": "El Eclipse Cross EV es el SUV familiar 100 % eléctrico de Mitsubishi, construido sobre la plataforma compartida con el Renault Scenic E-Tech. En España ofrece dos acabados de tracción delantera con batería útil de 87 kWh, cinco plazas y más de 600 km de autonomía homologada.",
+  "highlights": [
+    "626 km WLTP en el Kaiteki.",
+    "Maletero de 545 L, ampliable a 1.670 L.",
+    "Pantallas de 12 pulgadas con Google integrado.",
+    "Alimentación V2L de 3,7 kW y remolque de 1.100 kg."
+  ],
+  "considerations": [
+    "Solo tracción delantera en la gama española.",
+    "La carga rápida de 150 kW requiere 37 minutos del 15 al 80 %.",
+    "El Kaiteki+ reduce la autonomía a 615 km."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes de larga distancia",
+    "Uso diario"
+  ],
+  "chargingInfo": {
+    "dcMax": "150 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "15–80 % en 37 min",
+    "connector": "CCS2"
+  },
+  "trims": [
+    {
+      "name": "Kaiteki 87 kWh",
+      "price": "49.550 €",
+      "priceValue": 49550,
+      "battery": "92 kWh (87 útiles)",
+      "batteryType": "NMC",
+      "power": "220 CV (160 kW)",
+      "range": "626 km WLTP",
+      "rangeValue": 626,
+      "accel": "7,9 s",
+      "weightText": "1826 kg (ref.)",
+      "weightKg": 1826,
+      "trunk": 545,
+      "charging": "150 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Kaiteki+ 87 kWh",
+      "price": "54.400 €",
+      "priceValue": 54400,
+      "battery": "92 kWh (87 útiles)",
+      "batteryType": "NMC",
+      "power": "220 CV (160 kW)",
+      "range": "615 km WLTP",
+      "rangeValue": 615,
+      "accel": "7,9 s",
+      "weightText": "1839 kg (ref.)",
+      "weightKg": 1839,
+      "trunk": 545,
+      "charging": "150 kW CC / 11 kW CA"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Rojo Sunrise",
+      "hex": "#B82D35"
+    },
+    {
+      "name": "Gris Volcanic",
+      "hex": "#686B70"
+    },
+    {
+      "name": "Negro Onyx",
+      "hex": "#17191C"
+    },
+    {
+      "name": "Azul Sapphire",
+      "hex": "#275A89"
+    },
+    {
+      "name": "Blanco Crystal",
+      "hex": "#EEEEEA"
+    },
+    {
+      "name": "Gris Volcanic / techo negro",
+      "hex": "#686B70",
+      "secondaryHex": "#17191C"
+    },
+    {
+      "name": "Azul Sapphire / techo negro",
+      "hex": "#275A89",
+      "secondaryHex": "#17191C"
+    },
+    {
+      "name": "Blanco Crystal / techo negro",
+      "hex": "#EEEEEA",
+      "secondaryHex": "#17191C"
+    },
+    {
+      "name": "Rojo Sunrise / techo negro",
+      "hex": "#B82D35",
+      "secondaryHex": "#17191C"
+    }
+  ],
+  "brandUrl": "https://www.mitsubishi-motors.es/modelos/eclipse-cross-ev",
+  "dataStatus": {
+    "status": "Tarifa oficial octubre 2026, 49.550/54.400 € IVA y transporte incluidos. Configurador oficial actual 626/615 km, 220 CV, 87 kWh útiles y dimensiones actuales. Catálogo oficial 92 kWh brutos, 150 CC/11 CA, 15–80 % 37 min y V2L 3,7 kW. Peso sin conductor 1826/1839 kg de catálogo anterior con 632/622; referencia pendiente ficha de homologación actual; JATO 1941 kg con conductor para Kaiteki+, no se mezcla. CA de 22 kW genérica web, sin confirmar para los dos acabados españoles. NMC y 70% confirmados por EVDB y concesionario. Paleta oficial octubre 2026. Fotos 7 oficiales y 1 CC BY-SA.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://www.mitsubishi-motors.es/content/dam/mitsubishi-motors-es/es/catalogos/Gama_Eclipse_Cross.pdf",
+    "https://www.mitsubishi-motors.es/content/dam/mitsubishi-motors-es/es/catalogos/Catalogo_Eclipse_Cross.pdf",
+    "https://www.mitsubishi-motors.es/loquiero/configurador/configurador?vehicle=jzjvvtw7rv8z50z6q3uvx1&year=2026",
+    "https://www.mitsubishi-motors.es/modelos/eclipse-cross-ev",
+    "https://www.mitsubishi-motors.es/servicio/garantia",
+    "https://www.grupopenalara.com/vehiculo/mitsubishi-eclipse-cross-87-kwh-kaiteki",
+    "https://ev-database.org/car/3335/Mitsubishi-Eclipse-Cross-87-kWh",
+    "https://www.mitsubishi-motors.com/en/company/information/index.html"
+  ],
+  "images": [
+    "img/cars/mitsubishi-eclipse-cross-ev/mitsubishi_eclipse_cross_ev_01.webp",
+    "img/cars/mitsubishi-eclipse-cross-ev/mitsubishi_eclipse_cross_ev_02.webp",
+    "img/cars/mitsubishi-eclipse-cross-ev/mitsubishi_eclipse_cross_ev_03.webp",
+    "img/cars/mitsubishi-eclipse-cross-ev/mitsubishi_eclipse_cross_ev_04.webp",
+    "img/cars/mitsubishi-eclipse-cross-ev/mitsubishi_eclipse_cross_ev_05.webp",
+    "img/cars/mitsubishi-eclipse-cross-ev/mitsubishi_eclipse_cross_ev_06.webp",
+    "img/cars/mitsubishi-eclipse-cross-ev/mitsubishi_eclipse_cross_ev_07.webp",
+    "img/cars/mitsubishi-eclipse-cross-ev/mitsubishi_eclipse_cross_ev_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Mitsubishi Eclipse Cross EV: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Mitsubishi+Eclipse+Cross+EV+prueba",
+      "thumb": "img/cars/mitsubishi-eclipse-cross-ev/mitsubishi_eclipse_cross_ev_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mitsubishi-eclipse-cross-ev/mitsubishi_eclipse_cross_ev_01.webp",
+      "source": "https://mitsubishi.mynewsdesk.com/images/eclipse-cross-eksterioer-01-dot-jpg-3450720",
+      "author": "© Mitsubishi Motors / Motor Gruppen",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://mitsubishi.mynewsdesk.com/images/eclipse-cross-eksterioer-01-dot-jpg-3450720",
+      "note": "Tres cuartos delantero. Fotografía oficial de prensa, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mitsubishi-eclipse-cross-ev/mitsubishi_eclipse_cross_ev_02.webp",
+      "source": "https://mitsubishi.mynewsdesk.com/images/eclipse-cross-eksterioer-02-dot-png-3450727",
+      "author": "© Mitsubishi Motors / Motor Gruppen",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://mitsubishi.mynewsdesk.com/images/eclipse-cross-eksterioer-02-dot-png-3450727",
+      "note": "Tres cuartos trasero. Fotografía oficial de prensa, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mitsubishi-eclipse-cross-ev/mitsubishi_eclipse_cross_ev_03.webp",
+      "source": "https://mitsubishi.mynewsdesk.com/images/eclipse-cross-eksterioer-dot-jpg-3450702",
+      "author": "© Mitsubishi Motors / Motor Gruppen",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://mitsubishi.mynewsdesk.com/images/eclipse-cross-eksterioer-dot-jpg-3450702",
+      "note": "Exterior en carretera. Fotografía oficial de prensa, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mitsubishi-eclipse-cross-ev/mitsubishi_eclipse_cross_ev_04.webp",
+      "source": "https://mitsubishi.mynewsdesk.com/images/eclipse-cross-interioer-01-dot-jpeg-3450731",
+      "author": "© Mitsubishi Motors / Motor Gruppen",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://mitsubishi.mynewsdesk.com/images/eclipse-cross-interioer-01-dot-jpeg-3450731",
+      "note": "Puesto de conducción. Fotografía oficial de prensa, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mitsubishi-eclipse-cross-ev/mitsubishi_eclipse_cross_ev_05.webp",
+      "source": "https://mitsubishi.mynewsdesk.com/images/eclipse-cross-interioer-02-dot-png-3450732",
+      "author": "© Mitsubishi Motors / Motor Gruppen",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://mitsubishi.mynewsdesk.com/images/eclipse-cross-interioer-02-dot-png-3450732",
+      "note": "Asientos y habitáculo. Fotografía oficial de prensa, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mitsubishi-eclipse-cross-ev/mitsubishi_eclipse_cross_ev_06.webp",
+      "source": "https://mitsubishi.mynewsdesk.com/images/eclipse-cross-interioer-05-dot-png-3450740",
+      "author": "© Mitsubishi Motors / Motor Gruppen",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://mitsubishi.mynewsdesk.com/images/eclipse-cross-interioer-05-dot-png-3450740",
+      "note": "Techo panorámico. Fotografía oficial de prensa, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mitsubishi-eclipse-cross-ev/mitsubishi_eclipse_cross_ev_07.webp",
+      "source": "https://mitsubishi.mynewsdesk.com/images/eclipse-cross-eksterioer-03-dot-png-3450730",
+      "author": "© Mitsubishi Motors / Motor Gruppen",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://mitsubishi.mynewsdesk.com/images/eclipse-cross-eksterioer-03-dot-png-3450730",
+      "note": "Detalle exterior trasero. Fotografía oficial de prensa, convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/mitsubishi-eclipse-cross-ev/mitsubishi_eclipse_cross_ev_08.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Eclipse_Cross_(second_generation)_IMG_4352.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Vista exterior de la versión eléctrica. Convertida a WebP sin recortes; conserva CC BY-SA 4.0."
+    }
+  ]
+}
 ];
