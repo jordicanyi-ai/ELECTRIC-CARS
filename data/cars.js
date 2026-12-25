@@ -34835,4 +34835,249 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 167,
+  "brand": "Nissan",
+  "model": "Ariya",
+  "type": "SUV",
+  "launchYear": 2026,
+  "seats": 5,
+  "priceMin": 59350,
+  "priceMax": 62550,
+  "priceText": "59.350–62.550 € (ref. PVP)",
+  "rangeText": "509–525 km",
+  "minRangeVal": 509,
+  "maxRangeVal": 525,
+  "batteryText": "91 kWh (87 útiles)",
+  "batteryType": "NMC",
+  "powerText": "242–306 CV",
+  "trunk": 468,
+  "trunkText": "415–468 L",
+  "frunkText": "No dispone",
+  "acceleration": "5,4–7,6 s",
+  "dimensions": "4,595 × 1,850 × 1,660 m",
+  "charging": "130 kW CC · 11 kW CA",
+  "weightText": "2.081–2.225 kg",
+  "weightKg": 2081,
+  "description": "El Nissan Ariya renovado en 2026 es un SUV eléctrico de cinco plazas. La gama española Evolve combina la batería de 87 kWh útiles con tracción delantera o total e-4ORCE, un frontal rediseñado, consola revisada y servicios integrados de Google. Comparte plataforma con el Renault Megane y Scenic E-Tech eléctrico.",
+  "highlights": [
+    "87 kWh útiles en ambas versiones Evolve.",
+    "525 km WLTP en el Evolve 4x2.",
+    "Bomba de calor, carga bidireccional CA y V2L.",
+    "Tracción total e-4ORCE con remolque de 1.500 kg."
+  ],
+  "considerations": [
+    "La carga rápida de 130 kW es inferior a la de algunos rivales.",
+    "El maletero se reduce de 468 a 415 L en el e-4ORCE.",
+    "Las dimensiones y el peso aumentan frente a un SUV compacto."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes largos",
+    "Conductores que buscan confort"
+  ],
+  "chargingInfo": {
+    "dcMax": "130 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "0–80 % en 40 min",
+    "connector": "CCS2",
+    "v2l": true
+  },
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia al contado, IVA incluido, antes de descuentos."
+  },
+  "warranty": {
+    "vehicle": "3 años / 100.000 km · Nissan+ hasta 10 años / 200.000 km (condiciones)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "No publicado",
+    "source": "https://www.nissan.es/electrificacion/coches-electricos.html"
+  },
+  "brandInfo": {
+    "group": "Nissan Motor Corporation",
+    "relation": "Fabricante japonés",
+    "logo": "img/brands/nissan-dark.svg",
+    "note": "Nissan es un fabricante japonés fundado en 1933, con sede en Yokohama. Forma parte de la Alianza Renault–Nissan–Mitsubishi y cuenta con una larga trayectoria en movilidad eléctrica."
+  },
+  "colors": [
+    {
+      "name": "Skyline Grey",
+      "hex": "#56595D",
+      "code": "KAD"
+    },
+    {
+      "name": "Ninja Black",
+      "hex": "#161719",
+      "code": "GAT"
+    },
+    {
+      "name": "Katana Grey",
+      "hex": "#9A9DA1",
+      "code": "KBY"
+    },
+    {
+      "name": "Aurora Green",
+      "hex": "#384C43",
+      "code": "DAP"
+    },
+    {
+      "name": "Kori White",
+      "hex": "#F2F1EE",
+      "code": "QBE"
+    },
+    {
+      "name": "Fuji White / Black",
+      "hex": "#EEEDEA",
+      "code": "XGA",
+      "secondaryHex": "#17191B"
+    },
+    {
+      "name": "Dark Red / Black",
+      "hex": "#7E2632",
+      "code": "XJJ",
+      "secondaryHex": "#17191B"
+    },
+    {
+      "name": "Plasma Green / Black",
+      "hex": "#A6D3CF",
+      "code": "YDL",
+      "secondaryHex": "#17191B"
+    }
+  ],
+  "brandUrl": "https://www.nissan.es/cf/vehiculos/nuevos-vehiculos/ariya",
+  "trims": [
+    {
+      "name": "Evolve 87 kWh 4x2",
+      "price": "59.350 €",
+      "priceValue": 59350,
+      "battery": "91 kWh (87 útiles)",
+      "batteryType": "NMC",
+      "power": "242 CV (178 kW)",
+      "range": "525 km WLTP",
+      "rangeValue": 525,
+      "accel": "7,6 s",
+      "weightText": "2.081 kg",
+      "weightKg": 2081,
+      "trunk": 468,
+      "charging": "130 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Evolve 87 kWh e-4ORCE 4x4",
+      "price": "62.550 €",
+      "priceValue": 62550,
+      "battery": "91 kWh (87 útiles)",
+      "batteryType": "NMC",
+      "power": "306 CV (225 kW)",
+      "range": "509 km WLTP",
+      "rangeValue": 509,
+      "accel": "5,4 s",
+      "weightText": "2.225 kg",
+      "weightKg": 2225,
+      "trunk": 415,
+      "charging": "130 kW CC / 11 kW CA"
+    }
+  ],
+  "dataStatus": {
+    "status": "Gama vigente Evolve de dos versiones confirmadas en Nissan España. PVP referencia tarifa septiembre 2026 sin descuento (km77) corroborado por concesionario oficial y PVP recomendado AWD. Catálogo octubre nombra Engage 63 y Advance 87, pero no se ha verificado disponibilidad/PVP actuales de estos acabados; no incluidos. Ficha oficial 130CC/11CA y 5,4 s AWD prevalece sobre referencias 22CA/5,7 s; WLTP Evolve 525 exacto aviso oficial de oferta y 509 catalogo; 536 es máximo genérico. NMC referencia EV Database. No hay umbral de capacidad publicado. Fotos CC0 y CC BY-SA 4.0 de versión japonesa MY26 renovada; dos interiores, pendiente tercera vista interior.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://www.nissan.es/vehiculos/nuevos-vehiculos/ariya/precios-y-versiones.html",
+    "https://www.nissan.es/content/dam/Nissan/es/catalogos/catalogo-nissan-ariya.pdf",
+    "https://www-europe.nissan-cdn.net/content/dam/Nissan/es/catalogos/ficha-tecnica-nissan-ariya.pdf",
+    "https://www.km77.com/coches/nissan/ariya/2026/estandar/estandar/ariya-evolve-178-kw-242-cv-87-kwh-4x2/datos",
+    "https://www.km77.com/coches/nissan/ariya/2026/estandar/estandar/ariya-evolve-225-kw-306-cv-87-kwh-e-4orce/datos",
+    "https://www.nissanpamplona.com/coches/nuevos/?submodelCommercialName=Ariya",
+    "https://www.autocasion.com/coches-nuevos/nissan-ariya/ariya-evolve-225kw-87-kwh-4x4-e-4orce-ref21213101",
+    "https://www.nissan.es/vehiculos/ofertas-financiacion-ariya.html",
+    "https://www.nissan.es/electrificacion/coches-electricos.html",
+    "https://ev-database.org/car/3681/Nissan-Ariya-87kWh",
+    "https://ev-database.org/car/3682/Nissan-Ariya-e-4ORCE-87kWh---225-kW"
+  ],
+  "images": [
+    "img/cars/nissan-ariya/nissan_ariya_01.webp",
+    "img/cars/nissan-ariya/nissan_ariya_02.webp",
+    "img/cars/nissan-ariya/nissan_ariya_03.webp",
+    "img/cars/nissan-ariya/nissan_ariya_04.webp",
+    "img/cars/nissan-ariya/nissan_ariya_05.webp",
+    "img/cars/nissan-ariya/nissan_ariya_06.webp",
+    "img/cars/nissan-ariya/nissan_ariya_07.webp",
+    "img/cars/nissan-ariya/nissan_ariya_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/nissan-ariya/nissan_ariya_01.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_Nissan_Ariya_B9_e-4ORCE_with_20-inch_wheel.jpg",
+      "author": "TTTNIS",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "note": "Tres cuartos delantero. Fotografía del Nissan Ariya renovado MY26, versión japonesa; convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/nissan-ariya/nissan_ariya_02.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_Nissan_Ariya_B9_e-4ORCE_rear.jpg",
+      "author": "TTTNIS",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "note": "Tres cuartos trasero. Fotografía del Nissan Ariya renovado MY26, versión japonesa; convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/nissan-ariya/nissan_ariya_03.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nissan_ARIYA_B9_e-4ORCE_(ZAA-SNFE0)_(7).jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "note": "Vista frontal. Fotografía del Nissan Ariya renovado MY26, versión japonesa; convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/nissan-ariya/nissan_ariya_04.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nissan_ARIYA_B9_e-4ORCE_(ZAA-SNFE0)_(5).jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "note": "Habitáculo. Fotografía del Nissan Ariya renovado MY26, versión japonesa; convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/nissan-ariya/nissan_ariya_05.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nissan_ARIYA_B9_e-4ORCE_(ZAA-SNFE0).jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "note": "Consola trasera. Fotografía del Nissan Ariya renovado MY26, versión japonesa; convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/nissan-ariya/nissan_ariya_06.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nissan_ARIYA_B9_e-4ORCE_(ZAA-SNFE0)_(4).jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "note": "Detalle rueda. Fotografía del Nissan Ariya renovado MY26, versión japonesa; convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/nissan-ariya/nissan_ariya_07.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nissan_ARIYA_B9_e-4ORCE_(ZAA-SNFE0)_(3).jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "note": "Vista posterior. Fotografía del Nissan Ariya renovado MY26, versión japonesa; convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/nissan-ariya/nissan_ariya_08.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nissan_Ariya_ZAA-SNFE0,_front_perspective_view_(revised).tif",
+      "author": "Raum 7597",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Tres cuartos exterior. Fotografía del Nissan Ariya renovado MY26, versión japonesa; convertida a WebP sin recortes. La imagen WebP conserva la licencia CC BY-SA 4.0."
+    }
+  ],
+  "videos": [
+    {
+      "title": "Nissan Ariya renovado: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Nissan+Ariya+2026+prueba",
+      "thumb": "img/cars/nissan-ariya/nissan_ariya_01.webp"
+    }
+  ]
+}
 ];

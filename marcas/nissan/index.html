@@ -40,10 +40,10 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
         </div>
     </header>
 <main class="brand-main"><a class="brand-back" href="/marcas/">← Todas las marcas</a><div class="brand-hero"><img id="brand-logo" class="brand-logo" alt="Logo de Nissan" hidden><div><h1>NISSAN</h1><p class="brand-intro">Fabricante de coches eléctricos · Japón</p></div></div>
-<div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Japón</strong></div><div class="brand-fact"><small>Fundación</small><strong>1933</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>Nissan, Inc.</strong></div></div>
+<div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Japón</strong></div><div class="brand-fact"><small>Fundación</small><strong>1933</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>Nissan Motor Corporation</strong></div></div>
 <section class="brand-section"><h2>Sobre Nissan</h2><p>Nissan fue pionera en la producción masiva de eléctricos con el LEAF, lanzado en 2010. Su experiencia incluye baterías, propulsión eléctrica y vehículos de uso diario.</p><h2>Grupo y alianzas</h2><p>Mantiene una alianza industrial con Renault y Mitsubishi, sin que ello implique que las tres marcas formen una única empresa.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de Nissan</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de Nissan" loading="lazy" src="/comparador/?marca=Nissan&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=Nissan">Ver y comparar todos los Nissan</a></section></main>
-<script src="/data/cars.js"></script><script>
+<script src="/data/cars.js?v=20261225-nissan"></script><script>
 const name="Nissan";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";
