@@ -41355,4 +41355,779 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "brand": "Ford",
+  "brandInfo": {
+    "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ford%20Motor%20Company%20Logo.svg",
+    "group": "Ford Motor Company",
+    "relation": "Fabricante estadounidense",
+    "note": "Ford fabrica vehículos comerciales y turismos."
+  },
+  "priceMin": 53616,
+  "priceMax": 78578,
+  "priceText": "53.616–78.578 € (ref.)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa de referencia en España, con IVA y sin descuentos ni ayudas."
+  },
+  "minRangeVal": 470,
+  "maxRangeVal": 615,
+  "rangeText": "470–615 km",
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "id": 194,
+  "model": "Mustang Mach-E",
+  "type": "SUV",
+  "launchYear": 2021,
+  "batteryText": "73 / 88 / 91 kWh útiles",
+  "batteryType": "LFP / NMC",
+  "powerText": "268–487 CV",
+  "trunk": 519,
+  "trunkText": "519 L",
+  "frunkText": "74 L",
+  "seats": 5,
+  "acceleration": "3,8–6,2 s",
+  "dimensions": "4,713–4,743 × 1,881 × 1,613–1,624 m",
+  "charging": "150 kW CC · 11 kW CA",
+  "weightText": "2.161–2.351 kg (con conductor)",
+  "weightKg": 2161,
+  "description": "El Mustang Mach-E es el SUV eléctrico de Ford con tracción trasera o total. La gama 2026 combina una batería LFP de acceso y dos capacidades NMC, con bomba de calor y selector de marcha en la columna de dirección.",
+  "highlights": [
+    "615 km WLTP en Premium de tracción trasera.",
+    "487 CV y 3,8 s de 0 a 100 km/h en GT.",
+    "519 L de maletero y 74 L bajo el capó.",
+    "BlueCruise disponible según equipamiento."
+  ],
+  "considerations": [
+    "Carga rápida limitada a 150 kW.",
+    "Peso superior a 2.100 kg.",
+    "GT menos eficiente que Premium RWD."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes",
+    "Conducción deportiva"
+  ],
+  "chargingInfo": {
+    "dcMax": "150 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 32–36 min",
+    "connector": "CCS2"
+  },
+  "colors": [
+    {
+      "name": "Negro Absoluto",
+      "hex": "#191A1E"
+    },
+    {
+      "name": "Azul Velocity",
+      "hex": "#1768B7"
+    },
+    {
+      "name": "Verde Eruption",
+      "hex": "#32663D"
+    },
+    {
+      "name": "Rojo Race",
+      "hex": "#CA242F"
+    },
+    {
+      "name": "Azul Adriatic",
+      "hex": "#2C5279"
+    },
+    {
+      "name": "Arena Terrain",
+      "hex": "#C5B79C"
+    },
+    {
+      "name": "Blanco Estrella Platino",
+      "hex": "#F1F1EC"
+    },
+    {
+      "name": "Gris Glacier",
+      "hex": "#A9AEB4"
+    }
+  ],
+  "brandUrl": "https://www.ford.es/turismos/mustang-mach-e",
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama ES MY26.50: 4 versiones listadas en configurador y Motor.es/TodoEléctricos diciembre 2026 PVP sin descuentos. GT California Special anunciado, no tarifa separada verificada; Rally no disponible en configurador actual. Ford MY26 DE técnica completa confirma batería, química, aceleración, peso, 519 L, carga; Ford España 593L combinados y 74 frunk; Ford ES actualización confirma 615/555 WLTP, colores y equipamiento. Fotos Ford Suecia MY25 misma carrocería e interior actualizado. Carwow PVP 54.046/67.825/72.234/79.009 (430–431€ extra across all versions), retain parallel Motor.es/TodoEléctricos December tariff without extra charges. Eight Spanish colors from Carwow and Ford configurator."
+  },
+  "sources": [
+    "https://www.ford.es/turismos/mustang-mach-e",
+    "https://www.ford.es/compra/comprar-online/build-your-ford/mec?catalogId=WAEEX-CGW-2026-Mach-EESP202650&paint=PN4A7&series=ACMRA_VS-KZ",
+    "https://www.todoelectricos.com/ford/mustang-mach-e/ofertas/",
+    "https://www.ford.de/content/dam/guxeu/de/documents/price-list/cars/mustang-mach-e/technische_daten_ford_mustang_mach_e.pdf",
+    "https://www.fromtheroad.ford.com/es/es/articles/2026/mustang-mach-e-actualizacion",
+    "https://www.ford.es/hibridos-electricos/ventajas",
+    "https://www.carwow.es/ford/mustang-mach-e/colores",
+    "https://www.carwow.es/ford/mustang-mach-e",
+    "https://www.ford.es/turismos/mustang-mach-e/gt-california-special"
+  ],
+  "trims": [
+    {
+      "name": "Base RWD Rango Estándar",
+      "price": "53.616 €",
+      "priceValue": 53616,
+      "battery": "73 kWh útiles",
+      "batteryType": "LFP",
+      "power": "268 CV (197 kW)",
+      "range": "470 km WLTP",
+      "rangeValue": 470,
+      "accel": "6,2 s",
+      "weightKg": 2175,
+      "weightText": "2.175 kg (con conductor)",
+      "trunk": 519,
+      "frunkText": "74 L",
+      "seats": 5,
+      "charging": "150 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Premium RWD Rango Extendido",
+      "price": "67.394 €",
+      "priceValue": 67394,
+      "battery": "88 kWh útiles",
+      "batteryType": "NMC",
+      "power": "276 CV (203 kW)",
+      "range": "615 km WLTP",
+      "rangeValue": 615,
+      "accel": "6,1 s",
+      "weightKg": 2161,
+      "weightText": "2.161 kg (con conductor)",
+      "trunk": 519,
+      "frunkText": "74 L",
+      "seats": 5,
+      "charging": "150 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Premium AWD Rango Extendido",
+      "price": "71.803 €",
+      "priceValue": 71803,
+      "battery": "88 kWh útiles",
+      "batteryType": "NMC",
+      "power": "375 CV (276 kW)",
+      "range": "555 km WLTP",
+      "rangeValue": 555,
+      "accel": "4,8 s",
+      "weightKg": 2245,
+      "weightText": "2.245 kg (con conductor)",
+      "trunk": 519,
+      "frunkText": "74 L",
+      "seats": 5,
+      "charging": "150 kW CC / 11 kW CA"
+    },
+    {
+      "name": "GT AWD Rango Extendido",
+      "price": "78.578 €",
+      "priceValue": 78578,
+      "battery": "91 kWh útiles",
+      "batteryType": "NMC",
+      "power": "487 CV (358 kW)",
+      "range": "515 km WLTP",
+      "rangeValue": 515,
+      "accel": "3,8 s",
+      "weightKg": 2351,
+      "weightText": "2.351 kg (con conductor)",
+      "trunk": 519,
+      "frunkText": "74 L",
+      "seats": 5,
+      "charging": "150 kW CC / 11 kW CA"
+    }
+  ],
+  "images": [
+    "img/cars/ford-mustang-mach-e/ford_mach_e_01.webp",
+    "img/cars/ford-mustang-mach-e/ford_mach_e_02.webp",
+    "img/cars/ford-mustang-mach-e/ford_mach_e_03.webp",
+    "img/cars/ford-mustang-mach-e/ford_mach_e_04.webp",
+    "img/cars/ford-mustang-mach-e/ford_mach_e_05.webp",
+    "img/cars/ford-mustang-mach-e/ford_mach_e_06.webp",
+    "img/cars/ford-mustang-mach-e/ford_mach_e_07.webp",
+    "img/cars/ford-mustang-mach-e/ford_mach_e_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/ford-mustang-mach-e/ford_mach_e_01.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2025-mustang-mach-e-3-dot-jpg-3234152",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2025-mustang-mach-e-3-dot-jpg-3234152",
+      "note": "2025 Mustang Mach E 3.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-mustang-mach-e/ford_mach_e_02.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2025-mustang-mach-e-1-dot-jpg-3234190",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2025-mustang-mach-e-1-dot-jpg-3234190",
+      "note": "2025 Mustang Mach E 1.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-mustang-mach-e/ford_mach_e_03.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2025-mustang-mach-e-6-dot-jpg-3234195",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2025-mustang-mach-e-6-dot-jpg-3234195",
+      "note": "2025 Mustang Mach E 6.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-mustang-mach-e/ford_mach_e_04.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2025-mustang-mach-e-7-dot-jpg-3234196",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2025-mustang-mach-e-7-dot-jpg-3234196",
+      "note": "2025 Mustang Mach E 7.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-mustang-mach-e/ford_mach_e_05.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2025-mustang-mach-e-2-dot-jpg-3234191",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2025-mustang-mach-e-2-dot-jpg-3234191",
+      "note": "2025 Mustang Mach E 2.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-mustang-mach-e/ford_mach_e_06.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2025-mustang-mach-e-16-dot-jpg-3234206",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2025-mustang-mach-e-16-dot-jpg-3234206",
+      "note": "2025 Mustang Mach E 16.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-mustang-mach-e/ford_mach_e_07.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2025-mustang-mach-e-4-dot-jpg-3234192",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2025-mustang-mach-e-4-dot-jpg-3234192",
+      "note": "2025 Mustang Mach E 4.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-mustang-mach-e/ford_mach_e_08.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2025-mustang-mach-e-17-dot-jpg-3234207",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2025-mustang-mach-e-17-dot-jpg-3234207",
+      "note": "2025 Mustang Mach E 17.jpg. Convertida a WebP sin recortes."
+    }
+  ],
+  "videos": [
+    {
+      "title": "Ford Mustang Mach-E: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Ford%20Mustang%20Mach-E%202026%20prueba",
+      "thumb": "img/cars/ford-mustang-mach-e/ford_mach_e_01.webp"
+    }
+  ]
+},
+{
+  "brand": "Ford",
+  "brandInfo": {
+    "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ford%20Motor%20Company%20Logo.svg",
+    "group": "Ford Motor Company",
+    "relation": "Fabricante estadounidense",
+    "note": "Ford fabrica vehículos comerciales y turismos."
+  },
+  "priceMin": 38660,
+  "priceMax": 42050,
+  "priceText": "38.660–42.050 € (ref.)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa de referencia en España, con IVA y sin descuentos ni ayudas."
+  },
+  "minRangeVal": 316,
+  "maxRangeVal": 320,
+  "rangeText": "316–320 km",
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "id": 195,
+  "model": "E-Tourneo Courier",
+  "type": "Furgoneta / Monovolumen",
+  "launchYear": 2025,
+  "batteryText": "46 kWh útiles (54 kWh brutos)",
+  "batteryType": "NMC",
+  "powerText": "136 CV",
+  "trunk": 570,
+  "trunkText": "570 L (2.162 L con asientos abatidos)",
+  "frunkText": "44 L",
+  "seats": 5,
+  "acceleration": "10,4 s",
+  "dimensions": "4,337 × 1,800 × 1,817 m",
+  "charging": "100 kW CC · 11 kW CA",
+  "weightText": "1.640 kg (con conductor)",
+  "weightKg": 1640,
+  "description": "El E-Tourneo Courier es el monovolumen eléctrico compacto de cinco plazas de Ford. Comparte plataforma con la E-Transit Courier, pero está configurado para pasajeros, con puertas laterales correderas y una batería de 46 kWh útiles desde 2026.",
+  "highlights": [
+    "Cinco plazas en solo 4,34 m de longitud.",
+    "570 L de maletero, ampliables a 2.162 L.",
+    "Dos puertas correderas y asientos traseros plegables.",
+    "Recarga rápida 10–80 % en unos 26 min."
+  ],
+  "considerations": [
+    "No hay versión de siete plazas.",
+    "Autonomía de 316–320 km WLTP.",
+    "Una sola motorización eléctrica."
+  ],
+  "idealFor": [
+    "Familias",
+    "Ciudad",
+    "Uso diario"
+  ],
+  "chargingInfo": {
+    "dcMax": "100 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 26 min",
+    "connector": "CCS2"
+  },
+  "colors": [
+    {
+      "name": "Blanco Frozen",
+      "hex": "#F3F4F2"
+    },
+    {
+      "name": "Azul Digital Aqua",
+      "hex": "#008DBE"
+    },
+    {
+      "name": "Gris Cactus",
+      "hex": "#8E9690"
+    },
+    {
+      "name": "Negro Agate",
+      "hex": "#232629"
+    },
+    {
+      "name": "Plata Solar",
+      "hex": "#B6BBC1"
+    },
+    {
+      "name": "Rojo Fantastic",
+      "hex": "#AA2932"
+    },
+    {
+      "name": "Verde Bursting",
+      "hex": "#637C4E"
+    }
+  ],
+  "brandUrl": "https://www.ford.es/turismos/e-tourneo-courier",
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Ford Spain / Ford Europe 46 useful new 2026, 316–320 WLTP Spanish commercial dealer, Trend 320 and Titanium 319 Ford Italy MY26.75, Active 316 range lower end. Carwow ES PVP 38.660/40.360/42.050, 54 gross, 136CV, 10.4 s, 1640 CE, 570L; 44 frunk Ford/EV Database. Photos Ford Sverige 2024 exact physical E-Tourneo model, no exterior redesign in 2026. 7 colours Carwow ES."
+  },
+  "sources": [
+    "https://www.ford.es/turismos/e-tourneo-courier",
+    "https://www.fromtheroad.ford.com/eur/en/articles/2026/whats-new-e-tourneo-courier",
+    "https://www.carwow.es/ford/e-tourneo-courier",
+    "https://www.carwow.es/ford/e-tourneo-courier/caracteristicas-tecnicas",
+    "https://www.carwow.es/ford/e-tourneo-courier/colores",
+    "https://www.ford.it/content/dam/guxeu/it/documents/pricelists/commercials/PL-tourneo_courier_2024.pdf",
+    "https://www.fordpaterna.com/promocione/e-tourneo-courier-trend-136cv-43-6kwh-2945",
+    "https://motork.com/ford-e-tourneo-courier-46kwh-136cv-ficha-medidas-precios",
+    "https://www.ford.es/hibridos-electricos/ventajas"
+  ],
+  "trims": [
+    {
+      "name": "Trend",
+      "price": "38.660 €",
+      "priceValue": 38660,
+      "battery": "46 kWh útiles",
+      "batteryType": "NMC",
+      "power": "136 CV (100 kW)",
+      "range": "320 km WLTP",
+      "rangeValue": 320,
+      "accel": "10,4 s",
+      "weightKg": 1640,
+      "weightText": "1.640 kg (con conductor)",
+      "trunk": 570,
+      "frunkText": "44 L",
+      "seats": 5,
+      "charging": "100 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Titanium",
+      "price": "40.360 €",
+      "priceValue": 40360,
+      "battery": "46 kWh útiles",
+      "batteryType": "NMC",
+      "power": "136 CV (100 kW)",
+      "range": "319 km WLTP",
+      "rangeValue": 319,
+      "accel": "10,4 s",
+      "weightKg": 1640,
+      "weightText": "1.640 kg (con conductor)",
+      "trunk": 570,
+      "frunkText": "44 L",
+      "seats": 5,
+      "charging": "100 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Active",
+      "price": "42.050 €",
+      "priceValue": 42050,
+      "battery": "46 kWh útiles",
+      "batteryType": "NMC",
+      "power": "136 CV (100 kW)",
+      "range": "316 km WLTP",
+      "rangeValue": 316,
+      "accel": "10,4 s",
+      "weightKg": 1640,
+      "weightText": "1.640 kg (con conductor)",
+      "trunk": 570,
+      "frunkText": "44 L",
+      "seats": 5,
+      "charging": "100 kW CC / 11 kW CA"
+    }
+  ],
+  "images": [
+    "img/cars/ford-e-tourneo-courier/ford_tourneo_courier_01.webp",
+    "img/cars/ford-e-tourneo-courier/ford_tourneo_courier_02.webp",
+    "img/cars/ford-e-tourneo-courier/ford_tourneo_courier_03.webp",
+    "img/cars/ford-e-tourneo-courier/ford_tourneo_courier_04.webp",
+    "img/cars/ford-e-tourneo-courier/ford_tourneo_courier_05.webp",
+    "img/cars/ford-e-tourneo-courier/ford_tourneo_courier_06.webp",
+    "img/cars/ford-e-tourneo-courier/ford_tourneo_courier_07.webp",
+    "img/cars/ford-e-tourneo-courier/ford_tourneo_courier_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/ford-e-tourneo-courier/ford_tourneo_courier_01.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2024-ford-e-tourneo-courier-07-punkt-jpg-3118997",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2024-ford-e-tourneo-courier-07-punkt-jpg-3118997",
+      "note": "2024_FORD_E-Tourneo_Courier_07.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-e-tourneo-courier/ford_tourneo_courier_02.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2024-ford-e-tourneo-courier-16-punkt-jpg-3119006",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2024-ford-e-tourneo-courier-16-punkt-jpg-3119006",
+      "note": "2024_FORD_E-Tourneo_Courier_16.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-e-tourneo-courier/ford_tourneo_courier_03.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2024-ford-e-tourneo-courier-15-punkt-jpg-3119005",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2024-ford-e-tourneo-courier-15-punkt-jpg-3119005",
+      "note": "2024_FORD_E-Tourneo_Courier_15.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-e-tourneo-courier/ford_tourneo_courier_04.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2024-ford-e-tourneo-courier-25-punkt-jpg-3119017",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2024-ford-e-tourneo-courier-25-punkt-jpg-3119017",
+      "note": "2024_FORD_E-Tourneo_Courier_25.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-e-tourneo-courier/ford_tourneo_courier_05.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2024-ford-e-tourneo-courier-26-punkt-jpg-3119018",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2024-ford-e-tourneo-courier-26-punkt-jpg-3119018",
+      "note": "2024_FORD_E-Tourneo_Courier_26.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-e-tourneo-courier/ford_tourneo_courier_06.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2024-ford-e-tourneo-courier-27-punkt-jpg-3119019",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2024-ford-e-tourneo-courier-27-punkt-jpg-3119019",
+      "note": "2024_FORD_E-Tourneo_Courier_27.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-e-tourneo-courier/ford_tourneo_courier_07.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2024-ford-e-tourneo-courier-34-punkt-jpg-3119027",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2024-ford-e-tourneo-courier-34-punkt-jpg-3119027",
+      "note": "2024_FORD_E-Tourneo_Courier_34.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-e-tourneo-courier/ford_tourneo_courier_08.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2024-ford-e-tourneo-courier-11-punkt-jpg-3119001",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2024-ford-e-tourneo-courier-11-punkt-jpg-3119001",
+      "note": "2024_FORD_E-Tourneo_Courier_11.jpg. Convertida a WebP sin recortes."
+    }
+  ],
+  "videos": [
+    {
+      "title": "Ford E-Tourneo Courier: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Ford%20E-Tourneo%20Courier%202026%20prueba",
+      "thumb": "img/cars/ford-e-tourneo-courier/ford_tourneo_courier_01.webp"
+    }
+  ]
+},
+{
+  "brand": "Ford",
+  "brandInfo": {
+    "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ford%20Motor%20Company%20Logo.svg",
+    "group": "Ford Motor Company",
+    "relation": "Fabricante estadounidense",
+    "note": "Ford fabrica vehículos comerciales y turismos."
+  },
+  "priceMin": 37880,
+  "priceMax": 37880,
+  "priceText": "37.880 € (ref.)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa de referencia en España, con IVA y sin descuentos ni ayudas."
+  },
+  "minRangeVal": 325,
+  "maxRangeVal": 325,
+  "rangeText": "325 km",
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "id": 196,
+  "model": "E-Transit Courier",
+  "type": "Furgoneta / Monovolumen",
+  "launchYear": 2025,
+  "batteryText": "46 kWh útiles (54 kWh brutos)",
+  "batteryType": "NMC",
+  "powerText": "136 CV",
+  "trunk": 2900,
+  "trunkText": "2.900 L (carga)",
+  "frunkText": "44 L",
+  "seats": 2,
+  "acceleration": "10,7 s",
+  "dimensions": "4,337 × 1,800 × 1,827 m",
+  "charging": "100 kW CC · 11 kW CA",
+  "weightText": "1.549 kg (sin conductor, ref.)",
+  "weightKg": 1549,
+  "description": "La E-Transit Courier es la furgoneta eléctrica de carga más pequeña de Ford. La actualización de 2026 eleva la batería útil a 46 kWh; dispone de espacio para dos europalés, dos plazas y una trampilla de carga opcional.",
+  "highlights": [
+    "2.900 L de carga y 44 L de maletero delantero.",
+    "Carga útil máxima de 700 kg según configuración.",
+    "325 km WLTP con la batería de 46 kWh.",
+    "100 kW de recarga rápida y 750 kg de remolque."
+  ],
+  "considerations": [
+    "Solo dos plazas en la versión furgón.",
+    "Sin versión larga confirmada en España.",
+    "Autonomía menor al circular cargada."
+  ],
+  "idealFor": [
+    "Reparto urbano",
+    "Profesionales",
+    "Flotas"
+  ],
+  "chargingInfo": {
+    "dcMax": "100 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 26 min",
+    "connector": "CCS2"
+  },
+  "colors": [
+    {
+      "name": "Blanco Frozen",
+      "hex": "#F3F4F2"
+    },
+    {
+      "name": "Azul Digital Aqua",
+      "hex": "#008DBE"
+    },
+    {
+      "name": "Gris Cactus",
+      "hex": "#8E9690"
+    },
+    {
+      "name": "Negro Agate",
+      "hex": "#232629"
+    },
+    {
+      "name": "Plata Solar",
+      "hex": "#B6BBC1"
+    },
+    {
+      "name": "Rojo Fantastic",
+      "hex": "#AA2932"
+    },
+    {
+      "name": "Verde Bursting",
+      "hex": "#637C4E"
+    },
+    {
+      "name": "Electricity Blue",
+      "hex": "#2269AF"
+    },
+    {
+      "name": "Deep Orange",
+      "hex": "#E75C13"
+    },
+    {
+      "name": "Chrome Yellow",
+      "hex": "#E5B625"
+    },
+    {
+      "name": "Boom Yellow",
+      "hex": "#F6D82A"
+    },
+    {
+      "name": "Birch Green",
+      "hex": "#689C63"
+    },
+    {
+      "name": "Saffron Yellow",
+      "hex": "#E3A81D"
+    },
+    {
+      "name": "Sapphire Blue",
+      "hex": "#244976"
+    },
+    {
+      "name": "Traffic Blue",
+      "hex": "#036D9C"
+    },
+    {
+      "name": "Traffic Red",
+      "hex": "#C52A28"
+    },
+    {
+      "name": "Traffic Yellow",
+      "hex": "#F4C329"
+    },
+    {
+      "name": "Turquoise Ocean",
+      "hex": "#218E9B"
+    },
+    {
+      "name": "Woodland Green",
+      "hex": "#304B39"
+    }
+  ],
+  "brandUrl": "https://www.ford.es/furgonetas-pick-up/nueva-e-transit-courier",
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Ford España promociones Trend 54 kWh brutos, única variante con PVP sin oferta 37.880 Carwow ES. Ford Europe 2026 46 useful; Spanish market current JATO 325 WLTP and older 43.6 usable conflicting, use current Ford EU manufacturer 46; confirmed Ford NL/FI and ADAC current NMC. Ford ES payload max 700; body size and 1549 kg min kerb without driver from Ford SK 2026 brochure and ADAC. 10.7s JATO Spain, 2900 L VDA confirmed. Real Ford official Swedish 2024 and 2023 same body, 8 exact images. Limited offered in other EU markets not confirmed ES."
+  },
+  "sources": [
+    "https://www.ford.es/furgonetas-pick-up/nueva-e-transit-courier",
+    "https://www.ford.es/vehiculos-comerciales/compra/promociones/ofertas",
+    "https://www.carwow.es/ford/transit-courier-furgon-ev",
+    "https://www.carwow.es/ford/transit-courier-furgon-ev/colores",
+    "https://www.fromtheroad.ford.com/eur/en/articles/2026/whats-new-e-transit-courier",
+    "https://www.fromtheroad.ford.com/nl/nl/articles/2026/ford-e-transit-courier-krijgt-grotere-batterij",
+    "https://www.ford.fi/content/dam/guxeu/fi/documents/pricelists/cv/new-transit-courier/PL-E-Transit-Courier.pdf",
+    "https://ford.euromotor.sk/wp-content/uploads/2026/02/E-Transit-Courier-26-02-STD.pdf",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-courier/2generation/349986/",
+    "https://www.ford.es/vehiculos-comerciales/service/garantias"
+  ],
+  "trims": [
+    {
+      "name": "Van Trend",
+      "price": "37.880 €",
+      "priceValue": 37880,
+      "battery": "46 kWh útiles",
+      "batteryType": "NMC",
+      "power": "136 CV (100 kW)",
+      "range": "325 km WLTP",
+      "rangeValue": 325,
+      "accel": "10,7 s",
+      "weightKg": 1549,
+      "weightText": "1.549 kg (sin conductor, ref.)",
+      "trunk": 2900,
+      "frunkText": "44 L",
+      "seats": 2,
+      "charging": "100 kW CC / 11 kW CA"
+    }
+  ],
+  "images": [
+    "img/cars/ford-e-transit-courier/ford_transit_courier_01.webp",
+    "img/cars/ford-e-transit-courier/ford_transit_courier_02.webp",
+    "img/cars/ford-e-transit-courier/ford_transit_courier_03.webp",
+    "img/cars/ford-e-transit-courier/ford_transit_courier_04.webp",
+    "img/cars/ford-e-transit-courier/ford_transit_courier_05.webp",
+    "img/cars/ford-e-transit-courier/ford_transit_courier_06.webp",
+    "img/cars/ford-e-transit-courier/ford_transit_courier_07.webp",
+    "img/cars/ford-e-transit-courier/ford_transit_courier_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/ford-e-transit-courier/ford_transit_courier_01.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/ford-2024-e-transit-courier-01-punkt-jpg-3114806",
+      "author": "© ABCDstock / Ford Sverige",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/ford-2024-e-transit-courier-01-punkt-jpg-3114806",
+      "note": "FORD_2024_E-Transit_Courier_01.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-e-transit-courier/ford_transit_courier_02.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/ford-2024-e-transit-courier-02-punkt-jpg-3114807",
+      "author": "© ABCDstock / Ford Sverige",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/ford-2024-e-transit-courier-02-punkt-jpg-3114807",
+      "note": "FORD_2024_E-Transit_Courier_02.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-e-transit-courier/ford_transit_courier_03.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2023-ford-e-transit-courier-exterior-02-punkt-jpg-3114828",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2023-ford-e-transit-courier-exterior-02-punkt-jpg-3114828",
+      "note": "2023_FORD_E-TRANSIT_COURIER_EXTERIOR_02.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-e-transit-courier/ford_transit_courier_04.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/ford-2024-e-transit-courier-05-punkt-jpg-3114809",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/ford-2024-e-transit-courier-05-punkt-jpg-3114809",
+      "note": "FORD_2024_E-Transit_Courier_05.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-e-transit-courier/ford_transit_courier_05.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2023-ford-e-transit-courier-bulkheadtable-03-punkt-jpg-3114826",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2023-ford-e-transit-courier-bulkheadtable-03-punkt-jpg-3114826",
+      "note": "2023_FORD_E-TRANSIT_COURIER_BulkheadTable_03.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-e-transit-courier/ford_transit_courier_06.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2023-ford-e-transit-courier-09-punkt-jpg-3114824",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2023-ford-e-transit-courier-09-punkt-jpg-3114824",
+      "note": "2023_FORD_E-TRANSIT_COURIER_09.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-e-transit-courier/ford_transit_courier_07.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2023-ford-e-transit-courier-frunk-01-punkt-jpg-3114829",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2023-ford-e-transit-courier-frunk-01-punkt-jpg-3114829",
+      "note": "2023_FORD_E-TRANSIT_COURIER_Frunk_01.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-e-transit-courier/ford_transit_courier_08.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/ford-2024-e-transit-courier-04-punkt-jpg-3114808",
+      "author": "© Charlie Magee / Ford Sverige",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/ford-2024-e-transit-courier-04-punkt-jpg-3114808",
+      "note": "FORD_2024_E-Transit_Courier_04.jpg. Convertida a WebP sin recortes."
+    }
+  ],
+  "videos": [
+    {
+      "title": "Ford E-Transit Courier: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Ford%20E-Transit%20Courier%202026%20prueba",
+      "thumb": "img/cars/ford-e-transit-courier/ford_transit_courier_01.webp"
+    }
+  ]
+}
 ];
