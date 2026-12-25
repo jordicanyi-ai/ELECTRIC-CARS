@@ -44198,4 +44198,725 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 204,
+  "brand": "Audi",
+  "model": "A6 Sportback e-tron",
+  "type": "Berlina",
+  "launchYear": 2024,
+  "brandInfo": {
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Audi es un fabricante alemán del Grupo Volkswagen.",
+    "logo": "img/brands/audi.svg"
+  },
+  "brandUrl": "https://www.audi.es/es/modelos/a6-e-tron/a6-sportback-e-tron/",
+  "priceMin": 68290,
+  "priceMax": 92230,
+  "priceText": "68.290–92.230 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa en España, IVA incluido, sin ayudas ni financiación."
+  },
+  "rangeText": "624–773 km WLTP",
+  "minRangeVal": 624,
+  "maxRangeVal": 773,
+  "batteryText": "75,8–94,9 kWh útiles (83–100 kWh brutos)",
+  "batteryType": "NMC",
+  "powerText": "286–428 CV (326–462 CV Launch Control)",
+  "trunk": 502,
+  "frunkText": "27 L",
+  "seats": 5,
+  "weightText": "2100–2285 kg (sin conductor, según motor)",
+  "weightKg": 2100,
+  "acceleration": "4,5–6,0 s (Launch Control)",
+  "dimensions": "4,928 × 1,923 × 1,455 m",
+  "charging": "225–270 kW CC · 11 kW CA",
+  "chargingInfo": {
+    "dcMax": "225 kW / 270 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 21 min",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "description": "El Audi A6 Sportback e-tron es una berlina de cinco puertas eléctrico de la plataforma PPE de 800 voltios. Se ofrece con dos baterías y tres motorizaciones, con tracción trasera o quattro. Su carrocería aerodinámica alcanza un coeficiente de resistencia de 0,21 en la versión más eficiente. El interior incorpora pantallas OLED y, según equipamiento, pantalla para el acompañante.",
+  "highlights": [
+    "Autonomía homologada de 624–773 km WLTP",
+    "Carga rápida de 225–270 kW en arquitectura de 800 V",
+    "Bomba de calor de serie y maletero delantero de 27 L",
+    "Aerodinámica optimizada con Cx de 0,21"
+  ],
+  "considerations": [
+    "Precio de acceso elevado",
+    "Longitud de casi cinco metros",
+    "La potencia y aceleración máximas requieren Launch Control"
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Uso familiar",
+    "Conducción en carretera"
+  ],
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Gris Magnético",
+      "hex": "#606264"
+    },
+    {
+      "name": "Azul Malpelo",
+      "hex": "#205F65"
+    },
+    {
+      "name": "Azul Plasma",
+      "hex": "#35485F"
+    },
+    {
+      "name": "Beige Siam",
+      "hex": "#CFBBA3"
+    },
+    {
+      "name": "Blanco Glaciar",
+      "hex": "#EEEFEF"
+    },
+    {
+      "name": "Gris Tifón",
+      "hex": "#747B81"
+    },
+    {
+      "name": "Negro Mito",
+      "hex": "#202125"
+    },
+    {
+      "name": "Gris Daytona",
+      "hex": "#56585D"
+    }
+  ],
+  "trims": [
+    {
+      "name": "Advanced",
+      "price": "68.290 €",
+      "priceValue": 68290,
+      "battery": "75,8 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV (326 CV Launch Control)",
+      "range": "630 km WLTP",
+      "rangeValue": 630,
+      "accel": "6,0 s",
+      "weightKg": 2100,
+      "charging": "225 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 502,
+      "frunkText": "27 L"
+    },
+    {
+      "name": "S line",
+      "price": "73.690 €",
+      "priceValue": 73690,
+      "battery": "75,8 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV (326 CV Launch Control)",
+      "range": "625 km WLTP",
+      "rangeValue": 625,
+      "accel": "6,0 s",
+      "weightKg": 2100,
+      "charging": "225 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 502,
+      "frunkText": "27 L"
+    },
+    {
+      "name": "Black line",
+      "price": "75.790 €",
+      "priceValue": 75790,
+      "battery": "75,8 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV (326 CV Launch Control)",
+      "range": "624 km WLTP",
+      "rangeValue": 624,
+      "accel": "6,0 s",
+      "weightKg": 2100,
+      "charging": "225 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 502,
+      "frunkText": "27 L"
+    },
+    {
+      "name": "performance Advanced",
+      "price": "78.290 €",
+      "priceValue": 78290,
+      "battery": "94,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "367 CV (381 CV Launch Control)",
+      "range": "773 km WLTP",
+      "rangeValue": 773,
+      "accel": "5,4 s",
+      "weightKg": 2175,
+      "charging": "270 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 502,
+      "frunkText": "27 L"
+    },
+    {
+      "name": "performance S line",
+      "price": "83.690 €",
+      "priceValue": 83690,
+      "battery": "94,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "367 CV (381 CV Launch Control)",
+      "range": "767 km WLTP",
+      "rangeValue": 767,
+      "accel": "5,4 s",
+      "weightKg": 2175,
+      "charging": "270 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 502,
+      "frunkText": "27 L"
+    },
+    {
+      "name": "performance Black line",
+      "price": "85.790 €",
+      "priceValue": 85790,
+      "battery": "94,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "367 CV (381 CV Launch Control)",
+      "range": "767 km WLTP",
+      "rangeValue": 767,
+      "accel": "5,4 s",
+      "weightKg": 2175,
+      "charging": "270 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 502,
+      "frunkText": "27 L"
+    },
+    {
+      "name": "quattro Advanced",
+      "price": "84.730 €",
+      "priceValue": 84730,
+      "battery": "94,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "428 CV (462 CV Launch Control)",
+      "range": "727 km WLTP",
+      "rangeValue": 727,
+      "accel": "4,5 s",
+      "weightKg": 2285,
+      "charging": "270 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 502,
+      "frunkText": "27 L"
+    },
+    {
+      "name": "quattro S line",
+      "price": "90.130 €",
+      "priceValue": 90130,
+      "battery": "94,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "428 CV (462 CV Launch Control)",
+      "range": "722 km WLTP",
+      "rangeValue": 722,
+      "accel": "4,5 s",
+      "weightKg": 2285,
+      "charging": "270 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 502,
+      "frunkText": "27 L"
+    },
+    {
+      "name": "quattro Black line",
+      "price": "92.230 €",
+      "priceValue": 92230,
+      "battery": "94,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "428 CV (462 CV Launch Control)",
+      "range": "721 km WLTP",
+      "rangeValue": 721,
+      "accel": "4,5 s",
+      "weightKg": 2285,
+      "charging": "270 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 502,
+      "frunkText": "27 L"
+    }
+  ],
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama y datos técnicos contrastados.",
+    "sources": [
+      "https://www.audi.es/es/modelos/a6-e-tron/a6-sportback-e-tron/",
+      "https://www.quadis.es/precios/audi/a6-sportback-e-tron/503901",
+      "https://www.carwow.es/audi/a6-e-tron/colores",
+      "https://www.audi.es/es/servicios-cliente/garantias/",
+      "https://www.audi.es/es/stories/tecnologia/baterias-de-alto-voltaje-audi/",
+      "https://www.audi.com/en/audi-technology-lexicon-7180/battery-technology-16872",
+      "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1417/file_en/c010d5c91ba92c82c73824ca8cc55c88dea33f8d/eTD-Audi-A6-Sportback-e-tron-210kW_260202.pdf",
+      "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1407/file_en/636eabe663aa168ecfd57316308c0d34138a79e4/eTD-Audi-A6-Sportback-e-tron-performance-270kW_260202.pdf",
+      "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1416/file_en/1d563f6153c72a6db161c8effab47c583bbc732a/eTD-Audi-A6-Avant-e-tron-quattro-315kW_260202.pdf",
+      "https://www.km77.com/coches/audi/a6-e-tron/2025/sportback/estandar/a6-sportback-e-tron-quattro-black-line/datos",
+      "https://www.km77.com/coches/audi/a6-e-tron/2025/sportback/estandar/a6-sportback-e-tron-advanced/datos",
+      "https://www.km77.com/coches/audi/a6-e-tron/2025/sportback/estandar/a6-sportback-e-tron-quattro-advanced/datos"
+    ]
+  },
+  "technicalNotes": "PVP por acabado corroborado con catálogo Quadis y tarifas km77 sin descuento. Alcance WLTP de las versiones españolas con equipamiento de serie; el máximo genérico del Avant anunciado por Audi es 742 km. Peso mínimo sin conductor por motorización; variables según equipamiento. Galería de producción de la misma generación, imágenes comunes de habitáculo oficiales A6 e-tron de lanzamiento; volante y MMI actualizados MY26. No se incluyen versiones deportivas S6, modelos independientes.",
+  "sources": [
+    "https://www.audi.es/es/modelos/a6-e-tron/a6-sportback-e-tron/",
+    "https://www.quadis.es/precios/audi/a6-sportback-e-tron/503901",
+    "https://www.carwow.es/audi/a6-e-tron/colores",
+    "https://www.audi.es/es/servicios-cliente/garantias/",
+    "https://www.audi.es/es/stories/tecnologia/baterias-de-alto-voltaje-audi/",
+    "https://www.audi.com/en/audi-technology-lexicon-7180/battery-technology-16872",
+    "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1417/file_en/c010d5c91ba92c82c73824ca8cc55c88dea33f8d/eTD-Audi-A6-Sportback-e-tron-210kW_260202.pdf",
+    "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1407/file_en/636eabe663aa168ecfd57316308c0d34138a79e4/eTD-Audi-A6-Sportback-e-tron-performance-270kW_260202.pdf",
+    "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1416/file_en/1d563f6153c72a6db161c8effab47c583bbc732a/eTD-Audi-A6-Avant-e-tron-quattro-315kW_260202.pdf",
+    "https://www.km77.com/coches/audi/a6-e-tron/2025/sportback/estandar/a6-sportback-e-tron-quattro-black-line/datos",
+    "https://www.km77.com/coches/audi/a6-e-tron/2025/sportback/estandar/a6-sportback-e-tron-advanced/datos",
+    "https://www.km77.com/coches/audi/a6-e-tron/2025/sportback/estandar/a6-sportback-e-tron-quattro-advanced/datos"
+  ],
+  "images": [
+    "img/cars/audi-a6-sportback-e-tron/audi_a6_sportback_e_tron_01.webp",
+    "img/cars/audi-a6-sportback-e-tron/audi_a6_sportback_e_tron_02.webp",
+    "img/cars/audi-a6-sportback-e-tron/audi_a6_sportback_e_tron_03.webp",
+    "img/cars/audi-a6-sportback-e-tron/audi_a6_sportback_e_tron_04.webp",
+    "img/cars/audi-a6-sportback-e-tron/audi_a6_sportback_e_tron_05.webp",
+    "img/cars/audi-a6-sportback-e-tron/audi_a6_sportback_e_tron_06.webp",
+    "img/cars/audi-a6-sportback-e-tron/audi_a6_sportback_e_tron_07.webp",
+    "img/cars/audi-a6-sportback-e-tron/audi_a6_sportback_e_tron_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Audi A6 Sportback e-tron — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Audi+A6+Sportback+e-tron+prueba",
+      "thumb": "img/cars/audi-a6-sportback-e-tron/audi_a6_sportback_e_tron_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/audi-a6-sportback-e-tron/audi_a6_sportback_e_tron_01.webp",
+      "source": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-sportback-e-tron-siambeige-metallak-3300991",
+      "author": "Marc Østergaard / Audi Danmark",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-sportback-e-tron-siambeige-metallak-3300991",
+      "note": "Audi A6 Sportback e-tron (Siambeige metallak) · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-a6-sportback-e-tron/audi_a6_sportback_e_tron_02.webp",
+      "source": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-sportback-e-tron-siambeige-metallak-3300994",
+      "author": "Marc Østergaard / Audi Danmark",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-sportback-e-tron-siambeige-metallak-3300994",
+      "note": "Audi A6 Sportback e-tron (Siambeige metallak) · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-a6-sportback-e-tron/audi_a6_sportback_e_tron_03.webp",
+      "source": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-sportback-e-tron-siambeige-metallak-3300990",
+      "author": "Marc Østergaard / Audi Danmark",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-sportback-e-tron-siambeige-metallak-3300990",
+      "note": "Audi A6 Sportback e-tron (Siambeige metallak) · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-a6-sportback-e-tron/audi_a6_sportback_e_tron_04.webp",
+      "source": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-e-tron-interioer-med-stofbetraek-og-panelbeklaedning-i-100-procent-genanvendt-materiale-3070925",
+      "author": "Audi AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-e-tron-interioer-med-stofbetraek-og-panelbeklaedning-i-100-procent-genanvendt-materiale-3070925",
+      "note": "Audi A6 e-tron interiør med stofbetræk og panelbeklædning i 100% genanvendt materiale · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-a6-sportback-e-tron/audi_a6_sportback_e_tron_05.webp",
+      "source": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-e-tron-interioer-med-stofbetraek-og-panelbeklaedning-i-100-procent-genanvendt-materiale-3070924",
+      "author": "Audi AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-e-tron-interioer-med-stofbetraek-og-panelbeklaedning-i-100-procent-genanvendt-materiale-3070924",
+      "note": "Audi A6 e-tron interiør med stofbetræk og panelbeklædning i 100% genanvendt materiale · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-a6-sportback-e-tron/audi_a6_sportback_e_tron_06.webp",
+      "source": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-e-tron-interioer-med-stofbetraek-og-panelbeklaedning-i-100-procent-genanvendt-materiale-3070927",
+      "author": "Audi AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-e-tron-interioer-med-stofbetraek-og-panelbeklaedning-i-100-procent-genanvendt-materiale-3070927",
+      "note": "Audi A6 e-tron interiør med stofbetræk og panelbeklædning i 100% genanvendt materiale · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-a6-sportback-e-tron/audi_a6_sportback_e_tron_07.webp",
+      "source": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-sportback-e-tron-bagagerum-3070930",
+      "author": "Audi AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-sportback-e-tron-bagagerum-3070930",
+      "note": "Audi A6 Sportback e-tron bagagerum · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-a6-sportback-e-tron/audi_a6_sportback_e_tron_08.webp",
+      "source": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-sportback-e-tron-3070921",
+      "author": "Audi AG / TSP",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-sportback-e-tron-3070921",
+      "note": "Audi A6 Sportback e-tron · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    }
+  ]
+},
+{
+  "id": 205,
+  "brand": "Audi",
+  "model": "A6 Avant e-tron",
+  "type": "Familiar",
+  "launchYear": 2024,
+  "brandInfo": {
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Audi es un fabricante alemán del Grupo Volkswagen.",
+    "logo": "img/brands/audi.svg"
+  },
+  "brandUrl": "https://www.audi.es/es/modelos/a6-e-tron/a6-avant-e-tron/",
+  "priceMin": 70790,
+  "priceMax": 94730,
+  "priceText": "70.790–94.730 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa en España, IVA incluido, sin ayudas ni financiación."
+  },
+  "rangeText": "594–737 km WLTP",
+  "minRangeVal": 594,
+  "maxRangeVal": 737,
+  "batteryText": "75,8–94,9 kWh útiles (83–100 kWh brutos)",
+  "batteryType": "NMC",
+  "powerText": "286–428 CV (326–462 CV Launch Control)",
+  "trunk": 502,
+  "frunkText": "27 L",
+  "seats": 5,
+  "weightText": "2110–2295 kg (sin conductor, según motor)",
+  "weightKg": 2110,
+  "acceleration": "4,5–6,0 s (Launch Control)",
+  "dimensions": "4,928 × 1,923 × 1,493 m",
+  "charging": "225–270 kW CC · 11 kW CA",
+  "chargingInfo": {
+    "dcMax": "225 kW / 270 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 21 min",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "description": "El Audi A6 Avant e-tron es un familiar eléctrico de la plataforma PPE de 800 voltios. Se ofrece con dos baterías y tres motorizaciones, con tracción trasera o quattro. Su carrocería familiar proporciona un maletero de 502 litros ampliable a 1.422. El interior incorpora pantallas OLED y, según equipamiento, pantalla para el acompañante.",
+  "highlights": [
+    "Autonomía homologada de 594–737 km WLTP",
+    "Carga rápida de 225–270 kW en arquitectura de 800 V",
+    "Bomba de calor de serie y maletero delantero de 27 L",
+    "Maletero ampliable a 1.422 L"
+  ],
+  "considerations": [
+    "Precio de acceso elevado",
+    "Longitud de casi cinco metros",
+    "La potencia y aceleración máximas requieren Launch Control"
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Uso familiar",
+    "Conducción en carretera"
+  ],
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Gris Magnético",
+      "hex": "#606264"
+    },
+    {
+      "name": "Azul Malpelo",
+      "hex": "#205F65"
+    },
+    {
+      "name": "Azul Plasma",
+      "hex": "#35485F"
+    },
+    {
+      "name": "Beige Siam",
+      "hex": "#CFBBA3"
+    },
+    {
+      "name": "Blanco Glaciar",
+      "hex": "#EEEFEF"
+    },
+    {
+      "name": "Gris Tifón",
+      "hex": "#747B81"
+    },
+    {
+      "name": "Negro Mito",
+      "hex": "#202125"
+    },
+    {
+      "name": "Gris Daytona",
+      "hex": "#56585D"
+    }
+  ],
+  "trims": [
+    {
+      "name": "Advanced",
+      "price": "70.790 €",
+      "priceValue": 70790,
+      "battery": "75,8 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV (326 CV Launch Control)",
+      "range": "604 km WLTP",
+      "rangeValue": 604,
+      "accel": "6,0 s",
+      "weightKg": 2110,
+      "charging": "225 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 502,
+      "frunkText": "27 L"
+    },
+    {
+      "name": "S line",
+      "price": "76.190 €",
+      "priceValue": 76190,
+      "battery": "75,8 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV (326 CV Launch Control)",
+      "range": "594 km WLTP",
+      "rangeValue": 594,
+      "accel": "6,0 s",
+      "weightKg": 2110,
+      "charging": "225 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 502,
+      "frunkText": "27 L"
+    },
+    {
+      "name": "Black line",
+      "price": "78.290 €",
+      "priceValue": 78290,
+      "battery": "75,8 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV (326 CV Launch Control)",
+      "range": "594 km WLTP",
+      "rangeValue": 594,
+      "accel": "6,0 s",
+      "weightKg": 2110,
+      "charging": "225 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 502,
+      "frunkText": "27 L"
+    },
+    {
+      "name": "performance Advanced",
+      "price": "80.790 €",
+      "priceValue": 80790,
+      "battery": "94,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "367 CV (381 CV Launch Control)",
+      "range": "737 km WLTP",
+      "rangeValue": 737,
+      "accel": "5,4 s",
+      "weightKg": 2185,
+      "charging": "270 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 502,
+      "frunkText": "27 L"
+    },
+    {
+      "name": "performance S line",
+      "price": "86.190 €",
+      "priceValue": 86190,
+      "battery": "94,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "367 CV (381 CV Launch Control)",
+      "range": "726 km WLTP",
+      "rangeValue": 726,
+      "accel": "5,4 s",
+      "weightKg": 2185,
+      "charging": "270 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 502,
+      "frunkText": "27 L"
+    },
+    {
+      "name": "performance Black line",
+      "price": "88.290 €",
+      "priceValue": 88290,
+      "battery": "94,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "367 CV (381 CV Launch Control)",
+      "range": "725 km WLTP",
+      "rangeValue": 725,
+      "accel": "5,4 s",
+      "weightKg": 2185,
+      "charging": "270 kW CC / 11 kW CA",
+      "traction": "Trasera",
+      "trunk": 502,
+      "frunkText": "27 L"
+    },
+    {
+      "name": "quattro Advanced",
+      "price": "87.230 €",
+      "priceValue": 87230,
+      "battery": "94,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "428 CV (462 CV Launch Control)",
+      "range": "696 km WLTP",
+      "rangeValue": 696,
+      "accel": "4,5 s",
+      "weightKg": 2295,
+      "charging": "270 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 502,
+      "frunkText": "27 L"
+    },
+    {
+      "name": "quattro S line",
+      "price": "92.630 €",
+      "priceValue": 92630,
+      "battery": "94,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "428 CV (462 CV Launch Control)",
+      "range": "685 km WLTP",
+      "rangeValue": 685,
+      "accel": "4,5 s",
+      "weightKg": 2295,
+      "charging": "270 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 502,
+      "frunkText": "27 L"
+    },
+    {
+      "name": "quattro Black line",
+      "price": "94.730 €",
+      "priceValue": 94730,
+      "battery": "94,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "428 CV (462 CV Launch Control)",
+      "range": "685 km WLTP",
+      "rangeValue": 685,
+      "accel": "4,5 s",
+      "weightKg": 2295,
+      "charging": "270 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 502,
+      "frunkText": "27 L"
+    }
+  ],
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama y datos técnicos contrastados.",
+    "sources": [
+      "https://www.audi.es/es/modelos/a6-e-tron/a6-avant-e-tron/",
+      "https://www.quadis.es/precios/audi/a6-avant-e-tron/502315",
+      "https://www.carwow.es/audi/a6-avant-e-tron/colores",
+      "https://www.audi.es/es/servicios-cliente/garantias/",
+      "https://www.audi.es/es/stories/tecnologia/baterias-de-alto-voltaje-audi/",
+      "https://www.audi.com/en/audi-technology-lexicon-7180/battery-technology-16872",
+      "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1417/file_en/c010d5c91ba92c82c73824ca8cc55c88dea33f8d/eTD-Audi-A6-Sportback-e-tron-210kW_260202.pdf",
+      "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1407/file_en/636eabe663aa168ecfd57316308c0d34138a79e4/eTD-Audi-A6-Sportback-e-tron-performance-270kW_260202.pdf",
+      "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1416/file_en/1d563f6153c72a6db161c8effab47c583bbc732a/eTD-Audi-A6-Avant-e-tron-quattro-315kW_260202.pdf",
+      "https://www.km77.com/coches/audi/a6-e-tron/2025/avant/estandar/a6-avant-e-tron-quattro-black-line/datos",
+      "https://www.km77.com/coches/audi/a6-e-tron/2025/avant/estandar/a6-avant-e-tron-advanced/datos",
+      "https://www.km77.com/coches/audi/a6-e-tron/2025/avant/estandar/a6-avant-e-tron-quattro-advanced/datos"
+    ]
+  },
+  "technicalNotes": "PVP por acabado corroborado con catálogo Quadis y tarifas km77 sin descuento. Alcance WLTP de las versiones españolas con equipamiento de serie; el máximo genérico del Avant anunciado por Audi es 742 km. Peso mínimo sin conductor por motorización; variables según equipamiento. Galería de producción de la misma generación, imágenes comunes de habitáculo oficiales A6 e-tron de lanzamiento; volante y MMI actualizados MY26. No se incluyen versiones deportivas S6, modelos independientes.",
+  "sources": [
+    "https://www.audi.es/es/modelos/a6-e-tron/a6-avant-e-tron/",
+    "https://www.quadis.es/precios/audi/a6-avant-e-tron/502315",
+    "https://www.carwow.es/audi/a6-avant-e-tron/colores",
+    "https://www.audi.es/es/servicios-cliente/garantias/",
+    "https://www.audi.es/es/stories/tecnologia/baterias-de-alto-voltaje-audi/",
+    "https://www.audi.com/en/audi-technology-lexicon-7180/battery-technology-16872",
+    "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1417/file_en/c010d5c91ba92c82c73824ca8cc55c88dea33f8d/eTD-Audi-A6-Sportback-e-tron-210kW_260202.pdf",
+    "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1407/file_en/636eabe663aa168ecfd57316308c0d34138a79e4/eTD-Audi-A6-Sportback-e-tron-performance-270kW_260202.pdf",
+    "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1416/file_en/1d563f6153c72a6db161c8effab47c583bbc732a/eTD-Audi-A6-Avant-e-tron-quattro-315kW_260202.pdf",
+    "https://www.km77.com/coches/audi/a6-e-tron/2025/avant/estandar/a6-avant-e-tron-quattro-black-line/datos",
+    "https://www.km77.com/coches/audi/a6-e-tron/2025/avant/estandar/a6-avant-e-tron-advanced/datos",
+    "https://www.km77.com/coches/audi/a6-e-tron/2025/avant/estandar/a6-avant-e-tron-quattro-advanced/datos"
+  ],
+  "images": [
+    "img/cars/audi-a6-avant-e-tron/audi_a6_avant_e_tron_01.webp",
+    "img/cars/audi-a6-avant-e-tron/audi_a6_avant_e_tron_02.webp",
+    "img/cars/audi-a6-avant-e-tron/audi_a6_avant_e_tron_03.webp",
+    "img/cars/audi-a6-avant-e-tron/audi_a6_avant_e_tron_04.webp",
+    "img/cars/audi-a6-avant-e-tron/audi_a6_avant_e_tron_05.webp",
+    "img/cars/audi-a6-avant-e-tron/audi_a6_avant_e_tron_06.webp",
+    "img/cars/audi-a6-avant-e-tron/audi_a6_avant_e_tron_07.webp",
+    "img/cars/audi-a6-avant-e-tron/audi_a6_avant_e_tron_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Audi A6 Avant e-tron — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Audi+A6+Avant+e-tron+prueba",
+      "thumb": "img/cars/audi-a6-avant-e-tron/audi_a6_avant_e_tron_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/audi-a6-avant-e-tron/audi_a6_avant_e_tron_01.webp",
+      "source": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-avant-e-tron-daytonagraa-perleeffekt-3300987",
+      "author": "Marc Østergaard / Audi Danmark",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-avant-e-tron-daytonagraa-perleeffekt-3300987",
+      "note": "Audi A6 Avant e-tron (Daytonagrå perleeffekt) · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-a6-avant-e-tron/audi_a6_avant_e_tron_02.webp",
+      "source": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-avant-e-tron-daytonagraa-perleeffekt-3300986",
+      "author": "Marc Østergaard / Audi Danmark",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-avant-e-tron-daytonagraa-perleeffekt-3300986",
+      "note": "Audi A6 Avant e-tron (Daytonagrå perleeffekt) · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-a6-avant-e-tron/audi_a6_avant_e_tron_03.webp",
+      "source": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-avant-e-tron-daytonagraa-perleeffekt-3300989",
+      "author": "Marc Østergaard / Audi Danmark",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-avant-e-tron-daytonagraa-perleeffekt-3300989",
+      "note": "Audi A6 Avant e-tron (Daytonagrå perleeffekt) · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-a6-avant-e-tron/audi_a6_avant_e_tron_04.webp",
+      "source": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-e-tron-interioer-med-stofbetraek-og-panelbeklaedning-i-100-procent-genanvendt-materiale-3070925",
+      "author": "Audi AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-e-tron-interioer-med-stofbetraek-og-panelbeklaedning-i-100-procent-genanvendt-materiale-3070925",
+      "note": "Audi A6 e-tron interiør med stofbetræk og panelbeklædning i 100% genanvendt materiale · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-a6-avant-e-tron/audi_a6_avant_e_tron_05.webp",
+      "source": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-e-tron-interioer-med-stofbetraek-og-panelbeklaedning-i-100-procent-genanvendt-materiale-3070924",
+      "author": "Audi AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-e-tron-interioer-med-stofbetraek-og-panelbeklaedning-i-100-procent-genanvendt-materiale-3070924",
+      "note": "Audi A6 e-tron interiør med stofbetræk og panelbeklædning i 100% genanvendt materiale · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-a6-avant-e-tron/audi_a6_avant_e_tron_06.webp",
+      "source": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-e-tron-interioer-med-stofbetraek-og-panelbeklaedning-i-100-procent-genanvendt-materiale-3070927",
+      "author": "Audi AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-e-tron-interioer-med-stofbetraek-og-panelbeklaedning-i-100-procent-genanvendt-materiale-3070927",
+      "note": "Audi A6 e-tron interiør med stofbetræk og panelbeklædning i 100% genanvendt materiale · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-a6-avant-e-tron/audi_a6_avant_e_tron_07.webp",
+      "source": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-avant-e-tron-bagagerum-3070909",
+      "author": "Audi AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-avant-e-tron-bagagerum-3070909",
+      "note": "Audi A6 Avant e-tron bagagerum · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-a6-avant-e-tron/audi_a6_avant_e_tron_08.webp",
+      "source": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-avant-e-tron-3070914",
+      "author": "Audi AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/audi-danmark/images/audi-a6-avant-e-tron-3070914",
+      "note": "Audi A6 Avant e-tron · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    }
+  ]
+}
 ];
