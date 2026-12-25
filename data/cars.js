@@ -49118,4 +49118,264 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 221,
+  "brand": "Mercedes-Benz",
+  "model": "GLB Eléctrico",
+  "type": "SUV",
+  "launchYear": 2026,
+  "seats": "5–7",
+  "priceMin": 57778,
+  "priceMax": 63836,
+  "priceText": "57.778–63.836 €",
+  "rangeText": "614–630 km",
+  "minRangeVal": 614,
+  "maxRangeVal": 630,
+  "batteryText": "85 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "272–354 CV",
+  "trunk": 540,
+  "frunkText": "127 L",
+  "weightKg": 2195,
+  "weightText": "2.195–2.275 kg (MOM)",
+  "acceleration": "5,5–7,4 s",
+  "dimensions": "4,732 × 1,861 × 1,687 m",
+  "charging": "320 kW CC · 10–80 % en 22 min",
+  "description": "El GLB eléctrico de segunda generación (X244) es un SUV familiar con arquitectura de 800 V, cinco plazas de serie y siete opcionales. Se ofrece en España con tracción trasera 250+ o integral 350 4MATIC, ambas con batería de 85 kWh útiles. Sus 540 litros de maletero en configuración de cinco plazas se complementan con 127 litros de espacio delantero.",
+  "highlights": [
+    "Hasta siete plazas disponibles.",
+    "Carga rápida de 320 kW: 10–80 % en 22 min.",
+    "Autonomía WLTP de 614–630 km y maletero delantero de 127 L.",
+    "Capacidad de remolque de hasta 2.000 kg en versión 4MATIC."
+  ],
+  "considerations": [
+    "La tercera fila es opcional; con ella plegada quedan 480 L.",
+    "Peso en orden de marcha superior a 2.190 kg.",
+    "Carga en CA de 22 kW opcional."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes largos",
+    "SUV de siete plazas"
+  ],
+  "trims": [
+    {
+      "name": "250+",
+      "price": "57.778 €",
+      "priceValue": 57778,
+      "battery": "85 kWh útiles",
+      "batteryType": "NMC",
+      "power": "200 kW (272 CV)",
+      "range": "630 km WLTP",
+      "rangeValue": 630,
+      "weightKg": 2195,
+      "accel": "7,4 s",
+      "charging": "320 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 540,
+      "frunkText": "127 L",
+      "traction": "Tracción trasera",
+      "seats": "5–7",
+      "source": "https://www.mercedes-benz.es/passengercars/models/suv/glb-electric/overview.html"
+    },
+    {
+      "name": "350 4MATIC",
+      "price": "63.836 €",
+      "priceValue": 63836,
+      "battery": "85 kWh útiles",
+      "batteryType": "NMC",
+      "power": "260 kW (354 CV)",
+      "range": "614 km WLTP",
+      "rangeValue": 614,
+      "weightKg": 2275,
+      "accel": "5,5 s",
+      "charging": "320 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 540,
+      "frunkText": "127 L",
+      "traction": "Tracción integral",
+      "seats": "5–7",
+      "source": "https://www.mercedes-benz.es/passengercars/models/suv/glb-electric/overview.html"
+    }
+  ],
+  "images": [
+    "img/cars/mercedes-glb-electrico/mercedes_glb_electrico_01.webp",
+    "img/cars/mercedes-glb-electrico/mercedes_glb_electrico_02.webp",
+    "img/cars/mercedes-glb-electrico/mercedes_glb_electrico_03.webp",
+    "img/cars/mercedes-glb-electrico/mercedes_glb_electrico_04.webp",
+    "img/cars/mercedes-glb-electrico/mercedes_glb_electrico_05.webp",
+    "img/cars/mercedes-glb-electrico/mercedes_glb_electrico_06.webp",
+    "img/cars/mercedes-glb-electrico/mercedes_glb_electrico_07.webp",
+    "img/cars/mercedes-glb-electrico/mercedes_glb_electrico_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-glb-electrico/mercedes_glb_electrico_01.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3376630",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3376630",
+      "note": "Mercedes-Benz GLB X244 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-glb-electrico/mercedes_glb_electrico_02.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3376629",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3376629",
+      "note": "Mercedes-Benz GLB X244 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-glb-electrico/mercedes_glb_electrico_03.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3376631",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3376631",
+      "note": "Mercedes-Benz GLB X244 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-glb-electrico/mercedes_glb_electrico_04.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3376636",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3376636",
+      "note": "Mercedes-Benz GLB X244 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-glb-electrico/mercedes_glb_electrico_05.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3360511",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3360511",
+      "note": "Mercedes-Benz GLB X244 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-glb-electrico/mercedes_glb_electrico_06.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3376634",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3376634",
+      "note": "Mercedes-Benz GLB X244 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-glb-electrico/mercedes_glb_electrico_07.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3376637",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3376637",
+      "note": "Mercedes-Benz GLB X244 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-glb-electrico/mercedes_glb_electrico_08.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3376640",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3376640",
+      "note": "Mercedes-Benz GLB X244 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    }
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3376630",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3376629",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3376631",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3376636",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3360511",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3376634",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3376637",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-mercedes-benz-glb-2026-3376640"
+  ],
+  "colors": [
+    {
+      "name": "MANUFAKTUR negro cosmos magno",
+      "hex": "#303235"
+    },
+    {
+      "name": "Negro noche",
+      "hex": "#16191B"
+    },
+    {
+      "name": "Blanco polar",
+      "hex": "#F4F4EF"
+    },
+    {
+      "name": "Verde menta claro",
+      "hex": "#B8CFC0"
+    },
+    {
+      "name": "Azul claro metalizado",
+      "hex": "#8FAFC2"
+    },
+    {
+      "name": "Negro cosmos metalizado",
+      "hex": "#23272A"
+    },
+    {
+      "name": "Plata Hightech",
+      "hex": "#B8BDC1"
+    },
+    {
+      "name": "MANUFAKTUR rojo Patagonia",
+      "hex": "#9D252D"
+    },
+    {
+      "name": "MANUFAKTUR gris alpino",
+      "hex": "#74787A"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/mercedes/glb-ev/colores"
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Mercedes+GLB+electrico+2026+prueba",
+      "thumb": "img/cars/mercedes-glb-electrico/mercedes_glb_electrico_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Mercedes-Benz es una marca alemana de Mercedes-Benz Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "brandUrl": "https://www.mercedes-benz.es/passengercars/models/suv/glb-electric/overview.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie al contado, IVA incluido.",
+    "source": "https://ev.guru/es-es/coches-electricos/mercedes-benz-glb/"
+  },
+  "chargingInfo": {
+    "dcMax": "320 kW",
+    "acMax": "11 kW (22 opcional)",
+    "fastChargeText": "10–80 % en 22 min",
+    "connector": "CCS2",
+    "v2l": null
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % (ref.)"
+  },
+  "sources": [
+    "https://www.mercedes-benz.es/passengercars/models/suv/glb-electric/overview.html",
+    "https://ev.guru/es-es/coches-electricos/mercedes-benz-glb/",
+    "https://media.mercedes-benz.com/en/press-kit/5c87b37d-85fa-4161-a246-68ad10e5c54a/article/4a0928df-7c62-440f-bb7b-923b980106ad",
+    "https://media.mercedes-benz.com/en/press-kit/5c87b37d-85fa-4161-a246-68ad10e5c54a/article/c16cfa0d-257d-465a-be70-ada1c59ec002",
+    "https://www.mercedes-benz.es/passengercars/services/warranty.html",
+    "https://www.carwow.es/mercedes/glb-ev/colores"
+  ],
+  "dataStatus": {
+    "status": "Gama y datos técnicos verificados.",
+    "checkedAt": "25/12/2026"
+  },
+  "technicalNotes": {
+    "price": "PVP configurador España recogido por EV Guru el 16/12/2026. 350 4MATIC 63.836,30 € redondeado.",
+    "trunk": "540 L cinco plazas; 480 L siete plazas con tercera fila plegada. Frunk 127 L (104 ISO).",
+    "weight": "MOM fabricante, con conductor.",
+    "availability": "GLB 200 y 250 no confirmados en configurador español; se excluyen.",
+    "warranty": "Capacidad 70 % referencia de documentación Mercedes-Benz; consultar condiciones españolas."
+  }
+}
 ];

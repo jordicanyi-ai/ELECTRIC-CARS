@@ -47,7 +47,7 @@ body{margin:0;background:#f7f9fc;color:#20313d;font-family:"Plus Jakarta Sans",s
 <main class="brands-main"><h1>MARCAS DE COCHES ELÉCTRICOS</h1><p class="lead">Explora los fabricantes y descubre sus modelos en nuestro comparador independiente.</p>
 <input class="brands-search" id="brands-search" type="search" placeholder="Buscar marca" aria-label="Buscar marca">
 <p id="brands-count" aria-live="polite"></p><div id="brands-grid" class="brands-grid"></div></main>
-<script src="/data/cars.js?v=20261225-b03x-trunk"></script><script>
+<script src="/data/cars.js?v=20261225-mercedes-glb"></script><script>
 const counts=new Map();
 for(const car of carsData){if(!car.brand || !Array.isArray(car.images) || !car.images.length)continue;const key=car.brand.trim();const prev=counts.get(key)||{count:0,logo:""};prev.count++;if(!prev.logo && car.brandInfo && car.brandInfo.logo)prev.logo=car.brandInfo.logo;counts.set(key,prev)}
 const names=[...counts.keys()].sort((a,b)=>a.localeCompare(b,"es"));
