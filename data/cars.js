@@ -39973,4 +39973,251 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 189,
+  "brand": "KGM",
+  "model": "Musso EVX",
+  "type": "Pick-up",
+  "launchYear": 2026,
+  "brandInfo": {
+    "group": "KG Group",
+    "relation": "Marca surcoreana anteriormente denominada SsangYong",
+    "note": "KGM pertenece al grupo surcoreano KG Group.",
+    "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/KG_Mobility_brand_logo.svg"
+  },
+  "priceMin": 40179,
+  "priceMax": 46229,
+  "priceText": "40.179–46.229 € (ref. PVP)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Referencia de PVP con IVA, sin descuentos, financiación ni ayudas."
+  },
+  "rangeText": "379–420 km",
+  "minRangeVal": 379,
+  "maxRangeVal": 420,
+  "batteryText": "80,6 kWh",
+  "batteryType": "LFP",
+  "powerText": "207–237 CV",
+  "trunk": 1039,
+  "trunkText": "1.039 L (caja abierta)",
+  "cargoVolumeLitres": 1039,
+  "cargoLengthMm": 1345,
+  "frunkText": "No",
+  "seats": 5,
+  "acceleration": "8,0–9,2 s",
+  "dimensions": "5,160 × 1,920 × 1,740–1,750 m",
+  "charging": "120 kW CC · 11 kW CA",
+  "weightText": "2.165–2.285 kg (en vacío)",
+  "weightKg": 2165,
+  "description": "El KGM Musso EVX es un pick-up eléctrico de doble cabina y cinco plazas, desarrollado sobre una plataforma monocasco. Se ofrece con tracción delantera o total y una batería LFP de 80,6 kWh. La caja abierta de 1.039 L permite transportar cargas voluminosas.",
+  "highlights": [
+    "Caja abierta de 1.039 L y cinco plazas.",
+    "420 km WLTP con tracción delantera.",
+    "Remolque con freno de 2.300 kg en 4x4.",
+    "Suspensión trasera autonivelante, bomba de calor y V2L de serie.",
+    "Garantía de batería de 10 años o un millón de kilómetros."
+  ],
+  "considerations": [
+    "La versión 4x4 homologa 379 km WLTP.",
+    "Caja abierta, sin maletero cerrado.",
+    "Altura libre de 181 mm; no dispone de reductora."
+  ],
+  "idealFor": [
+    "Profesionales",
+    "Remolque",
+    "Uso rural",
+    "Ocio"
+  ],
+  "chargingInfo": {
+    "dcMax": "120 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 36 min",
+    "connector": "CCS2",
+    "v2l": true
+  },
+  "warranty": {
+    "vehicle": "7 años / 150.000 km (uso particular; profesional 3 años / 100.000 km)",
+    "battery": "10 años / 1.000.000 km",
+    "capacity": "70 % mínimo (según condiciones)"
+  },
+  "colors": [
+    {
+      "name": "Grand White",
+      "hex": "#F0F0EE"
+    },
+    {
+      "name": "Space Black",
+      "hex": "#202125"
+    },
+    {
+      "name": "Marble Gray",
+      "hex": "#70787B"
+    },
+    {
+      "name": "Amazonia Green",
+      "hex": "#59695B"
+    },
+    {
+      "name": "Blazing Gold",
+      "hex": "#C49A36"
+    },
+    {
+      "name": "Ultra Marine",
+      "hex": "#244C82"
+    }
+  ],
+  "trims": [
+    {
+      "name": "Pro 4x2",
+      "price": "40.179 €",
+      "priceValue": 40179,
+      "battery": "80,6 kWh",
+      "batteryType": "LFP",
+      "power": "207 CV (152 kW)",
+      "range": "420 km WLTP",
+      "rangeValue": 420,
+      "accel": "9,2 s",
+      "weightKg": 2165,
+      "weightText": "2.165 kg",
+      "trunk": 1039,
+      "cargoVolumeLitres": 1039,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "120 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Pro 4x4",
+      "price": "43.325 €",
+      "priceValue": 43325,
+      "battery": "80,6 kWh",
+      "batteryType": "LFP",
+      "power": "237 CV (174 kW)",
+      "range": "379 km WLTP",
+      "rangeValue": 379,
+      "accel": "8,0 s",
+      "weightKg": 2285,
+      "weightText": "2.285 kg",
+      "trunk": 1039,
+      "cargoVolumeLitres": 1039,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "120 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Limited 4x4",
+      "price": "46.229 €",
+      "priceValue": 46229,
+      "battery": "80,6 kWh",
+      "batteryType": "LFP",
+      "power": "237 CV (174 kW)",
+      "range": "379 km WLTP",
+      "rangeValue": 379,
+      "accel": "8,0 s",
+      "weightKg": 2285,
+      "weightText": "2.285 kg",
+      "trunk": 1039,
+      "cargoVolumeLitres": 1039,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "120 kW CC / 11 kW CA"
+    }
+  ],
+  "brandUrl": "https://kgm.com.es/musso-evx",
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "PVP inicial del configurador español: datos HTML modelo MY2026 ids 122/123/121. No usar oferta financiada ni precio profesional sin IVA. Datos técnicos de ficha ES 10/26 PME-0003 (el configurador mezcla datos Torres, no se usan). Potencia sistema AWD 174 kW / 237 CV según Km77, dos motores nominales de 152 kW según ficha; caja 1.039 L página producto (nota de prensa 1.049 L). Garantía guía oficial general; fotos RSA Danmark editorial y CC BY-SA 4.0 de Commons."
+  },
+  "sources": [
+    "https://kgm.com.es/musso-evx",
+    "https://kgm.com.es/configurador/musso-evx",
+    "https://kgm.com.es/uploads/modelos/musso-evx/ficha-tecnica-musso-evx.pdf",
+    "https://www.km77.com/coches/kgm/musso/2026/doble-cabina/ev/musso-evx-limited-4x4/datos",
+    "https://kgm.com.es/uploads/documentacion/guia-ssy-garantia.pdf#page=7"
+  ],
+  "images": [
+    "img/cars/kgm-musso-evx/kgm_musso_evx_01.webp",
+    "img/cars/kgm-musso-evx/kgm_musso_evx_02.webp",
+    "img/cars/kgm-musso-evx/kgm_musso_evx_03.webp",
+    "img/cars/kgm-musso-evx/kgm_musso_evx_04.webp",
+    "img/cars/kgm-musso-evx/kgm_musso_evx_05.webp",
+    "img/cars/kgm-musso-evx/kgm_musso_evx_06.webp",
+    "img/cars/kgm-musso-evx/kgm_musso_evx_07.webp",
+    "img/cars/kgm-musso-evx/kgm_musso_evx_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "KGM Musso EVX: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=KGM+Musso+EVX+prueba",
+      "thumb": "img/cars/kgm-musso-evx/kgm_musso_evx_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/kgm-musso-evx/kgm_musso_evx_01.webp",
+      "source": "https://www.mynewsdesk.com/dk/rsa/images/musso-ev-24-dot-jpg-3531078",
+      "author": "© RSA Danmark / KGM",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/rsa/images/musso-ev-24-dot-jpg-3531078",
+      "note": "Musso EV (24).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/kgm-musso-evx/kgm_musso_evx_02.webp",
+      "source": "https://www.mynewsdesk.com/dk/rsa/images/musso-ev-22-dot-jpg-3531074",
+      "author": "© RSA Danmark / KGM",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/rsa/images/musso-ev-22-dot-jpg-3531074",
+      "note": "Musso EV (22).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/kgm-musso-evx/kgm_musso_evx_03.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:KGM_Musso_EV_U100_Grand_White_(7).jpg",
+      "author": "Damian B Oh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "KGM Musso EV U100 Grand White (7).jpg. Convertida a WebP sin recortes; misma licencia."
+    },
+    {
+      "path": "/img/cars/kgm-musso-evx/kgm_musso_evx_04.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:KGM_Musso_EV_Auto_Zuerich_2025_DSC_3522.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "KGM Musso EV Auto Zuerich 2025 DSC 3522.jpg. Convertida a WebP sin recortes; misma licencia."
+    },
+    {
+      "path": "/img/cars/kgm-musso-evx/kgm_musso_evx_05.webp",
+      "source": "https://www.mynewsdesk.com/dk/rsa/images/musso-ev-30-dot-jpg-3531080",
+      "author": "© RSA Danmark / KGM",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/rsa/images/musso-ev-30-dot-jpg-3531080",
+      "note": "Musso EV (30).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/kgm-musso-evx/kgm_musso_evx_06.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:KGM_Musso_EV_MX_O100_Black_Interior.jpg",
+      "author": "Damian B Oh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "KGM Musso EV MX O100 Black Interior.jpg. Convertida a WebP sin recortes; misma licencia."
+    },
+    {
+      "path": "/img/cars/kgm-musso-evx/kgm_musso_evx_07.webp",
+      "source": "https://www.mynewsdesk.com/dk/rsa/images/musso-ev-14-dot-jpg-3531072",
+      "author": "© RSA Danmark / KGM",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/rsa/images/musso-ev-14-dot-jpg-3531072",
+      "note": "Musso EV (14).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/kgm-musso-evx/kgm_musso_evx_08.webp",
+      "source": "https://www.mynewsdesk.com/dk/rsa/images/musso-ev-3-punktum-jpg-3568210",
+      "author": "© RSA Danmark / KGM",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/rsa/images/musso-ev-3-punktum-jpg-3568210",
+      "note": "Musso EV_ (3).jpg. Convertida a WebP sin recortes."
+    }
+  ]
+}
 ];

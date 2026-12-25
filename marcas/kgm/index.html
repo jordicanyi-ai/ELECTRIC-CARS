@@ -43,7 +43,7 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
 <div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Corea del Sur</strong></div><div class="brand-fact"><small>Fundación</small><strong>1954</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>KG Group</strong></div></div>
 <section class="brand-section"><h2>Sobre KGM</h2><p>KGM es un fabricante surcoreano anteriormente conocido como SsangYong, especializado en SUV y todoterrenos.</p><h2>Grupo y alianzas</h2><p>KGM pertenece al grupo surcoreano KG Group. El Torres EVX incorpora tecnología de batería LFP.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de KGM</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de KGM" loading="lazy" src="/comparador/?marca=KGM&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=KGM">Ver y comparar todos los KGM</a></section></main>
-<script src="/data/cars.js"></script><script>
+<script src="/data/cars.js?v=20261225-musso"></script><script>
 const name="KGM";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";
