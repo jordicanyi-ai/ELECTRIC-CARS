@@ -41082,4 +41082,277 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 193,
+  "brand": "Ford",
+  "model": "Puma Gen-E",
+  "type": "SUV",
+  "launchYear": 2025,
+  "brandInfo": {
+    "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ford%20Motor%20Company%20Logo.svg",
+    "group": "Ford Motor Company",
+    "relation": "Fabricante estadounidense",
+    "note": "Ford fabrica vehículos comerciales y turismos."
+  },
+  "priceMin": 34261,
+  "priceMax": 39771,
+  "priceText": "34.261–39.771 € (ref.)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa de referencia en España, con IVA y sin descuentos ni ayudas."
+  },
+  "rangeText": "404–417 km",
+  "minRangeVal": 404,
+  "maxRangeVal": 417,
+  "batteryText": "46,8 kWh útiles (53 kWh brutos)",
+  "batteryType": "NMC",
+  "powerText": "168 CV",
+  "trunk": 523,
+  "trunkText": "523 L (574 L hasta techo)",
+  "frunkText": "43 L",
+  "seats": 5,
+  "acceleration": "8,0 s",
+  "dimensions": "4,214 × 1,805 × 1,550 m",
+  "charging": "100 kW CC · 11 kW CA",
+  "weightText": "1.563 kg (con conductor)",
+  "weightKg": 1563,
+  "description": "El Ford Puma Gen-E eléctrico es el SUV urbano de Ford, fabricado en Craiova. En 2026 recibe una batería de 46,8 kWh útiles que amplía la autonomía y añade opciones BlueCruise y Black Edition sin cambiar la configuración de tracción delantera.",
+  "highlights": [
+    "417 km WLTP en el acabado Gen-E.",
+    "Maletero de 523 L, con GigaBox y 43 L delanteros.",
+    "Carga de 100 kW y recarga del 10 al 80 % en unos 26 minutos.",
+    "Cuatro acabados, con BlueCruise disponible según equipamiento."
+  ],
+  "considerations": [
+    "Una única batería y motorización.",
+    "Carga rápida de 100 kW, inferior a algunos SUV de mayor tamaño.",
+    "La autonomía se reduce con las llantas de 18 pulgadas."
+  ],
+  "idealFor": [
+    "Uso diario",
+    "Ciudad",
+    "Familias"
+  ],
+  "chargingInfo": {
+    "dcMax": "100 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 24–26 min",
+    "connector": "CCS2"
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "colors": [
+    {
+      "name": "Amarillo Electric",
+      "hex": "#EBCB00"
+    },
+    {
+      "name": "Azul Vapor",
+      "hex": "#89A8B5"
+    },
+    {
+      "name": "Blanco Frozen",
+      "hex": "#F3F4F2"
+    },
+    {
+      "name": "Negro Agate",
+      "hex": "#232629"
+    },
+    {
+      "name": "Plata Solar",
+      "hex": "#B6BBC1"
+    },
+    {
+      "name": "Azul Digital Aqua",
+      "hex": "#008DBE"
+    },
+    {
+      "name": "Gris Cactus",
+      "hex": "#8E9690"
+    },
+    {
+      "name": "Rojo Fantastic",
+      "hex": "#AA2932"
+    },
+    {
+      "name": "Azul Azura / techo negro",
+      "hex": "#3078B1",
+      "secondaryHex": "#202022"
+    }
+  ],
+  "trims": [
+    {
+      "name": "Gen-E",
+      "price": "34.261 €",
+      "priceValue": 34261,
+      "battery": "46,8 kWh útiles",
+      "batteryType": "NMC",
+      "power": "168 CV (123,5 kW)",
+      "range": "417 km WLTP",
+      "rangeValue": 417,
+      "accel": "8,0 s",
+      "weightKg": 1563,
+      "weightText": "1.563 kg (ref.)",
+      "trunk": 523,
+      "frunkText": "43 L",
+      "seats": 5,
+      "charging": "100 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Premium",
+      "price": "36.358 €",
+      "priceValue": 36358,
+      "battery": "46,8 kWh útiles",
+      "batteryType": "NMC",
+      "power": "168 CV (123,5 kW)",
+      "range": "404 km WLTP",
+      "rangeValue": 404,
+      "accel": "8,0 s",
+      "weightKg": 1563,
+      "weightText": "1.563 kg (ref.)",
+      "trunk": 523,
+      "frunkText": "43 L",
+      "seats": 5,
+      "charging": "100 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Black Edition",
+      "price": "36.358 €",
+      "priceValue": 36358,
+      "battery": "46,8 kWh útiles",
+      "batteryType": "NMC",
+      "power": "168 CV (123,5 kW)",
+      "range": "405 km WLTP",
+      "rangeValue": 405,
+      "accel": "8,0 s",
+      "weightKg": 1563,
+      "weightText": "1.563 kg (ref.)",
+      "trunk": 523,
+      "frunkText": "43 L",
+      "seats": 5,
+      "charging": "100 kW CC / 11 kW CA"
+    },
+    {
+      "name": "BlueCruise Edition",
+      "price": "39.771 €",
+      "priceValue": 39771,
+      "battery": "46,8 kWh útiles",
+      "batteryType": "NMC",
+      "power": "168 CV (123,5 kW)",
+      "range": "404 km WLTP",
+      "rangeValue": 404,
+      "accel": "8,0 s",
+      "weightKg": 1563,
+      "weightText": "1.563 kg (ref.)",
+      "trunk": 523,
+      "frunkText": "43 L",
+      "seats": 5,
+      "charging": "100 kW CC / 11 kW CA"
+    }
+  ],
+  "brandUrl": "https://www.ford.es/turismos/puma-gen-e",
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama España Ford promoción confirma 4 acabados Gen-E/Premium/BlueCruise/Black. PVP tarifa de referencia 34.261/36.358/36.358/39.771 según QuéCocheMeCompro noviembre, coincidente con otros PVP salvo redondeo BlueCruise 39.770; el precio promocional Ford no es PVP. Ford España confirma 417 km WLTP para coches producidos desde abril 2026 (fuentes comerciales 419). Premium/BlueCruise 404, Black 405 según fichas españolas. Batería 46,8 NMC (53 bruta), 168CV, 100DC/11AC, 24–26 min, 1563 kg CE incl conductor, 523L VDA/574 hasta techo, 43 frunk; Ford DE MY26.75. Dimensiones ES 4214×1805×1550 (DE altura 1555). Colores Carwow/Black Edition mercado ES. Foto de prensa Ford Sverige 2025 y 2026, misma carrocería."
+  },
+  "sources": [
+    "https://www.ford.es/compra/promociones/puma-gen-e",
+    "https://www.ford.es/turismos/puma-gen-e",
+    "https://www.ford.es/soporte/guias/vehiculos-electricos/autonomia-ve/que-distancia-puede-recorrer-un-coche-electrico",
+    "https://www.quecochemecompro.com/precios/ford-puma-electrico/acabados/",
+    "https://www.todoelectricos.com/ford/puma/ofertas/",
+    "https://www.ford.de/content/dam/guxeu/de/documents/brochures/cars/puma-gen-e/PDF-technische_daten_des_neuen_vollelektrischen_puma_gen_e.pdf",
+    "https://www.motor.es/noticias/ford-puma-gen-e-black-edition-2026115670.html",
+    "https://www.carwow.es/ford/puma-gen-e/colores",
+    "https://www.ford.es/hybrid-electric/all-electric"
+  ],
+  "images": [
+    "img/cars/ford-puma-gen-e/ford_puma_01.webp",
+    "img/cars/ford-puma-gen-e/ford_puma_02.webp",
+    "img/cars/ford-puma-gen-e/ford_puma_03.webp",
+    "img/cars/ford-puma-gen-e/ford_puma_04.webp",
+    "img/cars/ford-puma-gen-e/ford_puma_05.webp",
+    "img/cars/ford-puma-gen-e/ford_puma_06.webp",
+    "img/cars/ford-puma-gen-e/ford_puma_07.webp",
+    "img/cars/ford-puma-gen-e/ford_puma_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Ford Puma Gen-E: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Ford+Puma+Gen-E+2026+prueba",
+      "thumb": "img/cars/ford-puma-gen-e/ford_puma_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/ford-puma-gen-e/ford_puma_01.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/puma-gen-e-digital-aqua-blue-001-dot-jpg-3363682",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/puma-gen-e-digital-aqua-blue-001-dot-jpg-3363682",
+      "note": "Puma_Gen-E_ Digital_Aqua_Blue_001.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-puma-gen-e/ford_puma_02.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/puma-gen-e-electric-yellow-004-punkt-jpg-3230983",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/puma-gen-e-electric-yellow-004-punkt-jpg-3230983",
+      "note": "Puma_Gen-E_Electric_Yellow_004.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-puma-gen-e/ford_puma_03.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/puma-gen-e-electric-yellow-007-punkt-jpg-3230984",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/puma-gen-e-electric-yellow-007-punkt-jpg-3230984",
+      "note": "Puma_Gen-E_Electric_Yellow_007.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-puma-gen-e/ford_puma_04.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/puma-gen-e-electric-yellow-084-1-punkt-jpg-3230989",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/puma-gen-e-electric-yellow-084-1-punkt-jpg-3230989",
+      "note": "Puma_Gen-E_Electric_Yellow_084 (1).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-puma-gen-e/ford_puma_05.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/puma-gen-e-electric-yellow-086-punkt-jpg-3230991",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/puma-gen-e-electric-yellow-086-punkt-jpg-3230991",
+      "note": "Puma_Gen-E_Electric_Yellow_086.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-puma-gen-e/ford_puma_06.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/puma-gen-e-electric-yellow-087-punkt-jpg-3230992",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/puma-gen-e-electric-yellow-087-punkt-jpg-3230992",
+      "note": "Puma_Gen-E_Electric_Yellow_087.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-puma-gen-e/ford_puma_07.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/puma-gen-e-electric-yellow-090-punkt-jpg-3230995",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/puma-gen-e-electric-yellow-090-punkt-jpg-3230995",
+      "note": "Puma_Gen-E_Electric_Yellow_090.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-puma-gen-e/ford_puma_08.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/puma-gen-e-electric-yellow-016-dot-jpg-3363671",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/puma-gen-e-electric-yellow-016-dot-jpg-3363671",
+      "note": "Puma_Gen-E_Electric_Yellow_016.jpg. Convertida a WebP sin recortes."
+    }
+  ]
+}
 ];
