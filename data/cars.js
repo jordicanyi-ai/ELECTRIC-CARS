@@ -49378,4 +49378,540 @@ const carsData = [
     "warranty": "Capacidad 70 % referencia de documentación Mercedes-Benz; consultar condiciones españolas."
   }
 }
+,
+{
+  "brand": "Mercedes-Benz",
+  "launchYear": 2026,
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Mercedes-Benz es una marca alemana de Mercedes-Benz Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "dataStatus": {
+    "status": "Gama y datos técnicos verificados.",
+    "checkedAt": "25/12/2026"
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % (ref.)"
+  },
+  "id": 222,
+  "model": "CLA Shooting Brake Eléctrico",
+  "type": "Familiar",
+  "seats": 5,
+  "priceMin": 49686,
+  "priceMax": 60761,
+  "priceText": "49.686–60.761 €",
+  "rangeText": "524–767 km",
+  "minRangeVal": 524,
+  "maxRangeVal": 767,
+  "batteryText": "58–85 kWh útiles",
+  "batteryType": "LFP / NMC",
+  "powerText": "224–354 CV",
+  "trunk": 455,
+  "frunkText": "101 L",
+  "weightKg": 2060,
+  "weightText": "2.060–2.150 kg (MOM)",
+  "acceleration": "5,0–7,6 s",
+  "dimensions": "4,723 × 1,855 × 1,469 m",
+  "charging": "200–320 kW CC · 10–80 % en 20–22 min",
+  "description": "El CLA Shooting Brake X174 es el primer familiar eléctrico de Mercedes-Benz. Comparte con la berlina CLA la arquitectura de 800 V y amplía el espacio de carga con un portón trasero y un maletero de 455 litros, además del compartimento delantero de 101 litros. En España se ofrece con tres motorizaciones eléctricas, dos de tracción trasera y una integral.",
+  "highlights": [
+    "Autonomía WLTP de 767 km en el CLA 250+.",
+    "Hasta 320 kW de carga rápida; 10–80 % en 22 minutos.",
+    "Maletero delantero de 101 L y trasero de 455 L.",
+    "Techo panorámico y asientos traseros abatibles 40:20:40."
+  ],
+  "considerations": [
+    "El CLA 200 equipa batería LFP de 58 kWh y carga CC de 200 kW.",
+    "Peso en orden de marcha superior a dos toneladas.",
+    "Carga de 22 kW CA opcional."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes largos",
+    "Familiar premium"
+  ],
+  "trims": [
+    {
+      "name": "200",
+      "price": "49.686 €",
+      "priceValue": 49686,
+      "battery": "58 kWh útiles",
+      "batteryType": "LFP",
+      "power": "165 kW (224 CV)",
+      "range": "524 km WLTP",
+      "rangeValue": 524,
+      "weightKg": 2060,
+      "accel": "7,6 s",
+      "charging": "200 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 455,
+      "frunkText": "101 L",
+      "traction": "Tracción trasera",
+      "source": "https://www.mercedes-benz.es/passengercars/models/estate/cla-shooting-brake-electric/overview.html"
+    },
+    {
+      "name": "250+",
+      "price": "56.161 €",
+      "priceValue": 56161,
+      "battery": "85 kWh útiles",
+      "batteryType": "NMC",
+      "power": "200 kW (272 CV)",
+      "range": "767 km WLTP",
+      "rangeValue": 767,
+      "weightKg": 2070,
+      "accel": "6,8 s",
+      "charging": "320 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 455,
+      "frunkText": "101 L",
+      "traction": "Tracción trasera",
+      "source": "https://www.mercedes-benz.es/passengercars/models/estate/cla-shooting-brake-electric/overview.html"
+    },
+    {
+      "name": "350 4MATIC",
+      "price": "60.761 €",
+      "priceValue": 60761,
+      "battery": "85 kWh útiles",
+      "batteryType": "NMC",
+      "power": "260 kW (354 CV)",
+      "range": "742 km WLTP",
+      "rangeValue": 742,
+      "weightKg": 2150,
+      "accel": "5,0 s",
+      "charging": "320 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 455,
+      "frunkText": "101 L",
+      "traction": "Tracción integral",
+      "source": "https://www.mercedes-benz.es/passengercars/models/estate/cla-shooting-brake-electric/overview.html"
+    }
+  ],
+  "images": [
+    "img/cars/mercedes-cla-shooting-brake/mercedes_cla_shooting_brake_01.webp",
+    "img/cars/mercedes-cla-shooting-brake/mercedes_cla_shooting_brake_02.webp",
+    "img/cars/mercedes-cla-shooting-brake/mercedes_cla_shooting_brake_03.webp",
+    "img/cars/mercedes-cla-shooting-brake/mercedes_cla_shooting_brake_04.webp",
+    "img/cars/mercedes-cla-shooting-brake/mercedes_cla_shooting_brake_05.webp",
+    "img/cars/mercedes-cla-shooting-brake/mercedes_cla_shooting_brake_06.webp",
+    "img/cars/mercedes-cla-shooting-brake/mercedes_cla_shooting_brake_07.webp",
+    "img/cars/mercedes-cla-shooting-brake/mercedes_cla_shooting_brake_08.webp"
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/25c0200-004-punktum-jpg-3437019",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-cla-shooting-brake-with-eq-technology-3289490",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/25c0200-005-punktum-jpg-3370729",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/25c0200-029-punktum-jpg-3288491",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/25c0200-031-punktum-jpg-3288492",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/25c0200-040-punktum-jpg-3288493",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/25c0200-026-punktum-jpg-3288489",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/25c0200-010-punktum-jpg-3370727"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-cla-shooting-brake/mercedes_cla_shooting_brake_01.webp",
+      "author": "Michel Ginsberg / Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/25c0200-004-punktum-jpg-3437019",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/25c0200-004-punktum-jpg-3437019",
+      "note": "Mercedes-Benz CLA Shooting Brake X174 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-cla-shooting-brake/mercedes_cla_shooting_brake_02.webp",
+      "author": "Michel Ginsberg / Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-cla-shooting-brake-with-eq-technology-3289490",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-cla-shooting-brake-with-eq-technology-3289490",
+      "note": "Mercedes-Benz CLA Shooting Brake X174 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-cla-shooting-brake/mercedes_cla_shooting_brake_03.webp",
+      "author": "Michel Ginsberg / Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/25c0200-005-punktum-jpg-3370729",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/25c0200-005-punktum-jpg-3370729",
+      "note": "Mercedes-Benz CLA Shooting Brake X174 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-cla-shooting-brake/mercedes_cla_shooting_brake_04.webp",
+      "author": "Michel Ginsberg / Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/25c0200-029-punktum-jpg-3288491",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/25c0200-029-punktum-jpg-3288491",
+      "note": "Mercedes-Benz CLA Shooting Brake X174 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-cla-shooting-brake/mercedes_cla_shooting_brake_05.webp",
+      "author": "Michel Ginsberg / Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/25c0200-031-punktum-jpg-3288492",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/25c0200-031-punktum-jpg-3288492",
+      "note": "Mercedes-Benz CLA Shooting Brake X174 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-cla-shooting-brake/mercedes_cla_shooting_brake_06.webp",
+      "author": "Michel Ginsberg / Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/25c0200-040-punktum-jpg-3288493",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/25c0200-040-punktum-jpg-3288493",
+      "note": "Mercedes-Benz CLA Shooting Brake X174 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-cla-shooting-brake/mercedes_cla_shooting_brake_07.webp",
+      "author": "Michel Ginsberg / Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/25c0200-026-punktum-jpg-3288489",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/25c0200-026-punktum-jpg-3288489",
+      "note": "Mercedes-Benz CLA Shooting Brake X174 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-cla-shooting-brake/mercedes_cla_shooting_brake_08.webp",
+      "author": "Michel Ginsberg / Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/25c0200-010-punktum-jpg-3370727",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/25c0200-010-punktum-jpg-3370727",
+      "note": "Mercedes-Benz CLA Shooting Brake X174 eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    }
+  ],
+  "colors": [
+    {
+      "name": "Negro noche",
+      "hex": "#1D1F21"
+    },
+    {
+      "name": "Negro cosmos magno",
+      "hex": "#313235"
+    },
+    {
+      "name": "Aquamint",
+      "hex": "#A7C9B9"
+    },
+    {
+      "name": "Blanco polar",
+      "hex": "#F4F4EF"
+    },
+    {
+      "name": "Azul claro metalizado",
+      "hex": "#8FAFC2"
+    },
+    {
+      "name": "Negro cosmos metalizado",
+      "hex": "#25282B"
+    },
+    {
+      "name": "Plata Hightech metalizado",
+      "hex": "#B4B7B8"
+    },
+    {
+      "name": "MANUFAKTUR rojo Patagonia metalizado",
+      "hex": "#9D252D"
+    },
+    {
+      "name": "MANUFAKTUR gris alpino",
+      "hex": "#74787A"
+    },
+    {
+      "name": "MANUFAKTUR gris grafito magno",
+      "hex": "#5C5D60"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/mercedes/cla-electrico/colores"
+  ],
+  "brandUrl": "https://www.mercedes-benz.es/passengercars/models/estate/cla-shooting-brake-electric/overview.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie al contado, IVA incluido.",
+    "source": "https://ev.guru/es-es/coches-electricos/mercedes-benz-cla-shooting-brake/"
+  },
+  "chargingInfo": {
+    "dcMax": "320 kW",
+    "acMax": "11 kW (22 opcional)",
+    "fastChargeText": "10–80 % en 20–22 min",
+    "connector": "CCS2",
+    "v2l": null
+  },
+  "sources": [
+    "https://www.mercedes-benz.es/passengercars/models/estate/cla-shooting-brake-electric/overview.html",
+    "https://www.mercedes-benz.es/passengercars/models/electric.html",
+    "https://ev.guru/es-es/coches-electricos/mercedes-benz-cla-shooting-brake/",
+    "https://media.mercedes-benz.com/en/article/634e7912-d659-461a-8c19-b622458b02bf",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/mercedes-cla-shooting-brake-fahrbericht/",
+    "https://www.mercedes-benz.es/passengercars/services/warranty.html",
+    "https://www.carwow.es/mercedes/cla-electrico/colores"
+  ],
+  "technicalNotes": {
+    "price": "PVP configurador España consultado 21/12/2026, 49.686,30 / 56.161 / 60.761,30 euros, redondeados. La versión Mercedes-AMG CLA 45 Shooting Brake está diferenciada.",
+    "trunk": "455 L ficha España; frunk 101 L comunicado fabricante.",
+    "battery": "CLA 200 LFP; 250+ y 350 NMC, confirmación ADAC para X174.",
+    "weight": "MOM fabricante, con conductor."
+  },
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Mercedes-Benz%20CLA%20Shooting%20Brake%20El%C3%A9ctrico%20prueba",
+      "thumb": "img/cars/mercedes-cla-shooting-brake/mercedes_cla_shooting_brake_01.webp"
+    }
+  ]
+},
+{
+  "brand": "Mercedes-Benz",
+  "launchYear": 2026,
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Mercedes-Benz es una marca alemana de Mercedes-Benz Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "dataStatus": {
+    "status": "Gama y datos técnicos verificados.",
+    "checkedAt": "25/12/2026"
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "id": 223,
+  "model": "VLE Eléctrico",
+  "type": "Monovolumen",
+  "seats": "5–8",
+  "priceMin": 84612,
+  "priceMax": 98707,
+  "priceText": "84.612–98.707 €",
+  "rangeText": "641–678 km",
+  "minRangeVal": 641,
+  "maxRangeVal": 678,
+  "batteryText": "115 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "276–422 CV",
+  "trunk": 795,
+  "trunkText": "795 L (máx. con 3 filas)",
+  "frunkText": "No",
+  "weightKg": 2864,
+  "weightText": "2.864–3.000 kg (MOM)",
+  "acceleration": "6,0–8,9 s",
+  "dimensions": "5,309 × 1,999 × 1,943 m",
+  "charging": "300 kW CC · 10–80 % en 25 min",
+  "description": "El VLE es el monovolumen eléctrico de gran tamaño de Mercedes-Benz, fabricado en Vitoria sobre una plataforma de 800 V creada para vehículos eléctricos. Puede configurarse con cinco, seis, siete u ocho plazas y ofrece dos motorizaciones: VLE 300 de tracción delantera y VLE 400 4MATIC de tracción integral. Su interior modular puede destinarse tanto a transporte familiar como profesional.",
+  "highlights": [
+    "Hasta ocho plazas y asientos traseros configurables.",
+    "Autonomía WLTP de 641–678 km con 115 kWh útiles.",
+    "Carga de 300 kW CC y hasta 22 kW CA.",
+    "Hasta 795 L con tres filas y 4.078 L con los asientos traseros desmontados."
+  ],
+  "considerations": [
+    "Longitud de 5,31 m y peso cercano a tres toneladas.",
+    "El volumen de maletero depende de la posición y tipo de asientos.",
+    "Las configuraciones de asientos y acabados modifican el PVP."
+  ],
+  "idealFor": [
+    "Familias numerosas",
+    "Traslados profesionales",
+    "Viajes largos"
+  ],
+  "trims": [
+    {
+      "name": "300",
+      "price": "84.612 €",
+      "priceValue": 84612,
+      "battery": "115 kWh útiles",
+      "batteryType": "NMC",
+      "power": "203 kW (276 CV)",
+      "range": "678 km WLTP",
+      "rangeValue": 678,
+      "weightKg": 2864,
+      "accel": "8,9 s",
+      "charging": "300 kW CC / 22 kW CA",
+      "trunk": 795,
+      "trunkText": "795 L (máx. con 3 filas)",
+      "frunkText": "No",
+      "traction": "Tracción delantera",
+      "seats": "5–8",
+      "source": "https://www.mercedes-benz.es/passengercars/models/grand-limousine/vle/overview.html"
+    },
+    {
+      "name": "400 4MATIC",
+      "price": "98.707 €",
+      "priceValue": 98707,
+      "battery": "115 kWh útiles",
+      "batteryType": "NMC",
+      "power": "310 kW (422 CV)",
+      "range": "641 km WLTP",
+      "rangeValue": 641,
+      "weightKg": 3000,
+      "accel": "6,0 s",
+      "charging": "300 kW CC / 22 kW CA",
+      "trunk": 795,
+      "trunkText": "795 L (máx. con 3 filas)",
+      "frunkText": "No",
+      "traction": "Tracción integral",
+      "seats": "5–8",
+      "source": "https://www.mercedes-benz.es/passengercars/models/grand-limousine/vle/overview.html"
+    }
+  ],
+  "images": [
+    "img/cars/mercedes-vle/mercedes_vle_01.webp",
+    "img/cars/mercedes-vle/mercedes_vle_02.webp",
+    "img/cars/mercedes-vle/mercedes_vle_03.webp",
+    "img/cars/mercedes-vle/mercedes_vle_04.webp",
+    "img/cars/mercedes-vle/mercedes_vle_05.webp",
+    "img/cars/mercedes-vle/mercedes_vle_06.webp",
+    "img/cars/mercedes-vle/mercedes_vle_07.webp",
+    "img/cars/mercedes-vle/mercedes_vle_08.webp"
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430597",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430606",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430598",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430605",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430607",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430591",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430596",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430609"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-vle/mercedes_vle_01.webp",
+      "author": "Dirk Weyhenmeyer / Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430597",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430597",
+      "note": "Mercedes-Benz VLE eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-vle/mercedes_vle_02.webp",
+      "author": "Dirk Weyhenmeyer / Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430606",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430606",
+      "note": "Mercedes-Benz VLE eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-vle/mercedes_vle_03.webp",
+      "author": "Dirk Weyhenmeyer / Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430598",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430598",
+      "note": "Mercedes-Benz VLE eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-vle/mercedes_vle_04.webp",
+      "author": "Dirk Weyhenmeyer / Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430605",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430605",
+      "note": "Mercedes-Benz VLE eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-vle/mercedes_vle_05.webp",
+      "author": "Dirk Weyhenmeyer / Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430607",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430607",
+      "note": "Mercedes-Benz VLE eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-vle/mercedes_vle_06.webp",
+      "author": "Dirk Weyhenmeyer / Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430591",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430591",
+      "note": "Mercedes-Benz VLE eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-vle/mercedes_vle_07.webp",
+      "author": "Dirk Weyhenmeyer / Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430596",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430596",
+      "note": "Mercedes-Benz VLE eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-vle/mercedes_vle_08.webp",
+      "author": "Dirk Weyhenmeyer / Mercedes-Benz AG",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430609",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-vle-3430609",
+      "note": "Mercedes-Benz VLE eléctrico, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    }
+  ],
+  "colors": [
+    {
+      "name": "Blanco ártico",
+      "hex": "#F4F4EF"
+    },
+    {
+      "name": "Azul náutico metalizado",
+      "hex": "#253953"
+    },
+    {
+      "name": "Gris grafito metalizado",
+      "hex": "#53575B"
+    },
+    {
+      "name": "Marrón terciopelo metalizado",
+      "hex": "#77695D"
+    },
+    {
+      "name": "Negro obsidiana metalizado",
+      "hex": "#202326"
+    },
+    {
+      "name": "Plata Hightech metalizado",
+      "hex": "#B4B8BC"
+    },
+    {
+      "name": "MANUFAKTUR rojo Patagonia metalizado",
+      "hex": "#A12529"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/mercedes/vle/colores"
+  ],
+  "brandUrl": "https://www.mercedes-benz.es/passengercars/models/grand-limousine/vle/overview.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP base de cada motorización al contado, IVA incluido.",
+    "source": "https://www.mercedes-benz.es/passengercars/models/electric.html"
+  },
+  "chargingInfo": {
+    "dcMax": "300 kW",
+    "acMax": "22 kW",
+    "fastChargeText": "10–80 % en 25 min",
+    "connector": "CCS2",
+    "v2l": null
+  },
+  "sources": [
+    "https://www.mercedes-benz.es/passengercars/models/grand-limousine/vle/overview.html",
+    "https://www.mercedes-benz.es/passengercars/models/electric.html",
+    "https://www.motor.es/noticias/mercedes-vle-400-4matic-venta-espana-2026117102.html",
+    "https://media.mercedes-benz.com/en/article/71c6d590-02a9-4c8a-ae17-33ee51fcf6d9",
+    "https://www.carwow.es/mercedes/vle/colores",
+    "https://www.carwow.es/mercedes/vle/caracteristicas-tecnicas",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/vle/449/351939/",
+    "https://www.mercedes-benz.es/passengercars/services/warranty.html",
+    "https://www.esenciamotor.com/noticias/mercedes-vle-precio-espana/"
+  ],
+  "technicalNotes": {
+    "price": "300 PVP 84.611,78 € fabricante España; 400 4MATIC 98.706,96 € tarifa octubre de 2026 corroborada noviembre. PVP base de cada motorización, no máximo de equipamiento y asientos. Se excluyen ediciones lanzamiento y futuras versiones 250/larga.",
+    "trunk": "795 L con tres filas según configuración; 4.078 L máximo con asientos desmontados. No confundir con maletero habitual.",
+    "weight": "MOM fabricante, con conductor.",
+    "warranty": "España garantía legal vehículos turismo 3 años, batería 96 meses 160.000 km 70 % según ficha España Carwow y ADAC.",
+    "charging": "AC máximo 22 kW, algunas configuraciones de entrada pueden requerir opción."
+  },
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Mercedes-Benz%20VLE%20El%C3%A9ctrico%20prueba",
+      "thumb": "img/cars/mercedes-vle/mercedes_vle_01.webp"
+    }
+  ]
+}
 ];
