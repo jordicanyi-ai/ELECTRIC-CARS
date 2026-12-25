@@ -43,7 +43,7 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
 <div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Alemania</strong></div><div class="brand-fact"><small>Fundación</small><strong>1916</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>BMW, Inc.</strong></div></div>
 <section class="brand-section"><h2>Sobre BMW</h2><p>BMW es un fabricante alemán reconocido por su ingeniería, sus vehículos de altas prestaciones y su trayectoria en movilidad eléctrica desde la familia BMW i.</p><h2>Grupo y alianzas</h2><p>BMW Group también integra MINI y Rolls-Royce Motor Cars.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de BMW</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de la marca" loading="lazy" src="/comparador/?marca=BMW&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=BMW">Ver y comparar todos los BMW</a></section></main>
-<script src="/data/cars.js?v=20261224-i3"></script><script>
+<script src="/data/cars.js?v=20261225-bmw-ix2"></script><script>
 const name="BMW";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";

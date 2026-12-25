@@ -48200,4 +48200,269 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 218,
+  "brand": "BMW",
+  "model": "iX2",
+  "type": "SUV coupé",
+  "launchYear": 2024,
+  "brandInfo": {
+    "logo": "img/brands/bmw.svg",
+    "group": "BMW Group",
+    "relation": "Marca del grupo",
+    "note": "BMW es una marca alemana del BMW Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "BMW Group",
+  "brandUrl": "https://www.bmw.es/es/coches-bmw/bmw-i/ix2/ix2-2023-u10bev.html",
+  "priceMin": 52150,
+  "priceMax": 59750,
+  "priceText": "52.150–59.750 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie al contado, IVA incluido, sin ayudas, financiación ni promociones."
+  },
+  "rangeText": "446–516 km WLTP",
+  "minRangeVal": 446,
+  "maxRangeVal": 516,
+  "batteryText": "65,2 kWh útiles (66,5 kWh brutos)",
+  "batteryType": "NMC",
+  "powerText": "204–313 CV",
+  "trunk": 525,
+  "frunkText": "No",
+  "seats": 5,
+  "weightKg": 1885,
+  "weightText": "1.885–2.020 kg (sin conductor, según motor)",
+  "acceleration": "5,6–8,6 s",
+  "dimensions": "4,554 × 1,845 × 1,560 m",
+  "charging": "130 kW CC · 11 kW CA (22 opcional)",
+  "chargingInfo": {
+    "dcMax": "130 kW",
+    "acMax": "11 kW (22 opcional)",
+    "fastChargeText": "10–80 % en 29 min",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "description": "El BMW iX2 es la alternativa de silueta coupé al iX1, con el que comparte plataforma y tecnología. Está disponible con tracción delantera o integral xDrive. La actualización MY26 mejora la eficiencia y mantiene un maletero de 525 litros y cinco plazas.",
+  "highlights": [
+    "Maletero de 525 L y portón eléctrico",
+    "Dos motorizaciones con tracción delantera o integral",
+    "Carga trifásica de 22 kW disponible",
+    "Diseño SUV coupé y pantalla curva BMW"
+  ],
+  "considerations": [
+    "Sin maletero delantero",
+    "La caída del techo limita el espacio vertical trasero",
+    "Carga rápida de 130 kW"
+  ],
+  "idealFor": [
+    "Uso familiar",
+    "Conducción diaria",
+    "Viajes por carretera"
+  ],
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Negro",
+      "hex": "#181818"
+    },
+    {
+      "name": "Alpinweiss",
+      "hex": "#F4F4F0"
+    },
+    {
+      "name": "Black Sapphire",
+      "hex": "#202225"
+    },
+    {
+      "name": "M Brooklyn Grau",
+      "hex": "#A1A7AA"
+    },
+    {
+      "name": "Cape York Verde",
+      "hex": "#53746B"
+    },
+    {
+      "name": "Dune Grey",
+      "hex": "#9A9690"
+    },
+    {
+      "name": "Fire Red",
+      "hex": "#A62F35"
+    },
+    {
+      "name": "Mineralweiss",
+      "hex": "#EEECE8"
+    },
+    {
+      "name": "M Portimao Blau",
+      "hex": "#26578A"
+    },
+    {
+      "name": "Skyscraper Grau",
+      "hex": "#777B7E"
+    },
+    {
+      "name": "Storm Bay",
+      "hex": "#666D75"
+    },
+    {
+      "name": "Frozen Pure Grey",
+      "hex": "#9B9EA1"
+    },
+    {
+      "name": "Frozen Portimao Blue",
+      "hex": "#4C6592"
+    }
+  ],
+  "trims": [
+    {
+      "name": "eDrive20",
+      "price": "52.150 €",
+      "priceValue": 52150,
+      "battery": "65,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "204 CV",
+      "range": "477–516 km WLTP",
+      "rangeValue": 516,
+      "accel": "8,6 s",
+      "weightKg": 1885,
+      "charging": "130 kW CC / 11 kW CA (22 opcional)",
+      "traction": "Delantera",
+      "trunk": 525,
+      "frunkText": "No"
+    },
+    {
+      "name": "xDrive30",
+      "price": "59.750 €",
+      "priceValue": 59750,
+      "battery": "65,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "306 CV (313 CV Boost)",
+      "range": "446–479 km WLTP",
+      "rangeValue": 479,
+      "accel": "5,6 s",
+      "weightKg": 2020,
+      "charging": "130 kW CC / 11 kW CA (22 opcional)",
+      "traction": "Integral",
+      "trunk": 525,
+      "frunkText": "No"
+    }
+  ],
+  "sources": [
+    "https://www.bmw.es/es/coches-bmw/bmw-i/ix2/ix2-2023-u10bev.html",
+    "https://www.bmw.es/es/coches-bmw/bmw-i/ix2/datos-tecnicos-bmw-ix2.html",
+    "https://ev.guru/es-es/coches-electricos/bmw-ix2/",
+    "https://www.carwow.es/bmw/ix2",
+    "https://www.carwow.es/bmw/ix2/colores",
+    "https://www.bmw.de/de/neufahrzeuge/bmw-i/ix2/bmw-ix2-technische-daten.html",
+    "https://ev-database.org/car/3460/BMW-iX2-eDrive20",
+    "https://ev-database.org/car/3461/BMW-iX2-xDrive30",
+    "https://www.bmw.es/es/topics/accessories-services/service-workshop/servicios-exclusivos-garantia-bmw.html"
+  ],
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama y datos técnicos contrastados.",
+    "sources": [
+      "https://www.bmw.es/es/coches-bmw/bmw-i/ix2/ix2-2023-u10bev.html",
+      "https://www.bmw.es/es/coches-bmw/bmw-i/ix2/datos-tecnicos-bmw-ix2.html",
+      "https://ev.guru/es-es/coches-electricos/bmw-ix2/",
+      "https://www.carwow.es/bmw/ix2",
+      "https://www.carwow.es/bmw/ix2/colores",
+      "https://www.bmw.de/de/neufahrzeuge/bmw-i/ix2/bmw-ix2-technische-daten.html",
+      "https://ev-database.org/car/3460/BMW-iX2-eDrive20",
+      "https://ev-database.org/car/3461/BMW-iX2-xDrive30",
+      "https://www.bmw.es/es/topics/accessories-services/service-workshop/servicios-exclusivos-garantia-bmw.html"
+    ]
+  },
+  "technicalNotes": "MY26. PVP de configurador España consultado 18/12/2026 (fuente ev.guru con desglose), contrastado prensa octubre; tarifa sin transporte de Carwow/DriveK 51.800/59.400 €. Se mantiene referencia más reciente de configurador sin campaña. El configurador y BMW Alemania coinciden en WLTP AWD 446–479 km, frente a la tabla española contradictoria 475–510 km; se usa el valor de configurador conservador. Capacidad útil 65,2 kWh EV Database ambos; web BMW redondea xDrive30 a 65. Peso CE 1960/2095 menos 75 kg conductor. Potencia AWD 225 kW normal/230 boost. Galería de la generación U10, no cambia carrocería en MY26.",
+  "images": [
+    "img/cars/bmw-ix2/bmw_ix2_01.webp",
+    "img/cars/bmw-ix2/bmw_ix2_02.webp",
+    "img/cars/bmw-ix2/bmw_ix2_03.webp",
+    "img/cars/bmw-ix2/bmw_ix2_04.webp",
+    "img/cars/bmw-ix2/bmw_ix2_05.webp",
+    "img/cars/bmw-ix2/bmw_ix2_06.webp",
+    "img/cars/bmw-ix2/bmw_ix2_07.webp",
+    "img/cars/bmw-ix2/bmw_ix2_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "BMW iX2 — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=BMW+iX2+prueba",
+      "thumb": "img/cars/bmw-ix2/bmw_ix2_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/bmw-ix2/bmw_ix2_01.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix2-xdrive30-2877943",
+      "author": "BMW AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix2-xdrive30-2877943",
+      "note": "BMW iX2 xDrive30 U10 · fotografía oficial de 2023; conversión WEBP y reducción de tamaño sin recorte. Misma carrocería y habitáculo del MY26."
+    },
+    {
+      "path": "/img/cars/bmw-ix2/bmw_ix2_02.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix2-xdrive30-2877938",
+      "author": "BMW AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix2-xdrive30-2877938",
+      "note": "BMW iX2 xDrive30 U10 · fotografía oficial de 2023; conversión WEBP y reducción de tamaño sin recorte. Misma carrocería y habitáculo del MY26."
+    },
+    {
+      "path": "/img/cars/bmw-ix2/bmw_ix2_03.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix2-xdrive30-2877939",
+      "author": "BMW AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix2-xdrive30-2877939",
+      "note": "BMW iX2 xDrive30 U10 · fotografía oficial de 2023; conversión WEBP y reducción de tamaño sin recorte. Misma carrocería y habitáculo del MY26."
+    },
+    {
+      "path": "/img/cars/bmw-ix2/bmw_ix2_04.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix2-xdrive30-2877944",
+      "author": "BMW AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix2-xdrive30-2877944",
+      "note": "BMW iX2 xDrive30 U10 · fotografía oficial de 2023; conversión WEBP y reducción de tamaño sin recorte. Misma carrocería y habitáculo del MY26."
+    },
+    {
+      "path": "/img/cars/bmw-ix2/bmw_ix2_05.webp",
+      "source": "https://www.mynewsdesk.com/no/bmw-no/images/helt-nye-bmw-ix2-2878317",
+      "author": "BMW Group Norge",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://www.mynewsdesk.com/no/bmw-no/images/helt-nye-bmw-ix2-2878317",
+      "note": "BMW iX2 xDrive30 U10 · fotografía oficial de 2023; conversión WEBP y reducción de tamaño sin recorte. Misma carrocería y habitáculo del MY26."
+    },
+    {
+      "path": "/img/cars/bmw-ix2/bmw_ix2_06.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix2-xdrive30-2877940",
+      "author": "BMW AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix2-xdrive30-2877940",
+      "note": "BMW iX2 xDrive30 U10 · fotografía oficial de 2023; conversión WEBP y reducción de tamaño sin recorte. Misma carrocería y habitáculo del MY26."
+    },
+    {
+      "path": "/img/cars/bmw-ix2/bmw_ix2_07.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix2-xdrive30-2877936",
+      "author": "BMW AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix2-xdrive30-2877936",
+      "note": "BMW iX2 xDrive30 U10 · fotografía oficial de 2023; conversión WEBP y reducción de tamaño sin recorte. Misma carrocería y habitáculo del MY26."
+    },
+    {
+      "path": "/img/cars/bmw-ix2/bmw_ix2_08.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix2-xdrive30-2877937",
+      "author": "BMW AG",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix2-xdrive30-2877937",
+      "note": "BMW iX2 xDrive30 U10 · fotografía oficial de 2023; conversión WEBP y reducción de tamaño sin recorte. Misma carrocería y habitáculo del MY26."
+    }
+  ]
+}
 ];
