@@ -35771,4 +35771,433 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "brand": "Changan",
+  "brandInfo": {
+    "logo": "img/brands/changan.svg",
+    "group": "Changan Automobile",
+    "relation": "Deepal y Avatr; alianzas industriales con Ford y Mazda",
+    "note": "Origen industrial en China en 1862; fabrica automóviles desde 1984."
+  },
+  "seats": 5,
+  "batteryType": "LFP",
+  "warranty": {
+    "vehicle": "7 años / 160.000 km",
+    "battery": "8 años / 200.000 km",
+    "capacity": "70 %"
+  },
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP al contado, IVA incluido, antes de descuentos."
+  },
+  "id": 171,
+  "model": "Deepal S05",
+  "launchYear": 2026,
+  "type": "SUV compacto",
+  "priceMin": 36990,
+  "priceMax": 42990,
+  "priceText": "36.990–42.990 €",
+  "rangeText": "445–485 km",
+  "minRangeVal": 445,
+  "maxRangeVal": 485,
+  "batteryText": "68,8 kWh",
+  "powerText": "272–435 CV",
+  "trunk": 492,
+  "trunkText": "492 L",
+  "frunkText": "152–159 L",
+  "acceleration": "5,5–7,5 s",
+  "dimensions": "4,598 × 1,900 × 1,600 m",
+  "charging": "200 kW CC · 11 kW CA",
+  "weightText": "1.940–2.040 kg",
+  "weightKg": 1940,
+  "description": "El Changan Deepal S05 es un SUV compacto eléctrico de cinco plazas con tres acabados en España y tracción trasera o total. Combina una batería LFP de 68,8 kWh con carga rápida de 200 kW, maletero delantero y un habitáculo diseñado en Europa.",
+  "highlights": [
+    "485 km WLTP en los dos acabados de tracción trasera.",
+    "Carga rápida de 200 kW y bomba de calor de serie.",
+    "Maletero delantero de 152–159 L.",
+    "V2L de 6 kW y capacidad de remolque de 1.600 kg."
+  ],
+  "considerations": [
+    "El Max AWD pierde 40 km WLTP frente a las versiones RWD.",
+    "El techo panorámico y el enganche de remolque son opcionales.",
+    "El Pro utiliza llantas de 18 pulgadas en lugar de 20."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes y uso diario",
+    "Quienes buscan carga rápida"
+  ],
+  "chargingInfo": {
+    "dcMax": "200 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 23 min",
+    "connector": "CCS2"
+  },
+  "trims": [
+    {
+      "name": "RWD Pro",
+      "price": "36.990 €",
+      "priceValue": 36990,
+      "battery": "68,8 kWh",
+      "batteryType": "LFP",
+      "power": "272 CV (200 kW)",
+      "range": "485 km WLTP",
+      "rangeValue": 485,
+      "accel": "7,5 s",
+      "weightText": "1940 kg",
+      "weightKg": 1940,
+      "trunk": 492,
+      "frunkText": "159 L",
+      "charging": "200 kW CC / 11 kW CA"
+    },
+    {
+      "name": "RWD Max",
+      "price": "39.990 €",
+      "priceValue": 39990,
+      "battery": "68,8 kWh",
+      "batteryType": "LFP",
+      "power": "272 CV (200 kW)",
+      "range": "485 km WLTP",
+      "rangeValue": 485,
+      "accel": "7,5 s",
+      "weightText": "1940 kg",
+      "weightKg": 1940,
+      "trunk": 492,
+      "frunkText": "159 L",
+      "charging": "200 kW CC / 11 kW CA"
+    },
+    {
+      "name": "4WD Max",
+      "price": "42.990 €",
+      "priceValue": 42990,
+      "battery": "68,8 kWh",
+      "batteryType": "LFP",
+      "power": "435 CV (320 kW)",
+      "range": "445 km WLTP",
+      "rangeValue": 445,
+      "accel": "5,5 s",
+      "weightText": "2040 kg",
+      "weightKg": 2040,
+      "trunk": 492,
+      "frunkText": "152 L",
+      "charging": "200 kW CC / 11 kW CA"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Mercury Silver",
+      "hex": "#C3C7C8"
+    },
+    {
+      "name": "Ganymede Grey",
+      "hex": "#676A6E"
+    },
+    {
+      "name": "Deep Space Black",
+      "hex": "#1D2124"
+    },
+    {
+      "name": "Moonlight White",
+      "hex": "#EFEFEA"
+    },
+    {
+      "name": "Andromeda Blue",
+      "hex": "#5499AD"
+    }
+  ],
+  "brandUrl": "https://www.changaneurope.com/es/configurador/deepal-s05",
+  "dataStatus": {
+    "status": "Tarifa oficial y catálogo español actuales 36.990/39.990/42.990 €, 485/485/445 km. Potencia equivalente en CV de 200/320 kW. 1940/2040 kg como peso del vehículo en ficha oficial. Carga 10–80% 23 min FAQ, 30–80% 15 min folleto. 6 kW V2L, cinco colores oficiales. No PHEV. Fotos exactas BEV 4 prensa y 4 CC BY-SA 4.0.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://www.changaneurope.com/Portals/8/Docs/S05_Brochure_es2026.pdf",
+    "https://www.changaneurope.com/es/configurador/deepal-s05",
+    "https://www.changaneurope.com/es/contacto/preguntas-frecuentes",
+    "https://www.changaneurope.com/es/clientes-changan/garantia"
+  ],
+  "images": [
+    "img/cars/changan-deepal-s05/changan_deepal_s05_01.webp",
+    "img/cars/changan-deepal-s05/changan_deepal_s05_02.webp",
+    "img/cars/changan-deepal-s05/changan_deepal_s05_03.webp",
+    "img/cars/changan-deepal-s05/changan_deepal_s05_04.webp",
+    "img/cars/changan-deepal-s05/changan_deepal_s05_05.webp",
+    "img/cars/changan-deepal-s05/changan_deepal_s05_06.webp",
+    "img/cars/changan-deepal-s05/changan_deepal_s05_07.webp",
+    "img/cars/changan-deepal-s05/changan_deepal_s05_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Changan Deepal S05 eléctrico: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Changan+Deepal+S05+EV+prueba",
+      "thumb": "img/cars/changan-deepal-s05/changan_deepal_s05_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/changan-deepal-s05/changan_deepal_s05_01.webp",
+      "source": "https://www.mynewsdesk.com/dk/changan-danmark/images/changan-deepal-s05-3443205",
+      "author": "© Changan / Andersen Motors",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/changan-danmark/images/changan-deepal-s05-3443205",
+      "note": "Tres cuartos delantero. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/changan-deepal-s05/changan_deepal_s05_02.webp",
+      "source": "https://www.mynewsdesk.com/dk/changan-danmark/images/changan-deepal-s05-3443210",
+      "author": "© Changan / Andersen Motors",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/changan-danmark/images/changan-deepal-s05-3443210",
+      "note": "Vista trasera. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/changan-deepal-s05/changan_deepal_s05_03.webp",
+      "source": "https://www.mynewsdesk.com/dk/changan-danmark/images/changan-deepal-s05-3443197",
+      "author": "© Changan / Andersen Motors",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/changan-danmark/images/changan-deepal-s05-3443197",
+      "note": "Exterior dinámico. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/changan-deepal-s05/changan_deepal_s05_04.webp",
+      "source": "https://www.mynewsdesk.com/dk/changan-danmark/images/changan-deepal-s05-instrumentbord-3443221",
+      "author": "© Changan / Andersen Motors",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/changan-danmark/images/changan-deepal-s05-instrumentbord-3443221",
+      "note": "Puesto de conducción. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/changan-deepal-s05/changan_deepal_s05_05.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Changan_Deepal_S05,_Munich_(20250909-P1050609).jpg",
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Asientos traseros del modelo eléctrico. Conserva CC BY-SA 4.0. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/changan-deepal-s05/changan_deepal_s05_06.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Changan_Deepal_S05,_Munich_(20250909-P1050610).jpg",
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Maletero trasero. Conserva CC BY-SA 4.0. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/changan-deepal-s05/changan_deepal_s05_07.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Changan_Deepal_S05,_IAA_Summit_2025,_Munich_(20250908-P1049958).jpg",
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Toma de carga del modelo eléctrico. Conserva CC BY-SA 4.0. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/changan-deepal-s05/changan_deepal_s05_08.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Changan_Deepal_S05_IAA_2025_DSC_1844.jpg",
+      "author": "Alexander-93",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Exterior en IAA 2025. Conserva CC BY-SA 4.0. Convertida a WebP sin recortes."
+    }
+  ]
+},
+{
+  "brand": "Changan",
+  "brandInfo": {
+    "logo": "img/brands/changan.svg",
+    "group": "Changan Automobile",
+    "relation": "Deepal y Avatr; alianzas industriales con Ford y Mazda",
+    "note": "Origen industrial en China en 1862; fabrica automóviles desde 1984."
+  },
+  "seats": 5,
+  "batteryType": "LFP",
+  "warranty": {
+    "vehicle": "7 años / 160.000 km",
+    "battery": "8 años / 200.000 km",
+    "capacity": "70 %"
+  },
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP al contado, IVA incluido, antes de descuentos."
+  },
+  "id": 172,
+  "model": "Deepal S07",
+  "launchYear": 2026,
+  "type": "SUV mediano",
+  "priceMin": 45990,
+  "priceMax": 45990,
+  "priceText": "45.990 €",
+  "rangeText": "500 km",
+  "minRangeVal": 500,
+  "maxRangeVal": 500,
+  "batteryText": "77,94 kWh",
+  "powerText": "258 CV",
+  "trunk": 510,
+  "trunkText": "510 L",
+  "frunkText": "125 L",
+  "acceleration": "7,8 s",
+  "dimensions": "4,750 × 1,930 × 1,625 m",
+  "charging": "200 kW CC · 11 kW CA",
+  "weightText": "2.110 kg",
+  "weightKg": 2110,
+  "description": "El Changan Deepal S07 MY26 es un SUV eléctrico de cinco plazas y tracción trasera. La gama española renovada en agosto de 2026 estrena batería LFP de 77,94 kWh, motor de 258 CV, carga rápida de 200 kW y amortiguadores de frecuencia variable FSD.",
+  "highlights": [
+    "500 km WLTP y carga del 10 al 80 % en 24 minutos.",
+    "Maletero trasero de 510 L y delantero de 125 L.",
+    "Suspensión FSD, pantalla orientable de 15,6 pulgadas y amplio equipamiento de serie.",
+    "V2L de 6 kW y remolque de 1.500 kg."
+  ],
+  "considerations": [
+    "Único acabado Max y tracción trasera en España.",
+    "Las pinturas metalizadas añaden 1.100 € al PVP.",
+    "Conviene distinguir el MY26 de la versión anterior de 160 kW y carga de 93 kW."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes de larga distancia",
+    "Uso diario"
+  ],
+  "chargingInfo": {
+    "dcMax": "200 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 24 min",
+    "connector": "CCS2"
+  },
+  "trims": [
+    {
+      "name": "Max RWD MY26",
+      "price": "45.990 €",
+      "priceValue": 45990,
+      "battery": "77,94 kWh",
+      "batteryType": "LFP",
+      "power": "258 CV (190 kW)",
+      "range": "500 km WLTP",
+      "rangeValue": 500,
+      "accel": "7,8 s",
+      "weightText": "2110 kg",
+      "weightKg": 2110,
+      "trunk": 510,
+      "frunkText": "125 L",
+      "charging": "200 kW CC / 11 kW CA"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Sunset Orange",
+      "hex": "#D95830"
+    },
+    {
+      "name": "Comet White",
+      "hex": "#EFEFEA"
+    },
+    {
+      "name": "Lunar Grey",
+      "hex": "#777B80"
+    },
+    {
+      "name": "Elipse Black",
+      "hex": "#22262A"
+    },
+    {
+      "name": "Nebula Green",
+      "hex": "#548982"
+    }
+  ],
+  "brandUrl": "https://www.changaneurope.com/es/explora-changan/prensa-y-medios/details/el-changan-deepal-s07-se-renueva-con-carga-rapida-de-hasta-200-kw-mas-potencia-y-suspension-mejorada",
+  "dataStatus": {
+    "status": "Catálogo español actualizado MY26 descargado: 45.990 € PVP, 77,94 kWh LFP, 500 km WLTP, 2110 kg vacío, 2520 kg MMA, 190 kW, 200 CC, AC11, 6 kW V2L. No confundir 2025 NMC 79,97 kWh /160 kW. Cinco colores oficiales de prensa, techo bitono opcional sin combinaciones exactas confirmadas. 6 fotos exactas renovado 2026 prensa danesa; dos interiores reales de la edición 2025 cuya arquitectura de habitáculo se mantiene, identificadas en créditos, pendientes nuevas tomas exactas MY26.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://www.changaneurope.com/Portals/8/Docs/S07_Brochure_es2026.pdf",
+    "https://www.changaneurope.com/es/explora-changan/prensa-y-medios/details/el-changan-deepal-s07-se-renueva-con-carga-rapida-de-hasta-200-kw-mas-potencia-y-suspension-mejorada",
+    "https://www.changaneurope.com/es/clientes-changan/garantia",
+    "https://www.changaneurope.com/es/contacto/preguntas-frecuentes"
+  ],
+  "images": [
+    "img/cars/changan-deepal-s07/changan_deepal_s07_01.webp",
+    "img/cars/changan-deepal-s07/changan_deepal_s07_02.webp",
+    "img/cars/changan-deepal-s07/changan_deepal_s07_03.webp",
+    "img/cars/changan-deepal-s07/changan_deepal_s07_04.webp",
+    "img/cars/changan-deepal-s07/changan_deepal_s07_05.webp",
+    "img/cars/changan-deepal-s07/changan_deepal_s07_06.webp",
+    "img/cars/changan-deepal-s07/changan_deepal_s07_07.webp",
+    "img/cars/changan-deepal-s07/changan_deepal_s07_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Changan Deepal S07 MY26: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Changan+Deepal+S07+MY26+prueba",
+      "thumb": "img/cars/changan-deepal-s07/changan_deepal_s07_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/changan-deepal-s07/changan_deepal_s07_01.webp",
+      "source": "https://www.mynewsdesk.com/dk/changan-danmark/images/0u2a0354-punktum-jpg-3547187",
+      "author": "© Changan / Andersen Motors",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/changan-danmark/images/0u2a0354-punktum-jpg-3547187",
+      "note": "Tres cuartos delantero, MY26. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/changan-deepal-s07/changan_deepal_s07_02.webp",
+      "source": "https://www.mynewsdesk.com/dk/changan-danmark/images/0u2a0751-punktum-jpg-3547162",
+      "author": "© Changan / Andersen Motors",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/changan-danmark/images/0u2a0751-punktum-jpg-3547162",
+      "note": "Vista lateral, MY26. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/changan-deepal-s07/changan_deepal_s07_03.webp",
+      "source": "https://www.mynewsdesk.com/dk/changan-danmark/images/0u2a0681-punktum-jpg-3547186",
+      "author": "© Changan / Andersen Motors",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/changan-danmark/images/0u2a0681-punktum-jpg-3547186",
+      "note": "Vista delantera y trasera de dos unidades MY26. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/changan-deepal-s07/changan_deepal_s07_04.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Deepal_S07_IAA_2025_DSC_1893.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Puesto de conducción de la edición de 2025, arquitectura de habitáculo conservada en MY26. Conserva CC BY-SA 4.0. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/changan-deepal-s07/changan_deepal_s07_05.webp",
+      "source": "https://i0.wp.com/changanuk.media/wp-content/uploads/2025/09/S07-25.jpg",
+      "author": "© Changan UK",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://changanuk.media/product/deepal-s07-imagery/",
+      "note": "Asientos traseros de la edición de 2025, arquitectura de habitáculo conservada en MY26. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/changan-deepal-s07/changan_deepal_s07_06.webp",
+      "source": "https://www.mynewsdesk.com/dk/changan-danmark/images/0u2a0843-punktum-jpg-3547157",
+      "author": "© Changan / Andersen Motors",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/changan-danmark/images/0u2a0843-punktum-jpg-3547157",
+      "note": "Maletero delantero MY26. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/changan-deepal-s07/changan_deepal_s07_07.webp",
+      "source": "https://www.mynewsdesk.com/dk/changan-danmark/images/0u2a1384-punktum-jpg-3547168",
+      "author": "© Changan / Andersen Motors",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/changan-danmark/images/0u2a1384-punktum-jpg-3547168",
+      "note": "Exterior en carretera, MY26. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/changan-deepal-s07/changan_deepal_s07_08.webp",
+      "source": "https://www.mynewsdesk.com/dk/changan-danmark/images/dji-20260921153258-0087-d-punktum-jpg-3547165",
+      "author": "© Changan / Andersen Motors",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/changan-danmark/images/dji-20260921153258-0087-d-punktum-jpg-3547165",
+      "note": "Vista aérea exterior, MY26. Convertida a WebP sin recortes."
+    }
+  ]
+}
 ];
