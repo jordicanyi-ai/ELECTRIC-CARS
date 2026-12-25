@@ -498,6 +498,11 @@ body[data-catalogue-view="ranking"] #quick-mobile{display:none!important}
 <style id="homepage-cards-unified">
 .homepage-explore-grid>a{border:1px solid #d4e1f4!important;box-shadow:0 5px 18px rgba(24,58,106,.07);transition:border-color .2s,box-shadow .2s,transform .2s}
 .homepage-explore-grid>a:hover,.homepage-explore-grid>a:focus-visible{border:2px solid #285cf2!important;box-shadow:0 8px 24px rgba(35,83,205,.15);transform:translateY(-2px)}
+/* Keep the whole selection border visible inside the horizontal touch carousel. */
+@media(max-width:700px){
+ .homepage-explore-grid{padding-top:4px;padding-inline:2px;scroll-padding-inline:2px}
+ .homepage-explore-grid>a:hover,.homepage-explore-grid>a:focus-visible,.homepage-explore-grid>a:active{border:2px solid #285cf2!important;transform:none!important;box-shadow:0 5px 15px rgba(35,83,205,.12)}
+}
 body.home-only .catalogue-main,body.home-only #compare-bar,body.home-only #car-modal,body.home-only #photo-lightbox,body.home-only #compare-modal{display:none!important}
 body.catalogue-only .homepage-hero,body.catalogue-only .homepage-explore{display:none!important}
 </style>
