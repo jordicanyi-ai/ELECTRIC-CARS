@@ -40220,4 +40220,272 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 190,
+  "brand": "Renault",
+  "model": "Megane E-Tech eléctrico",
+  "type": "Compacto",
+  "launchYear": 2026,
+  "brandInfo": {
+    "logo": "img/brands/renault.png",
+    "group": "Renault Group",
+    "relation": "Marca del grupo",
+    "note": "Renault es un fabricante francés de automóviles y la marca principal de Renault Group, con una amplia trayectoria en vehículos eléctricos."
+  },
+  "priceMin": 37955,
+  "priceMax": 40955,
+  "priceText": "37.955–40.955 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP al contado con IVA, sin promociones, financiación ni ayudas."
+  },
+  "rangeText": "488–501 km",
+  "minRangeVal": 488,
+  "maxRangeVal": 501,
+  "batteryText": "67 kWh útiles",
+  "batteryType": "LFP",
+  "powerText": "220 CV",
+  "trunk": 440,
+  "trunkText": "440 L (389 L VDA)",
+  "frunkText": "No",
+  "seats": 5,
+  "acceleration": "7,6 s",
+  "dimensions": "4,200 × 1,782 × 1,522 m",
+  "charging": "165 kW CC · 11 kW CA (22 opc.)",
+  "weightText": "1.772 kg (referencia)",
+  "weightKg": 1772,
+  "description": "El Renault Megane E-Tech eléctrico renovado para 2027 mantiene la carrocería compacta de cinco plazas, pero recibe una batería LFP de 67 kWh, carga más rápida y un diseño exterior actualizado. Se ofrece en acabados techno y esprit Alpine.",
+  "highlights": [
+    "501 km WLTP en techno.",
+    "Carga rápida de 165 kW: 10–80 % en 26 minutos.",
+    "Bomba de calor y sistema openR link con Google integrados de serie.",
+    "Maletero de 440 L (389 L VDA), plataforma de suelo plano."
+  ],
+  "considerations": [
+    "Una sola batería y motor de tracción delantera.",
+    "Cargador CA de 22 kW opcional.",
+    "El acabado esprit Alpine reduce la autonomía a 488 km."
+  ],
+  "idealFor": [
+    "Uso diario",
+    "Familias",
+    "Viajes"
+  ],
+  "chargingInfo": {
+    "dcMax": "165 kW",
+    "acMax": "11 kW (22 opc.)",
+    "fastChargeText": "10–80 % en 26 min",
+    "connector": "CCS2",
+    "v2l": true
+  },
+  "warranty": {
+    "vehicle": "3 años (garantía legal; comercial Renault 2 años)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "colors": [
+    {
+      "name": "Blanco glaciar",
+      "hex": "#F2F1EE"
+    },
+    {
+      "name": "Negro brillante",
+      "hex": "#1D1D20"
+    },
+    {
+      "name": "Gris pizarra",
+      "hex": "#61686D"
+    },
+    {
+      "name": "Rojo deseo",
+      "hex": "#A52A39"
+    },
+    {
+      "name": "Azul noche",
+      "hex": "#2A405D"
+    },
+    {
+      "name": "Rojo deseo / techo negro",
+      "hex": "#A52A39",
+      "secondaryHex": "#202022"
+    },
+    {
+      "name": "Blanco glaciar / techo negro",
+      "hex": "#F2F1EE",
+      "secondaryHex": "#202022"
+    },
+    {
+      "name": "Gris pizarra / techo negro",
+      "hex": "#61686D",
+      "secondaryHex": "#202022"
+    },
+    {
+      "name": "Gris pizarra satinado / techo negro",
+      "hex": "#73797E",
+      "secondaryHex": "#202022"
+    },
+    {
+      "name": "Azul noche / techo negro",
+      "hex": "#2A405D",
+      "secondaryHex": "#202022"
+    },
+    {
+      "name": "Negro brillante / techo gris pizarra",
+      "hex": "#202022",
+      "secondaryHex": "#61686D"
+    },
+    {
+      "name": "Blanco glaciar / techo gris pizarra",
+      "hex": "#F2F1EE",
+      "secondaryHex": "#61686D"
+    },
+    {
+      "name": "Azul noche / techo gris pizarra",
+      "hex": "#2A405D",
+      "secondaryHex": "#61686D"
+    },
+    {
+      "name": "Azul antracita satinado / techo negro",
+      "hex": "#37576D",
+      "secondaryHex": "#202022"
+    }
+  ],
+  "trims": [
+    {
+      "name": "techno 220 CV autonomía confort",
+      "price": "37.955 €",
+      "priceValue": 37955,
+      "battery": "67 kWh útiles",
+      "batteryType": "LFP",
+      "power": "220 CV (160 kW)",
+      "range": "501 km WLTP",
+      "rangeValue": 501,
+      "accel": "7,6 s",
+      "weightKg": 1772,
+      "weightText": "1.772 kg (ref.)",
+      "trunk": 440,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "165 kW CC / 11 kW CA (22 opc.)"
+    },
+    {
+      "name": "esprit Alpine 220 CV autonomía confort",
+      "price": "40.955 €",
+      "priceValue": 40955,
+      "battery": "67 kWh útiles",
+      "batteryType": "LFP",
+      "power": "220 CV (160 kW)",
+      "range": "488 km WLTP",
+      "rangeValue": 488,
+      "accel": "7,6 s",
+      "weightKg": 1772,
+      "weightText": "1.772 kg (ref.)",
+      "trunk": 440,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "165 kW CC / 11 kW CA (22 opc.)"
+    }
+  ],
+  "brandUrl": "https://www.renault.es/electricos/megane.html",
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "MY27; PVP Techno configurador actual 37.955, Alpine km77 tarifa 12/26 40.955 sin descuentos. Octubre tarifa lanzamiento 37.685/40.685 antigua. 501/488 WLTP por versión; 500 redondeado en publicidad. 1772 kg referencia km77 y RN Nordic; dimensiones facelift RN Nordic y km77 4200×1782×1522; ficha web ES muestra medidas anteriores 1770×1501, no se usan. 440 L líquido / 389 VDA según ficha ES. Capacidad útil 67 LFP, 165 CC 26min 10–80, 11 CA/22 opc. Paleta nota ES octubre, según versión; V2L adaptador opcional. Fotos prensa RN Nordic, Thomas Cortesi y Renault."
+  },
+  "sources": [
+    "https://www.renault.es/electricos/megane/configurador.html",
+    "https://www.renault.es/electricos/megane/ficha-tecnica.html",
+    "https://www.renault.es/electricos/megane/motores.html",
+    "https://prensa.renault.es/nuevo-renault-megane-e-tech-electrico-mas-autonomia-equipamiento-y-tecnologia-desde-28670-eur/?lang=spa",
+    "https://prensa.renault.es/nuevo-renault-megane-e-tech-electrico-mas-autonomia-mas-tecnologia-y-el-mismo-placer-de-conduccion-desde-33410-eur-o-por-199-eurmes-en-su-version-techno/?lang=spa",
+    "https://www.km77.com/coches/renault/megane/2027/berlina/electrico/megane-e-tech-electrico-160-kw-220-cv-67-kwh/datos",
+    "https://www.km77.com/coches/renault/megane/2027/berlina/electrico/megane-e-tech-esprit-alpine-220-cv-autonomia-confort/datos",
+    "https://www.renault.es/preguntas-frecuentes-vehiculos/megane/garantias-renault-e-tech-electrico.html",
+    "https://renault.mynewsdesk.com/pressreleases/nya-megane-e-tech-electric-3454821"
+  ],
+  "images": [
+    "img/cars/renault-megane-e-tech-electrico/renault_megane_e_tech_01.webp",
+    "img/cars/renault-megane-e-tech-electrico/renault_megane_e_tech_02.webp",
+    "img/cars/renault-megane-e-tech-electrico/renault_megane_e_tech_03.webp",
+    "img/cars/renault-megane-e-tech-electrico/renault_megane_e_tech_04.webp",
+    "img/cars/renault-megane-e-tech-electrico/renault_megane_e_tech_05.webp",
+    "img/cars/renault-megane-e-tech-electrico/renault_megane_e_tech_06.webp",
+    "img/cars/renault-megane-e-tech-electrico/renault_megane_e_tech_07.webp",
+    "img/cars/renault-megane-e-tech-electrico/renault_megane_e_tech_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Renault Megane E-Tech eléctrico: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Renault+Megane+E-Tech+2027+prueba",
+      "thumb": "img/cars/renault-megane-e-tech-electrico/renault_megane_e_tech_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/renault-megane-e-tech-electrico/renault_megane_e_tech_01.webp",
+      "source": "https://renault.mynewsdesk.com/images/megane-etech-blue-c-thomascortesi-49-punkt-jpg-3594496",
+      "author": "© Thomas Cortesi / Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://renault.mynewsdesk.com/images/megane-etech-blue-c-thomascortesi-49-punkt-jpg-3594496",
+      "note": "Megane_ETech_Blue©ThomasCortesi-49.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/renault-megane-e-tech-electrico/renault_megane_e_tech_02.webp",
+      "source": "https://renault.mynewsdesk.com/images/megane-studio-c-thomascortesi-16-punkt-jpg-3493421",
+      "author": "© Thomas Cortesi / Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://renault.mynewsdesk.com/images/megane-studio-c-thomascortesi-16-punkt-jpg-3493421",
+      "note": "Megane_Studio©ThomasCortesi-16.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/renault-megane-e-tech-electrico/renault_megane_e_tech_03.webp",
+      "source": "https://renault.mynewsdesk.com/images/megane-etech-blue-c-thomascortesi-48-punkt-jpg-3594501",
+      "author": "© Thomas Cortesi / Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://renault.mynewsdesk.com/images/megane-etech-blue-c-thomascortesi-48-punkt-jpg-3594501",
+      "note": "Megane_ETech_Blue©ThomasCortesi-48.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/renault-megane-e-tech-electrico/renault_megane_e_tech_04.webp",
+      "source": "https://www.mynewsdesk.com/dk/renault-danmark/images/new-renault-megane-e-tech-electric4-punktum-jpg-3494770",
+      "author": "© Renault / RN Nordic",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/renault-danmark/images/new-renault-megane-e-tech-electric4-punktum-jpg-3494770",
+      "note": "New-Renault-Megane-E-Tech-electric4.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/renault-megane-e-tech-electrico/renault_megane_e_tech_05.webp",
+      "source": "https://renault.mynewsdesk.com/images/megane-etech-blue-c-thomascortesi-46-punkt-jpg-3594521",
+      "author": "© Thomas Cortesi / Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://renault.mynewsdesk.com/images/megane-etech-blue-c-thomascortesi-46-punkt-jpg-3594521",
+      "note": "Megane_ETech_Blue©ThomasCortesi-46.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/renault-megane-e-tech-electrico/renault_megane_e_tech_06.webp",
+      "source": "https://renault.mynewsdesk.com/images/megane-studio-interieur-c-thomascortesi-7-punkt-jpg-3493422",
+      "author": "© Thomas Cortesi / Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://renault.mynewsdesk.com/images/megane-studio-interieur-c-thomascortesi-7-punkt-jpg-3493422",
+      "note": "Megane_Studio-Interieur©ThomasCortesi-7.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/renault-megane-e-tech-electrico/renault_megane_e_tech_07.webp",
+      "source": "https://renault.mynewsdesk.com/images/megane-etech-blue-c-thomascortesi-32-punkt-jpg-3594516",
+      "author": "© Thomas Cortesi / Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://renault.mynewsdesk.com/images/megane-etech-blue-c-thomascortesi-32-punkt-jpg-3594516",
+      "note": "Megane_ETech_Blue©ThomasCortesi-32.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/renault-megane-e-tech-electrico/renault_megane_e_tech_08.webp",
+      "source": "https://renault.mynewsdesk.com/images/megane-studio-c-thomascortesi-9-punkt-jpg-3493418",
+      "author": "© Thomas Cortesi / Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://renault.mynewsdesk.com/images/megane-studio-c-thomascortesi-9-punkt-jpg-3493418",
+      "note": "Megane_Studio©ThomasCortesi-9.jpg. Convertida a WebP sin recortes."
+    }
+  ]
+}
 ];
