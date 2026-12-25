@@ -54579,4 +54579,341 @@ const carsData = [
     "status": "Dos versiones, PVP y autonomía del configurador oficial; datos técnicos del folleto, seis colores actuales. Ocho fotos con licencia."
   }
 }
+,
+{
+  "id": 240,
+  "brand": "Lotus",
+  "model": "Eletre",
+  "slug": "lotus-eletre",
+  "type": "SUV deportivo",
+  "launchYear": 2023,
+  "seats": 5,
+  "priceMin": 102590,
+  "priceMax": 164590,
+  "priceText": "102.590–164.590 €",
+  "rangeText": "500–600 km WLTP",
+  "minRangeVal": 500,
+  "maxRangeVal": 600,
+  "batteryText": "112 kWh brutos",
+  "batteryType": "NMC",
+  "powerText": "612–918 CV (450–675 kW)",
+  "trunk": 688,
+  "trunkText": "688 L (1.532 L abatidos)",
+  "frunk": 46,
+  "frunkText": "46 L",
+  "weightKg": 2490,
+  "weightText": "2.490–2.640 kg (según versión)",
+  "acceleration": "2,95–4,5 s",
+  "dimensions": "5,103 × 2,019 × 1,630–1,636 m",
+  "charging": "350 kW CC · 22 kW CA",
+  "description": "El Lotus Eletre es un SUV eléctrico de lujo de cinco plazas con dos motores, tracción integral y arquitectura de 800 V. La gama 600 ofrece 612 CV y la 900 alcanza 918 CV con una transmisión trasera de dos velocidades. Su batería NMC de 112 kWh brutos admite recarga de alta potencia. No debe confundirse con el Eletre X híbrido enchufable.",
+  "highlights": [
+    "Dos motores y tracción total en todas las versiones",
+    "Carga rápida de 350 kW y alterna de 22 kW",
+    "Maletero de 688 L y compartimento delantero de 46 L",
+    "Suspensión neumática activa y elevada dotación"
+  ],
+  "considerations": [
+    "Longitud de más de 5,1 metros y anchura de 2 metros",
+    "Peso de 2.490–2.640 kg",
+    "La versión 900 reduce la autonomía homologada",
+    "Precio de acceso superior a 100.000 €"
+  ],
+  "idealFor": [
+    "Viajes largos en un SUV de altas prestaciones",
+    "Quien busca un eléctrico de lujo con gran capacidad de carga"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia en España con IVA, sin ayudas ni financiación."
+  },
+  "chargingInfo": {
+    "dcMax": "350 kW",
+    "acMax": "22 kW",
+    "fastChargeText": "10–80 % en 20 min",
+    "connector": "CCS2",
+    "v2l": "No publicado"
+  },
+  "warranty": {
+    "vehicle": "5 años / 150.000 km",
+    "battery": "8 años / 200.000 km",
+    "capacity": "70 % de capacidad"
+  },
+  "trims": [
+    {
+      "name": "600",
+      "price": "102.590 €",
+      "priceValue": 102590,
+      "battery": "112 kWh brutos",
+      "batteryType": "NMC",
+      "power": "450 kW (612 CV)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "weightKg": null,
+      "weightText": "2.490–2.640 kg (gama)",
+      "accel": "4,5 s",
+      "charging": "350 kW CC · 22 kW CA",
+      "trunk": "688 L",
+      "frunkText": "46 L",
+      "traction": "AWD",
+      "seats": 5,
+      "source": "https://www.km77.com/coches/lotus/eletre/2023/estandar/estandar/eletre-600/datos"
+    },
+    {
+      "name": "600 GT",
+      "price": "110.690 €",
+      "priceValue": 110690,
+      "battery": "112 kWh brutos",
+      "batteryType": "NMC",
+      "power": "450 kW (612 CV)",
+      "range": "535 km WLTP",
+      "rangeValue": 535,
+      "weightKg": null,
+      "weightText": "2.490–2.640 kg (gama)",
+      "accel": "4,5 s",
+      "charging": "350 kW CC · 22 kW CA",
+      "trunk": "688 L",
+      "frunkText": "46 L",
+      "traction": "AWD",
+      "seats": 5,
+      "source": "https://www.km77.com/coches/lotus/eletre/2023/estandar/estandar/eletre-600-gt/datos"
+    },
+    {
+      "name": "600 GT SE",
+      "price": "119.790 €",
+      "priceValue": 119790,
+      "battery": "112 kWh brutos",
+      "batteryType": "NMC",
+      "power": "450 kW (612 CV)",
+      "range": "535 km WLTP",
+      "rangeValue": 535,
+      "weightKg": null,
+      "weightText": "2.490–2.640 kg (gama)",
+      "accel": "4,5 s",
+      "charging": "350 kW CC · 22 kW CA",
+      "trunk": "688 L",
+      "frunkText": "46 L",
+      "traction": "AWD",
+      "seats": 5,
+      "source": "https://www.km77.com/coches/lotus/eletre/2023/estandar/estandar/eletre-600-gt-se/datos"
+    },
+    {
+      "name": "600 Sport SE",
+      "price": "133.090 €",
+      "priceValue": 133090,
+      "battery": "112 kWh brutos",
+      "batteryType": "NMC",
+      "power": "450 kW (612 CV)",
+      "range": "530 km WLTP",
+      "rangeValue": 530,
+      "weightKg": null,
+      "weightText": "2.490–2.640 kg (gama)",
+      "accel": "4,5 s",
+      "charging": "350 kW CC · 22 kW CA",
+      "trunk": "688 L",
+      "frunkText": "46 L",
+      "traction": "AWD",
+      "seats": 5,
+      "source": "https://www.km77.com/coches/lotus/eletre/2023/estandar/estandar/eletre-600-gt-sport-se/datos"
+    },
+    {
+      "name": "900 Sport",
+      "price": "149.290 €",
+      "priceValue": 149290,
+      "battery": "112 kWh brutos",
+      "batteryType": "NMC",
+      "power": "675 kW (918 CV)",
+      "range": "500 km WLTP",
+      "rangeValue": 500,
+      "weightKg": null,
+      "weightText": "2.490–2.640 kg (gama)",
+      "accel": "2,95 s",
+      "charging": "350 kW CC · 22 kW CA",
+      "trunk": "688 L",
+      "frunkText": "46 L",
+      "traction": "AWD",
+      "seats": 5,
+      "source": "https://www.km77.com/coches/lotus/eletre/2023/estandar/estandar/900-sport/datos"
+    },
+    {
+      "name": "900 Sport Carbon",
+      "price": "164.590 €",
+      "priceValue": 164590,
+      "battery": "112 kWh brutos",
+      "batteryType": "NMC",
+      "power": "675 kW (918 CV)",
+      "range": "500 km WLTP",
+      "rangeValue": 500,
+      "weightKg": null,
+      "weightText": "2.490–2.640 kg (gama)",
+      "accel": "2,95 s",
+      "charging": "350 kW CC · 22 kW CA",
+      "trunk": "688 L",
+      "frunkText": "46 L",
+      "traction": "AWD",
+      "seats": 5,
+      "source": "https://www.km77.com/coches/lotus/eletre/2023/estandar/estandar/900-sport-carbon/datos"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Zenith White",
+      "hex": "#F8F8F0"
+    },
+    {
+      "name": "Akoya White",
+      "hex": "#E6E4DF"
+    },
+    {
+      "name": "Solar Yellow",
+      "hex": "#EEC316"
+    },
+    {
+      "name": "Galloway Green",
+      "hex": "#1C5E51"
+    },
+    {
+      "name": "Stellar Black",
+      "hex": "#17191A"
+    },
+    {
+      "name": "Blossom Grey",
+      "hex": "#A6A7A7"
+    }
+  ],
+  "colorSources": [
+    "https://www.lotuscars.com/en/press/news/lotus-revamps-eletre-and-emeya-line-up?channel=app",
+    "https://www.lotus-cars.jp/lp/eletre/2307/images/pdf/eletre_600_price_spec_list_20250620b.pdf",
+    "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_-_54643067327.jpg",
+    "https://commons.wikimedia.org/wiki/File:Lotus_cars_at_Harajuku_store.jpg",
+    "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_Automesse_Ludwigsburg_2025_DSC_2652.jpg",
+    "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_02.jpg",
+    "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_06.jpg",
+    "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_01.jpg",
+    "https://commons.wikimedia.org/wiki/File:Moscow,_Lotus_Eletre_taillights,_Sept_2026_01.jpg",
+    "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_Automesse_Ludwigsburg_2025_DSC_2658.jpg"
+  ],
+  "images": [
+    "img/cars/lotus-eletre/lotus_eletre_01.webp",
+    "img/cars/lotus-eletre/lotus_eletre_02.webp",
+    "img/cars/lotus-eletre/lotus_eletre_03.webp",
+    "img/cars/lotus-eletre/lotus_eletre_04.webp",
+    "img/cars/lotus-eletre/lotus_eletre_05.webp",
+    "img/cars/lotus-eletre/lotus_eletre_06.webp",
+    "img/cars/lotus-eletre/lotus_eletre_07.webp",
+    "img/cars/lotus-eletre/lotus_eletre_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/lotus-eletre/lotus_eletre_01.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_-_54643067327.jpg",
+      "author": "Alexandre Prevot",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Lotus Eletre, fotografía real de la misma generación eléctrica. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/lotus-eletre/lotus_eletre_02.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lotus_cars_at_Harajuku_store.jpg",
+      "author": "Syced",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "note": "Lotus Eletre, fotografía real de la misma generación eléctrica. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/lotus-eletre/lotus_eletre_03.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_Automesse_Ludwigsburg_2025_DSC_2652.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Lotus Eletre, fotografía real de la misma generación eléctrica. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/lotus-eletre/lotus_eletre_04.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_02.jpg",
+      "author": "Y.Leclercq©",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Lotus Eletre, fotografía real de la misma generación eléctrica. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/lotus-eletre/lotus_eletre_05.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_06.jpg",
+      "author": "Y.Leclercq©",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Lotus Eletre, fotografía real de la misma generación eléctrica. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/lotus-eletre/lotus_eletre_06.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_01.jpg",
+      "author": "Y.Leclercq©",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Lotus Eletre, fotografía real de la misma generación eléctrica. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/lotus-eletre/lotus_eletre_07.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Moscow,_Lotus_Eletre_taillights,_Sept_2026_01.jpg",
+      "author": "Retired electrician",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "note": "Lotus Eletre, fotografía real de la misma generación eléctrica. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/lotus-eletre/lotus_eletre_08.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_Automesse_Ludwigsburg_2025_DSC_2658.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Lotus Eletre, fotografía real de la misma generación eléctrica. Redimensionada y convertida a WebP sin recorte."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_-_54643067327.jpg",
+    "https://commons.wikimedia.org/wiki/File:Lotus_cars_at_Harajuku_store.jpg",
+    "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_Automesse_Ludwigsburg_2025_DSC_2652.jpg",
+    "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_02.jpg",
+    "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_06.jpg",
+    "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_01.jpg",
+    "https://commons.wikimedia.org/wiki/File:Moscow,_Lotus_Eletre_taillights,_Sept_2026_01.jpg",
+    "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_Automesse_Ludwigsburg_2025_DSC_2658.jpg"
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos del Lotus Eletre en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Lotus+Eletre+600+900",
+      "thumb": "img/cars/lotus-eletre/lotus_eletre_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/logos/lotus.webp",
+    "group": "Geely Holding Group",
+    "relation": "Marca británica de deportivos; actividad eléctrica en Lotus Technology",
+    "note": "Lotus nace en el Reino Unido; su centro histórico es Hethel. La gama eléctrica Eletre y Emeya se fabrica en Wuhan."
+  },
+  "countryOrigin": "Reino Unido",
+  "automotiveGroup": "Geely Holding Group",
+  "brandUrl": "https://www.lotuscars.com/en-ES/eletre",
+  "sources": [
+    "https://www.grupocarwagen.com/coches/nuevos/lotus/eletre/todoterreno-5-puertas/2025/?ref_brand=lotus",
+    "https://www.lotuscars.com/en/press/models/eletre?channel=app",
+    "https://www.lotuscars.com/en-ES/lotus-warranty/eletre",
+    "https://www.lotuscars.com/en-ES/eletre",
+    "https://www.lotuscars.co.kr/ELETRE",
+    "https://www.lotuscars.com/en/press/news/lotus-revamps-eletre-and-emeya-line-up?channel=app",
+    "https://www.km77.com/coches/lotus/eletre/2023/estandar/estandar/eletre-600/datos",
+    "https://www.km77.com/coches/lotus/eletre/2023/estandar/estandar/eletre-600-gt/datos",
+    "https://www.km77.com/coches/lotus/eletre/2023/estandar/estandar/eletre-600-gt-se/datos",
+    "https://www.km77.com/coches/lotus/eletre/2023/estandar/estandar/eletre-600-gt-sport-se/datos",
+    "https://www.km77.com/coches/lotus/eletre/2023/estandar/estandar/900-sport/datos",
+    "https://www.km77.com/coches/lotus/eletre/2023/estandar/estandar/900-sport-carbon/datos"
+  ],
+  "technicalNotes": "PVP de seis acabados de concesionario oficial español coincidentes con tarifas km77, IVA sin descuentos. WLTP de ficha española por versión. Peso global de catálogo español, no atribuido a acabados. NMC 112 indicado por Lotus Corea; carga 350 kW según ficha española y comunicado europeo. Colores de documentación del fabricante y observados en fotos reales.",
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Seis versiones, precios y datos técnicos contrastados. Peso global, ocho fotos reales y colores."
+  }
+}
 ];
