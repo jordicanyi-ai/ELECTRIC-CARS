@@ -2,6 +2,7 @@ let currentImageIndexes = {};
         let compareCars = new Set();
 
         let catalogueSort = 'random';
+        let compareOnlyDifferences = false;
 
         function syncHeroSearch() {
             delete document.body.dataset.selectedBrand;
@@ -20,7 +21,7 @@ let currentImageIndexes = {};
                 range: Number(document.getElementById('range-filter').value),
                 price: Number(document.getElementById('price-filter').value)
             };
-            const count = Number(Boolean(values.body)) + Number(Boolean(values.seats)) + Number(values.trunk > 0) + Number(values.range > 0) + Number(values.price < 90000);
+            const count = Number(Boolean(values.body)) + Number(Boolean(values.seats)) + Number(values.trunk > 0) + Number(values.range > 0) + Number(values.price < 90000) + Number(Boolean(document.getElementById('catalogue-category')?.value)) + Number(Boolean(document.getElementById('catalogue-status')?.value));
             const badge = document.getElementById('active-filter-count');
             badge.hidden = count === 0;
             badge.textContent = count;
@@ -55,7 +56,7 @@ let currentImageIndexes = {};
             const previous = document.body.dataset.catalogueView;
             if (view === 'ranking' && previous !== 'ranking') catalogueSort = document.getElementById('sort-filter').value;
             document.body.dataset.catalogueView = view;
-            document.getElementById('page-title').textContent = view === 'ranking' ? 'RANKING DE COCHES ELÉCTRICOS' : 'EXPLORA LOS COCHES ELÉCTRICOS';
+            document.getElementById('page-title').innerHTML = view === 'ranking' ? 'RANKING DE COCHES ELÉCTRICOS' : '<span class="catalogue-title-desktop">EXPLORA LOS COCHES ELÉCTRICOS</span><span class="catalogue-title-mobile">COCHES ELÉCTRICOS</span>';
             document.getElementById('catalogue-view-btn').setAttribute('aria-pressed', String(view === 'catalogue'));
             document.getElementById('ranking-view-btn').setAttribute('aria-pressed', String(view === 'ranking'));
             document.getElementById('ranking-panel').hidden = view !== 'ranking';
@@ -96,8 +97,10 @@ let currentImageIndexes = {};
         function toggleDetailCompare(carId, button, event) {
             toggleCompare(carId, event);
             const selected = compareCars.has(carId);
-            button.setAttribute('aria-pressed', String(selected));
-            button.innerHTML = `<i class="fa-solid ${selected ? 'fa-check' : 'fa-code-compare'}" aria-hidden="true"></i> ${selected ? 'Añadido al comparador' : 'Añadir al comparador'}`;
+            document.querySelectorAll('#modal-content .detail-compare').forEach(detailButton => {
+                detailButton.setAttribute('aria-pressed', String(selected));
+                detailButton.innerHTML = `<i class="fa-solid ${selected ? 'fa-check' : 'fa-code-compare'}" aria-hidden="true"></i> ${selected ? 'Añadido al comparador' : 'Añadir al comparador'}`;
+            });
         }
 
         function showCompareMessage(message) {
@@ -274,9 +277,20 @@ let currentImageIndexes = {};
             return raw;
         }
 
+        function toggleCompareDifferences(value) {
+            compareOnlyDifferences = Boolean(value);
+            renderCompareModal();
+        }
+
+        function comparableText(value) {
+            return String(value ?? '—').replace(/\s+/g,' ').replace(/\s*(?:–|-)\s*/g,'–').trim().toLocaleLowerCase('es-ES');
+        }
+
         function renderCompareModal() {
             const modal = document.getElementById('compare-modal-content');
             if (!modal) return;
+            const previousScroll = modal.querySelector('.compare-modal-scroll');
+            const scrollPosition = previousScroll ? [previousScroll.scrollLeft, previousScroll.scrollTop] : [0,0];
             const selectedCars = [...compareCars].map(id => carsData.find(car => car.id === id)).filter(Boolean);
             if (selectedCars.length < 2) { closeCompareModal(); return; }
 
@@ -310,6 +324,7 @@ let currentImageIndexes = {};
                 ['Garantía del vehículo', 'warrantyVehicle', 'fa-shield-halved'], ['Garantía de batería', 'warrantyBattery', 'fa-battery-full'],
                 ['Capacidad garantizada', 'warrantyCapacity', 'fa-percent']
             ];
+            const visibleRows = compareOnlyDifferences ? rows.filter(([,key]) => new Set(selections.map(({data}) => comparableText(data[key]))).size > 1) : rows;
             const mobileCompare = window.innerWidth < 640;
             const compareLabelWidth = mobileCompare ? 112 : 132;
             const compareCarWidth = mobileCompare ? 178 : (selectedCars.length === 4 ? 195 : 210);
@@ -320,21 +335,21 @@ let currentImageIndexes = {};
                     <div><span class="text-[10px] text-blue-600 font-extrabold uppercase tracking-[0.16em]">electricos.eu</span><h2 class="text-xl sm:text-2xl font-black mt-0.5">Comparar vehículos</h2></div>
                     <button onclick="closeCompareModal()" aria-label="Cerrar comparador" class="w-10 h-10 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600"><i class="fa-solid fa-xmark"></i></button>
                 </div>
-                <div class="px-4 sm:px-7 pt-5"><p class="text-xs sm:text-sm text-slate-500">Compara la gama completa o elige una versión concreta de cada modelo. <span class="sm:hidden font-semibold text-blue-600">Desliza horizontalmente para ver los demás coches.</span></p></div>
-                <div class="compare-modal-scroll overflow-x-auto pb-3 mt-5" tabindex="0" aria-label="Tabla comparativa, desplaza horizontalmente para ver los vehículos">
+                <div class="compare-intro px-4 sm:px-7 pt-4"><p class="text-xs sm:text-sm text-slate-500">Compara la gama completa o elige una versión concreta de cada modelo. <span class="sm:hidden font-semibold text-blue-600">Desliza horizontalmente para ver los demás coches.</span></p><label class="compare-difference-control"><input type="checkbox" ${compareOnlyDifferences ? 'checked' : ''} onchange="toggleCompareDifferences(this.checked)"> Solo diferencias</label></div>
+                <div class="compare-modal-scroll overflow-auto pb-3 mt-3" tabindex="0" aria-label="Tabla comparativa, desplaza para ver los vehículos y sus datos">
                     <div style="min-width:${minWidth}px" class="px-4 sm:px-7">
                         <div class="grid gap-0" style="grid-template-columns:${compareLabelWidth}px repeat(${selectedCars.length}, minmax(${compareCarWidth}px,1fr));">
-                            <div class="compare-sticky-label border-b border-slate-200"></div>
+                            <div class="compare-sticky-label compare-sticky-corner border-b border-slate-200" aria-hidden="true"></div>
                             ${selections.map(({car,value}) => `
-                                <div class="border-b border-l border-slate-200 p-3 sm:p-4 bg-white">
-                                    <div class="relative aspect-[16/10] rounded-xl overflow-hidden bg-slate-100">
+                                <div class="compare-vehicle-heading border-b border-l border-slate-200 p-3 bg-white">
+                                    <div class="compare-heading-photo relative rounded-lg overflow-hidden bg-slate-100">
                                         <img src="${car.images?.[0] || ''}" alt="${car.brand.toLocaleUpperCase('es-ES')} ${car.model.toLocaleUpperCase('es-ES')}" class="w-full h-full object-cover">
                                         <button onclick="removeFromCompare(${car.id},event)" class="absolute top-2 right-2 w-7 h-7 bg-black/60 text-white rounded-full"><i class="fa-solid fa-xmark text-xs"></i></button>
                                     </div>
-                                    <div class="mt-3"><div class="text-[9px] text-blue-600 font-extrabold uppercase tracking-wider">${car.brand.toLocaleUpperCase('es-ES')}</div><div class="font-black text-sm leading-tight mt-0.5">${car.model.toLocaleUpperCase('es-ES')}</div></div>
-                                    <select id="compare-version-${car.id}" data-selected="${value}" onchange="updateCompareVersion(${car.id},this.value)" class="w-full mt-3 bg-slate-50 border border-slate-200 rounded-lg px-2 py-2 text-[10px] font-bold focus:outline-none focus:border-blue-500">${compareSelectOptions(car,value)}</select>
+                                    <div class="mt-2"><div class="text-[9px] text-blue-600 font-extrabold uppercase tracking-wider">${car.brand.toLocaleUpperCase('es-ES')}</div><div class="font-black text-sm leading-tight mt-0.5">${car.model.toLocaleUpperCase('es-ES')}</div></div>
+                                    <select id="compare-version-${car.id}" data-selected="${value}" onchange="updateCompareVersion(${car.id},this.value)" class="w-full mt-2 bg-slate-50 border border-slate-200 rounded-lg px-2 py-2 text-[10px] font-bold focus:outline-none focus:border-blue-500">${compareSelectOptions(car,value)}</select>
                                 </div>`).join('')}
-                            ${rows.map(([label,key,icon]) => `
+                            ${visibleRows.length ? visibleRows.map(([label,key,icon]) => `
                                 <div class="contents">
                                     <div class="compare-sticky-label border-b border-slate-200 p-3 flex items-center gap-2 text-[10px] font-extrabold uppercase text-slate-500"><i class="fa-solid ${icon} text-blue-600 w-3"></i><span>${label}</span></div>
                                     ${selections.map(({data}) => {
@@ -347,11 +362,13 @@ let currentImageIndexes = {};
                                             </div>
                                         </div>`;
                                     }).join('')}
-                                </div>`).join('')}
+                                </div>`).join('') : '<p class="compare-identical">No hay diferencias en los datos mostrados de las versiones seleccionadas.</p>'}
                         </div>
                     </div>
                 </div>
                 <div class="px-4 sm:px-7 py-5 bg-slate-50 border-t border-slate-200"><p class="text-[10px] sm:text-xs text-slate-400 leading-relaxed">“Gama completa” muestra el rango del modelo. Al seleccionar una versión, se muestran sus datos específicos cuando están disponibles.</p></div>`;
+            const newScroll = modal.querySelector('.compare-modal-scroll');
+            if (newScroll) { newScroll.scrollLeft = scrollPosition[0]; newScroll.scrollTop = scrollPosition[1]; }
         }
 
         function formatPrice(number) {
@@ -561,6 +578,11 @@ let currentImageIndexes = {};
 
             return `<p class="mt-3 text-sm text-slate-600 leading-relaxed max-w-4xl"><strong>Base compartida.</strong>
                 Utiliza la ${base.label}, como ${models}. ${description}</p>`;
+        }
+
+        function jumpDetailSection(id) {
+            const target = document.getElementById(id);
+            if (target) target.scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
         }
 
         function openCarModal(carId) {
@@ -876,6 +898,7 @@ let currentImageIndexes = {};
                                 <div class="text-xs text-slate-300 mt-1">
                                     IVA incluido · Sin ayudas públicas
                                 </div>
+                                <button type="button" class="detail-compare detail-compare-top" onclick="toggleDetailCompare(${car.id},this,event)" aria-pressed="${compareCars.has(car.id)}"><i class="fa-solid ${compareCars.has(car.id) ? 'fa-check' : 'fa-code-compare'}" aria-hidden="true"></i> ${compareCars.has(car.id) ? 'Añadido al comparador' : 'Añadir al comparador'}</button>
 
                             </div>
 
@@ -885,6 +908,12 @@ let currentImageIndexes = {};
 
                 </section>
 
+                <nav class="detail-jump-menu" aria-label="Navegar por la ficha">
+                    <button type="button" onclick="jumpDetailSection('detail-versions')"><i class="fa-solid fa-list" aria-hidden="true"></i> Versiones</button>
+                    <button type="button" onclick="jumpDetailSection('detail-specs')"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i> Datos técnicos</button>
+                    <button type="button" onclick="jumpDetailSection('detail-gallery')"><i class="fa-solid fa-images" aria-hidden="true"></i> Galería</button>
+                    <button type="button" onclick="jumpDetailSection('detail-warranty')"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Garantía</button>
+                </nav>
                 <div class="p-5 sm:p-8 space-y-12">
 
                     <!-- MAIN DATA -->
@@ -1010,7 +1039,7 @@ let currentImageIndexes = {};
 
                     <!-- VERSIONS -->
 
-                    <section>
+                    <section id="detail-versions" class="detail-jump-target">
 
                         <div class="mb-5">
 
@@ -1041,7 +1070,7 @@ let currentImageIndexes = {};
 
                     <!-- TECH -->
 
-                    <section>
+                    <section id="detail-specs" class="detail-jump-target">
 
                         <div class="mb-5">
 
@@ -1104,7 +1133,7 @@ let currentImageIndexes = {};
                     </section>
 
                     <!-- WARRANTY -->
-                    <section>
+                    <section id="detail-warranty" class="detail-jump-target">
                         <div class="mb-5"><span class="text-blue-600 text-xs font-extrabold uppercase tracking-wider">Cobertura del fabricante</span><h3 class="text-2xl font-black mt-1">Garantía</h3></div>
                         <div class="grid sm:grid-cols-2 gap-3">
                             <div class="border border-slate-200 rounded-2xl p-5"><i class="fa-solid fa-shield-halved text-blue-600 mb-3"></i><span class="text-xs text-slate-400 block">Vehículo</span><div class="font-bold mt-1">${car.warranty?.vehicle || 'Pendiente de verificar'}</div></div>
@@ -1137,7 +1166,7 @@ let currentImageIndexes = {};
 
                     <!-- GALLERY -->
 
-                    <section>
+                    <section id="detail-gallery" class="detail-jump-target">
 
                         <div class="mb-5">
 
@@ -1418,6 +1447,10 @@ let currentImageIndexes = {};
             delete document.body.dataset.selectedBrand;
 
             document.getElementById('body-filter').value = '';
+            const categoryFilter = document.getElementById('catalogue-category');
+            const statusFilter = document.getElementById('catalogue-status');
+            if (categoryFilter) categoryFilter.value = '';
+            if (statusFilter) statusFilter.value = '';
 
             document.getElementById('seats-filter').value = '';
             document.getElementById('trunk-filter').value = '0';
@@ -1471,6 +1504,16 @@ let currentImageIndexes = {};
             });
         }
 
+        function catalogueCategory(car) {
+            return /furgoneta|pick.?up|comercial/.test(normalizeCarSearch(car.type)) || car.cargoVolumeLitres ? 'commercial' : 'passenger';
+        }
+
+        function catalogueStatus(car) {
+            if (car.discontinued) return 'discontinued';
+            if (car.upcoming || car.priceMin == null) return 'upcoming';
+            return 'current';
+        }
+
         function filterCars() {
             updateFilterState();
 
@@ -1498,7 +1541,11 @@ let currentImageIndexes = {};
                     : 'Sin límite';
 
             const minTrunk = Number(document.getElementById('trunk-filter').value);
+            const category = document.getElementById('catalogue-category')?.value || '';
+            const status = document.getElementById('catalogue-status')?.value || '';
             const filtered = carsData.filter(car => {
+                if (category && catalogueCategory(car) !== category) return false;
+                if (status && catalogueStatus(car) !== status) return false;
                 if (!Array.isArray(car.images) || !car.images.length) return false;
                 if (document.body.dataset.catalogueView === 'ranking' && (car.upcoming || car.underReview)) return false;
 
@@ -1574,8 +1621,11 @@ let currentImageIndexes = {};
 
         document.addEventListener('DOMContentLoaded', () => {
 
-            const brandParam = new URLSearchParams(window.location.search).get('marca');
+            const params = new URLSearchParams(window.location.search);
+            const brandParam = params.get('marca');
+            const queryParam = params.get('q');
             const searchInput = document.getElementById('hero-search');
+            if (queryParam && searchInput) searchInput.value = queryParam.trim().slice(0,160);
             if (brandParam && searchInput) {
                 const requested = normalizeCarSearch(brandParam);
                 const matchingBrand = carsData.find(car => normalizeCarSearch(car.brand) === requested);

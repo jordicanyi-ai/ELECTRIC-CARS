@@ -17,7 +17,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/css/styles.css?v=20261113-explore-images">
+    <link rel="stylesheet" href="/css/styles.css?v=20261225-design-inside">
 <style id="homepage-critical-styles">
 /* Homepage visual landing - existing catalogue and all controls remain intact */
 .desktop-primary-nav{display:flex;align-items:center;gap:clamp(12px,2vw,30px);margin-left:auto}
@@ -559,7 +559,7 @@ html.brand-embed-root #catalogue-controls-anchor,html.brand-embed-root #results-
 <section class="homepage-explore site-width" aria-label="Explora electricos.eu"><div class="homepage-explore-grid"><a href="/comparador/"><span class="explore-heading"><i class="fa-solid fa-car-side" aria-hidden="true"></i><span class="explore-heading-copy"><strong>Coches<br>eléctricos</strong></span></span><img class="explore-car-image" src="/img/tesla-model-y-portada.webp" alt="" loading="lazy" decoding="async"></a><a href="/motos/" class="homepage-explore-moto"><span class="explore-heading"><i class="fa-solid fa-motorcycle" aria-hidden="true"></i><span class="explore-heading-copy"><strong>Motos<br>eléctricas</strong><small>Próximamente</small></span></span><img class="explore-moto-image" src="/img/silence-ombra-portada-TRANSPARENT.webp" alt="" loading="lazy" decoding="async"></a><a role="link" aria-disabled="true" class="homepage-explore-bike"><span class="explore-heading"><i class="fa-solid fa-bicycle" aria-hidden="true"></i><span class="explore-heading-copy"><strong>Bicicletas<br>eléctricas</strong><small>Próximamente</small></span></span><img class="explore-bike-image" src="/img/bicicleta-sworks-ombra-fosca-transparent.webp" alt="" loading="lazy" decoding="async"></a><a href="/mercado-electrico/"><span class="explore-heading"><i class="fa-solid fa-chart-column" aria-hidden="true"></i><span class="explore-heading-copy"><strong>Mercado<br>eléctrico</strong></span></span></a><a href="/ranking/"><span class="explore-heading"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="explore-heading-copy"><strong>Ranking<br>de coches</strong></span></span></a><a href="/comparador/"><span class="explore-heading"><i class="fa-solid fa-code-compare" aria-hidden="true"></i><span class="explore-heading-copy"><strong>Comparar<br>hasta 4 coches</strong></span></span></a></div></section>
 <main class="site-width catalogue-main">
         <section class="catalogue-intro" aria-labelledby="page-title">
-            <h1 id="page-title">EXPLORA LOS COCHES ELÉCTRICOS</h1>
+            <h1 id="page-title"><span class="catalogue-title-desktop">EXPLORA LOS COCHES ELÉCTRICOS</span><span class="catalogue-title-mobile">COCHES ELÉCTRICOS</span></h1>
             <div class="catalogue-tabs" role="group" aria-label="Explorar coches">
                 <button type="button" id="catalogue-view-btn" aria-pressed="true" onclick="window.location.href='/comparador/'">Catálogo</button>
                 <button type="button" id="ranking-view-btn" aria-pressed="false" onclick="window.location.href='/ranking/'"><i class="fa-solid fa-ranking-star" aria-hidden="true"></i> Rankings</button>
@@ -575,6 +575,10 @@ html.brand-embed-root #catalogue-controls-anchor,html.brand-embed-root #results-
                     <input id="hero-search" oninput="syncHeroSearch()" type="search" placeholder="Marca, modelo o tipo de coche" autocomplete="off" aria-controls="cars-grid">
                 </label>
                 <button type="button" id="filters-toggle" class="filter-toggle" onclick="toggleMobileFilters()" aria-expanded="false" aria-controls="filters-panel"><i class="fa-solid fa-filter" aria-hidden="true"></i> Filtros <span id="active-filter-count" hidden></span><i id="filter-toggle-icon" class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+            </div>
+            <div class="catalogue-scope" role="group" aria-label="Tipo y estado de los vehículos">
+                <label for="catalogue-category"><span>Vehículos</span><select id="catalogue-category" onchange="filterCars()" aria-controls="cars-grid"><option value="">Todos los tipos</option><option value="passenger">Turismos</option><option value="commercial">Furgonetas y comerciales</option></select></label>
+                <label for="catalogue-status"><span>Estado</span><select id="catalogue-status" onchange="filterCars()" aria-controls="cars-grid"><option value="">Todos los estados</option><option value="current">En el mercado</option><option value="upcoming">Próximamente / pendientes</option><option value="discontinued">Descatalogados</option></select></label>
             </div>
             <div id="quick-mobile" class="quick-filters" role="group" aria-label="Filtros rápidos">
                 <button type="button" data-quick="all" onclick="resetFilters()" class="quick-filter" aria-pressed="true"><i class="fa-solid fa-car-side" aria-hidden="true"></i> Todos</button>
@@ -746,7 +750,7 @@ html.brand-embed-root #catalogue-controls-anchor,html.brand-embed-root #results-
     <script src="/js/vehicle-sales.js?v=20261030-uppercase"></script>
 
     <!-- APP -->
-    <script src="/js/app.js?v=20261225-cargo-render-fix"></script>
+    <script src="/js/app.js?v=20261225-design-inside"></script>
 
     <script>
         window.addEventListener('load', function () {
