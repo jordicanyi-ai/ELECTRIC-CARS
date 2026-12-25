@@ -36200,4 +36200,220 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 173,
+  "brand": "JAECOO",
+  "model": "5 EV",
+  "type": "SUV compacto",
+  "launchYear": 2025,
+  "brandInfo": {
+    "logo": "img/brands/jaecoo.svg",
+    "group": "Chery Automobile",
+    "relation": "OMODA y JAECOO comparten red de distribución en España",
+    "note": "Marca china lanzada en 2023 en Wuhu, Anhui."
+  },
+  "priceMin": 35500,
+  "priceMax": 38500,
+  "priceText": "35.500–38.500 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP al contado, IVA incluido, antes de descuentos."
+  },
+  "rangeText": "402 km",
+  "minRangeVal": 402,
+  "maxRangeVal": 402,
+  "batteryText": "60,9 kWh",
+  "batteryType": "LFP",
+  "powerText": "211 CV",
+  "trunk": 480,
+  "trunkText": "480 L",
+  "frunkText": "35 L",
+  "seats": 5,
+  "acceleration": "7,7 s",
+  "dimensions": "4,380 × 1,860 × 1,650 m",
+  "charging": "130 kW CC · 11 kW CA",
+  "weightText": "1.785 kg",
+  "weightKg": 1785,
+  "description": "El JAECOO 5 EV es un SUV compacto de cinco plazas con motor delantero de 211 CV y batería LFP de 60,9 kWh. Comparte grupo automovilístico con OMODA y apuesta por una carrocería de líneas rectas, habitáculo práctico y un maletero delantero de 35 litros.",
+  "highlights": [
+    "402 km WLTP en los dos acabados.",
+    "Maletero de 480 L y espacio delantero de 35 L.",
+    "V2L de 3,3 kW y capacidad de remolque de 1.250 kg con freno.",
+    "Modo mascota, climatizador bizona y asientos delanteros calefactados de serie."
+  ],
+  "considerations": [
+    "Tracción delantera; no hay versión eléctrica AWD.",
+    "El acabado Exclusive suma faros LED, techo panorámico y portón eléctrico.",
+    "La potencia de carga rápida es de 130 kW."
+  ],
+  "idealFor": [
+    "Familias",
+    "Uso diario y escapadas",
+    "Conductores con mascotas"
+  ],
+  "chargingInfo": {
+    "dcMax": "130 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "30–80 % en 28 min",
+    "connector": "CCS2"
+  },
+  "warranty": {
+    "vehicle": "7 años / 150.000 km",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Negro Crystal Black",
+      "hex": "#202326"
+    },
+    {
+      "name": "Blanco Aura",
+      "hex": "#EFEFEA"
+    },
+    {
+      "name": "Verde Posidonia",
+      "hex": "#647F71"
+    },
+    {
+      "name": "Azul Índigo",
+      "hex": "#354C67"
+    },
+    {
+      "name": "Gris Fiordo",
+      "hex": "#A4A7A7"
+    }
+  ],
+  "trims": [
+    {
+      "name": "Pure",
+      "priceValue": 35500,
+      "price": "35.500 €",
+      "battery": "60,9 kWh",
+      "batteryType": "LFP",
+      "power": "211 CV (155 kW)",
+      "range": "402 km WLTP",
+      "rangeValue": 402,
+      "accel": "7,7 s",
+      "weightText": "1785 kg",
+      "weightKg": 1785,
+      "trunk": 480,
+      "frunkText": "35 L",
+      "charging": "130 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Exclusive",
+      "priceValue": 38500,
+      "price": "38.500 €",
+      "battery": "60,9 kWh",
+      "batteryType": "LFP",
+      "power": "211 CV (155 kW)",
+      "range": "402 km WLTP",
+      "rangeValue": 402,
+      "accel": "7,7 s",
+      "weightText": "1785 kg",
+      "weightKg": 1785,
+      "trunk": 480,
+      "frunkText": "35 L",
+      "charging": "130 kW CC / 11 kW CA"
+    }
+  ],
+  "brandUrl": "https://www.omodajaecoo.es/modelos/jaecoo-5/ev-ficha-tecnica",
+  "dataStatus": {
+    "status": "Ficha oficial España, dossier y tarifa contrastada: 35.500/38.500 € ambas 402 km WLTP, 60,9 kWh LFP, 155 kW, 1785 kg en orden de marcha, 480/35 L, 1284 L abatido; 1250 kg remolque con freno. 5 colores BEV (no los bitono ICE). Garantía oficial 7/150k y batería 8/160k 70%. 8 fotografías reales de prensa oficial danesa, editorial autorizado.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://www.omodajaecoo.es/modelos/jaecoo-5/ev-ficha-tecnica",
+    "https://www.omodajaecoo.es/noticias/dossier-de-prensa-jaecoo-5-gasolina-y-ev",
+    "https://www.omodajaecoo.es/clientes/garantia-asistencia-en-carretera",
+    "https://www.carwow.es/jaecoo/jaecoo5-ev",
+    "https://www.omodajaecoo.es/api/internal/sanity/cdn/files/tol8quqm/production/b26d36522beb93aa1eae0fd1380e9149fff8648b.pdf"
+  ],
+  "images": [
+    "img/cars/jaecoo-5-ev/jaecoo_5_ev_01.webp",
+    "img/cars/jaecoo-5-ev/jaecoo_5_ev_02.webp",
+    "img/cars/jaecoo-5-ev/jaecoo_5_ev_03.webp",
+    "img/cars/jaecoo-5-ev/jaecoo_5_ev_04.webp",
+    "img/cars/jaecoo-5-ev/jaecoo_5_ev_05.webp",
+    "img/cars/jaecoo-5-ev/jaecoo_5_ev_06.webp",
+    "img/cars/jaecoo-5-ev/jaecoo_5_ev_07.webp",
+    "img/cars/jaecoo-5-ev/jaecoo_5_ev_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "JAECOO 5 EV: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=JAECOO+5+EV+prueba",
+      "thumb": "img/cars/jaecoo-5-ev/jaecoo_5_ev_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/jaecoo-5-ev/jaecoo_5_ev_01.webp",
+      "source": "https://www.mynewsdesk.com/dk/omodajaecoo/images/jaecoo-84a8200-punktum-jpg-3506247",
+      "author": "© JAECOO / Nic. Christiansen Group",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/omodajaecoo/images/jaecoo-84a8200-punktum-jpg-3506247",
+      "note": "Tres cuartos delantero. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/jaecoo-5-ev/jaecoo_5_ev_02.webp",
+      "source": "https://www.mynewsdesk.com/dk/omodajaecoo/images/jaecoo-j5-ev-9-punktum-jpg-3408868",
+      "author": "© JAECOO / Nic. Christiansen Group",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/omodajaecoo/images/jaecoo-j5-ev-9-punktum-jpg-3408868",
+      "note": "Vista lateral. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/jaecoo-5-ev/jaecoo_5_ev_03.webp",
+      "source": "https://www.mynewsdesk.com/dk/omodajaecoo/images/jaecoo-j5-ev-1-punktum-jpg-3408859",
+      "author": "© JAECOO / Nic. Christiansen Group",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/omodajaecoo/images/jaecoo-j5-ev-1-punktum-jpg-3408859",
+      "note": "Vista trasera. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/jaecoo-5-ev/jaecoo_5_ev_04.webp",
+      "source": "https://www.mynewsdesk.com/dk/omodajaecoo/images/jaecoo-j5-ev-12-punktum-jpg-3408871",
+      "author": "© JAECOO / Nic. Christiansen Group",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/omodajaecoo/images/jaecoo-j5-ev-12-punktum-jpg-3408871",
+      "note": "Puesto de conducción. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/jaecoo-5-ev/jaecoo_5_ev_05.webp",
+      "source": "https://www.mynewsdesk.com/dk/omodajaecoo/images/jaecoo-84a8732-punktum-jpg-3506249",
+      "author": "© JAECOO / Nic. Christiansen Group",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/omodajaecoo/images/jaecoo-84a8732-punktum-jpg-3506249",
+      "note": "Habitáculo y techo panorámico. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/jaecoo-5-ev/jaecoo_5_ev_06.webp",
+      "source": "https://www.mynewsdesk.com/dk/omodajaecoo/images/jaecoo-84a8505-punktum-jpg-3506248",
+      "author": "© JAECOO / Nic. Christiansen Group",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/omodajaecoo/images/jaecoo-84a8505-punktum-jpg-3506248",
+      "note": "Maletero trasero. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/jaecoo-5-ev/jaecoo_5_ev_07.webp",
+      "source": "https://www.mynewsdesk.com/dk/omodajaecoo/images/jaecoo-wheeldiamondcut-0458-punktum-jpg-3506266",
+      "author": "© JAECOO / Nic. Christiansen Group",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/omodajaecoo/images/jaecoo-wheeldiamondcut-0458-punktum-jpg-3506266",
+      "note": "Puerto de carga. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/jaecoo-5-ev/jaecoo_5_ev_08.webp",
+      "source": "https://www.mynewsdesk.com/dk/omodajaecoo/images/jaecoodji-20260602123544-0387-d-punktum-jpg-3506267",
+      "author": "© JAECOO / Nic. Christiansen Group",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/omodajaecoo/images/jaecoodji-20260602123544-0387-d-punktum-jpg-3506267",
+      "note": "Exterior en carretera. Convertida a WebP sin recortes."
+    }
+  ]
+}
 ];
