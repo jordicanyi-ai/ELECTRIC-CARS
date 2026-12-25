@@ -43,7 +43,7 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
 <div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Alemania</strong></div><div class="brand-fact"><small>Fundación</small><strong>1937</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>Volkswagen Group</strong></div></div>
 <section class="brand-section"><h2>Sobre Volkswagen</h2><p>Volkswagen es uno de los principales fabricantes europeos. Su familia eléctrica ID. incluye compactos, SUV y vehículos de transporte, con plataformas desarrolladas para distintas marcas del grupo.</p><h2>Grupo y alianzas</h2><p>Pertenece a Volkswagen Group, que también reúne marcas como Audi, Škoda, SEAT y CUPRA; varias comparten arquitecturas eléctricas del grupo.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de Volkswagen</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de la marca" loading="lazy" src="/comparador/?marca=Volkswagen&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=Volkswagen">Ver y comparar todos los Volkswagen</a></section></main>
-<script src="/data/cars.js"></script><script>
+<script src="/data/cars.js?v=20261225-vw-tiguan-cross-gti"></script><script>
 const name="Volkswagen";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";

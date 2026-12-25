@@ -42774,4 +42774,714 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 199,
+  "model": "ID. Tiguan",
+  "type": "SUV",
+  "launchYear": 2027,
+  "brandUrl": "https://www.volkswagen.es/es/modelos/id-tiguan.html",
+  "batteryText": "58–77 kWh útiles",
+  "batteryType": "LFP / NMC",
+  "powerText": "190–299 CV",
+  "trunk": 533,
+  "frunkText": "32 L",
+  "acceleration": "6,2–8,5 s",
+  "dimensions": "4,618 × 1,855 × 1,619 m",
+  "weightText": "2.073–2.237 kg (mín. por motor)",
+  "weightKg": 2073,
+  "charging": "105–165 kW CC · 11 kW CA · 10–80 % en 26–29 min",
+  "chargingInfo": {
+    "dcMax": "105–165 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 26–29 min",
+    "connector": "CCS2 / Tipo 2",
+    "v2l": true
+  },
+  "description": "SUV familiar eléctrico con plataforma MEB+, sucesor del ID.4 y del ID.5. Se ofrece con tracción trasera o integral 4MOTION y batería de 58 o 77 kWh útiles. Pedidos abiertos; primeras entregas previstas a principios de 2027.",
+  "highlights": [
+    "533 L de maletero y 32 L delante",
+    "Hasta 606 km WLTP en la configuración española",
+    "Capacidad de remolque de 1.800–2.000 kg",
+    "Mandos físicos y pantalla para el acompañante opcional"
+  ],
+  "considerations": [
+    "La batería de 58 kWh está orientada al uso diario",
+    "165 kW de carga máxima con la batería grande",
+    "Primeras entregas previstas para 2027"
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes de larga distancia"
+  ],
+  "sources": [
+    "https://www.volkswagen.es/es/configurador.html/__app/id-tiguan.app",
+    "https://volkswagen.avisa.es/coches/nuevos/volkswagen/id-tiguan/electrico/210kw-286cv-77-kwh-life/2026/1000531076/",
+    "https://www.volkswagen-newsroom.com/en/volkswagen-id-tiguan-llm-optimized-facts-version-20806",
+    "https://www.volkswagen.es/es/modelos/id-tiguan/detalles.html",
+    "https://www.volkswagen-newsroom.com/en/the-all-new-electric-id-tiguan-world-premiere-20719/exterior-design-and-dimensions-20720"
+  ],
+  "brand": "Volkswagen",
+  "brandInfo": {
+    "logo": "img/brands/volkswagen.svg",
+    "group": "Grupo Volkswagen",
+    "relation": "Marca del grupo",
+    "note": "Volkswagen es un fabricante alemán de automóviles y una de las marcas principales del Grupo Volkswagen."
+  },
+  "priceMin": 43640,
+  "priceMax": 55940,
+  "priceText": "43.640–55.940 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa en España, IVA incluido, sin ayudas ni financiación."
+  },
+  "minRangeVal": 454,
+  "maxRangeVal": 606,
+  "rangeText": "454–606 km WLTP",
+  "seats": 5,
+  "warranty": {
+    "vehicle": "3 años sin límite de kilómetros; ID. Care hasta 8 años / 160.000 km según condiciones",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Gris Mármol",
+      "hex": "#A7AAAC"
+    },
+    {
+      "name": "Bronce Oliva",
+      "hex": "#A48B43"
+    },
+    {
+      "name": "Blanco Glaciar",
+      "hex": "#E9E9E6"
+    },
+    {
+      "name": "Azul Jeans",
+      "hex": "#536E8A"
+    },
+    {
+      "name": "Rojo Granada",
+      "hex": "#9B2838"
+    },
+    {
+      "name": "Plata Scale",
+      "hex": "#B7B8BC"
+    },
+    {
+      "name": "Negro Grenadilla",
+      "hex": "#202024"
+    }
+  ],
+  "trims": [
+    {
+      "name": "Match 190 CV RWD",
+      "price": "43.640 €",
+      "priceValue": 43640,
+      "battery": "58 kWh útiles",
+      "batteryType": "LFP",
+      "power": "190 CV",
+      "range": "454 km WLTP",
+      "rangeValue": 454,
+      "accel": "8,5 s",
+      "weightKg": 2073,
+      "charging": "105 kW CC / 11 kW CA; 26 min 10–80 %"
+    },
+    {
+      "name": "Life 286 CV RWD",
+      "price": "48.720 €",
+      "priceValue": 48720,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV",
+      "range": "604 km WLTP",
+      "rangeValue": 604,
+      "accel": "6,6 s",
+      "weightKg": 2155,
+      "charging": "165 kW CC / 11 kW CA; 29 min 10–80 %"
+    },
+    {
+      "name": "Life 299 CV 4MOTION",
+      "price": "51.090 €",
+      "priceValue": 51090,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "299 CV",
+      "range": "563 km WLTP",
+      "rangeValue": 563,
+      "accel": "6,2 s",
+      "weightKg": 2237,
+      "charging": "165 kW CC / 11 kW CA; 29 min 10–80 %"
+    },
+    {
+      "name": "Style 286 CV RWD",
+      "price": "53.580 €",
+      "priceValue": 53580,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV",
+      "range": "606 km WLTP",
+      "rangeValue": 606,
+      "accel": "6,6 s",
+      "weightKg": 2155,
+      "charging": "165 kW CC / 11 kW CA; 29 min 10–80 %"
+    },
+    {
+      "name": "Style 299 CV 4MOTION",
+      "price": "55.940 €",
+      "priceValue": 55940,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "299 CV",
+      "range": "564 km WLTP",
+      "rangeValue": 564,
+      "accel": "6,2 s",
+      "weightKg": 2237,
+      "charging": "165 kW CC / 11 kW CA; 29 min 10–80 %"
+    }
+  ],
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "PVP oficial del concesionario con IVA. WLTP del configurador español: 454/604/563/606/564; Style RWD ficha concesionario 604, priorizado configurador 606. Peso mínimo por motorización, no por acabado; volumen español 533 L, internacional 534 L. Pedidos abiertos octubre 2026; entrega 2027.",
+    "sources": [
+      "https://www.volkswagen.es/es/configurador.html/__app/id-tiguan.app",
+      "https://volkswagen.avisa.es/coches/nuevos/volkswagen/id-tiguan/electrico/210kw-286cv-77-kwh-life/2026/1000531076/",
+      "https://www.volkswagen-newsroom.com/en/volkswagen-id-tiguan-llm-optimized-facts-version-20806",
+      "https://www.volkswagen.es/es/modelos/id-tiguan/detalles.html",
+      "https://www.volkswagen-newsroom.com/en/the-all-new-electric-id-tiguan-world-premiere-20719/exterior-design-and-dimensions-20720"
+    ]
+  },
+  "images": [
+    "img/cars/vw-idtiguan/vw-idtiguan_01.webp",
+    "img/cars/vw-idtiguan/vw-idtiguan_02.webp",
+    "img/cars/vw-idtiguan/vw-idtiguan_03.webp",
+    "img/cars/vw-idtiguan/vw-idtiguan_04.webp",
+    "img/cars/vw-idtiguan/vw-idtiguan_05.webp",
+    "img/cars/vw-idtiguan/vw-idtiguan_06.webp",
+    "img/cars/vw-idtiguan/vw-idtiguan_07.webp",
+    "img/cars/vw-idtiguan/vw-idtiguan_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Volkswagen ID. Tiguan — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Volkswagen%20ID.%20Tiguan%20el%C3%A9ctrico%20prueba",
+      "thumb": "img/cars/vw-idtiguan/vw-idtiguan_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/vw-idtiguan/vw-idtiguan_01.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-tiguan-88814",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/vw-idtiguan/vw-idtiguan_02.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-tiguan-88815",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/vw-idtiguan/vw-idtiguan_03.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-tiguan-88816",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/vw-idtiguan/vw-idtiguan_04.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-tiguan-88787",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/vw-idtiguan/vw-idtiguan_05.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-tiguan-88826",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/vw-idtiguan/vw-idtiguan_06.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-tiguan-88795",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/vw-idtiguan/vw-idtiguan_07.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-tiguan-88803",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/vw-idtiguan/vw-idtiguan_08.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-tiguan-88810",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    }
+  ]
+},
+{
+  "id": 200,
+  "model": "ID. Cross",
+  "type": "SUV",
+  "launchYear": 2026,
+  "brandUrl": "https://www.volkswagen.es/es/modelos/id-cross.html",
+  "batteryText": "37–52 kWh útiles",
+  "batteryType": "LFP / NMC",
+  "powerText": "116–211 CV",
+  "trunk": 475,
+  "frunkText": "25 L",
+  "acceleration": "7,1–11,0 s",
+  "dimensions": "4,153 × 1,794 × 1,581 m",
+  "weightText": "1.539–1.548 kg (mín. sin conductor)",
+  "weightKg": 1539,
+  "charging": "88–105 kW CC · 11 kW CA · 10–80 % en 23–24 min",
+  "chargingInfo": {
+    "dcMax": "88–105 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 23–24 min",
+    "connector": "CCS2 / Tipo 2",
+    "v2l": true
+  },
+  "description": "SUV urbano de cinco plazas fabricado en Navarra, sobre la plataforma MEB+ de tracción delantera. Combina una carrocería compacta con 475 litros de maletero y un compartimento delantero de 25 litros. Disponible con dos baterías.",
+  "highlights": [
+    "Maletero de 475 L y 25 L delante",
+    "Batería LFP de acceso y NMC de mayor autonomía",
+    "Carga de dispositivos externos mediante V2L de 3,6 kW",
+    "Tamaño contenido y mandos físicos"
+  ],
+  "considerations": [
+    "La batería de 37 kWh limita los viajes largos",
+    "Carga rápida máxima de 105 kW",
+    "R-Line todavía sin tarifa española confirmada"
+  ],
+  "idealFor": [
+    "Ciudad y alrededores",
+    "Familias con espacio de aparcamiento reducido"
+  ],
+  "sources": [
+    "https://www.volkswagen.es/es/configurador.html/__app/id-cross.app",
+    "https://exclusive.vwgroupretail.es/coches/nuevos/volkswagen/id-cross/todoterreno-5-puertas/2026/",
+    "https://www.volkswagen-newsroom.com/en/the-new-id-cross-international-media-drive-20890/drive-systems-variants-and-performance-figures-20891",
+    "https://www.volkswagen-newsroom.com/en/the-all-new-electric-id-cross-covered-drive-and-design-workshop-20193",
+    "https://www.volkswagen.es/es/modelos/id-cross/detalles.html"
+  ],
+  "brand": "Volkswagen",
+  "brandInfo": {
+    "logo": "img/brands/volkswagen.svg",
+    "group": "Grupo Volkswagen",
+    "relation": "Marca del grupo",
+    "note": "Volkswagen es un fabricante alemán de automóviles y una de las marcas principales del Grupo Volkswagen."
+  },
+  "priceMin": 28890,
+  "priceMax": 40780,
+  "priceText": "28.890–40.780 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa en España, IVA incluido, sin ayudas ni financiación."
+  },
+  "minRangeVal": 309,
+  "maxRangeVal": 426,
+  "rangeText": "309–426 km WLTP",
+  "seats": 5,
+  "warranty": {
+    "vehicle": "3 años sin límite de kilómetros; ID. Care hasta 8 años / 160.000 km según condiciones",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Verde Nori",
+      "hex": "#777D56"
+    },
+    {
+      "name": "Azul claro",
+      "hex": "#85A1CA"
+    }
+  ],
+  "colorPaletteStatus": "observed",
+  "trims": [
+    {
+      "name": "Match 116 CV",
+      "price": "28.890 €",
+      "priceValue": 28890,
+      "battery": "37 kWh útiles",
+      "batteryType": "LFP",
+      "power": "116 CV",
+      "range": "324 km WLTP",
+      "rangeValue": 324,
+      "accel": "11,0 s",
+      "weightKg": 1539,
+      "charging": "88 kW CC / 11 kW CA; 23 min 10–80 %"
+    },
+    {
+      "name": "Life 135 CV",
+      "price": "31.910 €",
+      "priceValue": 31910,
+      "battery": "37 kWh útiles",
+      "batteryType": "LFP",
+      "power": "135 CV",
+      "range": "312 km WLTP",
+      "rangeValue": 312,
+      "accel": "9,9 s",
+      "weightKg": 1539,
+      "charging": "88 kW CC / 11 kW CA; 23 min 10–80 %"
+    },
+    {
+      "name": "Style 135 CV",
+      "price": "35.770 €",
+      "priceValue": 35770,
+      "battery": "37 kWh útiles",
+      "batteryType": "LFP",
+      "power": "135 CV",
+      "range": "309 km WLTP",
+      "rangeValue": 309,
+      "accel": "9,9 s",
+      "weightKg": 1539,
+      "charging": "88 kW CC / 11 kW CA; 23 min 10–80 %"
+    },
+    {
+      "name": "Life 211 CV",
+      "price": "36.930 €",
+      "priceValue": 36930,
+      "battery": "52 kWh útiles",
+      "batteryType": "NMC",
+      "power": "211 CV",
+      "range": "426 km WLTP",
+      "rangeValue": 426,
+      "accel": "7,1 s",
+      "weightKg": 1548,
+      "charging": "105 kW CC / 11 kW CA; 24 min 10–80 %"
+    },
+    {
+      "name": "Style 211 CV",
+      "price": "40.780 €",
+      "priceValue": 40780,
+      "battery": "52 kWh útiles",
+      "batteryType": "NMC",
+      "power": "211 CV",
+      "range": "422 km WLTP",
+      "rangeValue": 422,
+      "accel": "7,1 s",
+      "weightKg": 1548,
+      "charging": "105 kW CC / 11 kW CA; 24 min 10–80 %"
+    }
+  ],
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Cinco configuraciones españolas y WLTP oficiales. PVP catálogo de la red oficial; pesos mínimos DIN de referencia por batería. Noviembre 2026 especifica 88 kW CC para 37 kWh. Paleta parcial observada en fotos oficiales; R-Line anunciado, no disponible aún en configurador ES.",
+    "sources": [
+      "https://www.volkswagen.es/es/configurador.html/__app/id-cross.app",
+      "https://exclusive.vwgroupretail.es/coches/nuevos/volkswagen/id-cross/todoterreno-5-puertas/2026/",
+      "https://www.volkswagen-newsroom.com/en/the-new-id-cross-international-media-drive-20890/drive-systems-variants-and-performance-figures-20891",
+      "https://www.volkswagen-newsroom.com/en/the-all-new-electric-id-cross-covered-drive-and-design-workshop-20193",
+      "https://www.volkswagen.es/es/modelos/id-cross/detalles.html"
+    ]
+  },
+  "images": [
+    "img/cars/vw-idcross/vw-idcross_01.webp",
+    "img/cars/vw-idcross/vw-idcross_02.webp",
+    "img/cars/vw-idcross/vw-idcross_03.webp",
+    "img/cars/vw-idcross/vw-idcross_04.webp",
+    "img/cars/vw-idcross/vw-idcross_05.webp",
+    "img/cars/vw-idcross/vw-idcross_06.webp",
+    "img/cars/vw-idcross/vw-idcross_07.webp",
+    "img/cars/vw-idcross/vw-idcross_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Volkswagen ID. Cross — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Volkswagen%20ID.%20Cross%20el%C3%A9ctrico%20prueba",
+      "thumb": "img/cars/vw-idcross/vw-idcross_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/vw-idcross/vw-idcross_01.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-cross-88340",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/vw-idcross/vw-idcross_02.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-cross-88341",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/vw-idcross/vw-idcross_03.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-cross-88342",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/vw-idcross/vw-idcross_04.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-cross-88345",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/vw-idcross/vw-idcross_05.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-cross-88349",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/vw-idcross/vw-idcross_06.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-cross-88350",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/vw-idcross/vw-idcross_07.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-cross-88352",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/vw-idcross/vw-idcross_08.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-cross-88326",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    }
+  ]
+},
+{
+  "id": 201,
+  "model": "ID. Polo GTI",
+  "type": "Utilitario",
+  "launchYear": 2026,
+  "brandUrl": "https://www.volkswagen.es/es/modelos/id-polo.html",
+  "batteryText": "52 kWh útiles (56 kWh brutos)",
+  "batteryType": "NMC",
+  "powerText": "226 CV",
+  "trunk": 441,
+  "frunkText": "No",
+  "acceleration": "6,8 s",
+  "dimensions": "4,096 × 1,816 × 1,513 m",
+  "weightText": "1.540 kg (mín. sin conductor)",
+  "weightKg": 1540,
+  "charging": "105 kW CC · 11 kW CA · 10–80 % en 24 min",
+  "chargingInfo": {
+    "dcMax": "105 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 24 min",
+    "connector": "CCS2 / Tipo 2",
+    "v2l": true
+  },
+  "description": "Primer GTI cien por cien eléctrico de Volkswagen. Es la variante deportiva específica del ID. Polo, con 226 CV, tracción delantera, diferencial electrónico, suspensión adaptativa DCC y una batería de 52 kWh útiles. Conserva cinco plazas y 441 litros de maletero.",
+  "highlights": [
+    "226 CV y 0–100 km/h en 6,8 s",
+    "Suspensión deportiva adaptativa DCC",
+    "Diferencial delantero electrónico y dirección progresiva",
+    "441 L de maletero"
+  ],
+  "considerations": [
+    "Carga rápida limitada a 105 kW",
+    "La autonomía depende del uso y los neumáticos deportivos",
+    "Precio superior al ID. Polo convencional"
+  ],
+  "idealFor": [
+    "Conducción deportiva",
+    "Uso diario con formato compacto"
+  ],
+  "sources": [
+    "https://www.volkswagen.es/comunicacion/50-anos-de-placer-al-volante-ahora-en-version-electrica-volkswagen-lanza-la-preventa-del-id-polo-gti/",
+    "https://volkswagen.avisa.es/coches/nuevos/volkswagen/id-polo/electrico/166kw-226cv-56kwh-automatico-gti/2026/1000534584/",
+    "https://www.volkswagen-newsroom.com/en/the-all-new-id-polo-gti-world-premiere-20370",
+    "https://www.volkswagen-newsroom.com/en/the-all-new-id-polo-gti-world-premiere-20370/the-gti-exterior-20371"
+  ],
+  "brand": "Volkswagen",
+  "brandInfo": {
+    "logo": "img/brands/volkswagen.svg",
+    "group": "Grupo Volkswagen",
+    "relation": "Marca del grupo",
+    "note": "Volkswagen es un fabricante alemán de automóviles y una de las marcas principales del Grupo Volkswagen."
+  },
+  "priceMin": 42030,
+  "priceMax": 42030,
+  "priceText": "42.030 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa en España, IVA incluido, sin ayudas ni financiación."
+  },
+  "minRangeVal": 429,
+  "maxRangeVal": 429,
+  "rangeText": "429 km WLTP",
+  "seats": 5,
+  "warranty": {
+    "vehicle": "3 años sin límite de kilómetros; ID. Care hasta 8 años / 160.000 km según condiciones",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Rojo Tornado",
+      "hex": "#BA1D2D"
+    },
+    {
+      "name": "Blanco Candy",
+      "hex": "#F1F1E9"
+    },
+    {
+      "name": "Plata Oyster",
+      "hex": "#BBC0C4"
+    },
+    {
+      "name": "Azul Celestial",
+      "hex": "#507AB0"
+    },
+    {
+      "name": "Gris Magnetic",
+      "hex": "#6C7177"
+    },
+    {
+      "name": "Negro Grenadilla",
+      "hex": "#202024"
+    }
+  ],
+  "trims": [
+    {
+      "name": "GTI 226 CV",
+      "price": "42.030 €",
+      "priceValue": 42030,
+      "battery": "52 kWh útiles",
+      "batteryType": "NMC",
+      "power": "226 CV",
+      "range": "429 km WLTP",
+      "rangeValue": 429,
+      "accel": "6,8 s",
+      "weightKg": 1540,
+      "charging": "105 kW CC / 11 kW CA; 24 min 10–80 %"
+    }
+  ],
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "PVP recomendado fabricante 42.030 € IVA incluido confirmado por concesionario oficial; oferta 30.500 € incluye campañas y ayudas y no se usa. 429 km WLTP España, 431 km internacional. Peso mínimo internacional sin conductor.",
+    "sources": [
+      "https://www.volkswagen.es/comunicacion/50-anos-de-placer-al-volante-ahora-en-version-electrica-volkswagen-lanza-la-preventa-del-id-polo-gti/",
+      "https://volkswagen.avisa.es/coches/nuevos/volkswagen/id-polo/electrico/166kw-226cv-56kwh-automatico-gti/2026/1000534584/",
+      "https://www.volkswagen-newsroom.com/en/the-all-new-id-polo-gti-world-premiere-20370",
+      "https://www.volkswagen-newsroom.com/en/the-all-new-id-polo-gti-world-premiere-20370/the-gti-exterior-20371"
+    ]
+  },
+  "images": [
+    "img/cars/vw-idpolo-gti/vw-idpolo-gti_01.webp",
+    "img/cars/vw-idpolo-gti/vw-idpolo-gti_02.webp",
+    "img/cars/vw-idpolo-gti/vw-idpolo-gti_03.webp",
+    "img/cars/vw-idpolo-gti/vw-idpolo-gti_04.webp",
+    "img/cars/vw-idpolo-gti/vw-idpolo-gti_05.webp",
+    "img/cars/vw-idpolo-gti/vw-idpolo-gti_06.webp",
+    "img/cars/vw-idpolo-gti/vw-idpolo-gti_07.webp",
+    "img/cars/vw-idpolo-gti/vw-idpolo-gti_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Volkswagen ID. Polo GTI — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Volkswagen%20ID.%20Polo%20GTI%20el%C3%A9ctrico%20prueba",
+      "thumb": "img/cars/vw-idpolo-gti/vw-idpolo-gti_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/vw-idpolo-gti/vw-idpolo-gti_01.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-polo-gti-88136",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/vw-idpolo-gti/vw-idpolo-gti_02.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-polo-gti-88139",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/vw-idpolo-gti/vw-idpolo-gti_03.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-polo-gti-88138",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/vw-idpolo-gti/vw-idpolo-gti_04.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-polo-gti-88140",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/vw-idpolo-gti/vw-idpolo-gti_05.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-polo-gti-88158",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/vw-idpolo-gti/vw-idpolo-gti_06.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-polo-gti-88155",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/vw-idpolo-gti/vw-idpolo-gti_07.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-polo-gti-88152",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/vw-idpolo-gti/vw-idpolo-gti_08.webp",
+      "source": "https://www.volkswagen-newsroom.com/en/images/detail/id-polo-gti-88134",
+      "author": "Volkswagen AG",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://www.volkswagen-newsroom.com/en/terms-of-service-35",
+      "note": "Fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    }
+  ]
+}
 ];
