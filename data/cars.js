@@ -37264,4 +37264,255 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 178,
+  "brand": "Maxus",
+  "model": "eDeliver 5",
+  "type": "Furgoneta de carga",
+  "launchYear": 2025,
+  "brandInfo": {
+    "logo": "img/brands/maxus.png",
+    "group": "SAIC Motor",
+    "relation": "MG, Roewe e IM Motors",
+    "note": "Marca china de vehículos comerciales de SAIC, fundada en 2011; heredera de la histórica firma británica LDV."
+  },
+  "priceMin": 43068,
+  "priceMax": 49068,
+  "priceText": "43.068–49.068 € (ref. PVP)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Referencias de PVP con IVA, sin transporte ni descuentos, financiación o ayudas. El chasis cabina se vende sin carrozar."
+  },
+  "rangeText": "201–335 km",
+  "minRangeVal": 201,
+  "maxRangeVal": 335,
+  "batteryText": "50–64 kWh",
+  "batteryType": "LFP",
+  "powerText": "163 CV",
+  "trunk": null,
+  "trunkText": "4.800–7.500 L (furgón)",
+  "cargoVolumeLitres": "4.800–7.500 L (furgón)",
+  "payloadKgMax": 1490,
+  "frunkText": "No dispone",
+  "seats": "2–6",
+  "acceleration": "10,7–11,0 s (furgón)",
+  "dimensions": "4,800–5,280 × 1,870–1,874 × 1,960 m",
+  "charging": "70 kW CC · 11 kW CA",
+  "weightText": "1.510–2.010 kg",
+  "weightKg": 1510,
+  "description": "La Maxus eDeliver 5 es una furgoneta eléctrica de tamaño medio diseñada para reparto y servicios profesionales. La gama española comprende dos longitudes de furgón, una doble cabina de seis plazas y un chasis cabina para carrozar. Todas las versiones montan un motor delantero de 163 CV y batería LFP de 50 o 64 kWh.",
+  "highlights": [
+    "Hasta 7.500 L de carga en furgón L2H1.",
+    "Cuatro carrocerías, incluida doble cabina y chasis para carrozar.",
+    "Hasta 1.490 kg de carga útil en chasis cabina (antes del carrozado).",
+    "Remolque de 1.500 kg con freno y autonomía urbana de 489 km en L1H1."
+  ],
+  "considerations": [
+    "La potencia máxima de carga rápida es de 70 kW.",
+    "El chasis cabina cuenta con una batería menor y 201 km WLTP.",
+    "La doble cabina ofrece 4.800 L frente a los 7.500 L de la variante larga de tres plazas."
+  ],
+  "idealFor": [
+    "Reparto urbano",
+    "Flotas",
+    "Profesionales",
+    "Carrozados especiales"
+  ],
+  "chargingInfo": {
+    "dcMax": "70 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "20–80 % en 25–36 min",
+    "connector": "CCS2"
+  },
+  "warranty": {
+    "vehicle": "5 años / 160.000 km",
+    "battery": "8 años / 200.000 km (64 kWh) o 250.000 km (50 kWh)",
+    "capacity": "Superior al 70 %"
+  },
+  "colors": [
+    {
+      "name": "Blanco",
+      "hex": "#F3F3EF"
+    },
+    {
+      "name": "Negro",
+      "hex": "#292B2D"
+    }
+  ],
+  "colorAvailability": {
+    "note": "Colores observados en la gama europea; disponibilidad en España según concesionario."
+  },
+  "trims": [
+    {
+      "name": "L2 Chasis Cabina 50 kWh",
+      "price": "43.068 €",
+      "priceValue": 43068,
+      "battery": "50 kWh (47,9 útiles)",
+      "batteryType": "LFP",
+      "power": "163 CV (120 kW)",
+      "range": "201 km WLTP",
+      "rangeValue": 201,
+      "accel": "No publicado",
+      "weightKg": 1510,
+      "weightText": "1.510 kg",
+      "cargoVolumeLitres": "Según carrozado",
+      "payloadKg": 1490,
+      "seats": 2,
+      "dimensions": "5,280 × 1,870 × 1,960 m",
+      "charging": "70 kW CC / 11 kW CA · 20–80 % en 25 min"
+    },
+    {
+      "name": "L1H1 64 kWh",
+      "price": "46.568 €",
+      "priceValue": 46568,
+      "battery": "64 kWh (61,3 útiles)",
+      "batteryType": "LFP",
+      "power": "163 CV (120 kW)",
+      "range": "335 km WLTP",
+      "rangeValue": 335,
+      "accel": "10,7 s",
+      "weightKg": 1850,
+      "weightText": "1.850 kg",
+      "cargoVolumeLitres": "6.600 L",
+      "payloadKg": 1200,
+      "seats": 3,
+      "dimensions": "4,800 × 1,874 × 1,960 m",
+      "charging": "70 kW CC / 11 kW CA · 20–80 % en 36 min"
+    },
+    {
+      "name": "L2H1 64 kWh",
+      "price": "48.068 €",
+      "priceValue": 48068,
+      "battery": "64 kWh (61,3 útiles)",
+      "batteryType": "LFP",
+      "power": "163 CV (120 kW)",
+      "range": "321 km WLTP",
+      "rangeValue": 321,
+      "accel": "11,0 s",
+      "weightKg": 1930,
+      "weightText": "1.930 kg",
+      "cargoVolumeLitres": "7.500 L",
+      "payloadKg": 1265,
+      "seats": 3,
+      "dimensions": "5,250 × 1,874 × 1,960 m",
+      "charging": "70 kW CC / 11 kW CA · 20–80 % en 36 min"
+    },
+    {
+      "name": "L2H1 Doble Cabina 64 kWh",
+      "price": "49.068 €",
+      "priceValue": 49068,
+      "battery": "64 kWh (61,3 útiles)",
+      "batteryType": "LFP",
+      "power": "163 CV (120 kW)",
+      "range": "321 km WLTP",
+      "rangeValue": 321,
+      "accel": "11,0 s",
+      "weightKg": 2010,
+      "weightText": "2.010 kg",
+      "cargoVolumeLitres": "4.800 L",
+      "payloadKg": 1100,
+      "seats": 6,
+      "dimensions": "5,250 × 1,874 × 1,960 m",
+      "charging": "70 kW CC / 11 kW CA · 20–80 % en 36 min"
+    }
+  ],
+  "brandUrl": "https://www.maxus-automotive.es/furgoneta-electrica-edeliver-5",
+  "dataStatus": {
+    "status": "Gama ES de cuatro versiones, ficha técnica actualizada julio/agosto 2026. PVP referencia Motor.es con IVA sin transporte; L1H1 concesionario oficial 47.500 € IVA incluido (principal diferencia con referencia 46.568 €: transporte 931,70 €). Las tarifas no incluyen descuentos, financiación o ayudas. Furgones 64/61,3 kWh y chasis 50/47,9 kWh LFP. Autonomías 201/335/321/321 WLTP, pesos vacíos y garantía de documentación ES. Aceleración furgones referencia Coches.net/JATO; chasis no publicada. Colores observados; paleta ES sin confirmar. Material prensa IAA 2026 más una foto CC BY-SA de IAA 2024.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://www.maxus-automotive.es/themes/maxus-landing/assets/docs/ficha_maxus_eDeliver_5.pdf",
+    "https://www.maxus-automotive.es/furgoneta-electrica-edeliver-5",
+    "https://www.maxus-automotive.es/garantia-maxus",
+    "https://www.motor.es/maxus/edeliver-5-comercial/",
+    "https://www.carstoregrup.com/vehiculos-comerciales/maxus/edeliver-5/furgon-5-puertas/2024/?ref_brand=maxus",
+    "https://totalrenting.es/fichas/maxus/edeliver-5/2025/l2h1-doble-cabina-64-kwh/"
+  ],
+  "images": [
+    "img/cars/maxus-edeliver-5/maxus_edeliver_5_01.webp",
+    "img/cars/maxus-edeliver-5/maxus_edeliver_5_02.webp",
+    "img/cars/maxus-edeliver-5/maxus_edeliver_5_03.webp",
+    "img/cars/maxus-edeliver-5/maxus_edeliver_5_04.webp",
+    "img/cars/maxus-edeliver-5/maxus_edeliver_5_05.webp",
+    "img/cars/maxus-edeliver-5/maxus_edeliver_5_06.webp",
+    "img/cars/maxus-edeliver-5/maxus_edeliver_5_07.webp",
+    "img/cars/maxus-edeliver-5/maxus_edeliver_5_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Maxus eDeliver 5: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Maxus+eDeliver+5+prueba",
+      "thumb": "img/cars/maxus-edeliver-5/maxus_edeliver_5_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/maxus-edeliver-5/maxus_edeliver_5_01.webp",
+      "source": "https://maxus-pr.de/download/48",
+      "author": "© SAIC MAXUS Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://maxus-pr.de/",
+      "note": "Tres cuartos delantero en estación de recarga. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/maxus-edeliver-5/maxus_edeliver_5_02.webp",
+      "source": "https://maxus-pr.de/download/46",
+      "author": "© SAIC MAXUS Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://maxus-pr.de/",
+      "note": "Vista lateral, furgón negro. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/maxus-edeliver-5/maxus_edeliver_5_03.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Maxus_eDeliver_5_IAA_Transportation_2024_(DSC02696).jpg",
+      "author": "MarcelX42 / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Tres cuartos trasero, unidad expuesta IAA 2024. Convertida a WebP sin recortes; misma licencia."
+    },
+    {
+      "path": "/img/cars/maxus-edeliver-5/maxus_edeliver_5_04.webp",
+      "source": "https://maxus-pr.de/download/53",
+      "author": "© SAIC MAXUS Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://maxus-pr.de/",
+      "note": "Salpicadero y mandos. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/maxus-edeliver-5/maxus_edeliver_5_05.webp",
+      "source": "https://maxus-pr.de/download/52",
+      "author": "© SAIC MAXUS Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://maxus-pr.de/",
+      "note": "Asientos delanteros. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/maxus-edeliver-5/maxus_edeliver_5_06.webp",
+      "source": "https://maxus-pr.de/download/54",
+      "author": "© SAIC MAXUS Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://maxus-pr.de/",
+      "note": "Compartimento de carga. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/maxus-edeliver-5/maxus_edeliver_5_07.webp",
+      "source": "https://maxus-pr.de/download/47",
+      "author": "© SAIC MAXUS Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://maxus-pr.de/",
+      "note": "Furgón durante la carga de mercancía. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/maxus-edeliver-5/maxus_edeliver_5_08.webp",
+      "source": "https://maxus-pr.de/download/49",
+      "author": "© SAIC MAXUS Europe",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://maxus-pr.de/",
+      "note": "Exterior en circulación. Convertida a WebP sin recortes."
+    }
+  ]
+}
 ];

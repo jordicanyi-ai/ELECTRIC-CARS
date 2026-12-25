@@ -43,7 +43,7 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
 <div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>China</strong></div><div class="brand-fact"><small>Fundación</small><strong>2011</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>SAIC Motor</strong></div></div>
 <section class="brand-section"><h2>Sobre MAXUS</h2><p>MAXUS es una marca de vehículos comerciales de SAIC Motor, relanzada en 2011 en China tras la adquisición de los activos de la marca británica LDV. En España la distribuye Astara.</p><h2>Grupo y alianzas</h2><p>Pertenece a SAIC Motor, grupo industrial que incluye MG, Roewe e IM Motors.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de MAXUS</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de MAXUS" loading="lazy" src="/comparador/?marca=MAXUS&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=MAXUS">Ver y comparar todos los MAXUS</a></section></main>
-<script src="/data/cars.js?v=20261225-maxus"></script><script>
+<script src="/data/cars.js?v=20261225-maxus-vans"></script><script>
 const name="MAXUS";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";
