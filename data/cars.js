@@ -50788,4 +50788,249 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "brand": "Mercedes-Benz",
+  "launchYear": 2026,
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Mercedes-Benz es una marca alemana de Mercedes-Benz Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "dataStatus": {
+    "status": "Gama y datos técnicos verificados.",
+    "checkedAt": "25/12/2026"
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % (ref.)"
+  },
+  "id": 227,
+  "model": "Clase C Eléctrico",
+  "type": "Berlina",
+  "seats": 5,
+  "priceMin": 66900,
+  "priceMax": 66900,
+  "priceText": "66.900 €",
+  "rangeText": "743 km",
+  "minRangeVal": 743,
+  "maxRangeVal": 743,
+  "batteryText": "94 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "489 CV",
+  "trunk": 470,
+  "frunkText": "101 L",
+  "weightKg": 2460,
+  "weightText": "2.460 kg (MOM)",
+  "acceleration": "4 s",
+  "dimensions": "4,883 × 1,892 × 1,503 m",
+  "charging": "330 kW CC · 10–80 % en 22 min",
+  "description": "La Clase C eléctrica (W520) estrena una berlina de batería con arquitectura de 800 V, dos motores y tracción integral en la versión C 400 4MATIC disponible en España. Su batería de 94 kWh útiles homologa 743 km WLTP. Tiene cinco plazas, maletero de 470 litros y un compartimento delantero de 101 litros.",
+  "highlights": [
+    "743 km de autonomía homologada WLTP.",
+    "Carga rápida de 330 kW CC y 22 minutos del 10 al 80 %.",
+    "489 CV y tracción integral, 0–100 km/h en 4 s.",
+    "470 L de maletero más 101 L delante."
+  ],
+  "considerations": [
+    "Peso de 2.460 kg en orden de marcha.",
+    "La recarga en estaciones de 400 V requiere verificar el equipamiento.",
+    "Las versiones C 200, C 300 y AMG sin tarifa española confirmada no se incluyen."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Berlina premium",
+    "Uso familiar"
+  ],
+  "trims": [
+    {
+      "name": "C 400 4MATIC",
+      "price": "66.900 €",
+      "priceValue": 66900,
+      "battery": "94 kWh útiles",
+      "batteryType": "NMC",
+      "power": "360 kW (489 CV)",
+      "range": "743 km WLTP",
+      "rangeValue": 743,
+      "weightKg": 2460,
+      "accel": "4 s",
+      "charging": "330 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 470,
+      "frunkText": "101 L",
+      "traction": "Tracción integral",
+      "source": "https://www.mercedes-benz.es/passengercars/models/saloon/c-class-electric/overview.html"
+    }
+  ],
+  "images": [
+    "img/cars/mercedes-clase-c-electrico/mercedes_clase_c_01.webp",
+    "img/cars/mercedes-clase-c-electrico/mercedes_clase_c_02.webp",
+    "img/cars/mercedes-clase-c-electrico/mercedes_clase_c_03.webp",
+    "img/cars/mercedes-clase-c-electrico/mercedes_clase_c_04.webp",
+    "img/cars/mercedes-clase-c-electrico/mercedes_clase_c_05.webp",
+    "img/cars/mercedes-clase-c-electrico/mercedes_clase_c_06.webp",
+    "img/cars/mercedes-clase-c-electrico/mercedes_clase_c_07.webp",
+    "img/cars/mercedes-clase-c-electrico/mercedes_clase_c_08.webp"
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3455307",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3455309",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3455315",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3452957",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3455316",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3455306",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3455310",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3455302"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-clase-c-electrico/mercedes_clase_c_01.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3455307",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3455307",
+      "note": "Mercedes-Benz Clase C eléctrica W520, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-clase-c-electrico/mercedes_clase_c_02.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3455309",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3455309",
+      "note": "Mercedes-Benz Clase C eléctrica W520, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-clase-c-electrico/mercedes_clase_c_03.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3455315",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3455315",
+      "note": "Mercedes-Benz Clase C eléctrica W520, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-clase-c-electrico/mercedes_clase_c_04.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3452957",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3452957",
+      "note": "Mercedes-Benz Clase C eléctrica W520, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-clase-c-electrico/mercedes_clase_c_05.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3455316",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3455316",
+      "note": "Mercedes-Benz Clase C eléctrica W520, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-clase-c-electrico/mercedes_clase_c_06.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3455306",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3455306",
+      "note": "Mercedes-Benz Clase C eléctrica W520, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-clase-c-electrico/mercedes_clase_c_07.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3455310",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3455310",
+      "note": "Mercedes-Benz Clase C eléctrica W520, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-clase-c-electrico/mercedes_clase_c_08.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3455302",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/nya-c-klass-2026-3455302",
+      "note": "Mercedes-Benz Clase C eléctrica W520, fotografía oficial. Redimensionada y convertida a WEBP sin recorte."
+    }
+  ],
+  "colors": [
+    {
+      "name": "Negro sólido",
+      "hex": "#17191B"
+    },
+    {
+      "name": "Blanco polar",
+      "hex": "#F4F4EF"
+    },
+    {
+      "name": "Azul claro metalizado",
+      "hex": "#8FAFC2"
+    },
+    {
+      "name": "Azul sodalita metalizado",
+      "hex": "#273E56"
+    },
+    {
+      "name": "Negro obsidiana metalizado",
+      "hex": "#202326"
+    },
+    {
+      "name": "Plata high-tech metalizado",
+      "hex": "#B4B8BC"
+    },
+    {
+      "name": "Plata lavanda metalizado",
+      "hex": "#B1AEB9"
+    },
+    {
+      "name": "MANUFAKTUR blanco opalita bright",
+      "hex": "#EDECE6"
+    },
+    {
+      "name": "MANUFAKTUR rojo Patagonia metalizado",
+      "hex": "#912B35"
+    },
+    {
+      "name": "MANUFAKTUR gris alpino",
+      "hex": "#74787A"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/mercedes/clase-c-ev/colores"
+  ],
+  "brandUrl": "https://www.mercedes-benz.es/passengercars/models/saloon/c-class-electric/overview.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie al contado, IVA incluido.",
+    "source": "https://ev.guru/es-es/coches-electricos/mercedes-benz-clase-c/"
+  },
+  "chargingInfo": {
+    "dcMax": "330 kW",
+    "acMax": "11 kW (22 opcional)",
+    "fastChargeText": "10–80 % en 22 min",
+    "connector": "CCS2",
+    "v2l": null
+  },
+  "sources": [
+    "https://www.mercedes-benz.es/passengercars/models/saloon/c-class-electric/overview.html",
+    "https://www.mercedes-benz.es/passengercars/models/electric.html",
+    "https://ev.guru/es-es/coches-electricos/mercedes-benz-clase-c/",
+    "https://media.mercedes-benz.com/en/article/75968d7a-faa7-4687-9119-2a3c2794f748",
+    "https://www.carwow.es/mercedes/clase-c-ev/colores",
+    "https://www.mercedes-benz.es/passengercars/services/warranty.html",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/c-klasse/520/350796/"
+  ],
+  "technicalNotes": {
+    "availability": "C 400 4MATIC único motor confirmado en configurador España 21/12/26. No incluir C 300 de Alemania ni C 200 sin PVP español.",
+    "warranty": "8 años / 160.000 km 70 % referencia ADAC W520 europeo; condiciones contractuales españolas por confirmar.",
+    "battery": "NMC según ficha configurador de referencia.",
+    "charging": "11 kW CA de serie, 22 kW opcional; carga CC 400 V requiere convertidor opcional."
+  },
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Mercedes-Benz%20Clase%20C%20El%C3%A9ctrico%20prueba",
+      "thumb": "img/cars/mercedes-clase-c-electrico/mercedes_clase_c_01.webp"
+    }
+  ]
+}
 ];
