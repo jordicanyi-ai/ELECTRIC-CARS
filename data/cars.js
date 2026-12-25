@@ -54795,96 +54795,90 @@ const carsData = [
     "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_Automesse_Ludwigsburg_2025_DSC_2658.jpg"
   ],
   "images": [
-    "img/cars/lotus-eletre/lotus_eletre_01.webp",
-    "img/cars/lotus-eletre/lotus_eletre_02.webp",
-    "img/cars/lotus-eletre/lotus_eletre_03.webp",
-    "img/cars/lotus-eletre/lotus_eletre_04.webp",
-    "img/cars/lotus-eletre/lotus_eletre_05.webp",
-    "img/cars/lotus-eletre/lotus_eletre_06.webp",
-    "img/cars/lotus-eletre/lotus_eletre_07.webp",
-    "img/cars/lotus-eletre/lotus_eletre_08.webp"
+    "img/cars/lotus-eletre/lotus_eletre_press_01.webp",
+    "img/cars/lotus-eletre/lotus_eletre_press_02.webp",
+    "img/cars/lotus-eletre/lotus_eletre_press_03.webp",
+    "img/cars/lotus-eletre/lotus_eletre_press_04.webp",
+    "img/cars/lotus-eletre/lotus_eletre_press_05.webp",
+    "img/cars/lotus-eletre/lotus_eletre_press_06.webp",
+    "img/cars/lotus-eletre/lotus_eletre_press_07.webp",
+    "img/cars/lotus-eletre/lotus_eletre_press_08.webp"
   ],
   "photoCredits": [
     {
-      "path": "/img/cars/lotus-eletre/lotus_eletre_01.webp",
-      "source": "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_-_54643067327.jpg",
-      "author": "Alexandre Prevot",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "note": "Lotus Eletre, fotografía real de la misma generación eléctrica. Redimensionada y convertida a WebP sin recorte."
+      "path": "/img/cars/lotus-eletre/lotus_eletre_press_01.webp",
+      "source": "https://wlt-p-001.sitecorecontenthub.cloud/collections/eletre",
+      "author": "Lotus Cars",
+      "license": "Uso editorial y medios",
+      "licenseUrl": "https://wlt-p-001.sitecorecontenthub.cloud/collections/eletre",
+      "note": "Lotus Eletre. Fotografía oficial de prensa (Lotus-Eletre-600-Sport-SE (13).jpg). Convertida a WebP sin recorte."
     },
     {
-      "path": "/img/cars/lotus-eletre/lotus_eletre_02.webp",
-      "source": "https://commons.wikimedia.org/wiki/File:Lotus_cars_at_Harajuku_store.jpg",
-      "author": "Syced",
-      "license": "CC0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "note": "Lotus Eletre, fotografía real de la misma generación eléctrica. Redimensionada y convertida a WebP sin recorte."
+      "path": "/img/cars/lotus-eletre/lotus_eletre_press_02.webp",
+      "source": "https://wlt-p-001.sitecorecontenthub.cloud/collections/eletre",
+      "author": "Lotus Cars",
+      "license": "Uso editorial y medios",
+      "licenseUrl": "https://wlt-p-001.sitecorecontenthub.cloud/collections/eletre",
+      "note": "Lotus Eletre. Fotografía oficial de prensa (Lotus-Eletre-600-Sport-SE-Static.jpg). Convertida a WebP sin recorte."
     },
     {
-      "path": "/img/cars/lotus-eletre/lotus_eletre_03.webp",
-      "source": "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_Automesse_Ludwigsburg_2025_DSC_2652.jpg",
-      "author": "Alexander Migl",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "note": "Lotus Eletre, fotografía real de la misma generación eléctrica. Redimensionada y convertida a WebP sin recorte."
+      "path": "/img/cars/lotus-eletre/lotus_eletre_press_03.webp",
+      "source": "https://wlt-p-001.sitecorecontenthub.cloud/collections/eletre",
+      "author": "Lotus Cars",
+      "license": "Uso editorial y medios",
+      "licenseUrl": "https://wlt-p-001.sitecorecontenthub.cloud/collections/eletre",
+      "note": "Lotus Eletre. Fotografía oficial de prensa (Lotus-Eletre-600-Sport-SE (10).jpg). Convertida a WebP sin recorte."
     },
     {
-      "path": "/img/cars/lotus-eletre/lotus_eletre_04.webp",
-      "source": "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_02.jpg",
-      "author": "Y.Leclercq©",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "note": "Lotus Eletre, fotografía real de la misma generación eléctrica. Redimensionada y convertida a WebP sin recorte."
+      "path": "/img/cars/lotus-eletre/lotus_eletre_press_04.webp",
+      "source": "https://wlt-p-001.sitecorecontenthub.cloud/collections/eletre",
+      "author": "Lotus Cars",
+      "license": "Uso editorial y medios",
+      "licenseUrl": "https://wlt-p-001.sitecorecontenthub.cloud/collections/eletre",
+      "note": "Lotus Eletre. Fotografía oficial de prensa (Lotus-Eletre-600-Sport-SE-Interior (9).jpg). Convertida a WebP sin recorte."
     },
     {
-      "path": "/img/cars/lotus-eletre/lotus_eletre_05.webp",
-      "source": "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_06.jpg",
-      "author": "Y.Leclercq©",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "note": "Lotus Eletre, fotografía real de la misma generación eléctrica. Redimensionada y convertida a WebP sin recorte."
+      "path": "/img/cars/lotus-eletre/lotus_eletre_press_05.webp",
+      "source": "https://wlt-p-001.sitecorecontenthub.cloud/collections/eletre",
+      "author": "Lotus Cars",
+      "license": "Uso editorial y medios",
+      "licenseUrl": "https://wlt-p-001.sitecorecontenthub.cloud/collections/eletre",
+      "note": "Lotus Eletre. Fotografía oficial de prensa (06_Lotus_Eletre_Yellow_Studio_INT2_press.jpg). Convertida a WebP sin recorte. Configuración de cuatro plazas opcional."
     },
     {
-      "path": "/img/cars/lotus-eletre/lotus_eletre_06.webp",
-      "source": "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_01.jpg",
-      "author": "Y.Leclercq©",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "note": "Lotus Eletre, fotografía real de la misma generación eléctrica. Redimensionada y convertida a WebP sin recorte."
+      "path": "/img/cars/lotus-eletre/lotus_eletre_press_06.webp",
+      "source": "https://wlt-p-001.sitecorecontenthub.cloud/collections/eletre",
+      "author": "Lotus Cars",
+      "license": "Uso editorial y medios",
+      "licenseUrl": "https://wlt-p-001.sitecorecontenthub.cloud/collections/eletre",
+      "note": "Lotus Eletre. Fotografía oficial de prensa (07_Lotus_Eletre_Yellow_Studio_INT1_press.jpg). Convertida a WebP sin recorte."
     },
     {
-      "path": "/img/cars/lotus-eletre/lotus_eletre_07.webp",
-      "source": "https://commons.wikimedia.org/wiki/File:Moscow,_Lotus_Eletre_taillights,_Sept_2026_01.jpg",
-      "author": "Retired electrician",
-      "license": "CC0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "note": "Lotus Eletre, fotografía real de la misma generación eléctrica. Redimensionada y convertida a WebP sin recorte."
+      "path": "/img/cars/lotus-eletre/lotus_eletre_press_07.webp",
+      "source": "https://wlt-p-001.sitecorecontenthub.cloud/collections/eletre",
+      "author": "Lotus Cars",
+      "license": "Uso editorial y medios",
+      "licenseUrl": "https://wlt-p-001.sitecorecontenthub.cloud/collections/eletre",
+      "note": "Lotus Eletre. Fotografía oficial de prensa (12_Lotus_Eletre_Studio_INT_Charge_Port_press.jpg). Convertida a WebP sin recorte."
     },
     {
-      "path": "/img/cars/lotus-eletre/lotus_eletre_08.webp",
-      "source": "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_Automesse_Ludwigsburg_2025_DSC_2658.jpg",
-      "author": "Alexander Migl",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "note": "Lotus Eletre, fotografía real de la misma generación eléctrica. Redimensionada y convertida a WebP sin recorte."
+      "path": "/img/cars/lotus-eletre/lotus_eletre_press_08.webp",
+      "source": "https://wlt-p-001.sitecorecontenthub.cloud/collections/eletre",
+      "author": "Lotus Cars",
+      "license": "Uso editorial y medios",
+      "licenseUrl": "https://wlt-p-001.sitecorecontenthub.cloud/collections/eletre",
+      "note": "Lotus Eletre. Fotografía oficial de prensa (01_Lotus_Eletre_Yellow_Studio_F34_press.jpg). Convertida a WebP sin recorte."
     }
   ],
   "photoSources": [
-    "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_-_54643067327.jpg",
-    "https://commons.wikimedia.org/wiki/File:Lotus_cars_at_Harajuku_store.jpg",
-    "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_Automesse_Ludwigsburg_2025_DSC_2652.jpg",
-    "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_02.jpg",
-    "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_06.jpg",
-    "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_01.jpg",
-    "https://commons.wikimedia.org/wiki/File:Moscow,_Lotus_Eletre_taillights,_Sept_2026_01.jpg",
-    "https://commons.wikimedia.org/wiki/File:Lotus_Eletre_Automesse_Ludwigsburg_2025_DSC_2658.jpg"
+    "https://www.lotuscars.com/en/press/galleries/eletre",
+    "https://wlt-p-001.sitecorecontenthub.cloud/collections/eletre"
   ],
   "videos": [
     {
       "title": "Buscar vídeos del Lotus Eletre en YouTube",
       "url": "https://www.youtube.com/results?search_query=Lotus+Eletre+600+900",
-      "thumb": "img/cars/lotus-eletre/lotus_eletre_01.webp"
+      "thumb": "img/cars/lotus-eletre/lotus_eletre_press_01.webp"
     }
   ],
   "brandInfo": {
@@ -54910,7 +54904,7 @@ const carsData = [
     "https://www.km77.com/coches/lotus/eletre/2023/estandar/estandar/900-sport/datos",
     "https://www.km77.com/coches/lotus/eletre/2023/estandar/estandar/900-sport-carbon/datos"
   ],
-  "technicalNotes": "PVP de seis acabados de concesionario oficial español coincidentes con tarifas km77, IVA sin descuentos. WLTP de ficha española por versión. Peso global de catálogo español, no atribuido a acabados. NMC 112 indicado por Lotus Corea; carga 350 kW según ficha española y comunicado europeo. Colores de documentación del fabricante y observados en fotos reales.",
+  "technicalNotes": "PVP de seis acabados de concesionario oficial español coincidentes con tarifas km77, IVA sin descuentos. WLTP de ficha española por versión. Peso global de catálogo español, no atribuido a acabados. NMC 112 indicado por Lotus Corea; carga 350 kW según ficha española y comunicado europeo. Colores de documentación del fabricante y observados en fotos reales. Galería de prensa oficial de Lotus.",
   "dataStatus": {
     "checkedAt": "25/12/2026",
     "status": "Seis versiones, precios y datos técnicos contrastados. Peso global, ocho fotos reales y colores."
