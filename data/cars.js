@@ -47747,4 +47747,457 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 216,
+  "brand": "Audi",
+  "model": "RS e-tron GT",
+  "type": "Berlina",
+  "launchYear": 2024,
+  "brandInfo": {
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Audi es un fabricante alemán del Grupo Volkswagen.",
+    "logo": "img/brands/audi.svg"
+  },
+  "brandUrl": "https://www.audi.es/es/modelos/e-tron-gt/rs-e-tron-gt/",
+  "priceMin": 153830,
+  "priceMax": 153830,
+  "priceText": "153.830 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa en España, IVA incluido, sin ayudas ni financiación."
+  },
+  "rangeText": "576–599 km WLTP",
+  "minRangeVal": 576,
+  "maxRangeVal": 599,
+  "batteryText": "97 kWh útiles (105 kWh brutos)",
+  "batteryType": "NMC",
+  "powerText": "680 CV (775 CV Push-to-Pass / 857 CV Launch Control)",
+  "trunk": 350,
+  "frunkText": "77 L",
+  "seats": 5,
+  "weightText": "2320 kg (sin conductor)",
+  "weightKg": 2320,
+  "acceleration": "2,8 s (Launch Control)",
+  "dimensions": "4,997–5,004 × 1,964 × 1,369–1,402 m",
+  "charging": "320 kW CC · 11 kW CA",
+  "chargingInfo": {
+    "dcMax": "320 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 18 min",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "description": "El Audi RS e-tron GT es un gran turismo eléctrico de altas prestaciones con tracción quattro. Situado por encima del S e-tron GT, ofrece 857 CV en Launch Control, suspensión neumática adaptativa y una batería de 97 kWh útiles que admite carga rápida de 320 kW.",
+  "highlights": [
+    "Arquitectura de 800 V y recarga del 10 al 80 % en 18 min",
+    "857 CV y 0–100 km/h en 2,8 s",
+    "Tracción total quattro y suspensión neumática",
+    "Maletero delantero de 77 L"
+  ],
+  "considerations": [
+    "Precio de acceso elevado",
+    "Peso en vacío superior a dos toneladas",
+    "Maletero trasero de 350 L, inferior al del S e-tron GT"
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Conducción deportiva",
+    "Uso diario de gran turismo"
+  ],
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Blanco Arkona",
+      "hex": "#F2F1EE"
+    },
+    {
+      "name": "Azul Ascari",
+      "hex": "#25486A"
+    },
+    {
+      "name": "Gris Daytona",
+      "hex": "#56585D"
+    },
+    {
+      "name": "Plata Florete",
+      "hex": "#B7BABB"
+    },
+    {
+      "name": "Gris Kemora",
+      "hex": "#68727B"
+    },
+    {
+      "name": "Negro Mito",
+      "hex": "#202125"
+    },
+    {
+      "name": "Rojo Progresivo",
+      "hex": "#A9292D"
+    },
+    {
+      "name": "Gris Nimbo",
+      "hex": "#686A6C"
+    }
+  ],
+  "trims": [
+    {
+      "name": "RS e-tron GT",
+      "price": "153.830 €",
+      "priceValue": 153830,
+      "battery": "97 kWh útiles",
+      "batteryType": "NMC",
+      "power": "680 CV (775 CV Push-to-Pass / 857 CV Launch Control)",
+      "range": "576–599 km WLTP",
+      "rangeValue": 599,
+      "accel": "2,8 s (Launch Control)",
+      "weightKg": 2320,
+      "charging": "320 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 350,
+      "frunkText": "77 L"
+    }
+  ],
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama y datos técnicos contrastados.",
+    "sources": [
+      "https://www.audi.es/es/modelos/e-tron-gt/rs-e-tron-gt/",
+      "https://www.audi.es/es/modelos/e-tron-gt/rs-e-tron-gt/configurador/",
+      "https://www.audi.es/es/electromovilidad/preguntas-frecuentes/autonomia/",
+      "https://www.audi.es/es/servicios-cliente/garantias/",
+      "https://www.audi.com/en/media-releases/the-new-audi-e-tron-gtan-electrifying-masterpiece-16054",
+      "https://www.audi.com/en/media-releases/audis-most-powerful-production-vehicle-the-new-rs-e-tron-gt-performance-16222",
+      "https://uploads.audi.com/system/production/car_motorizations/1237/file_en/1bc6c25d021edf80ecf5289e69fe15cc1e5351ec/eTD-Audi-RS-e-tron-GT-500kW_261001.pdf?1791527625=&disposition=attachment",
+      "https://www.km77.com/coches/audi/e-tron-gt/2025/estandar/rs/rs-e-tron-gt/datos"
+    ]
+  },
+  "technicalNotes": "PVP oficial Audi España sin ayudas ni financiación. Autonomía homologada según FAQ España de 1/6/2026. La configuración española identifica potencia del sistema 570 kW con Push-to-Pass; potencia eléctrica máxima normal 500 kW, Launch 630 kW. Aceleración sin Launch Control 3,1 s. Peso sin conductor, dimensiones según suspensión. Carga CA 11 kW según ficha técnica europea vigente; 22 kW figura en material comercial anterior. Química NMC acreditada por comunicado oficial.",
+  "sources": [
+    "https://www.audi.es/es/modelos/e-tron-gt/rs-e-tron-gt/",
+    "https://www.audi.es/es/modelos/e-tron-gt/rs-e-tron-gt/configurador/",
+    "https://www.audi.es/es/electromovilidad/preguntas-frecuentes/autonomia/",
+    "https://www.audi.es/es/servicios-cliente/garantias/",
+    "https://www.audi.com/en/media-releases/the-new-audi-e-tron-gtan-electrifying-masterpiece-16054",
+    "https://www.audi.com/en/media-releases/audis-most-powerful-production-vehicle-the-new-rs-e-tron-gt-performance-16222",
+    "https://uploads.audi.com/system/production/car_motorizations/1237/file_en/1bc6c25d021edf80ecf5289e69fe15cc1e5351ec/eTD-Audi-RS-e-tron-GT-500kW_261001.pdf?1791527625=&disposition=attachment",
+    "https://www.km77.com/coches/audi/e-tron-gt/2025/estandar/rs/rs-e-tron-gt/datos"
+  ],
+  "images": [
+    "img/cars/audi-rs-e-tron-gt/audi_rs_e_tron_gt_01.webp",
+    "img/cars/audi-rs-e-tron-gt/audi_rs_e_tron_gt_02.webp",
+    "img/cars/audi-rs-e-tron-gt/audi_rs_e_tron_gt_03.webp",
+    "img/cars/audi-rs-e-tron-gt/audi_rs_e_tron_gt_04.webp",
+    "img/cars/audi-rs-e-tron-gt/audi_rs_e_tron_gt_05.webp",
+    "img/cars/audi-rs-e-tron-gt/audi_rs_e_tron_gt_06.webp",
+    "img/cars/audi-rs-e-tron-gt/audi_rs_e_tron_gt_07.webp",
+    "img/cars/audi-rs-e-tron-gt/audi_rs_e_tron_gt_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Audi RS e-tron GT — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Audi%20RS%20e-tron%20GT%20prueba",
+      "thumb": "img/cars/audi-rs-e-tron-gt/audi_rs_e_tron_gt_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/audi-rs-e-tron-gt/audi_rs_e_tron_gt_01.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-124694",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-124694",
+      "note": "Audi RS e-tron GT · A242583 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-rs-e-tron-gt/audi_rs_e_tron_gt_02.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-126293",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-126293",
+      "note": "Audi RS e-tron GT · A244141 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-rs-e-tron-gt/audi_rs_e_tron_gt_03.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-126298",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-126298",
+      "note": "Audi RS e-tron GT · A244146 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-rs-e-tron-gt/audi_rs_e_tron_gt_04.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-124693",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-124693",
+      "note": "Audi RS e-tron GT · A242582 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-rs-e-tron-gt/audi_rs_e_tron_gt_05.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-126295",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-126295",
+      "note": "Audi RS e-tron GT · A244143 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-rs-e-tron-gt/audi_rs_e_tron_gt_06.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-126296",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-126296",
+      "note": "Audi RS e-tron GT · A244144 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-rs-e-tron-gt/audi_rs_e_tron_gt_07.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-124703",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-124703",
+      "note": "Audi RS e-tron GT · A242592 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-rs-e-tron-gt/audi_rs_e_tron_gt_08.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-124707",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-124707",
+      "note": "Audi RS e-tron GT · A242596 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    }
+  ]
+},
+{
+  "id": 217,
+  "brand": "Audi",
+  "model": "RS e-tron GT performance",
+  "type": "Berlina",
+  "launchYear": 2024,
+  "brandInfo": {
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Audi es un fabricante alemán del Grupo Volkswagen.",
+    "logo": "img/brands/audi.svg"
+  },
+  "brandUrl": "https://www.audi.es/es/modelos/e-tron-gt/rs-e-tron-gt-performance/",
+  "priceMin": 166900,
+  "priceMax": 166900,
+  "priceText": "166.900 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa en España, IVA incluido, sin ayudas ni financiación."
+  },
+  "rangeText": "533–592 km WLTP",
+  "minRangeVal": 533,
+  "maxRangeVal": 592,
+  "batteryText": "97 kWh útiles (105 kWh brutos)",
+  "batteryType": "NMC",
+  "powerText": "748 CV (843 CV Push-to-Pass / 925 CV Launch Control)",
+  "trunk": 350,
+  "frunkText": "77 L",
+  "seats": 5,
+  "weightText": "2320 kg (sin conductor)",
+  "weightKg": 2320,
+  "acceleration": "2,5 s (Launch Control)",
+  "dimensions": "4,997–5,004 × 1,964 × 1,369–1,402 m",
+  "charging": "320 kW CC · 11 kW CA",
+  "chargingInfo": {
+    "dcMax": "320 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 18 min",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "description": "El Audi RS e-tron GT performance es la variante más potente de la gama gran turismo eléctrica. Sus dos motores desarrollan hasta 925 CV en Launch Control y aceleran de 0 a 100 km/h en 2,5 segundos. Combina una batería de 97 kWh útiles y arquitectura de 800 V con un chasis de prestaciones específicas.",
+  "highlights": [
+    "Arquitectura de 800 V y recarga del 10 al 80 % en 18 min",
+    "925 CV y 0–100 km/h en 2,5 s",
+    "Tracción total quattro y suspensión neumática",
+    "Maletero delantero de 77 L"
+  ],
+  "considerations": [
+    "Precio de acceso elevado",
+    "Peso en vacío superior a dos toneladas",
+    "Maletero trasero de 350 L, inferior al del S e-tron GT"
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Conducción deportiva",
+    "Uso diario de gran turismo"
+  ],
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Blanco Arkona",
+      "hex": "#F2F1EE"
+    },
+    {
+      "name": "Azul Ascari",
+      "hex": "#25486A"
+    },
+    {
+      "name": "Gris Daytona",
+      "hex": "#56585D"
+    },
+    {
+      "name": "Plata Florete",
+      "hex": "#B7BABB"
+    },
+    {
+      "name": "Gris Kemora",
+      "hex": "#68727B"
+    },
+    {
+      "name": "Negro Mito",
+      "hex": "#202125"
+    },
+    {
+      "name": "Rojo Progresivo",
+      "hex": "#A9292D"
+    },
+    {
+      "name": "Gris Nimbo",
+      "hex": "#686A6C"
+    },
+    {
+      "name": "Verde Bedford",
+      "hex": "#465546"
+    }
+  ],
+  "trims": [
+    {
+      "name": "RS e-tron GT performance",
+      "price": "166.900 €",
+      "priceValue": 166900,
+      "battery": "97 kWh útiles",
+      "batteryType": "NMC",
+      "power": "748 CV (843 CV Push-to-Pass / 925 CV Launch Control)",
+      "range": "533–592 km WLTP",
+      "rangeValue": 592,
+      "accel": "2,5 s (Launch Control)",
+      "weightKg": 2320,
+      "charging": "320 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 350,
+      "frunkText": "77 L"
+    }
+  ],
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama y datos técnicos contrastados.",
+    "sources": [
+      "https://www.audi.es/es/modelos/e-tron-gt/rs-e-tron-gt-performance/",
+      "https://www.audi.es/es/modelos/e-tron-gt/rs-e-tron-gt-performance/configurador/",
+      "https://www.audi.es/es/electromovilidad/preguntas-frecuentes/autonomia/",
+      "https://www.audi.es/es/servicios-cliente/garantias/",
+      "https://www.audi.com/en/media-releases/the-new-audi-e-tron-gtan-electrifying-masterpiece-16054",
+      "https://www.audi.com/en/media-releases/audis-most-powerful-production-vehicle-the-new-rs-e-tron-gt-performance-16222",
+      "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1392/file_en/91bfc69ec55530e277b5023245b77c1c82772920/eTD-Audi-RS-e-tron-GT-performance-550kW_260618.pdf",
+      "https://www.km77.com/coches/audi/e-tron-gt/2025/estandar/rs/rs-e-tron-gt-performance/datos"
+    ]
+  },
+  "technicalNotes": "PVP oficial Audi España sin ayudas ni financiación. Autonomía 533–592 km según ficha oficial europea de 18/6/2026; Audi España confirma el máximo de 592 km. La configuración española identifica potencia del sistema 620 kW con Push-to-Pass; potencia eléctrica máxima normal 550 kW, Launch 680 kW. Aceleración sin Launch Control 2,9 s. Peso sin conductor, dimensiones según suspensión. Carga CA 11 kW según ficha técnica europea vigente; 22 kW figura en material comercial anterior. Química NMC acreditada por comunicado oficial.",
+  "sources": [
+    "https://www.audi.es/es/modelos/e-tron-gt/rs-e-tron-gt-performance/",
+    "https://www.audi.es/es/modelos/e-tron-gt/rs-e-tron-gt-performance/configurador/",
+    "https://www.audi.es/es/electromovilidad/preguntas-frecuentes/autonomia/",
+    "https://www.audi.es/es/servicios-cliente/garantias/",
+    "https://www.audi.com/en/media-releases/the-new-audi-e-tron-gtan-electrifying-masterpiece-16054",
+    "https://www.audi.com/en/media-releases/audis-most-powerful-production-vehicle-the-new-rs-e-tron-gt-performance-16222",
+    "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1392/file_en/91bfc69ec55530e277b5023245b77c1c82772920/eTD-Audi-RS-e-tron-GT-performance-550kW_260618.pdf",
+    "https://www.km77.com/coches/audi/e-tron-gt/2025/estandar/rs/rs-e-tron-gt-performance/datos"
+  ],
+  "images": [
+    "img/cars/audi-rs-e-tron-gt-performance/audi_rs_e_tron_gt_performance_01.webp",
+    "img/cars/audi-rs-e-tron-gt-performance/audi_rs_e_tron_gt_performance_02.webp",
+    "img/cars/audi-rs-e-tron-gt-performance/audi_rs_e_tron_gt_performance_03.webp",
+    "img/cars/audi-rs-e-tron-gt-performance/audi_rs_e_tron_gt_performance_04.webp",
+    "img/cars/audi-rs-e-tron-gt-performance/audi_rs_e_tron_gt_performance_05.webp",
+    "img/cars/audi-rs-e-tron-gt-performance/audi_rs_e_tron_gt_performance_06.webp",
+    "img/cars/audi-rs-e-tron-gt-performance/audi_rs_e_tron_gt_performance_07.webp",
+    "img/cars/audi-rs-e-tron-gt-performance/audi_rs_e_tron_gt_performance_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Audi RS e-tron GT performance — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Audi%20RS%20e-tron%20GT%20performance%20prueba",
+      "thumb": "img/cars/audi-rs-e-tron-gt-performance/audi_rs_e_tron_gt_performance_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/audi-rs-e-tron-gt-performance/audi_rs_e_tron_gt_performance_01.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-124672",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-124672",
+      "note": "Audi RS e-tron GT performance · A242561 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-rs-e-tron-gt-performance/audi_rs_e_tron_gt_performance_02.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-124673",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-124673",
+      "note": "Audi RS e-tron GT performance · A242562 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-rs-e-tron-gt-performance/audi_rs_e_tron_gt_performance_03.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-performance-126270",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-performance-126270",
+      "note": "Audi RS e-tron GT performance · A244118 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-rs-e-tron-gt-performance/audi_rs_e_tron_gt_performance_04.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-performance-126266",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-performance-126266",
+      "note": "Audi RS e-tron GT performance · A244114 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-rs-e-tron-gt-performance/audi_rs_e_tron_gt_performance_05.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-126283",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-126283",
+      "note": "Audi RS e-tron GT performance · A244131 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-rs-e-tron-gt-performance/audi_rs_e_tron_gt_performance_06.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-126286",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-126286",
+      "note": "Audi RS e-tron GT performance · A244134 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-rs-e-tron-gt-performance/audi_rs_e_tron_gt_performance_07.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-performance-126262",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-performance-126262",
+      "note": "Audi RS e-tron GT performance · A244110 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-rs-e-tron-gt-performance/audi_rs_e_tron_gt_performance_08.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-performance-126269",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-rs-e-tron-gt-performance-126269",
+      "note": "Audi RS e-tron GT performance · A244117 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    }
+  ]
+}
 ];
