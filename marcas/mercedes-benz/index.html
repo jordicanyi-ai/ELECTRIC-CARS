@@ -43,7 +43,7 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
 <div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Alemania</strong></div><div class="brand-fact"><small>Fundación</small><strong>1926</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>Mercedes-Benz Group</strong></div></div>
 <section class="brand-section"><h2>Sobre Mercedes-Benz</h2><p>Mercedes-Benz nació en 1926 de la fusión de Daimler y Benz. Su gama eléctrica incluye berlinas, familiares y SUV.</p><h2>Grupo y alianzas</h2><p>Pertenece a Mercedes-Benz Group, denominado Daimler AG hasta 2022. El nuevo GLC eléctrico utiliza una plataforma eléctrica de 800 V.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de Mercedes-Benz</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de la marca" loading="lazy" src="/comparador/?marca=Mercedes-Benz&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=Mercedes-Benz">Ver y comparar todos los Mercedes-Benz</a></section></main>
-<script src="/data/cars.js?v=20261225-mercedes-g580"></script><script>
+<script src="/data/cars.js?v=20261225-mercedes-eqe-eqs-suv"></script><script>
 const name="Mercedes-Benz";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";

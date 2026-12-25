@@ -51386,4 +51386,727 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "brand": "Mercedes-Benz",
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Mercedes-Benz es una marca alemana de Mercedes-Benz Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "dataStatus": {
+    "status": "Gama y datos técnicos verificados.",
+    "checkedAt": "25/12/2026"
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "10 años / 250.000 km",
+    "capacity": "70 %"
+  },
+  "brandUrl": "https://www.mercedes-benz.es/passengercars/models/suv/eqe/overview.html",
+  "id": 229,
+  "model": "EQE SUV",
+  "type": "SUV grande",
+  "launchYear": 2023,
+  "seats": 5,
+  "priceMin": 86699,
+  "priceMax": 94579,
+  "priceText": "86.699–94.579 €",
+  "rangeText": "588–606 km",
+  "minRangeVal": 588,
+  "maxRangeVal": 606,
+  "batteryText": "96 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "320–449 CV",
+  "trunk": 520,
+  "frunkText": "No",
+  "weightKg": 2495,
+  "weightText": "2.495–2.615 kg (MOM)",
+  "acceleration": "4,7–6,4 s",
+  "dimensions": "4,863 × 1,940 × 1,707 m",
+  "charging": "170 kW CC · 10–80 % en 32 min",
+  "description": "El EQE SUV (X294) es el SUV eléctrico de cinco plazas basado en la plataforma EVA2. La gama de cierre de serie aún ofertada en España comprende el EQE 350+ de tracción trasera y el 500 4MATIC de tracción integral, ambos con 96 kWh útiles. El maletero ofrece 520 litros. Disponibilidad sujeta a unidades de fin de serie.",
+  "highlights": [
+    "Autonomía de 588–606 km WLTP según versión.",
+    "520 litros de maletero y cinco plazas.",
+    "Bomba de calor de serie y opciones de confort como suspensión neumática y dirección trasera.",
+    "Garantía de batería de 10 años o 250.000 km."
+  ],
+  "considerations": [
+    "Gama en fase de liquidación; comprobar existencias y configuración.",
+    "Carga CC de 170 kW, inferior a la de la nueva generación de 800 V.",
+    "Peso de 2,5–2,6 toneladas sin maletero delantero."
+  ],
+  "idealFor": [
+    "Viajes",
+    "Familias",
+    "SUV de lujo"
+  ],
+  "trims": [
+    {
+      "name": "350+",
+      "price": "86.699 €",
+      "priceValue": 86699,
+      "battery": "96 kWh útiles",
+      "batteryType": "NMC",
+      "power": "235 kW (320 CV)",
+      "range": "606 km WLTP",
+      "rangeValue": 606,
+      "weightKg": 2495,
+      "accel": "6,4 s",
+      "charging": "170 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 520,
+      "frunkText": "No",
+      "traction": "Tracción trasera",
+      "source": "https://www.mercedes-benz.es/passengercars/models/suv/eqe/overview.html"
+    },
+    {
+      "name": "500 4MATIC",
+      "price": "94.579 €",
+      "priceValue": 94579,
+      "battery": "96 kWh útiles",
+      "batteryType": "NMC",
+      "power": "330 kW (449 CV)",
+      "range": "588 km WLTP",
+      "rangeValue": 588,
+      "weightKg": 2615,
+      "accel": "4,7 s",
+      "charging": "170 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 520,
+      "frunkText": "No",
+      "traction": "Tracción integral",
+      "source": "https://www.mercedes-benz.es/passengercars/models/suv/eqe/overview.html"
+    }
+  ],
+  "chargingInfo": {
+    "dcMax": "170 kW",
+    "acMax": "11 kW (22 opcional)",
+    "fastChargeText": "10–80 % en 32 min",
+    "connector": "CCS2",
+    "v2l": null
+  },
+  "technicalNotes": {
+    "availability": "Fin de serie en configurador oficial España consultado 21/12/2026. No mezclar versiones anteriores.",
+    "battery": "96 kWh útiles y NMC de versiones MY26.",
+    "price": "PVP de tarifa, no promoción ni financiación.",
+    "photos": "Imágenes oficiales del mismo modelo X294; acabados de lanzamiento."
+  },
+  "images": [
+    "img/cars/mercedes-eqe-suv/mercedes_eqe_suv_01.webp",
+    "img/cars/mercedes-eqe-suv/mercedes_eqe_suv_02.webp",
+    "img/cars/mercedes-eqe-suv/mercedes_eqe_suv_03.webp",
+    "img/cars/mercedes-eqe-suv/mercedes_eqe_suv_04.webp",
+    "img/cars/mercedes-eqe-suv/mercedes_eqe_suv_05.webp",
+    "img/cars/mercedes-eqe-suv/mercedes_eqe_suv_06.webp",
+    "img/cars/mercedes-eqe-suv/mercedes_eqe_suv_07.webp",
+    "img/cars/mercedes-eqe-suv/mercedes_eqe_suv_08.webp"
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/mercedes-benz-eqe-suv-2617165",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/mercedes-benz-eqe-suv-2617169",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/mercedes-benz-eqe-suv-2617171",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/mercedes-benz-eqe-suv-2617151",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/eqe-suv-2566493",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/mercedes-benz-eqe-suv-2617150",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/mercedes-benz-eqe-suv-2617153",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/mercedes-benz-eqe-suv-2617149"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-eqe-suv/mercedes_eqe_suv_01.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/mercedes-benz-eqe-suv-2617165",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/mercedes-benz-eqe-suv-2617165",
+      "note": "Fotografía oficial del modelo EQE SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-eqe-suv/mercedes_eqe_suv_02.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/mercedes-benz-eqe-suv-2617169",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/mercedes-benz-eqe-suv-2617169",
+      "note": "Fotografía oficial del modelo EQE SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-eqe-suv/mercedes_eqe_suv_03.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/mercedes-benz-eqe-suv-2617171",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/mercedes-benz-eqe-suv-2617171",
+      "note": "Fotografía oficial del modelo EQE SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-eqe-suv/mercedes_eqe_suv_04.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/mercedes-benz-eqe-suv-2617151",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/mercedes-benz-eqe-suv-2617151",
+      "note": "Fotografía oficial del modelo EQE SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-eqe-suv/mercedes_eqe_suv_05.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/eqe-suv-2566493",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/eqe-suv-2566493",
+      "note": "Fotografía oficial del modelo EQE SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-eqe-suv/mercedes_eqe_suv_06.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/mercedes-benz-eqe-suv-2617150",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/mercedes-benz-eqe-suv-2617150",
+      "note": "Fotografía oficial del modelo EQE SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-eqe-suv/mercedes_eqe_suv_07.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/mercedes-benz-eqe-suv-2617153",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/mercedes-benz-eqe-suv-2617153",
+      "note": "Fotografía oficial del modelo EQE SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-eqe-suv/mercedes_eqe_suv_08.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/mercedes-benz-eqe-suv-2617149",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/mercedes-benz-eqe-suv-2617149",
+      "note": "Fotografía oficial del modelo EQE SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    }
+  ],
+  "colors": [
+    {
+      "name": "Blanco polar",
+      "hex": "#F4F4EF"
+    },
+    {
+      "name": "Negro",
+      "hex": "#181A1B"
+    },
+    {
+      "name": "Azul sodalita metalizado",
+      "hex": "#263F59"
+    },
+    {
+      "name": "Marrón terciopelo metalizado",
+      "hex": "#6B5148"
+    },
+    {
+      "name": "Negro obsidiana metalizado",
+      "hex": "#202326"
+    },
+    {
+      "name": "Plata high-tech metalizado",
+      "hex": "#B4B8BC"
+    },
+    {
+      "name": "MANUFAKTUR rojo Patagonia",
+      "hex": "#9D2F37"
+    },
+    {
+      "name": "MANUFAKTUR blanco opalita bright",
+      "hex": "#EDECE6"
+    },
+    {
+      "name": "MANUFAKTUR gris alpino",
+      "hex": "#74787A"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/mercedes/eqe-suv/colores"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie al contado, IVA incluido.",
+    "source": "https://ev.guru/es-es/coches-electricos/mercedes-benz-eqe-suv/"
+  },
+  "sources": [
+    "https://www.mercedes-benz.es/passengercars/models/suv/eqe/overview.html",
+    "https://www.mercedes-benz.es/passengercars/models/electric.html",
+    "https://ev.guru/es-es/coches-electricos/mercedes-benz-eqe-suv/",
+    "https://www.carwow.es/mercedes/eqe-suv/colores",
+    "https://www.mercedes-benz.es/passengercars/services/warranty.html",
+    "https://www.carwow.es/mercedes/eqe-suv/caracteristicas-tecnicas"
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Mercedes-Benz%20EQE%20SUV%20prueba",
+      "thumb": "img/cars/mercedes-eqe-suv/mercedes_eqe_suv_01.webp"
+    }
+  ]
+},
+{
+  "brand": "Mercedes-Benz",
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Mercedes-Benz es una marca alemana de Mercedes-Benz Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "dataStatus": {
+    "status": "Gama y datos técnicos verificados.",
+    "checkedAt": "25/12/2026"
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "10 años / 250.000 km",
+    "capacity": "70 %"
+  },
+  "brandUrl": "https://www.mercedes-benz.es/passengercars/models/suv/eqs/overview.html",
+  "id": 230,
+  "model": "EQS SUV",
+  "type": "SUV 7 plazas",
+  "launchYear": 2022,
+  "seats": "5–7",
+  "priceMin": 139937,
+  "priceMax": 139937,
+  "priceText": "139.937 €",
+  "rangeText": "654 km",
+  "minRangeVal": 654,
+  "maxRangeVal": 654,
+  "batteryText": "118 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "360 CV",
+  "trunk": 645,
+  "frunkText": "No",
+  "weightKg": 2890,
+  "weightText": "2.890 kg (MOM)",
+  "acceleration": "6,2 s",
+  "dimensions": "5,125 × 1,959 × 1,742 m",
+  "charging": "200 kW CC · 10–80 % en 31 min",
+  "description": "El EQS SUV (X296) traslada el concepto de berlina de lujo eléctrica a una carrocería de cinco plazas con tercera fila opcional. En España permanece ofertado el EQS 450 4MATIC Edition, en fase de cierre de gama, con 118 kWh útiles y tracción integral. El maletero homologado de la configuración de cinco plazas es de 645 litros.",
+  "highlights": [
+    "654 km WLTP en configuración de referencia.",
+    "Cinco plazas de serie y tercera fila opcional para siete.",
+    "Suspensión neumática, dirección del eje trasero y sistema MBUX Hyperscreen según equipamiento.",
+    "118 kWh útiles y carga de 200 kW CC."
+  ],
+  "considerations": [
+    "Unidades de fin de serie; verificar disponibilidad y opción de siete plazas.",
+    "El maletero de 645 L corresponde a cinco plazas, no a las siete ocupadas.",
+    "Peso de 2.890 kg y longitud de más de cinco metros."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes largos",
+    "SUV de representación"
+  ],
+  "trims": [
+    {
+      "name": "450 4MATIC Edition",
+      "price": "139.937 €",
+      "priceValue": 139937,
+      "battery": "118 kWh útiles",
+      "batteryType": "NMC",
+      "power": "265 kW (360 CV)",
+      "range": "654 km WLTP",
+      "rangeValue": 654,
+      "weightKg": 2890,
+      "accel": "6,2 s",
+      "charging": "200 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 645,
+      "frunkText": "No",
+      "traction": "Tracción integral",
+      "source": "https://www.mercedes-benz.es/passengercars/models/suv/eqs/overview.html"
+    }
+  ],
+  "chargingInfo": {
+    "dcMax": "200 kW",
+    "acMax": "11 kW (22 opcional)",
+    "fastChargeText": "10–80 % en 31 min",
+    "connector": "CCS2",
+    "v2l": null
+  },
+  "technicalNotes": {
+    "availability": "Fin de serie en configurador oficial España consultado 21/12/2026; único 450 4MATIC Edition ofertado.",
+    "battery": "118 kWh útiles NMC; no confundir con 107,8 kWh de lanzamiento.",
+    "trunk": "645 L oficial con 5 plazas. Tercera fila opcional, volumen con 7 ocupadas no confirmado.",
+    "photos": "Fotografías oficiales del X296, muestra opciones de tercera fila."
+  },
+  "images": [
+    "img/cars/mercedes-eqs-suv/mercedes_eqs_suv_01.webp",
+    "img/cars/mercedes-eqs-suv/mercedes_eqs_suv_02.webp",
+    "img/cars/mercedes-eqs-suv/mercedes_eqs_suv_03.webp",
+    "img/cars/mercedes-eqs-suv/mercedes_eqs_suv_04.webp",
+    "img/cars/mercedes-eqs-suv/mercedes_eqs_suv_05.webp",
+    "img/cars/mercedes-eqs-suv/mercedes_eqs_suv_06.webp",
+    "img/cars/mercedes-eqs-suv/mercedes_eqs_suv_07.webp",
+    "img/cars/mercedes-eqs-suv/mercedes_eqs_suv_08.webp"
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483099",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483107",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483101",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483103",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483108",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483105",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483112",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483095"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-eqs-suv/mercedes_eqs_suv_01.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483099",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483099",
+      "note": "Fotografía oficial del modelo EQS SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-eqs-suv/mercedes_eqs_suv_02.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483107",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483107",
+      "note": "Fotografía oficial del modelo EQS SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-eqs-suv/mercedes_eqs_suv_03.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483101",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483101",
+      "note": "Fotografía oficial del modelo EQS SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-eqs-suv/mercedes_eqs_suv_04.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483103",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483103",
+      "note": "Fotografía oficial del modelo EQS SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-eqs-suv/mercedes_eqs_suv_05.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483108",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483108",
+      "note": "Fotografía oficial del modelo EQS SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-eqs-suv/mercedes_eqs_suv_06.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483105",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483105",
+      "note": "Fotografía oficial del modelo EQS SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-eqs-suv/mercedes_eqs_suv_07.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483112",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483112",
+      "note": "Fotografía oficial del modelo EQS SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-eqs-suv/mercedes_eqs_suv_08.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483095",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-benz-eqs-suv-2483095",
+      "note": "Fotografía oficial del modelo EQS SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    }
+  ],
+  "colors": [
+    {
+      "name": "Blanco polar",
+      "hex": "#F4F4EF"
+    },
+    {
+      "name": "Negro",
+      "hex": "#181A1B"
+    },
+    {
+      "name": "Azul sodalita metalizado",
+      "hex": "#263F59"
+    },
+    {
+      "name": "Marrón terciopelo metalizado",
+      "hex": "#6B5148"
+    },
+    {
+      "name": "Negro obsidiana metalizado",
+      "hex": "#202326"
+    },
+    {
+      "name": "Plata high-tech metalizado",
+      "hex": "#B4B8BC"
+    },
+    {
+      "name": "MANUFAKTUR rojo Patagonia",
+      "hex": "#9D2F37"
+    },
+    {
+      "name": "MANUFAKTUR blanco opalita bright",
+      "hex": "#EDECE6"
+    },
+    {
+      "name": "MANUFAKTUR gris alpino",
+      "hex": "#74787A"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/mercedes/eqs-suv/colores"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie al contado, IVA incluido.",
+    "source": "https://ev.guru/es-es/coches-electricos/mercedes-benz-eqs-suv/"
+  },
+  "sources": [
+    "https://www.mercedes-benz.es/passengercars/models/suv/eqs/overview.html",
+    "https://www.mercedes-benz.es/passengercars/models/electric.html",
+    "https://ev.guru/es-es/coches-electricos/mercedes-benz-eqs-suv/",
+    "https://www.carwow.es/mercedes/eqs-suv/colores",
+    "https://www.mercedes-benz.es/passengercars/services/warranty.html",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/eqs-suv/296/330178/"
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Mercedes-Benz%20EQS%20SUV%20prueba",
+      "thumb": "img/cars/mercedes-eqs-suv/mercedes_eqs_suv_01.webp"
+    }
+  ]
+},
+{
+  "brand": "Mercedes-Benz",
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Mercedes-Benz es una marca alemana de Mercedes-Benz Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "dataStatus": {
+    "status": "Gama y datos técnicos verificados.",
+    "checkedAt": "25/12/2026"
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "10 años / 250.000 km",
+    "capacity": "70 %"
+  },
+  "brandUrl": "https://www.mercedes-benz.es/passengercars/models/suv/maybach-eqs/overview.html",
+  "id": 231,
+  "model": "Maybach EQS 680 SUV",
+  "type": "SUV grande",
+  "launchYear": 2024,
+  "seats": 4,
+  "priceMin": 214617,
+  "priceMax": 214617,
+  "priceText": "214.617 €",
+  "rangeText": "609 km",
+  "minRangeVal": 609,
+  "maxRangeVal": 609,
+  "batteryText": "118 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "658 CV",
+  "trunk": 440,
+  "frunkText": "No",
+  "weightKg": 3075,
+  "weightText": "3.075 kg (MOM)",
+  "acceleration": "4,4 s",
+  "dimensions": "5,125 × 2,034 × 1,745 m",
+  "charging": "200 kW CC · 10–80 % en 31 min",
+  "description": "El Mercedes-Maybach EQS 680 SUV es la variante de representación de la gama EQS SUV. Prioriza el confort de los pasajeros traseros con cuatro plazas y asientos Executive individuales, tracción integral y 484 kW de potencia. Se mantiene una tarifa publicada en el catálogo español; la disponibilidad debe confirmarse por tratarse de una gama que está llegando al final de su producción.",
+  "highlights": [
+    "Habitáculo de cuatro plazas con asientos traseros First Class.",
+    "658 CV y aceleración de 0 a 100 km/h en 4,4 s.",
+    "Batería útil de 118 kWh y 609 km WLTP en ficha técnica española.",
+    "Carga CA de 22 kW y CC de 200 kW."
+  ],
+  "considerations": [
+    "Precio de tarifa superior a 214.000 € y disponibilidad limitada.",
+    "440 L de maletero, menos que el EQS SUV convencional.",
+    "Peso superior a tres toneladas y consumo homologado de 22,1 kWh/100 km."
+  ],
+  "idealFor": [
+    "SUV de representación",
+    "Viajes con chófer",
+    "Máximo confort trasero"
+  ],
+  "trims": [
+    {
+      "name": "680 4MATIC",
+      "price": "214.617 €",
+      "priceValue": 214617,
+      "battery": "118 kWh útiles",
+      "batteryType": "NMC",
+      "power": "484 kW (658 CV)",
+      "range": "609 km WLTP",
+      "rangeValue": 609,
+      "weightKg": 3075,
+      "accel": "4,4 s",
+      "charging": "200 kW CC / 22 kW CA",
+      "trunk": 440,
+      "frunkText": "No",
+      "traction": "Tracción integral",
+      "source": "https://www.mercedes-benz.es/passengercars/models/suv/maybach-eqs/overview.html"
+    }
+  ],
+  "chargingInfo": {
+    "dcMax": "200 kW",
+    "acMax": "22 kW",
+    "fastChargeText": "10–80 % en 31 min",
+    "connector": "CCS2",
+    "v2l": null
+  },
+  "technicalNotes": {
+    "availability": "PVP y configurador España listados 25/12/26; fin de comercialización en otros mercados, disponibilidad a confirmar.",
+    "battery": "118 kWh útiles en ficha española; NMC referencia ADAC/EVKX.",
+    "range": "609 km WLTP tabla técnica España, cabecera anuncia 608 km.",
+    "warranty": "10 años / 250.000 km y 70 % referencia del certificado EQS y ADAC.",
+    "colors": "Combinaciones bicolor identificadas específicamente como Maybach en paleta española.",
+    "photos": "Imágenes de lanzamiento oficiales del mismo modelo."
+  },
+  "images": [
+    "img/cars/mercedes-maybach-eqs-suv/mercedes_maybach_eqs_suv_01.webp",
+    "img/cars/mercedes-maybach-eqs-suv/mercedes_maybach_eqs_suv_02.webp",
+    "img/cars/mercedes-maybach-eqs-suv/mercedes_maybach_eqs_suv_03.webp",
+    "img/cars/mercedes-maybach-eqs-suv/mercedes_maybach_eqs_suv_04.webp",
+    "img/cars/mercedes-maybach-eqs-suv/mercedes_maybach_eqs_suv_05.webp",
+    "img/cars/mercedes-maybach-eqs-suv/mercedes_maybach_eqs_suv_06.webp",
+    "img/cars/mercedes-maybach-eqs-suv/mercedes_maybach_eqs_suv_07.webp",
+    "img/cars/mercedes-maybach-eqs-suv/mercedes_maybach_eqs_suv_08.webp"
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-maybach-eqs-suv00001-2750961",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/23c0135-004-2958769",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/23c0135-003-2958767",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-maybach-eqs-suv00007-2750967",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/23c0135-012-2958763",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-maybach-eqs-suv00008-2750965",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/23c0135-016-2958764",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/23c0135-001-2958768"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-maybach-eqs-suv/mercedes_maybach_eqs_suv_01.webp",
+      "author": "Mercedes-Benz AG - Global Communications Mercedes-Benz Cars & Vans",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-maybach-eqs-suv00001-2750961",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-maybach-eqs-suv00001-2750961",
+      "note": "Fotografía oficial del modelo Maybach EQS 680 SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-maybach-eqs-suv/mercedes_maybach_eqs_suv_02.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/23c0135-004-2958769",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/23c0135-004-2958769",
+      "note": "Fotografía oficial del modelo Maybach EQS 680 SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-maybach-eqs-suv/mercedes_maybach_eqs_suv_03.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/23c0135-003-2958767",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/23c0135-003-2958767",
+      "note": "Fotografía oficial del modelo Maybach EQS 680 SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-maybach-eqs-suv/mercedes_maybach_eqs_suv_04.webp",
+      "author": "Mercedes-Benz AG - Global Communications Mercedes-Benz Cars & Vans",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-maybach-eqs-suv00007-2750967",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-maybach-eqs-suv00007-2750967",
+      "note": "Fotografía oficial del modelo Maybach EQS 680 SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-maybach-eqs-suv/mercedes_maybach_eqs_suv_05.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/23c0135-012-2958763",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/23c0135-012-2958763",
+      "note": "Fotografía oficial del modelo Maybach EQS 680 SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-maybach-eqs-suv/mercedes_maybach_eqs_suv_06.webp",
+      "author": "Mercedes-Benz AG - Global Communications Mercedes-Benz Cars & Vans",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-maybach-eqs-suv00008-2750965",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-maybach-eqs-suv00008-2750965",
+      "note": "Fotografía oficial del modelo Maybach EQS 680 SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-maybach-eqs-suv/mercedes_maybach_eqs_suv_07.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/23c0135-016-2958764",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/23c0135-016-2958764",
+      "note": "Fotografía oficial del modelo Maybach EQS 680 SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    },
+    {
+      "path": "/img/cars/mercedes-maybach-eqs-suv/mercedes_maybach_eqs_suv_08.webp",
+      "author": "Mercedes-Benz AG – Communications & Marketing",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/23c0135-001-2958768",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/23c0135-001-2958768",
+      "note": "Fotografía oficial del modelo Maybach EQS 680 SUV. Redimensionada y convertida a WEBP sin recorte. Acabados de la gama."
+    }
+  ],
+  "colors": [
+    {
+      "name": "Marrón aterciopelado / Negro ónix",
+      "hex": "linear-gradient(#6B5148 0 50%, #181A1B 50% 100%)"
+    },
+    {
+      "name": "Negro obsidiana / Dorado Kalahari",
+      "hex": "linear-gradient(#202326 0 50%, #B09C72 50% 100%)"
+    },
+    {
+      "name": "Negro obsidiana / Plata Mojave",
+      "hex": "linear-gradient(#202326 0 50%, #B4A99B 50% 100%)"
+    },
+    {
+      "name": "Plata high-tech / Azul náutico",
+      "hex": "linear-gradient(#B4B8BC 0 50%, #243D60 50% 100%)"
+    },
+    {
+      "name": "Plata high-tech / Negro obsidiana",
+      "hex": "linear-gradient(#B4B8BC 0 50%, #202326 50% 100%)"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/mercedes/eqs-suv/colores"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie al contado, IVA incluido.",
+    "source": "https://www.mercedes-benz.es/passengercars/models/electric.html"
+  },
+  "sources": [
+    "https://www.mercedes-benz.es/passengercars/models/suv/maybach-eqs/overview.html",
+    "https://www.mercedes-benz.es/passengercars/models/electric.html",
+    "https://www.mercedes-benz.es/passengercars/models/electric.html",
+    "https://www.carwow.es/mercedes/eqs-suv/colores",
+    "https://www.mercedes-benz.es/passengercars/services/warranty.html",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/eqs-suv/296/332248/",
+    "https://evkx.net/models/mercedes/eqs_suv/eqs_680_suv/",
+    "https://movesfacil.com/vehicles/mercedes-benz-mercedes-maybach-eqs-suv"
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Mercedes-Benz%20Maybach%20EQS%20680%20SUV%20prueba",
+      "thumb": "img/cars/mercedes-maybach-eqs-suv/mercedes_maybach_eqs_suv_01.webp"
+    }
+  ]
+}
 ];
