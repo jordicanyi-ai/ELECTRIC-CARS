@@ -46055,4 +46055,465 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 210,
+  "brand": "Audi",
+  "model": "SQ6 SUV e-tron",
+  "type": "SUV",
+  "launchYear": 2024,
+  "brandInfo": {
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Audi es un fabricante alemán del Grupo Volkswagen.",
+    "logo": "img/brands/audi.svg"
+  },
+  "brandUrl": "https://www.audi.es/es/modelos/q6-e-tron/sq6-suv-e-tron/",
+  "priceMin": 94520,
+  "priceMax": 94520,
+  "priceText": "94.520 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa en España, IVA incluido, sin ayudas ni financiación."
+  },
+  "rangeText": "559–585 km WLTP",
+  "minRangeVal": 559,
+  "maxRangeVal": 585,
+  "batteryText": "94,9 kWh útiles (100 kWh brutos)",
+  "batteryType": "NMC",
+  "powerText": "489 CV (517 CV Launch Control)",
+  "trunk": 514,
+  "frunkText": "64 L (según equipamiento)",
+  "seats": 5,
+  "weightText": "2350 kg (sin conductor)",
+  "weightKg": 2350,
+  "acceleration": "4,3 s (Launch Control)",
+  "dimensions": "4,771 × 1,965 × 1,648–1,702 m",
+  "charging": "270 kW CC · 11 kW CA",
+  "chargingInfo": {
+    "dcMax": "270 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 21 min",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "description": "El Audi SQ6 SUV e-tron es la versión deportiva del Q6 SUV eléctrico. Sus dos motores desarrollan 489 CV y 517 CV en modo Launch Control, con tracción quattro y suspensión neumática adaptativa S. Combina una batería de 800 voltios con un maletero de 514 litros.",
+  "highlights": [
+    "Tracción quattro y suspensión neumática adaptativa S",
+    "489 CV, 517 CV en modo Launch Control",
+    "Cargador de 270 kW y arquitectura de 800 V",
+    "Maletero ampliable a 1517 L"
+  ],
+  "considerations": [
+    "Precio de acceso cercano a 100.000 €",
+    "Peso en vacío superior a 2.300 kg",
+    "Los 517 CV y los 4,3 s requieren Launch Control"
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Conducción deportiva",
+    "Uso familiar"
+  ],
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Rojo Soneira",
+      "hex": "#A3342E"
+    },
+    {
+      "name": "Gris Magnético",
+      "hex": "#606264"
+    },
+    {
+      "name": "Azul Ascari",
+      "hex": "#25486A"
+    },
+    {
+      "name": "Azul Plasma",
+      "hex": "#35485F"
+    },
+    {
+      "name": "Blanco Glaciar",
+      "hex": "#EEEFEF"
+    },
+    {
+      "name": "Gris Manhattan",
+      "hex": "#6D7373"
+    },
+    {
+      "name": "Negro Mito",
+      "hex": "#202125"
+    },
+    {
+      "name": "Gris Daytona",
+      "hex": "#56585D"
+    }
+  ],
+  "trims": [
+    {
+      "name": "SQ6 SUV quattro",
+      "price": "94.520 €",
+      "priceValue": 94520,
+      "battery": "94,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "489 CV (517 CV Launch Control)",
+      "range": "559–585 km WLTP",
+      "rangeValue": 585,
+      "accel": "4,3 s (Launch Control)",
+      "weightKg": 2350,
+      "charging": "270 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 514,
+      "frunkText": "64 L (según equipamiento)"
+    }
+  ],
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama y datos técnicos contrastados.",
+    "sources": [
+      "https://www.audi.es/es/modelos/q6-e-tron/sq6-suv-e-tron/",
+      "https://www.audi.es/es/modelos/q6-e-tron/sq6-suv-e-tron/diseno/",
+      "https://www.audi.es/es/modelos/q6-e-tron/sq6-suv-e-tron/autonomia-carga/",
+      "https://www.audi.es/es/modelos/q6-e-tron/dimensiones/",
+      "https://www.audi.es/es/electromovilidad/preguntas-frecuentes/autonomia/",
+      "https://www.audi.es/es/servicios-cliente/garantias/",
+      "https://www.audi.com/en/media-releases/high-performance-compact-and-intelligent-the-high-voltage-battery-for-the-premium-platform-electric-15926",
+      "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1378/file_en/9efdbf596bfbcfa27163943ad654e8bf7f337180/eTD-Audi-SQ6-SUV-e-tron-360kW_260305.pdf",
+      "https://www.km77.com/coches/audi/q6/2024/estandar/e-tron/sq6-e-tron/datos",
+      "https://www.km77.com/coches/audi/q6/2024/estandar/e-tron/sq6-e-tron/datos/equipamiento",
+      "https://www.audi-me.com/content/dam/nemo/me/brochures/en/sq6-e-tron.pdf"
+    ]
+  },
+  "technicalNotes": "PVP oficial Audi España; autonomía combinada WLTP española a 1 de junio de 2026. Potencia 360 kW normal y 380 kW Launch Control; aceleración normal 4,4 s. Peso mínimo sin conductor en ficha técnica; altura varía según suspensión. Frunk 64 L según equipamiento. Galería oficial Audi AG de la generación; cambios de volante y MMI MY26.",
+  "sources": [
+    "https://www.audi.es/es/modelos/q6-e-tron/sq6-suv-e-tron/",
+    "https://www.audi.es/es/modelos/q6-e-tron/sq6-suv-e-tron/diseno/",
+    "https://www.audi.es/es/modelos/q6-e-tron/sq6-suv-e-tron/autonomia-carga/",
+    "https://www.audi.es/es/modelos/q6-e-tron/dimensiones/",
+    "https://www.audi.es/es/electromovilidad/preguntas-frecuentes/autonomia/",
+    "https://www.audi.es/es/servicios-cliente/garantias/",
+    "https://www.audi.com/en/media-releases/high-performance-compact-and-intelligent-the-high-voltage-battery-for-the-premium-platform-electric-15926",
+    "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1378/file_en/9efdbf596bfbcfa27163943ad654e8bf7f337180/eTD-Audi-SQ6-SUV-e-tron-360kW_260305.pdf",
+    "https://www.km77.com/coches/audi/q6/2024/estandar/e-tron/sq6-e-tron/datos",
+    "https://www.km77.com/coches/audi/q6/2024/estandar/e-tron/sq6-e-tron/datos/equipamiento",
+    "https://www.audi-me.com/content/dam/nemo/me/brochures/en/sq6-e-tron.pdf"
+  ],
+  "images": [
+    "img/cars/audi-sq6-suv-e-tron/audi_sq6_suv_e_tron_01.webp",
+    "img/cars/audi-sq6-suv-e-tron/audi_sq6_suv_e_tron_02.webp",
+    "img/cars/audi-sq6-suv-e-tron/audi_sq6_suv_e_tron_03.webp",
+    "img/cars/audi-sq6-suv-e-tron/audi_sq6_suv_e_tron_04.webp",
+    "img/cars/audi-sq6-suv-e-tron/audi_sq6_suv_e_tron_05.webp",
+    "img/cars/audi-sq6-suv-e-tron/audi_sq6_suv_e_tron_06.webp",
+    "img/cars/audi-sq6-suv-e-tron/audi_sq6_suv_e_tron_07.webp",
+    "img/cars/audi-sq6-suv-e-tron/audi_sq6_suv_e_tron_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Audi SQ6 SUV e-tron — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Audi%20SQ6%20SUV%20e-tron%20prueba",
+      "thumb": "img/cars/audi-sq6-suv-e-tron/audi_sq6_suv_e_tron_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/audi-sq6-suv-e-tron/audi_sq6_suv_e_tron_01.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-sq6-e-tron-123427",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq6-e-tron-123427",
+      "note": "Audi SQ6 SUV e-tron · A241316 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-sq6-suv-e-tron/audi_sq6_suv_e_tron_02.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-sq6-e-tron-123423",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq6-e-tron-123423",
+      "note": "Audi SQ6 SUV e-tron · A241312 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-sq6-suv-e-tron/audi_sq6_suv_e_tron_03.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-sq6-e-tron-123426",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq6-e-tron-123426",
+      "note": "Audi SQ6 SUV e-tron · A241315 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-sq6-suv-e-tron/audi_sq6_suv_e_tron_04.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-sq6-e-tron-123492",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq6-e-tron-123492",
+      "note": "Audi SQ6 SUV e-tron · A241381 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-sq6-suv-e-tron/audi_sq6_suv_e_tron_05.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-sq6-e-tron-123410",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq6-e-tron-123410",
+      "note": "Audi SQ6 SUV e-tron · A241299 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-sq6-suv-e-tron/audi_sq6_suv_e_tron_06.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-sq6-e-tron-123412",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq6-e-tron-123412",
+      "note": "Audi SQ6 SUV e-tron · A241301 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-sq6-suv-e-tron/audi_sq6_suv_e_tron_07.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-sq6-e-tron-123415",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq6-e-tron-123415",
+      "note": "Audi SQ6 SUV e-tron · A241304 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-sq6-suv-e-tron/audi_sq6_suv_e_tron_08.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-sq6-e-tron-123445",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq6-e-tron-123445",
+      "note": "Audi SQ6 SUV e-tron · A241334 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    }
+  ]
+},
+{
+  "id": 211,
+  "brand": "Audi",
+  "model": "SQ6 Sportback e-tron",
+  "type": "SUV coupé",
+  "launchYear": 2024,
+  "brandInfo": {
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Audi es un fabricante alemán del Grupo Volkswagen.",
+    "logo": "img/brands/audi.svg"
+  },
+  "brandUrl": "https://www.audi.es/es/modelos/q6-e-tron/sq6-sportback-e-tron/",
+  "priceMin": 96960,
+  "priceMax": 96960,
+  "priceText": "96.960 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa en España, IVA incluido, sin ayudas ni financiación."
+  },
+  "rangeText": "578–599 km WLTP",
+  "minRangeVal": 578,
+  "maxRangeVal": 599,
+  "batteryText": "94,9 kWh útiles (100 kWh brutos)",
+  "batteryType": "NMC",
+  "powerText": "489 CV (517 CV Launch Control)",
+  "trunk": 499,
+  "frunkText": "64 L (según equipamiento)",
+  "seats": 5,
+  "weightText": "2350 kg (sin conductor)",
+  "weightKg": 2350,
+  "acceleration": "4,3 s (Launch Control)",
+  "dimensions": "4,771 × 1,965 × 1,611–1,665 m",
+  "charging": "270 kW CC · 11 kW CA",
+  "chargingInfo": {
+    "dcMax": "270 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 21 min",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "description": "El Audi SQ6 Sportback e-tron es la variante deportiva de techo descendente del Q6 eléctrico. Cuenta con dos motores, tracción quattro, suspensión neumática adaptativa S y 517 CV en modo Launch Control. Su batería de 800 voltios permite recargas rápidas y su maletero ofrece 499 litros.",
+  "highlights": [
+    "Tracción quattro y suspensión neumática adaptativa S",
+    "489 CV, 517 CV en modo Launch Control",
+    "Cargador de 270 kW y arquitectura de 800 V",
+    "Maletero ampliable a 1361 L"
+  ],
+  "considerations": [
+    "Precio de acceso cercano a 100.000 €",
+    "Peso en vacío superior a 2.300 kg",
+    "Los 517 CV y los 4,3 s requieren Launch Control"
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Conducción deportiva",
+    "Uso familiar"
+  ],
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Rojo Soneira",
+      "hex": "#A3342E"
+    },
+    {
+      "name": "Gris Magnético",
+      "hex": "#606264"
+    },
+    {
+      "name": "Azul Ascari",
+      "hex": "#25486A"
+    },
+    {
+      "name": "Azul Plasma",
+      "hex": "#35485F"
+    },
+    {
+      "name": "Blanco Glaciar",
+      "hex": "#EEEFEF"
+    },
+    {
+      "name": "Gris Manhattan",
+      "hex": "#6D7373"
+    },
+    {
+      "name": "Negro Mito",
+      "hex": "#202125"
+    },
+    {
+      "name": "Gris Daytona",
+      "hex": "#56585D"
+    }
+  ],
+  "trims": [
+    {
+      "name": "SQ6 Sportback quattro",
+      "price": "96.960 €",
+      "priceValue": 96960,
+      "battery": "94,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "489 CV (517 CV Launch Control)",
+      "range": "578–599 km WLTP",
+      "rangeValue": 599,
+      "accel": "4,3 s (Launch Control)",
+      "weightKg": 2350,
+      "charging": "270 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 499,
+      "frunkText": "64 L (según equipamiento)"
+    }
+  ],
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama y datos técnicos contrastados.",
+    "sources": [
+      "https://www.audi.es/es/modelos/q6-e-tron/sq6-sportback-e-tron/",
+      "https://www.audi.es/es/modelos/q6-e-tron/sq6-sportback-e-tron/diseno/",
+      "https://www.audi.es/es/modelos/q6-e-tron/sq6-sportback-e-tron/autonomia-carga/",
+      "https://www.audi.es/es/modelos/q6-e-tron/dimensiones/",
+      "https://www.audi.es/es/electromovilidad/preguntas-frecuentes/autonomia/",
+      "https://www.audi.es/es/servicios-cliente/garantias/",
+      "https://www.audi.com/en/media-releases/high-performance-compact-and-intelligent-the-high-voltage-battery-for-the-premium-platform-electric-15926",
+      "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1414/file_de/49a52bf1f5ccb711c5e43bd143f5aecc3ebfe56a/TD-Audi-SQ6-Sportback-e-tron-360kW_260202.pdf",
+      "https://www.km77.com/coches/audi/q6/2025/sportback/e-tron/sq6-sportback-e-tron-quattro/datos",
+      "https://www.km77.com/coches/audi/q6/2025/sportback/e-tron/sq6-sportback-e-tron-quattro/datos/equipamiento",
+      "https://www.audi-me.com/content/dam/nemo/me/brochures/en/sq6-e-tron.pdf"
+    ]
+  },
+  "technicalNotes": "PVP oficial Audi España; autonomía combinada WLTP española a 1 de junio de 2026. Potencia 360 kW normal y 380 kW Launch Control; aceleración normal 4,4 s. Peso mínimo sin conductor en ficha técnica; altura varía según suspensión. Frunk 64 L según equipamiento. Galería oficial Audi AG de la generación; cambios de volante y MMI MY26.",
+  "sources": [
+    "https://www.audi.es/es/modelos/q6-e-tron/sq6-sportback-e-tron/",
+    "https://www.audi.es/es/modelos/q6-e-tron/sq6-sportback-e-tron/diseno/",
+    "https://www.audi.es/es/modelos/q6-e-tron/sq6-sportback-e-tron/autonomia-carga/",
+    "https://www.audi.es/es/modelos/q6-e-tron/dimensiones/",
+    "https://www.audi.es/es/electromovilidad/preguntas-frecuentes/autonomia/",
+    "https://www.audi.es/es/servicios-cliente/garantias/",
+    "https://www.audi.com/en/media-releases/high-performance-compact-and-intelligent-the-high-voltage-battery-for-the-premium-platform-electric-15926",
+    "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1414/file_de/49a52bf1f5ccb711c5e43bd143f5aecc3ebfe56a/TD-Audi-SQ6-Sportback-e-tron-360kW_260202.pdf",
+    "https://www.km77.com/coches/audi/q6/2025/sportback/e-tron/sq6-sportback-e-tron-quattro/datos",
+    "https://www.km77.com/coches/audi/q6/2025/sportback/e-tron/sq6-sportback-e-tron-quattro/datos/equipamiento",
+    "https://www.audi-me.com/content/dam/nemo/me/brochures/en/sq6-e-tron.pdf"
+  ],
+  "images": [
+    "img/cars/audi-sq6-sportback-e-tron/audi_sq6_sportback_e_tron_01.webp",
+    "img/cars/audi-sq6-sportback-e-tron/audi_sq6_sportback_e_tron_02.webp",
+    "img/cars/audi-sq6-sportback-e-tron/audi_sq6_sportback_e_tron_03.webp",
+    "img/cars/audi-sq6-sportback-e-tron/audi_sq6_sportback_e_tron_04.webp",
+    "img/cars/audi-sq6-sportback-e-tron/audi_sq6_sportback_e_tron_05.webp",
+    "img/cars/audi-sq6-sportback-e-tron/audi_sq6_sportback_e_tron_06.webp",
+    "img/cars/audi-sq6-sportback-e-tron/audi_sq6_sportback_e_tron_07.webp",
+    "img/cars/audi-sq6-sportback-e-tron/audi_sq6_sportback_e_tron_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Audi SQ6 Sportback e-tron — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Audi%20SQ6%20Sportback%20e-tron%20prueba",
+      "thumb": "img/cars/audi-sq6-sportback-e-tron/audi_sq6_sportback_e_tron_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/audi-sq6-sportback-e-tron/audi_sq6_sportback_e_tron_01.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-sq6-sportback-e-tron-126453",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq6-sportback-e-tron-126453",
+      "note": "Audi SQ6 Sportback e-tron · A244301 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-sq6-sportback-e-tron/audi_sq6_sportback_e_tron_02.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-sq6-sportback-e-tron-126454",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq6-sportback-e-tron-126454",
+      "note": "Audi SQ6 Sportback e-tron · A244302 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-sq6-sportback-e-tron/audi_sq6_sportback_e_tron_03.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-sq6-sportback-e-tron-126451",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq6-sportback-e-tron-126451",
+      "note": "Audi SQ6 Sportback e-tron · A244299 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-sq6-sportback-e-tron/audi_sq6_sportback_e_tron_04.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-sq6-sportback-e-tron-126441",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq6-sportback-e-tron-126441",
+      "note": "Audi SQ6 Sportback e-tron · A244289 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-sq6-sportback-e-tron/audi_sq6_sportback_e_tron_05.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-sq6-sportback-e-tron-126443",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq6-sportback-e-tron-126443",
+      "note": "Audi SQ6 Sportback e-tron · A244291 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-sq6-sportback-e-tron/audi_sq6_sportback_e_tron_06.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-sq6-sportback-e-tron-126445",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq6-sportback-e-tron-126445",
+      "note": "Audi SQ6 Sportback e-tron · A244293 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-sq6-sportback-e-tron/audi_sq6_sportback_e_tron_07.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-sq6-sportback-e-tron-126447",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq6-sportback-e-tron-126447",
+      "note": "Audi SQ6 Sportback e-tron · A244295 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-sq6-sportback-e-tron/audi_sq6_sportback_e_tron_08.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-sq6-sportback-e-tron-127998",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq6-sportback-e-tron-127998",
+      "note": "Audi SQ6 Sportback e-tron · A250894 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    }
+  ]
+}
 ];
