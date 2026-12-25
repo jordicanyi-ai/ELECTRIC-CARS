@@ -38581,4 +38581,235 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 183,
+  "brand": "GWM",
+  "model": "ORA 5 EV",
+  "type": "SUV",
+  "launchYear": 2026,
+  "brandInfo": {
+    "logo": "img/brands/gwm.png",
+    "group": "Great Wall Motor",
+    "relation": "ORA, Haval, Wey, Tank y Poer",
+    "note": "Fabricante chino fundado en 1990 en Baoding. ORA es su línea de vehículos eléctricos."
+  },
+  "priceMin": 34950,
+  "priceMax": 37500,
+  "priceText": "34.950–37.500 € (ref. PVP)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Referencia de PVP con IVA, sin descuentos, financiación ni ayudas."
+  },
+  "rangeText": "435 km",
+  "minRangeVal": 435,
+  "maxRangeVal": 435,
+  "batteryText": "58,3 kWh",
+  "batteryType": "LFP",
+  "powerText": "204 CV",
+  "trunk": 422,
+  "trunkText": "422 L",
+  "frunkText": "No",
+  "seats": 5,
+  "acceleration": "7,7 s",
+  "dimensions": "4,471 × 1,833 × 1,641 m",
+  "charging": "120 kW CC · 11 kW CA",
+  "weightText": "1.760 kg",
+  "weightKg": 1760,
+  "description": "El GWM ORA 5 EV es un SUV compacto de cinco plazas con motor delantero de 204 CV y batería LFP de 58,3 kWh. Comparte carrocería con las versiones híbrida y de gasolina, pero esta ficha corresponde únicamente a la variante 100 % eléctrica.",
+  "highlights": [
+    "435 km de autonomía homologada WLTP.",
+    "Batería LFP y carga bidireccional V2L.",
+    "Garantía del vehículo de 7 años y de la batería de 8 años.",
+    "Maletero de 422 litros."
+  ],
+  "considerations": [
+    "Carga rápida de 120 kW.",
+    "No dispone de maletero delantero.",
+    "Una única capacidad de batería y tracción delantera."
+  ],
+  "idealFor": [
+    "Familias",
+    "Uso diario",
+    "Trayectos interurbanos"
+  ],
+  "chargingInfo": {
+    "dcMax": "120 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 30 min",
+    "connector": "CCS2"
+  },
+  "warranty": {
+    "vehicle": "7 años / 150.000 km (3 primeros años sin límite de km)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "72 % mínimo"
+  },
+  "colors": [
+    {
+      "name": "Verde Amazonia",
+      "hex": "#3C5C48"
+    },
+    {
+      "name": "Negro Cervino",
+      "hex": "#222529"
+    },
+    {
+      "name": "Gris Atlas",
+      "hex": "#74797B"
+    },
+    {
+      "name": "Gris Etna Mate",
+      "hex": "#7C8585"
+    },
+    {
+      "name": "Blanco Montblanc",
+      "hex": "#F3F4F2"
+    },
+    {
+      "name": "Blanco Sahara",
+      "hex": "#E0DAD0"
+    },
+    {
+      "name": "Azul Caribe",
+      "hex": "#587A8C"
+    }
+  ],
+  "colorAvailability": {
+    "note": "Según versión y disponibilidad."
+  },
+  "trims": [
+    {
+      "name": "Explore",
+      "price": "34.950 €",
+      "priceValue": 34950,
+      "battery": "58,3 kWh",
+      "batteryType": "LFP",
+      "power": "204 CV (150 kW)",
+      "range": "435 km WLTP",
+      "rangeValue": 435,
+      "accel": "7,7 s",
+      "weightKg": 1760,
+      "weightText": "1.760 kg",
+      "trunk": 422,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "120 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Advance",
+      "price": "37.500 €",
+      "priceValue": 37500,
+      "battery": "58,3 kWh",
+      "batteryType": "LFP",
+      "power": "204 CV (150 kW)",
+      "range": "435 km WLTP",
+      "rangeValue": 435,
+      "accel": "7,7 s",
+      "weightKg": 1760,
+      "weightText": "1.760 kg",
+      "trunk": 422,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "120 kW CC / 11 kW CA"
+    }
+  ],
+  "brandUrl": "https://www.gwm-eu.com/es/models/ora-5",
+  "dataStatus": {
+    "status": "GWM ORA 5 BEV: ficha ES noviembre 2026 58,3 LFP, 150kW/204CV (no 164 kW errata encabezado km77), 435 WLTP, 120 DC/11 AC, 10–80 30min, 7,7s. Tarifas ES Explore septiembre 34950 sin descuento, Advance noviembre 37500 antes de descuento 5725; sin mezclar gasolina/HEV. Peso 1760, 422 L, 4471×1833×1641 mm. Manual garantía español p8/9 confirma umbral 72% durante 8a160k; garantía vehículo 7a150k primeros 3 sin límite. Colores ES modelo. Fotos prensa GWM Brasil ORA 5 BEV 58,3 LHD mismo modelo, equipamiento/acabados pueden variar por mercado; no imágenes HEV.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://www.gwm-eu.com/es/models/ora-5",
+    "https://www.gwm-eu.com/content/dam/gwm/pages/eu/es/models/ora-5/CATALOGO%20ORA%205%2027.11.pdf",
+    "https://www.gwm-eu.com/content/dam/gwm/pages/eu/es/service/user-manual/ora-bev-es-warranty.pdf",
+    "https://www.km77.com/coches/gwm/ora-5/2026/estandar/bev/ora-5-bev/datos",
+    "https://www.km77.com/coches/gwm/ora-5/2026/estandar/bev/ora-5-ev-164-kw-204-cv-advance/datos",
+    "https://presse.gwm-motor.de/3335/bald-auch-vollelektrisch-der-gwm-ora-5-suv-startet-als-bev-ab-32-990-euro-uvp/",
+    "https://www.gwmmotors.com.br/pt/media-center/modelos/ora-5"
+  ],
+  "images": [
+    "img/cars/gwm-ora-5/gwm_ora_5_01.webp",
+    "img/cars/gwm-ora-5/gwm_ora_5_02.webp",
+    "img/cars/gwm-ora-5/gwm_ora_5_03.webp",
+    "img/cars/gwm-ora-5/gwm_ora_5_04.webp",
+    "img/cars/gwm-ora-5/gwm_ora_5_05.webp",
+    "img/cars/gwm-ora-5/gwm_ora_5_06.webp",
+    "img/cars/gwm-ora-5/gwm_ora_5_07.webp",
+    "img/cars/gwm-ora-5/gwm_ora_5_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "GWM ORA 5 EV: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=GWM+ORA+5+EV+prueba",
+      "thumb": "img/cars/gwm-ora-5/gwm_ora_5_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/gwm-ora-5/gwm_ora_5_01.webp",
+      "source": "https://www.gwmmotors.com.br/content/dam/gwm/pages/br/pt/media-center/modelos/ora-5/dinamicas/altaora5-1.jpg",
+      "author": "© GWM Brasil",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://www.gwmmotors.com.br/pt/media-center/modelos/ora-5",
+      "note": "Tres cuartos delantero. ORA 5 BEV de prensa, equipamiento según mercado. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/gwm-ora-5/gwm_ora_5_02.webp",
+      "source": "https://www.gwmmotors.com.br/content/dam/gwm/pages/br/pt/media-center/modelos/ora-5/externas/altaora5-8.jpg",
+      "author": "© GWM Brasil",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://www.gwmmotors.com.br/pt/media-center/modelos/ora-5",
+      "note": "Perfil lateral. ORA 5 BEV de prensa, equipamiento según mercado. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/gwm-ora-5/gwm_ora_5_03.webp",
+      "source": "https://www.gwmmotors.com.br/content/dam/gwm/pages/br/pt/media-center/modelos/ora-5/externas/altaora5-15.jpg",
+      "author": "© GWM Brasil",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://www.gwmmotors.com.br/pt/media-center/modelos/ora-5",
+      "note": "Tres cuartos trasero. ORA 5 BEV de prensa, equipamiento según mercado. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/gwm-ora-5/gwm_ora_5_04.webp",
+      "source": "https://www.gwmmotors.com.br/content/dam/gwm/pages/br/pt/media-center/modelos/ora-5/internas/ora5-alta-13.jpg",
+      "author": "© GWM Brasil",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://www.gwmmotors.com.br/pt/media-center/modelos/ora-5",
+      "note": "Puesto de conducción. ORA 5 BEV de prensa, equipamiento según mercado. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/gwm-ora-5/gwm_ora_5_05.webp",
+      "source": "https://www.gwmmotors.com.br/content/dam/gwm/pages/br/pt/media-center/modelos/ora-5/internas/ora5-alta-21.jpg",
+      "author": "© GWM Brasil",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://www.gwmmotors.com.br/pt/media-center/modelos/ora-5",
+      "note": "Asientos delanteros. ORA 5 BEV de prensa, equipamiento según mercado. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/gwm-ora-5/gwm_ora_5_06.webp",
+      "source": "https://www.gwmmotors.com.br/content/dam/gwm/pages/br/pt/media-center/modelos/ora-5/internas/ora5-alta-25.jpg",
+      "author": "© GWM Brasil",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://www.gwmmotors.com.br/pt/media-center/modelos/ora-5",
+      "note": "Plazas traseras. ORA 5 BEV de prensa, equipamiento según mercado. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/gwm-ora-5/gwm_ora_5_07.webp",
+      "source": "https://www.gwmmotors.com.br/content/dam/gwm/pages/br/pt/media-center/modelos/ora-5/internas/internas-novas/alta-interna-18.jpg",
+      "author": "© GWM Brasil",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://www.gwmmotors.com.br/pt/media-center/modelos/ora-5",
+      "note": "Maletero. ORA 5 BEV de prensa, equipamiento según mercado. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/gwm-ora-5/gwm_ora_5_08.webp",
+      "source": "https://www.gwmmotors.com.br/content/dam/gwm/pages/br/pt/media-center/modelos/ora-5/externas/altaora5-10.jpg",
+      "author": "© GWM Brasil",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://www.gwmmotors.com.br/pt/media-center/modelos/ora-5",
+      "note": "Vista exterior. ORA 5 BEV de prensa, equipamiento según mercado. Convertida a WebP sin recortes."
+    }
+  ]
+}
 ];
