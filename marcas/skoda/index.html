@@ -43,7 +43,7 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
 <div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Chequia</strong></div><div class="brand-fact"><small>Fundación</small><strong>1895</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>Škoda, Inc.</strong></div></div>
 <section class="brand-section"><h2>Sobre Škoda</h2><p>Škoda es un fabricante histórico de Europa Central, conocido por sus vehículos prácticos y soluciones de espacio. Su gama eléctrica incluye modelos de la familia Enyaq.</p><h2>Grupo y alianzas</h2><p>Forma parte de Volkswagen Group y comparte plataformas eléctricas con otras marcas del grupo.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de Škoda</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de Škoda" loading="lazy" src="/comparador/?marca=%C5%A0koda&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=Škoda">Ver y comparar todos los Škoda</a></section></main>
-<script src="/data/cars.js?v=20261224-enyaq"></script><script>
+<script src="/data/cars.js?v=20261225-skoda-peaq"></script><script>
 const name="Škoda";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";

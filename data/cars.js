@@ -43799,4 +43799,403 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 203,
+  "brand": "Škoda",
+  "model": "Peaq",
+  "type": "SUV",
+  "launchYear": 2026,
+  "brandInfo": {
+    "logo": "img/brands/skoda.svg",
+    "group": "Grupo Volkswagen",
+    "relation": "Marca del grupo",
+    "note": "Škoda es un fabricante de automóviles de origen checo perteneciente al Grupo Volkswagen."
+  },
+  "brandUrl": "https://www.skoda.es/modelos/peaq/peaq",
+  "priceMin": 54550,
+  "priceMax": 62950,
+  "priceText": "54.550–62.950 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa, IVA incluido, sin ayudas, descuentos ni financiación."
+  },
+  "rangeText": "523–646 km WLTP",
+  "minRangeVal": 523,
+  "maxRangeVal": 646,
+  "batteryText": "86 kWh útiles (91 kWh brutos)",
+  "batteryType": "NMC",
+  "powerText": "286–299 CV",
+  "trunk": 299,
+  "trunkText": "299 L (7 plazas) / 935 L (5 plazas); 890 L con tercera fila abatida",
+  "frunkText": "37 L",
+  "seats": "5–7",
+  "weightText": "2.234–2.454 kg (sin conductor, según versión)",
+  "weightKg": 2234,
+  "acceleration": "6,7–7,1 s",
+  "dimensions": "4,874 × 1,867 × 1,664 m",
+  "charging": "199 kW CC · 11 kW CA",
+  "chargingInfo": {
+    "dcMax": "199 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 28 min",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "description": "El Škoda Peaq es el SUV eléctrico de mayor tamaño de la marca, disponible en configuraciones de cinco o siete plazas. La gama española cuenta con dos motorizaciones de 286 y 299 CV, una batería de 86 kWh útiles y acabados Selection y Sportline. Ofrece tracción trasera o total, una pantalla central vertical de 13,6 pulgadas y tres mandos físicos configurables.",
+  "highlights": [
+    "Hasta siete plazas y 890 L de maletero con la tercera fila abatida",
+    "Autonomía homologada de 523–646 km WLTP",
+    "Carga rápida de 199 kW, del 10 al 80 % en 28 minutos",
+    "Capacidad de remolque de 1.800 kg o 2.000 kg según tracción"
+  ],
+  "considerations": [
+    "Longitud de 4,87 metros, poco práctica en espacios reducidos",
+    "La tercera fila reduce el maletero a 299 L",
+    "La tracción total y las llantas grandes reducen la autonomía"
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes largos",
+    "Remolque"
+  ],
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Gris Steel",
+      "hex": "#879099"
+    },
+    {
+      "name": "Verde Olivo",
+      "hex": "#6B715B"
+    },
+    {
+      "name": "Gris Graphite",
+      "hex": "#54575C"
+    },
+    {
+      "name": "Blanco Luna",
+      "hex": "#F0EFEC"
+    },
+    {
+      "name": "Negro Mágico",
+      "hex": "#202124"
+    },
+    {
+      "name": "Plata Smokey Diamond",
+      "hex": "#B3B7B6"
+    },
+    {
+      "name": "Beige Rosewood",
+      "hex": "#A58C78"
+    },
+    {
+      "name": "Azul Race",
+      "hex": "#194F9A"
+    },
+    {
+      "name": "Gris Steel / techo negro",
+      "hex": "#879099",
+      "secondaryHex": "#202124"
+    },
+    {
+      "name": "Verde Olivo / techo negro",
+      "hex": "#6B715B",
+      "secondaryHex": "#202124"
+    },
+    {
+      "name": "Gris Graphite / techo negro",
+      "hex": "#54575C",
+      "secondaryHex": "#202124"
+    },
+    {
+      "name": "Blanco Luna / techo negro",
+      "hex": "#F0EFEC",
+      "secondaryHex": "#202124"
+    },
+    {
+      "name": "Plata Smokey Diamond / techo negro",
+      "hex": "#B3B7B6",
+      "secondaryHex": "#202124"
+    },
+    {
+      "name": "Beige Rosewood / techo negro",
+      "hex": "#A58C78",
+      "secondaryHex": "#202124"
+    },
+    {
+      "name": "Azul Race / techo negro",
+      "hex": "#194F9A",
+      "secondaryHex": "#202124"
+    }
+  ],
+  "trims": [
+    {
+      "name": "90 Selection · 5 plazas",
+      "price": "54.550 €",
+      "priceValue": 54550,
+      "battery": "86 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV",
+      "range": "646 km WLTP",
+      "rangeValue": 646,
+      "accel": "7,1 s",
+      "weightKg": 2242,
+      "charging": "199 kW CC / 11 kW CA",
+      "trunk": 935,
+      "frunkText": "37 L",
+      "seats": 5,
+      "traction": "Trasera",
+      "source": "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90-selection/datos"
+    },
+    {
+      "name": "90 Selection · 7 plazas",
+      "price": "55.050 €",
+      "priceValue": 55050,
+      "battery": "86 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV",
+      "range": "638 km WLTP",
+      "rangeValue": 638,
+      "accel": "7,1 s",
+      "weightKg": 2267,
+      "charging": "199 kW CC / 11 kW CA",
+      "trunk": 299,
+      "frunkText": "37 L",
+      "seats": 7,
+      "traction": "Trasera",
+      "source": "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90-selection-7-plazas/datos"
+    },
+    {
+      "name": "90x Selection · 5 plazas",
+      "price": "58.050 €",
+      "priceValue": 58050,
+      "battery": "86 kWh útiles",
+      "batteryType": "NMC",
+      "power": "299 CV",
+      "range": "612 km WLTP",
+      "rangeValue": 612,
+      "accel": "6,7 s",
+      "weightKg": 2315,
+      "charging": "199 kW CC / 11 kW CA",
+      "trunk": 935,
+      "frunkText": "37 L",
+      "seats": 5,
+      "traction": "Total",
+      "source": "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90x-selection/datos"
+    },
+    {
+      "name": "90x Selection · 7 plazas",
+      "price": "58.550 €",
+      "priceValue": 58550,
+      "battery": "86 kWh útiles",
+      "batteryType": "NMC",
+      "power": "299 CV",
+      "range": "602 km WLTP",
+      "rangeValue": 602,
+      "accel": "6,8 s",
+      "weightKg": 2340,
+      "charging": "199 kW CC / 11 kW CA",
+      "trunk": 299,
+      "frunkText": "37 L",
+      "seats": 7,
+      "traction": "Total",
+      "source": "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90x-selection-7-plazas/datos"
+    },
+    {
+      "name": "90 Sportline · 5 plazas",
+      "price": "58.950 €",
+      "priceValue": 58950,
+      "battery": "86 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV",
+      "range": "637 km WLTP",
+      "rangeValue": 637,
+      "accel": "7,1 s",
+      "weightKg": 2257,
+      "charging": "199 kW CC / 11 kW CA",
+      "trunk": 935,
+      "frunkText": "37 L",
+      "seats": 5,
+      "traction": "Trasera",
+      "source": "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90-sportline/datos"
+    },
+    {
+      "name": "90 Sportline · 7 plazas",
+      "price": "59.450 €",
+      "priceValue": 59450,
+      "battery": "86 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV",
+      "range": "629 km WLTP",
+      "rangeValue": 629,
+      "accel": "7,1 s",
+      "weightKg": 2282,
+      "charging": "199 kW CC / 11 kW CA",
+      "trunk": 299,
+      "frunkText": "37 L",
+      "seats": 7,
+      "traction": "Trasera",
+      "source": "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90-sportline-7-plazas/datos"
+    },
+    {
+      "name": "90x Sportline · 5 plazas",
+      "price": "62.450 €",
+      "priceValue": 62450,
+      "battery": "86 kWh útiles",
+      "batteryType": "NMC",
+      "power": "299 CV",
+      "range": "605 km WLTP",
+      "rangeValue": 605,
+      "accel": "6,7 s",
+      "weightKg": 2330,
+      "charging": "199 kW CC / 11 kW CA",
+      "trunk": 935,
+      "frunkText": "37 L",
+      "seats": 5,
+      "traction": "Total",
+      "source": "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90x-sportline/datos"
+    },
+    {
+      "name": "90x Sportline · 7 plazas",
+      "price": "62.950 €",
+      "priceValue": 62950,
+      "battery": "86 kWh útiles",
+      "batteryType": "NMC",
+      "power": "299 CV",
+      "range": "595 km WLTP",
+      "rangeValue": 595,
+      "accel": "6,8 s",
+      "weightKg": 2355,
+      "charging": "199 kW CC / 11 kW CA",
+      "trunk": 299,
+      "frunkText": "37 L",
+      "seats": 7,
+      "traction": "Total",
+      "source": "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90x-sportline-7-plazas/datos"
+    }
+  ],
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama y datos técnicos contrastados.",
+    "sources": [
+      "https://www.skoda.es/_doc/7f293d69-8c57-4aff-8d3b-72bf938f0c2b",
+      "https://www.skoda.es/modelos/peaq/peaq",
+      "https://exclusive.vwgroupretail.es/coches/nuevos/skoda/peaq/todoterreno-5-puertas/2026/",
+      "https://cdn.skoda-storyboard.com/2026/06/TD-Peaq-en_e91c3f5f.pdf",
+      "https://www.skoda.es/electricos_hibridos/actualizacion-software-carga",
+      "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90-selection/datos",
+      "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90-selection-7-plazas/datos",
+      "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90x-selection/datos",
+      "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90x-selection-7-plazas/datos",
+      "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90-sportline/datos",
+      "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90-sportline-7-plazas/datos",
+      "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90x-sportline/datos",
+      "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90x-sportline-7-plazas/datos"
+    ]
+  },
+  "technicalNotes": "Tarifa sin descuentos calculada sumando precio publicado con descuento y descuento oficial (IVA incluido); se redondea según tarifa nominal de km77, el concesionario oficial presenta diferencias de 1–2 €. Rango completo de catálogo español 550–646/523–612 km WLTP, autonomía de cada versión con ruedas de serie según km77. Peso por acabado de km77 restando 75 kg al peso con conductor; intervalo general de catálogo oficial ya sin conductor. Ocho colores de catálogo español de octubre 2026; techo negro opcional Sportline. La versión internacional 60 no se incluye en gama española.",
+  "sources": [
+    "https://www.skoda.es/_doc/7f293d69-8c57-4aff-8d3b-72bf938f0c2b",
+    "https://www.skoda.es/modelos/peaq/peaq",
+    "https://exclusive.vwgroupretail.es/coches/nuevos/skoda/peaq/todoterreno-5-puertas/2026/",
+    "https://cdn.skoda-storyboard.com/2026/06/TD-Peaq-en_e91c3f5f.pdf",
+    "https://www.skoda.es/electricos_hibridos/actualizacion-software-carga",
+    "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90-selection/datos",
+    "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90-selection-7-plazas/datos",
+    "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90x-selection/datos",
+    "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90x-selection-7-plazas/datos",
+    "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90-sportline/datos",
+    "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90-sportline-7-plazas/datos",
+    "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90x-sportline/datos",
+    "https://www.km77.com/coches/skoda/peaq/2027/estandar/estandar/peaq-90x-sportline-7-plazas/datos"
+  ],
+  "images": [
+    "img/cars/skoda-peaq/skoda_peaq_01.webp",
+    "img/cars/skoda-peaq/skoda_peaq_02.webp",
+    "img/cars/skoda-peaq/skoda_peaq_03.webp",
+    "img/cars/skoda-peaq/skoda_peaq_04.webp",
+    "img/cars/skoda-peaq/skoda_peaq_05.webp",
+    "img/cars/skoda-peaq/skoda_peaq_06.webp",
+    "img/cars/skoda-peaq/skoda_peaq_07.webp",
+    "img/cars/skoda-peaq/skoda_peaq_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Škoda Peaq — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Skoda+Peaq+prueba",
+      "thumb": "img/cars/skoda-peaq/skoda_peaq_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/skoda-peaq/skoda_peaq_01.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Peaq_Sindelfingen_2026_IMG_8235.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Škoda_Peaq_Sindelfingen_2026_IMG_8235.jpg · conversión a WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/skoda-peaq/skoda_peaq_02.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_Skoda_Peaq_(16).jpg",
+      "author": "Ssu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "2026_Skoda_Peaq_(16).jpg · conversión a WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/skoda-peaq/skoda_peaq_03.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_Skoda_Peaq_(20).jpg",
+      "author": "Ssu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "2026_Skoda_Peaq_(20).jpg · conversión a WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/skoda-peaq/skoda_peaq_04.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_Skoda_Peaq_(5).jpg",
+      "author": "Ssu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "2026_Skoda_Peaq_(5).jpg · conversión a WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/skoda-peaq/skoda_peaq_05.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_Skoda_Peaq_(7).jpg",
+      "author": "Ssu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "2026_Skoda_Peaq_(7).jpg · conversión a WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/skoda-peaq/skoda_peaq_06.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_Skoda_Peaq_(21).jpg",
+      "author": "Ssu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "2026_Skoda_Peaq_(21).jpg · conversión a WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/skoda-peaq/skoda_peaq_07.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_Skoda_Peaq_(18).jpg",
+      "author": "Ssu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "2026_Skoda_Peaq_(18).jpg · conversión a WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/skoda-peaq/skoda_peaq_08.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Skoda_Peaq%2C_Auto_2026%2C_Zurich_(20261104-P1099091).jpg",
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Skoda_Peaq,_Auto_2026,_Zurich_(20261104-P1099091).jpg · conversión a WEBP y reducción de tamaño sin recorte."
+    }
+  ]
+}
 ];
