@@ -37050,4 +37050,218 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 177,
+  "brand": "Maxus",
+  "model": "eTerron 9",
+  "type": "Pick-up",
+  "launchYear": 2025,
+  "brandInfo": {
+    "logo": "img/brands/maxus.png",
+    "group": "SAIC Motor",
+    "relation": "MG, Roewe e IM Motors",
+    "note": "Marca china de vehículos comerciales de SAIC, fundada en 2011; heredera de la histórica firma británica LDV."
+  },
+  "priceMin": 71450,
+  "priceMax": 71450,
+  "priceText": "71.450 € (ref. PVP)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Referencia de PVP al contado, IVA incluido, antes de descuentos."
+  },
+  "rangeText": "430 km",
+  "minRangeVal": 430,
+  "maxRangeVal": 430,
+  "batteryText": "102,2 kWh",
+  "batteryType": "LFP",
+  "powerText": "442 CV",
+  "trunk": null,
+  "trunkText": "Caja abierta",
+  "cargoVolumeLitres": "Caja abierta",
+  "cargoLengthMm": 1561,
+  "payloadKgMax": 620,
+  "frunkText": "236 L",
+  "seats": 5,
+  "acceleration": "5,8 s",
+  "dimensions": "5,500 × 1,997 × 1,874 m",
+  "charging": "115 kW CC · 11 kW CA",
+  "weightText": "2.880 kg",
+  "weightKg": 2880,
+  "description": "El Maxus eTerron 9 es un pick-up eléctrico de doble cabina con cinco plazas y tracción total. Combina una batería LFP de 102,2 kWh y dos motores de 442 CV de potencia conjunta, con caja de carga abierta y un maletero delantero de 236 litros. En España se comercializa en acabado Premium 4WD.",
+  "highlights": [
+    "Capacidad de remolque de 3.500 kg con freno.",
+    "430 km WLTP y tracción integral.",
+    "Suspensión neumática, asientos delanteros ventilados y con masaje.",
+    "Maletero delantero de 236 L y función V2L."
+  ],
+  "considerations": [
+    "Carga útil de 620 kg.",
+    "5,5 metros de longitud y casi 2,9 toneladas en vacío.",
+    "La caja de carga abierta no tiene volumen de maletero cerrado."
+  ],
+  "idealFor": [
+    "Profesionales",
+    "Uso rural",
+    "Remolque",
+    "Viajes y ocio"
+  ],
+  "chargingInfo": {
+    "dcMax": "115 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "20–80 % en 42 min",
+    "connector": "CCS2"
+  },
+  "warranty": {
+    "vehicle": "5 años / 160.000 km",
+    "battery": "8 años / 200.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "colors": [
+    {
+      "name": "Metal Black",
+      "hex": "#20242A"
+    },
+    {
+      "name": "Pearl Lustre White",
+      "hex": "#F0F0EB"
+    },
+    {
+      "name": "Desert Yellow",
+      "hex": "#C5B384"
+    },
+    {
+      "name": "Concrete Grey",
+      "hex": "#919BA0"
+    },
+    {
+      "name": "Spruce Green",
+      "hex": "#37656A"
+    }
+  ],
+  "colorAvailability": {
+    "note": "Paleta europea de referencia; disponibilidad exacta en España según concesionario."
+  },
+  "trims": [
+    {
+      "name": "Premium 4WD AT 102,2 kWh",
+      "price": "71.450 €",
+      "priceValue": 71450,
+      "battery": "102,2 kWh (98,4 útiles)",
+      "batteryType": "LFP",
+      "power": "442 CV (325 kW)",
+      "range": "430 km WLTP",
+      "rangeValue": 430,
+      "accel": "5,8 s",
+      "weightText": "2.880 kg",
+      "weightKg": 2880,
+      "cargoVolumeLitres": "Caja abierta",
+      "payloadKg": 620,
+      "frunkText": "236 L",
+      "seats": 5,
+      "charging": "115 kW CC / 11 kW CA"
+    }
+  ],
+  "brandUrl": "https://www.maxus-automotive.es/",
+  "dataStatus": {
+    "status": "PVP de referencia 71.450 € IVA incluido MY26 concesionario oficial Car Store Grup, también Carnovo; Motor.es 70.639 € sin transporte. No incluir campaña oficial 47.871 € franco fábrica sin IVA/transporte para autónomos y pymes hasta 31/12/2026. Ficha ES Premium 102,2/98,4 kWh, 430 WLTP, 2880 kg vacío (2955 con conductor), 620 kg útil, caja 1561×1500×535 mm, 115 CC/11 CA 42 min 20–80. Aceleración 5,8 s de catálogo europeo 2026 y fabricante global (ficha ES 2024 daba 5 s). 236L frunk corroborado por fabricante Europa y km77. Garantía oficial España 5a160k/8a200k/70%. Colores catálogo EU sep 2026, disponibilidad exacta ES pendiente. Fotos prensa Astara Maxus Suiza.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://www.maxus-automotive.es/eterron-9",
+    "https://www.maxus-automotive.es/themes/maxus-landing/assets/docs/Ficha_Maxus_eTerron-9_Diciembre_2024.pdf",
+    "https://www.maxus-automotive.es/garantia-maxus",
+    "https://www.maxus-automotive.es/notas-de-prensa/maxus-refuerza-la-presencia-del-eterron-9-en-el-mercado-espanol",
+    "https://www.carstoregrup.com/vehiculos-comerciales/maxus/eterron-9/electrico/eterron-9-4wd-at-premium/2025/1000223831/",
+    "https://maxus-pr.de/storage/press/2026/09/64cf4ab2-8e28-464e-94e5-2a7f9d072fb4.pdf",
+    "https://en.saicmaxus.com/car/eterron9.shtml",
+    "https://www.km77.com/coches/maxus/eterron-9/2025/estandar/estandar/eterron-9/datos",
+    "https://www.maxus.de/de/modelle/eterron9",
+    "https://en.saicmaxus.com/about.shtml"
+  ],
+  "images": [
+    "img/cars/maxus-eterron-9/maxus_eterron_9_01.webp",
+    "img/cars/maxus-eterron-9/maxus_eterron_9_02.webp",
+    "img/cars/maxus-eterron-9/maxus_eterron_9_03.webp",
+    "img/cars/maxus-eterron-9/maxus_eterron_9_04.webp",
+    "img/cars/maxus-eterron-9/maxus_eterron_9_05.webp",
+    "img/cars/maxus-eterron-9/maxus_eterron_9_06.webp",
+    "img/cars/maxus-eterron-9/maxus_eterron_9_07.webp",
+    "img/cars/maxus-eterron-9/maxus_eterron_9_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Maxus eTerron 9: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Maxus+eTerron+9+prueba",
+      "thumb": "img/cars/maxus-eterron-9/maxus_eterron_9_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/maxus-eterron-9/maxus_eterron_9_01.webp",
+      "source": "https://news.maxusmotors.ch/en/media/album/f943ae6e-b448-4940-a2a3-071502a16860",
+      "author": "© Maxus Motors Switzerland / Astara",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://ucarecdn.com/3a2e43c3-d72d-4881-8a61-aba3c3104500~53/archive/zip/Maxus%20eTerron%209%20-%202025.zip",
+      "note": "Tres cuartos delantero, MaxuseTerron9.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/maxus-eterron-9/maxus_eterron_9_02.webp",
+      "source": "https://news.maxusmotors.ch/en/media/album/f943ae6e-b448-4940-a2a3-071502a16860",
+      "author": "© Maxus Motors Switzerland / Astara",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://ucarecdn.com/3a2e43c3-d72d-4881-8a61-aba3c3104500~53/archive/zip/Maxus%20eTerron%209%20-%202025.zip",
+      "note": "Perfil lateral, _DSC2248.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/maxus-eterron-9/maxus_eterron_9_03.webp",
+      "source": "https://news.maxusmotors.ch/en/media/album/f943ae6e-b448-4940-a2a3-071502a16860",
+      "author": "© Maxus Motors Switzerland / Astara",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://ucarecdn.com/3a2e43c3-d72d-4881-8a61-aba3c3104500~53/archive/zip/Maxus%20eTerron%209%20-%202025.zip",
+      "note": "Tres cuartos trasero, _DSC2088.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/maxus-eterron-9/maxus_eterron_9_04.webp",
+      "source": "https://news.maxusmotors.ch/en/media/album/f943ae6e-b448-4940-a2a3-071502a16860",
+      "author": "© Maxus Motors Switzerland / Astara",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://ucarecdn.com/3a2e43c3-d72d-4881-8a61-aba3c3104500~53/archive/zip/Maxus%20eTerron%209%20-%202025.zip",
+      "note": "Salpicadero, DSC04674.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/maxus-eterron-9/maxus_eterron_9_05.webp",
+      "source": "https://news.maxusmotors.ch/en/media/album/f943ae6e-b448-4940-a2a3-071502a16860",
+      "author": "© Maxus Motors Switzerland / Astara",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://ucarecdn.com/3a2e43c3-d72d-4881-8a61-aba3c3104500~53/archive/zip/Maxus%20eTerron%209%20-%202025.zip",
+      "note": "Asientos delanteros, _DSC2182.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/maxus-eterron-9/maxus_eterron_9_06.webp",
+      "source": "https://news.maxusmotors.ch/en/media/album/f943ae6e-b448-4940-a2a3-071502a16860",
+      "author": "© Maxus Motors Switzerland / Astara",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://ucarecdn.com/3a2e43c3-d72d-4881-8a61-aba3c3104500~53/archive/zip/Maxus%20eTerron%209%20-%202025.zip",
+      "note": "Consola central, _DSC2152.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/maxus-eterron-9/maxus_eterron_9_07.webp",
+      "source": "https://news.maxusmotors.ch/en/media/album/f943ae6e-b448-4940-a2a3-071502a16860",
+      "author": "© Maxus Motors Switzerland / Astara",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://ucarecdn.com/3a2e43c3-d72d-4881-8a61-aba3c3104500~53/archive/zip/Maxus%20eTerron%209%20-%202025.zip",
+      "note": "Maletero delantero abierto, _DSC2167.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/maxus-eterron-9/maxus_eterron_9_08.webp",
+      "source": "https://news.maxusmotors.ch/en/media/album/f943ae6e-b448-4940-a2a3-071502a16860",
+      "author": "© Maxus Motors Switzerland / Astara",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://ucarecdn.com/3a2e43c3-d72d-4881-8a61-aba3c3104500~53/archive/zip/Maxus%20eTerron%209%20-%202025.zip",
+      "note": "Exterior en nieve, _DSC2056.jpg. Convertida a WebP sin recortes."
+    }
+  ]
+}
 ];
