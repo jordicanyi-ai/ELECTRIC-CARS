@@ -52109,4 +52109,258 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "brand": "Mercedes-Benz",
+  "launchYear": 2022,
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Mercedes-Benz es una marca alemana de Mercedes-Benz Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "dataStatus": {
+    "status": "Gama y datos técnicos verificados.",
+    "checkedAt": "25/12/2026"
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "10 años / 250.000 km",
+    "capacity": "70 %"
+  },
+  "id": 232,
+  "model": "EQE Berlina",
+  "type": "Berlina",
+  "seats": 5,
+  "priceMin": 74654,
+  "priceMax": 74654,
+  "priceText": "74.654 €",
+  "rangeText": "690 km",
+  "minRangeVal": 690,
+  "maxRangeVal": 690,
+  "batteryText": "96 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "320 CV",
+  "trunk": 430,
+  "frunkText": "No",
+  "weightKg": 2415,
+  "weightText": "2.415 kg (MOM)",
+  "acceleration": "6,1 s",
+  "dimensions": "4,946 × 1,961 × 1,510 m",
+  "charging": "170 kW CC · 10–80 % en 32 min",
+  "description": "El EQE Berlina (V295) es la berlina eléctrica de representación intermedia de Mercedes-Benz sobre plataforma EVA2. La versión 350+ de tracción trasera, única que conserva tarifa en el configurador español en fase de cierre de gama, dispone de una batería de 96 kWh útiles y homologa 690 km WLTP. Disponibilidad sujeta a unidades de fin de serie.",
+  "highlights": [
+    "690 km de autonomía homologada WLTP.",
+    "320 CV y tracción trasera.",
+    "Cinco plazas y maletero de 430 litros.",
+    "Garantía de batería de 10 años o 250.000 km."
+  ],
+  "considerations": [
+    "Modelo en fase de liquidación; confirmar existencias.",
+    "Carga rápida de 170 kW, menor que en las berlinas más modernas de 800 V.",
+    "Peso de 2.415 kg y sin maletero delantero."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Berlina premium",
+    "Uso profesional"
+  ],
+  "trims": [
+    {
+      "name": "350+",
+      "price": "74.654 €",
+      "priceValue": 74654,
+      "battery": "96 kWh útiles",
+      "batteryType": "NMC",
+      "power": "235 kW (320 CV)",
+      "range": "690 km WLTP",
+      "rangeValue": 690,
+      "weightKg": 2415,
+      "accel": "6,1 s",
+      "charging": "170 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 430,
+      "frunkText": "No",
+      "traction": "Tracción trasera",
+      "source": "https://www.mercedes-benz.es/passengercars/models/saloon/eqe/overview.html"
+    }
+  ],
+  "images": [
+    "img/cars/mercedes-eqe/mercedes_eqe_01.webp",
+    "img/cars/mercedes-eqe/mercedes_eqe_02.webp",
+    "img/cars/mercedes-eqe/mercedes_eqe_03.webp",
+    "img/cars/mercedes-eqe/mercedes_eqe_04.webp",
+    "img/cars/mercedes-eqe/mercedes_eqe_05.webp",
+    "img/cars/mercedes-eqe/mercedes_eqe_06.webp",
+    "img/cars/mercedes-eqe/mercedes_eqe_07.webp",
+    "img/cars/mercedes-eqe/mercedes_eqe_08.webp"
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/eqe-2456868",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-eg-eq-350-2304890",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-eg-eq-350-2304888",
+    "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-eg-eq-350-2304889",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/eqe-2456870",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/eqe-2456866",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/eqe-2456863",
+    "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/eqe-2456865"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-eqe/mercedes_eqe_01.webp",
+      "author": "Mercedes-Benz AG - Global Communications Mercedes-Benz Cars & Vans",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/eqe-2456868",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/eqe-2456868",
+      "note": "Mercedes-Benz EQE V295, fotografía oficial de lanzamiento del mismo modelo. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-eqe/mercedes_eqe_02.webp",
+      "author": "Mercedes-Benz AG - Global Communications Mercedes-Benz Cars & Vans",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-eg-eq-350-2304890",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-eg-eq-350-2304890",
+      "note": "Mercedes-Benz EQE V295, fotografía oficial de lanzamiento del mismo modelo. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-eqe/mercedes_eqe_03.webp",
+      "author": "Mercedes-Benz AG - Global Communications Mercedes-Benz Cars & Vans",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-eg-eq-350-2304888",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-eg-eq-350-2304888",
+      "note": "Mercedes-Benz EQE V295, fotografía oficial de lanzamiento del mismo modelo. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-eqe/mercedes_eqe_04.webp",
+      "author": "Mercedes-Benz AG - Global Communications Mercedes-Benz Cars & Vans",
+      "source": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-eg-eq-350-2304889",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/mercedes-benz-sverige/images/mercedes-eg-eq-350-2304889",
+      "note": "Mercedes-Benz EQE V295, fotografía oficial de lanzamiento del mismo modelo. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-eqe/mercedes_eqe_05.webp",
+      "author": "Mercedes-Benz AG - Global Communications Mercedes-Benz Cars & Vans",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/eqe-2456870",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/eqe-2456870",
+      "note": "Mercedes-Benz EQE V295, fotografía oficial de lanzamiento del mismo modelo. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-eqe/mercedes_eqe_06.webp",
+      "author": "Mercedes-Benz AG - Global Communications Mercedes-Benz Cars & Vans",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/eqe-2456866",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/eqe-2456866",
+      "note": "Mercedes-Benz EQE V295, fotografía oficial de lanzamiento del mismo modelo. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-eqe/mercedes_eqe_07.webp",
+      "author": "Mercedes-Benz AG - Global Communications Mercedes-Benz Cars & Vans",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/eqe-2456863",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/eqe-2456863",
+      "note": "Mercedes-Benz EQE V295, fotografía oficial de lanzamiento del mismo modelo. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "path": "/img/cars/mercedes-eqe/mercedes_eqe_08.webp",
+      "author": "Mercedes-Benz AG - Global Communications Mercedes-Benz Cars & Vans",
+      "source": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/eqe-2456865",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/mercedes-benz-danmark/images/eqe-2456865",
+      "note": "Mercedes-Benz EQE V295, fotografía oficial de lanzamiento del mismo modelo. Redimensionada y convertida a WEBP sin recorte."
+    }
+  ],
+  "colors": [
+    {
+      "name": "Negro",
+      "hex": "#181A1B"
+    },
+    {
+      "name": "Negro obsidiana metalizado",
+      "hex": "#202326"
+    },
+    {
+      "name": "Blanco polar",
+      "hex": "#F4F4EF"
+    },
+    {
+      "name": "Azul sodalita metalizado",
+      "hex": "#263F59"
+    },
+    {
+      "name": "Gris grafito metalizado",
+      "hex": "#53575B"
+    },
+    {
+      "name": "Gris selenita metalizado",
+      "hex": "#65696C"
+    },
+    {
+      "name": "Plata high-tech metalizado",
+      "hex": "#B4B8BC"
+    },
+    {
+      "name": "MANUFAKTUR blanco opalita bright",
+      "hex": "#EDECE6"
+    },
+    {
+      "name": "MANUFAKTUR rojo Patagonia",
+      "hex": "#9D2F37"
+    },
+    {
+      "name": "MANUFAKTUR gris alpino",
+      "hex": "#74787A"
+    },
+    {
+      "name": "MANUFAKTUR blanco opalita",
+      "hex": "#E8E7DF"
+    },
+    {
+      "name": "MANUFAKTUR gris grafito magno",
+      "hex": "#57595B"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/mercedes/eqe/colores"
+  ],
+  "brandUrl": "https://www.mercedes-benz.es/passengercars/models/saloon/eqe/overview.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de serie al contado, IVA incluido.",
+    "source": "https://ev.guru/es-es/coches-electricos/mercedes-benz-eqe/"
+  },
+  "chargingInfo": {
+    "dcMax": "170 kW",
+    "acMax": "11 kW (22 opcional)",
+    "fastChargeText": "10–80 % en 32 min",
+    "connector": "CCS2",
+    "v2l": null
+  },
+  "sources": [
+    "https://www.mercedes-benz.es/passengercars/models/saloon/eqe/overview.html",
+    "https://www.mercedes-benz.es/passengercars/models/electric.html",
+    "https://ev.guru/es-es/coches-electricos/mercedes-benz-eqe/",
+    "https://www.carwow.es/mercedes/eqe/colores",
+    "https://www.mercedes-benz.es/passengercars/services/warranty.html",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/eqe/295/340208/",
+    "https://ev-database.org/car/3240/Mercedes-Benz-EQE-350plus"
+  ],
+  "technicalNotes": {
+    "availability": "Fin de serie en configurador oficial España consultado 21/12/2026. Único EQE 350+.",
+    "battery": "96 kWh útiles, 235 kW MY26; NMC referencia EV Database y configurador.",
+    "warranty": "10 años / 250.000 km y 70 % certificado EQE.",
+    "price": "PVP 74.654,45 € de tarifa, no promoción ni financiación.",
+    "photos": "Imágenes oficiales del mismo modelo V295 de lanzamiento; datos técnicos actuales."
+  },
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Mercedes-Benz%20EQE%20Berlina%20prueba",
+      "thumb": "img/cars/mercedes-eqe/mercedes_eqe_01.webp"
+    }
+  ]
+}
 ];
