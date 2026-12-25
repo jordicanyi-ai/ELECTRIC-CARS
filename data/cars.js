@@ -42130,4 +42130,648 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "brand": "Ford",
+  "brandInfo": {
+    "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ford%20Motor%20Company%20Logo.svg",
+    "group": "Ford Motor Company",
+    "relation": "Fabricante estadounidense",
+    "note": "Ford fabrica vehículos comerciales y turismos."
+  },
+  "priceMin": 44750,
+  "priceMax": 46350,
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa de referencia en España, con IVA y sin descuentos ni ayudas."
+  },
+  "minRangeVal": 178,
+  "maxRangeVal": 254,
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km (furgón); chasis: pendiente",
+    "capacity": "70 % mínimo (furgón); chasis: pendiente"
+  },
+  "id": 197,
+  "model": "Transit City",
+  "type": "Furgoneta / Monovolumen",
+  "launchYear": 2026,
+  "priceText": "44.750–46.350 € (ref.)",
+  "rangeText": "178–254 km",
+  "batteryText": "56 kWh útiles",
+  "batteryType": "LFP",
+  "powerText": "150 CV",
+  "trunk": 6430,
+  "trunkText": "6.430–8.500 L (furgón)",
+  "cargoVolumeLitres": "6.430–8.500 L (furgón)",
+  "frunkText": "No",
+  "seats": 3,
+  "acceleration": "No publicado",
+  "dimensions": "4,985–5,285 × 1,885 × 1,991–2,285 m (furgón y chasis)",
+  "charging": "87 kW CC · 11 kW CA",
+  "weightText": "1.670–1.995 kg (según carrocería)",
+  "weightKg": 1670,
+  "description": "La Ford Transit City es una furgoneta eléctrica de reparto urbano con motor delantero y batería LFP. Su gama consta de furgones de dos longitudes y un chasis cabina para carrozar. Los pedidos están abiertos en España; las primeras entregas se prevén en enero de 2027.",
+  "highlights": [
+    "6.430–8.500 L de carga en los furgones.",
+    "1.085–1.600 kg de carga útil según carrocería.",
+    "Batería LFP de 56 kWh útiles.",
+    "Furgón L1H1 de menos de 2 m de altura."
+  ],
+  "considerations": [
+    "Autonomía de 178–254 km WLTP según carrocería.",
+    "Carga rápida limitada a 87 kW.",
+    "El precio del chasis no incluye el carrozado."
+  ],
+  "idealFor": [
+    "Reparto urbano",
+    "Profesionales",
+    "Flotas"
+  ],
+  "chargingInfo": {
+    "dcMax": "87 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 33 min",
+    "connector": "CCS2"
+  },
+  "colors": [
+    {
+      "name": "Blanco Frozen",
+      "hex": "#F3F4F2"
+    },
+    {
+      "name": "Plata Ingot",
+      "hex": "#C1C3C7"
+    },
+    {
+      "name": "Azul Panther",
+      "hex": "#25354C"
+    },
+    {
+      "name": "Negro Panther",
+      "hex": "#242529"
+    },
+    {
+      "name": "Amarillo Broom",
+      "hex": "#F4D51D"
+    }
+  ],
+  "brandUrl": "https://www.ford.es/furgonetas-pick-up/nueva-transit-city",
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama oficial MY27 España tres carrocerías y pedidos abiertos, primeras entregas enero 2027. PVP 44.750/45.850/46.350 con IVA sin oferta Carwow & concesionarios Ford (promocionales 26.420/27.360 sin IVA no usados). Ford MY27 catálogo y ficha prensa Nov26 confirma 56 LFP, 254/178/224 WLTP, 1915/1670/1995 kg, 1085/1600/1275 carga útil; catálogo 6430/8500 L volumen máximo. Chasis sin plataforma y volumen según carrozado. 0–100 no publicado; Carwow 0s error. Ford marzo 2026 garantía furgón 70% 8a160k; documento específico no confirma garantía batería chasis, se deja pendiente. Colores catálogo España; chasis disponible blanco/azul/amarillo. Galería real Ford Suecia y Noruega, incluye ejemplo chasis carrozado."
+  },
+  "sources": [
+    "https://www.ford.es/furgonetas-pick-up/nueva-transit-city",
+    "https://www.ford.es/content/dam/guxeu/es/documents/brochures/commercial-vehicles/transit-city/BRO-Transit_City_MY27.pdf",
+    "https://www.fromtheroad.ford.com/content/dam/fordmediasite/es/es/library/2026/transit-city-%E2%80%94-european-media-drive-2026/Transit_City_Specs.pdf",
+    "https://www.carwow.es/ford/transit-city",
+    "https://www.civicotalleresdiagonal.com/vehiculos-comerciales/ford/transit-city/furgon-4-puertas/2026/",
+    "https://www.automovilesrodriguez.com/vehiculos-comerciales/ford/transit-city/chasis-cabina-2-puertas/2026/",
+    "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/CG2147ESPes-202603-20260409151252.pdf#page=14"
+  ],
+  "trims": [
+    {
+      "name": "Van Trend L1H1 (300)",
+      "price": "44.750 €",
+      "priceValue": 44750,
+      "battery": "56 kWh útiles",
+      "batteryType": "LFP",
+      "power": "150 CV (110 kW)",
+      "range": "254 km WLTP",
+      "rangeValue": 254,
+      "accel": "No publicado",
+      "weightKg": 1915,
+      "weightText": "1.915 kg",
+      "payloadKg": 1085,
+      "cargoVolumeLitres": "6.430 L",
+      "frunkText": "No",
+      "seats": 3,
+      "dimensions": "4,985 × 1,885 × 1,991 m",
+      "charging": "87 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Chasis Cabina Trend L2 (330)",
+      "price": "45.850 €",
+      "priceValue": 45850,
+      "battery": "56 kWh útiles",
+      "batteryType": "LFP",
+      "power": "150 CV (110 kW)",
+      "range": "178 km WLTP",
+      "rangeValue": 178,
+      "accel": "No publicado",
+      "weightKg": 1670,
+      "weightText": "1.670 kg",
+      "payloadKg": 1600,
+      "cargoVolumeLitres": "Según carrozado",
+      "frunkText": "No",
+      "seats": 3,
+      "dimensions": "5,200 × 1,885 × 2,000 m (sin plataforma)",
+      "charging": "87 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Van Trend L2H2 (330)",
+      "price": "46.350 €",
+      "priceValue": 46350,
+      "battery": "56 kWh útiles",
+      "batteryType": "LFP",
+      "power": "150 CV (110 kW)",
+      "range": "224 km WLTP",
+      "rangeValue": 224,
+      "accel": "No publicado",
+      "weightKg": 1995,
+      "weightText": "1.995 kg",
+      "payloadKg": 1275,
+      "cargoVolumeLitres": "8.500 L",
+      "frunkText": "No",
+      "seats": 3,
+      "dimensions": "5,285 × 1,885 × 2,285 m",
+      "charging": "87 kW CC / 11 kW CA"
+    }
+  ],
+  "images": [
+    "img/cars/ford-transit-city/ford_transit_city_01.webp",
+    "img/cars/ford-transit-city/ford_transit_city_02.webp",
+    "img/cars/ford-transit-city/ford_transit_city_03.webp",
+    "img/cars/ford-transit-city/ford_transit_city_04.webp",
+    "img/cars/ford-transit-city/ford_transit_city_05.webp",
+    "img/cars/ford-transit-city/ford_transit_city_06.webp",
+    "img/cars/ford-transit-city/ford_transit_city_07.webp",
+    "img/cars/ford-transit-city/ford_transit_city_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/ford-transit-city/ford_transit_city_01.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2026-transit-city-media-drive-l1h1-van-frozen-white-02-dot-jpg-3580713",
+      "author": "© Stuart G W Price / Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2026-transit-city-media-drive-l1h1-van-frozen-white-02-dot-jpg-3580713",
+      "note": "2026_TRANSIT_CITY_MEDIA_DRIVE_L1H1_VAN_FROZEN_WHITE_02.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-transit-city/ford_transit_city_02.webp",
+      "source": "https://ford-no.mynewsdesk.com/images/2026-transit-city-l2h2-2-dot-jpg-3441395",
+      "author": "© Ford Motor Norge / Ford Motor Company",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://ford-no.mynewsdesk.com/images/2026-transit-city-l2h2-2-dot-jpg-3441395",
+      "note": "2026 Transit City L2H2 (2).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-transit-city/ford_transit_city_03.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2026-transit-city-media-drive-l2h2-ingot-silver-13-dot-jpg-3580726",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2026-transit-city-media-drive-l2h2-ingot-silver-13-dot-jpg-3580726",
+      "note": "2026_TRANSIT_CITY_MEDIA_DRIVE_L2H2_INGOT_SILVER_13.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-transit-city/ford_transit_city_04.webp",
+      "source": "https://ford-no.mynewsdesk.com/images/2026-transit-city-cabin-2-dot-jpg-3441389",
+      "author": "© Ford Motor Norge / Ford Motor Company",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://ford-no.mynewsdesk.com/images/2026-transit-city-cabin-2-dot-jpg-3441389",
+      "note": "2026 Transit City cabin  (2).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-transit-city/ford_transit_city_05.webp",
+      "source": "https://ford-no.mynewsdesk.com/images/2026-transit-city-cabin-1-dot-jpg-3441400",
+      "author": "© Ford Motor Norge / Ford Motor Company",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://ford-no.mynewsdesk.com/images/2026-transit-city-cabin-1-dot-jpg-3441400",
+      "note": "2026 Transit City cabin  (1).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-transit-city/ford_transit_city_06.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2026-transit-city-media-drive-l2h2-ingot-silver-15-dot-jpg-3580728",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2026-transit-city-media-drive-l2h2-ingot-silver-15-dot-jpg-3580728",
+      "note": "2026_TRANSIT_CITY_MEDIA_DRIVE_L2H2_INGOT_SILVER_15.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-transit-city/ford_transit_city_07.webp",
+      "source": "https://ford-no.mynewsdesk.com/images/2026-transit-city-chassis-cab-2-dot-jpg-3441391",
+      "author": "© Ford Motor Norge / Ford Motor Company",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://ford-no.mynewsdesk.com/images/2026-transit-city-chassis-cab-2-dot-jpg-3441391",
+      "note": "2026 Transit City chassis cab (2).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-transit-city/ford_transit_city_08.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2026-transit-city-media-drive-l1h1-l2h2-van-group-02-dot-jpg-3580677",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2026-transit-city-media-drive-l1h1-l2h2-van-group-02-dot-jpg-3580677",
+      "note": "2026_TRANSIT_CITY_MEDIA_DRIVE_L1H1_L2H2_VAN_GROUP_02.jpg. Convertida a WebP sin recortes."
+    }
+  ],
+  "videos": [
+    {
+      "title": "Ford Transit City: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Ford%20Transit%20City%202026%20prueba",
+      "thumb": "img/cars/ford-transit-city/ford_transit_city_01.webp"
+    }
+  ]
+},
+{
+  "brand": "Ford",
+  "brandInfo": {
+    "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ford%20Motor%20Company%20Logo.svg",
+    "group": "Ford Motor Company",
+    "relation": "Fabricante estadounidense",
+    "note": "Ford fabrica vehículos comerciales y turismos."
+  },
+  "priceMin": 65890,
+  "priceMax": 73940,
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa de referencia en España, con IVA y sin descuentos ni ayudas."
+  },
+  "minRangeVal": 305,
+  "maxRangeVal": 339,
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "id": 198,
+  "model": "E-Tourneo Custom",
+  "type": "Furgoneta / Monovolumen",
+  "launchYear": 2024,
+  "priceText": "65.890–73.940 € (ref.)",
+  "rangeText": "305–339 km",
+  "batteryText": "71 kWh útiles (83 kWh brutos)",
+  "batteryType": "NMC",
+  "powerText": "218–286 CV",
+  "trunk": 1152,
+  "trunkText": "1.152–1.534 L (tras tercera fila, máx.)",
+  "frunkText": "No",
+  "seats": 8,
+  "acceleration": "7,7–9,3 s",
+  "dimensions": "5,050–5,450 × 2,032 × 1,959–2,017 m",
+  "charging": "125 kW CC · 11 kW CA",
+  "weightText": "2.462–2.674 kg (con conductor, ref.)",
+  "weightKg": 2462,
+  "description": "La E-Tourneo Custom es el monovolumen eléctrico de ocho plazas de Ford, basado en la E-Transit Custom y emparentado con el Volkswagen e-Caravelle. La gama 2026 incorpora una batería de 71 kWh útiles y opciones de tracción trasera o integral.",
+  "highlights": [
+    "Ocho plazas y asientos traseros desmontables sobre raíles.",
+    "Dos longitudes: L1 de 5,05 m y L2 de 5,45 m.",
+    "125 kW de carga rápida, 10–80 % en unos 29 minutos.",
+    "Versiones de 218 y 286 CV, con tracción integral disponible."
+  ],
+  "considerations": [
+    "Autonomía de 305–339 km WLTP según versión.",
+    "Peso elevado, superior a 2.400 kg.",
+    "El precio aumenta con los acabados y la tracción integral."
+  ],
+  "idealFor": [
+    "Familias numerosas",
+    "Viajes",
+    "Transporte de pasajeros"
+  ],
+  "chargingInfo": {
+    "dcMax": "125 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 29 min",
+    "connector": "CCS2"
+  },
+  "colors": [
+    {
+      "name": "Blanco sólido",
+      "hex": "#F3F4F2"
+    },
+    {
+      "name": "Azul Chrome",
+      "hex": "#254B6A"
+    },
+    {
+      "name": "Azul Digital Aqua",
+      "hex": "#008DBE"
+    },
+    {
+      "name": "Grey Matter",
+      "hex": "#889198"
+    },
+    {
+      "name": "Gris Magnetic",
+      "hex": "#5B5D60"
+    },
+    {
+      "name": "Negro Agate",
+      "hex": "#232629"
+    },
+    {
+      "name": "Plata Perla",
+      "hex": "#B8B8BD"
+    },
+    {
+      "name": "Rojo Artisan",
+      "hex": "#A33C2B"
+    }
+  ],
+  "brandUrl": "https://www.ford.es/turismos/e-tourneo-custom",
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "11 variantes con PVP de referencia España Carwow, listado actualizado y oferta desglosada; precios sin descuentos. PVP de 3 AWD L2 publicados anteriormente pero el catálogo ES MY27.25 no los incluye, sus autonomías y contratación actual no verificadas, no se incorporan hasta confirmar. Datos WLTP y pesos homologados Spanish JATO: 336/332/310/333/329/330/326/339/308/305/312, prevalecen frente a la tabla 'provisionales' Ford 2027.25 (no mezclar). Ford España 339 WLTP, 71 útiles NMC 83 brutos; datos de batería utilidad 64 en fichas comerciales desactualizados. 125CC/11CA 29 min, dimensiones exteriores y maletero máximo tras fila 3 (1152/1534 L) ficha técnica europea 2026. 8 plazas, ocho colores ES. 8 fotos reales Ford Noruega E-Tourneo Custom Titanium X 2024, carrocería e interior sin rediseño MY27."
+  },
+  "sources": [
+    "https://www.ford.es/turismos/e-tourneo-custom",
+    "https://www.ford.es/content/dam/guxeu/es/documents/brochures/cars/tourneo-custom/BRO-tourneo_custom_MY_27_25.pdf",
+    "https://www.fromtheroad.ford.com/content/dam/fordmediasite/eur/en/library/2026/tech-specs/E-Tourneo_Custom_AWD_2026_tech_spec_EU.pdf",
+    "https://www.carwow.es/ford/e-tourneo-custom",
+    "https://www.carwow.es/ford/e-tourneo-custom/caracteristicas-tecnicas",
+    "https://www.carwow.es/ford/e-tourneo-custom/ofertas",
+    "https://www.carwow.es/ford/e-tourneo-custom/colores",
+    "https://www.coches.net/fichas_tecnicas/ford/tourneo_custom/monovolumen/4-puertas/bev_83kwh_160kw_l1_titanium_auto_218cv_electrico/114953/450930720260914/",
+    "https://www.coches.net/fichas_tecnicas/ford/tourneo_custom/monovolumen/5-puertas/bev_83kwh_160kw_l1_titanium_x_auto_218cv_electrico/114955/450930220260914/",
+    "https://www.coches.net/fichas_tecnicas/ford/tourneo_custom/monovolumen/5-puertas/bev_83kwh_210kw_l1_sport_auto_286cv_electrico/114959/450930320260914/",
+    "https://www.coches.net/fichas_tecnicas/ford/tourneo_custom/monovolumen/5-puertas/bev_83kwh_160kw_l1_active_auto_218cv_electrico/114954/850930520260519/",
+    "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/CG2147ESPes-202603-20260409151252.pdf#page=14"
+  ],
+  "trims": [
+    {
+      "name": "Titanium L1 RWD",
+      "price": "65.890 €",
+      "priceValue": 65890,
+      "battery": "71 kWh útiles",
+      "batteryType": "NMC",
+      "power": "218 CV (160 kW)",
+      "range": "336 km WLTP",
+      "rangeValue": 336,
+      "accel": "9,3 s",
+      "weightKg": 2462,
+      "weightText": "2.462 kg (con conductor, ref.)",
+      "trunk": 1152,
+      "trunkText": "1.152 L (tras tercera fila, máx.)",
+      "frunkText": "No",
+      "seats": 8,
+      "charging": "125 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Titanium L2 RWD",
+      "price": "66.390 €",
+      "priceValue": 66390,
+      "battery": "71 kWh útiles",
+      "batteryType": "NMC",
+      "power": "218 CV (160 kW)",
+      "range": "332 km WLTP",
+      "rangeValue": 332,
+      "accel": "9,3 s",
+      "weightKg": 2509,
+      "weightText": "2.509 kg (con conductor, ref.)",
+      "trunk": 1534,
+      "trunkText": "1.534 L (tras tercera fila, máx.)",
+      "frunkText": "No",
+      "seats": 8,
+      "charging": "125 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Titanium L1 AWD",
+      "price": "68.990 €",
+      "priceValue": 68990,
+      "battery": "71 kWh útiles",
+      "batteryType": "NMC",
+      "power": "218 CV (160 kW)",
+      "range": "310 km WLTP",
+      "rangeValue": 310,
+      "accel": "9,3 s",
+      "weightKg": 2630,
+      "weightText": "2.630 kg (con conductor, ref.)",
+      "trunk": 1152,
+      "trunkText": "1.152 L (tras tercera fila, máx.)",
+      "frunkText": "No",
+      "seats": 8,
+      "charging": "125 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Active L1 RWD",
+      "price": "69.290 €",
+      "priceValue": 69290,
+      "battery": "71 kWh útiles",
+      "batteryType": "NMC",
+      "power": "218 CV (160 kW)",
+      "range": "333 km WLTP",
+      "rangeValue": 333,
+      "accel": "9,3 s",
+      "weightKg": 2503,
+      "weightText": "2.503 kg (con conductor, ref.)",
+      "trunk": 1152,
+      "trunkText": "1.152 L (tras tercera fila, máx.)",
+      "frunkText": "No",
+      "seats": 8,
+      "charging": "125 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Active L2 RWD",
+      "price": "69.790 €",
+      "priceValue": 69790,
+      "battery": "71 kWh útiles",
+      "batteryType": "NMC",
+      "power": "218 CV (160 kW)",
+      "range": "329 km WLTP",
+      "rangeValue": 329,
+      "accel": "9,3 s",
+      "weightKg": 2549,
+      "weightText": "2.549 kg (con conductor, ref.)",
+      "trunk": 1534,
+      "trunkText": "1.534 L (tras tercera fila, máx.)",
+      "frunkText": "No",
+      "seats": 8,
+      "charging": "125 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Titanium X L1 RWD",
+      "price": "70.340 €",
+      "priceValue": 70340,
+      "battery": "71 kWh útiles",
+      "batteryType": "NMC",
+      "power": "218 CV (160 kW)",
+      "range": "330 km WLTP",
+      "rangeValue": 330,
+      "accel": "9,3 s",
+      "weightKg": 2505,
+      "weightText": "2.505 kg (con conductor, ref.)",
+      "trunk": 1152,
+      "trunkText": "1.152 L (tras tercera fila, máx.)",
+      "frunkText": "No",
+      "seats": 8,
+      "charging": "125 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Titanium X L2 RWD",
+      "price": "70.840 €",
+      "priceValue": 70840,
+      "battery": "71 kWh útiles",
+      "batteryType": "NMC",
+      "power": "218 CV (160 kW)",
+      "range": "326 km WLTP",
+      "rangeValue": 326,
+      "accel": "9,3 s",
+      "weightKg": 2551,
+      "weightText": "2.551 kg (con conductor, ref.)",
+      "trunk": 1534,
+      "trunkText": "1.534 L (tras tercera fila, máx.)",
+      "frunkText": "No",
+      "seats": 8,
+      "charging": "125 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Sport L1 RWD",
+      "price": "70.840 €",
+      "priceValue": 70840,
+      "battery": "71 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV (210 kW)",
+      "range": "339 km WLTP",
+      "rangeValue": 339,
+      "accel": "7,7 s",
+      "weightKg": 2485,
+      "weightText": "2.485 kg (con conductor, ref.)",
+      "trunk": 1152,
+      "trunkText": "1.152 L (tras tercera fila, máx.)",
+      "frunkText": "No",
+      "seats": 8,
+      "charging": "125 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Active L1 AWD",
+      "price": "72.390 €",
+      "priceValue": 72390,
+      "battery": "71 kWh útiles",
+      "batteryType": "NMC",
+      "power": "218 CV (160 kW)",
+      "range": "308 km WLTP",
+      "rangeValue": 308,
+      "accel": "9,3 s",
+      "weightKg": 2672,
+      "weightText": "2.672 kg (con conductor, ref.)",
+      "trunk": 1152,
+      "trunkText": "1.152 L (tras tercera fila, máx.)",
+      "frunkText": "No",
+      "seats": 8,
+      "charging": "125 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Titanium X L1 AWD",
+      "price": "73.440 €",
+      "priceValue": 73440,
+      "battery": "71 kWh útiles",
+      "batteryType": "NMC",
+      "power": "218 CV (160 kW)",
+      "range": "305 km WLTP",
+      "rangeValue": 305,
+      "accel": "9,3 s",
+      "weightKg": 2674,
+      "weightText": "2.674 kg (con conductor, ref.)",
+      "trunk": 1152,
+      "trunkText": "1.152 L (tras tercera fila, máx.)",
+      "frunkText": "No",
+      "seats": 8,
+      "charging": "125 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Sport L1 AWD",
+      "price": "73.940 €",
+      "priceValue": 73940,
+      "battery": "71 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV (210 kW)",
+      "range": "312 km WLTP",
+      "rangeValue": 312,
+      "accel": "7,7 s",
+      "weightKg": 2654,
+      "weightText": "2.654 kg (con conductor, ref.)",
+      "trunk": 1152,
+      "trunkText": "1.152 L (tras tercera fila, máx.)",
+      "frunkText": "No",
+      "seats": 8,
+      "charging": "125 kW CC / 11 kW CA"
+    }
+  ],
+  "images": [
+    "img/cars/ford-e-tourneo-custom/ford_tourneo_custom_01.webp",
+    "img/cars/ford-e-tourneo-custom/ford_tourneo_custom_02.webp",
+    "img/cars/ford-e-tourneo-custom/ford_tourneo_custom_03.webp",
+    "img/cars/ford-e-tourneo-custom/ford_tourneo_custom_04.webp",
+    "img/cars/ford-e-tourneo-custom/ford_tourneo_custom_05.webp",
+    "img/cars/ford-e-tourneo-custom/ford_tourneo_custom_06.webp",
+    "img/cars/ford-e-tourneo-custom/ford_tourneo_custom_07.webp",
+    "img/cars/ford-e-tourneo-custom/ford_tourneo_custom_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/ford-e-tourneo-custom/ford_tourneo_custom_01.webp",
+      "source": "https://www.mynewsdesk.com/no/ford/images/ford-e-tourneo-custom-titanium-x-1-dot-jpg-3038024",
+      "author": "© Ford Motor Norge / Ford Motor Company",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://www.mynewsdesk.com/no/ford/images/ford-e-tourneo-custom-titanium-x-1-dot-jpg-3038024",
+      "note": "Ford E-Tourneo Custom_Titanium_X (1).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-e-tourneo-custom/ford_tourneo_custom_02.webp",
+      "source": "https://www.mynewsdesk.com/no/ford/images/ford-e-tourneo-custom-titanium-x-2-dot-jpg-3038025",
+      "author": "© Ford Motor Norge / Ford Motor Company",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://www.mynewsdesk.com/no/ford/images/ford-e-tourneo-custom-titanium-x-2-dot-jpg-3038025",
+      "note": "Ford E-Tourneo Custom_Titanium_X (2).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-e-tourneo-custom/ford_tourneo_custom_03.webp",
+      "source": "https://www.mynewsdesk.com/no/ford/images/ford-e-tourneo-custom-titanium-x-3-dot-jpg-3038026",
+      "author": "© Ford Motor Norge / Ford Motor Company",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://www.mynewsdesk.com/no/ford/images/ford-e-tourneo-custom-titanium-x-3-dot-jpg-3038026",
+      "note": "Ford E-Tourneo Custom_Titanium_X (3).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-e-tourneo-custom/ford_tourneo_custom_04.webp",
+      "source": "https://www.mynewsdesk.com/no/ford/images/ford-e-tourneo-custom-titanium-x-9-dot-jpg-3038032",
+      "author": "© Ford Motor Norge / Ford Motor Company",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://www.mynewsdesk.com/no/ford/images/ford-e-tourneo-custom-titanium-x-9-dot-jpg-3038032",
+      "note": "Ford E-Tourneo Custom_Titanium_X (9).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-e-tourneo-custom/ford_tourneo_custom_05.webp",
+      "source": "https://www.mynewsdesk.com/no/ford/images/ford-e-tourneo-custom-titanium-x-11-dot-jpg-3038034",
+      "author": "© Ford Motor Norge / Ford Motor Company",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://www.mynewsdesk.com/no/ford/images/ford-e-tourneo-custom-titanium-x-11-dot-jpg-3038034",
+      "note": "Ford E-Tourneo Custom_Titanium_X (11).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-e-tourneo-custom/ford_tourneo_custom_06.webp",
+      "source": "https://www.mynewsdesk.com/no/ford/images/ford-e-tourneo-custom-titanium-x-14-dot-jpg-3038038",
+      "author": "© Ford Motor Norge / Ford Motor Company",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://www.mynewsdesk.com/no/ford/images/ford-e-tourneo-custom-titanium-x-14-dot-jpg-3038038",
+      "note": "Ford E-Tourneo Custom_Titanium_X (14).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-e-tourneo-custom/ford_tourneo_custom_07.webp",
+      "source": "https://www.mynewsdesk.com/no/ford/images/ford-e-tourneo-custom-titanium-x-7-dot-jpg-3038030",
+      "author": "© Ford Motor Norge / Ford Motor Company",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://www.mynewsdesk.com/no/ford/images/ford-e-tourneo-custom-titanium-x-7-dot-jpg-3038030",
+      "note": "Ford E-Tourneo Custom_Titanium_X (7).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-e-tourneo-custom/ford_tourneo_custom_08.webp",
+      "source": "https://www.mynewsdesk.com/no/ford/images/ford-e-tourneo-custom-titanium-x-4-dot-jpg-3038027",
+      "author": "© Ford Motor Norge / Ford Motor Company",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://www.mynewsdesk.com/no/ford/images/ford-e-tourneo-custom-titanium-x-4-dot-jpg-3038027",
+      "note": "Ford E-Tourneo Custom_Titanium_X (4).jpg. Convertida a WebP sin recortes."
+    }
+  ],
+  "videos": [
+    {
+      "title": "Ford E-Tourneo Custom: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Ford%20E-Tourneo%20Custom%202026%20prueba",
+      "thumb": "img/cars/ford-e-tourneo-custom/ford_tourneo_custom_01.webp"
+    }
+  ]
+}
 ];
