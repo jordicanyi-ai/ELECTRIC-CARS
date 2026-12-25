@@ -40488,4 +40488,338 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 191,
+  "brand": "Ford",
+  "model": "Explorer eléctrico",
+  "type": "SUV",
+  "launchYear": 2024,
+  "brandInfo": {
+    "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ford%20Motor%20Company%20Logo.svg",
+    "group": "Ford Motor Company",
+    "relation": "Fabricante estadounidense",
+    "note": "Ford fabrica vehículos comerciales y turismos."
+  },
+  "priceMin": 46414,
+  "priceMax": 60559,
+  "priceText": "46.414–60.559 € (ref.)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa de referencia en España, con IVA y sin descuentos ni ayudas."
+  },
+  "rangeText": "409–602 km",
+  "minRangeVal": 409,
+  "maxRangeVal": 602,
+  "batteryText": "58 / 77 / 79 kWh útiles",
+  "batteryType": "LFP / NMC",
+  "powerText": "190–340 CV",
+  "trunk": 470,
+  "trunkText": "465–470 L",
+  "frunkText": "No",
+  "seats": 5,
+  "acceleration": "5,3–8,0 s",
+  "dimensions": "4,468 × 1,872 × 1,632–1,641 m",
+  "charging": "105–185 kW CC · 11 kW CA",
+  "weightText": "1.996–2.209 kg (con conductor)",
+  "weightKg": 1996,
+  "description": "El Ford Explorer eléctrico es un SUV de cinco plazas fabricado en Colonia, sobre la plataforma MEB del grupo Volkswagen. La gama 2026–2027 incorpora una batería LFP de acceso y dos opciones de autonomía extendida, con propulsión trasera o tracción total.",
+  "highlights": [
+    "Versión Select de 79 kWh con 602 km WLTP.",
+    "Pantalla central ajustable de 14,6 pulgadas y consola de 17 L.",
+    "Hasta 185 kW de carga rápida en las versiones AWD.",
+    "Cuatro acabados: Style, Select, Premium y Collection."
+  ],
+  "considerations": [
+    "Sin maletero delantero.",
+    "Bomba de calor opcional.",
+    "La autonomía varía según llantas y acabado."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes",
+    "Uso diario"
+  ],
+  "chargingInfo": {
+    "dcMax": "105–185 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 26–29 min",
+    "connector": "CCS2",
+    "v2l": true
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "colors": [
+    {
+      "name": "Amarillo Vivid",
+      "hex": "#E2B600"
+    },
+    {
+      "name": "Blanco Frozen",
+      "hex": "#F3F4F2"
+    },
+    {
+      "name": "Negro Agate",
+      "hex": "#232629"
+    },
+    {
+      "name": "Gris Magnetic",
+      "hex": "#6C7174"
+    },
+    {
+      "name": "Plata Solar",
+      "hex": "#B6BBC1"
+    },
+    {
+      "name": "Azul Arctic",
+      "hex": "#8FAEBB"
+    },
+    {
+      "name": "Gris Cactus / techo negro",
+      "hex": "#8E9690",
+      "secondaryHex": "#232629"
+    }
+  ],
+  "trims": [
+    {
+      "name": "Style Rango Estándar RWD",
+      "price": "46.414 €",
+      "priceValue": 46414,
+      "battery": "58 kWh útiles",
+      "batteryType": "LFP",
+      "power": "190 CV (140 kW)",
+      "range": "436 km WLTP",
+      "rangeValue": 436,
+      "accel": "8,0 s",
+      "weightKg": 1996,
+      "weightText": "1996 kg",
+      "trunk": 470,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "105 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Premium Rango Estándar RWD",
+      "price": "48.814 €",
+      "priceValue": 48814,
+      "battery": "58 kWh útiles",
+      "batteryType": "LFP",
+      "power": "190 CV (140 kW)",
+      "range": "409 km WLTP",
+      "rangeValue": 409,
+      "accel": "8,0 s",
+      "weightKg": 2009,
+      "weightText": "2009 kg",
+      "trunk": 470,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "105 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Select Rango Extendido RWD",
+      "price": "49.810 €",
+      "priceValue": 49810,
+      "battery": "79 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV (210 kW)",
+      "range": "602 km WLTP",
+      "rangeValue": 602,
+      "accel": "6,4 s",
+      "weightKg": 2090,
+      "weightText": "2090 kg",
+      "trunk": 470,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "183 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Premium Rango Extendido RWD",
+      "price": "53.914 €",
+      "priceValue": 53914,
+      "battery": "79 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV (210 kW)",
+      "range": "578 km WLTP",
+      "rangeValue": 578,
+      "accel": "6,4 s",
+      "weightKg": 2132,
+      "weightText": "2132 kg",
+      "trunk": 470,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "183 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Collection Rango Extendido RWD",
+      "price": "54.010 €",
+      "priceValue": 54010,
+      "battery": "79 kWh útiles",
+      "batteryType": "NMC",
+      "power": "286 CV (210 kW)",
+      "range": "579 km WLTP",
+      "rangeValue": 579,
+      "accel": "6,4 s",
+      "weightKg": 2090,
+      "weightText": "2090 kg (ref.)",
+      "trunk": 470,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "183 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Select Rango Extendido AWD",
+      "price": "56.360 €",
+      "priceValue": 56360,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "340 CV (250 kW)",
+      "range": "553 km WLTP",
+      "rangeValue": 553,
+      "accel": "5,3 s",
+      "weightKg": 2167,
+      "weightText": "2167 kg",
+      "trunk": 470,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "185 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Premium Rango Extendido AWD",
+      "price": "60.464 €",
+      "priceValue": 60464,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "340 CV (250 kW)",
+      "range": "508 km WLTP",
+      "rangeValue": 508,
+      "accel": "5,3 s",
+      "weightKg": 2209,
+      "weightText": "2209 kg",
+      "trunk": 470,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "185 kW CC / 11 kW CA"
+    },
+    {
+      "name": "Collection Rango Extendido AWD",
+      "price": "60.559 €",
+      "priceValue": 60559,
+      "battery": "77 kWh útiles",
+      "batteryType": "NMC",
+      "power": "340 CV (250 kW)",
+      "range": "526 km WLTP",
+      "rangeValue": 526,
+      "accel": "5,3 s",
+      "weightKg": 2167,
+      "weightText": "2167 kg (ref.)",
+      "trunk": 470,
+      "frunkText": "No",
+      "seats": 5,
+      "charging": "185 kW CC / 11 kW CA"
+    }
+  ],
+  "brandUrl": "https://www.ford.es/turismos/explorer-electrico",
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama España confirmada por Ford promociones: Style, Select, Premium, Collection. PVP tarifa de referencia diciembre 2026 de TodoEléctricos; configuración Ford muestra PVP promocional, se excluye. MY27.75 Style/Premium autonomías 436/409/578/508 confirmadas en tarifa Ford IT 30/11; Select y Collection disponibles en España, cifras de tarifa española (602/553 y 579/526). MY27.75 105 DC, MY26.75 110 DC. Pesos CE con conductor de 75 kg, Collection referencia MY27.25; dimensiones y carga común Ford DE MY27.75. Maletero 470/465 ficha Ford ES. Garantía Ford ES general 3 años sin límite y batería 8/160k 70%. Colores según configurador/tabla opciones española y Collection especial. Fotografías de prensa Ford nórdico, modelos misma carrocería; seis de 2023 y dos de 2026. Business Países Bajos no confirmado España."
+  },
+  "sources": [
+    "https://www.ford.es/compra/promociones/explorer-electrico",
+    "https://www.ford.es/compra/comprar-online/build-your-ford/mec?catalogId=WAEEX-CFU-2024-ExplorerEVESP202775",
+    "https://www.todoelectricos.com/ford/explorer-ev/ofertas/",
+    "https://www.ford.it/content/dam/guxeu/it/documents/pricelists/cars/PL-Explorer_MY2027.75_2C.pdf",
+    "https://www.ford.de/content/dam/guxeu/de/documents/price-list/cars/explorer/Technische_Daten_Ford_Explorer_%20MY27.75_zur_Preisliste_vom_20.11.2026s.pdf",
+    "https://www.fr.ford.ch/content/dam/guxeu/ch/fr_ch/documents/feature-pdfs/FT-new_explorer.pdf",
+    "https://www.fromtheroad.ford.com/content/dam/fordmediasite/eur/en/library/2025/go-electric-drive-2025/factsheets-es/2025%20Go%20Electric%20Explorer%20factsheet%20ES.pdf",
+    "https://www.ford.es/propietario/tu-vehiculo/garantias",
+    "https://www.ford.es/hybrid-electric/all-electric"
+  ],
+  "images": [
+    "img/cars/ford-explorer-electrico/ford_explorer_01.webp",
+    "img/cars/ford-explorer-electrico/ford_explorer_02.webp",
+    "img/cars/ford-explorer-electrico/ford_explorer_03.webp",
+    "img/cars/ford-explorer-electrico/ford_explorer_04.webp",
+    "img/cars/ford-explorer-electrico/ford_explorer_05.webp",
+    "img/cars/ford-explorer-electrico/ford_explorer_06.webp",
+    "img/cars/ford-explorer-electrico/ford_explorer_07.webp",
+    "img/cars/ford-explorer-electrico/ford_explorer_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Ford Explorer eléctrico: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Ford+Explorer+eléctrico+2026+prueba",
+      "thumb": "img/cars/ford-explorer-electrico/ford_explorer_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/ford-explorer-electrico/ford_explorer_01.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2023ford-newelectricexplorer-norway-10-2732295",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2023ford-newelectricexplorer-norway-10-2732295",
+      "note": "2023Ford_NewElectricExplorer_Norway_10. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-explorer-electrico/ford_explorer_02.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2023ford-newelectricexplorer-norway-04-2732285",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2023ford-newelectricexplorer-norway-04-2732285",
+      "note": "2023Ford_NewElectricExplorer_Norway_04. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-explorer-electrico/ford_explorer_03.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2023ford-newelectricexplorer-norway-02-2732304",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2023ford-newelectricexplorer-norway-02-2732304",
+      "note": "2023Ford_NewElectricExplorer_Norway_02. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-explorer-electrico/ford_explorer_04.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2023ford-newelectricexplorer-norway-12-2732288",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2023ford-newelectricexplorer-norway-12-2732288",
+      "note": "2023Ford_NewElectricExplorer_Norway_12. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-explorer-electrico/ford_explorer_05.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2023ford-newelectricexplorer-norway-13-2732296",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2023ford-newelectricexplorer-norway-13-2732296",
+      "note": "2023Ford_NewElectricExplorer_Norway_13. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-explorer-electrico/ford_explorer_06.webp",
+      "source": "https://www.mynewsdesk.com/se/ford/images/2023-ford-newelectricexplorer-studio-24-2732282",
+      "author": "© Ford Sverige / Ford Motor Company",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/ford/images/2023-ford-newelectricexplorer-studio-24-2732282",
+      "note": "2023_FORD_NewElectricExplorer_Studio_24. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-explorer-electrico/ford_explorer_07.webp",
+      "source": "https://www.mynewsdesk.com/no/ford/images/2026-ford-explorer-rapid-red-exterior-01-dot-jpg-3403509",
+      "author": "© Ford Motor Norge",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://www.mynewsdesk.com/no/ford/images/2026-ford-explorer-rapid-red-exterior-01-dot-jpg-3403509",
+      "note": "2026_Ford_Explorer_Rapid_Red_Exterior_01.jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/ford-explorer-electrico/ford_explorer_08.webp",
+      "source": "https://www.mynewsdesk.com/no/ford/images/2026-explorer-collection-1-dot-jpg-3429731",
+      "author": "© Ford Motor Norge",
+      "license": "Uso editorial autorizado (Bruk i media)",
+      "licenseUrl": "https://www.mynewsdesk.com/no/ford/images/2026-explorer-collection-1-dot-jpg-3429731",
+      "note": "2026 EXPLORER COLLECTION (1).jpg. Convertida a WebP sin recortes."
+    }
+  ]
+}
 ];
