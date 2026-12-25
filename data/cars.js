@@ -44919,4 +44919,457 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 206,
+  "brand": "Audi",
+  "model": "S6 Sportback e-tron",
+  "type": "Berlina",
+  "launchYear": 2024,
+  "brandInfo": {
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Audi es un fabricante alemán del Grupo Volkswagen.",
+    "logo": "img/brands/audi.svg"
+  },
+  "brandUrl": "https://www.audi.es/es/modelos/a6-e-tron/s6-sportback-e-tron/",
+  "priceMin": 104380,
+  "priceMax": 104380,
+  "priceText": "104.380 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa en España, IVA incluido, sin ayudas ni financiación."
+  },
+  "rangeText": "639–664 km WLTP",
+  "minRangeVal": 639,
+  "maxRangeVal": 664,
+  "batteryText": "94,9 kWh útiles (100 kWh brutos)",
+  "batteryType": "NMC",
+  "powerText": "503 CV (551 CV Launch Control)",
+  "trunk": 502,
+  "frunkText": "27 L",
+  "seats": 5,
+  "weightText": "2325 kg (sin conductor)",
+  "weightKg": 2325,
+  "acceleration": "3,9 s (Launch Control)",
+  "dimensions": "4,928 × 1,923 × 1,455 m",
+  "charging": "270 kW CC · 11 kW CA",
+  "chargingInfo": {
+    "dcMax": "270 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 21 min",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "description": "El Audi S6 Sportback e-tron es la versión deportiva de la berlina eléctrica A6. Utiliza dos motores, tracción quattro, suspensión neumática adaptativa S y una batería de 800 voltios. El diseño de cinco puertas combina prestaciones de hasta 551 CV con un maletero de 502 litros.",
+  "highlights": [
+    "Tracción quattro y suspensión neumática adaptativa S",
+    "503 CV, 551 CV con Launch Control",
+    "Cargador de 270 kW y arquitectura de 800 V",
+    "Autonomía homologada de 639–664 km WLTP"
+  ],
+  "considerations": [
+    "Precio de acceso superior a 100.000 €",
+    "Peso superior a 2.300 kg",
+    "Los 551 CV y los 3,9 s requieren Launch Control"
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Conducción deportiva",
+    "Uso familiar"
+  ],
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Gris Magnético",
+      "hex": "#606264"
+    },
+    {
+      "name": "Azul Malpelo",
+      "hex": "#205F65"
+    },
+    {
+      "name": "Azul Plasma",
+      "hex": "#35485F"
+    },
+    {
+      "name": "Beige Siam",
+      "hex": "#CFBBA3"
+    },
+    {
+      "name": "Blanco Glaciar",
+      "hex": "#EEEFEF"
+    },
+    {
+      "name": "Gris Tifón",
+      "hex": "#747B81"
+    },
+    {
+      "name": "Negro Mito",
+      "hex": "#202125"
+    },
+    {
+      "name": "Gris Daytona",
+      "hex": "#56585D"
+    }
+  ],
+  "trims": [
+    {
+      "name": "S6 Sportback quattro",
+      "price": "104.380 €",
+      "priceValue": 104380,
+      "battery": "94,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "503 CV (551 CV Launch Control)",
+      "range": "639–664 km WLTP",
+      "rangeValue": 664,
+      "accel": "3,9 s (Launch Control)",
+      "weightKg": 2325,
+      "charging": "270 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 502,
+      "frunkText": "27 L"
+    }
+  ],
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama y datos técnicos contrastados.",
+    "sources": [
+      "https://www.audi.es/es/modelos/a6-e-tron/s6-sportback-e-tron/",
+      "https://www.audi.es/es/modelos/a6-e-tron/s6-sportback-e-tron/diseno/",
+      "https://www.audi.es/es/modelos/a6-e-tron/s6-sportback-e-tron/autonomia-carga/",
+      "https://www.audi.es/es/electromovilidad/preguntas-frecuentes/autonomia/",
+      "https://www.audi.es/es/servicios-cliente/garantias/",
+      "https://www.audi.es/es/stories/tecnologia/baterias-de-alto-voltaje-audi/",
+      "https://www.audi.com/en/audi-technology-lexicon-7180/battery-technology-16872",
+      "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1409/file_en/90f5e59ec2c901c448847f7b9206c31842f6b201/eTD-Audi-S6-Sportback-e-tron-370kW_240731.pdf",
+      "https://www.motormundial.es/audi-a6-e-tron-ahora-solo-en-electrico-y-con-dos-carrocerias/2024/08/16/"
+    ]
+  },
+  "technicalNotes": "PVP oficial Audi España, autonomía combinada WLTP española a 1 de junio de 2026. Peso mínimo sin conductor en ficha técnica; altura mínima según suspensión. Potencia 370 kW normal y 405 kW con Launch Control; aceleración normal 4,1 s. Galería oficial Audi AG de la misma generación, volante y MMI actualizados MY26.",
+  "sources": [
+    "https://www.audi.es/es/modelos/a6-e-tron/s6-sportback-e-tron/",
+    "https://www.audi.es/es/modelos/a6-e-tron/s6-sportback-e-tron/diseno/",
+    "https://www.audi.es/es/modelos/a6-e-tron/s6-sportback-e-tron/autonomia-carga/",
+    "https://www.audi.es/es/electromovilidad/preguntas-frecuentes/autonomia/",
+    "https://www.audi.es/es/servicios-cliente/garantias/",
+    "https://www.audi.es/es/stories/tecnologia/baterias-de-alto-voltaje-audi/",
+    "https://www.audi.com/en/audi-technology-lexicon-7180/battery-technology-16872",
+    "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1409/file_en/90f5e59ec2c901c448847f7b9206c31842f6b201/eTD-Audi-S6-Sportback-e-tron-370kW_240731.pdf",
+    "https://www.motormundial.es/audi-a6-e-tron-ahora-solo-en-electrico-y-con-dos-carrocerias/2024/08/16/"
+  ],
+  "images": [
+    "img/cars/audi-s6-sportback-e-tron/audi_s6_sportback_e_tron_01.webp",
+    "img/cars/audi-s6-sportback-e-tron/audi_s6_sportback_e_tron_02.webp",
+    "img/cars/audi-s6-sportback-e-tron/audi_s6_sportback_e_tron_03.webp",
+    "img/cars/audi-s6-sportback-e-tron/audi_s6_sportback_e_tron_04.webp",
+    "img/cars/audi-s6-sportback-e-tron/audi_s6_sportback_e_tron_05.webp",
+    "img/cars/audi-s6-sportback-e-tron/audi_s6_sportback_e_tron_06.webp",
+    "img/cars/audi-s6-sportback-e-tron/audi_s6_sportback_e_tron_07.webp",
+    "img/cars/audi-s6-sportback-e-tron/audi_s6_sportback_e_tron_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Audi S6 Sportback e-tron — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Audi%20S6%20Sportback%20e-tron%20prueba",
+      "thumb": "img/cars/audi-s6-sportback-e-tron/audi_s6_sportback_e_tron_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/audi-s6-sportback-e-tron/audi_s6_sportback_e_tron_01.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-s6-sportback-e-tron-126869",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-s6-sportback-e-tron-126869",
+      "note": "Audi S6 Sportback e-tron · A244687 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-s6-sportback-e-tron/audi_s6_sportback_e_tron_02.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-s6-sportback-e-tron-126870",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-s6-sportback-e-tron-126870",
+      "note": "Audi S6 Sportback e-tron · A244688 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-s6-sportback-e-tron/audi_s6_sportback_e_tron_03.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-s6-sportback-e-tron-126871",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-s6-sportback-e-tron-126871",
+      "note": "Audi S6 Sportback e-tron · A244689 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-s6-sportback-e-tron/audi_s6_sportback_e_tron_04.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-s6-sportback-e-tron-125366",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-s6-sportback-e-tron-125366",
+      "note": "Audi S6 Sportback e-tron · A243255 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-s6-sportback-e-tron/audi_s6_sportback_e_tron_05.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-s6-sportback-e-tron-125367",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-s6-sportback-e-tron-125367",
+      "note": "Audi S6 Sportback e-tron · A243256 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-s6-sportback-e-tron/audi_s6_sportback_e_tron_06.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-s6-sportback-e-tron-126873",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-s6-sportback-e-tron-126873",
+      "note": "Audi S6 Sportback e-tron · A244691 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-s6-sportback-e-tron/audi_s6_sportback_e_tron_07.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-s6-sportback-e-tron-126872",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-s6-sportback-e-tron-126872",
+      "note": "Audi S6 Sportback e-tron · A244690 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-s6-sportback-e-tron/audi_s6_sportback_e_tron_08.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-s6-sportback-e-tron-126868",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-s6-sportback-e-tron-126868",
+      "note": "Audi S6 Sportback e-tron · A244686 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    }
+  ]
+},
+{
+  "id": 207,
+  "brand": "Audi",
+  "model": "S6 Avant e-tron",
+  "type": "Familiar",
+  "launchYear": 2024,
+  "brandInfo": {
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Audi es un fabricante alemán del Grupo Volkswagen.",
+    "logo": "img/brands/audi.svg"
+  },
+  "brandUrl": "https://www.audi.es/es/modelos/a6-e-tron/s6-avant-e-tron/",
+  "priceMin": 106880,
+  "priceMax": 106880,
+  "priceText": "106.880 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa en España, IVA incluido, sin ayudas ni financiación."
+  },
+  "rangeText": "610–638 km WLTP",
+  "minRangeVal": 610,
+  "maxRangeVal": 638,
+  "batteryText": "94,9 kWh útiles (100 kWh brutos)",
+  "batteryType": "NMC",
+  "powerText": "503 CV (551 CV Launch Control)",
+  "trunk": 502,
+  "frunkText": "27 L",
+  "seats": 5,
+  "weightText": "2335 kg (sin conductor)",
+  "weightKg": 2335,
+  "acceleration": "3,9 s (Launch Control)",
+  "dimensions": "4,928 × 1,923 × 1,493 m",
+  "charging": "270 kW CC · 11 kW CA",
+  "chargingInfo": {
+    "dcMax": "270 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 21 min",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "description": "El Audi S6 Avant e-tron es la variante deportiva familiar del A6 eléctrico. Cuenta con dos motores, tracción quattro, suspensión neumática adaptativa S y batería de 800 voltios. Su carrocería Avant ofrece 502 litros de maletero, ampliables a 1.422.",
+  "highlights": [
+    "Tracción quattro y suspensión neumática adaptativa S",
+    "503 CV, 551 CV con Launch Control",
+    "Cargador de 270 kW y arquitectura de 800 V",
+    "Maletero ampliable a 1.422 L"
+  ],
+  "considerations": [
+    "Precio de acceso superior a 100.000 €",
+    "Peso superior a 2.300 kg",
+    "Los 551 CV y los 3,9 s requieren Launch Control"
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Conducción deportiva",
+    "Uso familiar"
+  ],
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Gris Magnético",
+      "hex": "#606264"
+    },
+    {
+      "name": "Azul Malpelo",
+      "hex": "#205F65"
+    },
+    {
+      "name": "Azul Plasma",
+      "hex": "#35485F"
+    },
+    {
+      "name": "Beige Siam",
+      "hex": "#CFBBA3"
+    },
+    {
+      "name": "Blanco Glaciar",
+      "hex": "#EEEFEF"
+    },
+    {
+      "name": "Gris Tifón",
+      "hex": "#747B81"
+    },
+    {
+      "name": "Negro Mito",
+      "hex": "#202125"
+    },
+    {
+      "name": "Gris Daytona",
+      "hex": "#56585D"
+    }
+  ],
+  "trims": [
+    {
+      "name": "S6 Avant quattro",
+      "price": "106.880 €",
+      "priceValue": 106880,
+      "battery": "94,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "503 CV (551 CV Launch Control)",
+      "range": "610–638 km WLTP",
+      "rangeValue": 638,
+      "accel": "3,9 s (Launch Control)",
+      "weightKg": 2335,
+      "charging": "270 kW CC / 11 kW CA",
+      "traction": "Total quattro",
+      "trunk": 502,
+      "frunkText": "27 L"
+    }
+  ],
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Gama y datos técnicos contrastados.",
+    "sources": [
+      "https://www.audi.es/es/modelos/a6-e-tron/s6-avant-e-tron/",
+      "https://www.audi.es/es/modelos/a6-e-tron/s6-avant-e-tron/diseno/",
+      "https://www.audi.es/es/modelos/a6-e-tron/s6-avant-e-tron/autonomia-carga/",
+      "https://www.audi.es/es/electromovilidad/preguntas-frecuentes/autonomia/",
+      "https://www.audi.es/es/servicios-cliente/garantias/",
+      "https://www.audi.es/es/stories/tecnologia/baterias-de-alto-voltaje-audi/",
+      "https://www.audi.com/en/audi-technology-lexicon-7180/battery-technology-16872",
+      "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1408/file_en/3b553d1d0e6e28f5b1c2b78e66e7ccbe540f899e/eTD-Audi-S6-Avant-e-tron-370kW_240731.pdf",
+      "https://www.motormundial.es/audi-a6-e-tron-ahora-solo-en-electrico-y-con-dos-carrocerias/2024/08/16/"
+    ]
+  },
+  "technicalNotes": "PVP oficial Audi España, autonomía combinada WLTP española a 1 de junio de 2026. Peso mínimo sin conductor en ficha técnica; altura mínima según suspensión. Potencia 370 kW normal y 405 kW con Launch Control; aceleración normal 4,1 s. Galería oficial Audi AG de la misma generación, volante y MMI actualizados MY26.",
+  "sources": [
+    "https://www.audi.es/es/modelos/a6-e-tron/s6-avant-e-tron/",
+    "https://www.audi.es/es/modelos/a6-e-tron/s6-avant-e-tron/diseno/",
+    "https://www.audi.es/es/modelos/a6-e-tron/s6-avant-e-tron/autonomia-carga/",
+    "https://www.audi.es/es/electromovilidad/preguntas-frecuentes/autonomia/",
+    "https://www.audi.es/es/servicios-cliente/garantias/",
+    "https://www.audi.es/es/stories/tecnologia/baterias-de-alto-voltaje-audi/",
+    "https://www.audi.com/en/audi-technology-lexicon-7180/battery-technology-16872",
+    "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1408/file_en/3b553d1d0e6e28f5b1c2b78e66e7ccbe540f899e/eTD-Audi-S6-Avant-e-tron-370kW_240731.pdf",
+    "https://www.motormundial.es/audi-a6-e-tron-ahora-solo-en-electrico-y-con-dos-carrocerias/2024/08/16/"
+  ],
+  "images": [
+    "img/cars/audi-s6-avant-e-tron/audi_s6_avant_e_tron_01.webp",
+    "img/cars/audi-s6-avant-e-tron/audi_s6_avant_e_tron_02.webp",
+    "img/cars/audi-s6-avant-e-tron/audi_s6_avant_e_tron_03.webp",
+    "img/cars/audi-s6-avant-e-tron/audi_s6_avant_e_tron_04.webp",
+    "img/cars/audi-s6-avant-e-tron/audi_s6_avant_e_tron_05.webp",
+    "img/cars/audi-s6-avant-e-tron/audi_s6_avant_e_tron_06.webp",
+    "img/cars/audi-s6-avant-e-tron/audi_s6_avant_e_tron_07.webp",
+    "img/cars/audi-s6-avant-e-tron/audi_s6_avant_e_tron_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Audi S6 Avant e-tron — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Audi%20S6%20Avant%20e-tron%20prueba",
+      "thumb": "img/cars/audi-s6-avant-e-tron/audi_s6_avant_e_tron_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/audi-s6-avant-e-tron/audi_s6_avant_e_tron_01.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-s6-avant-e-tron-126866",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-s6-avant-e-tron-126866",
+      "note": "Audi S6 Avant e-tron · A244684 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-s6-avant-e-tron/audi_s6_avant_e_tron_02.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-s6-avant-e-tron-126859",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-s6-avant-e-tron-126859",
+      "note": "Audi S6 Avant e-tron · A244677 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-s6-avant-e-tron/audi_s6_avant_e_tron_03.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-s6-avant-e-tron-126861",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-s6-avant-e-tron-126861",
+      "note": "Audi S6 Avant e-tron · A244679 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-s6-avant-e-tron/audi_s6_avant_e_tron_04.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-s6-avant-e-tron-126864",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-s6-avant-e-tron-126864",
+      "note": "Audi S6 Avant e-tron · A244682 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-s6-avant-e-tron/audi_s6_avant_e_tron_05.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-s6-avant-e-tron-125680",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-s6-avant-e-tron-125680",
+      "note": "Audi S6 Avant e-tron · A243569 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-s6-avant-e-tron/audi_s6_avant_e_tron_06.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-s6-avant-e-tron-126865",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-s6-avant-e-tron-126865",
+      "note": "Audi S6 Avant e-tron · A244683 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-s6-avant-e-tron/audi_s6_avant_e_tron_07.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-s6-avant-e-tron-125677",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-s6-avant-e-tron-125677",
+      "note": "Audi S6 Avant e-tron · A243566 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    },
+    {
+      "path": "/img/cars/audi-s6-avant-e-tron/audi_s6_avant_e_tron_08.webp",
+      "source": "https://www.audi.com/en/images/detail/audi-s6-avant-e-tron-125670",
+      "author": "AUDI AG",
+      "license": "Uso editorial autorizado gratuito",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-s6-avant-e-tron-125670",
+      "note": "Audi S6 Avant e-tron · A243559 · fotografía oficial; conversión WEBP y reducción de tamaño sin recorte."
+    }
+  ]
+}
 ];
