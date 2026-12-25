@@ -53480,4 +53480,425 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 237,
+  "brand": "Renault",
+  "model": "Master Furgón E-Tech eléctrico",
+  "slug": "renault-master-furgon-electrico",
+  "type": "Furgoneta de carga",
+  "launchYear": 2024,
+  "seats": 3,
+  "priceMin": 66562,
+  "priceMax": 77234,
+  "priceText": "66.562–77.234 €",
+  "rangeText": "176–459 km",
+  "minRangeVal": 176,
+  "maxRangeVal": 459,
+  "batteryText": "40–87 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "130–140 CV",
+  "trunk": 14800,
+  "trunkText": "10.800–14.800 L (zona de carga)",
+  "frunkText": "No",
+  "weightKg": 2283,
+  "weightText": "2.283–2.572 kg (según versión)",
+  "acceleration": "No publicado",
+  "dimensions": "5,680–6,310 × 2,080 × 2,501–2,780 m",
+  "charging": "50–130 kW CC · 11 kW CA",
+  "description": "El Renault Master Furgón E-Tech eléctrico de cuarta generación es una furgoneta de gran capacidad con nueve variantes de carrocería, masa máxima y batería en el configurador español. Las versiones de 40 kWh se orientan al reparto urbano y las de 87 kWh a rutas regionales, con diferentes capacidades de carga y hasta tres plazas.",
+  "highlights": [
+    "Tres formatos de carrocería: L2H2, L3H2 y L3H3.",
+    "Volumen de carga de 10.800 a 14.800 litros.",
+    "Batería de 40 o 87 kWh, con 176–459 km WLTP según versión.",
+    "Carga útil de 928 a 1.514 kg en las configuraciones base consultadas."
+  ],
+  "considerations": [
+    "Las versiones de 40 kWh tienen autonomía limitada a trayectos urbanos.",
+    "La carga rápida de 130 kW sólo está disponible con batería de 87 kWh.",
+    "La masa máxima autorizada y el peso de carga varían según versión y equipamiento."
+  ],
+  "idealFor": [
+    "Reparto urbano",
+    "Transporte profesional",
+    "Logística regional"
+  ],
+  "trims": [
+    {
+      "name": "L2H2 3500 · 40 kWh",
+      "price": "66.562 €",
+      "priceValue": 66562,
+      "battery": "40 kWh útiles",
+      "batteryType": "NMC",
+      "power": "96 kW (130 CV)",
+      "range": "177 km WLTP",
+      "rangeValue": 177,
+      "weightKg": 2283,
+      "weightText": "2283 kg",
+      "payloadKg": 1217,
+      "grossWeightKg": 3500,
+      "accel": "No publicado",
+      "charging": "50 kW CC / 11 kW CA",
+      "trunk": 10800,
+      "frunkText": "No",
+      "seats": 3,
+      "traction": "Tracción delantera",
+      "source": "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHRn0AhkAhGnAhIFAhG4AhHg%2FAfOJR2Rw8Gw&stepType=summary"
+    },
+    {
+      "name": "L2H2 3500 · 87 kWh",
+      "price": "73.822 €",
+      "priceValue": 73822,
+      "battery": "87 kWh útiles",
+      "batteryType": "NMC",
+      "power": "105 kW (140 CV)",
+      "range": "420 km WLTP",
+      "rangeValue": 420,
+      "weightKg": 2480,
+      "weightText": "2480 kg",
+      "payloadKg": 1020,
+      "grossWeightKg": 3500,
+      "accel": "No publicado",
+      "charging": "130 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 10800,
+      "frunkText": "No",
+      "seats": 3,
+      "traction": "Tracción delantera",
+      "source": "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHRn0AhkAhGnAhIFAhG4AhHg%2FAfOJR2Rw8Gg&stepType=summary"
+    },
+    {
+      "name": "L2H2 3800 · 40 kWh",
+      "price": "67.167 €",
+      "priceValue": 67167,
+      "battery": "40 kWh útiles",
+      "batteryType": "NMC",
+      "power": "96 kW (130 CV)",
+      "range": "198 km WLTP",
+      "rangeValue": 198,
+      "weightKg": 2286,
+      "weightText": "2286 kg",
+      "payloadKg": 1514,
+      "grossWeightKg": 3800,
+      "accel": "No publicado",
+      "charging": "50 kW CC / 11 kW CA",
+      "trunk": 10800,
+      "frunkText": "No",
+      "seats": 3,
+      "traction": "Tracción delantera",
+      "source": "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHRn0AhkAhGnAhIFAhG5AhHg%2FAfOJR2Vw8Gw&stepType=summary"
+    },
+    {
+      "name": "L2H2 4000 · 87 kWh",
+      "price": "75.032 €",
+      "priceValue": 75032,
+      "battery": "87 kWh útiles",
+      "batteryType": "NMC",
+      "power": "105 kW (140 CV)",
+      "range": "459 km WLTP",
+      "rangeValue": 459,
+      "weightKg": 2486,
+      "weightText": "2486 kg",
+      "payloadKg": 1514,
+      "grossWeightKg": 4000,
+      "accel": "No publicado",
+      "charging": "130 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 10800,
+      "frunkText": "No",
+      "seats": 3,
+      "traction": "Tracción delantera",
+      "source": "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHRn0AhkAhGnAhIFAhG6AhHg%2FAfN2aJRw8Gg&stepType=summary"
+    },
+    {
+      "name": "L3H2 3500 · 40 kWh",
+      "price": "68.522 €",
+      "priceValue": 68522,
+      "battery": "40 kWh útiles",
+      "batteryType": "NMC",
+      "power": "96 kW (130 CV)",
+      "range": "176 km WLTP",
+      "rangeValue": 176,
+      "weightKg": 2354,
+      "weightText": "2354 kg",
+      "payloadKg": 1146,
+      "grossWeightKg": 3500,
+      "accel": "No publicado",
+      "charging": "50 kW CC / 11 kW CA",
+      "trunk": 13000,
+      "frunkText": "No",
+      "seats": 3,
+      "traction": "Tracción delantera",
+      "source": "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHRn0AhkAhGnAhIGAhG4AhHg%2FAfOJV2Rw8Gw&stepType=summary"
+    },
+    {
+      "name": "L3H2 3500 · 87 kWh",
+      "price": "75.782 €",
+      "priceValue": 75782,
+      "battery": "87 kWh útiles",
+      "batteryType": "NMC",
+      "power": "105 kW (140 CV)",
+      "range": "416 km WLTP",
+      "rangeValue": 416,
+      "weightKg": 2551,
+      "weightText": "2551 kg",
+      "payloadKg": 949,
+      "grossWeightKg": 3500,
+      "accel": "No publicado",
+      "charging": "130 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 13000,
+      "frunkText": "No",
+      "seats": 3,
+      "traction": "Tracción delantera",
+      "source": "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHRn0AhkAhGnAhIGAhG4AhHg%2FAfOJV2Rw8Gg&stepType=summary"
+    },
+    {
+      "name": "L3H2 3800 · 40 kWh",
+      "price": "69.127 €",
+      "priceValue": 69127,
+      "battery": "40 kWh útiles",
+      "batteryType": "NMC",
+      "power": "96 kW (130 CV)",
+      "range": "197 km WLTP",
+      "rangeValue": 197,
+      "weightKg": 2356,
+      "weightText": "2356 kg",
+      "payloadKg": 1444,
+      "grossWeightKg": 3800,
+      "accel": "No publicado",
+      "charging": "50 kW CC / 11 kW CA",
+      "trunk": 13000,
+      "frunkText": "No",
+      "seats": 3,
+      "traction": "Tracción delantera",
+      "source": "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHRn0AhkAhGnAhIGAhG5AhHg%2FAfOJV2Vw8Gw&stepType=summary"
+    },
+    {
+      "name": "L3H2 4000 · 87 kWh",
+      "price": "76.992 €",
+      "priceValue": 76992,
+      "battery": "87 kWh útiles",
+      "batteryType": "NMC",
+      "power": "105 kW (140 CV)",
+      "range": "456 km WLTP",
+      "rangeValue": 456,
+      "weightKg": 2556,
+      "weightText": "2556 kg",
+      "payloadKg": 1444,
+      "grossWeightKg": 4000,
+      "accel": "No publicado",
+      "charging": "130 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 13000,
+      "frunkText": "No",
+      "seats": 3,
+      "traction": "Tracción delantera",
+      "source": "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHRn0AhkAhGnAhIGAhG6AhHg%2FAfN2aJVw8Gg&stepType=summary"
+    },
+    {
+      "name": "L3H3 3500 · 87 kWh",
+      "price": "77.234 €",
+      "priceValue": 77234,
+      "battery": "87 kWh útiles",
+      "batteryType": "NMC",
+      "power": "105 kW (140 CV)",
+      "range": "400 km WLTP",
+      "rangeValue": 400,
+      "weightKg": 2572,
+      "weightText": "2572 kg",
+      "payloadKg": 928,
+      "grossWeightKg": 3500,
+      "accel": "No publicado",
+      "charging": "130 kW CC / 11 kW CA (22 opc.)",
+      "trunk": 14800,
+      "frunkText": "No",
+      "seats": 3,
+      "traction": "Tracción delantera",
+      "source": "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHRn0AhkAhGnAhIHAhG4AhHg%2FAfOJZ2Rw8Gg&stepType=summary"
+    }
+  ],
+  "images": [
+    "img/cars/renault-master-furgon-electrico/renault_master_01.webp",
+    "img/cars/renault-master-furgon-electrico/renault_master_02.webp",
+    "img/cars/renault-master-furgon-electrico/renault_master_03.webp",
+    "img/cars/renault-master-furgon-electrico/renault_master_04.webp",
+    "img/cars/renault-master-furgon-electrico/renault_master_05.webp",
+    "img/cars/renault-master-furgon-electrico/renault_master_06.webp",
+    "img/cars/renault-master-furgon-electrico/renault_master_07.webp",
+    "img/cars/renault-master-furgon-electrico/renault_master_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "name": "renault_master_01.webp",
+      "source": "https://renault.mynewsdesk.com/images/705a1200-punkt-jpg-3062584",
+      "author": "@GREG",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://renault.mynewsdesk.com/images/705a1200-punkt-jpg-3062584",
+      "path": "/img/cars/renault-master-furgon-electrico/renault_master_01.webp",
+      "note": "Renault Master E-Tech eléctrico, fotografía oficial de la cuarta generación; el habitáculo corresponde a la presentación de 2024. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_master_02.webp",
+      "source": "https://renault.mynewsdesk.com/images/95a6300-punkt-jpg-3058107",
+      "author": "@GREG",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://renault.mynewsdesk.com/images/95a6300-punkt-jpg-3058107",
+      "path": "/img/cars/renault-master-furgon-electrico/renault_master_02.webp",
+      "note": "Renault Master E-Tech eléctrico, fotografía oficial de la cuarta generación; el habitáculo corresponde a la presentación de 2024. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_master_03.webp",
+      "source": "https://www.mynewsdesk.com/se/renault/images/all-new-renault-master-26-2911101",
+      "author": "Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/renault/images/all-new-renault-master-26-2911101",
+      "path": "/img/cars/renault-master-furgon-electrico/renault_master_03.webp",
+      "note": "Renault Master E-Tech eléctrico, fotografía oficial de la cuarta generación; el habitáculo corresponde a la presentación de 2024. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_master_04.webp",
+      "source": "https://www.mynewsdesk.com/dk/renault-danmark/images/interioer1-2911144",
+      "author": "Renault",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/renault-danmark/images/interioer1-2911144",
+      "path": "/img/cars/renault-master-furgon-electrico/renault_master_04.webp",
+      "note": "Renault Master E-Tech eléctrico, fotografía oficial de la cuarta generación; el habitáculo corresponde a la presentación de 2024. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_master_05.webp",
+      "source": "https://renault.mynewsdesk.com/images/95a3976-punkt-jpg-3058103",
+      "author": "@GREG",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://renault.mynewsdesk.com/images/95a3976-punkt-jpg-3058103",
+      "path": "/img/cars/renault-master-furgon-electrico/renault_master_05.webp",
+      "note": "Renault Master E-Tech eléctrico, fotografía oficial de la cuarta generación; el habitáculo corresponde a la presentación de 2024. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_master_06.webp",
+      "source": "https://www.mynewsdesk.com/se/renault/images/all-new-renault-master-23-2911097",
+      "author": "Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/renault/images/all-new-renault-master-23-2911097",
+      "path": "/img/cars/renault-master-furgon-electrico/renault_master_06.webp",
+      "note": "Renault Master E-Tech eléctrico, fotografía oficial de la cuarta generación; el habitáculo corresponde a la presentación de 2024. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_master_07.webp",
+      "source": "https://renault.mynewsdesk.com/images/95a4191-punkt-jpg-3058106",
+      "author": "@GREG",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://renault.mynewsdesk.com/images/95a4191-punkt-jpg-3058106",
+      "path": "/img/cars/renault-master-furgon-electrico/renault_master_07.webp",
+      "note": "Renault Master E-Tech eléctrico, fotografía oficial de la cuarta generación; el habitáculo corresponde a la presentación de 2024. Redimensionada y convertida a WEBP sin recorte."
+    },
+    {
+      "name": "renault_master_08.webp",
+      "source": "https://www.mynewsdesk.com/se/renault/images/all-new-renault-master-30-2911082",
+      "author": "Renault",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/renault/images/all-new-renault-master-30-2911082",
+      "path": "/img/cars/renault-master-furgon-electrico/renault_master_08.webp",
+      "note": "Renault Master E-Tech eléctrico, fotografía oficial de la cuarta generación; el habitáculo corresponde a la presentación de 2024. Redimensionada y convertida a WEBP sin recorte."
+    }
+  ],
+  "photoSources": [
+    "https://renault.mynewsdesk.com/images/705a1200-punkt-jpg-3062584",
+    "https://renault.mynewsdesk.com/images/95a6300-punkt-jpg-3058107",
+    "https://www.mynewsdesk.com/se/renault/images/all-new-renault-master-26-2911101",
+    "https://www.mynewsdesk.com/dk/renault-danmark/images/interioer1-2911144",
+    "https://renault.mynewsdesk.com/images/95a3976-punkt-jpg-3058103",
+    "https://www.mynewsdesk.com/se/renault/images/all-new-renault-master-23-2911097",
+    "https://renault.mynewsdesk.com/images/95a4191-punkt-jpg-3058106",
+    "https://www.mynewsdesk.com/se/renault/images/all-new-renault-master-30-2911082"
+  ],
+  "colors": [
+    {
+      "name": "Blanco mineral",
+      "hex": "#EEEEEB"
+    },
+    {
+      "name": "Gris urbano",
+      "hex": "#666A6C"
+    },
+    {
+      "name": "Rojo vivo",
+      "hex": "#B82B32"
+    },
+    {
+      "name": "Gris sideral",
+      "hex": "#92979B"
+    },
+    {
+      "name": "Azul gris",
+      "hex": "#55757F"
+    },
+    {
+      "name": "Verde agave",
+      "hex": "#697A69"
+    },
+    {
+      "name": "Negro nacarado",
+      "hex": "#202124"
+    }
+  ],
+  "colorSources": [
+    "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html"
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Renault+Master+E-Tech+electric+prueba",
+      "thumb": "img/cars/renault-master-furgon-electrico/renault_master_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/renault.png",
+    "group": "Renault Group",
+    "relation": "Marca del grupo",
+    "note": "Renault es un fabricante francés de automóviles y la marca principal de Renault Group, con una amplia trayectoria en vehículos eléctricos."
+  },
+  "countryOrigin": "Francia",
+  "automotiveGroup": "Renault Group",
+  "brandUrl": "https://empresas.renault.es/gama-master/master-furgon-electrico.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP oficial al contado, IVA incluido, sin ayudas, CAE ni financiación.",
+    "source": "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html"
+  },
+  "chargingInfo": {
+    "dcMax": "130 kW",
+    "acMax": "11 kW (22 kW opcional en 87 kWh)",
+    "fastChargeText": "15–80 % en 38 min (87 kWh)",
+    "connector": "CCS2",
+    "v2l": "Según equipamiento"
+  },
+  "warranty": {
+    "vehicle": "3 años (según condiciones comerciales)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "sources": [
+    "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html",
+    "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHRn0AhkAhGnAhIFAhG4AhHg%2FAfOJR2Rw8Gw&stepType=summary",
+    "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHRn0AhkAhGnAhIFAhG4AhHg%2FAfOJR2Rw8Gg&stepType=summary",
+    "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHRn0AhkAhGnAhIFAhG5AhHg%2FAfOJR2Vw8Gw&stepType=summary",
+    "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHRn0AhkAhGnAhIFAhG6AhHg%2FAfN2aJRw8Gg&stepType=summary",
+    "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHRn0AhkAhGnAhIGAhG4AhHg%2FAfOJV2Rw8Gw&stepType=summary",
+    "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHRn0AhkAhGnAhIGAhG4AhHg%2FAfOJV2Rw8Gg&stepType=summary",
+    "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHRn0AhkAhGnAhIGAhG5AhHg%2FAfOJV2Vw8Gw&stepType=summary",
+    "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHRn0AhkAhGnAhIGAhG6AhHg%2FAfN2aJVw8Gg&stepType=summary",
+    "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html?conf=https%3A%2F%2Fes.co.rplug.renault.com%2Fc%2FBAHRn0AhkAhGnAhIHAhG4AhHg%2FAfOJZ2Rw8Gg&stepType=summary",
+    "https://catalogo.renault.es/es/mobile/master_xdd/mobile/ct_master_etech_xdd_june_2024.pdf",
+    "https://empresas.renault.es/gama-master/master-furgon.html",
+    "https://empresas.renault.es/gama-master/master/motor-electrico.html",
+    "https://www.renault.es/e-tech-electrico/bateria.html",
+    "https://business.renault.co.uk/e-tech-electric-technology/electric-vans-driving-range.html",
+    "https://www.leprogres.fr/magazine-automobile/2024/06/14/nouveau-renault-master-e-tech-le-fourgon-lourd-qui-tient-ses-promesses",
+    "https://prensa.renault.es/renault-master-2026-nuevos-equipamientos-nuevas-baterias-electricas-y-liderazgo-en-el-mercado-europeo-de-grandes-furgones/?lang=spa"
+  ],
+  "technicalNotes": "Las nueve versiones se verificaron directamente en configurador oficial España (cada URL de configuración y PVP contado IVA sin promociones). Autonomía exacta 177/420/198/459/176/416/197/456/400 distintas de referencias genéricas. Carga útil de datos técnicos del resumen (no la cifra genérica de selector), pesos derivados de MMA menos carga útil. Medidas L3H3 14.800 L según tabla fabricante; altura aprox. 2,78 m. No hay 0–100 publicado; se excluye del ranking de aceleración (nunca 0 s). NMC 40 y 87; actualización MY26 mid-nickel 87 kWh, disponibilidad de nueva consola depende versión/stock; fotos de lanzamiento misma generación.",
+  "dataStatus": {
+    "checkedAt": "25/12/2026",
+    "status": "Nueve versiones en configurador español verificadas. Aceleración no publicada.",
+    "source": "https://empresas.renault.es/gama-master/master-furgon-electrico/configurador.html"
+  }
+}
 ];
