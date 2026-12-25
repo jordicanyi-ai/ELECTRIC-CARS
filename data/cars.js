@@ -2567,10 +2567,10 @@ const carsData = [
     "model": "Born",
     "type": "Compacto",
     "launchYear": 2026,
-    "priceMin": 39500,
-    "priceMax": 50550,
-    "priceText": "39.500–50.550 €",
-    "rangeText": "413–631 km (catálogo)",
+    "priceMin": 39930,
+    "priceMax": 51110,
+    "priceText": "39.930–51.110 €",
+    "rangeText": "413–631 km WLTP",
     "minRangeVal": 413,
     "maxRangeVal": 631,
     "batteryText": "58–79 kWh útiles (61–84 brutos)",
@@ -2588,10 +2588,10 @@ const carsData = [
       "Versión VZ de 326 CV y aceleración 0–100 km/h en 5,6 s",
       "Diseño e interior renovados en 2026",
       "Pantalla de 12,9 pulgadas y cuadro digital de 10,25 pulgadas",
-      "Función V2L para alimentar dispositivos externos"
+      "Función V2L de serie en VZ y opcional en otros acabados"
     ],
     "considerations": [
-      "Tarifa de lanzamiento desde 39.500 €; oferta al contado separada de 37.210,53 € hasta 31/12/2026.",
+      "Oferta al contado Born+ de 37.210,53 € hasta 31/12/2026, separada de tarifa.",
       "Maletero de 385 litros",
       "Bomba de calor opcional según configuración",
       "Algunas funciones de asistencia y equipamiento requieren paquetes opcionales"
@@ -2610,7 +2610,7 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "Tarifa MY27 de abril de 2026 como referencia, sin ayudas, financiación ni descuentos; PVP vigente de cada acabado pendiente. Oferta al contado Born+ 190 CV: 37.210,53 € hasta 31/12/2026 según CUPRA España, separada de tarifa. La página de oferta dice 59 kWh; el catálogo técnico de octubre indica 58 útiles/61 brutos."
+      "note": "PVP de tarifa en España, IVA incluido, sin ayudas ni financiación."
     },
     "chargingInfo": {
       "dcMax": "105 kW (58 kWh) / 183 kW (79 kWh)",
@@ -2621,41 +2621,41 @@ const carsData = [
     "trims": [
       {
         "name": "Born+ 58 kWh",
-        "price": "39.500 €",
-        "priceValue": 39500,
+        "price": "39.930 €",
+        "priceValue": 39930,
         "battery": "58 útiles / 61 brutos kWh",
         "batteryType": "LFP",
         "power": "190 CV",
         "range": "413–484 km WLTP",
         "rangeValue": 484,
         "accel": "8,0 s",
-        "weightKg": 1899,
+        "weightKg": 1824,
         "charging": "105 kW CC; 11 kW CA; 26 min 10–80 %"
       },
       {
         "name": "Born Endurance 79 kWh",
-        "price": "43.500 €",
-        "priceValue": 43500,
+        "price": "43.980 €",
+        "priceValue": 43980,
         "battery": "79 útiles / 84 brutos kWh",
         "batteryType": "NMC",
         "power": "231 CV",
         "range": "538–627 km WLTP",
         "rangeValue": 627,
         "accel": "7,0 s",
-        "weightKg": 1964,
+        "weightKg": 1889,
         "charging": "183 kW CC; 11 kW CA; 29 min 10–80 %"
       },
       {
         "name": "Born VZ 79 kWh",
-        "price": "50.550 €",
-        "priceValue": 50550,
+        "price": "51.110 €",
+        "priceValue": 51110,
         "battery": "79 útiles / 84 brutos kWh",
         "batteryType": "NMC",
         "power": "326 CV",
         "range": "552–631 km WLTP",
         "rangeValue": 631,
         "accel": "5,6 s",
-        "weightKg": 2004,
+        "weightKg": 1929,
         "charging": "183 kW CC; 11 kW CA; 29 min 10–80 %"
       }
     ],
@@ -2710,23 +2710,45 @@ const carsData = [
     },
     "brandUrl": "https://www.cupra.com/es-es/coches/born",
     "dataStatus": {
-      "checkedAt": "23/12/2026",
-      "status": "Catálogo oficial internacional de octubre de 2026 confirma autonomía por equipamiento, química, aceleración, pesos (criterio no especificado) y carga. Garantía española 70 %. PVP de abril conservados, oferta al contado Born+ verificada; tarifa actual exacta de cada acabado y galería pendientes.",
+      "checkedAt": "25/12/2026",
+      "status": "Tarifa oficial y ficha técnica contrastadas.",
       "sources": [
+        "https://www.seat-cupra-mediacenter.es/content/dam/seat-media-center/models-all-brands/cupra-models/cupra-born/listado-de-precios-y-equipamiento/Listado%20de%20precios%20%28PVP%29%20y%20equipamiento%20-%20Gama%20CUPRA%20Born%20%28diciembre%202026%29.pdf",
+        "https://www.seat-cupra-mediacenter.es/content/dam/seat-media-center/models-all-brands/cupra-models/cupra-born/technical-data/ficha-tecnica-born-new.pdf",
         "https://www.cupra.com/es-es/coches/born-2026",
         "https://www.cupra.com/content/dam/public/cupra-website/cars/born-2026/pdf/new-cupra-born-catalogue-october2026.pdf#page=33",
         "https://www.cupra.com/es-es/propietarios/garantias-de-coche",
         "https://www.cupra.com/es-es/ofertas/cupra-born-140kw-190cv-59kwh"
       ]
     },
-    "weightText": "1.899–2.004 kg (catálogo)",
+    "weightText": "1.824–1.929 kg (sin conductor)",
     "sources": [
+      "https://www.seat-cupra-mediacenter.es/content/dam/seat-media-center/models-all-brands/cupra-models/cupra-born/listado-de-precios-y-equipamiento/Listado%20de%20precios%20%28PVP%29%20y%20equipamiento%20-%20Gama%20CUPRA%20Born%20%28diciembre%202026%29.pdf",
+      "https://www.seat-cupra-mediacenter.es/content/dam/seat-media-center/models-all-brands/cupra-models/cupra-born/technical-data/ficha-tecnica-born-new.pdf",
       "https://www.cupra.com/es-es/coches/born-2026",
       "https://www.cupra.com/content/dam/public/cupra-website/cars/born-2026/pdf/new-cupra-born-catalogue-october2026.pdf#page=33",
       "https://www.cupra.com/es-es/propietarios/garantias-de-coche",
       "https://www.cupra.com/es-es/ofertas/cupra-born-140kw-190cv-59kwh"
     ],
-    "trimResearchNotes": [{"version":"Born+ 58 kWh","field":"range","original":"413–484 km WLTP (catálogo)"},{"version":"Born Endurance 79 kWh","field":"range","original":"538–627 km WLTP (catálogo)"},{"version":"Born VZ 79 kWh","field":"range","original":"552–631 km WLTP (catálogo)"}]
+    "trimResearchNotes": [
+      {
+        "version": "Born+ 58 kWh",
+        "field": "range",
+        "original": "413–484 km WLTP (catálogo)"
+      },
+      {
+        "version": "Born Endurance 79 kWh",
+        "field": "range",
+        "original": "538–627 km WLTP (catálogo)"
+      },
+      {
+        "version": "Born VZ 79 kWh",
+        "field": "range",
+        "original": "552–631 km WLTP (catálogo)"
+      }
+    ],
+    "weightKg": 1824,
+    "technicalNotes": "Tarifa diciembre MY27 v.3 vigente 26/10/2026: 39.930/43.980/51.110 €. Tarifa denomina 59 kWh el Born+, ficha técnica específica confirma 58 útiles/61 brutos y química LFP. Peso mínimo sin conductor: 75 kg menos que los 1.899/1.964/2.004 kg en orden de marcha con conductor. Tiempo de recarga 10–80 % del catálogo octubre, ficha española rotula 5–80 % con mismo tiempo."
   },
   {
     "id": 57,
