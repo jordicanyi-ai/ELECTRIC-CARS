@@ -36416,4 +36416,206 @@ const carsData = [
     }
   ]
 }
+,
+{
+  "id": 174,
+  "brand": "Dongfeng",
+  "model": "VIGO",
+  "type": "SUV compacto",
+  "launchYear": 2026,
+  "brandInfo": {
+    "logo": "img/brands/dongfeng.svg",
+    "group": "Dongfeng Motor Corporation",
+    "relation": "Marcas Nammi, Voyah y M-Hero; alianzas industriales con Nissan y Stellantis",
+    "note": "Fabricante chino fundado en 1969, con sede en Wuhan."
+  },
+  "priceMin": 31990,
+  "priceMax": 31990,
+  "priceText": "31.990 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de catálogo al contado, IVA incluido, antes de descuentos."
+  },
+  "rangeText": "340 km",
+  "minRangeVal": 340,
+  "maxRangeVal": 340,
+  "batteryText": "51,87 kWh",
+  "batteryType": "LFP",
+  "powerText": "163 CV",
+  "trunk": 500,
+  "trunkText": "500 L",
+  "frunkText": "49 L (opcional)",
+  "seats": 5,
+  "acceleration": "7,8 s",
+  "dimensions": "4,306 × 1,868 × 1,654 m",
+  "charging": "167 kW CC · 6,6 kW CA",
+  "weightText": "1.565 kg",
+  "weightKg": 1565,
+  "description": "El Dongfeng VIGO es un SUV compacto de cinco plazas con motor delantero de 163 CV y batería LFP de 51,87 kWh. Llega a España con un único acabado E2+, carrocería de líneas rectas y portón de doble apertura con una sección inferior que se abate horizontalmente.",
+  "highlights": [
+    "Carga rápida de 167 kW y recarga del 30 al 80 % en 18 minutos.",
+    "Maletero de 500 L, con compartimento inferior y frunk opcional.",
+    "Bomba de calor, cámara de visión 360° y V2L de serie.",
+    "Garantía de batería de 10 años sin límite de kilometraje."
+  ],
+  "considerations": [
+    "340 km WLTP combinados; la autonomía urbana es mayor.",
+    "Recarga en corriente alterna de 6,6 kW.",
+    "Una sola motorización y acabado en España."
+  ],
+  "idealFor": [
+    "Familias",
+    "Ciudad y desplazamientos diarios",
+    "Uso mixto"
+  ],
+  "chargingInfo": {
+    "dcMax": "167 kW",
+    "acMax": "6,6 kW",
+    "fastChargeText": "30–80 % en 18 min",
+    "connector": "CCS2"
+  },
+  "warranty": {
+    "vehicle": "7 años / 300.000 km",
+    "battery": "10 años / kilometraje ilimitado",
+    "capacity": "No publicada"
+  },
+  "colors": [
+    {
+      "name": "Stone White",
+      "hex": "#E8E8E4"
+    },
+    {
+      "name": "Phanton Silver",
+      "hex": "#B5B8BD"
+    },
+    {
+      "name": "Midnight Black",
+      "hex": "#232629"
+    },
+    {
+      "name": "Sunset Orange",
+      "hex": "#DE692D"
+    },
+    {
+      "name": "Mist Green",
+      "hex": "#87945B"
+    }
+  ],
+  "trims": [
+    {
+      "name": "E2+ 51,87 kWh",
+      "price": "31.990 €",
+      "priceValue": 31990,
+      "battery": "51,87 kWh",
+      "batteryType": "LFP",
+      "power": "163 CV (120 kW)",
+      "range": "340 km WLTP",
+      "rangeValue": 340,
+      "accel": "7,8 s",
+      "weightText": "1565 kg",
+      "weightKg": 1565,
+      "trunk": 500,
+      "frunkText": "49 L (opcional)",
+      "charging": "167 kW CC / 6,6 kW CA"
+    }
+  ],
+  "brandUrl": "https://www.dongfeng-auto.es/",
+  "dataStatus": {
+    "status": "Tarifa oficial concesionario Caetano diciembre 2026 31.990 € E2+ sin descuentos. Branded catalogue Spain (https://drive.google.com/file/d/1TReOvErvGeiDp0ZO1QEOwSXHYolIKQSg/view) 51,87 kWh, 340 combinado, 521 urbano, AC6,6, 500L, 72L bajo suelo, frunk 49 L opcional, 3,3 kW V2L y 5 colores. CC máximo 167 kW contrastado presentación española 16/09 y ficha oficial portuguesa One Edition 17/09 (misma motorización y batería); folleto español presenta 90 kW discrepante. V2L 3,3 kW folleto español, no 6 kW de noticias. Peso vacío 1565 kg excl conductor de concesionarios E2+ España, homologación primaria pendiente. Garantía oficial actual 7 años/300k y 10 años sin km, SoH mínimo no publicado. 8 fotos kit prensa Dongfeng Portugal 17/09; material editorial.",
+    "checkedAt": "25/12/2026"
+  },
+  "sources": [
+    "https://caetano.es/dongfeng/precio/",
+    "https://www.dongfeng-auto.es/",
+    "https://magicdays.dongfeng-auto.es/",
+    "https://drive.google.com/file/d/1TReOvErvGeiDp0ZO1QEOwSXHYolIKQSg/view",
+    "https://drive.google.com/drive/folders/1uthKDEaiEWluZ9EGfC64yJy-fFas9oFd",
+    "https://www.europapress.es/motor/sector-00644/noticia-dongfeng-lanza-espana-nuevos-vigo-mage-phev-26615-28740-euros-20260916180748.html",
+    "https://www.peugeotvalladolid.com/vehiculos-detalle/dongfeng-vigo-e2-5187kwh-120kw-163cv"
+  ],
+  "images": [
+    "img/cars/dongfeng-vigo/dongfeng_vigo_01.webp",
+    "img/cars/dongfeng-vigo/dongfeng_vigo_02.webp",
+    "img/cars/dongfeng-vigo/dongfeng_vigo_03.webp",
+    "img/cars/dongfeng-vigo/dongfeng_vigo_04.webp",
+    "img/cars/dongfeng-vigo/dongfeng_vigo_05.webp",
+    "img/cars/dongfeng-vigo/dongfeng_vigo_06.webp",
+    "img/cars/dongfeng-vigo/dongfeng_vigo_07.webp",
+    "img/cars/dongfeng-vigo/dongfeng_vigo_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Dongfeng VIGO: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Dongfeng+VIGO+prueba",
+      "thumb": "img/cars/dongfeng-vigo/dongfeng_vigo_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/dongfeng-vigo/dongfeng_vigo_01.webp",
+      "source": "https://drive.google.com/drive/folders/1aWAui_55pWS-pEQWoDOfCvWIkbYC8k9v",
+      "author": "© Dongfeng Portugal / Salvador Caetano",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.cision.com/pt/dongfeng-portugal/r/novos-dongfeng-mage-e-vigo-apresentados-oficialmente-em-portugal,c639252568190000000",
+      "note": "Tres cuartos delantero, Dongfeng VIGO (4).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/dongfeng-vigo/dongfeng_vigo_02.webp",
+      "source": "https://drive.google.com/drive/folders/1aWAui_55pWS-pEQWoDOfCvWIkbYC8k9v",
+      "author": "© Dongfeng Portugal / Salvador Caetano",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.cision.com/pt/dongfeng-portugal/r/novos-dongfeng-mage-e-vigo-apresentados-oficialmente-em-portugal,c639252568190000000",
+      "note": "Perfil lateral, Dongfeng VIGO (8).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/dongfeng-vigo/dongfeng_vigo_03.webp",
+      "source": "https://drive.google.com/drive/folders/1aWAui_55pWS-pEQWoDOfCvWIkbYC8k9v",
+      "author": "© Dongfeng Portugal / Salvador Caetano",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.cision.com/pt/dongfeng-portugal/r/novos-dongfeng-mage-e-vigo-apresentados-oficialmente-em-portugal,c639252568190000000",
+      "note": "Tres cuartos trasero, Dongfeng VIGO (7).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/dongfeng-vigo/dongfeng_vigo_04.webp",
+      "source": "https://drive.google.com/drive/folders/1aWAui_55pWS-pEQWoDOfCvWIkbYC8k9v",
+      "author": "© Dongfeng Portugal / Salvador Caetano",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.cision.com/pt/dongfeng-portugal/r/novos-dongfeng-mage-e-vigo-apresentados-oficialmente-em-portugal,c639252568190000000",
+      "note": "Habitáculo y salpicadero, Dongfeng VIGO (5).png. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/dongfeng-vigo/dongfeng_vigo_05.webp",
+      "source": "https://drive.google.com/drive/folders/1aWAui_55pWS-pEQWoDOfCvWIkbYC8k9v",
+      "author": "© Dongfeng Portugal / Salvador Caetano",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.cision.com/pt/dongfeng-portugal/r/novos-dongfeng-mage-e-vigo-apresentados-oficialmente-em-portugal,c639252568190000000",
+      "note": "Segunda fila y habitáculo, Dongfeng VIGO (4).png (archivo de 1,3 MB). Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/dongfeng-vigo/dongfeng_vigo_06.webp",
+      "source": "https://drive.google.com/drive/folders/1aWAui_55pWS-pEQWoDOfCvWIkbYC8k9v",
+      "author": "© Dongfeng Portugal / Salvador Caetano",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.cision.com/pt/dongfeng-portugal/r/novos-dongfeng-mage-e-vigo-apresentados-oficialmente-em-portugal,c639252568190000000",
+      "note": "Consola y carga inalámbrica, Dongfeng VIGO (10).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/dongfeng-vigo/dongfeng_vigo_07.webp",
+      "source": "https://drive.google.com/drive/folders/1aWAui_55pWS-pEQWoDOfCvWIkbYC8k9v",
+      "author": "© Dongfeng Portugal / Salvador Caetano",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.cision.com/pt/dongfeng-portugal/r/novos-dongfeng-mage-e-vigo-apresentados-oficialmente-em-portugal,c639252568190000000",
+      "note": "Pantalla central, Dongfeng VIGO (9).jpg. Convertida a WebP sin recortes."
+    },
+    {
+      "path": "/img/cars/dongfeng-vigo/dongfeng_vigo_08.webp",
+      "source": "https://drive.google.com/drive/folders/1aWAui_55pWS-pEQWoDOfCvWIkbYC8k9v",
+      "author": "© Dongfeng Portugal / Salvador Caetano",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.cision.com/pt/dongfeng-portugal/r/novos-dongfeng-mage-e-vigo-apresentados-oficialmente-em-portugal,c639252568190000000",
+      "note": "Exterior en carretera, Dongfeng VIGO (2).jpg. Convertida a WebP sin recortes."
+    }
+  ]
+}
 ];
