@@ -25868,8 +25868,14 @@ const carsData = [
       "img/cars/ds-n-4-e-tense/ds-n-4-e-tense_03.webp",
       "img/cars/ds-n-4-e-tense/ds-n-4-e-tense_04.webp",
       "img/cars/ds-n-4-e-tense/ds-n-4-e-tense_05.webp",
-      "img/cars/ds-n-4-e-tense/ds-n-4-e-tense_07.webp"
+      "img/cars/ds-n-4-e-tense/ds-n-4-e-tense_08.webp",
+      "img/cars/ds-n-4-e-tense/ds-n-4-e-tense_09.webp"
     ],
+    "photoSources": [
+      "https://www.media.stellantis.com/uk-en/ds/press/ds-n04-a-journey-to-the-heart-of-expertise-and-technology",
+      "https://sharing.oodrive.com/share-access/sharings/YqzFaqsv.o55J5DLS#/filer/share-access/1W_LAAERMYo"
+    ],
+    "photoSourceNote": "Dos nuevas fotos reales del dossier oficial DS N°4 BEV – E-TENSE, test drive octubre 2025, permisos de consulta y descarga; archivos 2025_N°4_CRISTAL_BEV_95A2631@GJ (2).jpg (maletero) y 2025_N°4_CRISTAL_BEV_0451@GJ.jpg (exterior posterior). Fotógrafo indicado en EXIF: @GREG. Redimensionadas y convertidas a WebP. Uso editorial según condiciones de Stellantis Media.",
     "colors": [
       {
         "name": "Negro Perla",
@@ -25920,7 +25926,7 @@ const carsData = [
     ],
     "dataStatus": {
       "checkedAt": "23/12/2026",
-      "status": "Precio Pallas al contado 44.609,56 € confirmado en la oferta oficial vigente hasta el 31/12/2026. El configurador actual no permite seleccionar E-TENSE; otros acabados y sus precios pendientes. Galería de siete fotos pendiente de completar."
+      "status": "Precio Pallas al contado 44.609,56 € confirmado en la oferta oficial vigente hasta el 31/12/2026. El configurador actual no permite seleccionar E-TENSE; otros acabados y sus precios pendientes."
     },
     "launchYear": 2025,
     "batteryType": "NMC811",
