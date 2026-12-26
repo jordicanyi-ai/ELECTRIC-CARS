@@ -11033,7 +11033,7 @@ const carsData = [
     "frunkText": "No disponible",
     "seats": 5,
     "acceleration": "8,6 s",
-    "dimensions": "4,27 × 1,81 × 1,62 m",
+    "dimensions": "4,270 × 1,810 × 1,635 m (largo × ancho × alto) · batalla 2,605 m",
     "charging": "100 / 133 kW · 30-80% en 16 min",
     "description": "SUV compacto de 4,27 m con dos baterías LFP de 39,8 y 53 kWh, tracción delantera, 292–382 km WLTP. Maletero de 510 L en total, incluidos 105 L bajo el piso (Giga Box).",
     "highlights": [
@@ -11056,8 +11056,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "PVP recomendado con IVA sin opciones, publicado por concesionario oficial Leapmotor Aramóvil, comprobado el 23/12/2026. Sin campañas condicionadas, Plan Auto+, CAE ni financiación.",
-      "source": "https://www.aramovil.es/coches/nuevos/leapmotor/b03x/electrico/bev-39-8kwh-auto-look-pro/2026/1000521473/"
+      "note": "PVP recomendado con IVA, sin opciones, ayudas, CAE ni financiación.",
+      "source": "https://www.aramovil.es/coches/nuevos/leapmotor/b03x/todoterreno-5-puertas/2026/?ref_brand=leapmotor"
     },
     "chargingInfo": {
       "dcMax": "100 / 133 kW",
@@ -11078,7 +11078,10 @@ const carsData = [
         "rangeValue": 292,
         "accel": "8,6 s",
         "charging": "100 kW CC; 11 kW CA",
-        "trunk": 510
+        "trunk": 510,
+        "weightKg": 1525,
+        "weightText": "1.525 kg",
+        "source": "https://www.aramovil.es/coches/nuevos/leapmotor/b03x/electrico/bev-39-8kwh-auto-look-pro/2026/1000521473/"
       },
       {
         "name": "Design ProMax",
@@ -11091,7 +11094,10 @@ const carsData = [
         "rangeValue": 382,
         "accel": "8,6 s",
         "charging": "133 kW CC; 11 kW CA",
-        "trunk": 510
+        "trunk": 510,
+        "weightKg": 1625,
+        "weightText": "1.625 kg",
+        "source": "https://www.aramovil.es/coches/nuevos/leapmotor/b03x/electrico/bev-53kwh-design-pro-max-auto/2026/1000521474/"
       }
     ],
     "colors": [
@@ -11147,13 +11153,19 @@ const carsData = [
     },
     "brandUrl": "https://www.leapmotor.com",
     "dataStatus": {
-      "status": "PVP MY27 de Look Pro y Design ProMax confirmado en concesionario oficial. WLTP 292/382 km según tabla técnica y comunicado de Stellantis; FAQ de marca cita 301/401, no se usan por discrepancia. Garantía corregida. Peso exacto y galería pendientes.",
-      "checkedAt": "23/12/2026",
+      "status": "PVP MY27 de Look Pro y Design ProMax 25.900 / 29.900 € confirmado de nuevo en concesionario oficial; no oferta condicionada. WLTP 292/382 km según tabla técnica y comunicado de Stellantis. Masa en orden de marcha UE 1525/1625 kg (conductor 75 kg; masa propia 1450/1550 kg); dimensiones 4270×1810×1635, batalla 2605. Galería de 8 fotos completa. Maletero total 510 L, 405 + 105 Giga Box.",
+      "checkedAt": "26/12/2026",
       "sources": [
         "https://www.aramovil.es/coches/nuevos/leapmotor/b03x/electrico/bev-39-8kwh-auto-look-pro/2026/1000521473/",
         "https://www.leapmotor.net/es-es/modelos/b03x",
         "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/legal-docs/garantia.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=10",
-        "https://www.media.stellantis.com/es-es/leapmotor/press/leapmotor-anuncia-la-apertura-de-pedidos-del-b03x-en-europa-un-nuevo-referente-en-el-segmento-de-los-crossover-urbanos"
+        "https://www.media.stellantis.com/es-es/leapmotor/press/leapmotor-anuncia-la-apertura-de-pedidos-del-b03x-en-europa-un-nuevo-referente-en-el-segmento-de-los-crossover-urbanos",
+        "https://www.aramovil.es/coches/nuevos/leapmotor/b03x/todoterreno-5-puertas/2026/?ref_brand=leapmotor",
+        "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/leapmotor/leapmotor-b03x-fahrbericht/",
+        "https://www.leapmotor.net/docs/lpmiwebsiterorolibraries/default-document-library/brosuri/b03x/2026/oct/v2/b03x_fisa_produs_oct.pdf",
+        "https://www.km77.com/coches/leapmotor/b03x/2026/estandar/estandar/b03x-pro-398-kwh/datos",
+        "https://www.km77.com/coches/leapmotor/b03x/2026/estandar/estandar/b03x-promax-53-kwh/datos",
+        "https://www.aramovil.es/coches/nuevos/leapmotor/b03x/electrico/bev-53kwh-design-pro-max-auto/2026/1000521474/"
       ]
     },
     "sources": [
@@ -11161,8 +11173,16 @@ const carsData = [
       "https://www.aramovil.es/coches/nuevos/leapmotor/b03x/electrico/bev-39-8kwh-auto-look-pro/2026/1000521473/",
       "https://www.leapmotor.net/es-es/modelos/b03x",
       "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/legal-docs/garantia.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=10",
-      "https://www.media.stellantis.com/es-es/leapmotor/press/leapmotor-anuncia-la-apertura-de-pedidos-del-b03x-en-europa-un-nuevo-referente-en-el-segmento-de-los-crossover-urbanos"
-    ]
+      "https://www.media.stellantis.com/es-es/leapmotor/press/leapmotor-anuncia-la-apertura-de-pedidos-del-b03x-en-europa-un-nuevo-referente-en-el-segmento-de-los-crossover-urbanos",
+      "https://www.aramovil.es/coches/nuevos/leapmotor/b03x/todoterreno-5-puertas/2026/?ref_brand=leapmotor",
+      "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/leapmotor/leapmotor-b03x-fahrbericht/",
+      "https://www.leapmotor.net/docs/lpmiwebsiterorolibraries/default-document-library/brosuri/b03x/2026/oct/v2/b03x_fisa_produs_oct.pdf",
+      "https://www.km77.com/coches/leapmotor/b03x/2026/estandar/estandar/b03x-pro-398-kwh/datos",
+      "https://www.km77.com/coches/leapmotor/b03x/2026/estandar/estandar/b03x-promax-53-kwh/datos",
+      "https://www.aramovil.es/coches/nuevos/leapmotor/b03x/electrico/bev-53kwh-design-pro-max-auto/2026/1000521474/"
+    ],
+    "weightKg": 1525,
+    "weightText": "1.525–1.625 kg"
   },
   {
     "id": 2,
@@ -59673,6 +59693,240 @@ const carsData = [
       {
         "title": "Genesis GV60 en TikTok",
         "url": "https://www.tiktok.com/search?q=Genesis%20GV60"
+      }
+    ]
+  },
+  {
+    "id": 256,
+    "brand": "Genesis",
+    "model": "GV60 Magma",
+    "slug": "genesis-gv60-magma",
+    "type": "SUV deportivo",
+    "launchYear": 2026,
+    "brandInfo": {
+      "logo": "",
+      "group": "Hyundai Motor Group",
+      "relation": "Marca del grupo",
+      "note": "Genesis, marca de lujo surcoreana independiente desde 2015, pertenece a Hyundai Motor Group."
+    },
+    "countryOrigin": "Corea del Sur",
+    "automotiveGroup": "Hyundai Motor Group",
+    "brandUrl": "https://www.genesis.com/es/es/models/gv60-magma",
+    "priceMin": 87100,
+    "priceMax": 87100,
+    "priceText": "87.100 €",
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP al contado, IVA incluido, antes de ayudas y sin financiación. Incluye transporte e impuesto de matriculación.",
+      "source": "https://www.genesis.com/es/es/models/gv60-magma"
+    },
+    "rangeText": "425 km WLTP",
+    "minRangeVal": 425,
+    "maxRangeVal": 425,
+    "batteryText": "84 kWh",
+    "batteryType": "NMC",
+    "powerText": "609 CV · 650 CV Boost (448–478 kW)",
+    "trunk": 400,
+    "trunkText": "400 L",
+    "frunk": 20,
+    "frunkText": "20 L",
+    "seats": 5,
+    "seatsText": "5",
+    "weightKg": 2240,
+    "weightText": "2.240 kg",
+    "acceleration": "3,4 s",
+    "dimensions": "4,635 × 1,940 × 1,560 m (largo × ancho × alto) · batalla 2,900 m",
+    "charging": "264 kW CC · 11 kW CA · 10–80% en 18 min",
+    "chargingInfo": {
+      "acMax": "11 kW",
+      "dcMax": "264 kW",
+      "fastChargeText": "10–80 % en 18 min",
+      "connector": "CCS2",
+      "v2l": "Sí"
+    },
+    "description": "El Genesis GV60 Magma inaugura la gama deportiva de la marca coreana en 2026. Basado en el GV60, incorpora dos motores, tracción total y 650 CV en modo Boost, suspensión y frenos específicos, carrocería más baja y ancha, y un habitáculo con asientos deportivos. Mantiene la arquitectura de 800 V del modelo convencional.",
+    "highlights": [
+      "650 CV en Boost y 0–100 km/h en 3,4 segundos.",
+      "Carga rápida de 264 kW y arquitectura de 800 V.",
+      "Asientos deportivos, climatizados y con ajuste eléctrico.",
+      "Garantía de cinco años sin límite de kilometraje."
+    ],
+    "considerations": [
+      "Autonomía de 425 km WLTP, inferior al GV60 convencional.",
+      "Maletero de 400 L y neumáticos deportivos de 21 pulgadas.",
+      "La potencia máxima de 650 CV requiere el modo Boost.",
+      "Precio de entrada de 87.100 €."
+    ],
+    "idealFor": [
+      "Conducción deportiva",
+      "SUV premium",
+      "Viajes de gran turismo"
+    ],
+    "warranty": {
+      "vehicle": "5 años · kilometraje ilimitado",
+      "battery": "8 años / 160.000 km",
+      "capacity": "No publicada en España",
+      "source": "https://www.genesis.com/es/es/models/gv60-magma"
+    },
+    "colors": [
+      {
+        "name": "Magma Orange",
+        "hex": "#E85A29"
+      },
+      {
+        "name": "Makalu Gray Matte",
+        "hex": "#484B4C"
+      },
+      {
+        "name": "Vik Black",
+        "hex": "#161819"
+      },
+      {
+        "name": "Uyuni White",
+        "hex": "#EBEAE6"
+      }
+    ],
+    "colorSources": [
+      "https://www.genesis.com/es/es/models/gv60-magma",
+      "https://www.genesis.com/worldwide/en/models/gv60-magma",
+      "https://commons.wikimedia.org/wiki/Category:Genesis_GV60_Magma"
+    ],
+    "colorPaletteStatus": "observed",
+    "trims": [
+      {
+        "name": "Magma AWD",
+        "price": "87.100 €",
+        "priceValue": 87100,
+        "battery": "84 kWh",
+        "batteryType": "NMC",
+        "power": "609 CV · 650 CV Boost (448–478 kW)",
+        "range": "425 km WLTP",
+        "rangeValue": 425,
+        "accel": "3,4 s",
+        "weightKg": 2240,
+        "weightText": "2.240 kg",
+        "charging": "264 kW CC · 11 kW CA · 10–80% en 18 min",
+        "traction": "AWD",
+        "trunk": 400,
+        "frunk": 20,
+        "frunkText": "20 L",
+        "seats": 5,
+        "source": "https://www.genesis.com/es/es/models/gv60-magma"
+      }
+    ],
+    "sources": [
+      "https://www.genesis.com/es/es/models/gv60-magma",
+      "https://www.genesis.com/de/en/models/magma/specs",
+      "https://genesismotoreurope.media/france/actualites/genesis-gv60-magma---dossier-de-presse/s/435cfd9d-ab5f-431d-92da-19f5d0f19c3f",
+      "https://www.genesis.com/worldwide/en/models/gv60-magma",
+      "https://ev-database.org/car/3683/Genesis-GV60-Magma",
+      "https://www.autocasion.com/marcas/genesis-1/gv60-todoterrenos/gv60-478kw-magma-awd-84kwh-5-puertas-106725",
+      "https://www.genesis.com/kr/ko/support/notice/detail/0000000547.html"
+    ],
+    "dataStatus": {
+      "checkedAt": "26/12/2026",
+      "status": "PVP oficial España €87.100 IVA incl. sin ayudas. 425 WLTP en los avisos oficiales españoles de homologación y dossier europeo; un bloque promocional español conserva texto antiguo por confirmar, priorizada ficha de homologación. 448 kW normales/478 kW Boost, 264 kW DC/11 kW AC según ficha oficial Alemania. 400 L bajo línea de ventanillas (670 L hasta techo, 1440 L asientos abatidos) y peso 2240 kg oficial EU; frunk 20 L según EV Database MY27, coherente con AWD, ADAC cita 53 L (no se mezcla RWD). NMC SK On oficial. Paleta parcial (4 colores oficiales/observados) y capacidad garantía España pendientes de confirmar. Ocho fotografías CC BY-SA4 de modelo de producción, no concept."
+    },
+    "images": [
+      "img/cars/genesis-gv60-magma/genesis_gv60_magma_01.webp",
+      "img/cars/genesis-gv60-magma/genesis_gv60_magma_02.webp",
+      "img/cars/genesis-gv60-magma/genesis_gv60_magma_03.webp",
+      "img/cars/genesis-gv60-magma/genesis_gv60_magma_04.webp",
+      "img/cars/genesis-gv60-magma/genesis_gv60_magma_05.webp",
+      "img/cars/genesis-gv60-magma/genesis_gv60_magma_06.webp",
+      "img/cars/genesis-gv60-magma/genesis_gv60_magma_07.webp",
+      "img/cars/genesis-gv60-magma/genesis_gv60_magma_08.webp"
+    ],
+    "photoCredits": [
+      {
+        "path": "/img/cars/genesis-gv60-magma/genesis_gv60_magma_01.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Magma_JW1_Magma_Orange_(60).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del GV60 Magma de producción. Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-gv60-magma/genesis_gv60_magma_02.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Magma_JW1_Magma_Orange_(32).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del GV60 Magma de producción. Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-gv60-magma/genesis_gv60_magma_03.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Magma_JW1_Magma_Orange_(35).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del GV60 Magma de producción. Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-gv60-magma/genesis_gv60_magma_04.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Magma_JW1_Magma_Design_Obsidian_Black_Mono-tone_Magma_Orange_(48).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del GV60 Magma de producción. Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-gv60-magma/genesis_gv60_magma_05.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Magma_JW1_Magma_Design_Obsidian_Black_Mono-tone_Magma_Orange_(18).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del GV60 Magma de producción. Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-gv60-magma/genesis_gv60_magma_06.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Magma_JW1_Magma_Design_Obsidian_Black_Mono-tone_Magma_Orange_(19).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del GV60 Magma de producción. Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-gv60-magma/genesis_gv60_magma_07.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Magma_JW1_Makalu_Gray_Matte_(20).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del GV60 Magma de producción. Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-gv60-magma/genesis_gv60_magma_08.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Magma_JW1_Magma_Orange_(106).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del GV60 Magma de producción. Redimensionada y convertida a WebP."
+      }
+    ],
+    "photoSources": [
+      "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Magma_JW1_Magma_Orange_(60).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Magma_JW1_Magma_Orange_(32).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Magma_JW1_Magma_Orange_(35).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Magma_JW1_Magma_Design_Obsidian_Black_Mono-tone_Magma_Orange_(48).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Magma_JW1_Magma_Design_Obsidian_Black_Mono-tone_Magma_Orange_(18).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Magma_JW1_Magma_Design_Obsidian_Black_Mono-tone_Magma_Orange_(19).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Magma_JW1_Makalu_Gray_Matte_(20).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Magma_JW1_Magma_Orange_(106).jpg"
+    ],
+    "videos": [
+      {
+        "title": "Genesis GV60 Magma — vídeos y pruebas",
+        "url": "https://www.youtube.com/results?search_query=Genesis+GV60+Magma",
+        "thumb": "img/cars/genesis-gv60-magma/genesis_gv60_magma_01.webp"
+      },
+      {
+        "title": "Genesis GV60 Magma en Instagram",
+        "url": "https://www.instagram.com/explore/tags/genesisgv60magma/"
+      },
+      {
+        "title": "Genesis GV60 Magma en TikTok",
+        "url": "https://www.tiktok.com/search?q=Genesis%20GV60%20Magma"
       }
     ]
   }
