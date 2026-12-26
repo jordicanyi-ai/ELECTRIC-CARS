@@ -58324,5 +58324,284 @@ const carsData = [
       "thumb": "img/cars/farizon-sv/farizon_sv_01.webp"
     }
   ]
-}
+},
+  {
+    "id": 251,
+    "brand": "Micro",
+    "model": "Microlino",
+    "slug": "micro-microlino",
+    "type": "Cuadriciclo pesado",
+    "launchYear": 2022,
+    "brandInfo": {
+      "logo": "img/brands/micro.png",
+      "group": "Micro Mobility Systems AG",
+      "relation": "Fabricante suizo independiente",
+      "note": "Micro Mobility Systems AG, fundada en 1996 en Suiza."
+    },
+    "countryOrigin": "Suiza",
+    "automotiveGroup": "Micro Mobility Systems AG",
+    "brandUrl": "https://microlino-car.com/es-es/microlino",
+    "priceMin": 19990,
+    "priceMax": 23990,
+    "priceText": "19.990–23.990 €",
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP al contado, IVA incluido, sin ayudas, financiación, accesorios, gestión, matriculación ni preentrega.",
+      "source": "https://configurator.microlino-car.com/es/choose-edition/"
+    },
+    "rangeText": "93–228 km WMTC",
+    "minRangeVal": null,
+    "maxRangeVal": null,
+    "batteryText": "5,5–15 kWh",
+    "batteryType": "NMC / NCA",
+    "powerText": "17 CV (12,4 kW)",
+    "trunk": 230,
+    "trunkText": "230 L",
+    "frunk": 0,
+    "frunkText": "No",
+    "seats": 2,
+    "seatsText": "2",
+    "weightKg": 496,
+    "weightText": "496–530 kg (según batería)",
+    "acceleration": "5 s (0–50 km/h)",
+    "dimensions": "2,519 × 1,473 × 1,501 m",
+    "charging": "2,2 kW CA · sin carga rápida CC",
+    "chargingInfo": {
+      "acMax": "2,2 kW",
+      "dcMax": "No",
+      "fastChargeText": "0–80 %: 2–5,5 h según batería",
+      "connector": "Tipo 2 / toma doméstica"
+    },
+    "description": "El Microlino es un cuadriciclo eléctrico de dos plazas con una única puerta frontal, inspirado en los coches burbuja clásicos. Fabricado en Turín, mide apenas 2,52 metros y alcanza 90 km/h. Ofrece tres baterías y un maletero de 230 litros; está pensado como alternativa compacta para el uso urbano.",
+    "highlights": [
+      "2,52 m de longitud y acceso frontal, muy práctico al aparcar.",
+      "Tres tamaños de batería, de 93 a 228 km WMTC.",
+      "Dos plazas y 230 litros de maletero.",
+      "Se recarga en una toma doméstica o en Tipo 2.",
+      "Motor de 12,4 kW nominales y 19 kW de pico."
+    ],
+    "considerations": [
+      "Cuadriciclo pesado L7e; requiere permiso B en España.",
+      "Velocidad máxima de 90 km/h y sin recarga rápida CC.",
+      "Autonomía homologada en WMTC, no equivalente al WLTP de un turismo.",
+      "El aire acondicionado es opcional."
+    ],
+    "idealFor": [
+      "Movilidad urbana",
+      "Desplazamientos diarios",
+      "Segundo vehículo"
+    ],
+    "warranty": {
+      "vehicle": "3 años",
+      "battery": "6 años",
+      "capacity": "No publicada",
+      "source": "https://microlino-car.com/es-es/terms-conditions"
+    },
+    "colors": [
+      {
+        "name": "Santorini White",
+        "hex": "#F2F1EE"
+      },
+      {
+        "name": "Milano Red Monocolor",
+        "hex": "#B82025"
+      },
+      {
+        "name": "Gotham Black Matt",
+        "hex": "#252525"
+      },
+      {
+        "name": "London Green Matt",
+        "hex": "#344A3D"
+      },
+      {
+        "name": "Zurich Blue",
+        "hex": "#32628F"
+      },
+      {
+        "name": "Paris Mint",
+        "hex": "#A1CBB7"
+      },
+      {
+        "name": "Milano Red",
+        "hex": "#BE292D"
+      }
+    ],
+    "colorSources": [
+      "https://configurator.microlino-car.com/es/choose-edition/"
+    ],
+    "trims": [
+      {
+        "name": "5,5 kWh",
+        "price": "19.990 €",
+        "priceValue": 19990,
+        "battery": "5,5 kWh",
+        "batteryType": "NMC / NCA",
+        "power": "17 CV (12,4 kW)",
+        "range": "93 km WMTC",
+        "rangeValue": null,
+        "accel": "5 s (0–50 km/h)",
+        "weightKg": 496,
+        "weightText": "496 kg",
+        "charging": "2,2 kW CA · sin carga rápida CC",
+        "traction": "Trasera",
+        "trunk": 230,
+        "frunkText": "No",
+        "seats": 2,
+        "source": "https://configurator.microlino-car.com/es/choose-edition/"
+      },
+      {
+        "name": "10,5 kWh",
+        "price": "21.990 €",
+        "priceValue": 21990,
+        "battery": "10,5 kWh",
+        "batteryType": "NMC / NCA",
+        "power": "17 CV (12,4 kW)",
+        "range": "177 km WMTC",
+        "rangeValue": null,
+        "accel": "5 s (0–50 km/h)",
+        "weightKg": 513,
+        "weightText": "513 kg",
+        "charging": "2,2 kW CA · sin carga rápida CC",
+        "traction": "Trasera",
+        "trunk": 230,
+        "frunkText": "No",
+        "seats": 2,
+        "source": "https://configurator.microlino-car.com/es/choose-edition/"
+      },
+      {
+        "name": "15 kWh",
+        "price": "23.990 €",
+        "priceValue": 23990,
+        "battery": "15 kWh",
+        "batteryType": "NMC / NCA",
+        "power": "17 CV (12,4 kW)",
+        "range": "228 km WMTC",
+        "rangeValue": null,
+        "accel": "5 s (0–50 km/h)",
+        "weightKg": 530,
+        "weightText": "530 kg",
+        "charging": "2,2 kW CA · sin carga rápida CC",
+        "traction": "Trasera",
+        "trunk": 230,
+        "frunkText": "No",
+        "seats": 2,
+        "source": "https://configurator.microlino-car.com/es/choose-edition/"
+      }
+    ],
+    "sources": [
+      "https://microlino-car.com/es-es/microlino",
+      "https://configurator.microlino-car.com/es/choose-edition/",
+      "https://microlino-car.com/es-es/terms-conditions",
+      "https://microlino-car.com/es-es/documents",
+      "https://microlino-car.com/en-ch/our-journey",
+      "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/clases-de-permisos-de-conducir/",
+      "https://microlino-car.com/en-it/hat-der-microlino-vorderrad-oder-hinterradantrieb",
+      "https://microlino-car.com/en-pt/microlino-fights-for-microcars",
+      "https://www.micro-mobility.com/en/experience-micro",
+      "https://aimai.ch/assets/media/manuals/en/Microlino_Instruction%20Manual_ENG.pdf#page=27"
+    ],
+    "dataStatus": {
+      "checkedAt": "26/12/2026",
+      "status": "Precios base y suplementos de batería verificados en directo en configurador oficial España (19.990 € IVA incluido, 2.000/4.000 € baterías mayores), siete colores. 93/177/228 km WMTC según configuración española. Sin incluir autonomía WMTC en la métrica WLTP. 0–50 km/h no comparable con 0–100. Química NMC/NCA según ficha oficial; composición por batería no publicada. Pesos de ficha web, que conserva nomenclatura antigua de capacidades en la tabla de masas. Garantía legal 3 años, 6 batería según condiciones España; límite de capacidad no publicado. 5 fotos de dossier oficial y 3 Commons. Manual europeo anterior indica máximo 2.500 ciclos, no reconfirmado en condiciones actuales españolas. La potencia nominal oficial es 12,4 kW; pico 19 kW. Ficha pública actual informa 496–530 kg, documentación antigua 596–630 kg con batería; se conserva ficha actual sin atribuir homologación española individual."
+    },
+    "images": [
+      "img/cars/micro-microlino/micro_microlino_01.webp",
+      "img/cars/micro-microlino/micro_microlino_02.webp",
+      "img/cars/micro-microlino/micro_microlino_03.webp",
+      "img/cars/micro-microlino/micro_microlino_04.webp",
+      "img/cars/micro-microlino/micro_microlino_05.webp",
+      "img/cars/micro-microlino/micro_microlino_06.webp",
+      "img/cars/micro-microlino/micro_microlino_07.webp",
+      "img/cars/micro-microlino/micro_microlino_08.webp"
+    ],
+    "photoCredits": [
+      {
+        "path": "/img/cars/micro-microlino/micro_microlino_01.webp",
+        "source": "https://www.dropbox.com/scl/fo/pbu84e208a0bw12ufvk0m/ANgghOTZ1CC_BUgi_Q5f4SQ/01%20Microlino/02%20Pictures/1.%20Action%20Pictures?rlkey=i0h9cnu6zr898wvslwao4i6ev&dl=0",
+        "author": "Micro Mobility Systems AG",
+        "license": "Material de prensa oficial para uso editorial",
+        "licenseUrl": "https://microlino-car.com/en-it/press",
+        "note": "Microlino de 90 km/h, archivo Microlino Dolce Paris Mint (1).jpg. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/micro-microlino/micro_microlino_02.webp",
+        "source": "https://www.dropbox.com/scl/fo/pbu84e208a0bw12ufvk0m/ANgghOTZ1CC_BUgi_Q5f4SQ/01%20Microlino/02%20Pictures/1.%20Action%20Pictures?rlkey=i0h9cnu6zr898wvslwao4i6ev&dl=0",
+        "author": "Micro Mobility Systems AG",
+        "license": "Material de prensa oficial para uso editorial",
+        "licenseUrl": "https://microlino-car.com/en-it/press",
+        "note": "Microlino de 90 km/h, archivo Microlino Competizione Berline Anthracite (5).jpg. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/micro-microlino/micro_microlino_03.webp",
+        "source": "https://www.dropbox.com/scl/fo/pbu84e208a0bw12ufvk0m/ANgghOTZ1CC_BUgi_Q5f4SQ/01%20Microlino/02%20Pictures/1.%20Action%20Pictures?rlkey=i0h9cnu6zr898wvslwao4i6ev&dl=0",
+        "author": "Micro Mobility Systems AG",
+        "license": "Material de prensa oficial para uso editorial",
+        "licenseUrl": "https://microlino-car.com/en-it/press",
+        "note": "Microlino de 90 km/h, archivo Microlino Dolce Paris Mint.jpg. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/micro-microlino/micro_microlino_04.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Micro_Microlino_Motorworld_Munich_1X7A0024.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Micro Microlino Motorworld Munich 1X7A0024.jpg. Redimensionada y convertida a WebP sin recorte. Interior de una unidad con decoración artística exterior."
+      },
+      {
+        "path": "/img/cars/micro-microlino/micro_microlino_05.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_Microlino.jpg",
+        "author": "Corvettec6r",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "note": "2024 Microlino.jpg. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/micro-microlino/micro_microlino_06.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Microlino_rear.jpg",
+        "author": "Corvettec6r",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "note": "Microlino rear.jpg. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/micro-microlino/micro_microlino_07.webp",
+        "source": "https://www.dropbox.com/scl/fo/pbu84e208a0bw12ufvk0m/ANgghOTZ1CC_BUgi_Q5f4SQ/01%20Microlino/02%20Pictures/1.%20Action%20Pictures?rlkey=i0h9cnu6zr898wvslwao4i6ev&dl=0",
+        "author": "Micro Mobility Systems AG",
+        "license": "Material de prensa oficial para uso editorial",
+        "licenseUrl": "https://microlino-car.com/en-it/press",
+        "note": "Microlino de 90 km/h, archivo Microlino Competizione Berline Anthracite (2).jpg. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/micro-microlino/micro_microlino_08.webp",
+        "source": "https://www.dropbox.com/scl/fo/pbu84e208a0bw12ufvk0m/ANgghOTZ1CC_BUgi_Q5f4SQ/01%20Microlino/02%20Pictures/1.%20Action%20Pictures?rlkey=i0h9cnu6zr898wvslwao4i6ev&dl=0",
+        "author": "Micro Mobility Systems AG",
+        "license": "Material de prensa oficial para uso editorial",
+        "licenseUrl": "https://microlino-car.com/en-it/press",
+        "note": "Microlino de 90 km/h, archivo Microlino Competizione Berline Anthracite (6).jpg. Redimensionada y convertida a WebP sin recorte."
+      }
+    ],
+    "photoSources": [
+      "https://www.dropbox.com/scl/fo/pbu84e208a0bw12ufvk0m/ANgghOTZ1CC_BUgi_Q5f4SQ/01%20Microlino/02%20Pictures/1.%20Action%20Pictures?rlkey=i0h9cnu6zr898wvslwao4i6ev&dl=0",
+      "https://commons.wikimedia.org/wiki/File:Micro_Microlino_Motorworld_Munich_1X7A0024.jpg",
+      "https://commons.wikimedia.org/wiki/File:2024_Microlino.jpg",
+      "https://commons.wikimedia.org/wiki/File:Microlino_rear.jpg"
+    ],
+    "videos": [
+      {
+        "title": "Micro Microlino — vídeos y pruebas",
+        "url": "https://www.youtube.com/results?search_query=Micro+Microlino",
+        "thumb": "img/cars/micro-microlino/micro_microlino_01.webp"
+      },
+      {
+        "title": "Microlino en Instagram",
+        "url": "https://www.instagram.com/microlino_official/"
+      },
+      {
+        "title": "Microlino en TikTok",
+        "url": "https://www.tiktok.com/@microlino_official"
+      }
+    ]
+  }
 ];
