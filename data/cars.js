@@ -55656,5 +55656,525 @@ const carsData = [
     "checkedAt": "26/12/2026",
     "status": "Once versiones, autonomía, batería, carga, garantía y diez colores contrastados. Ocho fotografías reales."
   }
+},
+{
+  "id": 243,
+  "brand": "Porsche",
+  "model": "Taycan",
+  "slug": "porsche-taycan",
+  "type": "Berlina deportiva",
+  "launchYear": 2019,
+  "seats": 5,
+  "seatsText": "4/5 (2 en Weissach)",
+  "priceMin": 106252,
+  "priceMax": 249523,
+  "priceText": "106.252–249.523 €",
+  "rangeText": "460–700 km WLTP",
+  "minRangeVal": 460,
+  "maxRangeVal": 700,
+  "batteryText": "89–105 kWh brutos (82,3–97 kWh útiles)",
+  "batteryType": "NMC",
+  "powerText": "408–1.034 CV (300–760 kW)",
+  "trunk": 407,
+  "trunkText": "326–407 L (367 L en Weissach)",
+  "frunk": 81,
+  "frunkText": "81 L",
+  "weightKg": 2090,
+  "weightText": "2.090–2.295 kg (DIN, sin conductor)",
+  "acceleration": "2,2–4,8 s",
+  "dimensions": "4,963 × 1,966 × 1,379 m (versión base)",
+  "charging": "270–320 kW CC · 11 kW CA",
+  "description": "El Porsche Taycan es una berlina deportiva eléctrica de cuatro puertas, renovada en 2024. Combina una arquitectura de 800 V, dos tamaños de batería y una transmisión de dos velocidades en el eje trasero. En la gama 2027 española se ofrecen once versiones, desde el Taycan de propulsión trasera hasta el Turbo GT con paquete Weissach de dos plazas.",
+  "highlights": [
+    "Autonomía WLTP de 700 km con la batería Performance Plus y ruedas Range Plus.",
+    "Carga de 10 a 80 % en 18 minutos en condiciones óptimas, con hasta 320 kW.",
+    "Prestaciones de 408 a 1.034 CV con Launch Control, suspensión neumática y arquitectura de 800 V.",
+    "Dos maleteros: 326–407 L detrás y 81 L delante."
+  ],
+  "considerations": [
+    "El volumen de maletero y el número de plazas cambian según versión.",
+    "La batería de 105 kWh es opcional en Taycan, Taycan 4 y 4S.",
+    "Los 700 km WLTP requieren batería Plus y neumáticos Range Plus.",
+    "Prestaciones máximas con Launch Control y equipamiento específico; el Weissach elimina las plazas traseras."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Conductores que buscan una berlina deportiva eléctrica"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP recomendado en España, IVA y transporte incluidos. Precios base sin otros extras ni ayudas.",
+    "source": "https://www.porsche.com/spain/models/taycan/configure/"
+  },
+  "chargingInfo": {
+    "dcMax": "270–320 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 18 min",
+    "connector": "CCS2"
+  },
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "8 años / 160.000 km",
+    "capacity": "80 % a 3 años/60.000 km; 70 % a 8 años/160.000 km"
+  },
+  "trims": [
+    {
+      "name": "Taycan",
+      "price": "106.252 €",
+      "priceValue": 106252,
+      "battery": "89 kWh brutos",
+      "batteryType": "NMC",
+      "power": "300 kW (408 CV)",
+      "range": "520–609 km WLTP",
+      "rangeValue": 609,
+      "weightKg": 2090,
+      "weightText": "2.090 kg",
+      "accel": "4,8 s",
+      "charging": "270 kW CC · 11 kW CA",
+      "trunk": 407,
+      "frunkText": "81 L",
+      "traction": "Propulsión trasera",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-models/taycan/"
+    },
+    {
+      "name": "Taycan 4",
+      "price": "111.351 €",
+      "priceValue": 111351,
+      "battery": "89 kWh brutos",
+      "batteryType": "NMC",
+      "power": "300 kW (408 CV)",
+      "range": "494–560 km WLTP",
+      "rangeValue": 560,
+      "weightKg": 2170,
+      "weightText": "2.170 kg",
+      "accel": "4,6 s",
+      "charging": "270 kW CC · 11 kW CA",
+      "trunk": 407,
+      "frunkText": "81 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-models/taycan-4/"
+    },
+    {
+      "name": "Taycan Performance Plus",
+      "price": "112.072 €",
+      "priceValue": 112072,
+      "battery": "105 kWh brutos",
+      "batteryType": "NMC",
+      "power": "320 kW (435 CV)",
+      "range": "599–700 km WLTP",
+      "rangeValue": 700,
+      "weightKg": 2170,
+      "weightText": "2.170 kg",
+      "accel": "4,8 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 407,
+      "frunkText": "81 L",
+      "traction": "Propulsión trasera",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-models/taycan/"
+    },
+    {
+      "name": "Taycan 4 Performance Plus",
+      "price": "117.171 €",
+      "priceValue": 117171,
+      "battery": "105 kWh brutos",
+      "batteryType": "NMC",
+      "power": "320 kW (435 CV)",
+      "range": "572–644 km WLTP",
+      "rangeValue": 644,
+      "weightKg": 2250,
+      "weightText": "2.250 kg",
+      "accel": "4,6 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 407,
+      "frunkText": "81 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-models/taycan-4/"
+    },
+    {
+      "name": "Taycan Black Edition",
+      "price": "124.504 €",
+      "priceValue": 124504,
+      "battery": "105 kWh brutos",
+      "batteryType": "NMC",
+      "power": "320 kW (435 CV)",
+      "range": "599–697 km WLTP",
+      "rangeValue": 697,
+      "weightKg": 2170,
+      "weightText": "2.170 kg",
+      "accel": "4,8 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 407,
+      "frunkText": "81 L",
+      "traction": "Propulsión trasera",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/configure/"
+    },
+    {
+      "name": "Taycan 4S",
+      "price": "125.766 €",
+      "priceValue": 125766,
+      "battery": "89 kWh brutos",
+      "batteryType": "NMC",
+      "power": "400 kW (544 CV)",
+      "range": "489–560 km WLTP",
+      "rangeValue": 560,
+      "weightKg": 2170,
+      "weightText": "2.170 kg",
+      "accel": "3,7 s",
+      "charging": "270 kW CC · 11 kW CA",
+      "trunk": 407,
+      "frunkText": "81 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-models/taycan-4s/"
+    },
+    {
+      "name": "Taycan 4 Black Edition",
+      "price": "129.584 €",
+      "priceValue": 129584,
+      "battery": "105 kWh brutos",
+      "batteryType": "NMC",
+      "power": "320 kW (435 CV)",
+      "range": "572–634 km WLTP",
+      "rangeValue": 634,
+      "weightKg": 2250,
+      "weightText": "2.250 kg",
+      "accel": "4,6 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 407,
+      "frunkText": "81 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/configure/"
+    },
+    {
+      "name": "Taycan 4S Performance Plus",
+      "price": "131.380 €",
+      "priceValue": 131380,
+      "battery": "105 kWh brutos",
+      "batteryType": "NMC",
+      "power": "440 kW (598 CV)",
+      "range": "567–645 km WLTP",
+      "rangeValue": 645,
+      "weightKg": 2250,
+      "weightText": "2.250 kg",
+      "accel": "3,7 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 407,
+      "frunkText": "81 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-models/taycan-4s/"
+    },
+    {
+      "name": "Taycan 4S Black Edition",
+      "price": "141.840 €",
+      "priceValue": 141840,
+      "battery": "105 kWh brutos",
+      "batteryType": "NMC",
+      "power": "440 kW (598 CV)",
+      "range": "566–635 km WLTP",
+      "rangeValue": 635,
+      "weightKg": 2250,
+      "weightText": "2.250 kg",
+      "accel": "3,7 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 407,
+      "frunkText": "81 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/configure/"
+    },
+    {
+      "name": "Taycan GTS",
+      "price": "154.159 €",
+      "priceValue": 154159,
+      "battery": "105 kWh brutos",
+      "batteryType": "NMC",
+      "power": "515 kW (700 CV)",
+      "range": "567–637 km WLTP",
+      "rangeValue": 637,
+      "weightKg": 2285,
+      "weightText": "2.285 kg",
+      "accel": "3,3 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 366,
+      "frunkText": "81 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-models/taycan-gts/"
+    },
+    {
+      "name": "Taycan Turbo",
+      "price": "182.251 €",
+      "priceValue": 182251,
+      "battery": "105 kWh brutos",
+      "batteryType": "NMC",
+      "power": "650 kW (884 CV)",
+      "range": "572–637 km WLTP",
+      "rangeValue": 637,
+      "weightKg": 2290,
+      "weightText": "2.290 kg",
+      "accel": "2,7 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 366,
+      "frunkText": "81 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-models/taycan-turbo/"
+    },
+    {
+      "name": "Taycan Turbo S",
+      "price": "217.676 €",
+      "priceValue": 217676,
+      "battery": "105 kWh brutos",
+      "batteryType": "NMC",
+      "power": "700 kW (952 CV)",
+      "range": "574–634 km WLTP",
+      "rangeValue": 634,
+      "weightKg": 2295,
+      "weightText": "2.295 kg",
+      "accel": "2,4 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 366,
+      "frunkText": "81 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-models/taycan-turbo-s/"
+    },
+    {
+      "name": "Taycan Turbo GT",
+      "price": "249.409 €",
+      "priceValue": 249409,
+      "battery": "105 kWh brutos",
+      "batteryType": "NMC",
+      "power": "760 kW (1.034 CV)",
+      "range": "540–559 km WLTP",
+      "rangeValue": 559,
+      "weightKg": 2290,
+      "weightText": "2.290 kg",
+      "accel": "2,3 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 326,
+      "frunkText": "81 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-models/taycan-turbo-gt/"
+    },
+    {
+      "name": "Taycan Turbo GT Weissach",
+      "price": "249.523 €",
+      "priceValue": 249523,
+      "battery": "105 kWh brutos",
+      "batteryType": "NMC",
+      "power": "760 kW (1.034 CV)",
+      "range": "460–555 km WLTP",
+      "rangeValue": 555,
+      "weightKg": 2220,
+      "weightText": "2.220 kg",
+      "accel": "2,2 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 367,
+      "frunkText": "81 L",
+      "traction": "Tracción integral",
+      "seats": 2,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-models/taycan-turbo-gt-wp/"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Blanco",
+      "hex": "#F3F4EF"
+    },
+    {
+      "name": "Negro",
+      "hex": "#18191B"
+    },
+    {
+      "name": "Negro Jet Metalizado",
+      "hex": "#26272B"
+    },
+    {
+      "name": "Gris Volcano Metalizado",
+      "hex": "#56595D"
+    },
+    {
+      "name": "Gris Pizarra Neo",
+      "hex": "#777D79"
+    },
+    {
+      "name": "Verde Shade Metalizado",
+      "hex": "#87A99D"
+    },
+    {
+      "name": "Verde Oak Neo Metalizado",
+      "hex": "#244D3D"
+    },
+    {
+      "name": "Azul Pale Metalizado",
+      "hex": "#B4C7D3"
+    },
+    {
+      "name": "Purple Sky Metalizado",
+      "hex": "#694F90"
+    },
+    {
+      "name": "Rojo Carmín",
+      "hex": "#AA233A"
+    },
+    {
+      "name": "Azul Gentian Metalizado",
+      "hex": "#253E78"
+    },
+    {
+      "name": "Azul Frozen Metalizado",
+      "hex": "#8DAEC4"
+    },
+    {
+      "name": "Gris Hielo Metalizado",
+      "hex": "#D0D6D8"
+    },
+    {
+      "name": "Provenza",
+      "hex": "#AA9DB6"
+    }
+  ],
+  "colorSources": [
+    "https://configurator.porsche.com/es-ES/mode/model/2027/Y1AAI1",
+    "https://newsroom.porsche.com/es_ES/producto/2024/porsche-completa-segunda-generacion-taycan-tres-versiones-nuevas-37826.html",
+    "https://newsroom.porsche.com/es_ES/carpetas-de-prensa/nuevo-taycan.html",
+    "https://finder.porsche.com/es/es-ES/details/porsche-taycan-black-edition-nuevo-ZOV5VP?model=taycan&page=1",
+    "https://www.porschestudiochevychase.com/showroom/2026/Porsche/Taycan/Sedan.htm"
+  ],
+  "images": [
+    "img/cars/porsche-taycan/porsche_taycan_01.webp",
+    "img/cars/porsche-taycan/porsche_taycan_02.webp",
+    "img/cars/porsche-taycan/porsche_taycan_03.webp",
+    "img/cars/porsche-taycan/porsche_taycan_04.webp",
+    "img/cars/porsche-taycan/porsche_taycan_05.webp",
+    "img/cars/porsche-taycan/porsche_taycan_06.webp",
+    "img/cars/porsche-taycan/porsche_taycan_07.webp",
+    "img/cars/porsche-taycan/porsche_taycan_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/porsche-taycan/porsche_taycan_01.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-gts-3137630",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-gts-3137630",
+      "note": "Fotografía oficial del Taycan actualizado (2024). Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-taycan/porsche_taycan_02.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-gts-3137644",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-gts-3137644",
+      "note": "Fotografía oficial del Taycan actualizado (2024). Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-taycan/porsche_taycan_03.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-gts-3137631",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-gts-3137631",
+      "note": "Fotografía oficial del Taycan actualizado (2024). Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-taycan/porsche_taycan_04.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-gts-3137637",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-gts-3137637",
+      "note": "Fotografía oficial del Taycan actualizado (2024). Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-taycan/porsche_taycan_05.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-gts-3137636",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-gts-3137636",
+      "note": "Fotografía oficial del Taycan actualizado (2024). Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-taycan/porsche_taycan_06.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-turbo-gt-2980903",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-turbo-gt-2980903",
+      "note": "Fotografía oficial del Taycan actualizado (2024). Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-taycan/porsche_taycan_07.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-gts-3137635",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-gts-3137635",
+      "note": "Fotografía oficial del Taycan actualizado (2024). Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-taycan/porsche_taycan_08.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-2957658",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-2957658",
+      "note": "Fotografía oficial del Taycan actualizado (2024). Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    }
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-gts-3137630",
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-gts-3137644",
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-gts-3137631",
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-gts-3137637",
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-gts-3137636",
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-turbo-gt-2980903",
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-gts-3137635",
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-taycan-2957658"
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos del Porsche Taycan en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Porsche+Taycan+2025+2027+prueba",
+      "thumb": "img/cars/porsche-taycan/porsche_taycan_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/porsche.svg",
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Porsche es un fabricante alemán de coches deportivos, perteneciente a Volkswagen Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Volkswagen Group",
+  "brandUrl": "https://www.porsche.com/spain/models/taycan/configure/",
+  "sources": [
+    "https://www.porsche.com/spain/models/taycan/configure/",
+    "https://www.porsche.com/spain/models/taycan/taycan-models/taycan/",
+    "https://www.porsche.com/spain/models/taycan/taycan-models/taycan-4/",
+    "https://www.porsche.com/spain/models/taycan/taycan-models/taycan-4s/",
+    "https://www.porsche.com/spain/models/taycan/taycan-models/taycan-gts/",
+    "https://www.porsche.com/spain/models/taycan/taycan-models/taycan-turbo/",
+    "https://www.porsche.com/spain/models/taycan/taycan-models/taycan-turbo-s/",
+    "https://www.porsche.com/spain/models/taycan/taycan-models/taycan-turbo-gt/",
+    "https://www.porsche.com/spain/models/taycan/taycan-models/taycan-turbo-gt-wp/",
+    "https://configurator.porsche.com/es-ES/mode/model/2027/Y1AAI1",
+    "https://configurator.porsche.com/es-ES/mode/model/2027/Y1ABN1",
+    "https://configurator.porsche.com/es-ES/mode/model/2027/Y1ADJ1",
+    "https://www.porsche.com/usa/models/taycan/taycan-models/taycan/",
+    "https://www.km77.com/coches/porsche/taycan/2024/estandar/estandar/taycan-4-black-edition/datos",
+    "https://www.porsche.com/spain/accessoriesandservice/porscheservice/vehicleinformation/",
+    "https://insideevs.com/news/716351/porsche-taycan-efficiency-range/"
+  ],
+  "technicalNotes": "Gama MY2027, 11 variantes oficiales y tres configuraciones adicionales con Performance Battery Plus, cuyo suplemento es 5.820,04 € (Taycan y 4) y 5.614,12 € (4S). Potencias máximas con Launch Control. Tara DIN sin conductor. 4 plazas de serie y quinta opcional según versión, Weissach 2. Autonomías WLTP según configuración, 700 km con Range Plus. Maleteros según equipamiento; 81 L delantero según ficha MY2027. Fotos de prensa originales con licencia editorial, sin recortes.",
+  "dataStatus": {
+    "checkedAt": "26/12/2026",
+    "status": "Gama española MY2027, precios y ocho fotografías verificadas."
+  }
 }
 ];
