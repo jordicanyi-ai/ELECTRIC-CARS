@@ -57303,5 +57303,268 @@ const carsData = [
       "thumb": "img/cars/bmw-ix4/bmw_ix4_01.webp"
     }
   ]
+},
+{
+  "id": 248,
+  "brand": "OMODA",
+  "model": "5 EV",
+  "slug": "omoda-5-ev",
+  "type": "SUV compacto",
+  "launchYear": 2024,
+  "brandInfo": {
+    "logo": "img/brands/omoda.svg",
+    "group": "Chery Automobile",
+    "relation": "OMODA y JAECOO comparten red de distribución en España",
+    "note": "Marca china lanzada en 2023 en Wuhu, Anhui."
+  },
+  "countryOrigin": "China",
+  "automotiveGroup": "Chery Automobile",
+  "brandUrl": "https://www.omodajaecoo.es/modelos/omoda-5",
+  "priceMin": 34900,
+  "priceMax": 37900,
+  "priceText": "34.900–37.900 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa MY26 al contado en España, IVA incluido, antes de campañas, financiación, CAE o ayudas.",
+    "source": "https://www.grupogamboa.com/omoda/omoda-5-ev"
+  },
+  "rangeText": "430 km WLTP",
+  "minRangeVal": 430,
+  "maxRangeVal": 430,
+  "batteryText": "61 kWh",
+  "batteryType": "LFP",
+  "powerText": "211 CV (155 kW)",
+  "trunk": 442,
+  "trunkText": "442 L (1.149 L abatidos)",
+  "frunk": 20,
+  "frunkText": "20 L",
+  "seats": 5,
+  "seatsText": "5",
+  "weightKg": 1785,
+  "weightText": "1.785 kg en orden de marcha",
+  "acceleration": "7,2 s",
+  "dimensions": "4,424 × 1,830 × 1,588 m",
+  "charging": "130 kW CC · 10,3 kW CA",
+  "chargingInfo": {
+    "dcMax": "130 kW",
+    "acMax": "10,3 kW",
+    "fastChargeText": "30–80 % en 28 min",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "description": "El OMODA 5 EV es la variante eléctrica del SUV compacto de OMODA, anteriormente conocida como E5. La gama MY26 española ofrece dos acabados, Pure y Premium, con una única configuración de tracción delantera de 211 CV y batería LFP de 61 kWh. El Premium añade bomba de calor, techo panorámico y portón eléctrico.",
+  "highlights": [
+    "430 km de autonomía WLTP y química LFP.",
+    "Maletero de 442 L y espacio delantero de 20 L.",
+    "Equipamiento de confort y seguridad desde el acabado Pure.",
+    "Garantía de 7 años o 150.000 km y 8 años para la batería."
+  ],
+  "considerations": [
+    "Solo tracción delantera y una capacidad de batería.",
+    "La bomba de calor está reservada al acabado Premium.",
+    "La cifra de carga homologada de 28 min corresponde al tramo 30–80 %, no 10–80 %."
+  ],
+  "idealFor": [
+    "Uso diario",
+    "Uso familiar",
+    "Conducción urbana y periurbana"
+  ],
+  "warranty": {
+    "vehicle": "7 años / 150.000 km (sin límite los primeros 3 años)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Negro Ópalo",
+      "hex": "#191B1D"
+    },
+    {
+      "name": "Blanco Perlado",
+      "hex": "#F2F1EE"
+    },
+    {
+      "name": "Gris Titanio",
+      "hex": "#74787C"
+    },
+    {
+      "name": "Gris Platinum",
+      "hex": "#B2B4B5"
+    },
+    {
+      "name": "Gris Titanio + techo negro",
+      "hex": "#74787C",
+      "secondaryHex": "#191B1D"
+    },
+    {
+      "name": "Blanco Perlado + techo negro",
+      "hex": "#F2F1EE",
+      "secondaryHex": "#191B1D"
+    }
+  ],
+  "colorSources": [
+    "https://prochery.es/omoda/omoda-5-ev/",
+    "https://www.grupogamboa.com/omoda/omoda-5-ev"
+  ],
+  "trims": [
+    {
+      "name": "Pure",
+      "price": "34.900 €",
+      "priceValue": 34900,
+      "battery": "61 kWh",
+      "batteryType": "LFP",
+      "power": "211 CV (155 kW)",
+      "range": "430 km WLTP",
+      "rangeValue": 430,
+      "accel": "7,2 s",
+      "weightKg": 1785,
+      "weightText": "1.785 kg",
+      "charging": "130 kW CC · 10,3 kW CA",
+      "traction": "Delantera",
+      "trunk": 442,
+      "frunkText": "20 L",
+      "seats": 5,
+      "source": "https://www.omodajaecoo.es/modelos/omoda-5/ev-ficha-tecnica"
+    },
+    {
+      "name": "Premium",
+      "price": "37.900 €",
+      "priceValue": 37900,
+      "battery": "61 kWh",
+      "batteryType": "LFP",
+      "power": "211 CV (155 kW)",
+      "range": "430 km WLTP",
+      "rangeValue": 430,
+      "accel": "7,2 s",
+      "weightKg": 1785,
+      "weightText": "1.785 kg",
+      "charging": "130 kW CC · 10,3 kW CA",
+      "traction": "Delantera",
+      "trunk": 442,
+      "frunkText": "20 L",
+      "seats": 5,
+      "source": "https://www.omodajaecoo.es/modelos/omoda-5/ev-ficha-tecnica"
+    }
+  ],
+  "sources": [
+    "https://www.omodajaecoo.es/modelos/omoda-5/ev-ficha-tecnica",
+    "https://www.omodajaecoo.es/modelos/omoda-5",
+    "https://www.grupogamboa.com/omoda/omoda-5-ev",
+    "https://www.carwow.es/omoda/e5",
+    "https://www.omoda-autocyl.es/vehiculo/omoda-5-ev-ev-pure-155kw-211cv-bateria-61kwh",
+    "https://prochery.es/omoda/omoda-5-ev/",
+    "https://www.omodajaecoo.es/clientes/garantia-asistencia-en-carretera",
+    "https://www.omodajaecoo.es/prensa/dosier-de-prensa-del-omoda-5-ev",
+    "https://www.omodajaecoo.es/prensa/omoda-jaecoo-alcanza-los-70-000-clientes-en-espana"
+  ],
+  "dataStatus": {
+    "checkedAt": "26/12/2026",
+    "status": "Gama y datos técnicos contrastados. MY26 comercializado en España; renovación prevista para 2027.",
+    "sources": [
+      "https://www.omodajaecoo.es/modelos/omoda-5/ev-ficha-tecnica",
+      "https://www.omodajaecoo.es/modelos/omoda-5",
+      "https://www.grupogamboa.com/omoda/omoda-5-ev",
+      "https://www.carwow.es/omoda/e5",
+      "https://www.omoda-autocyl.es/vehiculo/omoda-5-ev-ev-pure-155kw-211cv-bateria-61kwh",
+      "https://prochery.es/omoda/omoda-5-ev/",
+      "https://www.omodajaecoo.es/clientes/garantia-asistencia-en-carretera",
+      "https://www.omodajaecoo.es/prensa/dosier-de-prensa-del-omoda-5-ev",
+      "https://www.omodajaecoo.es/prensa/omoda-jaecoo-alcanza-los-70-000-clientes-en-espana"
+    ]
+  },
+  "technicalNotes": "MY26 España anterior a renovación 2027. Potencia máxima del sistema 155 kW/211 CV; tabla oficial distingue motor eléctrico de 150 kW. 288 Nm, 171 km/h, 15,9 kWh/100 km. Peso en orden de marcha publicado por fabricante 1.785 kg (sin declarar norma DIN). Maletero oficial actualizado 442/1.149 L; no mezclar con la versión inicial 380/1.075 L. Frunk 20 L confirmado por concesionario Autocyl. Tarifas oficiales concesionario Gamboa y Carwow sin promoción; renovación 2027 todavía no comercializada en España. Colores del configurador actual según concesionario, seis, no confundir con colores iniciales de 2024. Galería de primera generación, dos interiores reales LHD de IAA 2025 y seis exteriores.",
+  "images": [
+    "img/cars/omoda-5-ev/omoda_5_ev_01.webp",
+    "img/cars/omoda-5-ev/omoda_5_ev_02.webp",
+    "img/cars/omoda-5-ev/omoda_5_ev_03.webp",
+    "img/cars/omoda-5-ev/omoda_5_ev_04.webp",
+    "img/cars/omoda-5-ev/omoda_5_ev_05.webp",
+    "img/cars/omoda-5-ev/omoda_5_ev_06.webp",
+    "img/cars/omoda-5-ev/omoda_5_ev_07.webp",
+    "img/cars/omoda-5-ev/omoda_5_ev_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/omoda-5-ev/omoda_5_ev_01.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:OMODA_5_EV.jpg",
+      "author": "Jaime Sainz de la Maza",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "OMODA 5 EV/E5 de la primera generación, carrocería anterior a la renovación de 2027. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/omoda-5-ev/omoda_5_ev_02.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Omoda_E5_Noble_EV_-_61kWh_(203PS)_Electric_-_Obsidian_Black_-_02-2025,_Side.jpg",
+      "author": "Harvey Bold",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "note": "OMODA 5 EV/E5 de la primera generación, carrocería anterior a la renovación de 2027. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/omoda-5-ev/omoda_5_ev_03.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Omoda_E5_IMG_8098.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "OMODA 5 EV/E5 de la primera generación, carrocería anterior a la renovación de 2027. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/omoda-5-ev/omoda_5_ev_04.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Omoda_E5_IAA_2025_DSC_2282.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "OMODA 5 EV/E5 de la primera generación, carrocería anterior a la renovación de 2027. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/omoda-5-ev/omoda_5_ev_05.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Omoda_E5_IAA_2025_DSC_2283.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "OMODA 5 EV/E5 de la primera generación, carrocería anterior a la renovación de 2027. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/omoda-5-ev/omoda_5_ev_06.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Omoda_E5_Noble_EV_-_61kWh_(203PS)_Electric_-_Obsidian_Black_-_02-2025,_Front.jpg",
+      "author": "Harvey Bold",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "note": "OMODA 5 EV/E5 de la primera generación, carrocería anterior a la renovación de 2027. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/omoda-5-ev/omoda_5_ev_07.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Omoda_E5_Noble_EV_-_61kWh_(203PS)_Electric_-_Obsidian_Black_-_02-2025,_Rear.jpg",
+      "author": "Harvey Bold",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "note": "OMODA 5 EV/E5 de la primera generación, carrocería anterior a la renovación de 2027. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/omoda-5-ev/omoda_5_ev_08.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Omoda_E5_IMG_8107.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "OMODA 5 EV/E5 de la primera generación, carrocería anterior a la renovación de 2027. Redimensionada y convertida a WebP sin recorte."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:OMODA_5_EV.jpg",
+    "https://commons.wikimedia.org/wiki/File:2024_Omoda_E5_Noble_EV_-_61kWh_(203PS)_Electric_-_Obsidian_Black_-_02-2025,_Side.jpg",
+    "https://commons.wikimedia.org/wiki/File:Omoda_E5_IMG_8098.jpg",
+    "https://commons.wikimedia.org/wiki/File:Omoda_E5_IAA_2025_DSC_2282.jpg",
+    "https://commons.wikimedia.org/wiki/File:Omoda_E5_IAA_2025_DSC_2283.jpg",
+    "https://commons.wikimedia.org/wiki/File:2024_Omoda_E5_Noble_EV_-_61kWh_(203PS)_Electric_-_Obsidian_Black_-_02-2025,_Front.jpg",
+    "https://commons.wikimedia.org/wiki/File:2024_Omoda_E5_Noble_EV_-_61kWh_(203PS)_Electric_-_Obsidian_Black_-_02-2025,_Rear.jpg",
+    "https://commons.wikimedia.org/wiki/File:Omoda_E5_IMG_8107.jpg"
+  ],
+  "videos": [
+    {
+      "title": "OMODA 5 EV — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=OMODA+5+EV+211+CV+prueba",
+      "thumb": "img/cars/omoda-5-ev/omoda_5_ev_01.webp"
+    }
+  ]
 }
 ];
