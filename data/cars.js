@@ -26095,7 +26095,8 @@ const carsData = [
       "img/cars/ds-n-7-e-tense/ds-n-7-e-tense_03.webp",
       "img/cars/ds-n-7-e-tense/ds-n-7-e-tense_04.webp",
       "img/cars/ds-n-7-e-tense/ds-n-7-e-tense_05.webp",
-      "img/cars/ds-n-7-e-tense/ds-n-7-e-tense_07.webp"
+      "img/cars/ds-n-7-e-tense/ds-n-7-e-tense_07.webp",
+      "img/cars/ds-n-7-e-tense/ds-n-7-e-tense_08.webp"
     ],
     "colors": [
       {
@@ -26147,7 +26148,7 @@ const carsData = [
     ],
     "dataStatus": {
       "checkedAt": "23/12/2026",
-      "status": "Precios y autonomías de las diez versiones comprobados en directo en el configurador DS Store España. Galería de siete fotos pendiente de completar; pesos por acabado pendientes."
+      "status": "Precios y autonomías de las diez versiones comprobados en directo en el configurador DS Store España. Pesos por acabado pendientes. Galería completada con octava foto real del E-TENSE en carga, verificada 26/12/2026."
     },
     "launchYear": 2026,
     "priceInfo": {
@@ -26169,7 +26170,21 @@ const carsData = [
     },
     "colorAvailability": "Colores de carrocería anunciados para España. Disponibilidad según acabado. Tonos de pantalla orientativos. Según acabado y color, techo negro bitono o bitono extendido a techo y capó.",
     "batteryType": "NMC",
-    "weightKg": 2166
+    "weightKg": 2166,
+    "slug": "ds-n-7-e-tense",
+    "photoCredits": [
+      {
+        "path": "/img/cars/ds-n-7-e-tense/ds-n-7-e-tense_08.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:DS_No_7_Auto_Zuerich_2026_IMG_8722.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "DS N°7 E-TENSE conectado a un punto de recarga durante Auto Zürich 2026. Redimensionada y convertida a WebP sin recorte."
+      }
+    ],
+    "photoSources": [
+      "https://commons.wikimedia.org/wiki/File:DS_No_7_Auto_Zuerich_2026_IMG_8722.jpg"
+    ]
   },
   {
     "id": 134,
