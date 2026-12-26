@@ -60197,5 +60197,238 @@ const carsData = [
         "url": "https://www.tiktok.com/search?q=Genesis%20Electrified%20GV70"
       }
     ]
+  },
+  {
+    "id": 258,
+    "brand": "Genesis",
+    "model": "Electrified G80",
+    "slug": "genesis-electrified-g80",
+    "type": "Berlina",
+    "launchYear": 2026,
+    "brandInfo": {
+      "logo": "",
+      "group": "Hyundai Motor Group",
+      "relation": "Marca del grupo",
+      "note": "Genesis, marca de lujo surcoreana independiente desde 2015, pertenece a Hyundai Motor Group."
+    },
+    "countryOrigin": "Corea del Sur",
+    "automotiveGroup": "Hyundai Motor Group",
+    "brandUrl": "https://www.genesis.com/es/es/models/electrified-g80",
+    "priceMin": 77400,
+    "priceMax": 77400,
+    "priceText": "77.400 €",
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP de partida al contado, IVA incluido, antes de ayudas y sin financiación. Disponibilidad de pedidos por confirmar.",
+      "source": "https://www.genesis.com/es/es/models/electrified-g80"
+    },
+    "rangeText": "570 km WLTP",
+    "minRangeVal": 570,
+    "maxRangeVal": 570,
+    "batteryText": "94,5 kWh",
+    "batteryType": "NMC",
+    "powerText": "370 CV (272 kW)",
+    "trunk": 334,
+    "trunkText": "334 L",
+    "frunk": 0,
+    "frunkText": "No",
+    "seats": 5,
+    "seatsText": "5",
+    "weightKg": 2410,
+    "weightText": "2.410 kg",
+    "acceleration": "5,1 s",
+    "dimensions": "5,135 × 1,925 × 1,480 m (largo × ancho × alto) · batalla 3,140 m",
+    "charging": "187 kW CC · 11 kW CA · 10–80% en 25 min",
+    "chargingInfo": {
+      "acMax": "11 kW",
+      "dcMax": "187 kW",
+      "fastChargeText": "10–80 % en 25 min",
+      "connector": "CCS2",
+      "v2l": "Sí"
+    },
+    "description": "El Genesis Electrified G80 es una berlina de representación eléctrica de cinco plazas y batalla alargada. La actualización ofrece 130 mm adicionales entre ejes, una batería de 94,5 kWh, dos motores eléctricos y tracción total. La pantalla panorámica de 27 pulgadas y los equipamientos de confort trasero orientan el modelo a viajes de larga distancia.",
+    "highlights": [
+      "570 km de autonomía homologada WLTP.",
+      "Tracción total, 370 CV y 700 Nm de par.",
+      "Batalla de 3,14 m, con amplio espacio para las plazas traseras.",
+      "Garantía de cinco años sin límite de kilometraje."
+    ],
+    "considerations": [
+      "El maletero de 334 L es pequeño para una berlina de más de cinco metros.",
+      "Anchura de 1,925 m sin retrovisores y 2.410 kg de peso.",
+      "La carga rápida de 187 kW es inferior a la de otros Genesis eléctricos."
+    ],
+    "idealFor": [
+      "Viajes de representación",
+      "Pasajeros traseros",
+      "Largas distancias"
+    ],
+    "warranty": {
+      "vehicle": "5 años · kilometraje ilimitado",
+      "battery": "8 años / 160.000 km",
+      "capacity": "No publicada en España",
+      "source": "https://www.genesis.com/es/es/models/electrified-g80"
+    },
+    "colors": [
+      {
+        "name": "Uyuni White",
+        "hex": "#ECEBE9"
+      },
+      {
+        "name": "Makalu Gray",
+        "hex": "#53585A"
+      },
+      {
+        "name": "Geneva Silver",
+        "hex": "#BCB9B2"
+      },
+      {
+        "name": "Brooklyn Brown",
+        "hex": "#55433A"
+      }
+    ],
+    "colorSources": [
+      "https://www.genesis.com/es/es/models/electrified-g80",
+      "https://www.genesis.com/content/dam/genesis-web-eu/site/document/it/pricelist-and-brochure/ListiniBrochureGenesisG80MY27.pdf",
+      "https://commons.wikimedia.org/wiki/Category:Genesis_Electrified_G80"
+    ],
+    "colorPaletteStatus": "observed",
+    "trims": [
+      {
+        "name": "AWD",
+        "price": "77.400 €",
+        "priceValue": 77400,
+        "battery": "94,5 kWh",
+        "batteryType": "NMC",
+        "power": "370 CV (272 kW)",
+        "range": "570 km WLTP",
+        "rangeValue": 570,
+        "accel": "5,1 s",
+        "weightKg": 2410,
+        "weightText": "2.410 kg",
+        "charging": "187 kW CC · 11 kW CA · 10–80% en 25 min",
+        "traction": "AWD",
+        "trunk": 334,
+        "frunk": 0,
+        "frunkText": "No",
+        "seats": 5,
+        "source": "https://www.genesis.com/es/es/models/electrified-g80"
+      }
+    ],
+    "sources": [
+      "https://www.genesis.com/es/es/models/electrified-g80",
+      "https://www.genesis.com/content/dam/genesis-web-eu/site/document/it/pricelist-and-brochure/ListiniBrochureGenesisG80MY27.pdf",
+      "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/genesis/g80/2generation-facelift/352880/",
+      "https://cocheando.com/coches-electricos/genesis/g80/",
+      "https://www.genesis.com/kr/ko/support/notice/detail/0000000547.html",
+      "https://ev-database.org/car/3238/Genesis-G80-Electrified",
+      "https://www.genesis.com/worldwide/en/models/electrified-g80"
+    ],
+    "dataStatus": {
+      "checkedAt": "26/12/2026",
+      "status": "Gama España 77.400 € PVP de partida oficial AWD. Tarifa española completa por equipamientos Premium/Luxury no publicada; no se asigna un PVP a un acabado no comprobado. 570 WLTP y 94,5 kWh; ficha oficial italiana MY27 confirma 272 kW/370 CV, 187 DC/11AC, 25 min, 334 L. ADAC modelo 06/26 confirma peso EU 2410 kg, cinco plazas; EV Database confirma sin frunk. NMC SK On oficial Korea. Colores españoles/observados parciales. Ocho fotografías del RG3 EV PE actualizado de batalla larga con licencia CC BY-SA4. La marca publica PVP oficial en España; disponibilidad exacta de pedidos/entregas no confirmada."
+    },
+    "images": [
+      "img/cars/genesis-electrified-g80/genesis_electrified_g80_01.webp",
+      "img/cars/genesis-electrified-g80/genesis_electrified_g80_02.webp",
+      "img/cars/genesis-electrified-g80/genesis_electrified_g80_03.webp",
+      "img/cars/genesis-electrified-g80/genesis_electrified_g80_04.webp",
+      "img/cars/genesis-electrified-g80/genesis_electrified_g80_05.webp",
+      "img/cars/genesis-electrified-g80/genesis_electrified_g80_06.webp",
+      "img/cars/genesis-electrified-g80/genesis_electrified_g80_07.webp",
+      "img/cars/genesis-electrified-g80/genesis_electrified_g80_08.webp"
+    ],
+    "photoCredits": [
+      {
+        "path": "/img/cars/genesis-electrified-g80/genesis_electrified_g80_01.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:2025_Genesis_Electrified_G80_Automesse_Ludwigsburg_2025_DSC_2585.jpg",
+        "author": "Alexander Migl / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del Genesis Electrified G80 de batalla larga actualizado. Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-electrified-g80/genesis_electrified_g80_02.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_G80_RG3_EV_PE_Makalu_Gray_(3).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del Genesis Electrified G80 de batalla larga actualizado. Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-electrified-g80/genesis_electrified_g80_03.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:2025_Genesis_Electrified_G80_Automesse_Ludwigsburg_2025_DSC_2583.jpg",
+        "author": "Alexander Migl / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del Genesis Electrified G80 de batalla larga actualizado. Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-electrified-g80/genesis_electrified_g80_04.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_G80_RG3_EV_PE_SDS_Ecru_Camel_Mono-tone_(5).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del Genesis Electrified G80 de batalla larga actualizado. Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-electrified-g80/genesis_electrified_g80_05.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_G80_RG3_EV_PE_SDS_Ecru_Camel_Mono-tone_(16).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del Genesis Electrified G80 de batalla larga actualizado. Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-electrified-g80/genesis_electrified_g80_06.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_G80_RG3_EV_PE_SDS_Ecru_Camel_Mono-tone_(28).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del Genesis Electrified G80 de batalla larga actualizado. Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-electrified-g80/genesis_electrified_g80_07.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_G80_RG3_EV_PE_SDS_Ecru_Camel_Mono-tone_(33).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del Genesis Electrified G80 de batalla larga actualizado. Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-electrified-g80/genesis_electrified_g80_08.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_G80_RG3_EV_PE_Makalu_Gray_(7).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del Genesis Electrified G80 de batalla larga actualizado. Redimensionada y convertida a WebP."
+      }
+    ],
+    "photoSources": [
+      "https://commons.wikimedia.org/wiki/File:2025_Genesis_Electrified_G80_Automesse_Ludwigsburg_2025_DSC_2585.jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_G80_RG3_EV_PE_Makalu_Gray_(3).jpg",
+      "https://commons.wikimedia.org/wiki/File:2025_Genesis_Electrified_G80_Automesse_Ludwigsburg_2025_DSC_2583.jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_G80_RG3_EV_PE_SDS_Ecru_Camel_Mono-tone_(5).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_G80_RG3_EV_PE_SDS_Ecru_Camel_Mono-tone_(16).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_G80_RG3_EV_PE_SDS_Ecru_Camel_Mono-tone_(28).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_G80_RG3_EV_PE_SDS_Ecru_Camel_Mono-tone_(33).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_G80_RG3_EV_PE_Makalu_Gray_(7).jpg"
+    ],
+    "videos": [
+      {
+        "title": "Genesis Electrified G80 — vídeos y pruebas",
+        "url": "https://www.youtube.com/results?search_query=Genesis+Electrified+G80",
+        "thumb": "img/cars/genesis-electrified-g80/genesis_electrified_g80_01.webp"
+      },
+      {
+        "title": "Genesis Electrified G80 en Instagram",
+        "url": "https://www.instagram.com/explore/tags/genesiselectrifiedg80/"
+      },
+      {
+        "title": "Genesis Electrified G80 en TikTok",
+        "url": "https://www.tiktok.com/search?q=Genesis%20Electrified%20G80"
+      }
+    ]
   }
 ];
