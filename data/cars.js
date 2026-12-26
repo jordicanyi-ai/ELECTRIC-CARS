@@ -59394,5 +59394,286 @@ const carsData = [
         "url": "https://www.tiktok.com/search?q=Aixam%20Easy%20electrico"
       }
     ]
+  },
+  {
+    "id": 255,
+    "brand": "Genesis",
+    "model": "GV60",
+    "slug": "genesis-gv60",
+    "type": "SUV",
+    "launchYear": 2025,
+    "brandInfo": {
+      "logo": "",
+      "group": "Hyundai Motor Group",
+      "relation": "Marca del grupo",
+      "note": "Genesis, marca de lujo surcoreana independiente desde 2015, pertenece a Hyundai Motor Group."
+    },
+    "countryOrigin": "Corea del Sur",
+    "automotiveGroup": "Hyundai Motor Group",
+    "brandUrl": "https://www.genesis.com/es/es/models/gv60",
+    "priceMin": 55900,
+    "priceMax": 82070,
+    "priceText": "55.900–82.070 €",
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP al contado, IVA incluido, antes de ayudas y sin financiación. Incluye transporte e impuesto de matriculación.",
+      "source": "https://www.genesis.com/es/es/models/gv60"
+    },
+    "rangeText": "501–561 km WLTP",
+    "minRangeVal": 501,
+    "maxRangeVal": 561,
+    "batteryText": "84 kWh",
+    "batteryType": "NMC",
+    "powerText": "229–490 CV (168–360 kW)",
+    "trunk": 432,
+    "trunkText": "432 L",
+    "frunk": 53,
+    "frunkText": "20–53 L",
+    "seats": 5,
+    "seatsText": "5",
+    "weightKg": 2075,
+    "weightText": "2.075–2.225 kg",
+    "acceleration": "4,0–7,8 s",
+    "dimensions": "4,545 × 1,890 × 1,580 m (largo × ancho × alto) · batalla 2,900 m",
+    "charging": "240 kW CC · 11 kW CA · 10–80% en 18 min",
+    "chargingInfo": {
+      "acMax": "11 kW",
+      "dcMax": "240 kW",
+      "fastChargeText": "10–80 % en 18 min",
+      "connector": "CCS2",
+      "v2l": "Sí"
+    },
+    "description": "El Genesis GV60 es el SUV eléctrico compacto de lujo del grupo Hyundai, renovado en 2025 y comercializado en España desde 2026. Sobre la plataforma E-GMP de 800 V, combina una batería de 84 kWh con tracción trasera o total, una pantalla panorámica OLED de 27 pulgadas y un interior de diseño singular.",
+    "highlights": [
+      "Autonomía de 561 km WLTP en Pure RWD.",
+      "Carga rápida de 240 kW y arquitectura de 800 V.",
+      "Maletero delantero de 53 L en RWD.",
+      "Garantía del vehículo de cinco años sin límite de kilometraje."
+    ],
+    "considerations": [
+      "Precio de acceso de 55.900 €, antes de ayudas.",
+      "Las versiones AWD tienen menos autonomía y un maletero delantero de 20 L.",
+      "La potencia de 490 CV del Luxury se alcanza con Boost durante 10 segundos.",
+      "La red comercial Genesis en España es reciente."
+    ],
+    "idealFor": [
+      "Viajes largos",
+      "SUV premium",
+      "Carga rápida en carretera"
+    ],
+    "warranty": {
+      "vehicle": "5 años · kilometraje ilimitado",
+      "battery": "8 años / 160.000 km",
+      "capacity": "No publicada en España",
+      "source": "https://www.genesis.com/es/es/models/gv60"
+    },
+    "colors": [
+      {
+        "name": "Tromsø Green",
+        "hex": "#51665F"
+      },
+      {
+        "name": "Uyuni White",
+        "hex": "#E9E8E1"
+      },
+      {
+        "name": "Gris",
+        "hex": "#62666B"
+      },
+      {
+        "name": "Azul",
+        "hex": "#5C7380"
+      }
+    ],
+    "colorSources": [
+      "https://www.genesis.com/es/es/models/gv60",
+      "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Performance_AWD_JW1_PE_Troms%C3%B8_Green_(26).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Performance_AWD_JW1_PE_Troms%C3%B8_Green_(31).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_GV60_JW1_PE_Uyuni_White_(2).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_GV60_JW1_PE_SDS_II_Pine_Grove_Green_Gold_Coast_Yellow_Two-tone_(7).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_GV60_JW1_PE_Interior_%E2%80%93_Seoul_Mobility_Show_2025_(05).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_GV60_JW1_PE_SDS_II_Pine_Grove_Green_Gold_Coast_Yellow_Two-tone_(6).jpg",
+      "https://commons.wikimedia.org/wiki/File:2025_Genesis_GV60_Auto_Zuerich_2025_DSC_3593.jpg",
+      "https://commons.wikimedia.org/wiki/File:2025_Genesis_GV60_Auto_Zuerich_2025_DSC_3696.jpg"
+    ],
+    "colorPaletteStatus": "observed",
+    "trims": [
+      {
+        "name": "Pure RWD",
+        "price": "55.900 €",
+        "priceValue": 55900,
+        "battery": "84 kWh",
+        "batteryType": "NMC",
+        "power": "229 CV (168 kW)",
+        "range": "561 km WLTP",
+        "rangeValue": 561,
+        "accel": "7,8 s",
+        "weightKg": 2075,
+        "weightText": "2.075 kg",
+        "charging": "240 kW CC · 11 kW CA · 10–80% en 18 min",
+        "traction": "RWD",
+        "trunk": 432,
+        "frunk": 53,
+        "frunkText": "53 L",
+        "seats": 5,
+        "source": "https://www.genesis.com/content/dam/genesis-web-eu/site/document/it/pricelist-and-brochure/ListiniBrochureGenesisGV60MY27.pdf"
+      },
+      {
+        "name": "Premium AWD",
+        "price": "71.940 €",
+        "priceValue": 71940,
+        "battery": "84 kWh",
+        "batteryType": "NMC",
+        "power": "318 CV (234 kW)",
+        "range": "512 km WLTP",
+        "rangeValue": 512,
+        "accel": "5,5 s",
+        "weightKg": 2180,
+        "weightText": "2.180 kg",
+        "charging": "240 kW CC · 11 kW CA · 10–80% en 18 min",
+        "traction": "AWD",
+        "trunk": 432,
+        "frunk": 20,
+        "frunkText": "20 L",
+        "seats": 5,
+        "source": "https://www.genesis.com/content/dam/genesis-web-eu/site/document/it/pricelist-and-brochure/ListiniBrochureGenesisGV60MY27.pdf"
+      },
+      {
+        "name": "Luxury AWD",
+        "price": "82.070 €",
+        "priceValue": 82070,
+        "battery": "84 kWh",
+        "batteryType": "NMC",
+        "power": "490 CV (360 kW)",
+        "range": "501 km WLTP",
+        "rangeValue": 501,
+        "accel": "4,0 s",
+        "weightKg": 2225,
+        "weightText": "2.225 kg",
+        "charging": "240 kW CC · 11 kW CA · 10–80% en 18 min",
+        "traction": "AWD",
+        "trunk": 432,
+        "frunk": 20,
+        "frunkText": "20 L",
+        "seats": 5,
+        "source": "https://www.genesis.com/content/dam/genesis-web-eu/site/document/it/pricelist-and-brochure/ListiniBrochureGenesisGV60MY27.pdf"
+      }
+    ],
+    "sources": [
+      "https://www.genesis.com/es/es/models/gv60",
+      "https://www.genesis.com/es/es/discover-genesis/electric/battery-range",
+      "https://www.motor.es/noticias/genesis-gv60-precios-espana-2026117208.html",
+      "https://www.diariomotor.com/noticia/precios-genesis-gv60/",
+      "https://www.autocasion.com/coches-nuevos/genesis-1/gv60",
+      "https://www.genesis.com/content/dam/genesis-web-eu/site/document/it/pricelist-and-brochure/ListiniBrochureGenesisGV60MY27.pdf",
+      "https://www.genesis.com/content/dam/genesis-web-eu/site/document/de/pricelist/Genesis_GV60_Pricelist_DE_German_2025_new.pdf",
+      "https://www.genesis.com/kr/ko/support/notice/detail/0000000547.html"
+    ],
+    "dataStatus": {
+      "checkedAt": "26/12/2026",
+      "status": "PVP base oficial España €55.900, Premium y Luxury contrastados por varias publicaciones españolas y ofertas a PVP sin descuento. WLTP 561/512/501, especificaciones técnicas EU MY27 coinciden con datos españoles. 240 kW DC según ficha oficial italiana, no confundir con potencia del cargador de 350 kW. 432 L VDA maletero (680 L hasta techo); frunk 53/20/20 L. NMC según declaración oficial del fabricante para packs 84 kWh SK On. Luxury 360 kW en Boost. Capacidad mínima de garantía española pendiente de condición contractual; paleta parcial verificada (dos oficiales y dos observadas). Galería CC BY-SA 4.0, ocho fotos reales JW1 PE; logo pendiente (nombre textual)."
+    },
+    "images": [
+      "img/cars/genesis-gv60/genesis_gv60_01.webp",
+      "img/cars/genesis-gv60/genesis_gv60_02.webp",
+      "img/cars/genesis-gv60/genesis_gv60_03.webp",
+      "img/cars/genesis-gv60/genesis_gv60_04.webp",
+      "img/cars/genesis-gv60/genesis_gv60_05.webp",
+      "img/cars/genesis-gv60/genesis_gv60_06.webp",
+      "img/cars/genesis-gv60/genesis_gv60_07.webp",
+      "img/cars/genesis-gv60/genesis_gv60_08.webp"
+    ],
+    "photoCredits": [
+      {
+        "path": "/img/cars/genesis-gv60/genesis_gv60_01.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Performance_AWD_JW1_PE_Troms%C3%B8_Green_(26).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del GV60 actualizado (JW1 PE). Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-gv60/genesis_gv60_02.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Performance_AWD_JW1_PE_Troms%C3%B8_Green_(31).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del GV60 actualizado (JW1 PE). Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-gv60/genesis_gv60_03.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_GV60_JW1_PE_Uyuni_White_(2).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del GV60 actualizado (JW1 PE). Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-gv60/genesis_gv60_04.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_GV60_JW1_PE_SDS_II_Pine_Grove_Green_Gold_Coast_Yellow_Two-tone_(7).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del GV60 actualizado (JW1 PE). Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-gv60/genesis_gv60_05.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_GV60_JW1_PE_Interior_%E2%80%93_Seoul_Mobility_Show_2025_(05).jpg",
+        "author": "Treeinkr / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del GV60 actualizado (JW1 PE). Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-gv60/genesis_gv60_06.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_GV60_JW1_PE_SDS_II_Pine_Grove_Green_Gold_Coast_Yellow_Two-tone_(6).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del GV60 actualizado (JW1 PE). Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-gv60/genesis_gv60_07.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:2025_Genesis_GV60_Auto_Zuerich_2025_DSC_3593.jpg",
+        "author": "Alexander Migl / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del GV60 actualizado (JW1 PE). Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-gv60/genesis_gv60_08.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:2025_Genesis_GV60_Auto_Zuerich_2025_DSC_3696.jpg",
+        "author": "Alexander Migl / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del GV60 actualizado (JW1 PE). Redimensionada y convertida a WebP."
+      }
+    ],
+    "photoSources": [
+      "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Performance_AWD_JW1_PE_Troms%C3%B8_Green_(26).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_GV60_Performance_AWD_JW1_PE_Troms%C3%B8_Green_(31).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_GV60_JW1_PE_Uyuni_White_(2).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_GV60_JW1_PE_SDS_II_Pine_Grove_Green_Gold_Coast_Yellow_Two-tone_(7).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_GV60_JW1_PE_Interior_%E2%80%93_Seoul_Mobility_Show_2025_(05).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_GV60_JW1_PE_SDS_II_Pine_Grove_Green_Gold_Coast_Yellow_Two-tone_(6).jpg",
+      "https://commons.wikimedia.org/wiki/File:2025_Genesis_GV60_Auto_Zuerich_2025_DSC_3593.jpg",
+      "https://commons.wikimedia.org/wiki/File:2025_Genesis_GV60_Auto_Zuerich_2025_DSC_3696.jpg"
+    ],
+    "videos": [
+      {
+        "title": "Genesis GV60 — vídeos y pruebas",
+        "url": "https://www.youtube.com/results?search_query=Genesis+GV60+2026",
+        "thumb": "img/cars/genesis-gv60/genesis_gv60_01.webp"
+      },
+      {
+        "title": "Genesis GV60 en Instagram",
+        "url": "https://www.instagram.com/explore/tags/genesisgv60/"
+      },
+      {
+        "title": "Genesis GV60 en TikTok",
+        "url": "https://www.tiktok.com/search?q=Genesis%20GV60"
+      }
+    ]
   }
 ];
