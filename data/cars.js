@@ -59929,5 +59929,273 @@ const carsData = [
         "url": "https://www.tiktok.com/search?q=Genesis%20GV60%20Magma"
       }
     ]
+  },
+  {
+    "id": 257,
+    "brand": "Genesis",
+    "model": "Electrified GV70",
+    "slug": "genesis-electrified-gv70",
+    "type": "SUV",
+    "launchYear": 2026,
+    "brandInfo": {
+      "logo": "",
+      "group": "Hyundai Motor Group",
+      "relation": "Marca del grupo",
+      "note": "Genesis, marca de lujo surcoreana independiente desde 2015, pertenece a Hyundai Motor Group."
+    },
+    "countryOrigin": "Corea del Sur",
+    "automotiveGroup": "Hyundai Motor Group",
+    "brandUrl": "https://www.genesis.com/es/es/models/electrified-gv70",
+    "priceMin": 69400,
+    "priceMax": 90040,
+    "priceText": "69.400–90.040 €",
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP al contado, IVA incluido, antes de ayudas y sin financiación. Incluye transporte e impuesto de matriculación.",
+      "source": "https://www.genesis.com/es/es/models/electrified-gv70"
+    },
+    "rangeText": "479 km WLTP",
+    "minRangeVal": 479,
+    "maxRangeVal": 479,
+    "batteryText": "84 kWh",
+    "batteryType": "NMC",
+    "powerText": "435 CV · 490 CV Boost (320–360 kW)",
+    "trunk": 503,
+    "trunkText": "503 L",
+    "frunk": 25,
+    "frunkText": "25 L",
+    "seats": 5,
+    "seatsText": "5",
+    "weightKg": 2335,
+    "weightText": "2.335 kg",
+    "acceleration": "4,4 s",
+    "dimensions": "4,715 × 1,910 × 1,630 m (largo × ancho × alto) · batalla 2,875 m",
+    "charging": "240 kW CC · 11 kW CA · 10–80% en 19 min",
+    "chargingInfo": {
+      "acMax": "11 kW",
+      "dcMax": "240 kW",
+      "fastChargeText": "10–80 % en 19 min",
+      "connector": "CCS2",
+      "v2l": "Sí"
+    },
+    "description": "El Genesis Electrified GV70 es un SUV premium de cinco plazas con dos motores eléctricos y tracción total. Su actualización incorpora una batería de 84 kWh, la arquitectura de 800 V y una pantalla panorámica OLED de 27 pulgadas. Los tres acabados comparten la misma mecánica y autonomía homologada.",
+    "highlights": [
+      "490 CV en modo Boost y 0–100 km/h en 4,4 segundos.",
+      "Carga rápida de 240 kW con arquitectura de 800 V.",
+      "503 L de maletero y 25 L delanteros; capacidad de remolque de 1.800 kg con freno.",
+      "Garantía de cinco años sin límite de kilometraje."
+    ],
+    "considerations": [
+      "Autonomía de 479 km WLTP; depende del equipamiento opcional.",
+      "Peso de 2.335 kg y anchura de 1,91 m sin retrovisores.",
+      "Los tres acabados comparten prestaciones, pero difieren notablemente en precio."
+    ],
+    "idealFor": [
+      "Familias",
+      "SUV premium con tracción total",
+      "Viajes de larga distancia"
+    ],
+    "warranty": {
+      "vehicle": "5 años · kilometraje ilimitado",
+      "battery": "8 años / 160.000 km",
+      "capacity": "No publicada en España",
+      "source": "https://www.genesis.com/es/es/models/electrified-gv70"
+    },
+    "colors": [
+      {
+        "name": "Ceres Blue Matte",
+        "hex": "#777D91"
+      },
+      {
+        "name": "Makalu Gray",
+        "hex": "#53585A"
+      },
+      {
+        "name": "Uyuni White",
+        "hex": "#ECEBE9"
+      }
+    ],
+    "colorSources": [
+      "https://www.genesis.com/es/es/models/electrified-gv70",
+      "https://www.genesis.com/content/dam/genesis-web-eu/site/document/it/pricelist-and-brochure/listino-e-brochure-genesis-eGV70-MY27.pdf",
+      "https://commons.wikimedia.org/wiki/Category:Genesis_Electrified_GV70"
+    ],
+    "colorPaletteStatus": "observed",
+    "trims": [
+      {
+        "name": "Pure AWD",
+        "price": "69.400 €",
+        "priceValue": 69400,
+        "battery": "84 kWh",
+        "batteryType": "NMC",
+        "power": "435 CV · 490 CV Boost (320–360 kW)",
+        "range": "479 km WLTP",
+        "rangeValue": 479,
+        "accel": "4,4 s",
+        "weightKg": 2335,
+        "weightText": "2.335 kg",
+        "charging": "240 kW CC · 11 kW CA · 10–80% en 19 min",
+        "traction": "AWD",
+        "trunk": 503,
+        "frunk": 25,
+        "frunkText": "25 L",
+        "seats": 5,
+        "source": "https://www.genesis.com/es/es/models/electrified-gv70"
+      },
+      {
+        "name": "Premium AWD",
+        "price": "76.570 €",
+        "priceValue": 76570,
+        "battery": "84 kWh",
+        "batteryType": "NMC",
+        "power": "435 CV · 490 CV Boost (320–360 kW)",
+        "range": "479 km WLTP",
+        "rangeValue": 479,
+        "accel": "4,4 s",
+        "weightKg": 2335,
+        "weightText": "2.335 kg",
+        "charging": "240 kW CC · 11 kW CA · 10–80% en 19 min",
+        "traction": "AWD",
+        "trunk": 503,
+        "frunk": 25,
+        "frunkText": "25 L",
+        "seats": 5,
+        "source": "https://www.motor.es/noticias/genesis-gv70-electrico-precios-espana-2027-2026117205.html"
+      },
+      {
+        "name": "Luxury AWD",
+        "price": "90.040 €",
+        "priceValue": 90040,
+        "battery": "84 kWh",
+        "batteryType": "NMC",
+        "power": "435 CV · 490 CV Boost (320–360 kW)",
+        "range": "479 km WLTP",
+        "rangeValue": 479,
+        "accel": "4,4 s",
+        "weightKg": 2335,
+        "weightText": "2.335 kg",
+        "charging": "240 kW CC · 11 kW CA · 10–80% en 19 min",
+        "traction": "AWD",
+        "trunk": 503,
+        "frunk": 25,
+        "frunkText": "25 L",
+        "seats": 5,
+        "source": "https://www.motor.es/noticias/genesis-gv70-electrico-precios-espana-2027-2026117205.html"
+      }
+    ],
+    "sources": [
+      "https://www.genesis.com/es/es/models/electrified-gv70",
+      "https://www.genesis.com/content/dam/genesis-web-eu/site/document/it/pricelist-and-brochure/listino-e-brochure-genesis-eGV70-MY27.pdf",
+      "https://www.motor.es/noticias/genesis-gv70-electrico-precios-espana-2027-2026117205.html",
+      "https://www.autonocion.com/motornocion/bmw-ix4-40-xdrive-gv70-precio-espana/",
+      "https://www.genesis.com/kr/ko/support/notice/detail/0000000547.html",
+      "https://newsroom.genesis.com/redesigned-genesis-electrified-gv70-upgrades-explained/"
+    ],
+    "dataStatus": {
+      "checkedAt": "26/12/2026",
+      "status": "Gama España MY27, PVP base oficial; Premium y Luxury contrastados en tarifas publicadas y concesionario. Ficha técnica oficial UE MY27 y homologación WLTP España 479 km; ruedas opcionales pueden reducir autonomía. Peso máximo en vacío 2335 kg según dossier técnico. 84 kWh brutos, 80 útiles según tarifa publicada; NMC SK On confirmado para el mismo pack. Paleta parcial observada, catálogo España completo pendiente. Ocho fotografías del facelift JK1 PE EV con licencia CC BY-SA 4.0."
+    },
+    "images": [
+      "img/cars/genesis-electrified-gv70/genesis_electrified_gv70_01.webp",
+      "img/cars/genesis-electrified-gv70/genesis_electrified_gv70_02.webp",
+      "img/cars/genesis-electrified-gv70/genesis_electrified_gv70_03.webp",
+      "img/cars/genesis-electrified-gv70/genesis_electrified_gv70_04.webp",
+      "img/cars/genesis-electrified-gv70/genesis_electrified_gv70_05.webp",
+      "img/cars/genesis-electrified-gv70/genesis_electrified_gv70_06.webp",
+      "img/cars/genesis-electrified-gv70/genesis_electrified_gv70_07.webp",
+      "img/cars/genesis-electrified-gv70/genesis_electrified_gv70_08.webp"
+    ],
+    "photoCredits": [
+      {
+        "path": "/img/cars/genesis-electrified-gv70/genesis_electrified_gv70_01.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:2025_Genesis_Electrified_GV70_Auto_Zuerich_2025_DSC_3348.jpg",
+        "author": "Alexander Migl / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del Genesis Electrified GV70 actualizado. Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-electrified-gv70/genesis_electrified_gv70_02.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_GV70_JK1_PE_EV_Ceres_Blue_Matte_(1).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del Genesis Electrified GV70 actualizado. Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-electrified-gv70/genesis_electrified_gv70_03.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_GV70_JK1_PE_EV_Ceres_Blue_Matte_(12).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del Genesis Electrified GV70 actualizado. Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-electrified-gv70/genesis_electrified_gv70_04.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_GV70_JK1_PE_EV_SDS_II_Icy_Blue_Glacier_White_Two-tone_(28).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del Genesis Electrified GV70 actualizado. Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-electrified-gv70/genesis_electrified_gv70_05.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_GV70_JK1_PE_EV_SDS_II_Icy_Blue_Glacier_White_Two-tone_(23).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del Genesis Electrified GV70 actualizado. Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-electrified-gv70/genesis_electrified_gv70_06.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_GV70_JK1_PE_EV_SDS_II_Icy_Blue_Glacier_White_Two-tone_(26).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del Genesis Electrified GV70 actualizado. Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-electrified-gv70/genesis_electrified_gv70_07.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:2025_Genesis_Electrified_GV70_IAA_2025_DSC_2482.jpg",
+        "author": "Alexander Migl / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del Genesis Electrified GV70 actualizado. Redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/genesis-electrified-gv70/genesis_electrified_gv70_08.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_GV70_JK1_PE_EV_Uyuni_White_(6).jpg",
+        "author": "Damian B Oh / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Fotografía real del Genesis Electrified GV70 actualizado. Redimensionada y convertida a WebP."
+      }
+    ],
+    "photoSources": [
+      "https://commons.wikimedia.org/wiki/File:2025_Genesis_Electrified_GV70_Auto_Zuerich_2025_DSC_3348.jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_GV70_JK1_PE_EV_Ceres_Blue_Matte_(1).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_GV70_JK1_PE_EV_Ceres_Blue_Matte_(12).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_GV70_JK1_PE_EV_SDS_II_Icy_Blue_Glacier_White_Two-tone_(28).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_GV70_JK1_PE_EV_SDS_II_Icy_Blue_Glacier_White_Two-tone_(23).jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_GV70_JK1_PE_EV_SDS_II_Icy_Blue_Glacier_White_Two-tone_(26).jpg",
+      "https://commons.wikimedia.org/wiki/File:2025_Genesis_Electrified_GV70_IAA_2025_DSC_2482.jpg",
+      "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_GV70_JK1_PE_EV_Uyuni_White_(6).jpg"
+    ],
+    "videos": [
+      {
+        "title": "Genesis Electrified GV70 — vídeos y pruebas",
+        "url": "https://www.youtube.com/results?search_query=Genesis+Electrified+GV70",
+        "thumb": "img/cars/genesis-electrified-gv70/genesis_electrified_gv70_01.webp"
+      },
+      {
+        "title": "Genesis Electrified GV70 en Instagram",
+        "url": "https://www.instagram.com/explore/tags/genesiselectrifiedgv70/"
+      },
+      {
+        "title": "Genesis Electrified GV70 en TikTok",
+        "url": "https://www.tiktok.com/search?q=Genesis%20Electrified%20GV70"
+      }
+    ]
   }
 ];
