@@ -56176,5 +56176,601 @@ const carsData = [
     "checkedAt": "26/12/2026",
     "status": "Gama española MY2027, precios y ocho fotografías verificadas."
   }
+},
+{
+  "id": 244,
+  "model": "Cayenne Electric",
+  "slug": "porsche-cayenne-electric",
+  "type": "SUV deportivo",
+  "priceMin": 108296,
+  "priceMax": 169124,
+  "minRangeVal": 557,
+  "maxRangeVal": 653,
+  "trunk": 781,
+  "trunkText": "747–781 L (1.554–1.588 L abatidos)",
+  "weightKg": 2525,
+  "weightText": "2.525–2.645 kg (DIN, sin conductor)",
+  "dimensions": "4,985–4,991 × 1,980 × 1,674 m",
+  "seatsText": "5",
+  "description": "El Cayenne Electric es la primera versión totalmente eléctrica del SUV de Porsche. La gama 2027 está formada por tres variantes con tracción integral: Cayenne, Cayenne S y Cayenne Turbo. Combina una batería de 113 kWh de tecnología de 800 V con un maletero amplio y suspensión neumática adaptativa.",
+  "highlights": [
+    "Autonomía WLTP de 557–653 km según versión.",
+    "Carga del 10 al 80 % en 16 minutos en condiciones óptimas.",
+    "Maletero trasero de 747–781 L y otro delantero de 90 L.",
+    "Capacidad de remolque de 3.000 kg con enganche opcional o 3.500 kg con paquete Offroad."
+  ],
+  "considerations": [
+    "Peso superior a 2.500 kg y casi cinco metros de longitud.",
+    "Carga en CA de 22 kW y carga inalámbrica de 11 kW opcionales.",
+    "El Turbo tiene menos volumen de maletero y mayor consumo.",
+    "La potencia máxima indicada se obtiene con Launch Control."
+  ],
+  "brand": "Porsche",
+  "launchYear": 2026,
+  "seats": 5,
+  "priceText": "108.296–169.124 €",
+  "rangeText": "557–653 km WLTP",
+  "batteryText": "113 kWh brutos (108 kWh útiles aprox.)",
+  "batteryType": "NMC (NMCA)",
+  "powerText": "442–1.156 CV (325–850 kW)",
+  "frunk": 90,
+  "frunkText": "90 L",
+  "acceleration": "2,5–4,8 s",
+  "charging": "390 kW CC · 11 kW CA (22 kW opcional)",
+  "idealFor": [
+    "Viajes largos",
+    "Quien busca un SUV eléctrico de altas prestaciones"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP recomendado en España, IVA y transporte incluidos. Precios base sin otros extras ni ayudas.",
+    "source": "https://www.porsche.com/spain/models/cayenne/configure/"
+  },
+  "chargingInfo": {
+    "dcMax": "390 kW",
+    "acMax": "11 / 22 kW",
+    "fastChargeText": "10–80 % en 16 min",
+    "connector": "CCS2"
+  },
+  "warranty": {
+    "vehicle": "3 años (garantía legal en España)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "80 % a 3 años/60.000 km; 70 % a 8 años/160.000 km"
+  },
+  "trims": [
+    {
+      "name": "Cayenne Electric",
+      "price": "108.296 €",
+      "priceValue": 108296,
+      "battery": "113 kWh brutos",
+      "batteryType": "NMC (NMCA)",
+      "power": "325 kW (442 CV)",
+      "range": "568–640 km WLTP",
+      "rangeValue": 640,
+      "weightKg": 2525,
+      "weightText": "2.525 kg",
+      "accel": "4,8 s",
+      "charging": "390 kW CC · 11 kW CA",
+      "trunk": 781,
+      "frunkText": "90 L",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "source": "https://www.porsche.com/spain/models/cayenne/cayenne-electric-models/cayenne-electric/"
+    },
+    {
+      "name": "Cayenne S Electric",
+      "price": "130.154 €",
+      "priceValue": 130154,
+      "battery": "113 kWh brutos",
+      "batteryType": "NMC (NMCA)",
+      "power": "490 kW (666 CV)",
+      "range": "584–653 km WLTP",
+      "rangeValue": 653,
+      "weightKg": 2555,
+      "weightText": "2.555 kg",
+      "accel": "3,8 s",
+      "charging": "390 kW CC · 11 kW CA",
+      "trunk": 781,
+      "frunkText": "90 L",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "source": "https://www.porsche.com/spain/models/cayenne/cayenne-electric-models/cayenne-s-electric/"
+    },
+    {
+      "name": "Cayenne Turbo Electric",
+      "price": "169.124 €",
+      "priceValue": 169124,
+      "battery": "113 kWh brutos",
+      "batteryType": "NMC (NMCA)",
+      "power": "850 kW (1.156 CV)",
+      "range": "557–622 km WLTP",
+      "rangeValue": 622,
+      "weightKg": 2645,
+      "weightText": "2.645 kg",
+      "accel": "2,5 s",
+      "charging": "390 kW CC · 11 kW CA",
+      "trunk": 747,
+      "frunkText": "90 L",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "source": "https://www.porsche.com/spain/models/cayenne/cayenne-electric-models/cayenne-turbo-electric/"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Blanco",
+      "hex": "#F4F4EF"
+    },
+    {
+      "name": "Negro Cromita Metalizado",
+      "hex": "#27272A"
+    },
+    {
+      "name": "Gris Vanadio Metalizado",
+      "hex": "#65686B"
+    },
+    {
+      "name": "Blanco Carrara Metalizado",
+      "hex": "#DFE2E1"
+    },
+    {
+      "name": "Plata Dolomita Metalizado",
+      "hex": "#B4B8BD"
+    },
+    {
+      "name": "Oro Madeira Metalizado",
+      "hex": "#B5A189"
+    },
+    {
+      "name": "Azul Algarve Metalizado",
+      "hex": "#344B65"
+    },
+    {
+      "name": "Azul Nepalí Metalizado",
+      "hex": "#586F97"
+    },
+    {
+      "name": "Verde Mystic Metalizado",
+      "hex": "#5B9285"
+    },
+    {
+      "name": "Verde Oak Neo Metalizado",
+      "hex": "#294D3B"
+    },
+    {
+      "name": "Azul Pale Metalizado",
+      "hex": "#A9C6D9"
+    },
+    {
+      "name": "Gris Pizarra Neo",
+      "hex": "#777D79"
+    },
+    {
+      "name": "Monteverde Metalizado",
+      "hex": "#807E61"
+    }
+  ],
+  "colorSources": [
+    "https://configurator.porsche.com/es-ES/mode/model/2027/X1AAA1",
+    "https://porsche.fi/wp-content/uploads/2026/09/CAYENNE_ELECTRIC_MYV_16092026-1.pdf",
+    "https://finder.porsche.com/es/es-ES/search/cayenne?category=cayenne-electric&model=cayenne"
+  ],
+  "images": [
+    "img/cars/porsche-cayenne-electric/porsche_cayenne_electric_01.webp",
+    "img/cars/porsche-cayenne-electric/porsche_cayenne_electric_02.webp",
+    "img/cars/porsche-cayenne-electric/porsche_cayenne_electric_03.webp",
+    "img/cars/porsche-cayenne-electric/porsche_cayenne_electric_04.webp",
+    "img/cars/porsche-cayenne-electric/porsche_cayenne_electric_05.webp",
+    "img/cars/porsche-cayenne-electric/porsche_cayenne_electric_06.webp",
+    "img/cars/porsche-cayenne-electric/porsche_cayenne_electric_07.webp",
+    "img/cars/porsche-cayenne-electric/porsche_cayenne_electric_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/porsche-cayenne-electric/porsche_cayenne_electric_01.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-electric-3365461",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-electric-3365461",
+      "note": "Fotografía oficial del modelo eléctrico. Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-cayenne-electric/porsche_cayenne_electric_02.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-electric-3365480",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-electric-3365480",
+      "note": "Fotografía oficial del modelo eléctrico. Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-cayenne-electric/porsche_cayenne_electric_03.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-electric-3365457",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-electric-3365457",
+      "note": "Fotografía oficial del modelo eléctrico. Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-cayenne-electric/porsche_cayenne_electric_04.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-electric-3365481",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-electric-3365481",
+      "note": "Fotografía oficial del modelo eléctrico. Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-cayenne-electric/porsche_cayenne_electric_05.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-electric-3365473",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-electric-3365473",
+      "note": "Fotografía oficial del modelo eléctrico. Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-cayenne-electric/porsche_cayenne_electric_06.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-turbo-electric-3365491",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-turbo-electric-3365491",
+      "note": "Fotografía oficial del modelo eléctrico. Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-cayenne-electric/porsche_cayenne_electric_07.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-turbo-electric-3365462",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-turbo-electric-3365462",
+      "note": "Fotografía oficial del modelo eléctrico. Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-cayenne-electric/porsche_cayenne_electric_08.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-turbo-electric-3365467",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-turbo-electric-3365467",
+      "note": "Fotografía oficial del modelo eléctrico. Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    }
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-electric-3365461",
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-electric-3365480",
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-electric-3365457",
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-electric-3365481",
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-electric-3365473",
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-turbo-electric-3365491",
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-turbo-electric-3365462",
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-turbo-electric-3365467"
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos del Porsche Cayenne Electric en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Porsche+Cayenne%20Electric+prueba",
+      "thumb": "img/cars/porsche-cayenne-electric/porsche_cayenne_electric_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/porsche.svg",
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Porsche es un fabricante alemán de coches deportivos, perteneciente a Volkswagen Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Volkswagen Group",
+  "brandUrl": "https://www.porsche.com/spain/models/cayenne/configure/",
+  "sources": [
+    "https://www.porsche.com/spain/models/cayenne/configure/",
+    "https://www.porsche.com/spain/models/cayenne/cayenne-electric-models/cayenne-electric/",
+    "https://www.porsche.com/spain/models/cayenne/cayenne-electric-models/cayenne-s-electric/",
+    "https://www.porsche.com/spain/models/cayenne/cayenne-electric-models/cayenne-turbo-electric/",
+    "https://configurator.porsche.com/es-ES/mode/model/2027/X1AAA1",
+    "https://newsroom.porsche.com/en/press-kits/Cayenne-Electric-and-Cayenne-Coup%C3%A9-Electric/High-voltage-system.html",
+    "https://newsroom.porsche.eu/en/press-kits/Cayenne-Electric-and-Cayenne-Coup%C3%A9-Electric/Charging.html",
+    "https://www.tcs.ch/mam/Digital-Media/PDF/Auto-Test/porsche-cayenne-electric.pdf",
+    "https://www.porsche.com/spain/accessoriesandservice/porscheservice/vehicleinformation/"
+  ],
+  "technicalNotes": "Gama MY2027 del configurador de Porsche España. Batería NMCA, cátodo de níquel-manganeso-cobalto-aluminio; Porsche declara 113 kWh brutos, 108 kWh útiles aproximados contrastados con TCS. Potencias máximas con Launch Control. Tara DIN sin conductor. CC 390 kW (400 kW solo en condiciones específicas); 22 kW CA opcional. 13 colores de catálogo, sin sumar Paint to Sample. Fotografías oficiales sin retoques ni recortes.",
+  "dataStatus": {
+    "checkedAt": "26/12/2026",
+    "status": "Gama española MY2027, precios y ocho fotografías verificadas."
+  }
+},
+{
+  "id": 245,
+  "model": "Cayenne Coupé Electric",
+  "slug": "porsche-cayenne-coupe-electric",
+  "type": "SUV coupé",
+  "priceMin": 112359,
+  "priceMax": 172233,
+  "minRangeVal": 572,
+  "maxRangeVal": 669,
+  "trunk": 534,
+  "trunkText": "500–534 L (1.313–1.347 L abatidos)",
+  "weightKg": 2530,
+  "weightText": "2.530–2.650 kg (DIN, sin conductor)",
+  "dimensions": "4,985–4,991 × 1,980 × 1,650 m",
+  "seatsText": "4/5",
+  "description": "El Cayenne Coupé Electric es la variante de silueta más deportiva del Cayenne eléctrico. Su techo, 24 mm más bajo que el del SUV, mejora la aerodinámica y permite una mayor autonomía WLTP. Las tres versiones, Cayenne Coupé, S y Turbo, utilizan tracción integral y una batería de 113 kWh.",
+  "highlights": [
+    "Autonomía WLTP de 572–669 km según versión.",
+    "Carga rápida de 390 kW, del 10 al 80 % en 16 minutos.",
+    "Silueta coupé con aerodinámica mejorada y suspensión neumática de serie.",
+    "Maletero delantero de 90 L y trasero de 500–534 L."
+  ],
+  "considerations": [
+    "Menos espacio de maletero que el Cayenne Electric SUV.",
+    "Configuración de cuatro plazas de serie; cinco disponibles según equipamiento.",
+    "Carga en CA de 22 kW y carga inalámbrica de 11 kW opcionales.",
+    "La potencia máxima indicada se obtiene con Launch Control."
+  ],
+  "brand": "Porsche",
+  "launchYear": 2026,
+  "seats": 5,
+  "priceText": "112.359–172.233 €",
+  "rangeText": "572–669 km WLTP",
+  "batteryText": "113 kWh brutos (108 kWh útiles aprox.)",
+  "batteryType": "NMC (NMCA)",
+  "powerText": "442–1.156 CV (325–850 kW)",
+  "frunk": 90,
+  "frunkText": "90 L",
+  "acceleration": "2,5–4,8 s",
+  "charging": "390 kW CC · 11 kW CA (22 kW opcional)",
+  "idealFor": [
+    "Viajes largos",
+    "Quien busca un SUV eléctrico de altas prestaciones"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP recomendado en España, IVA y transporte incluidos. Precios base sin otros extras ni ayudas.",
+    "source": "https://www.porsche.com/spain/models/cayenne/configure/"
+  },
+  "chargingInfo": {
+    "dcMax": "390 kW",
+    "acMax": "11 / 22 kW",
+    "fastChargeText": "10–80 % en 16 min",
+    "connector": "CCS2"
+  },
+  "warranty": {
+    "vehicle": "3 años (garantía legal en España)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "80 % a 3 años/60.000 km; 70 % a 8 años/160.000 km"
+  },
+  "trims": [
+    {
+      "name": "Cayenne Coupé Electric",
+      "price": "112.359 €",
+      "priceValue": 112359,
+      "battery": "113 kWh brutos",
+      "batteryType": "NMC (NMCA)",
+      "power": "325 kW (442 CV)",
+      "range": "587–661 km WLTP",
+      "rangeValue": 661,
+      "weightKg": 2530,
+      "weightText": "2.530 kg",
+      "accel": "4,8 s",
+      "charging": "390 kW CC · 11 kW CA",
+      "trunk": 534,
+      "frunkText": "90 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/cayenne/cayenne-coupe-electric-models/cayenne-coupe-electric/"
+    },
+    {
+      "name": "Cayenne S Coupé Electric",
+      "price": "134.316 €",
+      "priceValue": 134316,
+      "battery": "113 kWh brutos",
+      "batteryType": "NMC (NMCA)",
+      "power": "490 kW (666 CV)",
+      "range": "601–669 km WLTP",
+      "rangeValue": 669,
+      "weightKg": 2560,
+      "weightText": "2.560 kg",
+      "accel": "3,8 s",
+      "charging": "390 kW CC · 11 kW CA",
+      "trunk": 534,
+      "frunkText": "90 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/cayenne/cayenne-coupe-electric-models/cayenne-s-coupe-electric/"
+    },
+    {
+      "name": "Cayenne Turbo Coupé Electric",
+      "price": "172.233 €",
+      "priceValue": 172233,
+      "battery": "113 kWh brutos",
+      "batteryType": "NMC (NMCA)",
+      "power": "850 kW (1.156 CV)",
+      "range": "572–637 km WLTP",
+      "rangeValue": 637,
+      "weightKg": 2650,
+      "weightText": "2.650 kg",
+      "accel": "2,5 s",
+      "charging": "390 kW CC · 11 kW CA",
+      "trunk": 500,
+      "frunkText": "90 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/cayenne/cayenne-coupe-electric-models/cayenne-turbo-coupe-electric/"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Blanco",
+      "hex": "#F4F4EF"
+    },
+    {
+      "name": "Negro Cromita Metalizado",
+      "hex": "#27272A"
+    },
+    {
+      "name": "Gris Vanadio Metalizado",
+      "hex": "#65686B"
+    },
+    {
+      "name": "Blanco Carrara Metalizado",
+      "hex": "#DFE2E1"
+    },
+    {
+      "name": "Plata Dolomita Metalizado",
+      "hex": "#B4B8BD"
+    },
+    {
+      "name": "Oro Madeira Metalizado",
+      "hex": "#B5A189"
+    },
+    {
+      "name": "Azul Algarve Metalizado",
+      "hex": "#344B65"
+    },
+    {
+      "name": "Azul Nepalí Metalizado",
+      "hex": "#586F97"
+    },
+    {
+      "name": "Verde Mystic Metalizado",
+      "hex": "#5B9285"
+    },
+    {
+      "name": "Verde Oak Neo Metalizado",
+      "hex": "#294D3B"
+    },
+    {
+      "name": "Azul Pale Metalizado",
+      "hex": "#A9C6D9"
+    },
+    {
+      "name": "Gris Pizarra Neo",
+      "hex": "#777D79"
+    },
+    {
+      "name": "Monteverde Metalizado",
+      "hex": "#807E61"
+    }
+  ],
+  "colorSources": [
+    "https://configurator.porsche.com/es-ES/mode/model/2027/X1BAA1",
+    "https://porsche.fi/wp-content/uploads/2026/09/CAYENNE_ELECTRIC_MYV_16092026-1.pdf",
+    "https://finder.porsche.com/es/es-ES/search/cayenne?category=cayenne-electric&model=cayenne"
+  ],
+  "images": [
+    "img/cars/porsche-cayenne-coupe-electric/porsche_cayenne_coupe_electric_01.webp",
+    "img/cars/porsche-cayenne-coupe-electric/porsche_cayenne_coupe_electric_02.webp",
+    "img/cars/porsche-cayenne-coupe-electric/porsche_cayenne_coupe_electric_03.webp",
+    "img/cars/porsche-cayenne-coupe-electric/porsche_cayenne_coupe_electric_04.webp",
+    "img/cars/porsche-cayenne-coupe-electric/porsche_cayenne_coupe_electric_05.webp",
+    "img/cars/porsche-cayenne-coupe-electric/porsche_cayenne_coupe_electric_06.webp",
+    "img/cars/porsche-cayenne-coupe-electric/porsche_cayenne_coupe_electric_07.webp",
+    "img/cars/porsche-cayenne-coupe-electric/porsche_cayenne_coupe_electric_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/porsche-cayenne-coupe-electric/porsche_cayenne_coupe_electric_01.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458396",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458396",
+      "note": "Fotografía oficial del modelo eléctrico. Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-cayenne-coupe-electric/porsche_cayenne_coupe_electric_02.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458400",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458400",
+      "note": "Fotografía oficial del modelo eléctrico. Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-cayenne-coupe-electric/porsche_cayenne_coupe_electric_03.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458394",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458394",
+      "note": "Fotografía oficial del modelo eléctrico. Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-cayenne-coupe-electric/porsche_cayenne_coupe_electric_04.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458399",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458399",
+      "note": "Fotografía oficial del modelo eléctrico. Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-cayenne-coupe-electric/porsche_cayenne_coupe_electric_05.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458404",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458404",
+      "note": "Fotografía oficial del modelo eléctrico. Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-cayenne-coupe-electric/porsche_cayenne_coupe_electric_06.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458398",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458398",
+      "note": "Fotografía oficial del modelo eléctrico. Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-cayenne-coupe-electric/porsche_cayenne_coupe_electric_07.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458397",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458397",
+      "note": "Fotografía oficial del modelo eléctrico. Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    },
+    {
+      "path": "/img/cars/porsche-cayenne-coupe-electric/porsche_cayenne_coupe_electric_08.webp",
+      "source": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458402",
+      "author": "Porsche AG",
+      "license": "Uso editorial / medios (Porsche Danmark, Mynewsdesk)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458402",
+      "note": "Fotografía oficial del modelo eléctrico. Redimensionada y convertida a WebP, sin recorte ni retoque; equipamiento según versión."
+    }
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458396",
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458400",
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458394",
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458399",
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458404",
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458398",
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458397",
+    "https://www.mynewsdesk.com/dk/porsche/images/porsche-cayenne-coupe-electric-3458402"
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos del Porsche Cayenne Coupé Electric en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Porsche+Cayenne%20Coup%C3%A9%20Electric+prueba",
+      "thumb": "img/cars/porsche-cayenne-coupe-electric/porsche_cayenne_coupe_electric_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/porsche.svg",
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Porsche es un fabricante alemán de coches deportivos, perteneciente a Volkswagen Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Volkswagen Group",
+  "brandUrl": "https://www.porsche.com/spain/models/cayenne/configure/",
+  "sources": [
+    "https://www.porsche.com/spain/models/cayenne/configure/",
+    "https://www.porsche.com/spain/models/cayenne/cayenne-coupe-electric-models/cayenne-coupe-electric/",
+    "https://www.porsche.com/spain/models/cayenne/cayenne-coupe-electric-models/cayenne-s-coupe-electric/",
+    "https://www.porsche.com/spain/models/cayenne/cayenne-coupe-electric-models/cayenne-turbo-coupe-electric/",
+    "https://configurator.porsche.com/es-ES/mode/model/2027/X1BAA1",
+    "https://newsroom.porsche.com/en/press-kits/Cayenne-Electric-and-Cayenne-Coup%C3%A9-Electric/High-voltage-system.html",
+    "https://newsroom.porsche.eu/en/press-kits/Cayenne-Electric-and-Cayenne-Coup%C3%A9-Electric/Charging.html",
+    "https://www.tcs.ch/mam/Digital-Media/PDF/Auto-Test/porsche-cayenne-electric.pdf",
+    "https://www.porsche.com/spain/accessoriesandservice/porscheservice/vehicleinformation/"
+  ],
+  "technicalNotes": "Gama MY2027 del configurador de Porsche España. Batería NMCA, cátodo de níquel-manganeso-cobalto-aluminio; Porsche declara 113 kWh brutos, 108 kWh útiles aproximados contrastados con TCS. Potencias máximas con Launch Control. Tara DIN sin conductor. CC 390 kW (400 kW solo en condiciones específicas); 22 kW CA opcional. 13 colores de catálogo, sin sumar Paint to Sample. Fotografías oficiales sin retoques ni recortes.",
+  "dataStatus": {
+    "checkedAt": "26/12/2026",
+    "status": "Gama española MY2027, precios y ocho fotografías verificadas."
+  }
 }
 ];

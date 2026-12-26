@@ -43,7 +43,7 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
 <div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Alemania</strong></div><div class="brand-fact"><small>Fundación</small><strong>1931</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>Volkswagen Group</strong></div></div>
 <section class="brand-section"><h2>Sobre Porsche</h2><p>Porsche es un fabricante alemán de coches deportivos, fundado en Stuttgart en 1931. Su gama eléctrica incluye vehículos deportivos y SUV.</p><h2>Grupo y alianzas</h2><p>Forma parte de Volkswagen Group desde 2012. El Macan Electric comparte la plataforma eléctrica PPE con Audi.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de Porsche</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de la marca" loading="lazy" src="/comparador/?marca=Porsche&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=Porsche">Ver y comparar todos los Porsche</a></section></main>
-<script src="/data/cars.js?v=20261226-porsche-taycan"></script><script>
+<script src="/data/cars.js?v=20261226-porsche-cayenne"></script><script>
 const name="Porsche";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";
