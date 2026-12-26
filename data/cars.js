@@ -57032,5 +57032,276 @@ const carsData = [
       "thumb": "img/cars/bmw-ix5/bmw_ix5_01.webp"
     }
   ]
+},
+{
+  "id": 247,
+  "brand": "BMW",
+  "model": "iX4",
+  "slug": "bmw-ix4",
+  "type": "SUV coupé",
+  "launchYear": 2027,
+  "brandInfo": {
+    "group": "BMW Group",
+    "relation": "Marca del grupo",
+    "note": "BMW es una marca alemana del BMW Group.",
+    "logo": "img/brands/bmw.svg"
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "BMW Group",
+  "brandUrl": "https://www.bmw.es/es/coches-bmw/x/suv/bmw-ix4.html",
+  "priceMin": 71850,
+  "priceMax": 78200,
+  "priceText": "71.850–78.200 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP recomendado al contado en España, IVA incluido, sin financiación, campañas ni ayudas. Pedidos abiertos; primeras entregas previstas en 2027.",
+    "source": "https://www.ceresmotor.es/coches/nuevos/bmw/ix4/todoterreno-5-puertas/2026/"
+  },
+  "rangeText": "567–828 km WLTP",
+  "minRangeVal": 567,
+  "maxRangeVal": 828,
+  "batteryText": "82,6–108,7 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "374–469 CV",
+  "trunk": 490,
+  "trunkText": "490 L (1.600 L abatidos)",
+  "frunk": 58,
+  "frunkText": "58 L",
+  "seats": 5,
+  "seatsText": "5",
+  "weightKg": 2185,
+  "weightText": "2.185–2.305 kg (sin conductor, según versión)",
+  "acceleration": "4,9–5,6 s",
+  "dimensions": "4,782 × 1,895 × 1,595 m",
+  "charging": "300–400 kW CC · 11 kW CA (22 opcional)",
+  "chargingInfo": {
+    "dcMax": "400 kW",
+    "acMax": "11 kW (22 opcional)",
+    "fastChargeText": "10–80 % en 21 min",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "description": "El BMW iX4 (NA7) es el SUV coupé de la nueva generación eléctrica de BMW. Comparte arquitectura de 800 V con el iX3, pero adopta una silueta más deportiva. Inicialmente se comercializa en dos versiones de tracción integral: 40 xDrive y 50 xDrive, con baterías de distinta capacidad.",
+  "highlights": [
+    "Autonomía de 567–828 km WLTP según versión.",
+    "Carga rápida de 300–400 kW y 10–80 % en 21 min.",
+    "Maletero trasero de 490 L y delantero de 58 L.",
+    "Capacidad de remolque de 2.000 kg."
+  ],
+  "considerations": [
+    "La versión de acceso tiene menos autonomía que el 50 xDrive.",
+    "La caída del techo condiciona el espacio vertical trasero.",
+    "Peso superior a 2.100 kg y 22 kW CA opcionales."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Uso familiar",
+    "Conducción deportiva"
+  ],
+  "warranty": {
+    "vehicle": "3 años (garantía legal en España)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Alpine White",
+      "hex": "#F5F5EF"
+    },
+    {
+      "name": "Black Sapphire",
+      "hex": "#202225"
+    },
+    {
+      "name": "Eucalyptus Green",
+      "hex": "#687C6F"
+    },
+    {
+      "name": "Fire Red",
+      "hex": "#A62F35"
+    },
+    {
+      "name": "M Brooklyn Grey",
+      "hex": "#A1A7AA"
+    },
+    {
+      "name": "Mineral White",
+      "hex": "#E5E4DD"
+    },
+    {
+      "name": "Ocean Wave Blue",
+      "hex": "#476C83"
+    },
+    {
+      "name": "Polarised Grey",
+      "hex": "#686C6F"
+    },
+    {
+      "name": "Space Silver",
+      "hex": "#B5B6B7"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/bmw/ix4/colores",
+    "https://newsroom.bmwgroup.com/emea/es/el-nuevo-bmw-ix4"
+  ],
+  "trims": [
+    {
+      "name": "40 xDrive",
+      "price": "71.850 €",
+      "priceValue": 71850,
+      "battery": "82,6 kWh útiles",
+      "batteryType": "NMC",
+      "power": "374 CV (275 kW)",
+      "range": "567–638 km WLTP",
+      "rangeValue": 638,
+      "accel": "5,6 s",
+      "weightKg": 2185,
+      "weightText": "2.185 kg",
+      "charging": "300 kW CC · 11 kW CA (22 opcional)",
+      "traction": "Integral",
+      "trunk": 490,
+      "frunkText": "58 L",
+      "seats": 5,
+      "source": "https://www.bmw.es/es/coches-bmw/x/suv/bmw-ix4-datos-tecnicos.html"
+    },
+    {
+      "name": "50 xDrive",
+      "price": "78.200 €",
+      "priceValue": 78200,
+      "battery": "108,7 kWh útiles",
+      "batteryType": "NMC",
+      "power": "469 CV (345 kW)",
+      "range": "735–828 km WLTP",
+      "rangeValue": 828,
+      "accel": "4,9 s",
+      "weightKg": 2305,
+      "weightText": "2.305 kg",
+      "charging": "400 kW CC · 11 kW CA (22 opcional)",
+      "traction": "Integral",
+      "trunk": 490,
+      "frunkText": "58 L",
+      "seats": 5,
+      "source": "https://www.bmw.es/es/coches-bmw/x/suv/bmw-ix4-datos-tecnicos.html"
+    }
+  ],
+  "sources": [
+    "https://www.bmw.es/es/coches-bmw/x/suv/bmw-ix4-datos-tecnicos.html",
+    "https://www.bmw.es/es/coches-bmw/x/suv/bmw-ix4.html",
+    "https://www.ceresmotor.es/coches/nuevos/bmw/ix4/todoterreno-5-puertas/2026/",
+    "https://www.km77.com/coches/bmw/ix4/2027",
+    "https://www.carwow.es/bmw/ix4/colores",
+    "https://newsroom.bmwgroup.com/emea/es/el-nuevo-bmw-ix4",
+    "https://www.mynewsdesk.com/dk/bmw_danmark/pressreleases/bmw-ix4-op-til-828-kilometers-raekkevidde-og-opladning-med-op-til-400-kw-3471412",
+    "https://www.bmw.es/es/electric-cars/battery-technology.html"
+  ],
+  "dataStatus": {
+    "checkedAt": "26/12/2026",
+    "status": "Gama y datos técnicos contrastados. Pedidos abiertos; primeras entregas previstas en 2027.",
+    "sources": [
+      "https://www.bmw.es/es/coches-bmw/x/suv/bmw-ix4-datos-tecnicos.html",
+      "https://www.bmw.es/es/coches-bmw/x/suv/bmw-ix4.html",
+      "https://www.ceresmotor.es/coches/nuevos/bmw/ix4/todoterreno-5-puertas/2026/",
+      "https://www.km77.com/coches/bmw/ix4/2027",
+      "https://www.carwow.es/bmw/ix4/colores",
+      "https://newsroom.bmwgroup.com/emea/es/el-nuevo-bmw-ix4",
+      "https://www.mynewsdesk.com/dk/bmw_danmark/pressreleases/bmw-ix4-op-til-828-kilometers-raekkevidde-og-opladning-med-op-til-400-kw-3471412",
+      "https://www.bmw.es/es/electric-cars/battery-technology.html"
+    ]
+  },
+  "technicalNotes": "NA7, MY27. Tarifas oficiales de concesionario español, contrastadas con km77. Peso CE 2.260/2.380 kg menos 75 kg conductor. Arquitectura 800 V, 520/645 Nm, velocidad máxima 200/210 km/h. V2L opcional. M60 xDrive anunciado pero no disponible para pedido a esta fecha; no se incluye en versiones. Una foto adicional de la variante M60 anunciada está identificada en los créditos y en la galería individual.",
+  "images": [
+    "img/cars/bmw-ix4/bmw_ix4_01.webp",
+    "img/cars/bmw-ix4/bmw_ix4_02.webp",
+    "img/cars/bmw-ix4/bmw_ix4_03.webp",
+    "img/cars/bmw-ix4/bmw_ix4_04.webp",
+    "img/cars/bmw-ix4/bmw_ix4_05.webp",
+    "img/cars/bmw-ix4/bmw_ix4_06.webp",
+    "img/cars/bmw-ix4/bmw_ix4_07.webp",
+    "img/cars/bmw-ix4/bmw_ix4_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/bmw-ix4/bmw_ix4_01.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix4-50-xdrive-3554196",
+      "author": "BMW Group",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix4-50-xdrive-3554196",
+      "note": "BMW iX4 50 xDrive NA7, imagen oficial del modelo. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/bmw-ix4/bmw_ix4_02.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix4-50-xdrive-3554199",
+      "author": "BMW Group",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix4-50-xdrive-3554199",
+      "note": "BMW iX4 50 xDrive NA7, imagen oficial del modelo. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/bmw-ix4/bmw_ix4_03.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix4-50-xdrive-3554197",
+      "author": "BMW Group",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix4-50-xdrive-3554197",
+      "note": "BMW iX4 50 xDrive NA7, imagen oficial del modelo. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/bmw-ix4/bmw_ix4_04.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix4-50-xdrive-3554193",
+      "author": "BMW Group",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix4-50-xdrive-3554193",
+      "note": "BMW iX4 50 xDrive NA7, imagen oficial del modelo. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/bmw-ix4/bmw_ix4_05.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix4-50-xdrive-3554192",
+      "author": "BMW Group",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix4-50-xdrive-3554192",
+      "note": "BMW iX4 50 xDrive NA7, imagen oficial del modelo. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/bmw-ix4/bmw_ix4_06.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix4-50-xdrive-3554195",
+      "author": "BMW Group",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix4-50-xdrive-3554195",
+      "note": "BMW iX4 50 xDrive NA7, imagen oficial del modelo. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/bmw-ix4/bmw_ix4_07.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_iX4_M60_xDrive_in_der_BMW_Welt_Bild_2_2026-10-18.jpg",
+      "author": "Strubbl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "BMW iX4 M60 xDrive NA7, BMW Welt 2026; variante anunciada, no incluida en la tarifa vigente. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/bmw-ix4/bmw_ix4_08.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix4-50-xdrive-3554194",
+      "author": "BMW Group",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix4-50-xdrive-3554194",
+      "note": "BMW iX4 50 xDrive NA7, imagen oficial del modelo. Redimensionada y convertida a WebP sin recorte."
+    }
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix4-50-xdrive-3554196",
+    "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix4-50-xdrive-3554199",
+    "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix4-50-xdrive-3554197",
+    "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix4-50-xdrive-3554193",
+    "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix4-50-xdrive-3554192",
+    "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix4-50-xdrive-3554195",
+    "https://commons.wikimedia.org/wiki/File:BMW_iX4_M60_xDrive_in_der_BMW_Welt_Bild_2_2026-10-18.jpg",
+    "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix4-50-xdrive-3554194"
+  ],
+  "videos": [
+    {
+      "title": "BMW iX4 — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=BMW+iX4+NA7+2027",
+      "thumb": "img/cars/bmw-ix4/bmw_ix4_01.webp"
+    }
+  ]
 }
 ];
