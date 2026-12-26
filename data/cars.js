@@ -57566,5 +57566,242 @@ const carsData = [
       "thumb": "img/cars/omoda-5-ev/omoda_5_ev_01.webp"
     }
   ]
+},
+{
+  "id": 249,
+  "brand": "Farizon",
+  "model": "V7E",
+  "slug": "farizon-v7e",
+  "type": "Furgoneta de carga",
+  "launchYear": 2026,
+  "brandInfo": {
+    "logo": "img/brands/farizon.png",
+    "group": "Zhejiang Geely Holding Group",
+    "relation": "Marca de vehículos comerciales eléctricos de Geely",
+    "note": "Marca china de vehículos comerciales de nueva energía, creada en 2016."
+  },
+  "countryOrigin": "China",
+  "automotiveGroup": "Zhejiang Geely Holding Group",
+  "brandUrl": "https://farizonamh.es/farizon-v7e-ficha-de-producto/",
+  "priceMin": 38902,
+  "priceMax": 39192,
+  "priceText": "38.902–39.192 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de catálogo al contado en España, IVA incluido, sin ofertas, ayudas ni gastos de matriculación.",
+    "source": "https://caetano.es/farizon/furgonetas/v7e/"
+  },
+  "rangeText": "328 km WLTP",
+  "minRangeVal": 328,
+  "maxRangeVal": 328,
+  "batteryText": "66,67 kWh",
+  "batteryType": "LFP",
+  "powerText": "150 CV (110 kW)",
+  "trunk": 6950,
+  "trunkText": "6.950 L de carga",
+  "frunk": 0,
+  "frunkText": "No",
+  "seats": 2,
+  "seatsText": "2",
+  "weightKg": 1907,
+  "weightText": "1.907 kg (tara)",
+  "acceleration": "17 s",
+  "dimensions": "4,995 × 1,820 × 1,985 m",
+  "charging": "97 kW CC · 11 kW CA",
+  "chargingInfo": {
+    "dcMax": "97 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "20–80 % en 30 min",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "description": "La Farizon V7E es una furgoneta eléctrica de dos plazas diseñada para reparto urbano, servicios y logística de última milla. Su carrocería de cinco metros ofrece 6.950 litros de volumen de carga y la versión española monta una batería LFP de 66,67 kWh. La variante TOW está preparada para remolque.",
+  "highlights": [
+    "6.950 L de volumen y 1.243 kg de carga útil.",
+    "Autonomía de 328 km WLTP y 475 km en ciclo urbano.",
+    "Puertas traseras de apertura a 270° y piso de carga a 510 mm.",
+    "V2L de serie y garantía de 5 años / 200.000 km."
+  ],
+  "considerations": [
+    "Solo dos plazas y una medida de carrocería.",
+    "Velocidad máxima limitada a 120 km/h.",
+    "Carga rápida de 97 kW para la batería comercializada en España."
+  ],
+  "idealFor": [
+    "Reparto urbano",
+    "Flotas profesionales",
+    "Instaladores y servicios"
+  ],
+  "warranty": {
+    "vehicle": "5 años / 200.000 km",
+    "battery": "8 años / 200.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Lunar White",
+      "hex": "#F3F4F1"
+    },
+    {
+      "name": "Frost Blue",
+      "hex": "#85A6B1"
+    },
+    {
+      "name": "Sage Green",
+      "hex": "#82978A"
+    }
+  ],
+  "colorSources": [
+    "https://farizonamh.es/farizon-v7e-ficha-de-producto/"
+  ],
+  "trims": [
+    {
+      "name": "67 kWh",
+      "price": "38.902 €",
+      "priceValue": 38902,
+      "battery": "66,67 kWh",
+      "batteryType": "LFP",
+      "power": "150 CV (110 kW)",
+      "range": "328 km WLTP",
+      "rangeValue": 328,
+      "accel": "17 s",
+      "weightKg": 1907,
+      "weightText": "1.907 kg (tara)",
+      "charging": "97 kW CC · 11 kW CA",
+      "traction": "Delantera",
+      "trunk": 6950,
+      "trunkText": "6.950 L de carga",
+      "frunkText": "No",
+      "seats": 2,
+      "source": "https://caetano.es/farizon/furgonetas/v7e/"
+    },
+    {
+      "name": "67 kWh TOW",
+      "price": "39.192 €",
+      "priceValue": 39192,
+      "battery": "66,67 kWh",
+      "batteryType": "LFP",
+      "power": "150 CV (110 kW)",
+      "range": "328 km WLTP",
+      "rangeValue": 328,
+      "accel": "17 s",
+      "weightKg": 1907,
+      "weightText": "1.907 kg (tara)",
+      "charging": "97 kW CC · 11 kW CA",
+      "traction": "Delantera",
+      "trunk": 6950,
+      "trunkText": "6.950 L de carga",
+      "frunkText": "No",
+      "seats": 2,
+      "source": "https://caetano.es/farizon/furgonetas/v7e/"
+    }
+  ],
+  "sources": [
+    "https://caetano.es/farizon/furgonetas/v7e/",
+    "https://farizonamh.es/farizon-v7e-ficha-de-producto/",
+    "https://farizon.fi/en/models/farizon-v7e/technical-data-and-dimensions/",
+    "https://farizon.fi/en/buying/warranty/",
+    "https://www.carwow.es/farizon/v7e/caracteristicas-tecnicas",
+    "https://www.farizon-auto.es/"
+  ],
+  "dataStatus": {
+    "checkedAt": "26/12/2026",
+    "status": "Gama y datos técnicos contrastados.",
+    "sources": [
+      "https://caetano.es/farizon/furgonetas/v7e/",
+      "https://farizonamh.es/farizon-v7e-ficha-de-producto/",
+      "https://farizon.fi/en/models/farizon-v7e/technical-data-and-dimensions/",
+      "https://farizon.fi/en/buying/warranty/",
+      "https://www.carwow.es/farizon/v7e/caracteristicas-tecnicas",
+      "https://www.farizon-auto.es/"
+    ]
+  },
+  "technicalNotes": "Tarifa oficial Caetano diciembre 2026 con IVA: 38.902/39.192. Solo versiones 67 kWh con precio confirmado; 50,23 kWh disponible en otros mercados no incluido. 66,67 kWh CATL LFP, 230 Nm, 1.907 kg tara, 1.243 kg carga útil, MMA 3.150 kg. Carga 97 kW DC/11 AC; fabricante Finlandia indica 20–80% 30 min en la misma batería, dato corroborado por Carwow España. Se evita el aparente error 20–100% 33 min de Caetano. Garantía 70% SoH según fabricante Finlandia, misma garantía 8 años/200.000 km. Remolque hasta 1.000 kg con freno. Fotos Europeas exactas de kit editorial IAA 2026. Ejemplos con equipamiento de carga transformado/no de serie.",
+  "images": [
+    "img/cars/farizon-v7e/farizon_v7e_01.webp",
+    "img/cars/farizon-v7e/farizon_v7e_02.webp",
+    "img/cars/farizon-v7e/farizon_v7e_03.webp",
+    "img/cars/farizon-v7e/farizon_v7e_04.webp",
+    "img/cars/farizon-v7e/farizon_v7e_05.webp",
+    "img/cars/farizon-v7e/farizon_v7e_06.webp",
+    "img/cars/farizon-v7e/farizon_v7e_07.webp",
+    "img/cars/farizon-v7e/farizon_v7e_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/farizon-v7e/farizon_v7e_01.webp",
+      "source": "https://1drv.ms/f/c/868aec1476a8b292/IgAER2gKL1vjR5zwL_bsPAK9Ae_FD9nX3QmO5cyZdr7flvk?e=hwcokj",
+      "author": "manuel hollenbach",
+      "license": "Uso editorial autorizado por Farizon / infokontor",
+      "licenseUrl": "https://www.mynewsdesk.com/infokontor-newsroom-engl/pressreleases/farizon-feiert-iaa-premiere-vom-elektrotransporter-bis-zum-schweren-homtruck-3466909",
+      "note": "Farizon V7E, kit de prensa IAA Transportation 2026, archivo Farizon_V7E_Action_Road_Suburban_Day_HighRes_Press_02.jpg. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/farizon-v7e/farizon_v7e_02.webp",
+      "source": "https://1drv.ms/f/c/868aec1476a8b292/IgAER2gKL1vjR5zwL_bsPAK9Ae_FD9nX3QmO5cyZdr7flvk?e=hwcokj",
+      "author": "Farizon / infokontor",
+      "license": "Uso editorial autorizado por Farizon / infokontor",
+      "licenseUrl": "https://www.mynewsdesk.com/infokontor-newsroom-engl/pressreleases/farizon-feiert-iaa-premiere-vom-elektrotransporter-bis-zum-schweren-homtruck-3466909",
+      "note": "Farizon V7E, kit de prensa IAA Transportation 2026, archivo IAA 2026 Farizon Fahrzeuge-04633.jpg. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/farizon-v7e/farizon_v7e_03.webp",
+      "source": "https://1drv.ms/f/c/868aec1476a8b292/IgAER2gKL1vjR5zwL_bsPAK9Ae_FD9nX3QmO5cyZdr7flvk?e=hwcokj",
+      "author": "Daniel Wollstein",
+      "license": "Uso editorial autorizado por Farizon / infokontor",
+      "licenseUrl": "https://www.mynewsdesk.com/infokontor-newsroom-engl/pressreleases/farizon-feiert-iaa-premiere-vom-elektrotransporter-bis-zum-schweren-homtruck-3466909",
+      "note": "Farizon V7E, kit de prensa IAA Transportation 2026, archivo Farizon_V7E_Scene_Day_HighRes_Press_03.jpg. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/farizon-v7e/farizon_v7e_04.webp",
+      "source": "https://1drv.ms/f/c/868aec1476a8b292/IgAER2gKL1vjR5zwL_bsPAK9Ae_FD9nX3QmO5cyZdr7flvk?e=hwcokj",
+      "author": "Farizon / infokontor",
+      "license": "Uso editorial autorizado por Farizon / infokontor",
+      "licenseUrl": "https://www.mynewsdesk.com/infokontor-newsroom-engl/pressreleases/farizon-feiert-iaa-premiere-vom-elektrotransporter-bis-zum-schweren-homtruck-3466909",
+      "note": "Farizon V7E, kit de prensa IAA Transportation 2026, archivo IAA 2026 Farizon Fahrzeuge-07625.jpg. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/farizon-v7e/farizon_v7e_05.webp",
+      "source": "https://1drv.ms/f/c/868aec1476a8b292/IgAER2gKL1vjR5zwL_bsPAK9Ae_FD9nX3QmO5cyZdr7flvk?e=hwcokj",
+      "author": "Farizon / infokontor",
+      "license": "Uso editorial autorizado por Farizon / infokontor",
+      "licenseUrl": "https://www.mynewsdesk.com/infokontor-newsroom-engl/pressreleases/farizon-feiert-iaa-premiere-vom-elektrotransporter-bis-zum-schweren-homtruck-3466909",
+      "note": "Farizon V7E, kit de prensa IAA Transportation 2026, archivo IAA 2026 Farizon Fahrzeuge-07621.jpg. Redimensionada y convertida a WebP sin recorte. Equipamiento de carga/transformación mostrado como ejemplo, no incluido de serie."
+    },
+    {
+      "path": "/img/cars/farizon-v7e/farizon_v7e_06.webp",
+      "source": "https://1drv.ms/f/c/868aec1476a8b292/IgAER2gKL1vjR5zwL_bsPAK9Ae_FD9nX3QmO5cyZdr7flvk?e=hwcokj",
+      "author": "Farizon / infokontor",
+      "license": "Uso editorial autorizado por Farizon / infokontor",
+      "licenseUrl": "https://www.mynewsdesk.com/infokontor-newsroom-engl/pressreleases/farizon-feiert-iaa-premiere-vom-elektrotransporter-bis-zum-schweren-homtruck-3466909",
+      "note": "Farizon V7E, kit de prensa IAA Transportation 2026, archivo IAA 2026 Farizon Fahrzeuge-07502.jpg. Redimensionada y convertida a WebP sin recorte. Equipamiento de carga/transformación mostrado como ejemplo, no incluido de serie."
+    },
+    {
+      "path": "/img/cars/farizon-v7e/farizon_v7e_07.webp",
+      "source": "https://1drv.ms/f/c/868aec1476a8b292/IgAER2gKL1vjR5zwL_bsPAK9Ae_FD9nX3QmO5cyZdr7flvk?e=hwcokj",
+      "author": "Farizon / infokontor",
+      "license": "Uso editorial autorizado por Farizon / infokontor",
+      "licenseUrl": "https://www.mynewsdesk.com/infokontor-newsroom-engl/pressreleases/farizon-feiert-iaa-premiere-vom-elektrotransporter-bis-zum-schweren-homtruck-3466909",
+      "note": "Farizon V7E, kit de prensa IAA Transportation 2026, archivo IAA 2026 Farizon Fahrzeuge-06761.jpg. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/farizon-v7e/farizon_v7e_08.webp",
+      "source": "https://1drv.ms/f/c/868aec1476a8b292/IgAER2gKL1vjR5zwL_bsPAK9Ae_FD9nX3QmO5cyZdr7flvk?e=hwcokj",
+      "author": "manuel hollenbach",
+      "license": "Uso editorial autorizado por Farizon / infokontor",
+      "licenseUrl": "https://www.mynewsdesk.com/infokontor-newsroom-engl/pressreleases/farizon-feiert-iaa-premiere-vom-elektrotransporter-bis-zum-schweren-homtruck-3466909",
+      "note": "Farizon V7E, kit de prensa IAA Transportation 2026, archivo Farizon_V7E_Action_Road_Inner-City_Day_HighRes_Press_01.jpg. Redimensionada y convertida a WebP sin recorte."
+    }
+  ],
+  "photoSources": [
+    "https://1drv.ms/f/c/868aec1476a8b292/IgAER2gKL1vjR5zwL_bsPAK9Ae_FD9nX3QmO5cyZdr7flvk?e=hwcokj"
+  ],
+  "videos": [
+    {
+      "title": "Farizon V7E — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Farizon+V7E+furgoneta+el%C3%A9ctrica",
+      "thumb": "img/cars/farizon-v7e/farizon_v7e_01.webp"
+    }
+  ]
 }
 ];
