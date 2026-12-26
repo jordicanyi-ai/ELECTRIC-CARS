@@ -59126,5 +59126,273 @@ const carsData = [
         "url": "https://www.tiktok.com/search?q=Leapmotor%20B03"
       }
     ]
+  },
+  {
+    "id": 254,
+    "brand": "Aixam",
+    "model": "Easy Eléctrico",
+    "slug": "aixam-easy",
+    "type": "Cuadriciclo ligero",
+    "launchYear": 2026,
+    "brandInfo": {
+      "logo": "img/brands/aixam.svg",
+      "group": "Polaris Industries",
+      "relation": "Marca del grupo",
+      "note": "Aixam, fundada en Francia en 1983, pertenece al grupo Polaris desde 2013."
+    },
+    "countryOrigin": "Francia",
+    "automotiveGroup": "Polaris Industries",
+    "brandUrl": "https://www.aixam-mega.com/es/easy-1",
+    "priceMin": 10499,
+    "priceMax": 13299,
+    "priceText": "10.499–13.299 €",
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Precios base al contado, IVA incluido, antes de ayudas y sin financiación. Incluyen preentrega y transporte al concesionario; matriculación aparte.",
+      "source": "https://www.aixam-mega.com/es/gama-e-aixam"
+    },
+    "rangeText": "75–113 km WMTC",
+    "minRangeVal": null,
+    "maxRangeVal": null,
+    "batteryText": "5,54–7,44 kWh",
+    "batteryType": "NMC",
+    "powerText": "8,2 CV (6 kW)",
+    "trunk": 422,
+    "trunkText": "422 L",
+    "frunk": 0,
+    "frunkText": "No",
+    "seats": 2,
+    "seatsText": "2",
+    "weightKg": 398,
+    "weightText": "398–415 kg",
+    "acceleration": "No aplicable (velocidad máxima de 45 km/h)",
+    "dimensions": "2,773 × 1,500 m (largo × ancho) · batalla 1,795 m",
+    "charging": "Enchufe doméstico · 2 h 45 min–3 h 45 min · sin carga rápida CC",
+    "chargingInfo": {
+      "acMax": "No publicado",
+      "dcMax": "No",
+      "fastChargeText": "Recarga completa: 2 h 45 min–3 h 45 min",
+      "connector": "Toma doméstica"
+    },
+    "description": "El Aixam Easy eléctrico es un cuadriciclo biplaza de 45 km/h, lanzado en 2026 como sucesor del Minauto. Ofrece tres acabados, dos baterías NMC y un maletero de 422 litros en sólo 2,77 metros de longitud. Su salpicadero admite diseños intercambiables.",
+    "highlights": [
+      "Tres acabados desde 10.499 €.",
+      "Autonomía de 75 o 113 km WMTC.",
+      "422 litros de maletero y apenas 2,77 metros de largo.",
+      "Recarga doméstica y salpicadero personalizable."
+    ],
+    "considerations": [
+      "Cuadriciclo ligero L6e: permiso AM desde 15 años en España.",
+      "Velocidad máxima de 45 km/h; no apto para autopistas.",
+      "Autonomía homologada WMTC, no equivalente al WLTP de un turismo.",
+      "El aire acondicionado es opcional; sin carga rápida CC."
+    ],
+    "idealFor": [
+      "Movilidad urbana",
+      "Desplazamientos diarios",
+      "Segundo vehículo"
+    ],
+    "warranty": {
+      "vehicle": "3 años",
+      "battery": "5 años",
+      "capacity": "No publicada",
+      "source": "https://www.aixam-mega.com/es/-cuanto-cuesta-cambiar-las-baterias-de-un-cuadriciclo-ligero"
+    },
+    "colors": [
+      {
+        "name": "Blanco puro",
+        "hex": "#F3F4EF"
+      },
+      {
+        "name": "Gris titanio",
+        "hex": "#6A747C"
+      },
+      {
+        "name": "Verde jade",
+        "hex": "#A4CFC3"
+      },
+      {
+        "name": "Acero mate",
+        "hex": "#44484C"
+      }
+    ],
+    "colorSources": [
+      "https://www.aixam-mega.com/es/easy/access-1",
+      "https://www.aixam-mega.com/es/easy/chic-1",
+      "https://www.aixam-mega.com/es/easy/gt-electrico"
+    ],
+    "trims": [
+      {
+        "name": "Access",
+        "price": "10.499 €",
+        "priceValue": 10499,
+        "battery": "5,54 kWh",
+        "batteryType": "NMC",
+        "power": "8,2 CV (6 kW)",
+        "range": "75 km WMTC",
+        "rangeValue": null,
+        "accel": "No aplicable (45 km/h)",
+        "weightKg": 398,
+        "weightText": "398 kg",
+        "charging": "Enchufe doméstico · 2 h 45 min · sin carga rápida CC",
+        "traction": "Delantera",
+        "trunk": 422,
+        "frunkText": "No",
+        "seats": 2,
+        "source": "https://www.aixam-mega.com/es/easy/access-1"
+      },
+      {
+        "name": "Chic",
+        "price": "12.999 €",
+        "priceValue": 12999,
+        "battery": "7,44 kWh",
+        "batteryType": "NMC",
+        "power": "8,2 CV (6 kW)",
+        "range": "113 km WMTC",
+        "rangeValue": null,
+        "accel": "No aplicable (45 km/h)",
+        "weightKg": 415,
+        "weightText": "415 kg",
+        "charging": "Enchufe doméstico · 3 h 45 min · sin carga rápida CC",
+        "traction": "Delantera",
+        "trunk": 422,
+        "frunkText": "No",
+        "seats": 2,
+        "source": "https://www.aixam-mega.com/es/easy/chic-1"
+      },
+      {
+        "name": "GT",
+        "price": "13.299 €",
+        "priceValue": 13299,
+        "battery": "7,44 kWh",
+        "batteryType": "NMC",
+        "power": "8,2 CV (6 kW)",
+        "range": "113 km WMTC",
+        "rangeValue": null,
+        "accel": "No aplicable (45 km/h)",
+        "weightKg": 415,
+        "weightText": "415 kg",
+        "charging": "Enchufe doméstico · 3 h 45 min · sin carga rápida CC",
+        "traction": "Delantera",
+        "trunk": 422,
+        "frunkText": "No",
+        "seats": 2,
+        "source": "https://www.aixam-mega.com/es/easy/gt-electrico"
+      }
+    ],
+    "sources": [
+      "https://www.aixam-mega.com/es/easy/access-1",
+      "https://www.aixam-mega.com/es/easy/chic-1",
+      "https://www.aixam-mega.com/es/easy/gt-electrico",
+      "https://www.aixam-mega.com/es/gama-e-aixam",
+      "https://www.aixam-mega.com/es/easy-1",
+      "https://www.coches.net/fichas_tecnicas/aixam/easy/berlina/3-puertas/electric_access_8cv_electrico/118504/853350820260601/",
+      "https://www.motor.es/noticias/aixam-easy-2026113639.html",
+      "https://www.aixam-mega.com/es/-cuanto-cuesta-cambiar-las-baterias-de-un-cuadriciclo-ligero",
+      "https://www.aixam.com/en/french-brand/history/aixam-license-free-cars"
+    ],
+    "dataStatus": {
+      "checkedAt": "26/12/2026",
+      "status": "PVP oficial España 10.499/12.999/13.299 €. Referencia Access JATO confirma IVA incluido; las páginas oficiales excluyen otros impuestos/gastos de matriculación, incl. transporte a concesionario. 5,54 kWh NMC en tabla técnica (texto precio Access errata 5,44); 7,44 kWh en Chic/GT. 422 L según tabla técnica y ficha general, no 492 del equipamiento genérico. Autonomías WMTC excluidas de ranking WLTP. 3 años vehículo y 5 años batería según web oficial; límite de capacidad y kilometraje batería sin publicación exacta. Potencia AC y altura no publicadas. Fotos reales de prensa oficial italiana (carpeta específica de prensa enlazada desde fabricante), y 1 Commons CC BY-SA4; no renders ni versión térmica."
+    },
+    "images": [
+      "img/cars/aixam-easy/aixam_easy_01.webp",
+      "img/cars/aixam-easy/aixam_easy_02.webp",
+      "img/cars/aixam-easy/aixam_easy_03.webp",
+      "img/cars/aixam-easy/aixam_easy_04.webp",
+      "img/cars/aixam-easy/aixam_easy_05.webp",
+      "img/cars/aixam-easy/aixam_easy_06.webp",
+      "img/cars/aixam-easy/aixam_easy_07.webp",
+      "img/cars/aixam-easy/aixam_easy_08.webp"
+    ],
+    "photoCredits": [
+      {
+        "path": "/img/cars/aixam-easy/aixam_easy_01.webp",
+        "source": "https://drive.google.com/drive/folders/1kTHYgJnKnQcgOPvVu3NRGvhJbjEi2GmT",
+        "author": "AIXAM Mega Italia",
+        "license": "Material de prensa oficial para uso editorial",
+        "licenseUrl": "https://www.aixam.it/it/-6",
+        "note": "Easy CHIC_verde giada.JPG. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/aixam-easy/aixam_easy_02.webp",
+        "source": "https://drive.google.com/drive/folders/1xKOfesShH2vcQZE9MbYIUlezR8j3BSUC",
+        "author": "AIXAM Mega Italia",
+        "license": "Material de prensa oficial para uso editorial",
+        "licenseUrl": "https://www.aixam.it/it/-6",
+        "note": "Easy GT_grigio opaco-02.jpg. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/aixam-easy/aixam_easy_03.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Aixam_Easy_GT_Electric_rear.jpg",
+        "author": "Bagnole55 / Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Aixam Easy GT Electric rear.jpg. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/aixam-easy/aixam_easy_04.webp",
+        "source": "https://drive.google.com/drive/folders/1loaLA5txjFGYSR2ykQFooV67ylAcRfky",
+        "author": "AIXAM Mega Italia",
+        "license": "Material de prensa oficial para uso editorial",
+        "licenseUrl": "https://www.aixam.it/it/-6",
+        "note": "Easy-Access-Interno-01.jpg. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/aixam-easy/aixam_easy_05.webp",
+        "source": "https://drive.google.com/drive/folders/1kTHYgJnKnQcgOPvVu3NRGvhJbjEi2GmT",
+        "author": "AIXAM Mega Italia",
+        "license": "Material de prensa oficial para uso editorial",
+        "licenseUrl": "https://www.aixam.it/it/-6",
+        "note": "Easy-Chic-interno-01.jpg. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/aixam-easy/aixam_easy_06.webp",
+        "source": "https://drive.google.com/drive/folders/1kTHYgJnKnQcgOPvVu3NRGvhJbjEi2GmT",
+        "author": "AIXAM Mega Italia",
+        "license": "Material de prensa oficial para uso editorial",
+        "licenseUrl": "https://www.aixam.it/it/-6",
+        "note": "Easy-Chic-elettrico-dettaglio.jpg. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/aixam-easy/aixam_easy_07.webp",
+        "source": "https://drive.google.com/drive/folders/1kTHYgJnKnQcgOPvVu3NRGvhJbjEi2GmT",
+        "author": "AIXAM Mega Italia",
+        "license": "Material de prensa oficial para uso editorial",
+        "licenseUrl": "https://www.aixam.it/it/-6",
+        "note": "Easy-Chic-esterno-01.jpg. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/aixam-easy/aixam_easy_08.webp",
+        "source": "https://drive.google.com/drive/folders/1xKOfesShH2vcQZE9MbYIUlezR8j3BSUC",
+        "author": "AIXAM Mega Italia",
+        "license": "Material de prensa oficial para uso editorial",
+        "licenseUrl": "https://www.aixam.it/it/-6",
+        "note": "Easy GT_grigio opaco.jpg. Redimensionada y convertida a WebP sin recorte."
+      }
+    ],
+    "photoSources": [
+      "https://www.aixam.it/it/-6",
+      "https://drive.google.com/drive/folders/1kTHYgJnKnQcgOPvVu3NRGvhJbjEi2GmT",
+      "https://drive.google.com/drive/folders/1xKOfesShH2vcQZE9MbYIUlezR8j3BSUC",
+      "https://commons.wikimedia.org/wiki/File:Aixam_Easy_GT_Electric_rear.jpg",
+      "https://drive.google.com/drive/folders/1loaLA5txjFGYSR2ykQFooV67ylAcRfky"
+    ],
+    "videos": [
+      {
+        "title": "Aixam Easy — vídeos y pruebas",
+        "url": "https://www.youtube.com/results?search_query=Aixam+Easy+el%C3%A9ctrico",
+        "thumb": "img/cars/aixam-easy/aixam_easy_01.webp"
+      },
+      {
+        "title": "Aixam España en Instagram",
+        "url": "https://www.instagram.com/aixamesp/"
+      },
+      {
+        "title": "Aixam Easy en TikTok",
+        "url": "https://www.tiktok.com/search?q=Aixam%20Easy%20electrico"
+      }
+    ]
   }
 ];
