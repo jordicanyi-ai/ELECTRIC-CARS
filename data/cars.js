@@ -58866,5 +58866,259 @@ const carsData = [
         "url": "https://www.tiktok.com/search?q=Silence%20S04"
       }
     ]
+  },
+  {
+    "id": 253,
+    "brand": "Leapmotor",
+    "model": "B03",
+    "slug": "leapmotor-b03",
+    "type": "Utilitario",
+    "launchYear": 2026,
+    "brandInfo": {
+      "logo": "img/brands/leapmotor.png",
+      "group": "Leapmotor International / Stellantis",
+      "relation": "Distribución europea con Stellantis",
+      "note": "Leapmotor es un fabricante chino de vehículos eléctricos. Su expansión comercial internacional se realiza a través de Leapmotor International, una empresa conjunta con Stellantis."
+    },
+    "countryOrigin": "China",
+    "automotiveGroup": "Leapmotor International / Stellantis",
+    "brandUrl": "https://www.leapmotor.net/es-es/modelos/b03",
+    "priceMin": 23400,
+    "priceMax": 26400,
+    "priceText": "23.400–26.400 €",
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP de referencia al contado, IVA incluido, sin ayudas, CAE ni financiación. Pedidos abiertos.",
+      "source": "https://www.aramovil.es/coches/nuevos/leapmotor/b03/berlina-5-puertas/2026/?ref_brand=leapmotor"
+    },
+    "rangeText": "300–390 km WLTP (anunciada)",
+    "minRangeVal": null,
+    "maxRangeVal": null,
+    "batteryText": "39,8–53 kWh",
+    "batteryType": "LFP",
+    "powerText": "177–197 CV (130–145 kW)",
+    "trunk": 495,
+    "trunkText": "495 L (405 + 90 bajo el piso)",
+    "frunk": 0,
+    "frunkText": "No disponible",
+    "seats": 5,
+    "seatsText": "5",
+    "weightKg": 1400,
+    "weightText": "1.400–1.500 kg",
+    "acceleration": "7,55–7,75 s",
+    "dimensions": "4,175 × 1,790 × 1,550 m",
+    "charging": "100–133 kW CC · 11 kW CA · 10–80 % en 21 min",
+    "chargingInfo": {
+      "acMax": "11 kW",
+      "dcMax": "133 kW",
+      "fastChargeText": "10–80 % en 21 min",
+      "connector": "CCS2 / Tipo 2",
+      "v2l": true
+    },
+    "description": "Utilitario eléctrico de cinco puertas y cinco plazas, situado entre el T03 y el B05. Comparte plataforma con el B03X y ofrece dos niveles de acabado, un maletero de 405 litros más 90 bajo el piso y una dotación tecnológica amplia. Pedidos abiertos en España desde diciembre de 2026.",
+    "highlights": [
+      "495 litros de maletero contando el compartimento inferior Leap Box.",
+      "Carga del 10 al 80 % en 21 minutos en ambas versiones.",
+      "177 o 197 CV y baterías LFP.",
+      "Asientos LeapFlex, pantalla central de 14,6 pulgadas y V2L de 3,3 kW.",
+      "5 estrellas Euro NCAP (2026)."
+    ],
+    "considerations": [
+      "La autonomía de 300–390 km está anunciada en ciclo WLTP, pendiente de confirmación final.",
+      "La batería de 53 kWh va ligada al acabado Design.",
+      "El modelo acaba de abrir pedidos; conviene confirmar plazos de entrega."
+    ],
+    "idealFor": [
+      "Movilidad urbana",
+      "Desplazamientos diarios",
+      "Familias que buscan un coche compacto"
+    ],
+    "warranty": {
+      "vehicle": "4 años / 100.000 km (primeros 36 meses sin límite; consultar condiciones)",
+      "battery": "8 años / 160.000 km",
+      "capacity": "80 % (según folleto de garantía)",
+      "source": "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/legal-docs/garantia.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=10"
+    },
+    "colors": [
+      {
+        "name": "Naranja Solar",
+        "hex": "#EF6D33"
+      },
+      {
+        "name": "Beige Escarcha",
+        "hex": "#D4C7B4"
+      },
+      {
+        "name": "Verde Alga",
+        "hex": "#798A7B"
+      },
+      {
+        "name": "Plata Estelar",
+        "hex": "#BFC6C8"
+      }
+    ],
+    "colorSources": [
+      "https://www.leapmotor.net/es-es/modelos/b03"
+    ],
+    "trims": [
+      {
+        "name": "Look Pro",
+        "price": "23.400 €",
+        "priceValue": 23400,
+        "battery": "39,8 kWh",
+        "batteryType": "LFP",
+        "power": "177 CV (130 kW)",
+        "range": "300 km WLTP (anunciada)",
+        "rangeValue": null,
+        "accel": "7,55 s",
+        "charging": "100 kW CC · 11 kW CA",
+        "weightKg": 1400,
+        "weightText": "1400 kg",
+        "traction": "Delantera",
+        "trunk": 495,
+        "trunkText": "495 L (405 + 90 bajo el piso)",
+        "frunkText": "No disponible",
+        "seats": 5,
+        "source": "https://www.aramovil.es/coches/nuevos/leapmotor/b03/berlina-5-puertas/2026/?ref_brand=leapmotor"
+      },
+      {
+        "name": "Design ProMax",
+        "price": "26.400 €",
+        "priceValue": 26400,
+        "battery": "53 kWh",
+        "batteryType": "LFP",
+        "power": "197 CV (145 kW)",
+        "range": "390 km WLTP (anunciada)",
+        "rangeValue": null,
+        "accel": "7,75 s",
+        "charging": "133 kW CC · 11 kW CA",
+        "weightKg": 1500,
+        "weightText": "1500 kg",
+        "traction": "Delantera",
+        "trunk": 495,
+        "trunkText": "495 L (405 + 90 bajo el piso)",
+        "frunkText": "No disponible",
+        "seats": 5,
+        "source": "https://www.aramovil.es/coches/nuevos/leapmotor/b03/berlina-5-puertas/2026/?ref_brand=leapmotor"
+      }
+    ],
+    "sources": [
+      "https://www.leapmotor.net/es-es/modelos/b03",
+      "https://www.leapmotor.net/docs/default-source/b03-documents/leapmotor_b03-_brochure_international.pdf",
+      "https://www.leapmotor.net/docs/lpmiwebsitededelibraries/b03-documents/preisliste_leapmotor_b03_my27_d_20261201_v20261201.pdf",
+      "https://www.leapmotor.net/docs/lpmiwebsitenlnllibraries/prijslijsten/my27/leapmotor_b03_my27_prijslijst_20261201.pdf",
+      "https://www.media.stellantis.com/es-es/leapmotor/press/leapmotor-abre-pedidos-para-el-nuevo-b03-que-eleva-el-liston-de-la-relacion-calidad-precio-en-el-segmento-electricos-compactos",
+      "https://www.aramovil.es/coches/nuevos/leapmotor/b03/berlina-5-puertas/2026/?ref_brand=leapmotor",
+      "https://www.fercigroup.com/coches/nuevos/leapmotor/b03/electrico/bev-39-8kwh-auto-look-pro/2026/1000538317/",
+      "https://www.leapmotor.net/docs/lpmiwebsiteeseslibraries/legal-docs/garantia.pdf?sf_site=2eb2cf99-4308-475d-8276-23e21666ca20&sf_site_temp=true#page=10",
+      "https://www.euroncap.com/assessments/1274/",
+      "https://www.media.stellantis.com/uk-en/leapmotor/press/leapmotor-reveals-new-b03-the-smart-small-hatchback-that-delivers-everyday-joy"
+    ],
+    "dataStatus": {
+      "checkedAt": "26/12/2026",
+      "status": "Dos PVP IVA incluido confirmados en configuradores de concesionarios oficiales Aramóvil y Fercigroup, sin descuento/CAE/ayudas. El fabricante publica la autonomía de 300/390 WLTP, nota española 1/12 todavía indica pendiente de homologación; sin rankear por autonomía hasta confirmación. 495 L total (405 + 90 Leap Box) confirmado en tarifa oficial neerlandesa y dossier de lanzamiento UK, ambas versiones. Ficha alemana confirma LFP. 7,55/7,75 s ficha técnica international, 7,5/7,7 redondeo web ES. 130/145 kW convierten a 177/197 CV. 4 colores web España. 8 fotos CC: 5 B03 europeos y 3 A05 chino de la misma carrocería; detalles y equipamiento pueden variar; señaladas en créditos."
+    },
+    "images": [
+      "img/cars/leapmotor-b03/leapmotor-b03_01.webp",
+      "img/cars/leapmotor-b03/leapmotor-b03_02.webp",
+      "img/cars/leapmotor-b03/leapmotor-b03_03.webp",
+      "img/cars/leapmotor-b03/leapmotor-b03_04.webp",
+      "img/cars/leapmotor-b03/leapmotor-b03_05.webp",
+      "img/cars/leapmotor-b03/leapmotor-b03_06.webp",
+      "img/cars/leapmotor-b03/leapmotor-b03_07.webp",
+      "img/cars/leapmotor-b03/leapmotor-b03_08.webp"
+    ],
+    "photoCredits": [
+      {
+        "path": "/img/cars/leapmotor-b03/leapmotor-b03_01.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Leapmotor_B03_Auto_Zuerich_2026_IMG_8574.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Leapmotor B03, unidad europea presentada en salón del automóvil. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/leapmotor-b03/leapmotor-b03_02.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Leapmotor_B03_-_Avant.jpg",
+        "author": "Y.Leclercq",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Leapmotor B03, unidad europea presentada en salón del automóvil. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/leapmotor-b03/leapmotor-b03_03.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Leapmotor_B03_-_Arri%C3%A8re.jpg",
+        "author": "Y.Leclercq",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Leapmotor B03, unidad europea presentada en salón del automóvil. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/leapmotor-b03/leapmotor-b03_04.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Leapmotor_B03_Auto_Zuerich_2026_IMG_8905.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Leapmotor B03, unidad europea presentada en salón del automóvil. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/leapmotor-b03/leapmotor-b03_05.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Leapmotor_A05_003.jpg",
+        "author": "JustAnotherCarDesigner",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "note": "Leapmotor A05, denominación del B03 en China; el equipamiento y acabado pueden variar. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/leapmotor-b03/leapmotor-b03_06.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Leapmotor_A05_002.jpg",
+        "author": "JustAnotherCarDesigner",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "note": "Leapmotor A05, denominación del B03 en China; el equipamiento y acabado pueden variar. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/leapmotor-b03/leapmotor-b03_07.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Leapmotor_A05_001.jpg",
+        "author": "JustAnotherCarDesigner",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "note": "Leapmotor A05, denominación del B03 en China; el equipamiento y acabado pueden variar. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/leapmotor-b03/leapmotor-b03_08.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Leapmotor_B03_Auto_Zuerich_2026_IMG_8577.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Leapmotor B03, unidad europea presentada en salón del automóvil. Redimensionada y convertida a WebP sin recorte."
+      }
+    ],
+    "photoSources": [
+      "https://commons.wikimedia.org/wiki/File:Leapmotor_B03_Auto_Zuerich_2026_IMG_8574.jpg",
+      "https://commons.wikimedia.org/wiki/File:Leapmotor_B03_-_Avant.jpg",
+      "https://commons.wikimedia.org/wiki/File:Leapmotor_B03_-_Arri%C3%A8re.jpg",
+      "https://commons.wikimedia.org/wiki/File:Leapmotor_B03_Auto_Zuerich_2026_IMG_8905.jpg",
+      "https://commons.wikimedia.org/wiki/File:Leapmotor_A05_003.jpg",
+      "https://commons.wikimedia.org/wiki/File:Leapmotor_A05_002.jpg",
+      "https://commons.wikimedia.org/wiki/File:Leapmotor_A05_001.jpg",
+      "https://commons.wikimedia.org/wiki/File:Leapmotor_B03_Auto_Zuerich_2026_IMG_8577.jpg"
+    ],
+    "videos": [
+      {
+        "title": "Leapmotor B03 — vídeos y pruebas",
+        "url": "https://www.youtube.com/results?search_query=Leapmotor+B03+prueba",
+        "thumb": "img/cars/leapmotor-b03/leapmotor-b03_01.webp"
+      },
+      {
+        "title": "Leapmotor España en Instagram",
+        "url": "https://www.instagram.com/leapmotor.es/"
+      },
+      {
+        "title": "Leapmotor B03 en TikTok",
+        "url": "https://www.tiktok.com/search?q=Leapmotor%20B03"
+      }
+    ]
   }
 ];
