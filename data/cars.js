@@ -58618,5 +58618,253 @@ const carsData = [
         "url": "https://www.tiktok.com/@microlino_official"
       }
     ]
+  },
+  {
+    "id": 252,
+    "brand": "Silence",
+    "model": "S04 NanoCar",
+    "slug": "silence-s04",
+    "type": "Cuadriciclo",
+    "launchYear": 2023,
+    "brandInfo": {
+      "logo": "img/logos/motos/silence.webp",
+      "group": "ACCIONA",
+      "relation": "Marca del grupo",
+      "note": "Fabricante español de vehículos ligeros eléctricos, fundado en 2012 e integrado en ACCIONA."
+    },
+    "countryOrigin": "España",
+    "automotiveGroup": "ACCIONA",
+    "brandUrl": "https://www.silence.eco/es/productos/s04-nanocar",
+    "priceMin": 8900,
+    "priceMax": 11800,
+    "priceText": "8.900–11.800 €",
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "Precios al contado con baterías en propiedad, IVA incluido, antes de deducción IRPF y sin financiación. Precios comerciales vigentes a 26/12/2026.",
+      "source": "https://www.silence.eco/es/configurator/s04-nanocar"
+    },
+    "rangeText": "80–162 km WMTC (80 km pendiente de confirmación)",
+    "minRangeVal": null,
+    "maxRangeVal": null,
+    "batteryText": "5,6–11,2 kWh",
+    "batteryType": "Iones de litio",
+    "powerText": "8,2–19 CV (6–14 kW)",
+    "trunk": 247,
+    "trunkText": "247 L",
+    "frunk": 0,
+    "frunkText": "No",
+    "seats": 2,
+    "seatsText": "2",
+    "weightKg": 425,
+    "weightText": "425–439 kg sin baterías",
+    "acceleration": "<7 s (0–50 km/h, L7e)",
+    "dimensions": "2,282 × 1,268 × 1,590 m",
+    "charging": "0,6 kW CA por batería · 7–9 h · sin carga rápida CC",
+    "chargingInfo": {
+      "acMax": "0,6 kW por batería",
+      "dcMax": "No",
+      "fastChargeText": "7–9 h en enchufe doméstico; intercambio de baterías disponible",
+      "connector": "Schuko"
+    },
+    "description": "Cuadriciclo eléctrico biplaza diseñado y fabricado en Barcelona. El S04 dispone de una o dos baterías extraíbles de 5,6 kWh con ruedas y asa, que se recargan en una toma doméstica. Se ofrece en variantes L6e de 45 km/h y L7e de 85 km/h.",
+    "highlights": [
+      "Sólo 2,28 m de longitud y 1,27 m de anchura.",
+      "Baterías extraíbles con ruedas, recarga doméstica o intercambio.",
+      "247 litros de maletero y dos plazas.",
+      "Versiones de 45 y 85 km/h, con una o dos baterías."
+    ],
+    "considerations": [
+      "L6e: permiso AM desde 15 años; L7e: permiso B en España.",
+      "Sin recarga rápida en corriente continua.",
+      "Autonomía WMTC, no equivalente al WLTP de un turismo.",
+      "Cada batería pesa 41 kg y se mueve como un trolley."
+    ],
+    "idealFor": [
+      "Movilidad urbana",
+      "Desplazamientos diarios",
+      "Segundo vehículo"
+    ],
+    "warranty": {
+      "vehicle": "3 años (garantía legal)",
+      "battery": "3 años / 360 ciclos",
+      "capacity": "70 %",
+      "source": "https://www.silence.eco/es/manuales/UM_S04_MY24_ESP_V1.4-Manual-de-Usuario-S04.pdf"
+    },
+    "colors": [
+      {
+        "name": "Blanco",
+        "hex": "#E0E0E0"
+      }
+    ],
+    "colorSources": [
+      "https://www.silence.eco/es/configurator/s04-nanocar"
+    ],
+    "trims": [
+      {
+        "name": "L6e · 1 batería",
+        "price": "8.900 €",
+        "priceValue": 8900,
+        "battery": "5,6 kWh",
+        "batteryType": "Iones de litio",
+        "power": "8,2 CV (6 kW)",
+        "range": "80 km WMTC (pendiente de confirmación)",
+        "rangeValue": null,
+        "accel": "No aplicable (45 km/h)",
+        "weightKg": 425,
+        "weightText": "425 kg sin baterías",
+        "charging": "0,6 kW CA por batería · sin carga rápida CC",
+        "traction": "Trasera",
+        "trunk": 247,
+        "frunkText": "No",
+        "seats": 2,
+        "source": "https://www.silence.eco/es/configurator/s04-nanocar"
+      },
+      {
+        "name": "L6e Vivo · 2 baterías",
+        "price": "10.500 €",
+        "priceValue": 10500,
+        "battery": "11,2 kWh",
+        "batteryType": "Iones de litio",
+        "power": "8,2 CV (6 kW)",
+        "range": "162 km WMTC",
+        "rangeValue": null,
+        "accel": "No aplicable (45 km/h)",
+        "weightKg": 425,
+        "weightText": "425 kg sin baterías",
+        "charging": "0,6 kW CA por batería · sin carga rápida CC",
+        "traction": "Trasera",
+        "trunk": 247,
+        "frunkText": "No",
+        "seats": 2,
+        "source": "https://www.silence.eco/es/configurator/s04-nanocar"
+      },
+      {
+        "name": "L7e Plus · 2 baterías",
+        "price": "11.800 €",
+        "priceValue": 11800,
+        "battery": "11,2 kWh",
+        "batteryType": "Iones de litio",
+        "power": "19 CV (14 kW)",
+        "range": "157 km WMTC",
+        "rangeValue": null,
+        "accel": "<7 s (0–50 km/h)",
+        "weightKg": 439,
+        "weightText": "439 kg sin baterías",
+        "charging": "0,6 kW CA por batería · sin carga rápida CC",
+        "traction": "Trasera",
+        "trunk": 247,
+        "frunkText": "No",
+        "seats": 2,
+        "source": "https://www.silence.eco/es/configurator/s04-nanocar"
+      }
+    ],
+    "sources": [
+      "https://www.silence.eco/es/configurator/s04-nanocar",
+      "https://www.silence.eco/es/productos/s04-nanocar",
+      "https://www.silence.eco/es/manuales/UM_S04_MY24_ESP_V1.4-Manual-de-Usuario-S04.pdf",
+      "https://www.acciona.com/es/actualidad/noticias/acciona-lanza-mercado-silence-s04-primer-nanocar-urbano-electrico-baterias-extraibles",
+      "https://www.silence.eco/es/sobre-nosotros",
+      "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/clases-de-permisos-de-conducir/"
+    ],
+    "dataStatus": {
+      "checkedAt": "26/12/2026",
+      "status": "Los tres precios con batería en propiedad son los importes comerciales actuales del configurador antes de IRPF. El configurador también conserva entradas sin promoción L6e Vivo 11.430 € y L7e Plus 14.800 €. 157/162 km WMTC según ficha de producto actual; 80 km L6e una batería figura como TBC en configurador. La química exacta no está publicada en el manual V1.4 (celdas ion-litio), no se infiere NMC. Dimensiones precisas según manual V1.4. Peso sin batería según configurador. Garantía comercial batería 3 años o 360 ciclos, criterio 70 % según manual. Único color de serie actualmente seleccionable: blanco; galería oficial también muestra gris antracita anterior. No se contabiliza WMTC en ranking WLTP. La aceleración es 0–50 km/h, no 0–100."
+    },
+    "images": [
+      "img/cars/silence-s04/silence-s04_01.webp",
+      "img/cars/silence-s04/silence-s04_02.webp",
+      "img/cars/silence-s04/silence-s04_03.webp",
+      "img/cars/silence-s04/silence-s04_04.webp",
+      "img/cars/silence-s04/silence-s04_05.webp",
+      "img/cars/silence-s04/silence-s04_06.webp",
+      "img/cars/silence-s04/silence-s04_07.webp",
+      "img/cars/silence-s04/silence-s04_08.webp"
+    ],
+    "photoCredits": [
+      {
+        "path": "/img/cars/silence-s04/silence-s04_01.webp",
+        "source": "https://drive.google.com/file/d/1HAu1E9xrpmguTt_4FJFx6HE6LRSH1TDP/view",
+        "author": "Félix Fotografía / ACCIONA · Silence",
+        "license": "Material de prensa oficial para uso editorial",
+        "licenseUrl": "https://www.acciona.com/es/actualidad/noticias/acciona-lanza-mercado-silence-s04-primer-nanocar-urbano-electrico-baterias-extraibles",
+        "note": "Silence S04_Action_045.jpg. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/silence-s04/silence-s04_02.webp",
+        "source": "https://drive.google.com/file/d/14y3-HMH1AvVRm26UhqtmfHZ5gqAP3QKF/view",
+        "author": "Félix Fotografía / ACCIONA · Silence",
+        "license": "Material de prensa oficial para uso editorial",
+        "licenseUrl": "https://www.acciona.com/es/actualidad/noticias/acciona-lanza-mercado-silence-s04-primer-nanocar-urbano-electrico-baterias-extraibles",
+        "note": "Silence S04_Static_012.jpg. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/silence-s04/silence-s04_03.webp",
+        "source": "https://drive.google.com/file/d/1OBOVuqusy9yCrwzZbOM7LLyLx0NzzG8e/view",
+        "author": "Félix Fotografía / ACCIONA · Silence",
+        "license": "Material de prensa oficial para uso editorial",
+        "licenseUrl": "https://www.acciona.com/es/actualidad/noticias/acciona-lanza-mercado-silence-s04-primer-nanocar-urbano-electrico-baterias-extraibles",
+        "note": "Silence S04_Action_083.jpg. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/silence-s04/silence-s04_04.webp",
+        "source": "https://drive.google.com/file/d/19y6JcBSUzv5Rpe0R1Getu9JdtwWaJnoN/view",
+        "author": "Félix Fotografía / ACCIONA · Silence",
+        "license": "Material de prensa oficial para uso editorial",
+        "licenseUrl": "https://www.acciona.com/es/actualidad/noticias/acciona-lanza-mercado-silence-s04-primer-nanocar-urbano-electrico-baterias-extraibles",
+        "note": "Silence S04_Detail_04.jpg. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/silence-s04/silence-s04_05.webp",
+        "source": "https://drive.google.com/file/d/1IDUsfIRr32BGpBY3fwugQIR4_SXuD-Ix/view",
+        "author": "Félix Fotografía / ACCIONA · Silence",
+        "license": "Material de prensa oficial para uso editorial",
+        "licenseUrl": "https://www.acciona.com/es/actualidad/noticias/acciona-lanza-mercado-silence-s04-primer-nanocar-urbano-electrico-baterias-extraibles",
+        "note": "Silence S04_Detail_10.jpg. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/silence-s04/silence-s04_06.webp",
+        "source": "https://drive.google.com/file/d/1t6qa3rk7YUSMLyDhPS6S-5kH6EvHxhiC/view",
+        "author": "Félix Fotografía / ACCIONA · Silence",
+        "license": "Material de prensa oficial para uso editorial",
+        "licenseUrl": "https://www.acciona.com/es/actualidad/noticias/acciona-lanza-mercado-silence-s04-primer-nanocar-urbano-electrico-baterias-extraibles",
+        "note": "Silence S04_Detail_11.jpg. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/silence-s04/silence-s04_07.webp",
+        "source": "https://drive.google.com/file/d/1NcjFPJ9MQqZiZYc0bhMGFEpWIngL7L2r/view",
+        "author": "Félix Fotografía / ACCIONA · Silence",
+        "license": "Material de prensa oficial para uso editorial",
+        "licenseUrl": "https://www.acciona.com/es/actualidad/noticias/acciona-lanza-mercado-silence-s04-primer-nanocar-urbano-electrico-baterias-extraibles",
+        "note": "Silence S04_Detail_15.jpg. Redimensionada y convertida a WebP sin recorte."
+      },
+      {
+        "path": "/img/cars/silence-s04/silence-s04_08.webp",
+        "source": "https://drive.google.com/file/d/14ohfcY6LNv7fyU5stdwWAGYn_PWWfx_P/view",
+        "author": "Félix Fotografía / ACCIONA · Silence",
+        "license": "Material de prensa oficial para uso editorial",
+        "licenseUrl": "https://www.acciona.com/es/actualidad/noticias/acciona-lanza-mercado-silence-s04-primer-nanocar-urbano-electrico-baterias-extraibles",
+        "note": "Silence S04_Static_010.jpg. Redimensionada y convertida a WebP sin recorte."
+      }
+    ],
+    "photoSources": [
+      "https://www.acciona.com/es/actualidad/noticias/acciona-lanza-mercado-silence-s04-primer-nanocar-urbano-electrico-baterias-extraibles",
+      "https://drive.google.com/drive/folders/1uAAGP6Soa7qsuioSd_tV-5wCA3LrK4Tg?usp=share_link"
+    ],
+    "videos": [
+      {
+        "title": "Silence S04 — vídeos y pruebas",
+        "url": "https://www.youtube.com/results?search_query=Silence+S04+NanoCar",
+        "thumb": "img/cars/silence-s04/silence-s04_01.webp"
+      },
+      {
+        "title": "Silence en Instagram",
+        "url": "https://www.instagram.com/silence.eco/"
+      },
+      {
+        "title": "Silence S04 en TikTok",
+        "url": "https://www.tiktok.com/search?q=Silence%20S04"
+      }
+    ]
   }
 ];
