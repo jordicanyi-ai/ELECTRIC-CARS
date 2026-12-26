@@ -14777,9 +14777,9 @@ const carsData = [
     "type": "SUV mediano",
     "launchYear": 2024,
     "seats": 5,
-    "priceMin": 35000,
-    "priceMax": 39919,
-    "priceText": "35.000–39.919 € (Life ref.)",
+    "priceMin": 38000,
+    "priceMax": 41000,
+    "priceText": "38.000–41.000 €",
     "rangeText": "503 km",
     "minRangeVal": 503,
     "maxRangeVal": 503,
@@ -14800,8 +14800,7 @@ const carsData = [
     "considerations": [
       "Carga rápida de 120 kW",
       "Consumo combinado homologado de 19,3 kWh/100 km",
-      "Tracción delantera",
-      "Life: precio histórico pendiente de reconfirmar; oferta Trend condicionada a entrega de un KGM no aplicada."
+      "Tracción delantera"
     ],
     "idealFor": [
       "Familias que necesitan espacio",
@@ -14810,8 +14809,8 @@ const carsData = [
     "priceInfo": {
       "includesVat": true,
       "includesAid": false,
-      "note": "KGM España anuncia Trend desde 35.000 € antes de incentivos en nota de actualización. Oferta al contado de 34.000 € hasta 31/12/2026 incluye 1.000 € de fidelización por entrega de un KGM; no aplicada. Life 39.919 € es tarifa histórica de noviembre 2025, no reconfirmada.",
-      "source": "https://kgm.com.es/newsroom/los-kgm-torres-actyon-hev-torres-evx-elevan-el-confort-calidad-bordo-con-mejoras-su-interior"
+      "note": "PVP de tarifa, IVA incluido, sin promociones, ayudas ni financiación.",
+      "source": "https://kgm.com.es/configurador/torres-evx"
     },
     "chargingInfo": {
       "dcMax": "120 kW",
@@ -14827,8 +14826,8 @@ const carsData = [
     "trims": [
       {
         "name": "Trend",
-        "price": "35.000 €",
-        "priceValue": 35000,
+        "price": "38.000 €",
+        "priceValue": 38000,
         "battery": "80,6 kWh",
         "batteryType": "LFP",
         "power": "207 CV",
@@ -14840,8 +14839,8 @@ const carsData = [
       },
       {
         "name": "Life",
-        "price": "39.919 € (ref. 2025)",
-        "priceValue": 39919,
+        "price": "41.000 €",
+        "priceValue": 41000,
         "battery": "80,6 kWh",
         "batteryType": "LFP",
         "power": "207 CV",
@@ -14916,9 +14915,10 @@ const carsData = [
     },
     "brandUrl": "https://kgm.com.es/",
     "dataStatus": {
-      "checkedAt": "23/12/2026",
-      "status": "Trend 35.000 € antes de incentivos según nota de KGM España; Life conserva referencia de 2025. Peso en vacío 1.925 kg, dimensiones, química, autonomía y carga según ficha española de marzo 2026; garantía 70 % según guía. La nota comercial anuncia 30 min, ficha técnica declara 36 min (10–80 %). Galería pendiente.",
+      "checkedAt": "26/12/2026",
+      "status": "PVP de tarifa actualizado. Especificaciones de la gama 2026.",
       "sources": [
+        "https://kgm.com.es/configurador/torres-evx",
         "https://kgm.com.es/newsroom/los-kgm-torres-actyon-hev-torres-evx-elevan-el-confort-calidad-bordo-con-mejoras-su-interior",
         "https://oferta.kgm.com.es/gama-torres",
         "https://kgm.com.es/uploads/documentacion/fichas_tecnicas/ficha-tecnica-torres-evx.pdf",
@@ -14927,6 +14927,7 @@ const carsData = [
     },
     "weightText": "1.925 kg en vacío",
     "sources": [
+      "https://kgm.com.es/configurador/torres-evx",
       "https://kgm.com.es/newsroom/los-kgm-torres-actyon-hev-torres-evx-elevan-el-confort-calidad-bordo-con-mejoras-su-interior",
       "https://oferta.kgm.com.es/gama-torres",
       "https://kgm.com.es/uploads/documentacion/fichas_tecnicas/ficha-tecnica-torres-evx.pdf",
