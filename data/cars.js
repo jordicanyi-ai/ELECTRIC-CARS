@@ -56772,5 +56772,265 @@ const carsData = [
     "checkedAt": "26/12/2026",
     "status": "Gama española MY2027, precios y ocho fotografías verificadas."
   }
+},
+{
+  "id": 246,
+  "brand": "BMW",
+  "model": "iX5",
+  "slug": "bmw-ix5",
+  "type": "SUV grande",
+  "launchYear": 2027,
+  "brandInfo": {
+    "group": "BMW Group",
+    "relation": "Marca del grupo",
+    "note": "BMW es una marca alemana del BMW Group.",
+    "logo": "img/brands/bmw.svg"
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "BMW Group",
+  "brandUrl": "https://www.bmw.es/es/coches-bmw/x/suv/bmw-ix5.html",
+  "priceMin": 105650,
+  "priceMax": 105650,
+  "priceText": "105.650 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP recomendado al contado en España, IVA incluido, sin financiación, campañas ni ayudas. Pedidos abiertos; primeras entregas previstas en 2027.",
+    "source": "https://www.ceresmotor.es/coches/nuevos/bmw/ix5/todoterreno-5-puertas/2026/"
+  },
+  "rangeText": "764–850 km WLTP",
+  "minRangeVal": 764,
+  "maxRangeVal": 850,
+  "batteryText": "141,2 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "578 CV (425 kW)",
+  "trunk": 655,
+  "trunkText": "655 L (1.850 L abatidos)",
+  "frunk": 53,
+  "frunkText": "53 L",
+  "seats": 5,
+  "seatsText": "5",
+  "weightKg": 2825,
+  "weightText": "2.825 kg (sin conductor)",
+  "acceleration": "4,6 s",
+  "dimensions": "4,994 × 2,000 × 1,748 m",
+  "charging": "460 kW CC · 22 kW CA",
+  "chargingInfo": {
+    "dcMax": "460 kW",
+    "acMax": "22 kW",
+    "fastChargeText": "10–80 % en 22 min",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "description": "El BMW iX5 (G65) es la primera versión totalmente eléctrica del X5. El 60 xDrive incorpora dos motores, tracción integral y una batería de 141,2 kWh útiles con arquitectura de 800 V. Su enfoque es el de un SUV de cinco plazas para viajes largos, con 655 litros de maletero y capacidad de remolque de 2.700 kg.",
+  "highlights": [
+    "Autonomía WLTP de 764–850 km.",
+    "Carga de 460 kW en corriente continua y 22 kW en alterna.",
+    "Maletero de 655 L más 53 L delante.",
+    "Capacidad de remolque de 2.700 kg."
+  ],
+  "considerations": [
+    "Peso de 2.825 kg sin conductor, con cinco metros de longitud.",
+    "Precio por encima de 100.000 €.",
+    "La potencia máxima de carga requiere infraestructura compatible y condiciones óptimas."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Uso familiar",
+    "Remolque y equipaje"
+  ],
+  "warranty": {
+    "vehicle": "3 años (garantía legal en España)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Alpine White",
+      "hex": "#F5F5EF"
+    },
+    {
+      "name": "Black Sapphire",
+      "hex": "#202225"
+    },
+    {
+      "name": "Carbon Black",
+      "hex": "#20252C"
+    },
+    {
+      "name": "Dravit Grey",
+      "hex": "#716C5E"
+    },
+    {
+      "name": "Frozen Space Silver",
+      "hex": "#A9A9AA"
+    },
+    {
+      "name": "Frozen Tanzanite Blue III",
+      "hex": "#30465B"
+    },
+    {
+      "name": "Mineral White",
+      "hex": "#E5E4DD"
+    },
+    {
+      "name": "Grey Pine",
+      "hex": "#777B76"
+    },
+    {
+      "name": "Space Silver",
+      "hex": "#B5B6B7"
+    },
+    {
+      "name": "Tanzanite Blue II",
+      "hex": "#253B60"
+    },
+    {
+      "name": "Vancouver Green",
+      "hex": "#354C46"
+    }
+  ],
+  "colorSources": [
+    "https://www.bmw.at/content/dam/bmw/marketAT/bmw_at/topics/pricelists-brochures/pricelists/BMW_X5.pdf.asset.1793785687087.pdf#page=7",
+    "https://www.hubauer.de/kataloge-preislisten/bmw/BMW-iX5-Katalog-Preisliste.pdf#page=15"
+  ],
+  "trims": [
+    {
+      "name": "60 xDrive",
+      "price": "105.650 €",
+      "priceValue": 105650,
+      "battery": "141,2 kWh útiles",
+      "batteryType": "NMC",
+      "power": "578 CV (425 kW)",
+      "range": "764–850 km WLTP",
+      "rangeValue": 850,
+      "accel": "4,6 s",
+      "weightKg": 2825,
+      "weightText": "2.825 kg",
+      "charging": "460 kW CC · 22 kW CA",
+      "traction": "Integral",
+      "trunk": 655,
+      "frunkText": "53 L",
+      "seats": 5,
+      "source": "https://www.bmw.es/es/coches-bmw/x/suv/bmw-ix5-datos-tecnicos.html"
+    }
+  ],
+  "sources": [
+    "https://www.bmw.es/es/coches-bmw/x/suv/bmw-ix5-datos-tecnicos.html",
+    "https://www.bmw.es/es/coches-bmw/x/suv/bmw-ix5.html",
+    "https://www.ceresmotor.es/coches/nuevos/bmw/ix5/todoterreno-5-puertas/2026/",
+    "https://www.bmw.es/es/comparar-modelos-bmw.html/X/G65/61HV/A/content.q",
+    "https://www.mynewsdesk.com/dk/bmw_danmark/pressreleases/bmw-ix5-priser-og-specifikationer-3471417",
+    "https://www.bmw.es/es/electric-cars/battery-technology.html",
+    "https://www.bmw.at/content/dam/bmw/marketAT/bmw_at/topics/pricelists-brochures/pricelists/BMW_X5.pdf.asset.1793785687087.pdf#page=7",
+    "https://www.hubauer.de/kataloge-preislisten/bmw/BMW-iX5-Katalog-Preisliste.pdf#page=15"
+  ],
+  "dataStatus": {
+    "checkedAt": "26/12/2026",
+    "status": "Gama y datos técnicos contrastados. Pedidos abiertos; primeras entregas previstas en 2027.",
+    "sources": [
+      "https://www.bmw.es/es/coches-bmw/x/suv/bmw-ix5-datos-tecnicos.html",
+      "https://www.bmw.es/es/coches-bmw/x/suv/bmw-ix5.html",
+      "https://www.ceresmotor.es/coches/nuevos/bmw/ix5/todoterreno-5-puertas/2026/",
+      "https://www.bmw.es/es/comparar-modelos-bmw.html/X/G65/61HV/A/content.q",
+      "https://www.mynewsdesk.com/dk/bmw_danmark/pressreleases/bmw-ix5-priser-og-specifikationer-3471417",
+      "https://www.bmw.es/es/electric-cars/battery-technology.html",
+      "https://www.bmw.at/content/dam/bmw/marketAT/bmw_at/topics/pricelists-brochures/pricelists/BMW_X5.pdf.asset.1793785687087.pdf#page=7",
+      "https://www.hubauer.de/kataloge-preislisten/bmw/BMW-iX5-Katalog-Preisliste.pdf#page=15"
+    ]
+  },
+  "technicalNotes": "G65 BEV, MY27. PVP recomendado España 105.650 € (concesionario oficial Ceresmotor; coincide con referencia BMW de 105.649,80 €). No se aplica promoción. Peso CE 2.900 kg menos 75 kg conductor. Carga oficial España 22 min 10–80 %, 800 V, 805 Nm, velocidad máxima 210 km/h. Colores de catálogo europeo de la misma generación. Galería exacta G65 60 xDrive.",
+  "images": [
+    "img/cars/bmw-ix5/bmw_ix5_01.webp",
+    "img/cars/bmw-ix5/bmw_ix5_02.webp",
+    "img/cars/bmw-ix5/bmw_ix5_03.webp",
+    "img/cars/bmw-ix5/bmw_ix5_04.webp",
+    "img/cars/bmw-ix5/bmw_ix5_05.webp",
+    "img/cars/bmw-ix5/bmw_ix5_06.webp",
+    "img/cars/bmw-ix5/bmw_ix5_07.webp",
+    "img/cars/bmw-ix5/bmw_ix5_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/bmw-ix5/bmw_ix5_01.webp",
+      "source": "https://www.mynewsdesk.com/fi/bmw_group/images/bmw-ix5-60-xdrive-1-dot-jpg-3502841",
+      "author": "BMW Group",
+      "license": "Uso editorial autorizado (Käyttö mediassa)",
+      "licenseUrl": "https://www.mynewsdesk.com/fi/bmw_group/images/bmw-ix5-60-xdrive-1-dot-jpg-3502841",
+      "note": "BMW iX5 60 xDrive G65, imagen oficial del modelo. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/bmw-ix5/bmw_ix5_02.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix5-60-xdrive-3501169",
+      "author": "BMW Group",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix5-60-xdrive-3501169",
+      "note": "BMW iX5 60 xDrive G65, imagen oficial del modelo. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/bmw-ix5/bmw_ix5_03.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix5-60-xdrive-3501165",
+      "author": "BMW Group",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix5-60-xdrive-3501165",
+      "note": "BMW iX5 60 xDrive G65, imagen oficial del modelo. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/bmw-ix5/bmw_ix5_04.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix5-60-xdrive-3501172",
+      "author": "BMW Group",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix5-60-xdrive-3501172",
+      "note": "BMW iX5 60 xDrive G65, imagen oficial del modelo. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/bmw-ix5/bmw_ix5_05.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_9254.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "BMW iX5 60 xDrive G65, Auto Zürich 2026. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/bmw-ix5/bmw_ix5_06.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix5-60-xdrive-3501171",
+      "author": "BMW Group",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix5-60-xdrive-3501171",
+      "note": "BMW iX5 60 xDrive G65, imagen oficial del modelo. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/bmw-ix5/bmw_ix5_07.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix5-60-xdrive-3501170",
+      "author": "BMW Group",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix5-60-xdrive-3501170",
+      "note": "BMW iX5 60 xDrive G65, imagen oficial del modelo. Redimensionada y convertida a WebP sin recorte."
+    },
+    {
+      "path": "/img/cars/bmw-ix5/bmw_ix5_08.webp",
+      "source": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix5-60-xdrive-3501167",
+      "author": "BMW Group",
+      "license": "Uso editorial autorizado (Brug i medier)",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix5-60-xdrive-3501167",
+      "note": "BMW iX5 60 xDrive G65, imagen oficial del modelo. Redimensionada y convertida a WebP sin recorte."
+    }
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/fi/bmw_group/images/bmw-ix5-60-xdrive-1-dot-jpg-3502841",
+    "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix5-60-xdrive-3501169",
+    "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix5-60-xdrive-3501165",
+    "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix5-60-xdrive-3501172",
+    "https://commons.wikimedia.org/wiki/File:BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_9254.jpg",
+    "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix5-60-xdrive-3501171",
+    "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix5-60-xdrive-3501170",
+    "https://www.mynewsdesk.com/dk/bmw_danmark/images/bmw-ix5-60-xdrive-3501167"
+  ],
+  "videos": [
+    {
+      "title": "BMW iX5 — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=BMW+iX5+60+xDrive+G65",
+      "thumb": "img/cars/bmw-ix5/bmw_ix5_01.webp"
+    }
+  ]
 }
 ];
