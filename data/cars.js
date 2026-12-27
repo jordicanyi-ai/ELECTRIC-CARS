@@ -60431,5 +60431,325 @@ const carsData = [
         "url": "https://www.tiktok.com/search?q=Genesis%20Electrified%20G80"
       }
     ]
+  },
+  {
+    "id": 259,
+    "brand": "Škoda",
+    "model": "Enyaq Coupé",
+    "type": "SUV",
+    "launchYear": 2022,
+    "seats": 5,
+    "priceMin": 47480,
+    "priceMax": 57580,
+    "priceText": "47.480–57.580 €",
+    "minRangeVal": 462,
+    "maxRangeVal": 591,
+    "rangeText": "462–591 km",
+    "batteryText": "58–77 kWh útiles",
+    "batteryType": "LFP / NMC",
+    "powerText": "190–340 CV",
+    "trunk": 570,
+    "frunkText": "21 L",
+    "weightKg": 2070,
+    "weightText": "2.070–2.353 kg (CE)",
+    "acceleration": "5,4–8,6 s",
+    "dimensions": "4,658–4,660 × 1,879 × 1,608–1,623 m",
+    "charging": "105–165 kW CC · 10–80 % en 26–29 min",
+    "description": "El Škoda Enyaq Coupé comparte la plataforma MEB del Enyaq SUV, con una silueta más aerodinámica y un maletero de 570 litros. La gama 2027 incorpora batería LFP de 58 kWh útiles en el 60, compartimento delantero de 21 litros y función V2L; los 85, 85x y RS montan una batería NMC de 77 kWh útiles. Sus versiones de tracción trasera e integral homologan entre 462 y 591 km WLTP.",
+    "highlights": [
+      "Autonomía WLTP de 462–591 km.",
+      "Maletero de 570 L y compartimento delantero de 21 L.",
+      "Batería LFP en la versión 60.",
+      "Tracción integral disponible en 85x y RS."
+    ],
+    "considerations": [
+      "Menor altura libre sobre las plazas traseras que en el SUV.",
+      "La versión 60 carga a 105 kW CC.",
+      "La bomba de calor depende del equipamiento."
+    ],
+    "idealFor": [
+      "Viajes",
+      "Familias",
+      "SUV coupé"
+    ],
+    "trims": [
+      {
+        "name": "Selection 60",
+        "price": "47.480 €",
+        "priceValue": 47480,
+        "battery": "58 kWh útiles",
+        "batteryType": "LFP",
+        "power": "140 kW (190 CV)",
+        "range": "462 km WLTP",
+        "rangeValue": 462,
+        "weightKg": 2070,
+        "accel": "8,6 s",
+        "charging": "105 kW CC / 11 kW CA",
+        "trunk": 570,
+        "traction": "Tracción trasera",
+        "source": "https://www.carwow.es/skoda/enyaq-coupe-iv/ofertas"
+      },
+      {
+        "name": "Selection 85",
+        "price": "50.580 €",
+        "priceValue": 50580,
+        "battery": "77 kWh útiles",
+        "batteryType": "NMC",
+        "power": "210 kW (286 CV)",
+        "range": "591 km WLTP",
+        "rangeValue": 591,
+        "weightKg": 2155,
+        "accel": "6,6 s",
+        "charging": "165 kW CC / 11 kW CA",
+        "trunk": 570,
+        "traction": "Tracción trasera",
+        "source": "https://www.carwow.es/skoda/enyaq-coupe-iv/ofertas"
+      },
+      {
+        "name": "Selection 85x",
+        "price": "53.280 €",
+        "priceValue": 53280,
+        "battery": "77 kWh útiles",
+        "batteryType": "NMC",
+        "power": "220 kW (299 CV)",
+        "range": "591 km WLTP",
+        "rangeValue": 591,
+        "weightKg": 2223,
+        "accel": "6,3 s",
+        "charging": "165 kW CC / 11 kW CA",
+        "trunk": 570,
+        "traction": "Tracción integral",
+        "source": "https://www.carwow.es/skoda/enyaq-coupe-iv/ofertas"
+      },
+      {
+        "name": "Sportline 85",
+        "price": "53.780 €",
+        "priceValue": 53780,
+        "battery": "77 kWh útiles",
+        "batteryType": "NMC",
+        "power": "210 kW (286 CV)",
+        "range": "579 km WLTP",
+        "rangeValue": 579,
+        "weightKg": null,
+        "accel": "6,6 s",
+        "charging": "165 kW CC / 11 kW CA",
+        "trunk": 570,
+        "traction": "Tracción trasera",
+        "source": "https://www.carwow.es/skoda/enyaq-coupe-iv/ofertas"
+      },
+      {
+        "name": "RS",
+        "price": "57.580 €",
+        "priceValue": 57580,
+        "battery": "77 kWh útiles",
+        "batteryType": "NMC",
+        "power": "250 kW (340 CV)",
+        "range": "577 km WLTP",
+        "rangeValue": 577,
+        "weightKg": 2243,
+        "accel": "5,4 s",
+        "charging": "165 kW CC / 11 kW CA",
+        "trunk": 570,
+        "traction": "Tracción integral",
+        "source": "https://www.carwow.es/skoda/enyaq-coupe-iv/ofertas"
+      }
+    ],
+    "images": [
+      "img/cars/skoda-enyaq-coupe/skoda_enyaq_coupe_01.webp",
+      "img/cars/skoda-enyaq-coupe/skoda_enyaq_coupe_02.webp",
+      "img/cars/skoda-enyaq-coupe/skoda_enyaq_coupe_03.webp",
+      "img/cars/skoda-enyaq-coupe/skoda_enyaq_coupe_04.webp",
+      "img/cars/skoda-enyaq-coupe/skoda_enyaq_coupe_05.webp",
+      "img/cars/skoda-enyaq-coupe/skoda_enyaq_coupe_06.webp",
+      "img/cars/skoda-enyaq-coupe/skoda_enyaq_coupe_07.webp",
+      "img/cars/skoda-enyaq-coupe/skoda_enyaq_coupe_08.webp"
+    ],
+    "photoCredits": [
+      {
+        "path": "/img/cars/skoda-enyaq-coupe/skoda_enyaq_coupe_01.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:2025_%C5%A0koda_Enyaq_Coup%C3%A9_DSC_8491.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Vista exterior delantera tres cuartos. Fotografía real Enyaq Coupé facelift 2025; redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/skoda-enyaq-coupe/skoda_enyaq_coupe_02.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:2025_%C5%A0koda_Enyaq_Coup%C3%A9_RS_IMG_6640.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Vista lateral y trasera RS. Fotografía real Enyaq Coupé facelift 2025; redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/skoda-enyaq-coupe/skoda_enyaq_coupe_03.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:2025_Enyaq_iV_coupe.jpg",
+        "author": "Ssu",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Vista trasera tres cuartos. Fotografía real Enyaq Coupé facelift 2025; redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/skoda-enyaq-coupe/skoda_enyaq_coupe_04.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:2025_Enyaq_iV_coupe_(4).jpg",
+        "author": "Ssu",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Habitáculo delantero desde plazas traseras. Fotografía real Enyaq Coupé facelift 2025; redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/skoda-enyaq-coupe/skoda_enyaq_coupe_05.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:2025_Skoda_Enyaq_iV_coupe_-_interior.jpg",
+        "author": "Ssu",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Asientos y habitáculo delantero. Fotografía real Enyaq Coupé facelift 2025; redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/skoda-enyaq-coupe/skoda_enyaq_coupe_06.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:2025_Enyaq_iV_coupe_(5).jpg",
+        "author": "Ssu",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Detalle del puesto de conducción. Fotografía real Enyaq Coupé facelift 2025; redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/skoda-enyaq-coupe/skoda_enyaq_coupe_07.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:2025_Enyaq_iV_coupe_(2).jpg",
+        "author": "Ssu",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Vista frontal. Fotografía real Enyaq Coupé facelift 2025; redimensionada y convertida a WebP."
+      },
+      {
+        "path": "/img/cars/skoda-enyaq-coupe/skoda_enyaq_coupe_08.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:2025_%C5%A0koda_Enyaq_Coup%C3%A9_RS_Auto_Zuerich_2025_DSC_3258.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "Vista exterior RS. Fotografía real Enyaq Coupé facelift 2025; redimensionada y convertida a WebP."
+      }
+    ],
+    "photoSources": [
+      "https://commons.wikimedia.org/wiki/File:2025_%C5%A0koda_Enyaq_Coup%C3%A9_DSC_8491.jpg",
+      "https://commons.wikimedia.org/wiki/File:2025_%C5%A0koda_Enyaq_Coup%C3%A9_RS_IMG_6640.jpg",
+      "https://commons.wikimedia.org/wiki/File:2025_Enyaq_iV_coupe.jpg",
+      "https://commons.wikimedia.org/wiki/File:2025_Enyaq_iV_coupe_(4).jpg",
+      "https://commons.wikimedia.org/wiki/File:2025_Skoda_Enyaq_iV_coupe_-_interior.jpg",
+      "https://commons.wikimedia.org/wiki/File:2025_Enyaq_iV_coupe_(5).jpg",
+      "https://commons.wikimedia.org/wiki/File:2025_Enyaq_iV_coupe_(2).jpg",
+      "https://commons.wikimedia.org/wiki/File:2025_%C5%A0koda_Enyaq_Coup%C3%A9_RS_Auto_Zuerich_2025_DSC_3258.jpg"
+    ],
+    "photoSourceNote": "Ocho fotografías reales del Enyaq Coupé facelift 2025, CC BY-SA 4.0; distintos acabados.",
+    "colors": [
+      {
+        "name": "Azul Energy",
+        "hex": "#255E9D"
+      },
+      {
+        "name": "Gris Steel",
+        "hex": "#85888C"
+      },
+      {
+        "name": "Verde Mamba",
+        "hex": "#9CCC31"
+      },
+      {
+        "name": "Azul Race",
+        "hex": "#2455A0"
+      },
+      {
+        "name": "Blanco Luna",
+        "hex": "#EEEEEA"
+      },
+      {
+        "name": "Gris Graphite",
+        "hex": "#4F5357"
+      },
+      {
+        "name": "Negro Magic",
+        "hex": "#202225"
+      },
+      {
+        "name": "Plata Smokey Diamond",
+        "hex": "#B6BCBF"
+      },
+      {
+        "name": "Rojo Velvet",
+        "hex": "#862A35"
+      },
+      {
+        "name": "Verde Oliva",
+        "hex": "#656850"
+      }
+    ],
+    "colorSources": [
+      "https://www.carwow.es/skoda/enyaq-coupe-iv/colores"
+    ],
+    "colorResearchNote": "Paleta española de referencia, tonos orientativos.",
+    "videos": [
+      {
+        "title": "Buscar vídeos en YouTube",
+        "url": "https://www.youtube.com/results?search_query=Skoda+Enyaq+Coupe+2027+prueba",
+        "thumb": "img/cars/skoda-enyaq-coupe/skoda_enyaq_coupe_01.webp"
+      },
+      {
+        "title": "Instagram",
+        "url": "https://www.instagram.com/explore/tags/skodaenyaqcoupe/"
+      },
+      {
+        "title": "TikTok",
+        "url": "https://www.tiktok.com/search?q=Skoda%20Enyaq%20Coupe"
+      }
+    ],
+    "brandInfo": {
+      "logo": "img/brands/skoda.svg",
+      "group": "Grupo Volkswagen",
+      "relation": "Marca del grupo",
+      "note": "Škoda es un fabricante de automóviles de origen checo perteneciente al Grupo Volkswagen."
+    },
+    "countryOrigin": "República Checa",
+    "automotiveGroup": "Grupo Volkswagen",
+    "brandUrl": "https://www.skoda.es/modelos/enyaq-coupe/enyaq-coupe",
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP de referencia al contado, IVA incluido.",
+      "source": "https://www.carwow.es/skoda/enyaq-coupe-iv/ofertas"
+    },
+    "chargingInfo": {
+      "dcMax": "105–165 kW",
+      "acMax": "11 kW",
+      "fastChargeText": "10–80 % en 26–29 min",
+      "connector": "CCS2",
+      "v2l": "Sí, 3,6 kW con adaptador"
+    },
+    "warranty": {
+      "vehicle": "3 años sin límite de kilometraje",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 %"
+    },
+    "sources": [
+      "https://www.skoda.es/modelos/enyaq-coupe/enyaq-coupe",
+      "https://www.carwow.es/skoda/enyaq-coupe-iv/ofertas",
+      "https://www.skoda.es/conoce-skoda/autonomia-coches-eletricos-hibridos-enchufables-skoda",
+      "https://cdn.skoda-storyboard.com/2026/12/TD-Enyaq-Coupe-RS-en_420583d6.pdf",
+      "https://www.carwow.es/skoda/enyaq-coupe-iv/colores",
+      "https://www.skoda-storyboard.com/en/press-releases/skodas-electric-bestsellers-elroq-and-enyaq-receive-model-year-updates/",
+      "https://www.skoda.es/conoce-skoda/explora-todos-los-detalles-de-los-coches-electricos"
+    ],
+    "dataStatus": {
+      "status": "Gama y datos técnicos contrastados. PVP de referencia.",
+      "checkedAt": "27/12/2026"
+    },
+    "technicalNotes": {
+      "battery": "MY27 61/58 LFP y 82/77 NMC en España.",
+      "weight": "Peso en vacío CE con conductor de 75 kg. Mínimo por motorización; dato Sportline pendiente.",
+      "range": "Cifras WLTP españolas por acabado. La segunda fila Selection 85 del sitio oficial coincide con Sportline 85 (579 km), contrastada con ficha española de Carwow.",
+      "price": "PVP de referencia sin descuentos de Carwow, cinco combinaciones.",
+      "charging": "105/165 kW CC, V2L con adaptador.",
+      "warranty": "3 años; extensión promocional no incluida.",
+      "photos": "Galería del modelo facelift 2025, anterior a la actualización de software MY27; acabados variados."
+    }
   }
 ];
