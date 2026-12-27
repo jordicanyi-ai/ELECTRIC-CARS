@@ -8894,7 +8894,7 @@ const carsData = [
       "img/cars/kia-ev4/kia-ev4_05.webp",
       "img/cars/kia-ev4/kia-ev4_06.webp",
       "img/cars/kia-ev4/kia-ev4_07.webp",
-      "img/cars/kia-ev4/kia-ev4_08.jpeg"
+      "img/cars/kia-ev4/kia-ev4_08.webp"
     ],
     "videos": [
       {
@@ -11129,20 +11129,20 @@ const carsData = [
       }
     ],
     "images": [
-      "img/cars/leapmotor-b03x/b03x-0.jpg",
-      "img/cars/leapmotor-b03x/b03x-1.jpg",
-      "img/cars/leapmotor-b03x/b03x-3.jpg",
-      "img/cars/leapmotor-b03x/b03x-4.jpg",
-      "img/cars/leapmotor-b03x/b03x-5.jpg",
-      "img/cars/leapmotor-b03x/b03x-6.jpg",
-      "img/cars/leapmotor-b03x/b03x-7.jpg",
-      "img/cars/leapmotor-b03x/b03x-8.jpg"
+      "img/cars/leapmotor-b03x/b03x-0.webp",
+      "img/cars/leapmotor-b03x/b03x-1.webp",
+      "img/cars/leapmotor-b03x/b03x-3.webp",
+      "img/cars/leapmotor-b03x/b03x-4.webp",
+      "img/cars/leapmotor-b03x/b03x-5.webp",
+      "img/cars/leapmotor-b03x/b03x-6.webp",
+      "img/cars/leapmotor-b03x/b03x-7.webp",
+      "img/cars/leapmotor-b03x/b03x-8.webp"
     ],
     "videos": [
       {
         "title": "Leapmotor B03X: Prueba completa y detalles",
         "url": "https://www.youtube.com/results?search_query=Leapmotor+B03X+review",
-        "thumb": "img/cars/leapmotor-b03x/b03x-7.jpg"
+        "thumb": "img/cars/leapmotor-b03x/b03x-7.webp"
       }
     ],
     "brandInfo": {
