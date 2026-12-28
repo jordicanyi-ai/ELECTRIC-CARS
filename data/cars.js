@@ -60751,5 +60751,232 @@ const carsData = [
       "warranty": "3 años; extensión promocional no incluida.",
       "photos": "Galería del modelo facelift 2025, anterior a la actualización de software MY27; acabados variados."
     }
+  },
+  {
+    "id": 260,
+    "brand": "Maxus",
+    "model": "eDeliver 3",
+    "slug": "maxus-edeliver-3",
+    "type": "Furgoneta de carga",
+    "launchYear": 2020,
+    "brandInfo": {
+      "logo": "img/brands/maxus.png",
+      "group": "SAIC Motor",
+      "relation": "MG, Roewe e IM Motors",
+      "note": "Marca china de vehículos comerciales de SAIC, fundada en 2011; heredera de la histórica firma británica LDV."
+    },
+    "countryOrigin": "China",
+    "automotiveGroup": "SAIC Motor",
+    "priceMin": 45150,
+    "priceMax": 46150,
+    "priceText": "45.150–46.150 € (ref. PVP)",
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP de referencia para España con IVA, sin descuentos, ayudas ni financiación.",
+      "source": "https://www.carstoregrup.com/vehiculos-comerciales/"
+    },
+    "rangeText": "210–227 km WLTP",
+    "minRangeVal": 210,
+    "maxRangeVal": 227,
+    "batteryText": "50 kWh (47,8 útiles)",
+    "batteryType": "LFP",
+    "powerText": "160 CV (118 kW)",
+    "trunk": 4800,
+    "trunkText": "4.800 L (furgón)",
+    "cargoVolumeLitres": 4800,
+    "payloadKgMax": 1405,
+    "frunkText": "No dispone",
+    "seats": 2,
+    "seatsText": "2",
+    "acceleration": "8,8 s (furgón)",
+    "dimensions": "4,555–5,090 × 1,780 × 1,885–1,900 m",
+    "charging": "57 kW CC · 11 kW CA · 5–80 % en 45 min",
+    "weightText": "1.515–1.615 kg",
+    "weightKg": 1515,
+    "description": "La Maxus eDeliver 3 es una furgoneta eléctrica compacta para reparto urbano y servicios profesionales. La gama española MY25 ofrece el furgón corto de 4.800 litros y un chasis cabina largo para carrozar. Comparten motor delantero de 160 CV y batería LFP de 50 kWh.",
+    "highlights": [
+      "4.800 L de volumen y 1.045 kg de carga útil en el furgón.",
+      "1.405 kg de carga útil en el chasis antes del carrozado.",
+      "Batería LFP y función V2L de serie.",
+      "Garantía de batería de 8 años / 160.000 km."
+    ],
+    "considerations": [
+      "Solo dos plazas.",
+      "La velocidad máxima es de 120 km/h en el furgón y 90 km/h en el chasis.",
+      "La capacidad final de carga del chasis depende del carrozado."
+    ],
+    "idealFor": [
+      "Reparto urbano",
+      "Instaladores y servicios",
+      "Flotas profesionales"
+    ],
+    "chargingInfo": {
+      "dcMax": "57 kW",
+      "acMax": "11 kW",
+      "fastChargeText": "5–80 % en 45 min",
+      "connector": "CCS2 / Tipo 2",
+      "v2l": "Sí"
+    },
+    "warranty": {
+      "vehicle": "5 años / 100.000 km",
+      "battery": "8 años / 160.000 km",
+      "capacity": "Superior al 75 %"
+    },
+    "colors": [
+      {
+        "name": "Blanco",
+        "hex": "#F3F3EF"
+      }
+    ],
+    "colorAvailability": "Color observado en la gama; disponibilidad según concesionario.",
+    "colorSources": [
+      "https://news.maxusmotors.ch/en/media/album/685a9d76-74f3-42bf-ac97-0c398b4cea23",
+      "https://commons.wikimedia.org/wiki/File:Maxus_eDeliver_3_IMG_8386.jpg"
+    ],
+    "trims": [
+      {
+        "name": "SWB 50 kWh",
+        "price": "45.150 €",
+        "priceValue": 45150,
+        "battery": "50 kWh (47,8 útiles)",
+        "batteryType": "LFP",
+        "power": "160 CV (118 kW)",
+        "range": "227 km WLTP",
+        "rangeValue": 227,
+        "accel": "8,8 s",
+        "weightKg": 1615,
+        "weightText": "1.615 kg",
+        "cargoVolumeLitres": "4.800 L",
+        "trunk": 4800,
+        "trunkText": "4.800 L de carga",
+        "payloadKg": 1045,
+        "seats": 2,
+        "dimensions": "4,555 × 1,780 × 1,900 m",
+        "charging": "57 kW CC / 11 kW CA · 5–80 % en 45 min"
+      },
+      {
+        "name": "LWB Chasis Cabina 50 kWh",
+        "price": "46.150 €",
+        "priceValue": 46150,
+        "battery": "50 kWh (47,8 útiles)",
+        "batteryType": "LFP",
+        "power": "160 CV (118 kW)",
+        "range": "210 km WLTP",
+        "rangeValue": 210,
+        "accel": "No publicado",
+        "weightKg": 1515,
+        "weightText": "1.515 kg",
+        "cargoVolumeLitres": "Según carrozado",
+        "trunkText": "Según carrozado",
+        "payloadKg": 1405,
+        "seats": 2,
+        "dimensions": "5,090 × 1,780 × 1,885 m",
+        "charging": "57 kW CC / 11 kW CA · 5–80 % en 45 min"
+      }
+    ],
+    "brandUrl": "https://www.maxus-automotive.es/furgoneta-electrica-edeliver-3",
+    "sources": [
+      "https://www.maxus-automotive.es/furgoneta-electrica-edeliver-3",
+      "https://www.maxus-automotive.es/themes/maxus-landing/assets/docs/ficha_maxus_eDeliver_3.pdf",
+      "https://en.saicmaxus.com/car/eDeliver3.shtml",
+      "https://www.maxus-automotive.es/garantia-maxus",
+      "https://www.carstoregrup.com/vehiculos-comerciales/",
+      "https://www.coches.net/fichas_tecnicas/maxus/edeliver_3/industriales/4-puertas/swb_50_kwh_160cv_electrico/103235/825291920250701/"
+    ],
+    "dataStatus": {
+      "checkedAt": "28/12/2026",
+      "status": "Gama y datos técnicos contrastados. PVP de referencia con IVA; autonomía actual del fabricante y configurador de concesionario."
+    },
+    "technicalNotes": "Gama MY25 española SWB y LWB chasis cabina; no mezclar con antiguo LWB furgón 90 kW o 35/53 kWh. Precio actual recomendado por fabricante indicado por concesionario oficial 45.150/46.150 € IVA incl; campaña de 26.200 € sin IVA/transporte para autónomos/pymes excluida. Ficha técnica ES septiembre 2025 da 269/242 WLTP, pero web ES vigente, fabricante global y configurador actual corroboran 227/210 WLTP. Ficha ES y global: 50/47,8 LFP, 118 kW, 225 Nm, 1.615/1.515 kg tara y 1.045/1.405 carga útil. Global exacto 57 kW CC, PDF ES indica estación 105 kW; ambos 5–80 % 45 min / 11 AC. Aceleración 8,8 s SWB en ficha española JATO; chasis no publicado. El material de prensa 2020 ilustra la misma carrocería; foto de salpicadero reutilizada explícitamente por fabricante en ficha MY25. Foto #7 chasis cabina. Volumen final del chasis según carrozado.",
+    "images": [
+      "img/cars/maxus-edeliver-3/maxus_edeliver_3_01.webp",
+      "img/cars/maxus-edeliver-3/maxus_edeliver_3_02.webp",
+      "img/cars/maxus-edeliver-3/maxus_edeliver_3_03.webp",
+      "img/cars/maxus-edeliver-3/maxus_edeliver_3_04.webp",
+      "img/cars/maxus-edeliver-3/maxus_edeliver_3_05.webp",
+      "img/cars/maxus-edeliver-3/maxus_edeliver_3_06.webp",
+      "img/cars/maxus-edeliver-3/maxus_edeliver_3_07.webp",
+      "img/cars/maxus-edeliver-3/maxus_edeliver_3_08.webp"
+    ],
+    "photoCredits": [
+      {
+        "path": "/img/cars/maxus-edeliver-3/maxus_edeliver_3_01.webp",
+        "source": "https://news.maxusmotors.ch/en/media/album/685a9d76-74f3-42bf-ac97-0c398b4cea23",
+        "author": "© Maxus Motors Switzerland / Astara",
+        "license": "Material de prensa para uso editorial",
+        "licenseUrl": "https://ucarecdn.com/945a828b-49c6-44be-9302-92e446219959~18/archive/zip/Maxus%20eDeliver%203%20-%202020.zip",
+        "note": "MaxuseD321200x669.jpg"
+      },
+      {
+        "path": "/img/cars/maxus-edeliver-3/maxus_edeliver_3_02.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Maxus_eDeliver_3_IMG_8386.jpg",
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "note": "File:Maxus eDeliver 3 IMG 8386.jpg"
+      },
+      {
+        "path": "/img/cars/maxus-edeliver-3/maxus_edeliver_3_03.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:2022_Maxus_eDeliver_3_rear.jpg",
+        "author": "Rutger van der Maar",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "note": "File:2022 Maxus eDeliver 3 rear.jpg"
+      },
+      {
+        "path": "/img/cars/maxus-edeliver-3/maxus_edeliver_3_04.webp",
+        "source": "https://news.maxusmotors.ch/en/media/album/685a9d76-74f3-42bf-ac97-0c398b4cea23",
+        "author": "© Maxus Motors Switzerland / Astara",
+        "license": "Material de prensa para uso editorial",
+        "licenseUrl": "https://ucarecdn.com/945a828b-49c6-44be-9302-92e446219959~18/archive/zip/Maxus%20eDeliver%203%20-%202020.zip",
+        "note": "interior3.jpg"
+      },
+      {
+        "path": "/img/cars/maxus-edeliver-3/maxus_edeliver_3_05.webp",
+        "source": "https://news.maxusmotors.ch/en/media/album/685a9d76-74f3-42bf-ac97-0c398b4cea23",
+        "author": "© Maxus Motors Switzerland / Astara",
+        "license": "Material de prensa para uso editorial",
+        "licenseUrl": "https://ucarecdn.com/945a828b-49c6-44be-9302-92e446219959~18/archive/zip/Maxus%20eDeliver%203%20-%202020.zip",
+        "note": "detailpaginainterieur3.jpg"
+      },
+      {
+        "path": "/img/cars/maxus-edeliver-3/maxus_edeliver_3_06.webp",
+        "source": "https://news.maxusmotors.ch/en/media/album/685a9d76-74f3-42bf-ac97-0c398b4cea23",
+        "author": "© Maxus Motors Switzerland / Astara",
+        "license": "Material de prensa para uso editorial",
+        "licenseUrl": "https://ucarecdn.com/945a828b-49c6-44be-9302-92e446219959~18/archive/zip/Maxus%20eDeliver%203%20-%202020.zip",
+        "note": "EV30laadruimtemetgeslotenwand.jpg"
+      },
+      {
+        "path": "/img/cars/maxus-edeliver-3/maxus_edeliver_3_07.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Maxus_eDeliver_3_chassis_cab.jpg",
+        "author": "Corvettec6r",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "note": "File:Maxus eDeliver 3 chassis cab.jpg"
+      },
+      {
+        "path": "/img/cars/maxus-edeliver-3/maxus_edeliver_3_08.webp",
+        "source": "https://news.maxusmotors.ch/en/media/album/685a9d76-74f3-42bf-ac97-0c398b4cea23",
+        "author": "© Maxus Motors Switzerland / Astara",
+        "license": "Material de prensa para uso editorial",
+        "licenseUrl": "https://ucarecdn.com/945a828b-49c6-44be-9302-92e446219959~18/archive/zip/Maxus%20eDeliver%203%20-%202020.zip",
+        "note": "SWBmetachtergrond3.tif"
+      }
+    ],
+    "photoSources": [
+      "https://news.maxusmotors.ch/en/media/album/685a9d76-74f3-42bf-ac97-0c398b4cea23",
+      "https://commons.wikimedia.org/wiki/File:Maxus_eDeliver_3_IMG_8386.jpg",
+      "https://commons.wikimedia.org/wiki/File:2022_Maxus_eDeliver_3_rear.jpg",
+      "https://commons.wikimedia.org/wiki/File:Maxus_eDeliver_3_chassis_cab.jpg"
+    ],
+    "videos": [
+      {
+        "title": "Maxus eDeliver 3 — vídeos y pruebas",
+        "url": "https://www.youtube.com/results?search_query=Maxus+eDeliver+3+furgoneta+el%C3%A9ctrica",
+        "thumb": "img/cars/maxus-edeliver-3/maxus_edeliver_3_01.webp"
+      }
+    ]
   }
 ];
