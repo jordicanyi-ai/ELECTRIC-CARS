@@ -62536,5 +62536,371 @@ const carsData = [
         "thumb": "img/cars/mercedes-esprinter-furgon/mercedes_esprinter_furgon_01.webp"
       }
     ]
-  }
+  },
+{
+  "id": 264,
+  "brand": "Ligier",
+  "model": "JS50 Eléctrico",
+  "slug": "ligier-js50",
+  "type": "Cuadriciclo",
+  "launchYear": 2025,
+  "brandInfo": {
+    "logo": "img/brands/ligier.webp",
+    "group": "Ligier Group",
+    "relation": "Marca del grupo",
+    "note": "Ligier, fundada en Francia por Guy Ligier en 1968, forma parte de Ligier Group, nacido de la unión de Ligier y Microcar en 2008."
+  },
+  "countryOrigin": "Francia",
+  "automotiveGroup": "Ligier Group",
+  "brandUrl": "https://www.ligier.es/vehiculos/js50/",
+  "priceMin": 15490,
+  "priceMax": 23990,
+  "priceText": "15.490–23.990 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia en España, IVA incluido, antes de ayudas y sin financiación. Sujeto a disponibilidad y equipamiento.",
+    "source": "https://www.coches.net/s/ligier/js50/"
+  },
+  "rangeText": "159–164 km WMTC (B11)",
+  "minRangeVal": null,
+  "maxRangeVal": null,
+  "batteryText": "6–11,04 kWh",
+  "batteryType": "LFP (11,04 kWh) · 6 kWh sin confirmar",
+  "powerText": "8–14 CV (6–10 kW)",
+  "trunk": 319,
+  "trunkText": "319 L (471 L hasta el techo)",
+  "frunk": 0,
+  "frunkText": "No",
+  "seats": 2,
+  "seatsText": "2",
+  "weightKg": null,
+  "weightText": "400 kg (referencia L6e en orden de marcha)",
+  "acceleration": "No publicada",
+  "dimensions": "2,972 × 1,499 × 1,503 m · batalla 1,828 m",
+  "charging": "2 kW CA (B11) · 6 h 30 min · sin carga rápida CC",
+  "chargingInfo": {
+    "acMax": "2 kW (B11)",
+    "dcMax": "No",
+    "fastChargeText": "B11: 0–100 % en 6 h 30 min",
+    "connector": "Toma doméstica 230 V / Tipo 2 opcional"
+  },
+  "description": "El Ligier JS50 eléctrico es un cuadriciclo biplaza de diseño deportivo, renovado en 2025 y actualizado en 2026 con la batería B11 de 11,04 kWh LFP. Ofrece versiones L6e de 45 km/h y L7e de 75 km/h, además de un maletero de 319 litros bajo la bandeja.",
+  "highlights": [
+    "Versión B11 con 159–164 km de autonomía homologada WMTC.",
+    "Dos plazas y 319 litros de maletero bajo la bandeja.",
+    "Acabados Elite y Ultimate con pantalla de 10 pulgadas.",
+    "Batería B11 con calefacción integrada y garantía de 5 años."
+  ],
+  "considerations": [
+    "L6e: permiso AM desde 15 años en España; L7e: permiso B.",
+    "No se trata de un turismo y la versión L6e está limitada a 45 km/h.",
+    "Sin carga rápida CC; autonomía WMTC, no WLTP.",
+    "La dirección asistida y el aire acondicionado dependen del acabado."
+  ],
+  "idealFor": [
+    "Movilidad urbana",
+    "Desplazamientos diarios",
+    "Segundo vehículo"
+  ],
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "5 años (B11)",
+    "capacity": "No publicada",
+    "source": "https://www.ligier.es/mantenimiento-y-servicios/garantia-de-las-baterias/"
+  },
+  "colors": [
+    {
+      "name": "Blanco Glaciar",
+      "hex": "#F2F1ED"
+    },
+    {
+      "name": "Blanco Nacarado",
+      "hex": "#F5F2E9"
+    },
+    {
+      "name": "Negro Intenso",
+      "hex": "#17191B"
+    },
+    {
+      "name": "Rojo Toledo",
+      "hex": "#B92332"
+    },
+    {
+      "name": "Azul Odyssey",
+      "hex": "#244A71"
+    },
+    {
+      "name": "Azul Arrecife",
+      "hex": "#1763B1"
+    },
+    {
+      "name": "Verde Velvet",
+      "hex": "#32634C"
+    },
+    {
+      "name": "Gris Grafito",
+      "hex": "#596067"
+    },
+    {
+      "name": "Gris Asfalto",
+      "hex": "#747778"
+    }
+  ],
+  "colorSources": [
+    "https://ligier.cat/wp-content/uploads/sites/4/2026/03/2026-triptico-js50.pdf",
+    "https://www.ligier.es/vehiculos/js50/"
+  ],
+  "trims": [
+    {
+      "name": "Select 6 kWh L6e",
+      "price": "15.490 €",
+      "priceValue": 15490,
+      "battery": "6 kWh",
+      "batteryType": "Iones de litio; química sin confirmar",
+      "power": "8 CV (6 kW)",
+      "range": "No confirmada en España",
+      "rangeValue": null,
+      "accel": "No publicada",
+      "weightKg": null,
+      "weightText": "No publicada por versión",
+      "charging": "Enchufe doméstico; tiempo no confirmado",
+      "traction": "Delantera",
+      "trunk": 319,
+      "frunkText": "No",
+      "seats": 2,
+      "source": "https://www.coches.net/s/ligier/js50/"
+    },
+    {
+      "name": "Elite 11 kWh L6e",
+      "price": "18.690 €",
+      "priceValue": 18690,
+      "battery": "11,04 kWh",
+      "batteryType": "LFP",
+      "power": "8 CV (6 kW)",
+      "range": "159 km WMTC",
+      "rangeValue": null,
+      "accel": "No publicada",
+      "weightKg": null,
+      "weightText": "No publicada por versión",
+      "charging": "2 kW CA · 6 h 30 min · sin CC",
+      "traction": "Delantera",
+      "trunk": 319,
+      "frunkText": "No",
+      "seats": 2,
+      "source": "https://www.coches.net/s/ligier/js50/"
+    },
+    {
+      "name": "Elite 11 kWh L7e",
+      "price": "19.690 €",
+      "priceValue": 19690,
+      "battery": "11,04 kWh",
+      "batteryType": "LFP",
+      "power": "14 CV (10 kW)",
+      "range": "164 km WMTC",
+      "rangeValue": null,
+      "accel": "No publicada",
+      "weightKg": null,
+      "weightText": "No publicada por versión",
+      "charging": "2 kW CA · 6 h 30 min · sin CC",
+      "traction": "Delantera",
+      "trunk": 319,
+      "frunkText": "No",
+      "seats": 2,
+      "source": "https://www.coches.net/s/ligier/js50/"
+    },
+    {
+      "name": "Elite Confort 11 kWh L6e",
+      "price": "20.990 €",
+      "priceValue": 20990,
+      "battery": "11,04 kWh",
+      "batteryType": "LFP",
+      "power": "8 CV (6 kW)",
+      "range": "159 km WMTC",
+      "rangeValue": null,
+      "accel": "No publicada",
+      "weightKg": null,
+      "weightText": "No publicada por versión",
+      "charging": "2 kW CA · 6 h 30 min · sin CC",
+      "traction": "Delantera",
+      "trunk": 319,
+      "frunkText": "No",
+      "seats": 2,
+      "source": "https://www.coches.net/s/ligier/js50/"
+    },
+    {
+      "name": "Elite Confort 11 kWh L7e",
+      "price": "21.990 €",
+      "priceValue": 21990,
+      "battery": "11,04 kWh",
+      "batteryType": "LFP",
+      "power": "14 CV (10 kW)",
+      "range": "164 km WMTC",
+      "rangeValue": null,
+      "accel": "No publicada",
+      "weightKg": null,
+      "weightText": "No publicada por versión",
+      "charging": "2 kW CA · 6 h 30 min · sin CC",
+      "traction": "Delantera",
+      "trunk": 319,
+      "frunkText": "No",
+      "seats": 2,
+      "source": "https://www.coches.net/s/ligier/js50/"
+    },
+    {
+      "name": "Ultimate 11 kWh L6e",
+      "price": "22.990 €",
+      "priceValue": 22990,
+      "battery": "11,04 kWh",
+      "batteryType": "LFP",
+      "power": "8 CV (6 kW)",
+      "range": "159 km WMTC",
+      "rangeValue": null,
+      "accel": "No publicada",
+      "weightKg": null,
+      "weightText": "No publicada por versión",
+      "charging": "2 kW CA · 6 h 30 min · sin CC",
+      "traction": "Delantera",
+      "trunk": 319,
+      "frunkText": "No",
+      "seats": 2,
+      "source": "https://www.coches.net/s/ligier/js50/"
+    },
+    {
+      "name": "Ultimate 11 kWh L7e",
+      "price": "23.990 €",
+      "priceValue": 23990,
+      "battery": "11,04 kWh",
+      "batteryType": "LFP",
+      "power": "14 CV (10 kW)",
+      "range": "164 km WMTC",
+      "rangeValue": null,
+      "accel": "No publicada",
+      "weightKg": null,
+      "weightText": "No publicada por versión",
+      "charging": "2 kW CA · 6 h 30 min · sin CC",
+      "traction": "Delantera",
+      "trunk": 319,
+      "frunkText": "No",
+      "seats": 2,
+      "source": "https://www.coches.net/s/ligier/js50/"
+    }
+  ],
+  "sources": [
+    "https://www.ligier.es/vehiculos/js50/",
+    "https://www.coches.net/s/ligier/js50/",
+    "https://automovilesligier.es/vehiculos-nuevos-ligier/ligier-js50/",
+    "https://ligier.cat/wp-content/uploads/sites/4/2026/03/2026-triptico-js50.pdf",
+    "https://media.ligier.fr/communique-de-presse/ligier-lance-sa-nouvelle-gamme-de-voitures-sans-permis-electriques-ultra-performantes/",
+    "https://www.ligier.es/mantenimiento-y-servicios/garantia-de-las-baterias/",
+    "https://www.ligier.es/coches-sin-carnet/electrico/",
+    "https://www.coches.net/fichas_tecnicas/ligier/js50/berlina/3-puertas/select_6_kwh_l6e_8cv_electrico/117537/848223220260101/",
+    "https://www.coches.net/fichas_tecnicas/ligier/js50/berlina/3-puertas/elite_11_kwh_l6e_8cv_electrico/117542/848341120260101/",
+    "https://www.coches.net/fichas_tecnicas/ligier/js50/berlina/3-puertas/ultimate_11_kwh_l7e_14cv_electrico/117541/848223720260101/",
+    "https://www.vente-voiture-sans-permis.com/wp-content/uploads/2026/01/JS_50.pdf",
+    "https://ligier.com/fr/",
+    "https://www.ligier.fr/ligier-group/notre-histoire/"
+  ],
+  "dataStatus": {
+    "checkedAt": "28/12/2026",
+    "status": "Gama España JATO septiembre 2026: 7 variantes y precios de referencia; distribuidores oficiales confirman Select 6 kWh 15.490 €, Elite B11 18.690 € y Elite Confort B11 20.990 €. B11 LFP 159 L6e/164 L7e WMTC y 75 km/h L7e según Ligier España; JATO 83 km/h difiere (no se usa). JATO indica 6/10 kW redondeados, ficha fabricante 5,6/9,8 kW; equivalencias de catálogo 8/14 CV. 319 L bajo bandeja (471 hasta techo) confirmado por ficha de fábrica y JATO. 400 kg L6e referencia fabricante distribuidor; JATO 420 con conductor y Francia 375 en orden marcha, no se usa para ranking. Química, autonomía y garantía exacta de batería 6 kWh no confirmadas en España. Acabados existentes desde 2025, B11 2026. Fotos del modelo eléctrico actual: carrocería exterior Elite verde y Select roja de sesiones de recarga verificadas; interior Elite eléctrico con cuadro digital y selector por botones; no se utilizan imágenes de interiores diésel."
+  },
+  "images": [
+    "img/cars/ligier-js50/ligier_js50_01.webp",
+    "img/cars/ligier-js50/ligier_js50_02.webp",
+    "img/cars/ligier-js50/ligier_js50_03.webp",
+    "img/cars/ligier-js50/ligier_js50_04.webp",
+    "img/cars/ligier-js50/ligier_js50_05.webp",
+    "img/cars/ligier-js50/ligier_js50_06.webp",
+    "img/cars/ligier-js50/ligier_js50_07.webp",
+    "img/cars/ligier-js50/ligier_js50_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/ligier-js50/ligier_js50_01.webp",
+      "source": "https://www.ligiergroup-haendler.de/presse/files/galleries/highquality/js50_elite_lifestyle07.jpg",
+      "author": "© Ligier Group Deutschland",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.ligiergroup-haendler.de/presse/index.php?pg=js50-elite",
+      "note": "JS50; fotografía del material de prensa de la generación actual."
+    },
+    {
+      "path": "/img/cars/ligier-js50/ligier_js50_02.webp",
+      "source": "https://media.ligier.fr/communique-de-presse/ligier-lance-sa-nouvelle-gamme-de-voitures-sans-permis-electriques-ultra-performantes/",
+      "author": "© Ligier Group",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://media.ligier.fr/mediatheque/",
+      "note": "Pruebas de la batería B11 en Noruega."
+    },
+    {
+      "path": "/img/cars/ligier-js50/ligier_js50_03.webp",
+      "source": "https://www.ligiergroup-haendler.de/presse/files/galleries/highquality/js50_elite_lifestyle08.jpg",
+      "author": "© Ligier Group Deutschland",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.ligiergroup-haendler.de/presse/index.php?pg=js50-elite",
+      "note": "JS50; fotografía del material de prensa de la generación actual."
+    },
+    {
+      "path": "/img/cars/ligier-js50/ligier_js50_04.webp",
+      "source": "https://www.ligiergroup-haendler.de/presse/files/galleries/highquality/js50_elite_interieur02.jpg",
+      "author": "© Ligier Group Deutschland",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.ligiergroup-haendler.de/presse/index.php?pg=js50-elite",
+      "note": "JS50; fotografía del material de prensa de la generación actual."
+    },
+    {
+      "path": "/img/cars/ligier-js50/ligier_js50_05.webp",
+      "source": "https://www.ligiergroup-haendler.de/presse/files/galleries/highquality/js50_elite_interieur01.jpg",
+      "author": "© Ligier Group Deutschland",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.ligiergroup-haendler.de/presse/index.php?pg=js50-elite",
+      "note": "JS50; fotografía del material de prensa de la generación actual."
+    },
+    {
+      "path": "/img/cars/ligier-js50/ligier_js50_06.webp",
+      "source": "https://www.ligiergroup-haendler.de/presse/files/galleries/highquality/js50_select_lifestyle02.jpg",
+      "author": "© Ligier Group Deutschland",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.ligiergroup-haendler.de/presse/index.php?pg=js50-select",
+      "note": "JS50; fotografía del material de prensa de la generación actual."
+    },
+    {
+      "path": "/img/cars/ligier-js50/ligier_js50_07.webp",
+      "source": "https://www.ligiergroup-haendler.de/presse/files/galleries/highquality/js50_elite_interieur03.jpg",
+      "author": "© Ligier Group Deutschland",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.ligiergroup-haendler.de/presse/index.php?pg=js50-elite",
+      "note": "Detalle de las llantas del acabado Elite."
+    },
+    {
+      "path": "/img/cars/ligier-js50/ligier_js50_08.webp",
+      "source": "https://www.ligiergroup-haendler.de/presse/files/galleries/highquality/js50_select_lifestyle04.jpg",
+      "author": "© Ligier Group Deutschland",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.ligiergroup-haendler.de/presse/index.php?pg=js50-select",
+      "note": "JS50; fotografía del material de prensa de la generación actual."
+    }
+  ],
+  "photoSources": [
+    "https://media.ligier.fr/mediatheque/",
+    "https://media.ligier.fr/communique-de-presse/ligier-lance-sa-nouvelle-gamme-de-voitures-sans-permis-electriques-ultra-performantes/",
+    "https://www.ligiergroup-haendler.de/presse/index.php?pg=js50-select",
+    "https://www.ligiergroup-haendler.de/presse/index.php?pg=js50-elite"
+  ],
+  "videos": [
+    {
+      "title": "Ligier JS50 eléctrico — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Ligier+JS50+el%C3%A9ctrico",
+      "thumb": "img/cars/ligier-js50/ligier_js50_01.webp"
+    },
+    {
+      "title": "Electricos.eu en Instagram",
+      "url": "https://www.instagram.com/electricos.eu/"
+    },
+    {
+      "title": "Electricos.eu en TikTok",
+      "url": "https://www.tiktok.com/@electricoseu"
+    }
+  ]
+}
 ];
