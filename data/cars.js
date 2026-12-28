@@ -63007,7 +63007,8 @@ const carsData = [
       "weightKg": 1312,
       "trunk": 326,
       "frunkText": "No",
-      "charging": "75 kW CC / 6,6 kW CA"
+      "charging": "75 kW CC / 6,6 kW CA",
+      "frunk": 0
     }
   ],
   "brandUrl": "https://www.dongfeng-auto.es/modelos/dongfeng-box",
@@ -63041,6 +63042,18 @@ const carsData = [
       "title": "Dongfeng BOX: presentación y pruebas",
       "url": "https://www.youtube.com/results?search_query=Dongfeng+BOX+prueba",
       "thumb": "img/cars/dongfeng-box/dongfeng_box_01.webp"
+    },
+    {
+      "title": "electricos.eu en YouTube",
+      "url": "https://www.youtube.com/@electricoseu"
+    },
+    {
+      "title": "electricos.eu en Instagram",
+      "url": "https://www.instagram.com/electricos.eu/"
+    },
+    {
+      "title": "electricos.eu en TikTok",
+      "url": "https://www.tiktok.com/@electricoseu"
     }
   ],
   "photoCredits": [
@@ -63109,19 +63122,18 @@ const carsData = [
       "note": "Exterior en carretera · fotografía dongfeng-box-44748-1743785905_11.jpg"
     }
   ],
-  "socialLinks": [
-    {
-      "title": "electricos.eu en YouTube",
-      "url": "https://www.youtube.com/@electricoseu"
-    },
-    {
-      "title": "electricos.eu en Instagram",
-      "url": "https://www.instagram.com/electricos.eu/"
-    },
-    {
-      "title": "electricos.eu en TikTok",
-      "url": "https://www.tiktok.com/@electricoseu"
-    }
+  "slug": "dongfeng-box",
+  "countryOrigin": "China",
+  "automotiveGroup": "Dongfeng Motor Corporation",
+  "frunk": 0,
+  "seatsText": "5",
+  "colorSources": [
+    "https://caetano.es/dongfeng/coches-nuevos/box/",
+    "https://dongfengalmeria.com/box.html"
+  ],
+  "photoSources": [
+    "https://www.motor.es/dongfeng/box/fotos/dongfeng-box-my2025-492",
+    "https://www.motor.es/dongfeng/box/fotos/dongfeng-box-my2025-492/2"
   ]
 }
 ];
