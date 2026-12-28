@@ -60978,5 +60978,225 @@ const carsData = [
         "thumb": "img/cars/maxus-edeliver-3/maxus_edeliver_3_01.webp"
       }
     ]
+  },
+  {
+    "id": 261,
+    "brand": "Maxus",
+    "model": "T90 EV",
+    "slug": "maxus-t90-ev",
+    "type": "Pick-up",
+    "launchYear": 2023,
+    "brandInfo": {
+      "logo": "img/brands/maxus.png",
+      "group": "SAIC Motor",
+      "relation": "MG, Roewe e IM Motors",
+      "note": "Marca china de vehículos comerciales de SAIC, fundada en 2011; heredera de la histórica firma británica LDV."
+    },
+    "countryOrigin": "China",
+    "automotiveGroup": "SAIC Motor",
+    "priceMin": 65150,
+    "priceMax": 65150,
+    "priceText": "65.150 € (ref. PVP)",
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP de referencia al contado, IVA incluido, antes de descuentos.",
+      "source": "https://www.carstoregrup.com/vehiculos-comerciales/"
+    },
+    "rangeText": "330 km",
+    "minRangeVal": 330,
+    "maxRangeVal": 330,
+    "batteryText": "88,55 kWh",
+    "batteryType": "LFP",
+    "powerText": "177 CV (130 kW)",
+    "trunk": null,
+    "trunkText": "Caja abierta",
+    "cargoVolumeLitres": "Caja abierta",
+    "cargoLengthMm": 1485,
+    "payloadKgMax": 1000,
+    "frunkText": "No dispone",
+    "seats": 5,
+    "acceleration": "No publicada",
+    "dimensions": "5,365 × 1,900 × 1,809 m",
+    "charging": "105 kW CC · 11 kW CA",
+    "weightText": "2.300 kg",
+    "weightKg": 2300,
+    "description": "El Maxus T90 EV es un pick-up eléctrico de doble cabina con cinco plazas y tracción trasera. Su batería LFP de 88,55 kWh le permite homologar 330 km WLTP. La caja abierta de 1.485 × 1.510 × 530 mm admite una carga útil de 1.000 kg; es una alternativa de orientación profesional al eTerron 9 de tracción integral.",
+    "highlights": [
+      "1.000 kg de carga útil y 1.000 kg de remolque con freno.",
+      "Batería LFP y 330 km de autonomía WLTP.",
+      "Doble cabina con cinco plazas y pantalla de 10,25 pulgadas.",
+      "Garantía de batería de 8 años / 200.000 km."
+    ],
+    "considerations": [
+      "Tracción trasera, no integral.",
+      "Altura libre de 187 mm y 5,37 metros de longitud.",
+      "Caja de carga abierta, sin maletero cerrado."
+    ],
+    "idealFor": [
+      "Profesionales",
+      "Servicios",
+      "Uso rural",
+      "Ocio"
+    ],
+    "chargingInfo": {
+      "dcMax": "105 kW",
+      "acMax": "11 kW",
+      "fastChargeText": "20–80 % en 45 min",
+      "connector": "CCS2"
+    },
+    "warranty": {
+      "vehicle": "3 años / 100.000 km",
+      "battery": "8 años / 200.000 km",
+      "capacity": "Superior al 70 %"
+    },
+    "colors": [
+      {
+        "name": "Blanco",
+        "hex": "#F3F3EF"
+      },
+      {
+        "name": "Azul",
+        "hex": "#174A82"
+      },
+      {
+        "name": "Negro",
+        "hex": "#24272B"
+      },
+      {
+        "name": "Rojo",
+        "hex": "#A82B2D"
+      }
+    ],
+    "colorSources": [
+      "https://news.maxusmotors.ch/en/media/album/0c752e31-c08b-4cb7-88f3-651759047960",
+      "https://www.maxus-automotive.es/themes/maxus-landing/assets/docs/Ficha-Maxus-T90-Abr-23.pdf",
+      "https://commons.wikimedia.org/wiki/File:Maxus_T90_EV_1X7A2511.jpg",
+      "https://www.iaa-transportation.com/en/newsroom/saic-maxus-debuts-at-iaa-transportation-2022"
+    ],
+    "colorPaletteStatus": "observed",
+    "trims": [
+      {
+        "name": "89 kWh 4×2",
+        "price": "65.150 €",
+        "priceValue": 65150,
+        "battery": "88,55 kWh",
+        "batteryType": "LFP",
+        "power": "177 CV (130 kW)",
+        "range": "330 km WLTP",
+        "rangeValue": 330,
+        "accel": "No publicada",
+        "weightText": "2.300 kg",
+        "weightKg": 2300,
+        "cargoVolumeLitres": "Caja abierta",
+        "payloadKg": 1000,
+        "frunkText": "No dispone",
+        "seats": 5,
+        "charging": "105 kW CC / 11 kW CA"
+      }
+    ],
+    "brandUrl": "https://www.maxus-automotive.es/t90-ev",
+    "dataStatus": {
+      "status": "Listado en la gama española y configurador de concesionario. PVP de referencia IVA incluido.",
+      "checkedAt": "28/12/2026"
+    },
+    "sources": [
+      "https://www.maxus-automotive.es/t90-ev",
+      "https://www.maxus-automotive.es/themes/maxus-landing/assets/docs/Ficha-Maxus-T90-Abr-23.pdf",
+      "https://www.carstoregrup.com/vehiculos-comerciales/",
+      "https://news.maxusmotors.ch/le-maxus-t90-ev--un-pick-up-entierement-electrique-pour-la-suisse"
+    ],
+    "technicalNotes": "Ficha ES abril 2023: 88,55 kWh, 105 kW CC 20–80 %/45 min, 11 CA, 2300 kg en vacío, 1000 carga útil y remolque con freno. Web oficial española vigente confirma modelo 330 WLTP, garantía comercial 3a100k/8a200k >70% (catálogo antiguo 5a, sustituida por web vigente). LFP confirmado en prensa oficial suiza, mismo tamaño y motor. PVP recomendado por fabricante en configurador oficial concesionario 65.150 IVA incluido; promoción web 35.600 sin impuestos/transporte excluida. No se publica 0–100 oficial España; no inferir volumen VDA de caja abierta. Galería dos vistas de habitáculo, seis exteriores reales; colores observados o mostrados por fabricante; disponibilidad específica por concesionario.",
+    "images": [
+      "img/cars/maxus-t90-ev/maxus_t90_ev_01.webp",
+      "img/cars/maxus-t90-ev/maxus_t90_ev_02.webp",
+      "img/cars/maxus-t90-ev/maxus_t90_ev_03.webp",
+      "img/cars/maxus-t90-ev/maxus_t90_ev_04.webp",
+      "img/cars/maxus-t90-ev/maxus_t90_ev_05.webp",
+      "img/cars/maxus-t90-ev/maxus_t90_ev_06.webp",
+      "img/cars/maxus-t90-ev/maxus_t90_ev_07.webp",
+      "img/cars/maxus-t90-ev/maxus_t90_ev_08.webp"
+    ],
+    "photoCredits": [
+      {
+        "path": "/img/cars/maxus-t90-ev/maxus_t90_ev_01.webp",
+        "source": "https://news.maxusmotors.ch/en/media/album/0c752e31-c08b-4cb7-88f3-651759047960",
+        "author": "© Maxus Motors Switzerland / Astara",
+        "license": "Material de prensa para uso editorial",
+        "licenseUrl": "https://ucarecdn.com/f324f422-69b4-4b57-b74a-eaa848ab611c~3/archive/zip/Maxus%20T90%20EV%20-%202023.zip",
+        "note": "MAXUS_T90EV_Front.jpg"
+      },
+      {
+        "path": "/img/cars/maxus-t90-ev/maxus_t90_ev_02.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Maxus_T90_EV_1X7A2511.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "note": "Maxus_T90_EV_1X7A2511.jpg"
+      },
+      {
+        "path": "/img/cars/maxus-t90-ev/maxus_t90_ev_03.webp",
+        "source": "https://news.maxusmotors.ch/en/media/album/0c752e31-c08b-4cb7-88f3-651759047960",
+        "author": "© Maxus Motors Switzerland / Astara",
+        "license": "Material de prensa para uso editorial",
+        "licenseUrl": "https://ucarecdn.com/f324f422-69b4-4b57-b74a-eaa848ab611c~3/archive/zip/Maxus%20T90%20EV%20-%202023.zip",
+        "note": "MAXUS_T90EV_Heck.jpg"
+      },
+      {
+        "path": "/img/cars/maxus-t90-ev/maxus_t90_ev_04.webp",
+        "source": "https://news.maxusmotors.ch/en/media/album/0c752e31-c08b-4cb7-88f3-651759047960",
+        "author": "© Maxus Motors Switzerland / Astara",
+        "license": "Material de prensa para uso editorial",
+        "licenseUrl": "https://ucarecdn.com/f324f422-69b4-4b57-b74a-eaa848ab611c~3/archive/zip/Maxus%20T90%20EV%20-%202023.zip",
+        "note": "MAXUS_T90EV_Interior.jpg"
+      },
+      {
+        "path": "/img/cars/maxus-t90-ev/maxus_t90_ev_05.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Maxus_T90_EV_Auto_Zuerich_2023_1X7A1396.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "note": "Maxus_T90_EV_Auto_Zuerich_2023_1X7A1396.jpg"
+      },
+      {
+        "path": "/img/cars/maxus-t90-ev/maxus_t90_ev_06.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Maxus_T90_EV_1X7A2514.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "note": "Maxus_T90_EV_1X7A2514.jpg"
+      },
+      {
+        "path": "/img/cars/maxus-t90-ev/maxus_t90_ev_07.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:2023_SAIC_Maxus_T90_EV.jpg",
+        "author": "User3204",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "note": "2023_SAIC_Maxus_T90_EV.jpg (unidad de exposición en otro mercado)"
+      },
+      {
+        "path": "/img/cars/maxus-t90-ev/maxus_t90_ev_08.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Maxus_T90_EV_Auto_Zuerich_2023_1X7A1039.jpg",
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "note": "Maxus_T90_EV_Auto_Zuerich_2023_1X7A1039.jpg"
+      }
+    ],
+    "photoSources": [
+      "https://news.maxusmotors.ch/en/media/album/0c752e31-c08b-4cb7-88f3-651759047960",
+      "https://commons.wikimedia.org/wiki/File:Maxus_T90_EV_1X7A2511.jpg",
+      "https://commons.wikimedia.org/wiki/File:Maxus_T90_EV_Auto_Zuerich_2023_1X7A1396.jpg",
+      "https://commons.wikimedia.org/wiki/File:Maxus_T90_EV_1X7A2514.jpg",
+      "https://commons.wikimedia.org/wiki/File:2023_SAIC_Maxus_T90_EV.jpg",
+      "https://commons.wikimedia.org/wiki/File:Maxus_T90_EV_Auto_Zuerich_2023_1X7A1039.jpg"
+    ],
+    "videos": [
+      {
+        "title": "Maxus T90 EV — vídeos y pruebas",
+        "url": "https://www.youtube.com/results?search_query=Maxus+T90+EV+prueba",
+        "thumb": "img/cars/maxus-t90-ev/maxus_t90_ev_01.webp"
+      }
+    ]
   }
 ];
