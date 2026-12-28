@@ -61198,5 +61198,323 @@ const carsData = [
         "thumb": "img/cars/maxus-t90-ev/maxus_t90_ev_01.webp"
       }
     ]
+  },
+  {
+    "id": 262,
+    "brand": "Mercedes-Benz",
+    "model": "eVito Furgón",
+    "slug": "mercedes-evito-furgon",
+    "type": "Furgoneta de carga",
+    "launchYear": 2024,
+    "brandInfo": {
+      "logo": "img/brands/mercedes-benz.svg",
+      "group": "Mercedes-Benz Group",
+      "relation": "Marca del grupo",
+      "note": "Mercedes-Benz es una marca alemana de Mercedes-Benz Group."
+    },
+    "countryOrigin": "Alemania",
+    "automotiveGroup": "Mercedes-Benz Group",
+    "priceMin": 68278,
+    "priceMax": 75229,
+    "priceText": "68.278–75.229 € (ref. PVP)",
+    "priceInfo": {
+      "includesVat": true,
+      "includesAid": false,
+      "note": "PVP de referencia IVA incluido, antes de descuentos, ayudas y financiación."
+    },
+    "rangeText": "304–474 km WLTP",
+    "minRangeVal": 304,
+    "maxRangeVal": 474,
+    "batteryText": "66–100 kWh",
+    "batteryType": "NMC",
+    "powerText": "116–204 CV",
+    "trunk": 6600,
+    "trunkText": "6.000–6.600 L",
+    "cargoVolumeLitres": 6600,
+    "payloadKgMax": 882,
+    "frunkText": "No dispone",
+    "seats": 2,
+    "seatsText": "2 (3 opc.)",
+    "acceleration": "No publicada",
+    "dimensions": "5,140–5,370 × 1,928 × 1,941 m",
+    "charging": "80–110 kW CC (opc.) · 11 kW CA",
+    "weightText": "2.318–2.518 kg",
+    "weightKg": 2318,
+    "description": "La Mercedes-Benz eVito Furgón es una furgoneta eléctrica de tamaño medio orientada a profesionales, reparto y servicios. La gama ofrece dos longitudes, tres combinaciones de batería y motor y un volumen de carga de 6.000 a 6.600 litros. La variante 119 de 116 CV con batería grande prioriza la autonomía y la 129 ofrece 204 CV.",
+    "highlights": [
+      "474 km WLTP en la versión 119 Larga.",
+      "Hasta 6.600 L de volumen sin que la batería ocupe espacio de carga.",
+      "Cabina actualizada con MBUX de 10,25 pulgadas.",
+      "Hasta 110 kW de carga rápida opcional en las versiones de batería grande."
+    ],
+    "considerations": [
+      "La batería grande reduce la carga útil disponible.",
+      "La carga rápida de mayor potencia es opcional.",
+      "Dos plazas de serie; tercera plaza opcional."
+    ],
+    "idealFor": [
+      "Reparto",
+      "Servicios profesionales",
+      "Flotas",
+      "Distribución regional"
+    ],
+    "chargingInfo": {
+      "dcMax": "80–110 kW (opc.)",
+      "acMax": "11 kW",
+      "fastChargeText": "10–80 % en 35–40 min (opc.)",
+      "connector": "CCS2"
+    },
+    "warranty": {
+      "vehicle": "3 años / kilometraje ilimitado",
+      "battery": "8 años / 160.000 km",
+      "capacity": "70 % mínimo"
+    },
+    "colors": [
+      {
+        "name": "Azul Vintage",
+        "hex": "#729EB8"
+      },
+      {
+        "name": "Gris Alpino",
+        "hex": "#C6C9C8"
+      }
+    ],
+    "colorSources": [
+      "https://media.mercedes-benz.it/piu-premium-per-il-business-i-nuovi-veicoli-mercedes-benz-di-medie-e-grandi-dimensioni/"
+    ],
+    "colorPaletteStatus": "observed",
+    "trims": [
+      {
+        "name": "112 Furgón Larga",
+        "price": "68.278 €",
+        "priceValue": 68278,
+        "battery": "66 kWh",
+        "batteryType": "NMC",
+        "power": "116 CV (85 kW)",
+        "range": "305 km WLTP",
+        "rangeValue": 305,
+        "accel": "No publicada",
+        "weightKg": 2318,
+        "weightText": "2.318 kg",
+        "cargoVolumeLitres": "6.000 L",
+        "trunk": 6000,
+        "trunkText": "6.000 L",
+        "payloadKg": 882,
+        "seats": 2,
+        "seatsText": "2 (3 opc.)",
+        "dimensions": "5,140 × 1,928 × 1,941 m",
+        "charging": "80 kW CC (opc.) / 11 kW CA"
+      },
+      {
+        "name": "112 Furgón Extralarga",
+        "price": "69.147 €",
+        "priceValue": 69147,
+        "battery": "66 kWh",
+        "batteryType": "NMC",
+        "power": "116 CV (85 kW)",
+        "range": "304 km WLTP",
+        "rangeValue": 304,
+        "accel": "No publicada",
+        "weightKg": 2350,
+        "weightText": "2.350 kg",
+        "cargoVolumeLitres": "6.600 L",
+        "trunk": 6600,
+        "trunkText": "6.600 L",
+        "payloadKg": 850,
+        "seats": 2,
+        "seatsText": "2 (3 opc.)",
+        "dimensions": "5,370 × 1,928 × 1,941 m",
+        "charging": "80 kW CC (opc.) / 11 kW CA"
+      },
+      {
+        "name": "119 Furgón Larga",
+        "price": "71.426 €",
+        "priceValue": 71426,
+        "battery": "100 kWh",
+        "batteryType": "NMC",
+        "power": "116 CV (85 kW)",
+        "range": "474 km WLTP",
+        "rangeValue": 474,
+        "accel": "No publicada",
+        "weightKg": 2486,
+        "weightText": "2.486 kg",
+        "cargoVolumeLitres": "6.000 L",
+        "trunk": 6000,
+        "trunkText": "6.000 L",
+        "payloadKg": 714,
+        "seats": 2,
+        "seatsText": "2 (3 opc.)",
+        "dimensions": "5,140 × 1,928 × 1,941 m",
+        "charging": "110 kW CC (opc.) / 11 kW CA"
+      },
+      {
+        "name": "119 Furgón Extralarga",
+        "price": "72.294 €",
+        "priceValue": 72294,
+        "battery": "100 kWh",
+        "batteryType": "NMC",
+        "power": "116 CV (85 kW)",
+        "range": "472 km WLTP",
+        "rangeValue": 472,
+        "accel": "No publicada",
+        "weightKg": 2518,
+        "weightText": "2.518 kg",
+        "cargoVolumeLitres": "6.600 L",
+        "trunk": 6600,
+        "trunkText": "6.600 L",
+        "payloadKg": 682,
+        "seats": 2,
+        "seatsText": "2 (3 opc.)",
+        "dimensions": "5,370 × 1,928 × 1,941 m",
+        "charging": "110 kW CC (opc.) / 11 kW CA"
+      },
+      {
+        "name": "129 Furgón Larga",
+        "price": "74.361 €",
+        "priceValue": 74361,
+        "battery": "100 kWh",
+        "batteryType": "NMC",
+        "power": "204 CV (150 kW)",
+        "range": "382 km WLTP",
+        "rangeValue": 382,
+        "accel": "No publicada",
+        "weightKg": 2486,
+        "weightText": "2.486 kg",
+        "cargoVolumeLitres": "6.000 L",
+        "trunk": 6000,
+        "trunkText": "6.000 L",
+        "payloadKg": 714,
+        "seats": 2,
+        "seatsText": "2 (3 opc.)",
+        "dimensions": "5,140 × 1,928 × 1,941 m",
+        "charging": "110 kW CC (opc.) / 11 kW CA"
+      },
+      {
+        "name": "129 Furgón Extralarga",
+        "price": "75.229 €",
+        "priceValue": 75229,
+        "battery": "100 kWh",
+        "batteryType": "NMC",
+        "power": "204 CV (150 kW)",
+        "range": "380 km WLTP",
+        "rangeValue": 380,
+        "accel": "No publicada",
+        "weightKg": 2518,
+        "weightText": "2.518 kg",
+        "cargoVolumeLitres": "6.600 L",
+        "trunk": 6600,
+        "trunkText": "6.600 L",
+        "payloadKg": 682,
+        "seats": 2,
+        "seatsText": "2 (3 opc.)",
+        "dimensions": "5,370 × 1,928 × 1,941 m",
+        "charging": "110 kW CC (opc.) / 11 kW CA"
+      }
+    ],
+    "brandUrl": "https://www.mercedes-benz.es/vans/models/evito/panel-van/overview.html",
+    "dataStatus": {
+      "status": "Gama a la venta en España. PVP de referencia con IVA.",
+      "checkedAt": "28/12/2026"
+    },
+    "sources": [
+      "https://www.mercedes-benz.es/vans/models/evito/panel-van/overview.html",
+      "https://www.carwow.es/mercedes/e-vito-furgon/ofertas",
+      "https://www.carwow.es/mercedes/e-vito-furgon/caracteristicas-tecnicas",
+      "https://autovidal.es/vehiculos-comerciales/mercedes-benz/?engineType=el%C3%A9ctrico",
+      "https://media.mercedes-benz.com/en/article/1a427ca8-b92f-47df-84ea-18738ab6c898",
+      "https://www.mercedes-benz.de/vans/models/evito/panel-van/overview.html",
+      "https://www.mercedes-benz.es/vans/models/sprinter.html",
+      "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/vito/447-facelift-2/339602/",
+      "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/vito/447-facelift-2/331929/",
+      "https://insideevs.de/reviews/716042/mercedes-evito-esprinter-test-elektrotransporter/",
+      "https://ev-knowhow.com/elektroautos/mercedes-benz-evito-90-kwh-2026/"
+    ],
+    "technicalNotes": "Seis versiones PVP Carwow ES contrastadas con precio fabricante actual base €67.672,88 más €605 transporte y concesionario oficial €68.277 IVA incluido. Autonomía base 305 km web ES; 304/474/472/382/380 fichas versión España, concesionario oficial confirma extremos 304–474 km. Web ES contiene referencias inconsistentes 62,2/93,3 útiles y 315 km; ficha técnica por versión 66/100 kWh brutos, comunicado fabricante 2025 y web DE 60/90 útiles; publicar bruta para evitar confusión. NMC corroborada ficha de ensayo 60 kWh y base técnica 90 kWh; fabricante solo declara ion-litio. Peso EU de referencia por tamaño/motor de tablas ADAC y tarifa fabricante europea; carga útil calculada sobre MMA 3200 kg, varía con configuración. 50 kW CC de serie, 80/110 opcionales, 35–40 minutos en óptimas condiciones fabricante. Garantía comercial 3 años sin límite (JATO), certificado batería 8/160k confirmado prensa oficial 2025. Colores observados, no catálogo exhaustivo. 8 fotos reales exactas prensa 2024 facelift del mismo modelo, cockpit MBUX.",
+    "images": [
+      "img/cars/mercedes-evito-furgon/mercedes_evito_furgon_01.webp",
+      "img/cars/mercedes-evito-furgon/mercedes_evito_furgon_02.webp",
+      "img/cars/mercedes-evito-furgon/mercedes_evito_furgon_03.webp",
+      "img/cars/mercedes-evito-furgon/mercedes_evito_furgon_04.webp",
+      "img/cars/mercedes-evito-furgon/mercedes_evito_furgon_05.webp",
+      "img/cars/mercedes-evito-furgon/mercedes_evito_furgon_06.webp",
+      "img/cars/mercedes-evito-furgon/mercedes_evito_furgon_07.webp",
+      "img/cars/mercedes-evito-furgon/mercedes_evito_furgon_08.webp"
+    ],
+    "photoCredits": [
+      {
+        "path": "/img/cars/mercedes-evito-furgon/mercedes_evito_furgon_01.webp",
+        "source": "https://media.mercedes-benz.it/asset/855ae5ed-848f-415d-aae9-5271e5fca396/24c0126-006",
+        "author": "© Mercedes-Benz AG / Mercedes-Benz Italia",
+        "license": "Material de prensa para uso editorial",
+        "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+        "note": "24C0126_006"
+      },
+      {
+        "path": "/img/cars/mercedes-evito-furgon/mercedes_evito_furgon_02.webp",
+        "source": "https://media.mercedes-benz.it/asset/6ec91889-024f-4462-a812-6160b74ef493/24c0126-007",
+        "author": "© Mercedes-Benz AG / Mercedes-Benz Italia",
+        "license": "Material de prensa para uso editorial",
+        "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+        "note": "24C0126_007"
+      },
+      {
+        "path": "/img/cars/mercedes-evito-furgon/mercedes_evito_furgon_03.webp",
+        "source": "https://media.mercedes-benz.it/asset/941f733f-cd83-4e7f-998b-058f5435e77d/24c0126-005",
+        "author": "© Mercedes-Benz AG / Mercedes-Benz Italia",
+        "license": "Material de prensa para uso editorial",
+        "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+        "note": "24C0126_005"
+      },
+      {
+        "path": "/img/cars/mercedes-evito-furgon/mercedes_evito_furgon_04.webp",
+        "source": "https://media.mercedes-benz.it/asset/28bc5367-9e79-4d76-831f-1ec616a4de3e/24c0126-013",
+        "author": "© Mercedes-Benz AG / Mercedes-Benz Italia",
+        "license": "Material de prensa para uso editorial",
+        "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+        "note": "24C0126_013"
+      },
+      {
+        "path": "/img/cars/mercedes-evito-furgon/mercedes_evito_furgon_05.webp",
+        "source": "https://media.mercedes-benz.it/asset/38f0c5f1-5120-42c2-8d76-4c3d420f06ff/24c0126-068",
+        "author": "© Mercedes-Benz AG / Mercedes-Benz Italia",
+        "license": "Material de prensa para uso editorial",
+        "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+        "note": "24C0126_068"
+      },
+      {
+        "path": "/img/cars/mercedes-evito-furgon/mercedes_evito_furgon_06.webp",
+        "source": "https://media.mercedes-benz.it/asset/5c9d0c44-3eac-49bc-9be9-02a84877944e/24c0126-067",
+        "author": "© Mercedes-Benz AG / Mercedes-Benz Italia",
+        "license": "Material de prensa para uso editorial",
+        "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+        "note": "24C0126_067"
+      },
+      {
+        "path": "/img/cars/mercedes-evito-furgon/mercedes_evito_furgon_07.webp",
+        "source": "https://media.mercedes-benz.it/asset/9371ce74-75ae-4159-9a37-eb116bc2b466/24c0126-062",
+        "author": "© Mercedes-Benz AG / Mercedes-Benz Italia",
+        "license": "Material de prensa para uso editorial",
+        "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+        "note": "24C0126_062"
+      },
+      {
+        "path": "/img/cars/mercedes-evito-furgon/mercedes_evito_furgon_08.webp",
+        "source": "https://media.mercedes-benz.it/asset/620bc63f-1943-42dd-ae07-b804e89a0f22/24c0126-020",
+        "author": "© Mercedes-Benz AG / Mercedes-Benz Italia",
+        "license": "Material de prensa para uso editorial",
+        "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+        "note": "24C0126_020"
+      }
+    ],
+    "photoSources": [
+      "https://media.mercedes-benz.it/piu-premium-per-il-business-i-nuovi-veicoli-mercedes-benz-di-medie-e-grandi-dimensioni/"
+    ],
+    "videos": [
+      {
+        "title": "Mercedes-Benz eVito Furgón — vídeos y pruebas",
+        "url": "https://www.youtube.com/results?search_query=Mercedes+eVito+Furgon+prueba",
+        "thumb": "img/cars/mercedes-evito-furgon/mercedes_evito_furgon_01.webp"
+      }
+    ]
   }
 ];
