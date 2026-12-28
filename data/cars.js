@@ -62902,5 +62902,226 @@ const carsData = [
       "url": "https://www.tiktok.com/@electricoseu"
     }
   ]
+},
+{
+  "id": 265,
+  "brand": "Dongfeng",
+  "model": "BOX",
+  "type": "Utilitario / Compacto",
+  "launchYear": 2024,
+  "brandInfo": {
+    "logo": "img/brands/dongfeng.svg",
+    "group": "Dongfeng Motor Corporation",
+    "relation": "Marcas Nammi, Voyah y M-Hero; alianzas industriales con Nissan y Stellantis",
+    "note": "Fabricante chino fundado en 1969, con sede en Wuhan."
+  },
+  "priceMin": 27266,
+  "priceMax": 27266,
+  "priceText": "27.266 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de catálogo al contado, IVA incluido, antes de descuentos."
+  },
+  "rangeText": "340 km",
+  "minRangeVal": 340,
+  "maxRangeVal": 340,
+  "batteryText": "42,3 kWh",
+  "batteryType": "LFP",
+  "powerText": "95 CV",
+  "trunk": 326,
+  "trunkText": "326 L",
+  "frunkText": "No",
+  "seats": 5,
+  "acceleration": "10,6 s",
+  "dimensions": "4,030 × 1,810 × 1,570 m",
+  "charging": "75 kW CC · 6,6 kW CA",
+  "weightText": "1.312 kg",
+  "weightKg": 1312,
+  "description": "El Dongfeng BOX es un utilitario eléctrico de cinco plazas comercializado en España desde 2024. Su versión Plus combina un motor delantero de 95 CV, una batería LFP de 42,3 kWh y 340 km WLTP. Con 4,03 metros de longitud, ofrece un habitáculo amplio, puertas sin marco y un maletero de 326 litros.",
+  "highlights": [
+    "Cinco plazas y 2,66 m de distancia entre ejes.",
+    "Batería LFP de 42,3 kWh y 340 km WLTP.",
+    "Cámara de 360°, control de crucero adaptativo y asiento del conductor climatizado.",
+    "Garantía de batería de 10 años sin límite de kilometraje."
+  ],
+  "considerations": [
+    "Carga en corriente alterna de 6,6 kW.",
+    "Una sola motorización y acabado en España.",
+    "Maletero de 326 L; sin maletero delantero."
+  ],
+  "idealFor": [
+    "Ciudad",
+    "Uso diario",
+    "Primer eléctrico"
+  ],
+  "chargingInfo": {
+    "dcMax": "75 kW",
+    "acMax": "6,6 kW",
+    "fastChargeText": "20–80 % en 30 min",
+    "connector": "CCS2"
+  },
+  "warranty": {
+    "vehicle": "7 años / 300.000 km",
+    "battery": "10 años / kilometraje ilimitado",
+    "capacity": "No publicada"
+  },
+  "colors": [
+    {
+      "name": "Blanco",
+      "hex": "#E8E8E4"
+    },
+    {
+      "name": "Azul",
+      "hex": "#82B7D0"
+    },
+    {
+      "name": "Azul con techo blanco",
+      "hex": "#82B7D0"
+    },
+    {
+      "name": "Gris",
+      "hex": "#B5B8BD"
+    },
+    {
+      "name": "Champagne Rosé",
+      "hex": "#D9B6BC"
+    },
+    {
+      "name": "Lila",
+      "hex": "#BAA2CF"
+    }
+  ],
+  "trims": [
+    {
+      "name": "Plus 42,3 kWh",
+      "price": "27.266 €",
+      "priceValue": 27266,
+      "battery": "42,3 kWh",
+      "batteryType": "LFP",
+      "power": "95 CV (70 kW)",
+      "range": "340 km WLTP",
+      "rangeValue": 340,
+      "accel": "10,6 s",
+      "weightText": "1312 kg",
+      "weightKg": 1312,
+      "trunk": 326,
+      "frunkText": "No",
+      "charging": "75 kW CC / 6,6 kW CA"
+    }
+  ],
+  "brandUrl": "https://www.dongfeng-auto.es/modelos/dongfeng-box",
+  "dataStatus": {
+    "status": "PVP catálogo Caetano España diciembre 2026 27.266 € Plus sin ofertas, ayudas ni matrícula; 23.859 € contado actual incluye promoción. Caetano ficha España confirma 340 km WLTP mixto, 42,3 LFP, 20–80% 30min, 6,6 CA, 95 CV, 140 km/h, 5p, 6 colores, 7a300k/10a ilimitado. 43,9 bruto /42,3 útil y 75 CC, 326/945L, medidas km77; 10,6 s y 1312 kg vacío concesionario oficial Auto3000 / JATO; Euro NCAP 1387 kg (+75 kg), consistente con masa con conductor. SoH mínimo no publicado. 8 fotos reales MY2025 prueba española Motor.es, licencia CC BY 4.0 explícita en ambas páginas de galería.",
+    "checkedAt": "28/12/2026"
+  },
+  "sources": [
+    "https://caetano.es/dongfeng/precio/",
+    "https://caetano.es/dongfeng/coches-nuevos/box/",
+    "https://www.dongfeng-auto.es/modelos/dongfeng-box",
+    "https://www.km77.com/coches/dongfeng/box/2025/estandar/estandar/box-plus/datos",
+    "https://www.auto3000.es/coches/nuevos/dongfeng/box/berlina-5-puertas/2024/",
+    "https://www.carwow.es/dongfeng/box/caracteristicas-tecnicas",
+    "https://www.euroncap.com/assessments/1175/",
+    "https://www.motor.es/dongfeng/box/fotos/dongfeng-box-my2025-492",
+    "https://www.motor.es/dongfeng/box/fotos/dongfeng-box-my2025-492/2"
+  ],
+  "images": [
+    "img/cars/dongfeng-box/dongfeng_box_01.webp",
+    "img/cars/dongfeng-box/dongfeng_box_02.webp",
+    "img/cars/dongfeng-box/dongfeng_box_03.webp",
+    "img/cars/dongfeng-box/dongfeng_box_04.webp",
+    "img/cars/dongfeng-box/dongfeng_box_05.webp",
+    "img/cars/dongfeng-box/dongfeng_box_06.webp",
+    "img/cars/dongfeng-box/dongfeng_box_07.webp",
+    "img/cars/dongfeng-box/dongfeng_box_08.webp"
+  ],
+  "videos": [
+    {
+      "title": "Dongfeng BOX: presentación y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Dongfeng+BOX+prueba",
+      "thumb": "img/cars/dongfeng-box/dongfeng_box_01.webp"
+    }
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/dongfeng-box/dongfeng_box_01.webp",
+      "source": "https://www.motor.es/dongfeng/box/fotos/dongfeng-box-my2025-492",
+      "author": "Motor.es",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "Tres cuartos delantero · fotografía dongfeng-box-44738-1743785884_1.jpg"
+    },
+    {
+      "path": "/img/cars/dongfeng-box/dongfeng_box_02.webp",
+      "source": "https://www.motor.es/dongfeng/box/fotos/dongfeng-box-my2025-492",
+      "author": "Motor.es",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "Perfil lateral · fotografía dongfeng-box-44740-1743785887_3.jpg"
+    },
+    {
+      "path": "/img/cars/dongfeng-box/dongfeng_box_03.webp",
+      "source": "https://www.motor.es/dongfeng/box/fotos/dongfeng-box-my2025-492",
+      "author": "Motor.es",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "Tres cuartos trasero · fotografía dongfeng-box-44739-1743785885_2.jpg"
+    },
+    {
+      "path": "/img/cars/dongfeng-box/dongfeng_box_04.webp",
+      "source": "https://www.motor.es/dongfeng/box/fotos/dongfeng-box-my2025-492",
+      "author": "Motor.es",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "Salpicadero · fotografía dongfeng-box-44765-1743785942_28.jpg"
+    },
+    {
+      "path": "/img/cars/dongfeng-box/dongfeng_box_05.webp",
+      "source": "https://www.motor.es/dongfeng/box/fotos/dongfeng-box-my2025-492/2",
+      "author": "Motor.es",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "Asientos delanteros · fotografía dongfeng-box-44774-1743785953_37.jpg"
+    },
+    {
+      "path": "/img/cars/dongfeng-box/dongfeng_box_06.webp",
+      "source": "https://www.motor.es/dongfeng/box/fotos/dongfeng-box-my2025-492/2",
+      "author": "Motor.es",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "Segunda fila · fotografía dongfeng-box-44773-1743785952_36.jpg"
+    },
+    {
+      "path": "/img/cars/dongfeng-box/dongfeng_box_07.webp",
+      "source": "https://www.motor.es/dongfeng/box/fotos/dongfeng-box-my2025-492/2",
+      "author": "Motor.es",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "Maletero · fotografía dongfeng-box-44776-1743785955_39.jpg"
+    },
+    {
+      "path": "/img/cars/dongfeng-box/dongfeng_box_08.webp",
+      "source": "https://www.motor.es/dongfeng/box/fotos/dongfeng-box-my2025-492",
+      "author": "Motor.es",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "Exterior en carretera · fotografía dongfeng-box-44748-1743785905_11.jpg"
+    }
+  ],
+  "socialLinks": [
+    {
+      "title": "electricos.eu en YouTube",
+      "url": "https://www.youtube.com/@electricoseu"
+    },
+    {
+      "title": "electricos.eu en Instagram",
+      "url": "https://www.instagram.com/electricos.eu/"
+    },
+    {
+      "title": "electricos.eu en TikTok",
+      "url": "https://www.tiktok.com/@electricoseu"
+    }
+  ]
 }
 ];
