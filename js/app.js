@@ -772,7 +772,7 @@ let currentImageIndexes = {};
                                 <div class="flex-grow">
 
                                     <span class="text-[10px] text-red-600 font-extrabold uppercase tracking-wider">
-                                        YouTube
+                                        ${/instagram\.com/i.test(video.url) ? 'Instagram' : /tiktok\.com/i.test(video.url) ? 'TikTok' : 'YouTube'}
                                     </span>
 
                                     <h4
