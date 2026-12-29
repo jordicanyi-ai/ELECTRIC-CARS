@@ -55,21 +55,39 @@ $('listing-form-title').textContent='Editar anuncio';$('save-listing').textConte
 function resetEditor() {editingListingId=null;$('new-listing').reset();$('listing-form-title').textContent='Crear borrador';$('save-listing').textContent='Guardar borrador';$('cancel-edit').classList.add('hidden');}
 $('cancel-edit').onclick=resetEditor;
 let currentListing=null;
+let photoBusy=false;
+async function savePhotoOrder(rows,listingId){
+ for(let position=0;position<rows.length;position++){
+  const photo=rows[position];if(photo.position===position)continue;
+  const {error}=await db.from('vehicle_photos').update({position}).eq('id',photo.id).eq('listing_id',listingId);
+  if(error)return error;
+ }
+ return null;
+}
+async function withPhotoOperation(action){
+ if(photoBusy||!currentListing)return;
+ photoBusy=true;const listingId=currentListing;
+ $('photo-input').disabled=true;
+ $('photo-grid').querySelectorAll('button').forEach(b=>b.disabled=true);
+ try{await action(listingId);}
+ catch(error){message(error.message||'No se pudo completar la operación.',true);}
+ finally{photoBusy=false;$('photo-input').disabled=false;await renderPhotos();}
+}
 const bucket=db.storage.from('dealer-vehicles');
-async function openPhotos(listingId){currentListing=listingId;$('photo-panel').classList.remove('hidden');$('photo-panel').scrollIntoView({behavior:'smooth'});await renderPhotos();}
+async function openPhotos(listingId){if(photoBusy)return;currentListing=listingId;$('photo-panel').classList.remove('hidden');$('photo-panel').scrollIntoView({behavior:'smooth'});await renderPhotos();}
 async function renderPhotos(){
 if(!currentListing)return;
 const {data,error}=await db.from('vehicle_photos').select('id,storage_path,position').eq('listing_id',currentListing).order('position').order('id');
 const grid=$('photo-grid');grid.replaceChildren();if(error){message(error.message,true);return;}
 $('photo-count').textContent=(data?.length||0)+' de 15 fotografías';
 for(let i=0;i<(data||[]).length;i++){const p=data[i];const card=document.createElement('div');card.className='photo-card';const img=document.createElement('img');img.alt='Foto '+(i+1);const {data:signed,error:signError}=await bucket.createSignedUrl(p.storage_path,120);if(signed?.signedUrl)img.src=signed.signedUrl;else img.alt=signError?.message||'Imagen no disponible';card.append(img);const title=document.createElement('div');title.textContent=i===0?'Principal':'Foto '+(i+1);card.append(title);
-const move=(label,target)=>{const b=document.createElement('button');b.type='button';b.className='secondary';b.textContent=label;b.disabled=target<0||target>=data.length;b.onclick=async()=>{b.disabled=true;const other=data[target];if(!other)return;const temp=1000+i;let res=await db.from('vehicle_photos').update({position:temp}).eq('id',p.id);if(!res.error)res=await db.from('vehicle_photos').update({position:i}).eq('id',other.id);if(!res.error)res=await db.from('vehicle_photos').update({position:target}).eq('id',p.id);message(res.error?res.error.message:'Orden actualizado',!!res.error);await renderPhotos();};card.append(b);};
+const move=(label,target)=>{const b=document.createElement('button');b.type='button';b.className='secondary';b.textContent=label;b.disabled=target<0||target>=data.length;b.onclick=()=>withPhotoOperation(async listingId=>{const ordered=[...data];[ordered[i],ordered[target]]=[ordered[target],ordered[i]];const error=await savePhotoOrder(ordered,listingId);message(error?error.message:'Orden actualizado',!!error);});card.append(b);};
 move('←',i-1);move('→',i+1);
-const del=document.createElement('button');del.type='button';del.textContent='Eliminar';del.onclick=async()=>{if(!confirm('¿Eliminar esta fotografía?'))return;const {error:deleteError}=await bucket.remove([p.storage_path]);if(deleteError){message(deleteError.message,true);return;}const {error:rowError}=await db.from('vehicle_photos').delete().eq('id',p.id);message(rowError?rowError.message:'Foto eliminada',!!rowError);await renderPhotos();};card.append(del);grid.append(card);
+const del=document.createElement('button');del.type='button';del.textContent='Eliminar';del.onclick=()=>{if(photoBusy||!confirm('¿Eliminar esta fotografía?'))return;return withPhotoOperation(async listingId=>{const {error:deleteError}=await bucket.remove([p.storage_path]);if(deleteError){message(deleteError.message,true);return;}const {error:rowError}=await db.from('vehicle_photos').delete().eq('id',p.id).eq('listing_id',listingId);if(rowError){message(rowError.message,true);return;}const error=await savePhotoOrder(data.filter(photo=>photo.id!==p.id),listingId);message(error?error.message:'Foto eliminada',!!error);});};card.append(del);grid.append(card);
 }}
-$('close-photos').onclick=()=>{$('photo-panel').classList.add('hidden');currentListing=null;};
-$('photo-input').onchange=async e=>{const files=Array.from(e.target.files||[]);e.target.value='';if(!currentListing||!files.length)return;const {count,error:countError}=await db.from('vehicle_photos').select('id',{count:'exact',head:true}).eq('listing_id',currentListing);if(countError){message(countError.message,true);return;}if((count||0)+files.length>15){message('Máximo 15 fotos por anuncio.',true);return;}
-let position=count||0;for(const file of files){if(!['image/jpeg','image/png','image/webp'].includes(file.type)||file.size>8388608){message('Archivo no válido o superior a 8 MB: '+file.name,true);continue;}const ext=file.type==='image/jpeg'?'jpg':file.type==='image/png'?'png':'webp';const path=dealerId+'/'+currentListing+'/'+crypto.randomUUID()+'.'+ext;const {error:uploadError}=await bucket.upload(path,file,{contentType:file.type,upsert:false});if(uploadError){message('Error subiendo '+file.name+': '+uploadError.message,true);continue;}const {error:rowError}=await db.from('vehicle_photos').insert({listing_id:currentListing,storage_path:path,position});if(rowError){await bucket.remove([path]);message(rowError.message,true);}else position++;}await renderPhotos();};
+$('close-photos').onclick=()=>{if(photoBusy)return;$('photo-panel').classList.add('hidden');currentListing=null;};
+$('photo-input').onchange=e=>{const files=Array.from(e.target.files||[]);e.target.value='';if(!currentListing||!files.length||photoBusy)return;return withPhotoOperation(async listingId=>{const {data:existing,error:countError}=await db.from('vehicle_photos').select('id,position').eq('listing_id',listingId).order('position').order('id');if(countError){message(countError.message,true);return;}if((existing||[]).length+files.length>15){message('Máximo 15 fotos por anuncio.',true);return;}const normalized=await savePhotoOrder(existing||[],listingId);if(normalized){message(normalized.message,true);return;}
+let position=(existing||[]).length;for(const file of files){if(!['image/jpeg','image/png','image/webp'].includes(file.type)||file.size>8388608){message('Archivo no válido o superior a 8 MB: '+file.name,true);continue;}const ext=file.type==='image/jpeg'?'jpg':file.type==='image/png'?'png':'webp';const path=dealerId+'/'+listingId+'/'+crypto.randomUUID()+'.'+ext;const {error:uploadError}=await bucket.upload(path,file,{contentType:file.type,upsert:false});if(uploadError){message('Error subiendo '+file.name+': '+uploadError.message,true);continue;}const {error:rowError}=await db.from('vehicle_photos').insert({listing_id:listingId,storage_path:path,position});if(rowError){await bucket.remove([path]);message(rowError.message,true);}else position++;}});};
 
 $('login').addEventListener('submit',async e=>{e.preventDefault();$('login-message').textContent='Comprobando acceso…';const {error}=await db.auth.signInWithPassword({email:$('email').value.trim(),password:$('password').value});$('password').value='';if(error){$('login-message').textContent='No se pudo iniciar sesión: '+error.message;return;}await refresh();});
 $('logout').addEventListener('click',async()=>{await db.auth.signOut();showLoggedOut();$('login-message').textContent='Sesión cerrada.';});
