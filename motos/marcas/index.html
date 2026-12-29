@@ -31,7 +31,7 @@ body{margin:0;background:#f7f9fc;color:#20313d;font-family:"Plus Jakarta Sans",s
 .brands-search{box-sizing:border-box}.brand-card .brand-logo-slot{max-width:100%}
 .brands-nav{display:none}
 @media(max-width:1050px){.brands-nav{display:flex;flex-wrap:wrap;gap:12px 20px;margin-bottom:24px}.brands-nav a{font-size:14px;font-weight:700;color:#235bd5;text-decoration:none}}
-</style></head><body>
+</style><link rel="stylesheet" href="/css/mobile-menu.css?v=20261229-1"></head><body>
 <header class="site-header">
         <div class="site-width header-inner">
             <a href="/" class="site-brand" aria-label="electricos.eu, inicio">
@@ -39,6 +39,7 @@ body{margin:0;background:#f7f9fc;color:#20313d;font-family:"Plus Jakarta Sans",s
                 <span class="brand-wordmark"><span>electricos<span class="brand-suffix">.eu</span></span><span class="brand-tagline">Comparador independiente</span></span>
             </a>
             <nav class="desktop-primary-nav" aria-label="Navegación principal"><a href="/motos/">Catálogo</a><a href="/motos/mercado/">Mercado</a><a href="/motos/ranking/">Ranking</a><a href="/motos/marcas/" aria-current="page">Marcas</a></nav>
+            <details class="mobile-primary-menu"><summary aria-label="Menú principal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menú</span></summary><nav aria-label="Menú principal móvil"><a href="/" onclick="this.closest('details').open=false">Inicio</a><a href="/motos/comparador/" onclick="this.closest('details').open=false">Comparador</a><a href="/motos/mercado/" onclick="this.closest('details').open=false">Mercado</a><a href="/motos/comparador/#ranking" onclick="this.closest('details').open=false">Rankings</a><a href="/motos/marcas/" aria-current="page" onclick="this.closest('details').open=false">Marcas</a><a href="/actualidad/" onclick="this.closest('details').open=false">Actualidad</a><a href="/contacto/" onclick="this.closest('details').open=false">Contacto</a></nav></details>
             <nav class="vehicle-switch" aria-label="Tipo de vehículo"><a href="/marcas/"><i class="fa-solid fa-car-side"></i> Coches</a><a href="/motos/marcas/" class="is-active" aria-current="true"><i class="fa-solid fa-motorcycle"></i> Motos</a><a role="link" aria-disabled="true"><i class="fa-solid fa-bicycle"></i> Bicicletas</a></nav>
             <nav class="header-links" aria-label="Redes y contacto">
                 <a href="mailto:electricos.eu@gmail.com" aria-label="Correo electrónico"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>

@@ -1,0 +1,24 @@
+/* Compact, native mobile navigation. Desktop navigation remains unchanged. */
+.mobile-primary-menu{display:none}
+@media (max-width:1050px){
+  .site-header .desktop-primary-nav{display:none!important}
+  .site-header .mobile-primary-menu{display:block;position:relative;flex:0 0 auto;margin-left:auto;z-index:51}
+  .mobile-primary-menu summary{list-style:none;display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:8px 12px;border:1px solid #d5e0f0;border-radius:12px;background:#f4f7fc;color:#173454;font-size:13px;font-weight:800;cursor:pointer;white-space:nowrap;box-sizing:border-box}
+  .mobile-primary-menu summary::-webkit-details-marker{display:none}
+  .mobile-primary-menu summary::marker{content:""}
+  .mobile-primary-menu summary svg{width:20px;height:20px;flex-shrink:0}
+  .mobile-primary-menu[open] summary{background:#eaf1ff;border-color:#2456cd;color:#2456cd}
+  .mobile-primary-menu summary:focus-visible,.mobile-primary-menu a:focus-visible{outline:2px solid #2456cd;outline-offset:3px}
+  .mobile-primary-menu nav{position:absolute;right:0;top:calc(100% + 8px);width:min(270px,calc(100vw - 32px));max-height:calc(100dvh - 100px);overflow-y:auto;display:flex;flex-direction:column;gap:2px;padding:7px;border:1px solid #d6e0ed;border-radius:15px;box-shadow:0 12px 30px #152d4729;background:#fff;box-sizing:border-box}
+  .mobile-primary-menu:not([open]) nav{display:none}
+  .mobile-primary-menu nav a{display:flex;align-items:center;min-height:44px;box-sizing:border-box;padding:9px 13px;border-radius:9px;text-decoration:none;color:#173454;font-weight:750;font-size:15px;white-space:normal}
+  .mobile-primary-menu nav a:hover,.mobile-primary-menu nav a[aria-current="page"]{background:#edf3ff;color:#2456cd}
+}
+@media (max-width:760px){
+  .site-header .header-inner{flex-wrap:wrap;gap:8px}
+  .site-header .header-inner>.vehicle-switch{order:3;flex:0 0 100%;width:100%;margin:4px 0 0}
+  .site-header .header-inner>.vehicle-switch a{flex:1}
+  .site-header .header-inner>.header-links{display:none}
+  .site-header .header-inner>.mobile-primary-menu{order:1}
+}
+@media (max-width:340px){.mobile-primary-menu summary{padding:7px 9px;gap:4px}}
