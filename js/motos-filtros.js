@@ -512,23 +512,8 @@ const modal=document.getElementById('modal-content');modal.innerHTML=`
 
                             <div>
 
-                                <div class="flex items-center gap-2">
-
-                                    <i class="fa-solid fa-shield-halved text-blue-600"></i>
-
-                                    <strong class="text-sm">
-                                        Estado de los datos
-                                    </strong>
-
-                                </div>
-
-                                <p class="text-xs text-slate-500 mt-2">
-
-                                    ${car.dataStatus.status} ·
-                                    Última comprobación:
-                                    ${car.dataStatus.checkedAt}
-
-                                </p>
+                                ${m.checkedAt ? `<p class="text-xs text-slate-500">Última comprobación: ${m.checkedAt}</p>` : ''}
+                                ${typeof m.publicNote === 'string' && m.publicNote.length <= 120 && m.publicNote.trim() ? `<p class="text-xs text-slate-500 mt-1">${m.publicNote.trim().replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[ch])}</p>` : ''}
                                 ${Array.isArray(m.photoCredits) && m.photoCredits.length ? '<p class="mt-2 text-xs text-slate-400"><a href="/creditos-fotograficos/" target="_blank" rel="noopener noreferrer" class="hover:underline">Créditos de imágenes</a></p>' : ''}
 
                             </div>

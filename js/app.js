@@ -611,6 +611,39 @@ let currentImageIndexes = {};
             if (target) target.scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
         }
 
+        // Only a brief, buyer-relevant note belongs in the public footer.
+        // dataStatus.status and technical sources are internal research, never display them.
+        const carPublicFooterNotes = Object.freeze({
+            "18": "Modelo sustituido por el ATTO 3 EVO. Consultar stock.",
+            "23": "Descatalogado en España. Precio histórico.",
+            "24": "Descatalogado en España. Precio histórico.",
+            "43": "Homologación pendiente. Entregas previstas en 2027.",
+            "65": "Autonomías provisionales según versión.",
+            "67": "Versión eléctrica no disponible en España.",
+            "68": "Llegada a Europa prevista para el segundo semestre de 2027.",
+            "69": "Llegada a Europa prevista para el segundo semestre de 2027.",
+            "93": "Consultar disponibilidad y precio de las unidades en stock.",
+            "94": "Consultar disponibilidad y precio de las unidades en stock.",
+            "107": "No configurable actualmente; consultar unidades en stock.",
+            "135": "Autonomía pendiente de homologación.",
+            "136": "Autonomía pendiente de homologación.",
+            "138": "Autonomía WLTP y precio definitivo en España por confirmar.",
+            "159": "Autonomía pendiente de homologación definitiva.",
+            "169": "En preventa; entregas previstas en 2027.",
+            "175": "Disponibilidad y precio final según concesionario.",
+            "176": "Disponibilidad y precio final según concesionario.",
+            "234": "Autonomía pendiente de homologación.",
+            "246": "Pedidos abiertos; entregas previstas en 2027.",
+            "247": "Pedidos abiertos; entregas previstas en 2027.",
+            "253": "Autonomía pendiente de homologación.",
+            "258": "Consultar disponibilidad de pedidos y entregas.",
+            "264": "Autonomía y garantía de la batería de 6 kWh por confirmar."
+        });
+        function carFooterNote(car) {
+            const note = car.dataStatus?.publicNote ?? carPublicFooterNotes[car.id] ?? '';
+            return typeof note === 'string' && note.length <= 120 ? note.trim().replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[ch]) : '';
+        }
+
         function openCarModal(carId) {
 
             const car = carsData.find(c => c.id === carId);
@@ -1328,23 +1361,8 @@ let currentImageIndexes = {};
 
                             <div>
 
-                                <div class="flex items-center gap-2">
-
-                                    <i class="fa-solid fa-shield-halved text-blue-600"></i>
-
-                                    <strong class="text-sm">
-                                        Estado de los datos
-                                    </strong>
-
-                                </div>
-
-                                <p class="text-xs text-slate-500 mt-2">
-
-                                    ${car.dataStatus.status} ·
-                                    Última comprobación:
-                                    ${car.dataStatus.checkedAt}
-
-                                </p>
+                                ${car.dataStatus?.checkedAt ? `<p class="text-xs text-slate-500">Última comprobación: ${car.dataStatus.checkedAt}</p>` : ''}
+                                ${carFooterNote(car) ? `<p class="text-xs text-slate-500 mt-1">${carFooterNote(car)}</p>` : ''}
                                 ${Array.isArray(car.photoCredits) && car.photoCredits.length ? '<p class="text-xs text-slate-500 mt-2"><a class="underline" href="/creditos-fotograficos/">Créditos de imágenes</a></p>' : ''}
 
                             </div>
