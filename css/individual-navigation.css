@@ -1,0 +1,8 @@
+/* Common header and verification line for individual model pages. */
+.individual-site-header .desktop-primary-nav{display:inline}
+.individual-verification{margin:18px 0 4px;color:#607186;font-size:13px;line-height:1.55;text-align:left}
+@media(max-width:1050px){
+ .individual-site-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px;text-align:left}
+ .individual-site-header>a{min-width:0;text-decoration:none}
+ .individual-site-header .mobile-primary-menu nav{text-align:left}
+}
