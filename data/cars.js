@@ -63958,7 +63958,7 @@ const carsData = [
     "img/cars/cupra-tavascan/cupra-tavascan_01.webp",
     "img/cars/cupra-tavascan/cupra-tavascan_02.webp",
     "img/cars/cupra-tavascan/cupra-tavascan_03.webp",
-    "img/cars/cupra-tavascan/cupra-tavascan_04.webp",
+    "img/cars/cupra-tavascan/cupra-tavascan_04.webp?v=20261230",
     "img/cars/cupra-tavascan/cupra-tavascan_05.webp",
     "img/cars/cupra-tavascan/cupra-tavascan_06.webp",
     "img/cars/cupra-tavascan/cupra-tavascan_07.webp",
@@ -63997,7 +63997,7 @@ const carsData = [
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
     {
-      "path": "/img/cars/cupra-tavascan/cupra-tavascan_04.webp",
+      "path": "/img/cars/cupra-tavascan/cupra-tavascan_04.webp?v=20261230",
       "author": "CUPRA Communications",
       "source": "https://via.tt.se/files/3235528/4305627/308564/sv",
       "license": "Material de prensa · uso editorial",
@@ -64438,5 +64438,341 @@ const carsData = [
     "availability": "119 116 CV actualmente solo según unidades existentes, WLTP específico no publicado; excluir de rankings autonomía."
   },
   "buyerNote": "El 119 de 116 CV está sujeto a existencias; autonomía no publicada."
+},
+{
+  "brand": "Polestar",
+  "model": "2",
+  "slug": "polestar-2",
+  "discontinued": true,
+  "type": "Berlina",
+  "launchYear": 2020,
+  "seats": 5,
+  "priceMin": 48200,
+  "priceMax": 64450,
+  "priceText": "48.200–64.450 € (histórico)",
+  "rangeText": "554–659 km WLTP",
+  "minRangeVal": 554,
+  "maxRangeVal": 659,
+  "batteryText": "70–82 kWh brutos",
+  "batteryType": "NMC",
+  "powerText": "272–476 CV (200–350 kW)",
+  "trunk": 407,
+  "trunkText": "407 L / 1.097 L con asientos abatidos",
+  "frunkText": "41 L",
+  "weightKg": 1949,
+  "weightText": "1.949–2.185 kg",
+  "acceleration": "4,2–6,4 s",
+  "dimensions": "4,606 × 1,859 × 1,479 m",
+  "charging": "180–205 kW CC · 11 kW CA",
+  "description": "El Polestar 2 fue el primer modelo 100 % eléctrico de la marca sueca. Esta berlina fastback de cinco puertas recibió una profunda actualización en 2023, con tracción trasera en las versiones de un motor y mejoras en autonomía y recarga. Su última gama MY2027 alcanzó 659 km WLTP y 476 CV en la variante Performance. La producción de esta generación terminó en septiembre de 2026.",
+  "highlights": [
+    "Autonomía de 659 km WLTP en Long range Single motor.",
+    "Portón trasero, 407 L de maletero y 41 L delante.",
+    "Android Automotive con servicios Google integrados.",
+    "Remolque con freno de 1.500 kg."
+  ],
+  "considerations": [
+    "La primera generación está descatalogada y no tiene stock oficial nuevo verificable en España.",
+    "La consola central y el túnel de transmisión reducen el espacio para el quinto ocupante.",
+    "Las versiones Performance cuentan con suspensión ajustable y menor autonomía."
+  ],
+  "idealFor": [
+    "Viajes por carretera",
+    "Uso diario y familiar",
+    "Conducción deportiva"
+  ],
+  "trims": [
+    {
+      "name": "Standard range Single motor",
+      "price": "48.200 €",
+      "priceValue": 48200,
+      "battery": "70 kWh brutos",
+      "batteryType": "NMC",
+      "power": "200 kW (272 CV)",
+      "range": "554 km WLTP",
+      "rangeValue": 554,
+      "weightKg": 1949,
+      "weightText": "Desde 1.949 kg",
+      "accel": "6,4 s",
+      "charging": "180 kW CC / 11 kW CA · 10–80 % en 26 min",
+      "trunk": 407,
+      "frunkText": "41 L",
+      "traction": "Trasera",
+      "seats": 5,
+      "torque": "490 Nm",
+      "source": "https://www.motor.es/polestar/2/"
+    },
+    {
+      "name": "Standard range Single motor Prime",
+      "price": "52.500 €",
+      "priceValue": 52500,
+      "battery": "70 kWh brutos",
+      "batteryType": "NMC",
+      "power": "200 kW (272 CV)",
+      "range": "554 km WLTP",
+      "rangeValue": 554,
+      "weightKg": 1949,
+      "weightText": "Desde 1.949 kg",
+      "accel": "6,4 s",
+      "charging": "180 kW CC / 11 kW CA · 10–80 % en 26 min",
+      "trunk": 407,
+      "frunkText": "41 L",
+      "traction": "Trasera",
+      "seats": 5,
+      "torque": "490 Nm",
+      "source": "https://www.motor.es/polestar/2/"
+    },
+    {
+      "name": "Long range Single motor",
+      "price": "51.350 €",
+      "priceValue": 51350,
+      "battery": "82 kWh brutos",
+      "batteryType": "NMC",
+      "power": "220 kW (299 CV)",
+      "range": "659 km WLTP",
+      "rangeValue": 659,
+      "weightKg": 2009,
+      "weightText": "Desde 2.009 kg",
+      "accel": "6,2 s",
+      "charging": "205 kW CC / 11 kW CA · 10–80 % en 28 min",
+      "trunk": 407,
+      "frunkText": "41 L",
+      "traction": "Trasera",
+      "seats": 5,
+      "torque": "490 Nm",
+      "source": "https://www.motor.es/polestar/2/"
+    },
+    {
+      "name": "Long range Single motor Prime",
+      "price": "55.650 €",
+      "priceValue": 55650,
+      "battery": "82 kWh brutos",
+      "batteryType": "NMC",
+      "power": "220 kW (299 CV)",
+      "range": "659 km WLTP",
+      "rangeValue": 659,
+      "weightKg": 2009,
+      "weightText": "Desde 2.009 kg",
+      "accel": "6,2 s",
+      "charging": "205 kW CC / 11 kW CA · 10–80 % en 28 min",
+      "trunk": 407,
+      "frunkText": "41 L",
+      "traction": "Trasera",
+      "seats": 5,
+      "torque": "490 Nm",
+      "source": "https://www.motor.es/polestar/2/"
+    },
+    {
+      "name": "Long range Dual motor Prime",
+      "price": "59.450 €",
+      "priceValue": 59450,
+      "battery": "82 kWh brutos",
+      "batteryType": "NMC",
+      "power": "310 kW (421 CV)",
+      "range": "596 km WLTP",
+      "rangeValue": 596,
+      "weightKg": 2108,
+      "weightText": "Desde 2.108 kg",
+      "accel": "4,5 s",
+      "charging": "205 kW CC / 11 kW CA · 10–80 % en 28 min",
+      "trunk": 407,
+      "frunkText": "41 L",
+      "traction": "Total",
+      "seats": 5,
+      "torque": "740 Nm",
+      "source": "https://www.motor.es/polestar/2/"
+    },
+    {
+      "name": "Long range Dual motor Performance Prime",
+      "price": "64.450 €",
+      "priceValue": 64450,
+      "battery": "82 kWh brutos",
+      "batteryType": "NMC",
+      "power": "350 kW (476 CV)",
+      "range": "568 km WLTP",
+      "rangeValue": 568,
+      "weightKg": 2105,
+      "weightText": "Desde 2.105 kg",
+      "accel": "4,2 s",
+      "charging": "205 kW CC / 11 kW CA · 10–80 % en 28 min",
+      "trunk": 407,
+      "frunkText": "41 L",
+      "traction": "Total",
+      "seats": 5,
+      "torque": "740 Nm",
+      "source": "https://www.motor.es/polestar/2/"
+    }
+  ],
+  "countryOrigin": "Suecia",
+  "automotiveGroup": "Geely",
+  "brandInfo": {
+    "group": "Geely",
+    "relation": "Marca sueca vinculada al grupo Geely",
+    "note": "Colaboración con Volvo Cars.",
+    "logo": "img/brands/polestar.svg"
+  },
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "8 años / 160.000 km (gama MY25/MY26)",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Vapour",
+      "hex": "#A9B2B7"
+    },
+    {
+      "name": "Storm",
+      "hex": "#52575C"
+    },
+    {
+      "name": "Midnight",
+      "hex": "#27333D"
+    },
+    {
+      "name": "Space",
+      "hex": "#191A1D"
+    },
+    {
+      "name": "Snow",
+      "hex": "#F1F1F1"
+    }
+  ],
+  "colorSources": [
+    "https://www.polestar.com/es/configure/polestar-2",
+    "https://www.polestar.com/dato-assets/11286/1775572382-fleet_polestar-2_brochure_my27_eu_260402.pdf"
+  ],
+  "images": [
+    "img/cars/polestar-2/polestar_2_01.webp",
+    "img/cars/polestar-2/polestar_2_02.webp",
+    "img/cars/polestar-2/polestar_2_03.webp",
+    "img/cars/polestar-2/polestar_2_04.webp",
+    "img/cars/polestar-2/polestar_2_05.webp",
+    "img/cars/polestar-2/polestar_2_06.webp",
+    "img/cars/polestar-2/polestar_2_07.webp",
+    "img/cars/polestar-2/polestar_2_08.webp"
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Polestar_2_Long_Range_Dual_Motor_%28Facelift%29_%E2%80%93_f_05072025.jpg",
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar2-dune-my26-9731-v03-punktum-jpg-3223250",
+    "https://commons.wikimedia.org/wiki/File:Polestar_2_Long_Range_Dual_Motor_%28Facelift%29_%E2%80%93_h_05072025.jpg",
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar2-dune-my26-9871-v01-punktum-jpg-3223253",
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar2-dune-my26-9780-v01-punktum-jpg-3223251",
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar2-dune-my26-9830-v01-punktum-jpg-3223252",
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar2-dune-my26-9699-v03-punktum-jpg-3223248",
+    "https://www.mynewsdesk.com/dk/have-as/images/polestar2-dune-my26-0114-v03-punktum-jpg-3223249"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/polestar-2/polestar_2_01.webp",
+      "author": "© M 93 / Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Polestar_2_Long_Range_Dual_Motor_%28Facelift%29_%E2%80%93_f_05072025.jpg",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/"
+    },
+    {
+      "path": "/img/cars/polestar-2/polestar_2_02.webp",
+      "author": "Polestar Denmark / HAVE Kommunikation",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar2-dune-my26-9731-v03-punktum-jpg-3223250",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar2-dune-my26-9731-v03-punktum-jpg-3223250"
+    },
+    {
+      "path": "/img/cars/polestar-2/polestar_2_03.webp",
+      "author": "© M 93 / Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Polestar_2_Long_Range_Dual_Motor_%28Facelift%29_%E2%80%93_h_05072025.jpg",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/"
+    },
+    {
+      "path": "/img/cars/polestar-2/polestar_2_04.webp",
+      "author": "Polestar Denmark / HAVE Kommunikation",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar2-dune-my26-9871-v01-punktum-jpg-3223253",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar2-dune-my26-9871-v01-punktum-jpg-3223253"
+    },
+    {
+      "path": "/img/cars/polestar-2/polestar_2_05.webp",
+      "author": "Polestar Denmark / HAVE Kommunikation",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar2-dune-my26-9780-v01-punktum-jpg-3223251",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar2-dune-my26-9780-v01-punktum-jpg-3223251"
+    },
+    {
+      "path": "/img/cars/polestar-2/polestar_2_06.webp",
+      "author": "Polestar Denmark / HAVE Kommunikation",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar2-dune-my26-9830-v01-punktum-jpg-3223252",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar2-dune-my26-9830-v01-punktum-jpg-3223252"
+    },
+    {
+      "path": "/img/cars/polestar-2/polestar_2_07.webp",
+      "author": "Polestar Denmark / HAVE Kommunikation",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar2-dune-my26-9699-v03-punktum-jpg-3223248",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar2-dune-my26-9699-v03-punktum-jpg-3223248"
+    },
+    {
+      "path": "/img/cars/polestar-2/polestar_2_08.webp",
+      "author": "Polestar Denmark / HAVE Kommunikation",
+      "source": "https://www.mynewsdesk.com/dk/have-as/images/polestar2-dune-my26-0114-v03-punktum-jpg-3223249",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/have-as/images/polestar2-dune-my26-0114-v03-punktum-jpg-3223249"
+    }
+  ],
+  "brandUrl": "https://www.polestar.com/es/polestar-2/",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Último PVP de referencia MY2027 en España, con IVA y sin ayudas. Modelo descatalogado; no es una oferta vigente.",
+    "source": "https://www.motor.es/polestar/2/"
+  },
+  "chargingInfo": {
+    "dcMax": "205 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 26 min (70 kWh) o 28 min (82 kWh)",
+    "connector": "Tipo 2 / CCS2",
+    "v2l": null
+  },
+  "sources": [
+    "https://www.polestar.com/es/polestar-2/specifications",
+    "https://www.motor.es/polestar/2/",
+    "https://media.polestar.com/releases/1026?lang=es_ES",
+    "https://www.polestar.com/es/stock-cars/polestar-2/",
+    "https://www.polestar.com/es/configure/polestar-2",
+    "https://www.polestar.com/dato-assets/11286/1775745363-polestar-2_lca_report_my23-my27.pdf",
+    "https://www.polestar.com/dato-assets/11286/1775572382-fleet_polestar-2_brochure_my27_eu_260402.pdf",
+    "https://www.polestar.com/dato-assets/11286/1772704325-polestar-2_carbon-footprint_summary_260304.pdf",
+    "https://www.mynewsdesk.com/dk/have-as/pressreleases/polestar-2-opdateres-med-ny-teknologi-hurtigere-processor-og-bowers-og-wilkins-lyd-som-tilvalg-3378926"
+  ],
+  "technicalNotes": {
+    "prices": "PVP históricos de gama MY2027: cuatro motorizaciones documentadas por Polestar España y seis acabados en Motor.es. El configurador oficial no acepta pedidos a fábrica y no muestra unidades de stock en España el 30/12/2026.",
+    "weight": "Valores mínimos por motorización; el equipamiento puede cambiar la masa en vacío.",
+    "warranty": "La página española etiqueta expresamente 8 años/160.000 km/70% como MY25+MY26; verificar la garantía concreta de cada vehículo MY27.",
+    "photos": "Fotografías de la última carrocería (facelift MY24 en adelante): exteriores de 2025 y prensa oficial MY26 (acabado/color Dune de Dinamarca y audio opcional). La carrocería y el diseño general del habitáculo no cambiaron materialmente en MY27; el equipamiento y color pueden variar. El cuadro de instrumentos del ejemplar pre-facelift fue descartado."
+  },
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Descatalogado. Última gama MY2027 verificada.",
+    "publicNote": "Producción finalizada en septiembre de 2026; sin stock nuevo oficial en España."
+  },
+  "buyerNote": "Producción finalizada en septiembre de 2026; sin stock nuevo oficial en España.",
+  "galleryNote": "Imágenes de la generación renovada; color, año y acabado pueden variar.",
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Polestar+2+MY2026+prueba",
+      "thumb": "img/cars/polestar-2/polestar_2_01.webp"
+    },
+    {
+      "title": "Electricos.eu en Instagram",
+      "url": "https://www.instagram.com/electricos.eu/"
+    },
+    {
+      "title": "Electricos.eu en TikTok",
+      "url": "https://www.tiktok.com/@electricoseu"
+    }
+  ],
+  "id": 270
 }
 ];
