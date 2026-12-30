@@ -1,4 +1,5 @@
 const motoBrands = {
+    "Flying Flea": {"origin": "India", "founded": "2024 (lanzamiento de la marca)", "group": "Royal Enfield / Eicher Motors", "about": "Flying Flea es la marca eléctrica de Royal Enfield. Su C6 de estilo clásico apuesta por una motocicleta ligera destinada a la movilidad urbana.", "alliances": "Flying Flea forma parte de Royal Enfield, perteneciente a Eicher Motors.", "source": "https://flyingflea.royalenfield.com/es/es/"},
     Yadea: {
         origin: 'China', founded: '2001', group: 'Yadea Group Holdings Ltd.',
         about: 'Yadea fabrica ciclomotores, motocicletas, bicicletas y otros vehículos eléctricos de dos ruedas. Inició su actividad comercial en España en 2022.',
