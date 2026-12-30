@@ -65463,5 +65463,1325 @@ const carsData = [
     "https://germany.nissannews.com/de-DE/photos/photo-9cd833c24c8642e8989dd68277257ea3"
   ],
   "galleryNote": "Imágenes de la versión L1."
+},
+{
+  "brand": "Porsche",
+  "type": "Familiar deportivo",
+  "seats": 5,
+  "seatsText": "4/5 (quinta plaza opcional)",
+  "batteryType": "NMC",
+  "trunk": 446,
+  "trunkText": "405–446 L (1.171–1.212 L con asientos abatidos)",
+  "frunk": 81,
+  "frunkText": "81 L",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP recomendado en Península y Baleares, IVA y transporte incluidos. Precios base sin otros extras ni ayudas.",
+    "source": "https://www.porsche.com/spain/models/taycan/configure/"
+  },
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "8 años / 160.000 km",
+    "capacity": "80 % a 3 años/60.000 km; 70 % a 8 años/160.000 km"
+  },
+  "colors": [
+    {
+      "name": "Blanco",
+      "hex": "#F3F4EF"
+    },
+    {
+      "name": "Negro",
+      "hex": "#18191B"
+    },
+    {
+      "name": "Negro Jet Metalizado",
+      "hex": "#26272B"
+    },
+    {
+      "name": "Gris Hielo Metalizado",
+      "hex": "#D0D6D8"
+    },
+    {
+      "name": "Gris Volcano Metalizado",
+      "hex": "#56595D"
+    },
+    {
+      "name": "Plata Dolomita Metalizado",
+      "hex": "#B8B8B8"
+    },
+    {
+      "name": "Azul Gentian Metalizado",
+      "hex": "#253E78"
+    },
+    {
+      "name": "Rojo Carmín",
+      "hex": "#AA233A"
+    },
+    {
+      "name": "Provenza",
+      "hex": "#AA9DB6"
+    },
+    {
+      "name": "Azul Neptuno",
+      "hex": "#246F9D"
+    },
+    {
+      "name": "Frozen Berry Metalizado",
+      "hex": "#AA858E"
+    },
+    {
+      "name": "Azul Frozen Metalizado",
+      "hex": "#8DAEC4"
+    },
+    {
+      "name": "Purple Sky Metalizado",
+      "hex": "#694F90"
+    },
+    {
+      "name": "Verde Oak Neo Metalizado",
+      "hex": "#244D3D"
+    },
+    {
+      "name": "Azul Pale Metalizado",
+      "hex": "#B4C7D3"
+    },
+    {
+      "name": "Verde Shade Metalizado",
+      "hex": "#87A99D"
+    },
+    {
+      "name": "Gris Pizarra Neo",
+      "hex": "#777D79"
+    },
+    {
+      "name": "Crayón",
+      "hex": "#CBC8C0"
+    }
+  ],
+  "images": [
+    "img/cars/porsche-taycan-sport-turismo/porsche_taycan_sport_turismo_01.webp",
+    "img/cars/porsche-taycan-sport-turismo/porsche_taycan_sport_turismo_02.webp",
+    "img/cars/porsche-taycan-sport-turismo/porsche_taycan_sport_turismo_03.webp",
+    "img/cars/porsche-taycan-sport-turismo/porsche_taycan_sport_turismo_04.webp",
+    "img/cars/porsche-taycan-sport-turismo/porsche_taycan_sport_turismo_05.webp",
+    "img/cars/porsche-taycan-sport-turismo/porsche_taycan_sport_turismo_06.webp",
+    "img/cars/porsche-taycan-sport-turismo/porsche_taycan_sport_turismo_07.webp",
+    "img/cars/porsche-taycan-sport-turismo/porsche_taycan_sport_turismo_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/porsche-taycan-sport-turismo/porsche_taycan_sport_turismo_01.webp",
+      "author": "Porsche AG",
+      "source": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=275036&w=6000&h=4002&crop=0&public=1&cs=13a8b1c914bbcd3f",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.porsche.com/en/images-videos/porsche-newsroom-terms-and-conditions.html"
+    },
+    {
+      "path": "/img/cars/porsche-taycan-sport-turismo/porsche_taycan_sport_turismo_02.webp",
+      "author": "Porsche AG",
+      "source": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=275039&w=6000&h=4002&crop=0&public=1&cs=073b51a4c67a9ea4",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.porsche.com/en/images-videos/porsche-newsroom-terms-and-conditions.html"
+    },
+    {
+      "path": "/img/cars/porsche-taycan-sport-turismo/porsche_taycan_sport_turismo_03.webp",
+      "author": "Porsche AG",
+      "source": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=275037&w=6000&h=4002&crop=0&public=1&cs=2a71b60673420d7e",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.porsche.com/en/images-videos/porsche-newsroom-terms-and-conditions.html"
+    },
+    {
+      "path": "/img/cars/porsche-taycan-sport-turismo/porsche_taycan_sport_turismo_04.webp",
+      "author": "Porsche AG",
+      "source": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=275022&w=4002&h=6000&crop=0&public=1&cs=39b6ef02222483c0",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.porsche.com/en/images-videos/porsche-newsroom-terms-and-conditions.html"
+    },
+    {
+      "path": "/img/cars/porsche-taycan-sport-turismo/porsche_taycan_sport_turismo_05.webp",
+      "author": "Porsche AG",
+      "source": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=275024&w=6000&h=4002&crop=0&public=1&cs=8d3ab22a2deb30db",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.porsche.com/en/images-videos/porsche-newsroom-terms-and-conditions.html"
+    },
+    {
+      "path": "/img/cars/porsche-taycan-sport-turismo/porsche_taycan_sport_turismo_06.webp",
+      "author": "Porsche AG",
+      "source": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=275020&w=6000&h=4002&crop=0&public=1&cs=7e088bb459c2f62e",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.porsche.com/en/images-videos/porsche-newsroom-terms-and-conditions.html"
+    },
+    {
+      "path": "/img/cars/porsche-taycan-sport-turismo/porsche_taycan_sport_turismo_07.webp",
+      "author": "Porsche AG",
+      "source": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=275014&w=6000&h=4002&crop=0&public=1&cs=3236c9590ad98446",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.porsche.com/en/images-videos/porsche-newsroom-terms-and-conditions.html"
+    },
+    {
+      "path": "/img/cars/porsche-taycan-sport-turismo/porsche_taycan_sport_turismo_08.webp",
+      "author": "Porsche AG",
+      "source": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=275027&w=6000&h=3375&crop=0&public=1&cs=cac1e2eeb420115a",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.porsche.com/en/images-videos/porsche-newsroom-terms-and-conditions.html"
+    }
+  ],
+  "lastVerified": "2026-12-30",
+  "model": "Taycan Sport Turismo",
+  "slug": "porsche-taycan-sport-turismo",
+  "launchYear": 2022,
+  "priceMin": 107539,
+  "priceMax": 218942,
+  "priceText": "107.539–218.942 €",
+  "rangeText": "466–671 km WLTP",
+  "minRangeVal": 466,
+  "maxRangeVal": 671,
+  "batteryText": "89–105 kWh brutos (82,3–97 kWh útiles)",
+  "powerText": "408–952 CV (300–700 kW)",
+  "weightKg": 2115,
+  "weightText": "2.115–2.320 kg (DIN, sin conductor)",
+  "acceleration": "2,4–4,8 s",
+  "dimensions": "4,963 × 1,966 × 1,390 m (versión base)",
+  "charging": "270–320 kW CC · 11 kW CA",
+  "chargingInfo": {
+    "dcMax": "270–320 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 18 min",
+    "connector": "CCS2"
+  },
+  "description": "El Taycan Sport Turismo es el familiar deportivo eléctrico de Porsche, con un portón de gran apertura y una carrocería más práctica que la berlina. La gama 2027 ofrece siete versiones de propulsión trasera o integral, incluidas las ediciones Black Edition, con baterías de 89 o 105 kWh y una red de alta tensión de 800 V. El modelo 2027 estrena un sistema multimedia más rápido y permite elegir el cambio virtual E-Shift.",
+  "highlights": [
+    "Autonomía WLTP de 671 km con batería Plus y neumáticos Range Plus.",
+    "Carga de 10 a 80 % en 18 minutos en condiciones óptimas.",
+    "446 L de maletero en las versiones de acceso y 81 L delante.",
+    "Suspensión neumática y transmisión de dos velocidades en el eje trasero."
+  ],
+  "considerations": [
+    "La batería de 105 kWh es opcional en Sport Turismo y 4S.",
+    "La quinta plaza es opcional y el maletero varía según versión.",
+    "Los 671 km WLTP requieren batería Plus y neumáticos Range Plus.",
+    "Las prestaciones máximas corresponden a Launch Control."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Uso familiar y conducción deportiva"
+  ],
+  "trims": [
+    {
+      "name": "Taycan Sport Turismo",
+      "price": "107.539 €",
+      "priceValue": 107539,
+      "battery": "89 kWh brutos (82,3 kWh útiles)",
+      "batteryType": "NMC",
+      "power": "300 kW (408 CV)",
+      "range": "495–583 km WLTP",
+      "rangeValue": 583,
+      "weightKg": 2115,
+      "weightText": "2.115 kg",
+      "accel": "4,8 s",
+      "charging": "270 kW CC · 11 kW CA",
+      "trunk": 446,
+      "frunkText": "81 L",
+      "traction": "Propulsión trasera",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-sport-turismo-models/taycan-sport-turismo/",
+      "trunkText": "446 L",
+      "seatsText": "4 (5 opc.)"
+    },
+    {
+      "name": "Taycan Sport Turismo Performance Plus",
+      "price": "113.359 €",
+      "priceValue": 113359,
+      "battery": "105 kWh brutos (97 kWh útiles)",
+      "batteryType": "NMC",
+      "power": "320 kW (435 CV)",
+      "range": "571–671 km WLTP",
+      "rangeValue": 671,
+      "weightKg": 2195,
+      "weightText": "2.195 kg",
+      "accel": "4,8 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 446,
+      "frunkText": "81 L",
+      "traction": "Propulsión trasera",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-sport-turismo-models/taycan-sport-turismo/",
+      "trunkText": "446 L",
+      "seatsText": "4 (5 opc.)"
+    },
+    {
+      "name": "Taycan Sport Turismo Black Edition",
+      "price": "125.832 €",
+      "priceValue": 125832,
+      "battery": "105 kWh brutos (97 kWh útiles)",
+      "batteryType": "NMC",
+      "power": "320 kW (435 CV)",
+      "range": "571–669 km WLTP",
+      "rangeValue": 669,
+      "weightKg": 2195,
+      "weightText": "2.195 kg",
+      "accel": "4,8 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 446,
+      "frunkText": "81 L",
+      "traction": "Propulsión trasera",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/configure/",
+      "trunkText": "446 L",
+      "seatsText": "4 (5 opc.)"
+    },
+    {
+      "name": "Taycan 4S Sport Turismo",
+      "price": "127.044 €",
+      "priceValue": 127044,
+      "battery": "89 kWh brutos (82,3 kWh útiles)",
+      "batteryType": "NMC",
+      "power": "400 kW (544 CV)",
+      "range": "466–536 km WLTP",
+      "rangeValue": 536,
+      "weightKg": 2195,
+      "weightText": "2.195 kg",
+      "accel": "3,7 s",
+      "charging": "270 kW CC · 11 kW CA",
+      "trunk": 446,
+      "frunkText": "81 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-sport-turismo-models/taycan-4s-sport-turismo/",
+      "trunkText": "446 L",
+      "seatsText": "4 (5 opc.)"
+    },
+    {
+      "name": "Taycan 4S Sport Turismo Performance Plus",
+      "price": "132.658 €",
+      "priceValue": 132658,
+      "battery": "105 kWh brutos (97 kWh útiles)",
+      "batteryType": "NMC",
+      "power": "440 kW (598 CV)",
+      "range": "541–619 km WLTP",
+      "rangeValue": 619,
+      "weightKg": 2275,
+      "weightText": "2.275 kg",
+      "accel": "3,7 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 446,
+      "frunkText": "81 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-sport-turismo-models/taycan-4s-sport-turismo/",
+      "trunkText": "446 L",
+      "seatsText": "4 (5 opc.)"
+    },
+    {
+      "name": "Taycan 4S Sport Turismo Black Edition",
+      "price": "143.150 €",
+      "priceValue": 143150,
+      "battery": "105 kWh brutos (97 kWh útiles)",
+      "batteryType": "NMC",
+      "power": "440 kW (598 CV)",
+      "range": "541–610 km WLTP",
+      "rangeValue": 610,
+      "weightKg": 2275,
+      "weightText": "2.275 kg",
+      "accel": "3,7 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 446,
+      "frunkText": "81 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/configure/",
+      "trunkText": "446 L",
+      "seatsText": "4 (5 opc.)"
+    },
+    {
+      "name": "Taycan GTS Sport Turismo",
+      "price": "155.437 €",
+      "priceValue": 155437,
+      "battery": "105 kWh brutos (97 kWh útiles)",
+      "batteryType": "NMC",
+      "power": "515 kW (700 CV)",
+      "range": "541–611 km WLTP",
+      "rangeValue": 611,
+      "weightKg": 2310,
+      "weightText": "2.310 kg",
+      "accel": "3,3 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 405,
+      "frunkText": "81 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-sport-turismo-models/taycan-gts-sport-turismo/",
+      "trunkText": "405 L",
+      "seatsText": "4 (5 opc.)"
+    },
+    {
+      "name": "Taycan Turbo Sport Turismo",
+      "price": "183.517 €",
+      "priceValue": 183517,
+      "battery": "105 kWh brutos (97 kWh útiles)",
+      "batteryType": "NMC",
+      "power": "650 kW (884 CV)",
+      "range": "544–613 km WLTP",
+      "rangeValue": 613,
+      "weightKg": 2315,
+      "weightText": "2.315 kg",
+      "accel": "2,7 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 405,
+      "frunkText": "81 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-sport-turismo-models/taycan-turbo-sport-turismo/",
+      "trunkText": "405 L",
+      "seatsText": "4 (5 opc.)"
+    },
+    {
+      "name": "Taycan Turbo S Sport Turismo",
+      "price": "218.942 €",
+      "priceValue": 218942,
+      "battery": "105 kWh brutos (97 kWh útiles)",
+      "batteryType": "NMC",
+      "power": "700 kW (952 CV)",
+      "range": "545–607 km WLTP",
+      "rangeValue": 607,
+      "weightKg": 2320,
+      "weightText": "2.320 kg",
+      "accel": "2,4 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 405,
+      "frunkText": "81 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-sport-turismo-models/taycan-turbo-s-sport-turismo/",
+      "trunkText": "405 L",
+      "seatsText": "4 (5 opc.)"
+    }
+  ],
+  "colorSources": [
+    "https://configurator.porsche.com/es-ES/mode/model/2027/Y1CAI1"
+  ],
+  "sources": [
+    "https://www.porsche.com/spain/models/taycan/configure/",
+    "https://www.porsche.com/spain/models/taycan/taycan-sport-turismo-models/taycan-sport-turismo/",
+    "https://www.porsche.com/spain/models/taycan/taycan-sport-turismo-models/taycan-4s-sport-turismo/",
+    "https://www.porsche.com/spain/models/taycan/taycan-sport-turismo-models/taycan-gts-sport-turismo/",
+    "https://www.porsche.com/spain/models/taycan/taycan-sport-turismo-models/taycan-turbo-sport-turismo/",
+    "https://www.porsche.com/spain/models/taycan/taycan-sport-turismo-models/taycan-turbo-s-sport-turismo/",
+    "https://configurator.porsche.com/es-ES/mode/model/2027/Y1CAI1",
+    "https://configurator.porsche.com/es-ES/mode/model/Y1CDJ1",
+    "https://finder.porsche.com/es/es-ES/details/porsche-taycan-sport-turismo-black-edition-nuevo-ZLZ2OV",
+    "https://finder.porsche.com/es/es-ES/details/porsche-taycan-4s-sport-turismo-black-edition-nuevo-D44693",
+    "https://newsroom.porsche.com/es_ES/producto/2026/novedades-gama-taycan-2027-42637.html"
+  ],
+  "id": 273,
+  "photoSources": [
+    "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=275036&w=6000&h=4002&crop=0&public=1&cs=13a8b1c914bbcd3f",
+    "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=275039&w=6000&h=4002&crop=0&public=1&cs=073b51a4c67a9ea4",
+    "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=275037&w=6000&h=4002&crop=0&public=1&cs=2a71b60673420d7e",
+    "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=275022&w=4002&h=6000&crop=0&public=1&cs=39b6ef02222483c0",
+    "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=275024&w=6000&h=4002&crop=0&public=1&cs=8d3ab22a2deb30db",
+    "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=275020&w=6000&h=4002&crop=0&public=1&cs=7e088bb459c2f62e",
+    "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=275014&w=6000&h=4002&crop=0&public=1&cs=3236c9590ad98446",
+    "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=275027&w=6000&h=3375&crop=0&public=1&cs=cac1e2eeb420115a"
+  ],
+  "brandUrl": "https://www.porsche.com/spain/models/taycan/taycan-sport-turismo-models/taycan-sport-turismo/",
+  "galleryNote": "Fotografías de la generación renovada; equipamiento y acabado pueden variar. El modelo 2027 incorpora un nuevo sistema multimedia.",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Gama española MY2027 verificada. PVP oficial, IVA y transporte incluidos. Fotografías de la generación actual sin mostrar el sistema multimedia anterior.",
+    "publicNote": "La quinta plaza es opcional."
+  },
+  "buyerNote": "La quinta plaza es opcional.",
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Porsche+Taycan+Sport+Turismo+prueba",
+      "thumb": "img/cars/porsche-taycan-sport-turismo/porsche_taycan_sport_turismo_01.webp"
+    },
+    {
+      "title": "Electricos.eu en Instagram",
+      "url": "https://www.instagram.com/electricos.eu/"
+    },
+    {
+      "title": "Electricos.eu en TikTok",
+      "url": "https://www.tiktok.com/@electricoseu"
+    }
+  ],
+  "photoLicenseSource": "https://newsroom.porsche.com/es_ES/carpetas-de-prensa/nuevo-taycan.html",
+  "brandInfo": {
+    "logo": "img/brands/porsche.svg",
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Porsche es un fabricante alemán de coches deportivos, perteneciente a Volkswagen Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Volkswagen Group"
+},
+{
+  "brand": "Porsche",
+  "type": "Familiar crossover",
+  "seats": 5,
+  "seatsText": "4/5 (quinta plaza opcional)",
+  "batteryType": "NMC",
+  "trunk": 446,
+  "trunkText": "405–446 L (1.171–1.212 L con asientos abatidos)",
+  "frunk": 81,
+  "frunkText": "81 L",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP recomendado en Península y Baleares, IVA y transporte incluidos. Precios base sin otros extras ni ayudas.",
+    "source": "https://www.porsche.com/spain/models/taycan/configure/"
+  },
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "8 años / 160.000 km",
+    "capacity": "80 % a 3 años/60.000 km; 70 % a 8 años/160.000 km"
+  },
+  "colors": [
+    {
+      "name": "Blanco",
+      "hex": "#F3F4EF"
+    },
+    {
+      "name": "Negro",
+      "hex": "#18191B"
+    },
+    {
+      "name": "Negro Jet Metalizado",
+      "hex": "#26272B"
+    },
+    {
+      "name": "Gris Hielo Metalizado",
+      "hex": "#D0D6D8"
+    },
+    {
+      "name": "Gris Volcano Metalizado",
+      "hex": "#56595D"
+    },
+    {
+      "name": "Plata Dolomita Metalizado",
+      "hex": "#B8B8B8"
+    },
+    {
+      "name": "Azul Gentian Metalizado",
+      "hex": "#253E78"
+    },
+    {
+      "name": "Rojo Carmín",
+      "hex": "#AA233A"
+    },
+    {
+      "name": "Provenza",
+      "hex": "#AA9DB6"
+    },
+    {
+      "name": "Azul Neptuno",
+      "hex": "#246F9D"
+    },
+    {
+      "name": "Frozen Berry Metalizado",
+      "hex": "#AA858E"
+    },
+    {
+      "name": "Azul Frozen Metalizado",
+      "hex": "#8DAEC4"
+    },
+    {
+      "name": "Purple Sky Metalizado",
+      "hex": "#694F90"
+    },
+    {
+      "name": "Verde Oak Neo Metalizado",
+      "hex": "#244D3D"
+    },
+    {
+      "name": "Azul Pale Metalizado",
+      "hex": "#B4C7D3"
+    },
+    {
+      "name": "Verde Shade Metalizado",
+      "hex": "#87A99D"
+    },
+    {
+      "name": "Gris Pizarra Neo",
+      "hex": "#777D79"
+    },
+    {
+      "name": "Crayón",
+      "hex": "#CBC8C0"
+    }
+  ],
+  "images": [
+    "img/cars/porsche-taycan-cross-turismo/porsche_taycan_cross_turismo_01.webp",
+    "img/cars/porsche-taycan-cross-turismo/porsche_taycan_cross_turismo_02.webp",
+    "img/cars/porsche-taycan-cross-turismo/porsche_taycan_cross_turismo_03.webp",
+    "img/cars/porsche-taycan-cross-turismo/porsche_taycan_cross_turismo_04.webp",
+    "img/cars/porsche-taycan-cross-turismo/porsche_taycan_cross_turismo_05.webp",
+    "img/cars/porsche-taycan-cross-turismo/porsche_taycan_cross_turismo_06.webp",
+    "img/cars/porsche-taycan-cross-turismo/porsche_taycan_cross_turismo_07.webp",
+    "img/cars/porsche-taycan-cross-turismo/porsche_taycan_cross_turismo_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/porsche-taycan-cross-turismo/porsche_taycan_cross_turismo_01.webp",
+      "author": "Porsche AG",
+      "source": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=274904&w=6000&h=4004&crop=0&public=1&cs=cb481a2f36d8dad9",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.porsche.com/en/images-videos/porsche-newsroom-terms-and-conditions.html"
+    },
+    {
+      "path": "/img/cars/porsche-taycan-cross-turismo/porsche_taycan_cross_turismo_02.webp",
+      "author": "Porsche AG",
+      "source": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=274889&w=6000&h=4000&crop=0&public=1&cs=c95da4a54bff2d3a",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.porsche.com/en/images-videos/porsche-newsroom-terms-and-conditions.html"
+    },
+    {
+      "path": "/img/cars/porsche-taycan-cross-turismo/porsche_taycan_cross_turismo_03.webp",
+      "author": "Porsche AG",
+      "source": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=274906&w=6000&h=4004&crop=0&public=1&cs=4598485ee36c2105",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.porsche.com/en/images-videos/porsche-newsroom-terms-and-conditions.html"
+    },
+    {
+      "path": "/img/cars/porsche-taycan-cross-turismo/porsche_taycan_cross_turismo_04.webp",
+      "author": "Porsche AG",
+      "source": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=274901&w=6000&h=4004&crop=0&public=1&cs=f730f1ecc238e7d0",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.porsche.com/en/images-videos/porsche-newsroom-terms-and-conditions.html"
+    },
+    {
+      "path": "/img/cars/porsche-taycan-cross-turismo/porsche_taycan_cross_turismo_05.webp",
+      "author": "Porsche AG",
+      "source": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=274903&w=6000&h=4004&crop=0&public=1&cs=2253698470bbc095",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.porsche.com/en/images-videos/porsche-newsroom-terms-and-conditions.html"
+    },
+    {
+      "path": "/img/cars/porsche-taycan-cross-turismo/porsche_taycan_cross_turismo_06.webp",
+      "author": "Porsche AG",
+      "source": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=274900&w=6000&h=4004&crop=0&public=1&cs=30f7f19b4234ce4d",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.porsche.com/en/images-videos/porsche-newsroom-terms-and-conditions.html"
+    },
+    {
+      "path": "/img/cars/porsche-taycan-cross-turismo/porsche_taycan_cross_turismo_07.webp",
+      "author": "Porsche AG",
+      "source": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=274896&w=6000&h=4004&crop=0&public=1&cs=a5a73594573f02db",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.porsche.com/en/images-videos/porsche-newsroom-terms-and-conditions.html"
+    },
+    {
+      "path": "/img/cars/porsche-taycan-cross-turismo/porsche_taycan_cross_turismo_08.webp",
+      "author": "Porsche AG",
+      "source": "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=274882&w=6000&h=4000&crop=0&public=1&cs=da3502157965c000",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.porsche.com/en/images-videos/porsche-newsroom-terms-and-conditions.html"
+    }
+  ],
+  "lastVerified": "2026-12-30",
+  "model": "Taycan Cross Turismo",
+  "slug": "porsche-taycan-cross-turismo",
+  "launchYear": 2021,
+  "priceMin": 119013,
+  "priceMax": 219441,
+  "priceText": "119.013–219.441 €",
+  "rangeText": "530–613 km WLTP",
+  "minRangeVal": 530,
+  "maxRangeVal": 613,
+  "batteryText": "105 kWh brutos (97 kWh útiles)",
+  "powerText": "435–952 CV (320–700 kW)",
+  "weightKg": 2280,
+  "weightText": "2.280–2.325 kg (DIN, sin conductor)",
+  "acceleration": "2,5–4,7 s",
+  "dimensions": "4,974 × 1,967 × 1,409 m (versión 4)",
+  "charging": "320 kW CC · 11 kW CA",
+  "chargingInfo": {
+    "dcMax": "320 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 18 min",
+    "connector": "CCS2"
+  },
+  "description": "El Taycan Cross Turismo combina la carrocería familiar del Taycan con mayor altura libre al suelo y protecciones exteriores. Las cuatro versiones 2027 disponibles en España llevan tracción integral, suspensión neumática y batería de 105 kWh. Está pensado para viajar con equipaje y afrontar caminos sencillos sin renunciar a las prestaciones de un Porsche. El modelo 2027 estrena un sistema multimedia más rápido y permite elegir el cambio virtual E-Shift.",
+  "highlights": [
+    "Tracción integral y batería de 105 kWh en todas las versiones.",
+    "Carga de 10 a 80 % en 18 minutos en condiciones óptimas.",
+    "146 mm de altura libre al suelo en posición normal (versión 4).",
+    "Maletero trasero de 405–446 L y delantero de 81 L."
+  ],
+  "considerations": [
+    "Cuatro plazas de serie; quinta plaza opcional.",
+    "El maletero de los Turbo y Turbo S es de 405 L.",
+    "La altura al suelo varía con la suspensión y el equipamiento.",
+    "Las prestaciones máximas corresponden a Launch Control."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Ocio activo y uso familiar"
+  ],
+  "trims": [
+    {
+      "name": "Taycan 4 Cross Turismo",
+      "price": "119.013 €",
+      "priceValue": 119013,
+      "battery": "105 kWh brutos (97 kWh útiles)",
+      "batteryType": "NMC",
+      "power": "320 kW (435 CV)",
+      "range": "531–613 km WLTP",
+      "rangeValue": 613,
+      "weightKg": 2280,
+      "weightText": "2.280 kg",
+      "accel": "4,7 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 446,
+      "frunkText": "81 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-cross-turismo-models/taycan-4-cross-turismo/",
+      "trunkText": "446 L",
+      "seatsText": "4 (5 opc.)"
+    },
+    {
+      "name": "Taycan 4S Cross Turismo",
+      "price": "131.839 €",
+      "priceValue": 131839,
+      "battery": "105 kWh brutos (97 kWh útiles)",
+      "batteryType": "NMC",
+      "power": "440 kW (598 CV)",
+      "range": "532–613 km WLTP",
+      "rangeValue": 613,
+      "weightKg": 2280,
+      "weightText": "2.280 kg",
+      "accel": "3,8 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 446,
+      "frunkText": "81 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-cross-turismo-models/taycan-4s-cross-turismo/",
+      "trunkText": "446 L",
+      "seatsText": "4 (5 opc.)"
+    },
+    {
+      "name": "Taycan Turbo Cross Turismo",
+      "price": "184.016 €",
+      "priceValue": 184016,
+      "battery": "105 kWh brutos (97 kWh útiles)",
+      "batteryType": "NMC",
+      "power": "650 kW (884 CV)",
+      "range": "530–603 km WLTP",
+      "rangeValue": 603,
+      "weightKg": 2320,
+      "weightText": "2.320 kg",
+      "accel": "2,8 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 405,
+      "frunkText": "81 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-cross-turismo-models/taycan-turbo-cross-turismo/",
+      "trunkText": "405 L",
+      "seatsText": "4 (5 opc.)"
+    },
+    {
+      "name": "Taycan Turbo S Cross Turismo",
+      "price": "219.441 €",
+      "priceValue": 219441,
+      "battery": "105 kWh brutos (97 kWh útiles)",
+      "batteryType": "NMC",
+      "power": "700 kW (952 CV)",
+      "range": "532–601 km WLTP",
+      "rangeValue": 601,
+      "weightKg": 2325,
+      "weightText": "2.325 kg",
+      "accel": "2,5 s",
+      "charging": "320 kW CC · 11 kW CA",
+      "trunk": 405,
+      "frunkText": "81 L",
+      "traction": "Tracción integral",
+      "seats": 4,
+      "source": "https://www.porsche.com/spain/models/taycan/taycan-cross-turismo-models/taycan-turbo-s-cross-turismo/",
+      "trunkText": "405 L",
+      "seatsText": "4 (5 opc.)"
+    }
+  ],
+  "colorSources": [
+    "https://configurator.porsche.com/es-ES/mode/model/Y1BBN1"
+  ],
+  "sources": [
+    "https://www.porsche.com/spain/models/taycan/configure/",
+    "https://www.porsche.com/spain/models/taycan/taycan-cross-turismo-models/taycan-4-cross-turismo/",
+    "https://www.porsche.com/spain/models/taycan/taycan-cross-turismo-models/taycan-4s-cross-turismo/",
+    "https://www.porsche.com/spain/models/taycan/taycan-cross-turismo-models/taycan-turbo-cross-turismo/",
+    "https://www.porsche.com/spain/models/taycan/taycan-cross-turismo-models/taycan-turbo-s-cross-turismo/",
+    "https://configurator.porsche.com/es-ES/mode/model/Y1BBN1",
+    "https://newsroom.porsche.com/es_ES/producto/2026/novedades-gama-taycan-2027-42637.html"
+  ],
+  "id": 274,
+  "photoSources": [
+    "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=274904&w=6000&h=4004&crop=0&public=1&cs=cb481a2f36d8dad9",
+    "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=274889&w=6000&h=4000&crop=0&public=1&cs=c95da4a54bff2d3a",
+    "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=274906&w=6000&h=4004&crop=0&public=1&cs=4598485ee36c2105",
+    "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=274901&w=6000&h=4004&crop=0&public=1&cs=f730f1ecc238e7d0",
+    "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=274903&w=6000&h=4004&crop=0&public=1&cs=2253698470bbc095",
+    "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=274900&w=6000&h=4004&crop=0&public=1&cs=30f7f19b4234ce4d",
+    "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=274896&w=6000&h=4004&crop=0&public=1&cs=a5a73594573f02db",
+    "https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=274882&w=6000&h=4000&crop=0&public=1&cs=da3502157965c000"
+  ],
+  "brandUrl": "https://www.porsche.com/spain/models/taycan/taycan-cross-turismo-models/taycan-4-cross-turismo/",
+  "galleryNote": "Fotografías de la generación renovada; equipamiento y acabado pueden variar. El modelo 2027 incorpora un nuevo sistema multimedia.",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Gama española MY2027 verificada. PVP oficial, IVA y transporte incluidos. Fotografías de la generación actual sin mostrar el sistema multimedia anterior.",
+    "publicNote": "La quinta plaza es opcional."
+  },
+  "buyerNote": "La quinta plaza es opcional.",
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Porsche+Taycan+Cross+Turismo+prueba",
+      "thumb": "img/cars/porsche-taycan-cross-turismo/porsche_taycan_cross_turismo_01.webp"
+    },
+    {
+      "title": "Electricos.eu en Instagram",
+      "url": "https://www.instagram.com/electricos.eu/"
+    },
+    {
+      "title": "Electricos.eu en TikTok",
+      "url": "https://www.tiktok.com/@electricoseu"
+    }
+  ],
+  "photoLicenseSource": "https://newsroom.porsche.com/es_ES/carpetas-de-prensa/nuevo-taycan.html",
+  "brandInfo": {
+    "logo": "img/brands/porsche.svg",
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Porsche es un fabricante alemán de coches deportivos, perteneciente a Volkswagen Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Volkswagen Group"
+},
+{
+  "id": 275,
+  "brand": "BMW",
+  "model": "i4 Gran Coupé",
+  "slug": "bmw-i4",
+  "discontinued": true,
+  "type": "Berlina",
+  "launchYear": 2021,
+  "seats": 5,
+  "seatsText": "5",
+  "priceMin": 58650,
+  "priceMax": 80550,
+  "priceText": "58.650–80.550 € (histórico)",
+  "rangeText": "514–613 km WLTP",
+  "minRangeVal": 514,
+  "maxRangeVal": 613,
+  "batteryText": "70,3–83,9 kWh brutos (67,1–81,3 útiles)",
+  "batteryType": "NMC",
+  "powerText": "286–601 CV (210–442 kW)",
+  "trunk": 470,
+  "trunkText": "470 L / 1.290 L con asientos abatidos",
+  "frunkText": "No dispone",
+  "weightKg": 2075,
+  "weightText": "2.075–2.285 kg",
+  "acceleration": "3,7–6,0 s",
+  "dimensions": "4,783 × 1,852 × 1,448 m",
+  "charging": "180–205 kW CC · 11 kW CA",
+  "description": "El BMW i4 Gran Coupé es una berlina eléctrica de cinco puertas que mantiene la silueta y el práctico portón trasero del Serie 4 Gran Coupé. Su actualización de 2024 renovó la iluminación y el habitáculo; en 2025 incorporó electrónica más eficiente y una nueva versión M60 xDrive de 601 CV. El eDrive40 ofrece 613 km de autonomía WLTP. La fabricación terminó en diciembre de 2026.",
+  "highlights": [
+    "613 km WLTP en el eDrive40.",
+    "Portón trasero y maletero de 470 litros ampliable a 1.290 L.",
+    "Potencia de 601 CV y tracción total en el M60 xDrive.",
+    "Suspensión neumática trasera y remolque de 1.600 kg con freno."
+  ],
+  "considerations": [
+    "Modelo descatalogado; disponibilidad de unidades nuevas limitada al stock.",
+    "El túnel central resta espacio al quinto ocupante.",
+    "No dispone de maletero delantero."
+  ],
+  "idealFor": [
+    "Viajes por carretera",
+    "Conducción deportiva",
+    "Uso diario"
+  ],
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "BMW Group",
+  "brandInfo": {
+    "group": "BMW Group",
+    "relation": "Marca principal del grupo BMW",
+    "logo": "img/brands/bmw.svg",
+    "note": "BMW es un fabricante alemán de turismos y vehículos eléctricos."
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "BMW Individual Dravit Grey metalizado",
+      "hex": "#585754"
+    },
+    {
+      "name": "Mineral White metalizado",
+      "hex": "#E9E8E4"
+    },
+    {
+      "name": "Fire Red metalizado",
+      "hex": "#B32226"
+    },
+    {
+      "name": "M Brooklyn Grey metalizado",
+      "hex": "#A6AAB0"
+    },
+    {
+      "name": "Cape York Green metallic",
+      "hex": "#5C7B79"
+    }
+  ],
+  "colorSources": [
+    "https://www.bmw.es/es/coches-bmw/bmw-i/i4/caracteristicas.html"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Último PVP de referencia en España, IVA incluido y sin descuentos ni ayudas. Modelo descatalogado.",
+    "source": "https://newsroom.bmwgroup.com/emea/es/precios-para-espana-bmw-i4-mas-eficiente-y-un-tope-de-gama-con-un-nuevo-nivel-de-potencia"
+  },
+  "chargingInfo": {
+    "dcMax": "205 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 30–32 min",
+    "connector": "Tipo 2 / CCS2"
+  },
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Descatalogado. Última gama de 2025/2026.",
+    "publicNote": "Producción finalizada en diciembre de 2026; unidades de stock sujetas a disponibilidad."
+  },
+  "buyerNote": "Producción finalizada en diciembre de 2026; unidades de stock sujetas a disponibilidad.",
+  "brandUrl": "https://www.bmw.es/es/coches-bmw/bmw-i/i4/caracteristicas.html",
+  "sources": [
+    "https://www.bmw.es/es/coches-bmw/bmw-i/i4/caracteristicas.html",
+    "https://newsroom.bmwgroup.com/emea/es/precios-para-espana-bmw-i4-mas-eficiente-y-un-tope-de-gama-con-un-nuevo-nivel-de-potencia",
+    "https://www.km77.com/coches/bmw/i4/2024/datos",
+    "https://www.bmwblog.com/2026/12/20/bmw-i4-removed-configurator-europe/",
+    "https://www.bmw.es/es/topics/accessories-services/service-workshop/servicios-exclusivos-garantia-bmw.html",
+    "https://newsroom.bmwgroup.com/global/the-new-bmw-i4-and-the-new-bmw-4-series-gran-coupe",
+    "https://www.km77.com/coches/bmw/i4/2024/gran-coupe/estandar/i4-edrive35-gran-coupe/datos",
+    "https://www.km77.com/coches/bmw/i4/2024/gran-coupe/estandar/i4-edrive40-gran-coupe/datos",
+    "https://www.km77.com/coches/bmw/i4/2024/gran-coupe/estandar/i4-m60-xdrive-gran-coupe/datos"
+  ],
+  "galleryNote": "Imágenes de la generación renovada; color y acabado pueden variar.",
+  "technicalNotes": {
+    "price": "Última tarifa BMW España 2025; no se usa oferta de stock con descuento.",
+    "range": "Homologación final España km77: 514, 613 y 543 km.",
+    "photos": "Galería BMW eDrive40 facelift abril 2024, carrocería y habitáculo de la gama 2025/2026."
+  },
+  "trims": [
+    {
+      "name": "eDrive35",
+      "price": "58.650 € (histórico)",
+      "priceValue": 58650,
+      "battery": "70,3 kWh brutos (67,1 útiles)",
+      "batteryType": "NMC",
+      "power": "286 CV (210 kW)",
+      "range": "514 km WLTP",
+      "rangeValue": 514,
+      "accel": "6,0 s",
+      "weightKg": 2075,
+      "weightText": "2.075 kg",
+      "trunk": 470,
+      "trunkText": "470 L",
+      "frunkText": "No dispone",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,783 × 1,852 × 1,448 m",
+      "charging": "180 kW CC / 11 kW CA",
+      "traction": "Propulsión trasera",
+      "source": "https://www.km77.com/coches/bmw/i4/2024/gran-coupe/estandar/i4-edrive35-gran-coupe/datos"
+    },
+    {
+      "name": "eDrive40",
+      "price": "65.550 € (histórico)",
+      "priceValue": 65550,
+      "battery": "83,9 kWh brutos (81,3 útiles)",
+      "batteryType": "NMC",
+      "power": "340 CV (250 kW)",
+      "range": "613 km WLTP",
+      "rangeValue": 613,
+      "accel": "5,6 s",
+      "weightKg": 2120,
+      "weightText": "2.120 kg",
+      "trunk": 470,
+      "trunkText": "470 L",
+      "frunkText": "No dispone",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,783 × 1,852 × 1,448 m",
+      "charging": "205 kW CC / 11 kW CA",
+      "traction": "Propulsión trasera",
+      "source": "https://www.km77.com/coches/bmw/i4/2024/gran-coupe/estandar/i4-edrive40-gran-coupe/datos"
+    },
+    {
+      "name": "M60 xDrive",
+      "price": "80.550 € (histórico)",
+      "priceValue": 80550,
+      "battery": "83,9 kWh brutos (81,2 útiles)",
+      "batteryType": "NMC",
+      "power": "601 CV (442 kW)",
+      "range": "543 km WLTP",
+      "rangeValue": 543,
+      "accel": "3,7 s",
+      "weightKg": 2285,
+      "weightText": "2.285 kg",
+      "trunk": 470,
+      "trunkText": "470 L",
+      "frunkText": "No dispone",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,783 × 1,852 × 1,448 m",
+      "charging": "205 kW CC / 11 kW CA",
+      "traction": "Tracción integral",
+      "source": "https://www.km77.com/coches/bmw/i4/2024/gran-coupe/estandar/i4-m60-xdrive-gran-coupe/datos"
+    }
+  ],
+  "images": [
+    "img/cars/bmw-i4/bmw_i4_01.webp",
+    "img/cars/bmw-i4/bmw_i4_02.webp",
+    "img/cars/bmw-i4/bmw_i4_03.webp",
+    "img/cars/bmw-i4/bmw_i4_04.webp",
+    "img/cars/bmw-i4/bmw_i4_05.webp",
+    "img/cars/bmw-i4/bmw_i4_06.webp",
+    "img/cars/bmw-i4/bmw_i4_07.webp",
+    "img/cars/bmw-i4/bmw_i4_08.webp"
+  ],
+  "photoSources": [
+    "https://content.presspage.com/uploads/3228/d6054641-10a8-44f5-9adf-a8c2db804c9f/P90546610_highRes_the-new-bmw-i4-e-dri.jpg?10000",
+    "https://content.presspage.com/uploads/3228/d5ffb710-e6e6-4a5a-ab0b-0f2a2e48fa5c/P90546605_highRes_the-new-bmw-i4-e-dri.jpg?10000",
+    "https://content.presspage.com/uploads/3228/30eccef1-ea70-4dc2-a51e-a0b6f745007e/P90546619_highRes_the-new-bmw-i4-e-dri.jpg?10000",
+    "https://content.presspage.com/uploads/3228/50cb1832-c7dd-4080-bb13-e72bbe411972/P90546686_highRes_the-new-bmw-i4-e-dri.jpg?10000",
+    "https://content.presspage.com/uploads/3228/88c1d554-c44b-449e-ba71-45eb2c8d0ed7/P90546687_highRes_the-new-bmw-i4-e-dri.jpg?10000",
+    "https://content.presspage.com/uploads/3228/248c0d6b-1945-4e07-95af-a53d87fcc1df/P90546625_highRes_the-new-bmw-i4-e-dri.jpg?10000",
+    "https://content.presspage.com/uploads/3228/1600c6e4-e949-4e00-898c-dc62440d66ce/P90546607_highRes_the-new-bmw-i4-e-dri.jpg?10000",
+    "https://content.presspage.com/uploads/3228/a4028501-69f1-4491-8b46-030cf367b2a8/P90546604_highRes_the-new-bmw-i4-e-dri.jpg?10000"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/bmw-i4/bmw_i4_01.webp",
+      "author": "BMW AG",
+      "source": "https://content.presspage.com/uploads/3228/d6054641-10a8-44f5-9adf-a8c2db804c9f/P90546610_highRes_the-new-bmw-i4-e-dri.jpg?10000",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.bmwgroup.com/global/legal-notice/"
+    },
+    {
+      "path": "/img/cars/bmw-i4/bmw_i4_02.webp",
+      "author": "BMW AG",
+      "source": "https://content.presspage.com/uploads/3228/d5ffb710-e6e6-4a5a-ab0b-0f2a2e48fa5c/P90546605_highRes_the-new-bmw-i4-e-dri.jpg?10000",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.bmwgroup.com/global/legal-notice/"
+    },
+    {
+      "path": "/img/cars/bmw-i4/bmw_i4_03.webp",
+      "author": "BMW AG",
+      "source": "https://content.presspage.com/uploads/3228/30eccef1-ea70-4dc2-a51e-a0b6f745007e/P90546619_highRes_the-new-bmw-i4-e-dri.jpg?10000",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.bmwgroup.com/global/legal-notice/"
+    },
+    {
+      "path": "/img/cars/bmw-i4/bmw_i4_04.webp",
+      "author": "BMW AG",
+      "source": "https://content.presspage.com/uploads/3228/50cb1832-c7dd-4080-bb13-e72bbe411972/P90546686_highRes_the-new-bmw-i4-e-dri.jpg?10000",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.bmwgroup.com/global/legal-notice/"
+    },
+    {
+      "path": "/img/cars/bmw-i4/bmw_i4_05.webp",
+      "author": "BMW AG",
+      "source": "https://content.presspage.com/uploads/3228/88c1d554-c44b-449e-ba71-45eb2c8d0ed7/P90546687_highRes_the-new-bmw-i4-e-dri.jpg?10000",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.bmwgroup.com/global/legal-notice/"
+    },
+    {
+      "path": "/img/cars/bmw-i4/bmw_i4_06.webp",
+      "author": "BMW AG",
+      "source": "https://content.presspage.com/uploads/3228/248c0d6b-1945-4e07-95af-a53d87fcc1df/P90546625_highRes_the-new-bmw-i4-e-dri.jpg?10000",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.bmwgroup.com/global/legal-notice/"
+    },
+    {
+      "path": "/img/cars/bmw-i4/bmw_i4_07.webp",
+      "author": "BMW AG",
+      "source": "https://content.presspage.com/uploads/3228/1600c6e4-e949-4e00-898c-dc62440d66ce/P90546607_highRes_the-new-bmw-i4-e-dri.jpg?10000",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.bmwgroup.com/global/legal-notice/"
+    },
+    {
+      "path": "/img/cars/bmw-i4/bmw_i4_08.webp",
+      "author": "BMW AG",
+      "source": "https://content.presspage.com/uploads/3228/a4028501-69f1-4491-8b46-030cf367b2a8/P90546604_highRes_the-new-bmw-i4-e-dri.jpg?10000",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.bmwgroup.com/global/legal-notice/"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=BMW+i4+Gran+Coupe+2025+prueba",
+      "thumb": "img/cars/bmw-i4/bmw_i4_01.webp"
+    },
+    {
+      "title": "Electricos.eu en Instagram",
+      "url": "https://www.instagram.com/electricos.eu/"
+    },
+    {
+      "title": "Electricos.eu en TikTok",
+      "url": "https://www.tiktok.com/@electricoseu"
+    }
+  ]
+},
+{
+  "id": 276,
+  "brand": "Honda",
+  "model": "e:Ny1",
+  "brandSlug": "honda",
+  "slug": "honda-eny1",
+  "type": "SUV compacto",
+  "launchYear": 2023,
+  "discontinued": true,
+  "brandInfo": {
+    "logo": "img/brands/honda.svg",
+    "group": "Honda Motor Co., Ltd.",
+    "relation": "Fabricante",
+    "note": "Honda Motor Co., Ltd. es un fabricante japonés de automóviles y motocicletas fundado en 1948.",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Honda.svg"
+  },
+  "countryOrigin": "Japón",
+  "automotiveGroup": "Honda Motor Co., Ltd.",
+  "priceMin": 52400,
+  "priceMax": 55400,
+  "priceText": "52.400–55.400 € (PVP histórico)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP histórico de España con IVA, antes de descuentos y ayudas.",
+    "source": "https://hondanews.eu/es/es/cars/media/pressreleases/442917/honda-anuncia-los-precios-de-sus-tres-nuevos-suv-electrificados"
+  },
+  "batteryText": "68,8 kWh brutos / 61,9 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "204 CV (150 kW)",
+  "frunkText": "No dispone",
+  "brandUrl": "https://www.honda.es/cars.html",
+  "warranty": {
+    "vehicle": "3 años / 100.000 km",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Modelo descatalogado en abril de 2026."
+  },
+  "sources": [
+    "https://hondanews.eu/es/es/cars/media/pressreleases/442917/honda-anuncia-los-precios-de-sus-tres-nuevos-suv-electrificados",
+    "https://hondanews.eu/es/es/cars/media/pressreleases/443573/honda-eny1-2023",
+    "https://hondanews.eu/eu/en/cars/media/pressreleases/445404/2023-honda-eny1-technical-specification",
+    "https://www.hondacanarias.com/cars/eny1/specification",
+    "https://www.motor.es/noticias/honda-eny1-paro-produccion-europa-2026113850.html",
+    "https://hondanews.eu/es/es/cars/models/archive",
+    "https://www.km77.com/coches/honda/eny1/2024/estandar/estandar/eny1/datos",
+    "https://www.km77.com/coches/honda/eny1/2024/estandar/estandar/eny1-advance/datos",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/eny1/1generation/328875/",
+    "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6395-honda-eny1/honda-eny1.pdf#page=11",
+    "https://www.honda.es/content/dam/local/spain/cars/owners/Honda%20European%20Warranty%20Conditions_ES_2024v5.pdf#page=5",
+    "https://www.honda.es/cars/owners/honda-warranty.html",
+    "https://www.carwow.es/honda/e-ny1/colores"
+  ],
+  "colorSources": [
+    "https://hondanews.eu/es/es/cars/media/pressreleases/443573/honda-eny1-2023",
+    "https://www.carwow.es/honda/e-ny1/colores"
+  ],
+  "colors": [
+    {
+      "name": "Aqua Topaz",
+      "hex": "#5298AD"
+    },
+    {
+      "name": "Platinum White",
+      "hex": "#F4F4EF"
+    },
+    {
+      "name": "Crystal Black",
+      "hex": "#202226"
+    },
+    {
+      "name": "Urban Grey",
+      "hex": "#74787E"
+    },
+    {
+      "name": "Vermilion Red",
+      "hex": "#A52835"
+    }
+  ],
+  "rangeText": "412 km WLTP",
+  "minRangeVal": 412,
+  "maxRangeVal": 412,
+  "trunk": 361,
+  "trunkText": "344–361 L",
+  "seats": 5,
+  "seatsText": "5",
+  "acceleration": "7,6 s",
+  "dimensions": "4,387 × 1,790 × 1,584 m",
+  "charging": "78 kW CC · 10–80 % en 45 min · 11 kW CA",
+  "weightKg": 1730,
+  "weightText": "1.730–1.752 kg",
+  "description": "El Honda e:Ny1 es un SUV compacto de cinco plazas. Fue el primer SUV cien por cien eléctrico de Honda en Europa, con un motor delantero de 204 CV y una batería de 68,8 kWh brutos. Los acabados Elegance y Advance homologan 412 km WLTP. Dejó de comercializarse como modelo nuevo en 2026.",
+  "highlights": [
+    "Motor de 204 CV y 310 Nm.",
+    "412 km de autonomía WLTP en los dos acabados.",
+    "Pantalla central vertical de 15,1 pulgadas."
+  ],
+  "considerations": [
+    "Carga rápida de 78 kW: del 10 al 80 % en 45 minutos.",
+    "El maletero del Advance tiene 344 L, frente a los 361 L del Elegance.",
+    "Modelo descatalogado; puede quedar stock en concesionarios."
+  ],
+  "idealFor": [
+    "Uso diario",
+    "Familias",
+    "Desplazamientos interurbanos"
+  ],
+  "chargingInfo": {
+    "dcMax": "78 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 45 min",
+    "connector": "Tipo 2 / CCS2"
+  },
+  "buyerNote": "Modelo descatalogado en abril de 2026; puede quedar stock en concesionarios.",
+  "technicalNotes": {},
+  "trims": [
+    {
+      "name": "Elegance",
+      "price": "52.400 € (histórico)",
+      "priceValue": 52400,
+      "battery": "68,8 kWh brutos / 61,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "204 CV (150 kW)",
+      "range": "412 km WLTP",
+      "rangeValue": 412,
+      "accel": "7,6 s",
+      "weightKg": 1730,
+      "weightText": "1.730 kg",
+      "trunk": 361,
+      "trunkText": "361 L / 1.176 L con asientos abatidos",
+      "frunkText": "No dispone",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,387 × 1,790 × 1,584 m",
+      "charging": "78 kW CC / 11 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://hondanews.eu/eu/en/cars/media/pressreleases/445404/2023-honda-eny1-technical-specification"
+    },
+    {
+      "name": "Advance",
+      "price": "55.400 € (histórico)",
+      "priceValue": 55400,
+      "battery": "68,8 kWh brutos / 61,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "204 CV (150 kW)",
+      "range": "412 km WLTP",
+      "rangeValue": 412,
+      "accel": "7,6 s",
+      "weightKg": 1752,
+      "weightText": "1.752 kg",
+      "trunk": 344,
+      "trunkText": "344 L / 1.136 L con asientos abatidos",
+      "frunkText": "No dispone",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,387 × 1,790 × 1,584 m",
+      "charging": "78 kW CC / 11 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://hondanews.eu/eu/en/cars/media/pressreleases/445404/2023-honda-eny1-technical-specification"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Honda e:Ny1 – vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Honda+e%3ANy1+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/honda-eny1/honda_eny1_01.webp"
+    }
+  ],
+  "images": [
+    "img/cars/honda-eny1/honda_eny1_01.webp",
+    "img/cars/honda-eny1/honda_eny1_02.webp",
+    "img/cars/honda-eny1/honda_eny1_03.webp",
+    "img/cars/honda-eny1/honda_eny1_04.webp",
+    "img/cars/honda-eny1/honda_eny1_05.webp",
+    "img/cars/honda-eny1/honda_eny1_06.webp",
+    "img/cars/honda-eny1/honda_eny1_07.webp",
+    "img/cars/honda-eny1/honda_eny1_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/honda-eny1/honda_eny1_01.webp",
+      "author": "© M 93",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_e-Ny1_%E2%80%93_f_18042025.jpg"
+    },
+    {
+      "path": "/img/cars/honda-eny1/honda_eny1_02.webp",
+      "author": "Alexander-93",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_e-Ny1_Auto_Zuerich_2023_1X7A1068.jpg"
+    },
+    {
+      "path": "/img/cars/honda-eny1/honda_eny1_03.webp",
+      "author": "© M 93",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_e-Ny1_%E2%80%93_h_18042025.jpg"
+    },
+    {
+      "path": "/img/cars/honda-eny1/honda_eny1_04.webp",
+      "author": "Alexander-93",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_e-Ny1_Auto_Zuerich_2023_1X7A1216.jpg"
+    },
+    {
+      "path": "/img/cars/honda-eny1/honda_eny1_05.webp",
+      "author": "Harvey Bold",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Honda_e-Ny1_Advance_-_68kWh_(204PS)_Electric_-_Urban_Grey_-_02-2024,_Front.jpg"
+    },
+    {
+      "path": "/img/cars/honda-eny1/honda_eny1_06.webp",
+      "author": "Alexander-93",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_e-Ny1_Auto_Zuerich_2023_1X7A1158.jpg"
+    },
+    {
+      "path": "/img/cars/honda-eny1/honda_eny1_07.webp",
+      "author": "Alexander-93",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Honda_e-Ny1_IAA_2023_1X7A0562.jpg"
+    },
+    {
+      "path": "/img/cars/honda-eny1/honda_eny1_08.webp",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Honda_eNy1.jpg"
+    }
+  ],
+  "galleryNote": "El equipamiento puede variar según el acabado."
 }
 ];
