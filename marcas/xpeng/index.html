@@ -44,7 +44,7 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
 <div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>China</strong></div><div class="brand-fact"><small>Fundación</small><strong>2014</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>XPENG, Inc.</strong></div></div>
 <section class="brand-section"><h2>Sobre XPENG</h2><p>XPENG desarrolla vehículos eléctricos conectados, software y sistemas avanzados de asistencia a la conducción.</p><h2>Grupo y alianzas</h2><p>Es independiente y mantiene una colaboración estratégica con Volkswagen para tecnología y desarrollo de vehículos eléctricos.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de XPENG</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de XPENG" loading="lazy" src="/comparador/?marca=XPENG&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=XPENG">Ver y comparar todos los XPENG</a></section></main>
-<script src="/data/cars.js"></script><script>
+<script src="/data/cars.js?v=20261230-catalogo-15"></script><script>
 const name="XPENG";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";

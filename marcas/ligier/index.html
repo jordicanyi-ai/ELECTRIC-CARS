@@ -44,7 +44,7 @@ h1{font-size:clamp(38px,5vw,70px);margin:0;font-weight:850;line-height:1.1}
 <div class="brand-details"><div class="brand-fact"><small>País de origen</small><strong>Francia</strong></div><div class="brand-fact"><small>Fundación</small><strong>1968</strong></div><div class="brand-fact"><small>Grupo automovilístico</small><strong>Ligier Group</strong></div></div>
 <section class="brand-section"><h2>Sobre Ligier</h2><p>Ligier nació en Francia en 1968, fundada por Guy Ligier. Tras su trayectoria en el automovilismo deportivo, se especializó en cuadriciclos urbanos y ofrece modelos 100 % eléctricos.</p><h2>Grupo y alianzas</h2><p>Ligier Group nació en 2008 de la unión de Ligier y Microcar. Fabrica vehículos ligeros en Francia.</p></section>
 <section class="brand-models"><h2>Modelos eléctricos de Ligier</h2><p id="brand-count"></p><iframe class="brand-catalogue-frame" title="Fichas de coches eléctricos de Ligier" loading="lazy" src="/comparador/?marca=Ligier&brandEmbed=1#cars-grid"></iframe><div class="brand-models-grid" id="brand-models" hidden></div><a class="brand-action" href="/comparador/?marca=Ligier">Ver y comparar todos los Ligier</a></section></main>
-<script src="/data/cars.js?v=20261228-ligier-js50"></script><script>
+<script src="/data/cars.js?v=20261230-catalogo-15"></script><script>
 const name="Ligier";
 const models=carsData.filter(car=>car.brand.toLocaleLowerCase("es")===name.toLocaleLowerCase("es") && Array.isArray(car.images)&&car.images.length);
 document.getElementById("brand-count").textContent=models.length+" modelos en nuestro catálogo";

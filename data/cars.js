@@ -75351,5 +75351,2304 @@ const carsData = [
       "thumb": "img/cars/iveco-edaily-furgon/iveco_edaily_furgon_01.webp"
     }
   ]
+},
+{
+  "id": 308,
+  "brand": "MG",
+  "model": "MG5 Electric",
+  "brandSlug": "mg",
+  "slug": "mg-mg5-electric",
+  "type": "Familiar",
+  "launchYear": 2022,
+  "countryOrigin": "Reino Unido",
+  "automotiveGroup": "SAIC Motor",
+  "brandInfo": {
+    "group": "SAIC Motor",
+    "relation": "Marca del grupo",
+    "note": "MG es una marca de origen británico integrada en SAIC Motor.",
+    "logo": "img/brands/mg.svg"
+  },
+  "priceMin": 35490,
+  "priceMax": 40190,
+  "priceText": "35.490–40.190 € (PVP histórico)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Última tarifa de referencia en España (02/2025), IVA incluido, antes de descuentos y ayudas.",
+    "source": "https://www.km77.com/coches/mg/mg5/2022/estandar/electric/mg5-electric/datos"
+  },
+  "minRangeVal": 310,
+  "maxRangeVal": 400,
+  "rangeText": "310–400 km WLTP",
+  "batteryText": "50,3 kWh / 61,1 kWh",
+  "batteryType": "LFP / NMC",
+  "powerText": "156–177 CV (115–130 kW)",
+  "trunk": 479,
+  "trunkText": "479 L / 1367 L con asientos abatidos",
+  "frunk": 0,
+  "frunkText": "No dispone",
+  "seats": 5,
+  "seatsText": "5",
+  "acceleration": "7,7 s",
+  "dimensions": "4,600 × 1,818 × 1,543 m",
+  "charging": "87 kW CC · 11 kW CA",
+  "weightKg": 1562,
+  "weightText": "1.562 kg",
+  "description": "El MG5 Electric fue uno de los primeros familiares eléctricos en llegar a España. Combina una carrocería de cinco puertas, un maletero de 479 litros y dos tamaños de batería, pensados para la ciudad y los viajes en familia.",
+  "highlights": [
+    "Maletero de 479 litros ampliable a 1.367 litros.",
+    "Dos baterías con hasta 400 km WLTP.",
+    "Carga trifásica a 11 kW y función V2L."
+  ],
+  "considerations": [
+    "Carga rápida de 87 kW.",
+    "Modelo descatalogado; consultar disponibilidad."
+  ],
+  "idealFor": [
+    "Uso familiar",
+    "Viajes",
+    "Conducción diaria"
+  ],
+  "chargingInfo": {
+    "dcMax": "87 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "40 min del 10 al 80 %",
+    "connector": "Tipo 2 / CCS2"
+  },
+  "warranty": {
+    "vehicle": "7 años / 150.000 km",
+    "battery": "7 años / 150.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Dover White",
+      "hex": "#f4f4f1"
+    },
+    {
+      "name": "Pebble Black",
+      "hex": "#232323"
+    },
+    {
+      "name": "Diamond Red",
+      "hex": "#b72031"
+    },
+    {
+      "name": "Medal Silver",
+      "hex": "#a9adb2"
+    }
+  ],
+  "colorSources": [
+    "https://news.mgmotor.eu/pt/press/new-mg5-electric-worlds-first-all-electric-station-wagon/"
+  ],
+  "brandUrl": "https://www.mgmotor.eu/es-ES/",
+  "discontinued": true,
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Descatalogado",
+    "publicNote": "Modelo descatalogado en 2025; disponibilidad sujeta a existencias."
+  },
+  "buyerNote": "Modelo descatalogado en 2025; disponibilidad sujeta a existencias.",
+  "sources": [
+    "https://www.km77.com/coches/mg/mg5/2022/estandar/electric/mg5-electric/datos",
+    "https://www.km77.com/coches/mg/mg5/2022/estandar/electric/mg5-electric-autonomia-standard-luxury/datos",
+    "https://www.km77.com/coches/mg/mg5/2022/estandar/electric/mg5-electric-gran-autonomia/datos",
+    "https://www.km77.com/coches/mg/mg5/2022/estandar/electric/mg5-electric-autonomia-long-luxury/datos",
+    "https://news.mgmotor.eu/pt/press/new-mg5-electric-worlds-first-all-electric-station-wagon/",
+    "https://cdn.mgmotor.eu/files/Pol%C3%ADtica-de-garant%C3%ADas-de-MG-para-veh%C3%ADculos-matriculados-a-partir-del-1-de-enero-de_2022.pdf#page=4",
+    "https://ev-database.org/car/1646/MG-MG5-Electric-Standard-Range",
+    "https://ev-database.org/car/1474/MG-MG5-Electric-Long-Range"
+  ],
+  "technicalNotes": "La tarifa sin descuento se reconstruye sumando al precio publicado el descuento oficial; el importe neto más IVA corrobora el total.",
+  "images": [
+    "/img/cars/mg-mg5-electric/mg_mg5_electric_01.webp",
+    "/img/cars/mg-mg5-electric/mg_mg5_electric_02.webp",
+    "/img/cars/mg-mg5-electric/mg_mg5_electric_03.webp",
+    "/img/cars/mg-mg5-electric/mg_mg5_electric_04.webp",
+    "/img/cars/mg-mg5-electric/mg_mg5_electric_05.webp",
+    "/img/cars/mg-mg5-electric/mg_mg5_electric_06.webp",
+    "/img/cars/mg-mg5-electric/mg_mg5_electric_07.webp",
+    "/img/cars/mg-mg5-electric/mg_mg5_electric_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mg-mg5-electric/mg_mg5_electric_01.webp",
+      "author": "© MG Motor Europe",
+      "source": "https://news.mgmotor.eu/es/image-bank/mg5-electric/",
+      "license": "Uso editorial gratuito autorizado por MG Motor Europe",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/mg5-electric/",
+      "note": "Tres cuartos delantero."
+    },
+    {
+      "path": "/img/cars/mg-mg5-electric/mg_mg5_electric_02.webp",
+      "author": "© MG Motor Europe",
+      "source": "https://news.mgmotor.eu/es/image-bank/mg5-electric/",
+      "license": "Uso editorial gratuito autorizado por MG Motor Europe",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/mg5-electric/",
+      "note": "Perfil."
+    },
+    {
+      "path": "/img/cars/mg-mg5-electric/mg_mg5_electric_03.webp",
+      "author": "© MG Motor Europe",
+      "source": "https://news.mgmotor.eu/es/image-bank/mg5-electric/",
+      "license": "Uso editorial gratuito autorizado por MG Motor Europe",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/mg5-electric/",
+      "note": "Tres cuartos trasero."
+    },
+    {
+      "path": "/img/cars/mg-mg5-electric/mg_mg5_electric_04.webp",
+      "author": "© MG Motor Europe",
+      "source": "https://news.mgmotor.eu/es/image-bank/mg5-electric/",
+      "license": "Uso editorial gratuito autorizado por MG Motor Europe",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/mg5-electric/",
+      "note": "Salpicadero."
+    },
+    {
+      "path": "/img/cars/mg-mg5-electric/mg_mg5_electric_05.webp",
+      "author": "© MG Motor Europe",
+      "source": "https://news.mgmotor.eu/es/image-bank/mg5-electric/",
+      "license": "Uso editorial gratuito autorizado por MG Motor Europe",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/mg5-electric/",
+      "note": "Asientos delanteros."
+    },
+    {
+      "path": "/img/cars/mg-mg5-electric/mg_mg5_electric_06.webp",
+      "author": "© MG Motor Europe",
+      "source": "https://news.mgmotor.eu/es/image-bank/mg5-electric/",
+      "license": "Uso editorial gratuito autorizado por MG Motor Europe",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/mg5-electric/",
+      "note": "Asientos traseros."
+    },
+    {
+      "path": "/img/cars/mg-mg5-electric/mg_mg5_electric_07.webp",
+      "author": "© MG Motor Europe",
+      "source": "https://news.mgmotor.eu/es/image-bank/mg5-electric/",
+      "license": "Uso editorial gratuito autorizado por MG Motor Europe",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/mg5-electric/",
+      "note": "Maletero."
+    },
+    {
+      "path": "/img/cars/mg-mg5-electric/mg_mg5_electric_08.webp",
+      "author": "© MG Motor Europe",
+      "source": "https://news.mgmotor.eu/es/image-bank/mg5-electric/",
+      "license": "Uso editorial gratuito autorizado por MG Motor Europe",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/mg5-electric/",
+      "note": "Vista exterior en carretera."
+    }
+  ],
+  "photoSources": [
+    "https://news.mgmotor.eu/es/image-bank/mg5-electric/"
+  ],
+  "trims": [
+    {
+      "name": "Autonomía Estándar Comfort",
+      "price": "35.490 € (histórico)",
+      "priceValue": 35490,
+      "battery": "50,3 kWh",
+      "batteryType": "LFP",
+      "power": "177 CV (130 kW)",
+      "range": "320 km WLTP",
+      "rangeValue": 320,
+      "accel": "7,7 s",
+      "weightKg": 1562,
+      "weightText": "1.562 kg",
+      "trunk": 479,
+      "trunkText": "479 L",
+      "frunkText": "No dispone",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,600 × 1,818 × 1,543 m",
+      "charging": "87 kW CC / 11 kW CA; 40 min 10–80 %",
+      "source": "https://www.km77.com/coches/mg/mg5/2022/estandar/electric/mg5-electric/datos"
+    },
+    {
+      "name": "Autonomía Estándar Luxury",
+      "price": "36.990 € (histórico)",
+      "priceValue": 36990,
+      "battery": "50,3 kWh",
+      "batteryType": "LFP",
+      "power": "177 CV (130 kW)",
+      "range": "310 km WLTP",
+      "rangeValue": 310,
+      "accel": "7,7 s",
+      "weightKg": 1562,
+      "weightText": "1.562 kg",
+      "trunk": 479,
+      "trunkText": "479 L",
+      "frunkText": "No dispone",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,600 × 1,818 × 1,543 m",
+      "charging": "87 kW CC / 11 kW CA; 40 min 10–80 %",
+      "source": "https://www.km77.com/coches/mg/mg5/2022/estandar/electric/mg5-electric-autonomia-standard-luxury/datos"
+    },
+    {
+      "name": "Gran Autonomía Comfort",
+      "price": "38.690 € (histórico)",
+      "priceValue": 38690,
+      "battery": "61,1 kWh",
+      "batteryType": "NMC",
+      "power": "156 CV (115 kW)",
+      "range": "400 km WLTP",
+      "rangeValue": 400,
+      "accel": "7,7 s",
+      "weightKg": 1562,
+      "weightText": "1.562 kg",
+      "trunk": 479,
+      "trunkText": "479 L",
+      "frunkText": "No dispone",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,600 × 1,818 × 1,543 m",
+      "charging": "87 kW CC / 11 kW CA; 40 min 10–80 %",
+      "source": "https://www.km77.com/coches/mg/mg5/2022/estandar/electric/mg5-electric-gran-autonomia/datos"
+    },
+    {
+      "name": "Gran Autonomía Luxury",
+      "price": "40.190 € (histórico)",
+      "priceValue": 40190,
+      "battery": "61,1 kWh",
+      "batteryType": "NMC",
+      "power": "156 CV (115 kW)",
+      "range": "380 km WLTP",
+      "rangeValue": 380,
+      "accel": "7,7 s",
+      "weightKg": 1562,
+      "weightText": "1.562 kg",
+      "trunk": 479,
+      "trunkText": "479 L",
+      "frunkText": "No dispone",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,600 × 1,818 × 1,543 m",
+      "charging": "87 kW CC / 11 kW CA; 40 min 10–80 %",
+      "source": "https://www.km77.com/coches/mg/mg5/2022/estandar/electric/mg5-electric-autonomia-long-luxury/datos"
+    }
+  ],
+  "galleryNote": "Fotografías del modelo comercializado.",
+  "videos": [
+    {
+      "title": "MG MG5 Electric — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=mg-mg5-electric+prueba+Espa%C3%B1a",
+      "thumb": "/img/cars/mg-mg5-electric/mg_mg5_electric_01.webp"
+    }
+  ]
+},
+{
+  "id": 309,
+  "brand": "MG",
+  "model": "ZS EV",
+  "brandSlug": "mg",
+  "slug": "mg-zs-ev",
+  "type": "SUV compacto",
+  "launchYear": 2022,
+  "countryOrigin": "Reino Unido",
+  "automotiveGroup": "SAIC Motor",
+  "brandInfo": {
+    "group": "SAIC Motor",
+    "relation": "Marca del grupo",
+    "note": "MG es una marca de origen británico integrada en SAIC Motor.",
+    "logo": "img/brands/mg.svg"
+  },
+  "priceMin": 33690,
+  "priceMax": 40490,
+  "priceText": "33.690–40.490 € (PVP histórico)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Última tarifa de referencia en España (02/2025), IVA incluido, antes de descuentos y ayudas.",
+    "source": "https://www.km77.com/coches/mg/zs/2022/estandar/ev/zs-ev-standard-range-comfort/datos"
+  },
+  "minRangeVal": 320,
+  "maxRangeVal": 440,
+  "rangeText": "320–440 km WLTP",
+  "batteryText": "50,3 kWh / 70 kWh",
+  "batteryType": "LFP / NMC",
+  "powerText": "156–177 CV (115–130 kW)",
+  "trunk": 448,
+  "trunkText": "448 L / 1166 L con asientos abatidos",
+  "frunk": 0,
+  "frunkText": "No dispone",
+  "seats": 5,
+  "seatsText": "5",
+  "acceleration": "8,6 s",
+  "dimensions": "4,323 × 1,809 × 1,649 m",
+  "charging": "92 kW CC · 6,6–11 kW CA",
+  "weightKg": 1570,
+  "weightText": "1.570 kg",
+  "description": "El MG ZS EV renovado fue el SUV eléctrico compacto de acceso de la marca. Se ofreció con dos baterías y cinco plazas, una alternativa práctica por su habitáculo, su maletero y la carga bidireccional V2L.",
+  "highlights": [
+    "Dos baterías con 320 o 440 km WLTP.",
+    "Maletero de 448 litros.",
+    "Función V2L y asistentes MG Pilot."
+  ],
+  "considerations": [
+    "Cargador de corriente alterna de 6,6 kW con la batería pequeña.",
+    "Modelo descatalogado; consultar disponibilidad."
+  ],
+  "idealFor": [
+    "Uso familiar",
+    "Viajes",
+    "Conducción diaria"
+  ],
+  "chargingInfo": {
+    "dcMax": "92 kW",
+    "acMax": "6,6–11 kW",
+    "fastChargeText": "40 min del 10 al 80 %",
+    "connector": "Tipo 2 / CCS2"
+  },
+  "warranty": {
+    "vehicle": "7 años / 150.000 km",
+    "battery": "7 años / 150.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Como Blue",
+      "hex": "#1789c7"
+    },
+    {
+      "name": "Dover White",
+      "hex": "#f4f4f6"
+    },
+    {
+      "name": "Cosmic Silver",
+      "hex": "#b5b7ba"
+    },
+    {
+      "name": "Diamond Red",
+      "hex": "#b72031"
+    },
+    {
+      "name": "Pebble Black",
+      "hex": "#242424"
+    }
+  ],
+  "colorSources": [
+    "https://news.mgmotor.eu/press/2021-mg-zs-ev-renewed-design-longer-range-and-more-technology/"
+  ],
+  "brandUrl": "https://www.mgmotor.eu/es-ES/",
+  "discontinued": true,
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Descatalogado",
+    "publicNote": "Modelo descatalogado en 2025; disponibilidad sujeta a existencias."
+  },
+  "buyerNote": "Modelo descatalogado en 2025; disponibilidad sujeta a existencias.",
+  "sources": [
+    "https://www.km77.com/coches/mg/zs/2022/estandar/ev/zs-ev-standard-range-comfort/datos",
+    "https://www.km77.com/coches/mg/zs/2022/estandar/ev/zs-ev-autonomia-standard-luxury/datos",
+    "https://www.km77.com/coches/mg/zs/2022/estandar/ev/zs-ev-long-range-comfort/datos",
+    "https://www.km77.com/coches/mg/zs/2022/estandar/ev/zs-ev-autonomia-long-luxury/datos",
+    "https://news.mgmotor.eu/press/2021-mg-zs-ev-renewed-design-longer-range-and-more-technology/",
+    "https://cdn.mgmotor.eu/files/Pol%C3%ADtica-de-garant%C3%ADas-de-MG-para-veh%C3%ADculos-matriculados-a-partir-del-1-de-enero-de_2022.pdf#page=4",
+    "https://ev-database.org/car/1540/MG-ZS-EV-Standard-Range",
+    "https://ev-database.org/car/1541/MG-ZS-EV-Long-Range",
+    "https://cdn.mgmotor.eu/files/Fiche-produit-MG-ZS-EV-au-01-01-24.pdf#page=2",
+    "https://news.mgmotor.eu/es/press/degradacion-baterias-mg/",
+    "https://www.autopista.es/coches/mg/zs/zs-ev-standard-range-comfort/"
+  ],
+  "technicalNotes": "La tarifa sin descuento se reconstruye sumando al precio publicado el descuento oficial; el importe neto más IVA corrobora el total.",
+  "images": [
+    "/img/cars/mg-zs-ev/mg_zs_ev_01.webp",
+    "/img/cars/mg-zs-ev/mg_zs_ev_02.webp",
+    "/img/cars/mg-zs-ev/mg_zs_ev_03.webp",
+    "/img/cars/mg-zs-ev/mg_zs_ev_04.webp",
+    "/img/cars/mg-zs-ev/mg_zs_ev_05.webp",
+    "/img/cars/mg-zs-ev/mg_zs_ev_06.webp",
+    "/img/cars/mg-zs-ev/mg_zs_ev_07.webp",
+    "/img/cars/mg-zs-ev/mg_zs_ev_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mg-zs-ev/mg_zs_ev_01.webp",
+      "author": "© MG Motor Europe",
+      "source": "https://news.mgmotor.eu/es/image-bank/2021-new-mg-zs-ev/",
+      "license": "Uso editorial gratuito autorizado por MG Motor Europe",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/2021-new-mg-zs-ev/",
+      "note": "Tres cuartos delantero."
+    },
+    {
+      "path": "/img/cars/mg-zs-ev/mg_zs_ev_02.webp",
+      "author": "© MG Motor Europe",
+      "source": "https://news.mgmotor.eu/es/image-bank/2021-new-mg-zs-ev/",
+      "license": "Uso editorial gratuito autorizado por MG Motor Europe",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/2021-new-mg-zs-ev/",
+      "note": "Perfil."
+    },
+    {
+      "path": "/img/cars/mg-zs-ev/mg_zs_ev_03.webp",
+      "author": "© MG Motor Europe",
+      "source": "https://news.mgmotor.eu/es/image-bank/2021-new-mg-zs-ev/",
+      "license": "Uso editorial gratuito autorizado por MG Motor Europe",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/2021-new-mg-zs-ev/",
+      "note": "Tres cuartos trasero."
+    },
+    {
+      "path": "/img/cars/mg-zs-ev/mg_zs_ev_04.webp",
+      "author": "© MG Motor Europe",
+      "source": "https://news.mgmotor.eu/es/image-bank/2021-new-mg-zs-ev/",
+      "license": "Uso editorial gratuito autorizado por MG Motor Europe",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/2021-new-mg-zs-ev/",
+      "note": "Salpicadero."
+    },
+    {
+      "path": "/img/cars/mg-zs-ev/mg_zs_ev_05.webp",
+      "author": "© MG Motor Europe",
+      "source": "https://news.mgmotor.eu/es/image-bank/2021-new-mg-zs-ev/",
+      "license": "Uso editorial gratuito autorizado por MG Motor Europe",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/2021-new-mg-zs-ev/",
+      "note": "Asientos delanteros."
+    },
+    {
+      "path": "/img/cars/mg-zs-ev/mg_zs_ev_06.webp",
+      "author": "© MG Motor Europe",
+      "source": "https://news.mgmotor.eu/es/image-bank/2021-new-mg-zs-ev/",
+      "license": "Uso editorial gratuito autorizado por MG Motor Europe",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/2021-new-mg-zs-ev/",
+      "note": "Asientos traseros."
+    },
+    {
+      "path": "/img/cars/mg-zs-ev/mg_zs_ev_07.webp",
+      "author": "© MG Motor Europe",
+      "source": "https://news.mgmotor.eu/es/image-bank/2021-new-mg-zs-ev/",
+      "license": "Uso editorial gratuito autorizado por MG Motor Europe",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/2021-new-mg-zs-ev/",
+      "note": "Maletero."
+    },
+    {
+      "path": "/img/cars/mg-zs-ev/mg_zs_ev_08.webp",
+      "author": "© MG Motor Europe",
+      "source": "https://news.mgmotor.eu/es/image-bank/2021-new-mg-zs-ev/",
+      "license": "Uso editorial gratuito autorizado por MG Motor Europe",
+      "licenseUrl": "https://news.mgmotor.eu/es/image-bank/2021-new-mg-zs-ev/",
+      "note": "Vista exterior en carretera."
+    }
+  ],
+  "photoSources": [
+    "https://news.mgmotor.eu/es/image-bank/2021-new-mg-zs-ev/"
+  ],
+  "trims": [
+    {
+      "name": "Autonomía Estándar Comfort",
+      "price": "33.690 € (histórico)",
+      "priceValue": 33690,
+      "battery": "50,3 kWh",
+      "batteryType": "LFP",
+      "power": "177 CV (130 kW)",
+      "range": "320 km WLTP",
+      "rangeValue": 320,
+      "accel": "8,6 s",
+      "weightKg": 1570,
+      "weightText": "1.570 kg",
+      "trunk": 448,
+      "trunkText": "448 L",
+      "frunkText": "No dispone",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,323 × 1,809 × 1,649 m",
+      "charging": "92 kW CC / 6,6 kW CA; 40 min 10–80 %",
+      "source": "https://www.km77.com/coches/mg/zs/2022/estandar/ev/zs-ev-standard-range-comfort/datos"
+    },
+    {
+      "name": "Autonomía Estándar Luxury",
+      "price": "35.390 € (histórico)",
+      "priceValue": 35390,
+      "battery": "50,3 kWh",
+      "batteryType": "LFP",
+      "power": "177 CV (130 kW)",
+      "range": "320 km WLTP",
+      "rangeValue": 320,
+      "accel": "8,6 s",
+      "weightKg": 1610,
+      "weightText": "1.610 kg",
+      "trunk": 448,
+      "trunkText": "448 L",
+      "frunkText": "No dispone",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,323 × 1,809 × 1,649 m",
+      "charging": "92 kW CC / 6,6 kW CA; 40 min 10–80 %",
+      "source": "https://www.km77.com/coches/mg/zs/2022/estandar/ev/zs-ev-autonomia-standard-luxury/datos"
+    },
+    {
+      "name": "Gran Autonomía Comfort",
+      "price": "38.190 € (histórico)",
+      "priceValue": 38190,
+      "battery": "70 kWh",
+      "batteryType": "NMC",
+      "power": "156 CV (115 kW)",
+      "range": "440 km WLTP",
+      "rangeValue": 440,
+      "accel": "8,6 s",
+      "weightKg": 1620,
+      "weightText": "1.620 kg",
+      "trunk": 448,
+      "trunkText": "448 L",
+      "frunkText": "No dispone",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,323 × 1,809 × 1,649 m",
+      "charging": "92 kW CC / 11 kW CA; 40 min 10–80 %",
+      "source": "https://www.km77.com/coches/mg/zs/2022/estandar/ev/zs-ev-long-range-comfort/datos"
+    },
+    {
+      "name": "Gran Autonomía Luxury",
+      "price": "40.490 € (histórico)",
+      "priceValue": 40490,
+      "battery": "70 kWh",
+      "batteryType": "NMC",
+      "power": "156 CV (115 kW)",
+      "range": "440 km WLTP",
+      "rangeValue": 440,
+      "accel": "8,6 s",
+      "weightKg": 1620,
+      "weightText": "1.620 kg",
+      "trunk": 448,
+      "trunkText": "448 L",
+      "frunkText": "No dispone",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,323 × 1,809 × 1,649 m",
+      "charging": "92 kW CC / 11 kW CA; 40 min 10–80 %",
+      "source": "https://www.km77.com/coches/mg/zs/2022/estandar/ev/zs-ev-autonomia-long-luxury/datos"
+    }
+  ],
+  "galleryNote": "Fotografías del modelo comercializado.",
+  "videos": [
+    {
+      "title": "MG ZS EV — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=mg-zs-ev+prueba+Espa%C3%B1a",
+      "thumb": "/img/cars/mg-zs-ev/mg_zs_ev_01.webp"
+    }
+  ]
+},
+{
+  "id": 310,
+  "brand": "Jaguar",
+  "model": "I-PACE",
+  "brandSlug": "jaguar",
+  "slug": "jaguar-i-pace",
+  "type": "SUV mediano",
+  "launchYear": 2018,
+  "countryOrigin": "Reino Unido",
+  "automotiveGroup": "Jaguar Land Rover (Tata Motors)",
+  "brandInfo": {
+    "group": "Jaguar Land Rover (Tata Motors)",
+    "relation": "Marca del grupo",
+    "note": "Jaguar nació en Reino Unido en 1922 como Swallow Sidecar Company y forma parte de Jaguar Land Rover, propiedad de Tata Motors.",
+    "logo": "img/brands/jaguar.svg",
+    "founded": 1922,
+    "countryOrigin": "Reino Unido",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Jaguar_wordmark_2021.svg",
+    "logoLicense": "Dominio público (PD-textlogo); marca registrada"
+  },
+  "priceMin": 95000,
+  "priceMax": 102750,
+  "priceText": "95.000–102.750 € (PVP histórico)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Última tarifa de referencia en España (01/2023), IVA incluido, antes de descuentos y ayudas.",
+    "source": "https://www.km77.com/coches/jaguar/i-pace/2018/estandar/se/i-pace-ev400-awd-auto-r-dynamic-se/datos"
+  },
+  "minRangeVal": 470,
+  "maxRangeVal": 470,
+  "rangeText": "470 km WLTP",
+  "batteryText": "90 kWh brutos (84,7 útiles)",
+  "batteryType": "NMC",
+  "powerText": "400 CV (294 kW)",
+  "trunk": 505,
+  "trunkText": "505 L / 1163 L con asientos abatidos",
+  "frunk": 27,
+  "frunkText": "27 L",
+  "seats": 5,
+  "seatsText": "5",
+  "acceleration": "4,8 s",
+  "dimensions": "4,682 × 1,895 × 1,565 m",
+  "charging": "100 kW CC · 11 kW CA",
+  "weightKg": 2208,
+  "weightText": "2.208 kg",
+  "description": "El Jaguar I-PACE fue el primer modelo completamente eléctrico de Jaguar. La última actualización, correspondiente al año modelo 2024, combinaba dos motores eléctricos de 400 CV, tracción integral y una batería de 90 kWh. La producción finalizó en 2025.",
+  "highlights": [
+    "400 CV y tracción integral.",
+    "470 km WLTP y 0–100 km/h en 4,8 s.",
+    "Maletero trasero de 505 litros y 27 litros delante."
+  ],
+  "considerations": [
+    "Carga rápida de 100 kW.",
+    "Modelo descatalogado; consultar disponibilidad."
+  ],
+  "idealFor": [
+    "Uso familiar",
+    "Viajes",
+    "Conducción diaria"
+  ],
+  "chargingInfo": {
+    "dcMax": "100 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "Aprox. 45 min del 10 al 80 %",
+    "connector": "Tipo 2 / CCS2"
+  },
+  "warranty": {
+    "vehicle": "5 años / 150.000 km",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Gris Eiger satinado",
+      "hex": "#666b70"
+    },
+    {
+      "name": "Gris Carpathian satinado",
+      "hex": "#454a50"
+    },
+    {
+      "name": "Fuji White",
+      "hex": "#f4f4f4"
+    },
+    {
+      "name": "Santorini Black",
+      "hex": "#222222"
+    },
+    {
+      "name": "Ostuni Pearl White",
+      "hex": "#eae7e4"
+    }
+  ],
+  "colorSources": [
+    "https://media.jlr.com/archive-jaguar/es-es/news/2023/01/el-galardonado-jaguar-i-pace-vuelve-con-un-aspecto-aun-mas-caracteristico-y-atractivo"
+  ],
+  "brandUrl": "https://www.jaguar.com/es-es/jdx/jaguar-range/i-pace/index.html",
+  "discontinued": true,
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Descatalogado",
+    "publicNote": "Modelo descatalogado en 2025; disponibilidad sujeta a existencias."
+  },
+  "buyerNote": "Modelo descatalogado en 2025; disponibilidad sujeta a existencias.",
+  "sources": [
+    "https://www.km77.com/coches/jaguar/i-pace/2018/estandar/se/i-pace-ev400-awd-auto-r-dynamic-se/datos",
+    "https://www.km77.com/coches/jaguar/i-pace/2018/estandar/hse/i-pace-ev400-awd-auto-r-dynamic-hse/datos",
+    "https://media.jlr.com/archive-jaguar/es-es/news/2023/01/el-galardonado-jaguar-i-pace-vuelve-con-un-aspecto-aun-mas-caracteristico-y-atractivo",
+    "https://ev-database.org/car/1812/Jaguar-I-Pace-EV400",
+    "https://www.jaguar.com/content/dam/jdx/pdfs/uk/wltp/Jaguar-I-PACE-TD-Insert-1X5902450000GBEN01P.pdf#page=4",
+    "https://www.jaguar.com/es-es/jdx/ownership/5-year-warranty.html",
+    "https://media.jlr.com/jaguar/es-es/news/2021/10/jaguar-amplia-la-garantia-de-toda-su-gama-hasta-los-cinco-anos",
+    "https://www.jaguar.fi/uploads/pricelist/Jaguar_I-PACE_24MY_FI_06022023.pdf#page=6",
+    "https://www.jaguar.com/en-au/jdx/news/2024/march/jaguar-the-beginning.html"
+  ],
+  "technicalNotes": "Ficha última actualización MY24 (2023–2025); el maletero trasero se mide por separado, no se suman los 27 L delanteros. Tiempo de recarga estimativo de EV Database.",
+  "images": [
+    "/img/cars/jaguar-i-pace/jaguar_i_pace_01.webp",
+    "/img/cars/jaguar-i-pace/jaguar_i_pace_02.webp",
+    "/img/cars/jaguar-i-pace/jaguar_i_pace_03.webp",
+    "/img/cars/jaguar-i-pace/jaguar_i_pace_04.webp",
+    "/img/cars/jaguar-i-pace/jaguar_i_pace_05.webp",
+    "/img/cars/jaguar-i-pace/jaguar_i_pace_06.webp",
+    "/img/cars/jaguar-i-pace/jaguar_i_pace_07.webp",
+    "/img/cars/jaguar-i-pace/jaguar_i_pace_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/jaguar-i-pace/jaguar_i_pace_01.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/archive-jaguar/image-packs/jaguar-i-pace-exterior-images",
+      "license": "Uso editorial autorizado por Jaguar Land Rover",
+      "licenseUrl": "https://media.jlr.com/archive-jaguar/user-licence",
+      "note": "Tres cuartos delantero."
+    },
+    {
+      "path": "/img/cars/jaguar-i-pace/jaguar_i_pace_02.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/archive-jaguar/image-packs/jaguar-i-pace-exterior-images",
+      "license": "Uso editorial autorizado por Jaguar Land Rover",
+      "licenseUrl": "https://media.jlr.com/archive-jaguar/user-licence",
+      "note": "Perfil."
+    },
+    {
+      "path": "/img/cars/jaguar-i-pace/jaguar_i_pace_03.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/archive-jaguar/image-packs/jaguar-i-pace-exterior-images",
+      "license": "Uso editorial autorizado por Jaguar Land Rover",
+      "licenseUrl": "https://media.jlr.com/archive-jaguar/user-licence",
+      "note": "Detalle de la zaga."
+    },
+    {
+      "path": "/img/cars/jaguar-i-pace/jaguar_i_pace_04.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/archive-jaguar/image-packs/jaguar-i-pace-interior-images",
+      "license": "Uso editorial autorizado por Jaguar Land Rover",
+      "licenseUrl": "https://media.jlr.com/archive-jaguar/user-licence",
+      "note": "Habitáculo."
+    },
+    {
+      "path": "/img/cars/jaguar-i-pace/jaguar_i_pace_05.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/archive-jaguar/image-packs/jaguar-i-pace-interior-images",
+      "license": "Uso editorial autorizado por Jaguar Land Rover",
+      "licenseUrl": "https://media.jlr.com/archive-jaguar/user-licence",
+      "note": "Asiento delantero."
+    },
+    {
+      "path": "/img/cars/jaguar-i-pace/jaguar_i_pace_06.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/archive-jaguar/image-packs/jaguar-i-pace-interior-images",
+      "license": "Uso editorial autorizado por Jaguar Land Rover",
+      "licenseUrl": "https://media.jlr.com/archive-jaguar/user-licence",
+      "note": "Detalle interior."
+    },
+    {
+      "path": "/img/cars/jaguar-i-pace/jaguar_i_pace_07.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/archive-jaguar/image-packs/jaguar-i-pace-exterior-images",
+      "license": "Uso editorial autorizado por Jaguar Land Rover",
+      "licenseUrl": "https://media.jlr.com/archive-jaguar/user-licence",
+      "note": "Parrilla delantera actualizada."
+    },
+    {
+      "path": "/img/cars/jaguar-i-pace/jaguar_i_pace_08.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/archive-jaguar/image-packs/jaguar-i-pace-exterior-images",
+      "license": "Uso editorial autorizado por Jaguar Land Rover",
+      "licenseUrl": "https://media.jlr.com/archive-jaguar/user-licence",
+      "note": "Exterior en movimiento."
+    }
+  ],
+  "photoSources": [
+    "https://media.jlr.com/archive-jaguar/image-packs/jaguar-i-pace-exterior-images",
+    "https://media.jlr.com/archive-jaguar/image-packs/jaguar-i-pace-interior-images"
+  ],
+  "trims": [
+    {
+      "name": "EV400 R-Dynamic SE",
+      "price": "95.000 € (histórico)",
+      "priceValue": 95000,
+      "battery": "90 kWh brutos (84,7 útiles)",
+      "batteryType": "NMC",
+      "power": "400 CV (294 kW)",
+      "range": "470 km WLTP",
+      "rangeValue": 470,
+      "accel": "4,8 s",
+      "weightKg": 2208,
+      "weightText": "2.208 kg",
+      "trunk": 505,
+      "trunkText": "505 L",
+      "frunkText": "27 L",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,682 × 1,895 × 1,565 m",
+      "charging": "100 kW CC / 11 kW CA; aprox. 45 min 10–80 %",
+      "source": "https://www.km77.com/coches/jaguar/i-pace/2018/estandar/se/i-pace-ev400-awd-auto-r-dynamic-se/datos"
+    },
+    {
+      "name": "EV400 R-Dynamic HSE",
+      "price": "102.750 € (histórico)",
+      "priceValue": 102750,
+      "battery": "90 kWh brutos (84,7 útiles)",
+      "batteryType": "NMC",
+      "power": "400 CV (294 kW)",
+      "range": "470 km WLTP",
+      "rangeValue": 470,
+      "accel": "4,8 s",
+      "weightKg": 2208,
+      "weightText": "2.208 kg",
+      "trunk": 505,
+      "trunkText": "505 L",
+      "frunkText": "27 L",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,682 × 1,895 × 1,565 m",
+      "charging": "100 kW CC / 11 kW CA; aprox. 45 min 10–80 %",
+      "source": "https://www.km77.com/coches/jaguar/i-pace/2018/estandar/hse/i-pace-ev400-awd-auto-r-dynamic-hse/datos"
+    }
+  ],
+  "galleryNote": "Fotografías del modelo comercializado.",
+  "videos": [
+    {
+      "title": "Jaguar I-PACE — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=jaguar-i-pace+prueba+Espa%C3%B1a",
+      "thumb": "/img/cars/jaguar-i-pace/jaguar_i_pace_01.webp"
+    }
+  ]
+},
+{
+  "id": 311,
+  "brand": "Ligier",
+  "model": "Myli Eléctrico (2023–2025)",
+  "brandSlug": "ligier",
+  "slug": "ligier-myli",
+  "type": "Cuadriciclo",
+  "launchYear": 2023,
+  "countryOrigin": "Francia",
+  "automotiveGroup": "Ligier Group",
+  "brandInfo": {
+    "logo": "img/brands/ligier.webp",
+    "group": "Ligier Group",
+    "relation": "Marca del grupo"
+  },
+  "priceMin": 14990,
+  "priceMax": 22990,
+  "priceText": "14.990–22.990 € (referencia 2025)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "source": "https://mpracing.es/vehiculos-/138823-968626-coche-ligier-myli-electrico.html",
+    "note": "Tarifas españolas 2025, IVA incluido, antes de ayudas. Modelos de stock; la gama MY26 MAX tiene otras baterías y tarifas."
+  },
+  "minRangeVal": null,
+  "maxRangeVal": null,
+  "rangeText": "123–192 km WMTC",
+  "batteryText": "8,28–12,42 kWh",
+  "batteryType": "LFP",
+  "powerText": "8–14 CV (5,6–9,8 kW)",
+  "trunk": 459,
+  "trunkText": "459 L",
+  "frunk": 0,
+  "frunkText": "Sin maletero delantero",
+  "seats": 2,
+  "seatsText": "2",
+  "acceleration": "No aplicable (velocidad máxima inferior a 100 km/h)",
+  "dimensions": "2,958 × 1,500 × 1,533 m",
+  "charging": "2 kW CA",
+  "weightKg": null,
+  "weightText": "501–564 kg en fichas JATO (incluye conductor según ficha; varía por versión)",
+  "brandUrl": "https://mpracing.es/vehiculos-/138823-968626-coche-ligier-myli-electrico.html",
+  "sources": [
+    "https://mpracing.es/vehiculos-/138823-968626-coche-ligier-myli-electrico.html",
+    "https://media.ligier.fr/communique-de-presse/ligier-myli-desormais-disponible-en-version-l7e/",
+    "https://media.ligier.fr/app/uploads/2024/04/CP_Myli_L7e.pdf",
+    "https://www.ligier.it/wp-content/uploads/sites/12/2025/04/202504_Ita_Scheda-tecnica-Myli-EV-Diesel.pdf",
+    "https://www.atzera.cat/es/listings/myli-e-pic-confort-ev/",
+    "https://www.ligier.es/servicio-post-venta/garantia-del-fabricante/",
+    "https://www.largus.fr/actualite-automobile/essai-ligier-myli-2023-l-ennemi-de-l-ami-30026533.html",
+    "https://www.coches.net/fichas_tecnicas/ligier/myli/berlina/3-puertas/ideal_8kw_l6e_8cv_electrico/113424/844582520250101/",
+    "https://www.coches.net/fichas_tecnicas/ligier/myli/berlina/3-puertas/epic_8kw_l6e_8cv_electrico/114726/848504420250101/",
+    "https://totalrenting.es/fichas/ligier/myli/2024-2026/e-pic-confort-12kw-l6e/",
+    "https://www.coches.net/fichas_tecnicas/ligier/myli/berlina/3-puertas/rebel_12kw_l6e_8cv_electrico/114722/844593920250101/",
+    "https://www.coches.net/fichas_tecnicas/ligier/myli/berlina/3-puertas/epic_12kw_l7e_14cv_electrico/113429/845316720250101/",
+    "https://totalrenting.es/fichas/ligier/myli/2024-2026/r-ebel-12kw-l7e/"
+  ],
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Gama 2023–2025, stock de concesionario",
+    "publicNote": "Gama 2023–2025; disponibilidad según existencias."
+  },
+  "trims": [
+    {
+      "name": "I.Deal 8,28 kWh L6e / AM",
+      "price": "14.990 € (referencia)",
+      "priceValue": 14990,
+      "battery": "8,28 kWh",
+      "batteryType": "LFP",
+      "power": "8 CV (5,6 kW)",
+      "range": "123 km WMTC",
+      "rangeValue": null,
+      "accel": "No aplicable",
+      "weightKg": null,
+      "weightText": "No confirmado",
+      "trunk": 459,
+      "trunkText": "459 L",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Delantera",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "2,958 × 1,500 × 1,533 m",
+      "charging": "2 kW CA",
+      "topSpeed": "45 km/h",
+      "source": "https://www.coches.net/fichas_tecnicas/ligier/myli/berlina/3-puertas/ideal_8kw_l6e_8cv_electrico/113424/844582520250101/"
+    },
+    {
+      "name": "E.Pic 8,28 kWh L6e / AM",
+      "price": "17.490 € (referencia)",
+      "priceValue": 17490,
+      "battery": "8,28 kWh",
+      "batteryType": "LFP",
+      "power": "8 CV (5,6 kW)",
+      "range": "123 km WMTC",
+      "rangeValue": null,
+      "accel": "No aplicable",
+      "weightKg": null,
+      "weightText": "501 kg (referencia JATO con conductor; no comparable)",
+      "trunk": 459,
+      "trunkText": "459 L",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Delantera",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "2,958 × 1,500 × 1,533 m",
+      "charging": "2 kW CA",
+      "topSpeed": "45 km/h",
+      "source": "https://www.coches.net/fichas_tecnicas/ligier/myli/berlina/3-puertas/epic_8kw_l6e_8cv_electrico/114726/848504420250101/"
+    },
+    {
+      "name": "E.Pic Confort 12,42 kWh L6e / AM",
+      "price": "19.990 € (referencia)",
+      "priceValue": 19990,
+      "battery": "12,42 kWh",
+      "batteryType": "LFP",
+      "power": "8 CV (5,6 kW)",
+      "range": "192 km WMTC",
+      "rangeValue": null,
+      "accel": "No aplicable",
+      "weightKg": null,
+      "weightText": "539 kg (referencia JATO con conductor; no comparable)",
+      "trunk": 459,
+      "trunkText": "459 L",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Delantera",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "2,958 × 1,500 × 1,533 m",
+      "charging": "2 kW CA",
+      "topSpeed": "45 km/h",
+      "source": "https://totalrenting.es/fichas/ligier/myli/2024-2026/e-pic-confort-12kw-l6e/"
+    },
+    {
+      "name": "R.Ebel 12,42 kWh L6e / AM",
+      "price": "21.990 € (referencia)",
+      "priceValue": 21990,
+      "battery": "12,42 kWh",
+      "batteryType": "LFP",
+      "power": "8 CV (5,6 kW)",
+      "range": "192 km WMTC",
+      "rangeValue": null,
+      "accel": "No aplicable",
+      "weightKg": null,
+      "weightText": "539 kg (referencia JATO con conductor; no comparable)",
+      "trunk": 459,
+      "trunkText": "459 L",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Delantera",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "2,958 × 1,500 × 1,533 m",
+      "charging": "2 kW CA",
+      "topSpeed": "45 km/h",
+      "source": "https://www.coches.net/fichas_tecnicas/ligier/myli/berlina/3-puertas/rebel_12kw_l6e_8cv_electrico/114722/844593920250101/"
+    },
+    {
+      "name": "E.Pic 12,42 kWh L7e / B",
+      "price": "19.490 € (referencia)",
+      "priceValue": 19490,
+      "battery": "12,42 kWh",
+      "batteryType": "LFP",
+      "power": "14 CV (9,8 kW)",
+      "range": "179 km WMTC",
+      "rangeValue": null,
+      "accel": "No aplicable",
+      "weightKg": null,
+      "weightText": "564 kg (referencia JATO con conductor; no comparable)",
+      "trunk": 459,
+      "trunkText": "459 L",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Delantera",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "2,958 × 1,500 × 1,533 m",
+      "charging": "2 kW CA",
+      "topSpeed": "75 km/h",
+      "source": "https://www.coches.net/fichas_tecnicas/ligier/myli/berlina/3-puertas/epic_12kw_l7e_14cv_electrico/113429/845316720250101/"
+    },
+    {
+      "name": "R.Ebel 12,42 kWh L7e / B",
+      "price": "22.990 € (referencia)",
+      "priceValue": 22990,
+      "battery": "12,42 kWh",
+      "batteryType": "LFP",
+      "power": "14 CV (9,8 kW)",
+      "range": "179 km WMTC",
+      "rangeValue": null,
+      "accel": "No aplicable",
+      "weightKg": null,
+      "weightText": "564 kg (referencia JATO con conductor; no comparable)",
+      "trunk": 459,
+      "trunkText": "459 L",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Delantera",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "2,958 × 1,500 × 1,533 m",
+      "charging": "2 kW CA",
+      "topSpeed": "75 km/h",
+      "source": "https://totalrenting.es/fichas/ligier/myli/2024-2026/r-ebel-12kw-l7e/"
+    }
+  ],
+  "description": "El Myli eléctrico debutó en 2023 como alternativa urbana a los coches sin carnet convencionales. La gama 2025 se ofrecía con baterías modulares de 8,28 y 12,42 kWh y versiones L6e de 45 km/h o L7e de 75 km/h. Un maletero de 459 litros permite aprovechar bien las dos plazas y su tamaño compacto.",
+  "highlights": [
+    "123–192 km en ciclo WMTC, según batería y homologación.",
+    "459 litros de maletero bajo bandeja.",
+    "Baterías LFP y carga desde enchufe doméstico."
+  ],
+  "considerations": [
+    "Versiones de 45 km/h con AM y de 75 km/h con B.",
+    "No dispone de carga rápida de corriente continua.",
+    "La gama 2026 se renovó con las denominaciones LAB/MAX y otras baterías."
+  ],
+  "idealFor": [
+    "Trayectos urbanos",
+    "Conductores con permiso AM (L6e)",
+    "Segundo vehículo"
+  ],
+  "chargingInfo": {
+    "dcMax": "Sin carga CC",
+    "acMax": "2 kW",
+    "fastChargeText": "4 h 15 min–6 h 15 min (carga completa)",
+    "connector": "Schuko / Tipo 2 según cable"
+  },
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "5 años (referencia comercial europea; revisar unidad)",
+    "capacity": "No confirmada"
+  },
+  "colors": [
+    {
+      "name": "Azul Arrecife",
+      "hex": "#456c88"
+    },
+    {
+      "name": "Azul Odisey",
+      "hex": "#315678"
+    },
+    {
+      "name": "Blanco Nacarado",
+      "hex": "#efefeb"
+    },
+    {
+      "name": "Gris Asfalto",
+      "hex": "#686a69"
+    },
+    {
+      "name": "Gris Grafito",
+      "hex": "#55565b"
+    },
+    {
+      "name": "Negro Intenso",
+      "hex": "#1e2022"
+    },
+    {
+      "name": "Rojo Toledo",
+      "hex": "#b62329"
+    },
+    {
+      "name": "Verde Velvet",
+      "hex": "#365b42"
+    }
+  ],
+  "colorSources": [
+    "https://www.coches.net/fichas_tecnicas/ligier/myli/berlina/3-puertas/epic_8kw_l6e_8cv_electrico/114726/848504420250101/",
+    "https://www.coches.net/fichas_tecnicas/ligier/myli/berlina/3-puertas/rebel_12kw_l6e_8cv_electrico/114722/844593920250101/"
+  ],
+  "buyerNote": "Gama 2023–2025; disponibilidad según existencias.",
+  "galleryNote": "Fotografías oficiales de la versión eléctrica L7e R.Ebel de la gama 2024–2025; sin mezclar con LAB/MAX 2026 ni diésel.",
+  "images": [
+    "img/cars/ligier-myli/ligier_myli_01.webp",
+    "img/cars/ligier-myli/ligier_myli_02.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/ligier-myli/ligier_myli_01.webp",
+      "author": "Ligier Group",
+      "source": "https://media.ligier.fr/communique-de-presse/ligier-myli-desormais-disponible-en-version-l7e/",
+      "imageSource": "https://media.ligier.fr/app/uploads/2024/04/2023_Ligier_Myli_Social-Photo_Myli-R.EBEL_Velvet-Green_Extra_2-L7-scaled.jpg",
+      "license": "Uso editorial autorizado por Ligier Group",
+      "licenseUrl": "https://media.ligier.fr/mediatheque/",
+      "note": "Fotografía de la versión eléctrica L7e, publicada en el sitio de prensa de Ligier."
+    },
+    {
+      "path": "/img/cars/ligier-myli/ligier_myli_02.webp",
+      "author": "Ligier Group",
+      "source": "https://media.ligier.fr/communique-de-presse/ligier-myli-desormais-disponible-en-version-l7e/",
+      "imageSource": "https://media.ligier.fr/app/uploads/2024/04/202310_Ligier_Fall_Winter_Social-Photo_Myli_R.EBEL-X_Asphalt-Grey_Extra_21-L7.jpg",
+      "license": "Uso editorial autorizado por Ligier Group",
+      "licenseUrl": "https://media.ligier.fr/mediatheque/",
+      "note": "Fotografía de la versión eléctrica L7e, publicada en el sitio de prensa de Ligier."
+    }
+  ],
+  "photoSources": [
+    "https://media.ligier.fr/communique-de-presse/ligier-myli-desormais-disponible-en-version-l7e/",
+    "https://media.ligier.fr/communique-de-presse/ligier-myli-desormais-disponible-en-version-l7e/"
+  ],
+  "technicalNotes": {
+    "price": "JATO mayo 2025, IVA 21% indicado, PVP calculado IVA/0,21×1,21: 2601,57→14990, 3035,46→17490, 3469,34→19990, 3816,45→21990, 3382,56→19490, 3990→22990. Primeras dos tarifas corroboradas por distribuidores españoles.",
+    "weight": "Coches.net JATO declara peso con conductor; Totalrenting JATO etiqueta los mismos valores como vacío; no se usa en ranking.",
+    "range": "WMTC 123/192 L6e y 179 L7e. JATO 2025 velocidad 75 km/h para L7e, no 83 de lanzamiento 2024.",
+    "photos": "Galería prensa oficial Ligier Group, archivos nombrados R.EBEL L7, solo dos sin personas; no diesel ni render."
+  },
+  "videos": [
+    {
+      "title": "Ligier Myli Eléctrico (2023–2025) — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=ligier-myli+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/ligier-myli/ligier_myli_01.webp"
+    }
+  ]
+},
+{
+  "id": 312,
+  "brand": "Invicta Electric",
+  "model": "D2S",
+  "slug": "invicta-electric-d2s",
+  "brandSlug": "invicta-electric",
+  "type": "Urbano",
+  "launchYear": 2020,
+  "countryOrigin": "España",
+  "automotiveGroup": "Grupo Invicta Motor",
+  "brandInfo": {
+    "group": "Grupo Invicta Motor",
+    "relation": "Marca del grupo",
+    "note": "Invicta Electric nació en España en 2020 como marca de importación y distribución de vehículos 100 % eléctricos.",
+    "source": "https://invictaelectric.es/blog/marca-una-marca-espanola-al-asalto-del-mercado-de-la-nueva-movilidad/",
+    "foundingYear": 2020,
+    "founders": "Grupo Invicta Motor",
+    "country": "España"
+  },
+  "priceMin": 9995,
+  "priceMax": 16995,
+  "priceText": "9.995–16.995 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Precios oficiales de stock sin Plan Auto+. Matriculación y entrega aparte.",
+    "source": "https://invictaelectric.es/tienda/d2s-jr/"
+  },
+  "minRangeVal": null,
+  "maxRangeVal": null,
+  "rangeText": "120–250 km declarados (ciclo sin especificar)",
+  "batteryText": "9,6–27 kWh",
+  "batteryType": "Iones de litio",
+  "powerText": "27–49 CV (20–36 kW pico)",
+  "trunk": null,
+  "trunkText": "270 L (City y Next)",
+  "frunk": null,
+  "seats": 2,
+  "seatsText": "2",
+  "weightKg": null,
+  "weightText": "690–865 kg con conductor",
+  "acceleration": null,
+  "dimensions": "2,806–2,811 × 1,499–1,540 × 1,555 m",
+  "charging": "6–8 h",
+  "description": "El D2S es un eléctrico urbano de dos plazas con apenas 2,81 metros de longitud. Se ofrece como cuadriciclo pesado L7e en la versión Junior y como turismo M1 en las versiones City y Next. Estas últimas incluyen un maletero de 270 litros y alcanzan 105 km/h.",
+  "highlights": [
+    "Longitud inferior a 2,82 metros.",
+    "Tres capacidades de batería.",
+    "Maletero de 270 litros en City y Next."
+  ],
+  "considerations": [
+    "Dos plazas.",
+    "Autonomía anunciada sin ciclo de homologación especificado.",
+    "Junior tiene distinta categoría de homologación."
+  ],
+  "idealFor": [
+    "Trayectos urbanos",
+    "Aparcamiento en espacios reducidos"
+  ],
+  "chargingInfo": {
+    "dcMax": null,
+    "acMax": null,
+    "fastChargeText": null
+  },
+  "warranty": {
+    "vehicle": "5 años / 100.000 km (garantía comercial anunciada, consultar condiciones)",
+    "battery": "5 años (referencia comercial)",
+    "capacity": "Umbral no publicado"
+  },
+  "colors": [
+    {
+      "name": "Amarillo",
+      "hex": "#EFCC3D"
+    },
+    {
+      "name": "Azul",
+      "hex": "#426FAD"
+    },
+    {
+      "name": "Blanco",
+      "hex": "#F2F1EE"
+    },
+    {
+      "name": "Negro",
+      "hex": "#111111"
+    },
+    {
+      "name": "Rojo",
+      "hex": "#BB3037"
+    }
+  ],
+  "colorSources": [
+    "https://invictaelectric.es/tienda/d2s-jr/",
+    "https://invictaelectric.es/tienda/d2s-17kw/",
+    "https://invictaelectric.es/tienda/d2s-24kw-copia/"
+  ],
+  "brandUrl": "https://invictaelectric.es/tienda/d2s-jr/",
+  "buyerNote": "Precios de stock sin Plan Auto+. Autonomías declaradas sin ciclo especificado.",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "En stock en España",
+    "publicNote": "Precios de stock sin Plan Auto+. Autonomías declaradas sin ciclo especificado."
+  },
+  "galleryNote": "Vista exterior del Zhidou D2S comercializado bajo la marca Invicta Electric en España.",
+  "sources": [
+    "https://invictaelectric.es/tienda/d2s-jr/",
+    "https://invictaelectric.es/tienda/d2s-17kw/",
+    "https://invictaelectric.es/tienda/d2s-24kw-copia/",
+    "https://invictaelectric.es/wp-content/uploads/D2S.pdf",
+    "https://invictaelectric.es/wp-content/uploads/D2S-NEXT-27-KW.pdf",
+    "https://invictaelectric.es/condiciones-generales-de-venta/",
+    "https://invictaelectric.es/",
+    "https://www.highmotor.com/en/invicta-brings-the-zidhou-ds2-one-of-the-most-affordable-chinese-electric-cars.html"
+  ],
+  "technicalNotes": {
+    "price": "Tarifas de tienda oficial sin ayuda Plan Auto+: Junior 8.870 + 1.125; City 11.620 + 3.375; Next 13.620 + 3.375.IVA incluido según condiciones generales.",
+    "range": "Máxima anunciada; no se usa en rangos WLTP.",
+    "battery": "Química específica no confirmada. La ficha de Junior indica explícitamente 9,6 kWh, pero hay inconsistencia con la tensión/amp-hora indicada.",
+    "photo": "Zhidou D2S origen de Invicta D2S, mismo exterior frontal/carrocería, distintivo chino. No se muestran interiores."
+  },
+  "images": [
+    "img/cars/invicta-electric-d2s/invicta_d2s_01.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/invicta-electric-d2s/invicta_d2s_01.webp",
+      "author": "Kevauto",
+      "source": "https://commons.wikimedia.org/wiki/File:2018_Geely-Zhidou_D2S,_front_8.11.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Zhidou D2S, carrocería equivalente; redimensionada."
+    }
+  ],
+  "trims": [
+    {
+      "name": "L7 Junior",
+      "price": "9.995 €",
+      "priceValue": 9995,
+      "battery": "9,6 kWh",
+      "batteryType": "Iones de litio",
+      "power": "27 CV (20 kW pico)",
+      "range": "120 km (declarados, sin ciclo especificado)",
+      "rangeValue": null,
+      "weightKg": null,
+      "weightText": "690 kg con conductor",
+      "accel": null,
+      "charging": "6–8 h",
+      "trunk": null,
+      "seats": 2,
+      "dimensions": "2,806 × 1,540 × 1,555 m",
+      "homologation": "L7e",
+      "source": "https://invictaelectric.es/tienda/d2s-jr/"
+    },
+    {
+      "name": "City 17 kWh",
+      "price": "14.995 €",
+      "priceValue": 14995,
+      "battery": "17 kWh",
+      "batteryType": "Iones de litio",
+      "power": "49 CV (36 kW pico)",
+      "range": "150 km (declarados, sin ciclo especificado)",
+      "rangeValue": null,
+      "weightKg": null,
+      "weightText": "865 kg con conductor",
+      "accel": null,
+      "charging": "6–8 h",
+      "trunk": 270,
+      "seats": 2,
+      "dimensions": "2,811 × 1,499 × 1,555 m",
+      "homologation": "M1",
+      "source": "https://invictaelectric.es/tienda/d2s-17kw/"
+    },
+    {
+      "name": "Next 27 kWh",
+      "price": "16.995 €",
+      "priceValue": 16995,
+      "battery": "27 kWh",
+      "batteryType": "Iones de litio",
+      "power": "49 CV (36 kW pico)",
+      "range": "250 km (declarados, sin ciclo especificado)",
+      "rangeValue": null,
+      "weightKg": null,
+      "weightText": "865 kg con conductor",
+      "accel": null,
+      "charging": "6–8 h",
+      "trunk": 270,
+      "seats": 2,
+      "dimensions": "2,811 × 1,499 × 1,555 m",
+      "homologation": "M1",
+      "source": "https://invictaelectric.es/tienda/d2s-24kw-copia/"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Invicta Electric D2S — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=invicta-electric-d2s+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/invicta-electric-d2s/invicta_d2s_01.webp"
+    }
+  ]
+},
+{
+  "id": 313,
+  "brand": "Mercedes-Benz",
+  "model": "eCitan Furgón",
+  "brandSlug": "mercedes-benz",
+  "slug": "mercedes-ecitan-furgon",
+  "type": "Furgoneta de carga",
+  "launchYear": 2023,
+  "discontinued": true,
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Mercedes-Benz es una marca alemana de Mercedes-Benz Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "priceMin": 40989,
+  "priceMax": 42929,
+  "priceText": "40.989–42.929 € (PVP histórico)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP español de referencia con IVA, sin ayudas ni descuentos.",
+    "source": "https://www.carwow.es/mercedes/ecitan-furgon/ofertas"
+  },
+  "minRangeVal": 275,
+  "maxRangeVal": 284,
+  "rangeText": "275–284 km WLTP",
+  "batteryText": "45 kWh útiles",
+  "batteryType": "NMC (referencia)",
+  "powerText": "122 CV (90 kW)",
+  "trunk": 2900,
+  "trunkText": "2.900–3.620 L (zona de carga)",
+  "frunk": 0,
+  "frunkText": "Sin maletero delantero",
+  "seats": 2,
+  "seatsText": "2",
+  "acceleration": "",
+  "dimensions": "4,498–4,922 × 1,859 × 1,819–1,832 m",
+  "charging": "75 kW CC / 11 kW CA (22 kW opcional)",
+  "weightKg": 1781,
+  "weightText": "1.781–1.836 kg (con conductor)",
+  "description": "Furgoneta compacta de reparto de Mercedes-Benz, con dos longitudes de carrocería y puertas correderas. Su variante larga amplía el volumen disponible para herramientas y mercancía.",
+  "highlights": [
+    "Dos longitudes de carrocería",
+    "Hasta 3.620 L de carga",
+    "Puerta lateral corredera"
+  ],
+  "considerations": [
+    "Velocidad máxima limitada a 100 km/h",
+    "Producción finalizada en 2026"
+  ],
+  "idealFor": [
+    "Uso diario",
+    "Desplazamientos urbanos"
+  ],
+  "brandUrl": "https://www.mercedes-benz.es/",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Modelo descatalogado",
+    "publicNote": "Modelo descatalogado. Precio de referencia; disponibilidad sujeta a existencias."
+  },
+  "buyerNote": "Modelo descatalogado. Precio de referencia; disponibilidad sujeta a existencias.",
+  "sources": [
+    "https://www.carwow.es/mercedes/ecitan-furgon/ofertas",
+    "https://www.coches.net/fichas_tecnicas/mercedes-benz/citan/industriales/4-puertas/ecitan_furgon_pro_122cv_electrico/115603/837390320250701/",
+    "https://www.coches.net/fichas_tecnicas/mercedes-benz/citan/industriales/4-puertas/ecitan_furgon_pro_extra_largo_122cv_electrico/109364/837390420250701/",
+    "https://media.mercedes-benz.com/en/article/57afbadc-0112-4b9b-8de4-f485af13f860",
+    "https://presse.mercedes-benz.at/news-mercedes-benz-vans-vervollstaendigt-das-produktportfolio-und-wertet-seine-small-vans-auf?id=201855&l=deutsch&menueid=9661",
+    "https://www.electrive.com/es/2025/04/11/mercedes-benz-furgonetas-retira-el-ecitan-y-el-eqt-de-la-gama/",
+    "https://autovidal.es/vehiculos-comerciales/mercedes-benz/citan/furgon-4-puertas/2021/",
+    "https://www.mercedesocasion.com/furgonetas-nuevas/mercedes-benz-industriales/citan/citan-ecitan-furgon-pro-524359"
+  ],
+  "technicalNotes": {
+    "battery": "NMC referencia de catálogo técnico; capacidad neta oficial 45 kWh",
+    "photos": "Galería de lanzamiento 2023, no representa la pantalla MBUX ampliada 2024."
+  },
+  "warranty": {
+    "vehicle": "3 años / sin límite de km",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "chargingInfo": {
+    "dcMax": "75 kW",
+    "acMax": "11 kW (22 kW opcional)",
+    "connector": "CCS2 (CC) / Tipo 2 (CA)",
+    "fastChargeText": "38 min (10–80 %)"
+  },
+  "colors": [
+    {
+      "name": "Blanco Ártico",
+      "hex": "#f3f2e9"
+    },
+    {
+      "name": "Gris Cromita metalizado",
+      "hex": "#777a7b"
+    },
+    {
+      "name": "Gris Magnetita",
+      "hex": "#56595e"
+    },
+    {
+      "name": "Negro Loporita",
+      "hex": "#151619"
+    },
+    {
+      "name": "Azul Cavansita",
+      "hex": "#24394b"
+    },
+    {
+      "name": "Rojo",
+      "hex": "#be242c"
+    }
+  ],
+  "colorSources": [
+    "https://media.mercedes-benz.com/en/article/57afbadc-0112-4b9b-8de4-f485af13f860",
+    "https://media.mercedes-benz.it/mercedes-benz-ecitan-il-piccolo-compatto-completamente-elettrico/"
+  ],
+  "trims": [
+    {
+      "name": "Pro Compacto",
+      "price": "40.989 € (histórico)",
+      "priceValue": 40989,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC (referencia)",
+      "power": "122 CV (90 kW)",
+      "range": "284 km WLTP",
+      "rangeValue": 284,
+      "accel": "",
+      "weightKg": 1781,
+      "weightText": "1.781 kg",
+      "trunk": 2900,
+      "trunkText": "2.900 L",
+      "frunkText": "Sin maletero delantero",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "4,498 × 1,859 × 1,819 m",
+      "charging": "75 kW CC / 11 kW CA (22 kW opcional)",
+      "source": "https://www.coches.net/fichas_tecnicas/mercedes-benz/citan/industriales/4-puertas/ecitan_furgon_pro_122cv_electrico/115603/837390320250701/",
+      "cargoVolumeLitres": 2900
+    },
+    {
+      "name": "Pro Largo",
+      "price": "42.929 € (histórico)",
+      "priceValue": 42929,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC (referencia)",
+      "power": "122 CV (90 kW)",
+      "range": "275 km WLTP",
+      "rangeValue": 275,
+      "accel": "",
+      "weightKg": 1836,
+      "weightText": "1.836 kg",
+      "trunk": 3620,
+      "trunkText": "3.620 L",
+      "frunkText": "Sin maletero delantero",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "4,922 × 1,859 × 1,832 m",
+      "charging": "75 kW CC / 11 kW CA (22 kW opcional)",
+      "source": "https://www.coches.net/fichas_tecnicas/mercedes-benz/citan/industriales/4-puertas/ecitan_furgon_pro_extra_largo_122cv_electrico/109364/837390420250701/",
+      "cargoVolumeLitres": 3620
+    }
+  ],
+  "galleryNote": "Fotografías de la serie de lanzamiento de 2023.",
+  "images": [
+    "img/cars/mercedes-ecitan-furgon/mercedes_ecitan_furgon_01.webp",
+    "img/cars/mercedes-ecitan-furgon/mercedes_ecitan_furgon_02.webp",
+    "img/cars/mercedes-ecitan-furgon/mercedes_ecitan_furgon_03.webp",
+    "img/cars/mercedes-ecitan-furgon/mercedes_ecitan_furgon_04.webp",
+    "img/cars/mercedes-ecitan-furgon/mercedes_ecitan_furgon_05.webp",
+    "img/cars/mercedes-ecitan-furgon/mercedes_ecitan_furgon_06.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-ecitan-furgon/mercedes_ecitan_furgon_01.webp",
+      "author": "Mercedes-Benz AG",
+      "license": "Uso editorial de prensa",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "source": "https://media.mercedes-benz.it/mercedes-benz-ecitan-il-piccolo-compatto-completamente-elettrico/",
+      "originalUrl": "https://content.presspage.com/uploads/1887/b1f1346c-509d-43bd-90ae-237e3a0c8565/dsc00022.jpg?10000"
+    },
+    {
+      "path": "/img/cars/mercedes-ecitan-furgon/mercedes_ecitan_furgon_02.webp",
+      "author": "Mercedes-Benz AG",
+      "license": "Uso editorial de prensa",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "source": "https://media.mercedes-benz.it/mercedes-benz-ecitan-il-piccolo-compatto-completamente-elettrico/",
+      "originalUrl": "https://content.presspage.com/uploads/1887/ebb8dfef-d73d-4e21-bd63-39dea5213348/23c0141-0072.jpg?10000"
+    },
+    {
+      "path": "/img/cars/mercedes-ecitan-furgon/mercedes_ecitan_furgon_03.webp",
+      "author": "Mercedes-Benz AG",
+      "license": "Uso editorial de prensa",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "source": "https://media.mercedes-benz.it/mercedes-benz-ecitan-il-piccolo-compatto-completamente-elettrico/",
+      "originalUrl": "https://content.presspage.com/uploads/1887/dd4845b9-ff7b-4338-a7ca-f6eb827e7952/23c0141-005.jpg?10000"
+    },
+    {
+      "path": "/img/cars/mercedes-ecitan-furgon/mercedes_ecitan_furgon_04.webp",
+      "author": "Mercedes-Benz AG",
+      "license": "Uso editorial de prensa",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "source": "https://media.mercedes-benz.it/mercedes-benz-ecitan-il-piccolo-compatto-completamente-elettrico/",
+      "originalUrl": "https://content.presspage.com/uploads/1887/97f5f2db-af29-47fa-9bad-bf9ec6a48515/23c0141-012.jpg?10000"
+    },
+    {
+      "path": "/img/cars/mercedes-ecitan-furgon/mercedes_ecitan_furgon_05.webp",
+      "author": "Mercedes-Benz AG",
+      "license": "Uso editorial de prensa",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "source": "https://media.mercedes-benz.it/mercedes-benz-ecitan-il-piccolo-compatto-completamente-elettrico/",
+      "originalUrl": "https://content.presspage.com/uploads/1887/0e6295a8-f2b6-4777-a3d8-4747eceb0d4c/23c0141-006.jpg?10000"
+    },
+    {
+      "path": "/img/cars/mercedes-ecitan-furgon/mercedes_ecitan_furgon_06.webp",
+      "author": "Mercedes-Benz AG",
+      "license": "Uso editorial de prensa",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "source": "https://media.mercedes-benz.it/mercedes-benz-ecitan-il-piccolo-compatto-completamente-elettrico/",
+      "originalUrl": "https://content.presspage.com/uploads/1887/3d38425f-2a66-414f-8a9c-f7eae3304b53/23c0141-010.jpg?10000"
+    }
+  ],
+  "photoSources": [
+    "https://media.mercedes-benz.it/mercedes-benz-ecitan-il-piccolo-compatto-completamente-elettrico/",
+    "https://media.mercedes-benz.it/mercedes-benz-ecitan-il-piccolo-compatto-completamente-elettrico/",
+    "https://media.mercedes-benz.it/mercedes-benz-ecitan-il-piccolo-compatto-completamente-elettrico/",
+    "https://media.mercedes-benz.it/mercedes-benz-ecitan-il-piccolo-compatto-completamente-elettrico/",
+    "https://media.mercedes-benz.it/mercedes-benz-ecitan-il-piccolo-compatto-completamente-elettrico/",
+    "https://media.mercedes-benz.it/mercedes-benz-ecitan-il-piccolo-compatto-completamente-elettrico/"
+  ],
+  "videos": [
+    {
+      "title": "Mercedes-Benz eCitan Furgón — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=mercedes-ecitan-furgon+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/mercedes-ecitan-furgon/mercedes_ecitan_furgon_01.webp"
+    }
+  ],
+  "cargoVolumeLitres": 2900,
+  "payloadKgMax": 722,
+  "colorPaletteStatus": "Colores de referencia"
+},
+{
+  "id": 314,
+  "brand": "Mercedes-Benz",
+  "model": "eCitan Tourer",
+  "brandSlug": "mercedes-benz",
+  "slug": "mercedes-ecitan-tourer",
+  "type": "Monovolumen",
+  "launchYear": 2023,
+  "discontinued": true,
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Mercedes-Benz es una marca alemana de Mercedes-Benz Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "priceMin": 43034,
+  "priceMax": 45879,
+  "priceText": "43.034–45.879 € (PVP histórico)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP español de referencia con IVA, sin ayudas ni descuentos.",
+    "source": "https://www.carwow.es/mercedes/ecitan-tourer/ofertas"
+  },
+  "minRangeVal": 263,
+  "maxRangeVal": 280,
+  "rangeText": "263–280 km WLTP",
+  "batteryText": "45 kWh útiles",
+  "batteryType": "NMC (referencia)",
+  "powerText": "122 CV (90 kW)",
+  "trunk": 850,
+  "trunkText": "850 L (5 plazas) / 500 L (7 plazas)",
+  "frunk": 0,
+  "frunkText": "Sin maletero delantero",
+  "seats": 5,
+  "seatsText": "5–7",
+  "acceleration": "12,6–13,3 s",
+  "dimensions": "4,498–4,922 × 1,859 × 1,811 m",
+  "charging": "75 kW CC / 11 kW CA (22 kW opcional)",
+  "weightKg": 1890,
+  "weightText": "1.890–2.056 kg",
+  "description": "El eCitan Tourer es la versión de pasajeros del pequeño vehículo comercial eléctrico de Mercedes-Benz. La variante compacta dispone de cinco plazas; la larga permite una tercera fila con siete asientos.",
+  "highlights": [
+    "Cinco o siete plazas",
+    "Puertas laterales correderas",
+    "Carga de CA de 22 kW disponible"
+  ],
+  "considerations": [
+    "Autonomía inferior en la versión larga",
+    "Producción finalizada en 2026"
+  ],
+  "idealFor": [
+    "Uso diario",
+    "Desplazamientos urbanos"
+  ],
+  "brandUrl": "https://www.mercedes-benz.es/",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Modelo descatalogado",
+    "publicNote": "Modelo descatalogado. Precio de referencia; disponibilidad sujeta a existencias."
+  },
+  "buyerNote": "Modelo descatalogado. Precio de referencia; disponibilidad sujeta a existencias.",
+  "sources": [
+    "https://www.carwow.es/mercedes/ecitan-tourer/ofertas",
+    "https://www.km77.com/coches/mercedes/citan/2022/tourer/e/ecitan-tourer/datos",
+    "https://www.km77.com/coches/mercedes/citan/2024/tourer-largo/e/ecitan-tourer-largo-pro/datos",
+    "https://media.mercedes-benz.com/en/article/57afbadc-0112-4b9b-8de4-f485af13f860",
+    "https://presse.mercedes-benz.at/news-mercedes-benz-vans-vervollstaendigt-das-produktportfolio-und-wertet-seine-small-vans-auf?id=201855&l=deutsch&menueid=9661",
+    "https://www.electrive.com/es/2025/04/11/mercedes-benz-furgonetas-retira-el-ecitan-y-el-eqt-de-la-gama/",
+    "https://www.quecochemecompro.com/precios/mercedes-citan-electrico/"
+  ],
+  "technicalNotes": {
+    "range": "km77: 280/263 km; JATO atribuye 280 km a ambos, se usa el dato variante larga homologado de km77.",
+    "boot": "850/500 L km77 con todas las plazas disponibles, distinto criterio al EQT JATO."
+  },
+  "warranty": {
+    "vehicle": "3 años / sin límite de km",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "chargingInfo": {
+    "dcMax": "75 kW",
+    "acMax": "11 kW (22 kW opcional)",
+    "connector": "CCS2 (CC) / Tipo 2 (CA)",
+    "fastChargeText": "38 min (10–80 %)"
+  },
+  "colors": [
+    {
+      "name": "Blanco Ártico",
+      "hex": "#f3f2e9"
+    },
+    {
+      "name": "Gris Cromita metalizado",
+      "hex": "#777a7b"
+    },
+    {
+      "name": "Gris Magnetita",
+      "hex": "#56595e"
+    },
+    {
+      "name": "Negro Loporita",
+      "hex": "#151619"
+    },
+    {
+      "name": "Azul Cavansita",
+      "hex": "#24394b"
+    },
+    {
+      "name": "Rojo",
+      "hex": "#be242c"
+    }
+  ],
+  "colorSources": [
+    "https://media.mercedes-benz.com/en/article/57afbadc-0112-4b9b-8de4-f485af13f860",
+    "https://presse.mercedes-benz.at/news-mercedes-benz-vans-vervollstaendigt-das-produktportfolio-und-wertet-seine-small-vans-auf?id=201855&l=deutsch&menueid=9661",
+    "https://coches.km77.com/mercedes-benz/citan/en-granada/3867443/se-vende-mercedes-benz-citan-ecitan-tourer-pro-largo-2023-27830-eur"
+  ],
+  "trims": [
+    {
+      "name": "Pro Compacto (5 plazas)",
+      "price": "43.034 € (histórico)",
+      "priceValue": 43034,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC (referencia)",
+      "power": "122 CV (90 kW)",
+      "range": "280 km WLTP",
+      "rangeValue": 280,
+      "accel": "12,6 s",
+      "weightKg": 1890,
+      "weightText": "1.890 kg",
+      "trunk": 850,
+      "trunkText": "850 L",
+      "frunkText": "Sin maletero delantero",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,498 × 1,859 × 1,811 m",
+      "charging": "75 kW CC / 11 kW CA (22 kW opcional)",
+      "source": "https://www.km77.com/coches/mercedes/citan/2022/tourer/e/ecitan-tourer/datos"
+    },
+    {
+      "name": "Pro Largo (7 plazas)",
+      "price": "45.879 € (histórico)",
+      "priceValue": 45879,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC (referencia)",
+      "power": "122 CV (90 kW)",
+      "range": "263 km WLTP",
+      "rangeValue": 263,
+      "accel": "13,3 s",
+      "weightKg": 2056,
+      "weightText": "2.056 kg",
+      "trunk": 500,
+      "trunkText": "500 L",
+      "frunkText": "Sin maletero delantero",
+      "seats": 7,
+      "seatsText": "7",
+      "dimensions": "4,922 × 1,859 × 1,811 m",
+      "charging": "75 kW CC / 11 kW CA (22 kW opcional)",
+      "source": "https://www.km77.com/coches/mercedes/citan/2024/tourer-largo/e/ecitan-tourer-largo-pro/datos"
+    }
+  ],
+  "images": [
+    "img/cars/mercedes-ecitan-tourer/mercedes_ecitan_tourer_01.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-ecitan-tourer/mercedes_ecitan_tourer_01.webp",
+      "author": "Mercedes-Benz AG",
+      "license": "Uso editorial de prensa",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "source": "https://presse.mercedes-benz.at/news-mercedes-benz-vans-vervollstaendigt-das-produktportfolio-und-wertet-seine-small-vans-auf?id=201855&l=deutsch&menueid=9661",
+      "originalUrl": "https://presse.mercedes-benz.at/Content/849033/df080ad1-8512-4da9-b360-e13bbf9fbd88/1200/2400/.jpg"
+    }
+  ],
+  "photoSources": [
+    "https://presse.mercedes-benz.at/news-mercedes-benz-vans-vervollstaendigt-das-produktportfolio-und-wertet-seine-small-vans-auf?id=201855&l=deutsch&menueid=9661"
+  ],
+  "videos": [
+    {
+      "title": "Mercedes-Benz eCitan Tourer — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=mercedes-ecitan-tourer+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/mercedes-ecitan-tourer/mercedes_ecitan_tourer_01.webp"
+    }
+  ],
+  "colorPaletteStatus": "Colores de referencia"
+},
+{
+  "id": 315,
+  "brand": "Mercedes-Benz",
+  "model": "EQT",
+  "brandSlug": "mercedes-benz",
+  "slug": "mercedes-eqt",
+  "type": "Monovolumen",
+  "launchYear": 2023,
+  "discontinued": true,
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Mercedes-Benz es una marca alemana de Mercedes-Benz Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "priceMin": 50746,
+  "priceMax": 54018,
+  "priceText": "50.746–54.018 € (PVP histórico)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP español de referencia con IVA, sin ayudas ni descuentos.",
+    "source": "https://www.motor.es/mercedes/eqt/"
+  },
+  "minRangeVal": 261,
+  "maxRangeVal": 278,
+  "rangeText": "261–278 km WLTP",
+  "batteryText": "45 kWh útiles",
+  "batteryType": "NMC (referencia)",
+  "powerText": "122 CV (90 kW)",
+  "trunk": 517,
+  "trunkText": "517 L (5 plazas) / 242 L (7 plazas)",
+  "frunk": 0,
+  "frunkText": "Sin maletero delantero",
+  "seats": 5,
+  "seatsText": "5–7",
+  "acceleration": "12,6–13,3 s",
+  "dimensions": "4,498–4,922 × 1,859 × 1,819 m",
+  "charging": "75 kW CC / 11 kW CA (22 kW opcional)",
+  "weightKg": 1926,
+  "weightText": "1.926–2.069 kg (en vacío)",
+  "description": "Monovolumen eléctrico familiar de Mercedes-Benz con puertas correderas y una variante de batalla larga con siete plazas. Su enfoque es el transporte de personas con más equipamiento de confort que el eCitan comercial.",
+  "highlights": [
+    "Acceso cómodo a las plazas traseras",
+    "Versión de batalla larga con siete plazas",
+    "Carga de CA de hasta 22 kW"
+  ],
+  "considerations": [
+    "Autonomía de 261 km WLTP en la versión larga",
+    "Producción finalizada en 2026"
+  ],
+  "idealFor": [
+    "Uso diario",
+    "Desplazamientos urbanos"
+  ],
+  "brandUrl": "https://www.mercedes-benz.es/",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Modelo descatalogado",
+    "publicNote": "Modelo descatalogado. Precio de referencia; disponibilidad sujeta a existencias."
+  },
+  "buyerNote": "Modelo descatalogado. Precio de referencia; disponibilidad sujeta a existencias.",
+  "sources": [
+    "https://www.motor.es/mercedes/eqt/",
+    "https://www.quecochemecompro.com/precios/mercedes-eqt/mercedes-eqt-bev-eqt-200-45kwh/",
+    "https://www.quecochemecompro.com/precios/mercedes-eqt/mercedes-eqt-bev-45kwh-200-advanced-plus-lwb-auto/",
+    "https://ev-database.org/car/2239/Mercedes-Benz-EQT-200-Long",
+    "https://ev-database.org/car/1908/Mercedes-Benz-EQT-200-Standard",
+    "https://media.mercedes-benz.it/la-nuova-mercedes-benz-eqt/",
+    "https://presse.mercedes-benz.at/news-mercedes-benz-vans-vervollstaendigt-das-produktportfolio-und-wertet-seine-small-vans-auf?id=201855&l=deutsch&menueid=9661",
+    "https://www.electrive.com/es/2025/04/11/mercedes-benz-furgonetas-retira-el-ecitan-y-el-eqt-de-la-gama/"
+  ],
+  "technicalNotes": {
+    "range": "JATO últimas variantes españolas 278/261 km WLTP; lanzamiento 2023 indicaba 282.",
+    "photos": "Galería exterior/interior de lanzamiento 2023, pantalla MBUX anterior a actualización."
+  },
+  "warranty": {
+    "vehicle": "3 años / sin límite de km",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "chargingInfo": {
+    "dcMax": "75 kW",
+    "acMax": "11 kW (22 kW opcional)",
+    "connector": "CCS2 (CC) / Tipo 2 (CA)",
+    "fastChargeText": "38 min (10–80 %)"
+  },
+  "colors": [
+    {
+      "name": "Blanco Cristal",
+      "hex": "#f0f0eb"
+    },
+    {
+      "name": "Gris Cromita",
+      "hex": "#777a7b"
+    },
+    {
+      "name": "Azul Cavansita",
+      "hex": "#233b51"
+    },
+    {
+      "name": "Negro Loporita",
+      "hex": "#161719"
+    }
+  ],
+  "colorSources": [
+    "https://media.mercedes-benz.it/la-nuova-mercedes-benz-eqt/"
+  ],
+  "galleryNote": "Fotografías de la serie de lanzamiento de 2023.",
+  "trims": [
+    {
+      "name": "200 Compacto (5 plazas)",
+      "price": "50.746 € (histórico)",
+      "priceValue": 50746,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC (referencia)",
+      "power": "122 CV (90 kW)",
+      "range": "278 km WLTP",
+      "rangeValue": 278,
+      "accel": "12,6 s",
+      "weightKg": 1926,
+      "weightText": "1.926 kg",
+      "trunk": 517,
+      "trunkText": "517 L",
+      "frunkText": "Sin maletero delantero",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,498 × 1,859 × 1,819 m",
+      "charging": "75 kW CC / 11 kW CA (22 kW opcional)",
+      "source": "https://www.quecochemecompro.com/precios/mercedes-eqt/mercedes-eqt-bev-eqt-200-45kwh/"
+    },
+    {
+      "name": "200 Largo (7 plazas)",
+      "price": "54.018 € (histórico)",
+      "priceValue": 54018,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC (referencia)",
+      "power": "122 CV (90 kW)",
+      "range": "261 km WLTP",
+      "rangeValue": 261,
+      "accel": "13,3 s",
+      "weightKg": 2069,
+      "weightText": "2.069 kg",
+      "trunk": 242,
+      "trunkText": "242 L",
+      "frunkText": "Sin maletero delantero",
+      "seats": 7,
+      "seatsText": "7",
+      "dimensions": "4,922 × 1,859 × 1,819 m",
+      "charging": "75 kW CC / 11 kW CA (22 kW opcional)",
+      "source": "https://www.quecochemecompro.com/precios/mercedes-eqt/mercedes-eqt-bev-45kwh-200-advanced-plus-lwb-auto/"
+    }
+  ],
+  "images": [
+    "img/cars/mercedes-eqt/mercedes_eqt_01.webp",
+    "img/cars/mercedes-eqt/mercedes_eqt_02.webp",
+    "img/cars/mercedes-eqt/mercedes_eqt_03.webp",
+    "img/cars/mercedes-eqt/mercedes_eqt_04.webp",
+    "img/cars/mercedes-eqt/mercedes_eqt_05.webp",
+    "img/cars/mercedes-eqt/mercedes_eqt_06.webp",
+    "img/cars/mercedes-eqt/mercedes_eqt_07.webp",
+    "img/cars/mercedes-eqt/mercedes_eqt_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-eqt/mercedes_eqt_01.webp",
+      "author": "Mercedes-Benz AG",
+      "license": "Uso editorial de prensa",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "source": "https://media.mercedes-benz.it/la-nuova-mercedes-benz-eqt/",
+      "originalUrl": "https://content.presspage.com/uploads/1887/73120d84-2dc2-4fee-9e0b-a22299988370/23c0128-109.jpg?10000"
+    },
+    {
+      "path": "/img/cars/mercedes-eqt/mercedes_eqt_02.webp",
+      "author": "Mercedes-Benz AG",
+      "license": "Uso editorial de prensa",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "source": "https://media.mercedes-benz.it/la-nuova-mercedes-benz-eqt/",
+      "originalUrl": "https://content.presspage.com/uploads/1887/764c0e47-6338-46b7-b431-b2fc391c4d27/23c0128-204.jpg?10000"
+    },
+    {
+      "path": "/img/cars/mercedes-eqt/mercedes_eqt_03.webp",
+      "author": "Mercedes-Benz AG",
+      "license": "Uso editorial de prensa",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "source": "https://media.mercedes-benz.it/la-nuova-mercedes-benz-eqt/",
+      "originalUrl": "https://content.presspage.com/uploads/1887/9c620103-2701-47aa-845e-f07b8a5a0607/23c0128-014.jpg?10000"
+    },
+    {
+      "path": "/img/cars/mercedes-eqt/mercedes_eqt_04.webp",
+      "author": "Mercedes-Benz AG",
+      "license": "Uso editorial de prensa",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "source": "https://media.mercedes-benz.it/la-nuova-mercedes-benz-eqt/",
+      "originalUrl": "https://content.presspage.com/uploads/1887/52c5b84d-32d1-4ffd-ae21-c5ecd8ba416e/23c0128-212.jpg?10000"
+    },
+    {
+      "path": "/img/cars/mercedes-eqt/mercedes_eqt_05.webp",
+      "author": "Mercedes-Benz AG",
+      "license": "Uso editorial de prensa",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "source": "https://media.mercedes-benz.it/la-nuova-mercedes-benz-eqt/",
+      "originalUrl": "https://content.presspage.com/uploads/1887/3a0ee134-1c33-4d9e-b003-7784c6132520/23c0128-213.jpg?10000"
+    },
+    {
+      "path": "/img/cars/mercedes-eqt/mercedes_eqt_06.webp",
+      "author": "Mercedes-Benz AG",
+      "license": "Uso editorial de prensa",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "source": "https://media.mercedes-benz.it/la-nuova-mercedes-benz-eqt/",
+      "originalUrl": "https://content.presspage.com/uploads/1887/b1680bc4-50a0-4f77-a9ae-5cfd7946c27d/23c0128-214.jpg?10000"
+    },
+    {
+      "path": "/img/cars/mercedes-eqt/mercedes_eqt_07.webp",
+      "author": "Mercedes-Benz AG",
+      "license": "Uso editorial de prensa",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "source": "https://media.mercedes-benz.it/la-nuova-mercedes-benz-eqt/",
+      "originalUrl": "https://content.presspage.com/uploads/1887/8f376cd6-d724-4bdd-bbdd-a46f34283b4e/23c0128-105.jpg?10000"
+    },
+    {
+      "path": "/img/cars/mercedes-eqt/mercedes_eqt_08.webp",
+      "author": "Mercedes-Benz AG",
+      "license": "Uso editorial de prensa",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "source": "https://media.mercedes-benz.it/la-nuova-mercedes-benz-eqt/",
+      "originalUrl": "https://content.presspage.com/uploads/1887/e016c093-1dd3-419b-bf7f-d6cc9980d5ff/23c0128-202.jpg?10000"
+    }
+  ],
+  "photoSources": [
+    "https://media.mercedes-benz.it/la-nuova-mercedes-benz-eqt/",
+    "https://media.mercedes-benz.it/la-nuova-mercedes-benz-eqt/",
+    "https://media.mercedes-benz.it/la-nuova-mercedes-benz-eqt/",
+    "https://media.mercedes-benz.it/la-nuova-mercedes-benz-eqt/",
+    "https://media.mercedes-benz.it/la-nuova-mercedes-benz-eqt/",
+    "https://media.mercedes-benz.it/la-nuova-mercedes-benz-eqt/",
+    "https://media.mercedes-benz.it/la-nuova-mercedes-benz-eqt/",
+    "https://media.mercedes-benz.it/la-nuova-mercedes-benz-eqt/"
+  ],
+  "videos": [
+    {
+      "title": "Mercedes-Benz EQT — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=mercedes-eqt+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/mercedes-eqt/mercedes_eqt_01.webp"
+    }
+  ],
+  "colorPaletteStatus": "Colores de referencia"
+},
+{
+  "id": 316,
+  "brand": "XPENG",
+  "model": "P7 (2024–2026)",
+  "brandSlug": "xpeng",
+  "slug": "xpeng-p7",
+  "type": "Berlina",
+  "launchYear": 2024,
+  "discontinued": true,
+  "brandInfo": {
+    "logo": "img/brands/XPeng.png",
+    "group": "XPeng Inc.",
+    "relation": "Fabricante",
+    "note": "XPENG es un fabricante chino especializado en vehículos eléctricos."
+  },
+  "countryOrigin": "China",
+  "automotiveGroup": "XPeng Inc.",
+  "priceMin": 51990,
+  "priceMax": 69950,
+  "priceText": "51.990–69.950 € (PVP histórico)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Tarifa española histórica de enero de 2025, IVA incluido, antes de ayudas y descuentos.",
+    "source": "https://www.km77.com/coches/xpeng/p7/2024/estandar/estandar/p7-rwd-long-range/datos/equipamiento"
+  },
+  "minRangeVal": 505,
+  "maxRangeVal": 576,
+  "rangeText": "505–576 km WLTP",
+  "batteryText": "86,2 kWh brutos / 82,7 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "276–473 CV",
+  "trunk": 440,
+  "trunkText": "440 L",
+  "frunk": 0,
+  "frunkText": "Sin maletero delantero",
+  "seats": 5,
+  "seatsText": "5",
+  "acceleration": "4,1–6,7 s",
+  "dimensions": "4,888 × 1,896 × 1,450 m",
+  "charging": "175 kW CC / 11 kW CA",
+  "weightKg": 2020,
+  "weightText": "2.020–2.180 kg (en vacío)",
+  "description": "La berlina P7 de XPENG se comercializó en España entre septiembre de 2024 y abril de 2026. Destaca por el diseño de silueta baja, la versión Long Range de tracción trasera y dos variantes de tracción integral, incluida la Wing Edition con puertas delanteras de apertura vertical.",
+  "highlights": [
+    "576 km WLTP en Long Range",
+    "Tres variantes con tracción trasera o integral",
+    "Carga bidireccional V2L de 3,3 kW"
+  ],
+  "considerations": [
+    "No dispone de maletero delantero",
+    "Modelo anterior al P7+"
+  ],
+  "idealFor": [
+    "Uso diario",
+    "Desplazamientos urbanos"
+  ],
+  "brandUrl": "https://www.xpeng-auto.es/",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Modelo descatalogado",
+    "publicNote": "Modelo descatalogado. Precio de referencia; disponibilidad sujeta a existencias."
+  },
+  "buyerNote": "Modelo descatalogado. Precio de referencia; disponibilidad sujeta a existencias.",
+  "sources": [
+    "https://www.km77.com/coches/xpeng/p7/2024/estandar/informacion",
+    "https://s-cdn.heyxpeng.com/commoncms/prod/2023-09-22/e9fc995e78bb4ebdae0c9f859f45cf1c.pdf",
+    "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6434-xpeng-p7-performance-awd/xpeng-p7-performance-awd.pdf",
+    "https://www.autocyl.es/vehiculo/xpeng-p7-performance-awd"
+  ],
+  "technicalNotes": {
+    "photos": "Unidades europeas 2023–2024 de facelift vendido en España desde 2024.",
+    "trunk": "440 L; ADAC verifica ausencia frunk en 2024.",
+    "colors": "Paleta de referencia de tarifa oficial europea 2023."
+  },
+  "warranty": {
+    "vehicle": "5 años / 120.000 km",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "chargingInfo": {
+    "dcMax": "175 kW",
+    "acMax": "11 kW",
+    "connector": "CCS2 (CC) / Tipo 2 (CA)",
+    "fastChargeText": "29 min (10–80 %)",
+    "v2l": true
+  },
+  "colors": [
+    {
+      "name": "Arctic White",
+      "hex": "#eeeeea"
+    },
+    {
+      "name": "Jet Black",
+      "hex": "#171719"
+    },
+    {
+      "name": "Space Grey",
+      "hex": "#626568"
+    },
+    {
+      "name": "Silver Frost",
+      "hex": "#aeb5b7"
+    },
+    {
+      "name": "Kaitoke Green",
+      "hex": "#75833b"
+    },
+    {
+      "name": "Floating Green (Wing Edition)",
+      "hex": "#9ed628"
+    }
+  ],
+  "colorSources": [
+    "https://s-cdn.heyxpeng.com/commoncms/prod/2023-09-22/e9fc995e78bb4ebdae0c9f859f45cf1c.pdf"
+  ],
+  "trims": [
+    {
+      "name": "RWD Long Range",
+      "price": "51.990 € (histórico)",
+      "priceValue": 51990,
+      "battery": "86,2 kWh brutos / 82,7 kWh útiles",
+      "batteryType": "NMC",
+      "power": "276 CV (203 kW)",
+      "range": "576 km WLTP",
+      "rangeValue": 576,
+      "accel": "6,7 s",
+      "weightKg": 2020,
+      "weightText": "2.020 kg",
+      "trunk": 440,
+      "trunkText": "440 L",
+      "frunkText": "Sin maletero delantero",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,888 × 1,896 × 1,450 m",
+      "charging": "175 kW CC / 11 kW CA",
+      "source": "https://www.km77.com/coches/xpeng/p7/2024/estandar/estandar/p7-rwd-long-range/datos"
+    },
+    {
+      "name": "AWD Performance",
+      "price": "59.990 € (histórico)",
+      "priceValue": 59990,
+      "battery": "86,2 kWh brutos / 82,7 kWh útiles",
+      "batteryType": "NMC",
+      "power": "473 CV (348 kW)",
+      "range": "505 km WLTP",
+      "rangeValue": 505,
+      "accel": "4,1 s",
+      "weightKg": 2140,
+      "weightText": "2.140 kg",
+      "trunk": 440,
+      "trunkText": "440 L",
+      "frunkText": "Sin maletero delantero",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,888 × 1,896 × 1,450 m",
+      "charging": "175 kW CC / 11 kW CA",
+      "source": "https://www.km77.com/coches/xpeng/p7/2024/estandar/estandar/p7-awd-performance/datos"
+    },
+    {
+      "name": "AWD Wing Edition",
+      "price": "69.950 € (histórico)",
+      "priceValue": 69950,
+      "battery": "86,2 kWh brutos / 82,7 kWh útiles",
+      "batteryType": "NMC",
+      "power": "473 CV (348 kW)",
+      "range": "505 km WLTP",
+      "rangeValue": 505,
+      "accel": "4,1 s",
+      "weightKg": 2180,
+      "weightText": "2.180 kg",
+      "trunk": 440,
+      "trunkText": "440 L",
+      "frunkText": "Sin maletero delantero",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,888 × 1,896 × 1,450 m",
+      "charging": "175 kW CC / 11 kW CA",
+      "source": "https://www.km77.com/coches/xpeng/p7/2024/estandar/estandar/p7-awd-wing-edition/datos"
+    }
+  ],
+  "images": [
+    "img/cars/xpeng-p7/xpeng_p7_01.webp",
+    "img/cars/xpeng-p7/xpeng_p7_02.webp",
+    "img/cars/xpeng-p7/xpeng_p7_03.webp",
+    "img/cars/xpeng-p7/xpeng_p7_04.webp",
+    "img/cars/xpeng-p7/xpeng_p7_05.webp",
+    "img/cars/xpeng-p7/xpeng_p7_06.webp",
+    "img/cars/xpeng-p7/xpeng_p7_07.webp",
+    "img/cars/xpeng-p7/xpeng_p7_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/xpeng-p7/xpeng_p7_01.webp",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Xpeng_P7.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/2024_Xpeng_P7.jpg"
+    },
+    {
+      "path": "/img/cars/xpeng-p7/xpeng_p7_02.webp",
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_P7_Performance,_IAA_Open_Space_2023,_Munich_(P1120106).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/XPeng_P7_Performance%2C_IAA_Open_Space_2023%2C_Munich_%28P1120106%29.jpg"
+    },
+    {
+      "path": "/img/cars/xpeng-p7/xpeng_p7_03.webp",
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Xpeng_P7_(44109).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/2024_Xpeng_P7_%2844109%29.jpg"
+    },
+    {
+      "path": "/img/cars/xpeng-p7/xpeng_p7_04.webp",
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_P7_Performance,_IAA_Open_Space_2023,_Munich_(P1120107).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/XPeng_P7_Performance%2C_IAA_Open_Space_2023%2C_Munich_%28P1120107%29.jpg"
+    },
+    {
+      "path": "/img/cars/xpeng-p7/xpeng_p7_05.webp",
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_P7_Wing,_IAA_Open_Space_2023,_Munich_(P1120119).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/XPeng_P7_Wing%2C_IAA_Open_Space_2023%2C_Munich_%28P1120119%29.jpg"
+    },
+    {
+      "path": "/img/cars/xpeng-p7/xpeng_p7_06.webp",
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_P7_Performance,_IAA_Open_Space_2023,_Munich_(P1120110).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/XPeng_P7_Performance%2C_IAA_Open_Space_2023%2C_Munich_%28P1120110%29.jpg"
+    },
+    {
+      "path": "/img/cars/xpeng-p7/xpeng_p7_07.webp",
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_P7_Wing,_IAA_Open_Space_2023,_Munich_(P1120118).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/XPeng_P7_Wing%2C_IAA_Open_Space_2023%2C_Munich_%28P1120118%29.jpg"
+    },
+    {
+      "path": "/img/cars/xpeng-p7/xpeng_p7_08.webp",
+      "author": "Alexander-93",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:XPeng_P7i_IAA_2023_1X7A0543.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/XPeng_P7i_IAA_2023_1X7A0543.jpg"
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:2024_Xpeng_P7.jpg",
+    "https://commons.wikimedia.org/wiki/File:XPeng_P7_Performance,_IAA_Open_Space_2023,_Munich_(P1120106).jpg",
+    "https://commons.wikimedia.org/wiki/File:2024_Xpeng_P7_(44109).jpg",
+    "https://commons.wikimedia.org/wiki/File:XPeng_P7_Performance,_IAA_Open_Space_2023,_Munich_(P1120107).jpg",
+    "https://commons.wikimedia.org/wiki/File:XPeng_P7_Wing,_IAA_Open_Space_2023,_Munich_(P1120119).jpg",
+    "https://commons.wikimedia.org/wiki/File:XPeng_P7_Performance,_IAA_Open_Space_2023,_Munich_(P1120110).jpg",
+    "https://commons.wikimedia.org/wiki/File:XPeng_P7_Wing,_IAA_Open_Space_2023,_Munich_(P1120118).jpg",
+    "https://commons.wikimedia.org/wiki/File:XPeng_P7i_IAA_2023_1X7A0543.jpg"
+  ],
+  "videos": [
+    {
+      "title": "XPENG P7 (2024–2026) — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=xpeng-p7+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/xpeng-p7/xpeng_p7_01.webp"
+    }
+  ],
+  "colorPaletteStatus": "Referencia europea"
 }
 ];
