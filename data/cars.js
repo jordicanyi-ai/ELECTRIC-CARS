@@ -67583,5 +67583,275 @@ const carsData = [
     "https://germany.nissannews.com/de-DE/photos/photo-10a978635bbd32d6396aabdc02179474"
   ],
   "galleryNote": "Imágenes de las versiones furgón eléctrico; el tamaño puede variar según la versión."
+},
+{
+  "id": 279,
+  "brand": "Lynk & Co",
+  "model": "02",
+  "brandSlug": "lynk-co",
+  "slug": "lynk-co-02",
+  "type": "SUV compacto",
+  "launchYear": 2024,
+  "countryOrigin": "China / Suecia",
+  "automotiveGroup": "Geely Auto Group",
+  "brandInfo": {
+    "logo": "img/brands/lynk-co.svg",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Lynk_%26_Co_2016_logo.svg",
+    "group": "Geely Auto Group",
+    "relation": "Marca del grupo",
+    "note": "Lynk & Co nació en 2016, tiene su centro de diseño en Gotemburgo y pertenece a Geely Auto Group."
+  },
+  "priceMin": 35495,
+  "priceMax": 39495,
+  "priceText": "35.495–39.495 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP en España con IVA, sin descuentos, ayudas ni financiación.",
+    "source": "https://configure.lynkco.com/es-es/configurator/02"
+  },
+  "minRangeVal": 435,
+  "maxRangeVal": 445,
+  "rangeText": "435–445 km WLTP",
+  "batteryText": "66 kWh brutos (62 útiles)",
+  "batteryType": "NMC",
+  "powerText": "272 CV (200 kW)",
+  "trunk": 410,
+  "trunkText": "410 L / 1.349 L con asientos abatidos",
+  "frunk": 15,
+  "frunkText": "15 L",
+  "seats": 5,
+  "seatsText": "5",
+  "acceleration": "5,5 s",
+  "dimensions": "4,460 × 1,845 × 1,573 m",
+  "charging": "150 kW CC · 11/22 kW CA",
+  "weightKg": 1820,
+  "weightText": "1.820 kg (en vacío)",
+  "description": "El Lynk & Co 02 es el primer modelo totalmente eléctrico que la marca vende en Europa. Se trata de un crossover coupé de cinco plazas diseñado en Gotemburgo, con propulsión trasera y batería de 66 kWh. La gama 2027 mantiene las dos versiones Core y More, y mejora el acabado del salpicadero, la consola central y el software.",
+  "highlights": [
+    "272 CV y propulsión trasera en ambas versiones.",
+    "445 km de autonomía WLTP en el More.",
+    "Maletero de 410 litros y pequeño compartimento delantero de 15 litros.",
+    "Capacidad de remolque de 1.600 kg con freno."
+  ],
+  "considerations": [
+    "El cargador de corriente alterna de 22 kW es exclusivo del More.",
+    "La carga de 10 a 80 % necesita 30 minutos en condiciones óptimas.",
+    "La función V2L requiere un adaptador vendido por separado; disponibilidad por confirmar."
+  ],
+  "idealFor": [
+    "Uso diario",
+    "Familias",
+    "Viajes de media distancia"
+  ],
+  "chargingInfo": {
+    "dcMax": "150 kW",
+    "acMax": "11 kW Core / 22 kW More",
+    "fastChargeText": "10–80 % en 30 min",
+    "connector": "Tipo 2 / CCS2",
+    "v2l": "3,3 kW (adaptador opcional; disponibilidad por confirmar)"
+  },
+  "warranty": {
+    "vehicle": "4 años / 120.000 km",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "colors": [
+    {
+      "name": "Crystal White",
+      "hex": "#E9E9E6"
+    },
+    {
+      "name": "Grid Gray",
+      "hex": "#777A7B"
+    },
+    {
+      "name": "Onyx Black",
+      "hex": "#1B1D21"
+    },
+    {
+      "name": "Techno Magenta",
+      "hex": "#9D2D40"
+    }
+  ],
+  "colorSources": [
+    "https://www.lynkco.com/es-es/cars/02/specifications",
+    "https://fde-web-prd-001-gdegamg8eeebbuf9.z01.azurefd.net/-/jssmedia/lynkco-global-portal/media-library-2025/pdf/pdf/02-car-features-and-specifications/lynkco_02_my27_carfeatures_specifications_2027_es_web.pdf?rev=-1",
+    "https://configure.lynkco.com/es-es/configurator/02"
+  ],
+  "brandUrl": "https://www.lynkco.com/es-es/cars/02/overview",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Gama MY2027 verificada en España.",
+    "publicNote": "La próxima evolución de 800 V está prevista para primavera de 2027."
+  },
+  "buyerNote": "La próxima evolución de 800 V está prevista para primavera de 2027.",
+  "galleryNote": "Imágenes de la carrocería actual del 02 y del Z20 (nombre del mismo modelo en China). Colores y acabados pueden variar; el habitáculo MY2027 ha sido actualizado.",
+  "sources": [
+    "https://www.lynkco.com/es-es/cars/02/overview",
+    "https://www.lynkco.com/es-es/cars/02/specifications",
+    "https://fde-web-prd-001-gdegamg8eeebbuf9.z01.azurefd.net/-/jssmedia/lynkco-global-portal/media-library-2025/pdf/pdf/02-car-features-and-specifications/lynkco_02_my27_carfeatures_specifications_2027_es_web.pdf?rev=-1",
+    "https://configure.lynkco.com/es-es/configurator/02",
+    "https://www.lynkco.com/es-es/offers",
+    "https://www.motor.es/noticias/precios-lynk-co-02-2027-2026114703.html",
+    "https://press.lynkco.com/es-ES/266847-lynk-co-presenta-la-actualizacion-de-su-modelo-02-para-el-ano-2027/",
+    "https://press.lynkco.com/es-ES/242279-lynk-co-presenta-02-su-primer-vehiculo-totalmente-electrico-para-europa-con-445-km-de-autonomia-y-caracteristicas-premium/",
+    "https://www.lynkco.com/es-es/cars/new-02",
+    "https://www.lynkco.com/es-es/driving",
+    "https://ev.guru/es-es/coches-electricos/lynk-co-02/"
+  ],
+  "technicalNotes": {
+    "price": "Configurador España y PVP oficial Core/More, sin promociones.",
+    "trunk": "Ficha técnica MY27: 410/1349 L y frunk 15 L; web habla de 440/1400 L multinivel, no se usa en ranking.",
+    "photos": "Fotografías reales Europe 2025 y Z20 versión China, mismo modelo identificado por el fabricante; no se usa habitáculo pre-MY27 ni prototipos.",
+    "colors": "Techno Magenta exclusivo More."
+  },
+  "images": [
+    "img/cars/lynk-co-02/lynk_co_02_01.webp",
+    "img/cars/lynk-co-02/lynk_co_02_02.webp",
+    "img/cars/lynk-co-02/lynk_co_02_03.webp",
+    "img/cars/lynk-co-02/lynk_co_02_04.webp",
+    "img/cars/lynk-co-02/lynk_co_02_05.webp",
+    "img/cars/lynk-co-02/lynk_co_02_06.webp",
+    "img/cars/lynk-co-02/lynk_co_02_07.webp",
+    "img/cars/lynk-co-02/lynk_co_02_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/lynk-co-02/lynk_co_02_01.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Lynk_%26_Co_02_IAA_2025_DSC_2308.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "market": "Europe"
+    },
+    {
+      "path": "/img/cars/lynk-co-02/lynk_co_02_02.webp",
+      "author": "JustAnotherCarDesigner",
+      "source": "https://commons.wikimedia.org/wiki/File:Lynk_%26_Co_Z20_005.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "market": "China (Z20)"
+    },
+    {
+      "path": "/img/cars/lynk-co-02/lynk_co_02_03.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Lynk_%26_Co_02_IAA_2025_DSC_2310.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "market": "Europe"
+    },
+    {
+      "path": "/img/cars/lynk-co-02/lynk_co_02_04.webp",
+      "author": "Oil150kv",
+      "source": "https://commons.wikimedia.org/wiki/File:Lynk%26Co_02_front_boot.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "market": "Europe"
+    },
+    {
+      "path": "/img/cars/lynk-co-02/lynk_co_02_05.webp",
+      "author": "JustAnotherCarDesigner",
+      "source": "https://commons.wikimedia.org/wiki/File:Lynk_%26_Co_Z20_007.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "market": "China (Z20)"
+    },
+    {
+      "path": "/img/cars/lynk-co-02/lynk_co_02_06.webp",
+      "author": "JustAnotherCarDesigner",
+      "source": "https://commons.wikimedia.org/wiki/File:Lynk_%26_Co_20_001.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "market": "China (Z20)"
+    },
+    {
+      "path": "/img/cars/lynk-co-02/lynk_co_02_07.webp",
+      "author": "JustAnotherCarDesigner",
+      "source": "https://commons.wikimedia.org/wiki/File:Lynk_%26_Co_20_002.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "market": "China (Z20)"
+    },
+    {
+      "path": "/img/cars/lynk-co-02/lynk_co_02_08.webp",
+      "author": "JustAnotherCarDesigner",
+      "source": "https://commons.wikimedia.org/wiki/File:Lynk_%26_Co_Z20_010.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "market": "China (Z20)"
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:2025_Lynk_%26_Co_02_IAA_2025_DSC_2308.jpg",
+    "https://commons.wikimedia.org/wiki/File:Lynk_%26_Co_Z20_005.jpg",
+    "https://commons.wikimedia.org/wiki/File:2025_Lynk_%26_Co_02_IAA_2025_DSC_2310.jpg",
+    "https://commons.wikimedia.org/wiki/File:Lynk%26Co_02_front_boot.jpg",
+    "https://commons.wikimedia.org/wiki/File:Lynk_%26_Co_Z20_007.jpg",
+    "https://commons.wikimedia.org/wiki/File:Lynk_%26_Co_20_001.jpg",
+    "https://commons.wikimedia.org/wiki/File:Lynk_%26_Co_20_002.jpg",
+    "https://commons.wikimedia.org/wiki/File:Lynk_%26_Co_Z20_010.jpg"
+  ],
+  "trims": [
+    {
+      "name": "Core",
+      "price": "35.495 €",
+      "priceValue": 35495,
+      "battery": "66 kWh brutos (62 útiles)",
+      "batteryType": "NMC",
+      "power": "272 CV (200 kW)",
+      "range": "435 km WLTP",
+      "rangeValue": 435,
+      "accel": "5,5 s",
+      "weightKg": 1820,
+      "weightText": "1.820 kg",
+      "trunk": 410,
+      "trunkText": "410 L",
+      "frunkText": "15 L",
+      "traction": "Propulsión trasera",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,460 × 1,845 × 1,573 m",
+      "charging": "150 kW CC / 11 kW CA",
+      "source": "https://fde-web-prd-001-gdegamg8eeebbuf9.z01.azurefd.net/-/jssmedia/lynkco-global-portal/media-library-2025/pdf/pdf/02-car-features-and-specifications/lynkco_02_my27_carfeatures_specifications_2027_es_web.pdf?rev=-1"
+    },
+    {
+      "name": "More",
+      "price": "39.495 €",
+      "priceValue": 39495,
+      "battery": "66 kWh brutos (62 útiles)",
+      "batteryType": "NMC",
+      "power": "272 CV (200 kW)",
+      "range": "445 km WLTP",
+      "rangeValue": 445,
+      "accel": "5,5 s",
+      "weightKg": 1820,
+      "weightText": "1.820 kg",
+      "trunk": 410,
+      "trunkText": "410 L",
+      "frunkText": "15 L",
+      "traction": "Propulsión trasera",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,460 × 1,845 × 1,573 m",
+      "charging": "150 kW CC / 22 kW CA",
+      "source": "https://fde-web-prd-001-gdegamg8eeebbuf9.z01.azurefd.net/-/jssmedia/lynkco-global-portal/media-library-2025/pdf/pdf/02-car-features-and-specifications/lynkco_02_my27_carfeatures_specifications_2027_es_web.pdf?rev=-1"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Lynk+Co+02+MY2027+prueba",
+      "thumb": "img/cars/lynk-co-02/lynk_co_02_01.webp"
+    },
+    {
+      "title": "Electricos.eu en Instagram",
+      "url": "https://www.instagram.com/electricos.eu/"
+    },
+    {
+      "title": "Electricos.eu en TikTok",
+      "url": "https://www.tiktok.com/@electricoseu"
+    }
+  ]
 }
 ];
