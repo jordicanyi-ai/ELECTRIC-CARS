@@ -73735,5 +73735,1621 @@ const carsData = [
       "thumb": "img/cars/range-rover-sport-electric/range_rover_sport_electric_01.webp"
     }
   ]
+},
+{
+  "id": 300,
+  "brand": "Aixam",
+  "model": "Coupé Eléctrico",
+  "brandSlug": "aixam",
+  "slug": "aixam-coupe-electrico",
+  "type": "Cuadriciclo ligero",
+  "launchYear": 2023,
+  "brandInfo": {
+    "logo": "img/brands/aixam.svg",
+    "group": "Polaris Industries",
+    "relation": "Marca del grupo",
+    "note": "Aixam, fundada en Francia en 1983, pertenece al grupo Polaris desde 2013."
+  },
+  "countryOrigin": "Francia",
+  "automotiveGroup": "Polaris Industries",
+  "brandUrl": "https://www.aixam-mega.com/es/gama-e-aixam",
+  "priceMin": 17999,
+  "priceMax": 18999,
+  "priceText": "17.999–18.999 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP base en España, IVA incluido, antes de ayudas y sin financiación. Incluye preentrega y transporte al concesionario (salvo Canarias); matriculación aparte.",
+    "source": "https://www.aixam-mega.com/es/gama-e-aixam"
+  },
+  "minRangeVal": null,
+  "maxRangeVal": null,
+  "rangeText": "113 km WMTC",
+  "batteryText": "7,44 kWh",
+  "batteryType": "NMC",
+  "powerText": "8,2 CV (6 kW)",
+  "trunk": 567,
+  "trunkText": "567 L",
+  "frunk": 0,
+  "frunkText": "No",
+  "seats": 2,
+  "seatsText": "2",
+  "acceleration": "No aplicable (velocidad máxima de 45 km/h)",
+  "dimensions": "3,000 × 1,500 m (largo × ancho) · batalla 2,000 m",
+  "weightKg": 415,
+  "weightText": "415 kg",
+  "charging": "Enchufe doméstico · sin carga rápida CC",
+  "chargingInfo": {
+    "dcMax": "No",
+    "acMax": "No publicado",
+    "fastChargeText": "Recarga doméstica, sin carga rápida CC",
+    "connector": "Toma doméstica 230 V"
+  },
+  "description": "El Coupé eléctrico combina las proporciones deportivas de la gama Aixam con una batalla alargada de dos metros. En ambos acabados, Sport y GTI, cuenta con una batería de 7,44 kWh y 113 km de autonomía homologada. El GTI se distingue por los detalles deportivos y la pantalla multimedia de mayor tamaño.",
+  "highlights": [
+    "113 km de autonomía homologada WMTC.",
+    "Maletero de 567 litros y dos plazas.",
+    "Dos acabados: Sport y GTI."
+  ],
+  "considerations": [
+    "Cuadriciclo ligero L6e: permiso AM desde 15 años en España.",
+    "Limitado a 45 km/h, no apto para autopistas.",
+    "Aire acondicionado opcional y sin carga rápida de corriente continua."
+  ],
+  "idealFor": [
+    "Movilidad urbana",
+    "Desplazamientos diarios",
+    "Segundo vehículo"
+  ],
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "5 años (consultar condiciones)",
+    "capacity": "No publicada",
+    "source": "https://www.aixam-mega.com/es/motorizacion"
+  },
+  "colors": [
+    {
+      "name": "Acero Mate",
+      "hex": "#44484C"
+    },
+    {
+      "name": "Azul Colvert",
+      "hex": "#1B6773"
+    },
+    {
+      "name": "Azul Zafiro",
+      "hex": "#255B92"
+    },
+    {
+      "name": "Blanco Puro",
+      "hex": "#F3F4EF"
+    },
+    {
+      "name": "Gris Plata",
+      "hex": "#B7BEC4"
+    },
+    {
+      "name": "Gris Titanio",
+      "hex": "#6A747C"
+    },
+    {
+      "name": "Gris Satinado",
+      "hex": "#A6A9A9"
+    },
+    {
+      "name": "Negro",
+      "hex": "#222222"
+    },
+    {
+      "name": "Rojo Nacarado",
+      "hex": "#AA2837"
+    }
+  ],
+  "colorSources": [
+    "https://www.aixam-mega.com/es/coche-sin-carnet-e-coupe/sport",
+    "https://www.aixam-mega.com/es/coche-sin-carnet-e-coupe/gti"
+  ],
+  "technicalNotes": {
+    "price": "PVP oficial España 17.999/18.999 € confirmado por tarifa Tifón 7/4/2026.",
+    "range": "WMTC, valores nulos ranking WLTP.",
+    "battery": "7,44 kWh NMC ambos acabados, ficha técnica oficial.",
+    "photos": "5 imágenes explícitamente identificadas e-Coupé Sport y GTI en la biblioteca de prensa oficial. La primera muestra el vehículo completo y una persona en primer plano, sin ocultar el coche. Sin fotos de combustión ni genéricas.",
+    "charge": "No se publica duración precisa para la versión extendida."
+  },
+  "trims": [
+    {
+      "name": "Sport",
+      "price": "17.999 €",
+      "priceValue": 17999,
+      "battery": "7,44 kWh",
+      "batteryType": "NMC",
+      "power": "8,2 CV (6 kW)",
+      "range": "113 km WMTC",
+      "rangeValue": null,
+      "accel": "No aplicable (45 km/h)",
+      "weightKg": 415,
+      "weightText": "415 kg",
+      "trunk": 567,
+      "trunkText": "567 L",
+      "frunkText": "No",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "3,000 × 1,500 m (largo × ancho)",
+      "charging": "Enchufe doméstico · sin carga rápida CC",
+      "traction": "Delantera",
+      "source": "https://www.aixam-mega.com/es/coche-sin-carnet-e-coupe/sport"
+    },
+    {
+      "name": "GTI",
+      "price": "18.999 €",
+      "priceValue": 18999,
+      "battery": "7,44 kWh",
+      "batteryType": "NMC",
+      "power": "8,2 CV (6 kW)",
+      "range": "113 km WMTC",
+      "rangeValue": null,
+      "accel": "No aplicable (45 km/h)",
+      "weightKg": 415,
+      "weightText": "415 kg",
+      "trunk": 567,
+      "trunkText": "567 L",
+      "frunkText": "No",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "3,000 × 1,500 m (largo × ancho)",
+      "charging": "Enchufe doméstico · sin carga rápida CC",
+      "traction": "Delantera",
+      "source": "https://www.aixam-mega.com/es/coche-sin-carnet-e-coupe/gti"
+    }
+  ],
+  "sources": [
+    "https://www.aixam-mega.com/es/gama-e-aixam",
+    "https://www.aixam-mega.com/es/coche-sin-carnet-e-coupe/sport",
+    "https://www.aixam-mega.com/es/coche-sin-carnet-e-coupe/gti",
+    "https://www.aixam-mega.com/es/motorizacion",
+    "https://www.tifonmotor.com/kawasaki/documentos/precios/Aixam-PVP-08-04-26.pdf",
+    "https://www.aixam-mega.com/es/-cuanto-cuesta-cambiar-las-baterias-de-un-cuadriciclo-ligero"
+  ],
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Gama española verificada.",
+    "publicNote": "Autonomía WMTC; permiso AM desde 15 años."
+  },
+  "buyerNote": "Cuadriciclo L6e de 45 km/h; permiso AM desde 15 años.",
+  "images": [
+    "img/cars/aixam-coupe-electrico/aixam_coupe_electrico_01.webp",
+    "img/cars/aixam-coupe-electrico/aixam_coupe_electrico_02.webp",
+    "img/cars/aixam-coupe-electrico/aixam_coupe_electrico_03.webp",
+    "img/cars/aixam-coupe-electrico/aixam_coupe_electrico_04.webp",
+    "img/cars/aixam-coupe-electrico/aixam_coupe_electrico_05.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/aixam-coupe-electrico/aixam_coupe_electrico_01.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/eaixam-coup-sportlectrique-6a1968461168c.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "aa Photo 2.jpg; biblioteca de prensa del modelo eléctrico."
+    },
+    {
+      "path": "/img/cars/aixam-coupe-electrico/aixam_coupe_electrico_02.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/eaixam-coup-sportlectrique-6a196839cc60c.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "Interieur SPORT Electrique V2 - parement Noir laque.jpg; biblioteca de prensa del modelo eléctrico."
+    },
+    {
+      "path": "/img/cars/aixam-coupe-electrico/aixam_coupe_electrico_03.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/eaixam-coup-gtilectrique-6a1967f52f63f.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "aixam-campagne-restyling-2026-V2 (photo 21).jpeg; biblioteca de prensa del modelo eléctrico."
+    },
+    {
+      "path": "/img/cars/aixam-coupe-electrico/aixam_coupe_electrico_04.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/eaixam-coup-gtilectrique-6a1967e879eef.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "aixam-campagne-restyling-2026-V2 (photo 19).jpeg; biblioteca de prensa del modelo eléctrico."
+    },
+    {
+      "path": "/img/cars/aixam-coupe-electrico/aixam_coupe_electrico_05.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/eaixam-coup-gtilectrique-6a19681e72269.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "aixam-campagne-restyling-2026-V2 (photo 32).jpeg; biblioteca de prensa del modelo eléctrico."
+    }
+  ],
+  "photoSources": [
+    "https://www.aixam.pt/ressources/medias/eaixam-coup-sportlectrique-6a1968461168c.webp",
+    "https://www.aixam.pt/ressources/medias/eaixam-coup-sportlectrique-6a196839cc60c.webp",
+    "https://www.aixam.pt/ressources/medias/eaixam-coup-gtilectrique-6a1967f52f63f.webp",
+    "https://www.aixam.pt/ressources/medias/eaixam-coup-gtilectrique-6a1967e879eef.webp",
+    "https://www.aixam.pt/ressources/medias/eaixam-coup-gtilectrique-6a19681e72269.webp"
+  ],
+  "videos": [
+    {
+      "title": "Aixam Coupé Eléctrico — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Aixam+Coup%C3%A9+El%C3%A9ctrico+el%C3%A9ctrico",
+      "thumb": "img/cars/aixam-coupe-electrico/aixam_coupe_electrico_01.webp"
+    }
+  ],
+  "galleryNote": "Fotografías de los acabados eléctricos Sport y GTI."
+},
+{
+  "id": 301,
+  "brand": "Aixam",
+  "model": "Crossover Eléctrico",
+  "brandSlug": "aixam",
+  "slug": "aixam-crossover-electrico",
+  "type": "Cuadriciclo ligero",
+  "launchYear": 2023,
+  "brandInfo": {
+    "logo": "img/brands/aixam.svg",
+    "group": "Polaris Industries",
+    "relation": "Marca del grupo",
+    "note": "Aixam, fundada en Francia en 1983, pertenece al grupo Polaris desde 2013."
+  },
+  "countryOrigin": "Francia",
+  "automotiveGroup": "Polaris Industries",
+  "brandUrl": "https://www.aixam-mega.com/es/coche-sin-carnet-e-crossover/premium",
+  "priceMin": 18999,
+  "priceMax": 18999,
+  "priceText": "18.999 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP base en España, IVA incluido, antes de ayudas y sin financiación. Incluye preentrega y transporte al concesionario (salvo Canarias); matriculación aparte.",
+    "source": "https://www.aixam-mega.com/es/coche-sin-carnet-e-crossover/premium"
+  },
+  "minRangeVal": null,
+  "maxRangeVal": null,
+  "rangeText": "113 km WMTC",
+  "batteryText": "7,44 kWh",
+  "batteryType": "NMC",
+  "powerText": "8,2 CV (6 kW)",
+  "trunk": 641,
+  "trunkText": "412–641 L",
+  "frunk": 0,
+  "frunkText": "No",
+  "seats": 2,
+  "seatsText": "2",
+  "acceleration": "No aplicable (velocidad máxima de 45 km/h)",
+  "dimensions": "3,000 × 1,500 m (largo × ancho) · batalla 2,000 m",
+  "weightKg": 415,
+  "weightText": "415 kg",
+  "charging": "Enchufe doméstico · sin carga rápida CC",
+  "chargingInfo": {
+    "dcMax": "No",
+    "acMax": "No publicado",
+    "fastChargeText": "Recarga doméstica, sin carga rápida CC",
+    "connector": "Toma doméstica 230 V"
+  },
+  "description": "El Crossover eléctrico es el cuadriciclo con estética SUV de Aixam. La mayor altura libre al suelo y la posición elevada de conducción lo distinguen del City y el Coupé. Su batería de 7,44 kWh ofrece 113 km de autonomía homologada WMTC.",
+  "highlights": [
+    "Maletero modular de 412 a 641 litros.",
+    "113 km de autonomía WMTC.",
+    "Pantalla panorámica de 58 cm, cámara y sensores de marcha atrás."
+  ],
+  "considerations": [
+    "Cuadriciclo L6e: limitado a 45 km/h, no apto para autopistas.",
+    "El aire acondicionado y ABS son opcionales."
+  ],
+  "idealFor": [
+    "Movilidad urbana",
+    "Desplazamientos diarios",
+    "Segundo vehículo"
+  ],
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "5 años (consultar condiciones)",
+    "capacity": "No publicada",
+    "source": "https://www.aixam-mega.com/es/motorizacion"
+  },
+  "colors": [
+    {
+      "name": "Azul Zafiro",
+      "hex": "#255B92"
+    },
+    {
+      "name": "Blanco Puro",
+      "hex": "#F3F4EF"
+    },
+    {
+      "name": "Gris Plata",
+      "hex": "#B7BEC4"
+    },
+    {
+      "name": "Gris Titanio",
+      "hex": "#6A747C"
+    },
+    {
+      "name": "Rojo Nacarado",
+      "hex": "#AA2837"
+    }
+  ],
+  "colorSources": [
+    "https://www.aixam-mega.com/es/coche-sin-carnet-e-crossover/premium"
+  ],
+  "technicalNotes": {
+    "price": "PVP España oficial 18.999 €, corroborado por tarifa Tifón abril 2026 IVA incluido.",
+    "range": "Autonomía WMTC 113 km, ranking WLTP nulo.",
+    "trunk": "Maletero modular 412–641 L; ficha técnica 641 L máximo.",
+    "photos": "Cinco fotos del Crossover Premium eléctrico en biblioteca de prensa oficial (carrocería con parrilla de estrellas y habitáculo eléctrico).",
+    "charge": "Duración exacta de carga para batería 7,44 no publicada."
+  },
+  "trims": [
+    {
+      "name": "Premium",
+      "price": "18.999 €",
+      "priceValue": 18999,
+      "battery": "7,44 kWh",
+      "batteryType": "NMC",
+      "power": "8,2 CV (6 kW)",
+      "range": "113 km WMTC",
+      "rangeValue": null,
+      "accel": "No aplicable (45 km/h)",
+      "weightKg": 415,
+      "weightText": "415 kg",
+      "trunk": 641,
+      "trunkText": "412–641 L",
+      "frunkText": "No",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "3,000 × 1,500 m (largo × ancho)",
+      "charging": "Enchufe doméstico · sin carga rápida CC",
+      "traction": "Delantera",
+      "source": "https://www.aixam-mega.com/es/coche-sin-carnet-e-crossover/premium"
+    }
+  ],
+  "sources": [
+    "https://www.aixam-mega.com/es/coche-sin-carnet-e-crossover/premium",
+    "https://www.aixam-mega.com/es/motorizacion",
+    "https://www.tifonmotor.com/kawasaki/documentos/precios/Aixam-PVP-08-04-26.pdf",
+    "https://www.aixam-mega.com/es/-cuanto-cuesta-cambiar-las-baterias-de-un-cuadriciclo-ligero"
+  ],
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Gama española verificada.",
+    "publicNote": "Autonomía WMTC; permiso AM desde 15 años."
+  },
+  "buyerNote": "Cuadriciclo L6e de 45 km/h; permiso AM desde 15 años.",
+  "images": [
+    "img/cars/aixam-crossover-electrico/aixam_crossover_electrico_01.webp",
+    "img/cars/aixam-crossover-electrico/aixam_crossover_electrico_02.webp",
+    "img/cars/aixam-crossover-electrico/aixam_crossover_electrico_03.webp",
+    "img/cars/aixam-crossover-electrico/aixam_crossover_electrico_04.webp",
+    "img/cars/aixam-crossover-electrico/aixam_crossover_electrico_05.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/aixam-crossover-electrico/aixam_crossover_electrico_01.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/eaixam-crossover-premiumlectrique-6a1968511e70b.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "aa Photo 2.jpg; biblioteca de prensa del modelo eléctrico."
+    },
+    {
+      "path": "/img/cars/aixam-crossover-electrico/aixam_crossover_electrico_02.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/eaixam-crossover-premiumlectrique-6a19684fa02c6.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "Interieur PREMIUM Electrique V1 - parement Ebenne.jpg; biblioteca de prensa del modelo eléctrico."
+    },
+    {
+      "path": "/img/cars/aixam-crossover-electrico/aixam_crossover_electrico_03.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/eaixam-crossover-premiumlectrique-6a19685f436fc.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "aixam-campagne-restyling-2026-V2 (photo 14).jpeg; biblioteca de prensa del modelo eléctrico."
+    },
+    {
+      "path": "/img/cars/aixam-crossover-electrico/aixam_crossover_electrico_04.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/eaixam-crossover-premiumlectrique-6a19686c3ad3c.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "aixam-campagne-restyling-2026-V2 (photo 19).jpeg; biblioteca de prensa del modelo eléctrico."
+    },
+    {
+      "path": "/img/cars/aixam-crossover-electrico/aixam_crossover_electrico_05.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/eaixam-crossover-premiumlectrique-6a196878dbfed.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "aixam-campagne-restyling-2026-V2 (photo 33).jpeg; biblioteca de prensa del modelo eléctrico."
+    }
+  ],
+  "photoSources": [
+    "https://www.aixam.pt/ressources/medias/eaixam-crossover-premiumlectrique-6a1968511e70b.webp",
+    "https://www.aixam.pt/ressources/medias/eaixam-crossover-premiumlectrique-6a19684fa02c6.webp",
+    "https://www.aixam.pt/ressources/medias/eaixam-crossover-premiumlectrique-6a19685f436fc.webp",
+    "https://www.aixam.pt/ressources/medias/eaixam-crossover-premiumlectrique-6a19686c3ad3c.webp",
+    "https://www.aixam.pt/ressources/medias/eaixam-crossover-premiumlectrique-6a196878dbfed.webp"
+  ],
+  "videos": [
+    {
+      "title": "Aixam Crossover Eléctrico — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Aixam+Crossover+El%C3%A9ctrico+el%C3%A9ctrico",
+      "thumb": "img/cars/aixam-crossover-electrico/aixam_crossover_electrico_01.webp"
+    }
+  ]
+},
+{
+  "id": 302,
+  "brand": "Aixam",
+  "model": "e-Truck Plataforma",
+  "brandSlug": "aixam",
+  "slug": "aixam-e-truck-plataforma",
+  "type": "Cuadriciclo ligero",
+  "launchYear": 2018,
+  "brandInfo": {
+    "logo": "img/brands/aixam.svg",
+    "group": "Polaris Industries",
+    "relation": "Marca del grupo",
+    "note": "Aixam, fundada en Francia en 1983, pertenece al grupo Polaris desde 2013."
+  },
+  "countryOrigin": "Francia",
+  "automotiveGroup": "Polaris Industries",
+  "brandUrl": "https://www.aixam-pro.es/es/e-truck/plataforma-aluminio",
+  "priceMin": 19399,
+  "priceMax": 19399,
+  "priceText": "19.399 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP base España, IVA incluido, antes de ayudas y financiación. Incluye preentrega y transporte al concesionario (salvo Canarias); matriculación aparte.",
+    "source": "https://www.aixam-pro.es/es/e-truck/plataforma-aluminio"
+  },
+  "minRangeVal": null,
+  "maxRangeVal": null,
+  "rangeText": "165 km declarados",
+  "batteryText": "Capacidad no publicada",
+  "batteryType": "LFP",
+  "powerText": "8,2 CV (6 kW)",
+  "trunk": 620,
+  "trunkText": "620 L (compartimento) · plataforma 2 m²",
+  "frunk": 0,
+  "frunkText": "No",
+  "seats": 2,
+  "seatsText": "2",
+  "acceleration": "No aplicable (velocidad máxima de 45 km/h)",
+  "dimensions": "3,000 × 1,500 m (largo × ancho) · batalla 2,252 m",
+  "weightKg": null,
+  "weightText": "No publicado",
+  "charging": "Enchufe doméstico · sin carga rápida CC",
+  "chargingInfo": {
+    "dcMax": "No",
+    "acMax": "No publicado",
+    "fastChargeText": "Recarga doméstica, sin carga rápida CC",
+    "connector": "Toma doméstica 230 V"
+  },
+  "description": "El e-Truck de Aixam Pro es un vehículo comercial eléctrico sin carnet, de dos plazas y tres metros de longitud. Esta versión ofrece una plataforma abierta de 2 m² y un compartimento cerrado con llave de 620 litros, para el reparto y el trabajo urbano.",
+  "highlights": [
+    "Plataforma abierta de 2 m² y compartimento con llave de 620 L.",
+    "Carga útil de 327 kg, incluidos ocupantes y accesorios.",
+    "Motor eléctrico de 6 kW y batería LFP."
+  ],
+  "considerations": [
+    "Velocidad máxima de 45 km/h; no puede circular por autopistas.",
+    "La capacidad exacta de batería de esta versión debe confirmarse con el concesionario."
+  ],
+  "idealFor": [
+    "Reparto de última milla",
+    "Uso profesional urbano",
+    "Servicios municipales"
+  ],
+  "warranty": {
+    "vehicle": "3 años, kilometraje ilimitado (piezas y mano de obra)",
+    "battery": "Consultar garantía específica de batería",
+    "capacity": "No publicada",
+    "source": "https://www.aixam-pro.es/es/e-truck/plataforma-aluminio"
+  },
+  "colors": [
+    {
+      "name": "Azul Marino",
+      "hex": "#203854"
+    },
+    {
+      "name": "Blanco",
+      "hex": "#F3F4EF"
+    },
+    {
+      "name": "Gris",
+      "hex": "#88898D"
+    }
+  ],
+  "colorSources": [
+    "https://www.aixam-pro.es/es/e-truck/plataforma-aluminio"
+  ],
+  "technicalNotes": {
+    "price": "Precio base oficial vigente España. Tarifa Tifón de abril indicaba precio PVP IVA incluido ligeramente superior; no mezclar con precios de stock antiguo.",
+    "range": "Tabla técnica oficial España indica 165 km máximo; no se usa en ranking WLTP. Versiones anteriores de concesionarios indican 113 km; no mezclar. Van conserva antigua mención comercial a 100 km.",
+    "battery": "Ficha oficial española confirma química LFP, no capacidad kWh; anuncio 2026 internacional de 11,01 kWh LFP/165 km WMTC, pero capacidad y vinculación exacta al PVP España no confirmadas.",
+    "weight": "MMA 842 kg; carga útil 327 kg incluyendo personas y equipamientos. Peso en orden de marcha no especificado.",
+    "photos": "Tres fotos genuinas de la carrocería eléctrica correspondiente de la biblioteca de prensa oficial Portugal. El equipamiento/rotulación mostrado puede variar."
+  },
+  "trims": [
+    {
+      "name": "Plataforma Aluminio",
+      "price": "19.399 €",
+      "priceValue": 19399,
+      "battery": "Capacidad no publicada",
+      "batteryType": "LFP",
+      "power": "8,2 CV (6 kW)",
+      "range": "165 km declarados",
+      "rangeValue": null,
+      "accel": "No aplicable (45 km/h)",
+      "weightKg": null,
+      "weightText": "No publicado",
+      "trunk": 620,
+      "trunkText": "620 L (compartimento) · plataforma 2 m²",
+      "frunkText": "No",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "3,000 × 1,500 m (largo × ancho)",
+      "charging": "Enchufe doméstico · sin carga rápida CC",
+      "traction": "Delantera",
+      "source": "https://www.aixam-pro.es/es/e-truck/plataforma-aluminio"
+    }
+  ],
+  "sources": [
+    "https://www.aixam-pro.es/es/e-truck/plataforma-aluminio",
+    "https://www.aixam-pro.es/es/gama-e-truck",
+    "https://www.tifonmotor.com/kawasaki/documentos/precios/Aixam-PVP-08-04-26.pdf",
+    "https://mondial.paris/actualites/auto-news/aixam-devoile-ses-nouveautes-au-mondial-de-lauto-2026-97704.html"
+  ],
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Gama española verificada.",
+    "publicNote": "Capacidad de batería por confirmar."
+  },
+  "buyerNote": "Cuadriciclo de 45 km/h; capacidad de batería por confirmar.",
+  "images": [
+    "img/cars/aixam-e-truck-plataforma/aixam_e_truck_plataforma_01.webp",
+    "img/cars/aixam-e-truck-plataforma/aixam_e_truck_plataforma_02.webp",
+    "img/cars/aixam-e-truck-plataforma/aixam_e_truck_plataforma_03.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/aixam-e-truck-plataforma/aixam_e_truck_plataforma_01.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/aixampro-e-truck-plateau-670c4ace027e3.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "E-truck plateau ridelles 3.jpg; biblioteca de prensa del modelo eléctrico."
+    },
+    {
+      "path": "/img/cars/aixam-e-truck-plataforma/aixam_e_truck_plataforma_02.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/aixampro-e-truck-plateau-670c4accbe162.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "E-truck plateau ridelles 2.jpg; biblioteca de prensa del modelo eléctrico."
+    },
+    {
+      "path": "/img/cars/aixam-e-truck-plataforma/aixam_e_truck_plataforma_03.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/aixampro-e-truck-plateau-670c4acf2eb34.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "E-truck plateau ridelles 4.jpg; biblioteca de prensa del modelo eléctrico."
+    }
+  ],
+  "photoSources": [
+    "https://www.aixam.pt/ressources/medias/aixampro-e-truck-plateau-670c4ace027e3.webp",
+    "https://www.aixam.pt/ressources/medias/aixampro-e-truck-plateau-670c4accbe162.webp",
+    "https://www.aixam.pt/ressources/medias/aixampro-e-truck-plateau-670c4acf2eb34.webp"
+  ],
+  "videos": [
+    {
+      "title": "Aixam e-Truck Plataforma — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Aixam+e-Truck+Plataforma+el%C3%A9ctrico",
+      "thumb": "img/cars/aixam-e-truck-plataforma/aixam_e_truck_plataforma_01.webp"
+    }
+  ],
+  "payloadKg": 327,
+  "gvwrKg": 842
+},
+{
+  "id": 303,
+  "brand": "Aixam",
+  "model": "e-Truck Furgón VAN",
+  "brandSlug": "aixam",
+  "slug": "aixam-e-truck-furgon-van",
+  "type": "Cuadriciclo ligero",
+  "launchYear": 2018,
+  "brandInfo": {
+    "logo": "img/brands/aixam.svg",
+    "group": "Polaris Industries",
+    "relation": "Marca del grupo",
+    "note": "Aixam, fundada en Francia en 1983, pertenece al grupo Polaris desde 2013."
+  },
+  "countryOrigin": "Francia",
+  "automotiveGroup": "Polaris Industries",
+  "brandUrl": "https://www.aixam-pro.es/es/e-truck/furgon-van",
+  "priceMin": 19999,
+  "priceMax": 19999,
+  "priceText": "19.999 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP base España, IVA incluido, antes de ayudas y financiación. Incluye preentrega y transporte al concesionario (salvo Canarias); matriculación aparte.",
+    "source": "https://www.aixam-pro.es/es/e-truck/furgon-van"
+  },
+  "minRangeVal": null,
+  "maxRangeVal": null,
+  "rangeText": "165 km declarados",
+  "batteryText": "Capacidad no publicada",
+  "batteryType": "LFP",
+  "powerText": "8,2 CV (6 kW)",
+  "trunk": 2800,
+  "trunkText": "2.800 L",
+  "frunk": 0,
+  "frunkText": "No",
+  "seats": 2,
+  "seatsText": "2",
+  "acceleration": "No aplicable (velocidad máxima de 45 km/h)",
+  "dimensions": "3,000 × 1,500 m (largo × ancho) · batalla 2,252 m",
+  "weightKg": null,
+  "weightText": "No publicado",
+  "charging": "Enchufe doméstico · sin carga rápida CC",
+  "chargingInfo": {
+    "dcMax": "No",
+    "acMax": "No publicado",
+    "fastChargeText": "Recarga doméstica, sin carga rápida CC",
+    "connector": "Toma doméstica 230 V"
+  },
+  "description": "El e-Truck de Aixam Pro es un vehículo comercial eléctrico sin carnet, de dos plazas y tres metros de longitud. Esta versión ofrece 2.800 litros de carga en un furgón cerrado, para el reparto y el trabajo urbano.",
+  "highlights": [
+    "Furgón cerrado de 2,8 m³.",
+    "Carga útil de 327 kg, incluidos ocupantes y accesorios.",
+    "Motor eléctrico de 6 kW y batería LFP."
+  ],
+  "considerations": [
+    "Velocidad máxima de 45 km/h; no puede circular por autopistas.",
+    "La capacidad exacta de batería de esta versión debe confirmarse con el concesionario."
+  ],
+  "idealFor": [
+    "Reparto de última milla",
+    "Uso profesional urbano",
+    "Servicios municipales"
+  ],
+  "warranty": {
+    "vehicle": "3 años, kilometraje ilimitado (piezas y mano de obra)",
+    "battery": "Consultar garantía específica de batería",
+    "capacity": "No publicada",
+    "source": "https://www.aixam-pro.es/es/e-truck/furgon-van"
+  },
+  "colors": [
+    {
+      "name": "Azul Marino",
+      "hex": "#203854"
+    },
+    {
+      "name": "Blanco",
+      "hex": "#F3F4EF"
+    },
+    {
+      "name": "Gris",
+      "hex": "#88898D"
+    }
+  ],
+  "colorSources": [
+    "https://www.aixam-pro.es/es/e-truck/furgon-van"
+  ],
+  "technicalNotes": {
+    "price": "Precio base oficial vigente España. Tarifa Tifón de abril indicaba precio PVP IVA incluido ligeramente superior; no mezclar con precios de stock antiguo.",
+    "range": "Tabla técnica oficial España indica 165 km máximo; no se usa en ranking WLTP. Versiones anteriores de concesionarios indican 113 km; no mezclar. Van conserva antigua mención comercial a 100 km.",
+    "battery": "Ficha oficial española confirma química LFP, no capacidad kWh; anuncio 2026 internacional de 11,01 kWh LFP/165 km WMTC, pero capacidad y vinculación exacta al PVP España no confirmadas.",
+    "weight": "MMA 847 kg; carga útil 327 kg incluyendo personas y equipamientos. Peso en orden de marcha no especificado.",
+    "photos": "Tres fotos genuinas de la carrocería eléctrica correspondiente de la biblioteca de prensa oficial Portugal. El equipamiento/rotulación mostrado puede variar."
+  },
+  "trims": [
+    {
+      "name": "Furgón VAN",
+      "price": "19.999 €",
+      "priceValue": 19999,
+      "battery": "Capacidad no publicada",
+      "batteryType": "LFP",
+      "power": "8,2 CV (6 kW)",
+      "range": "165 km declarados",
+      "rangeValue": null,
+      "accel": "No aplicable (45 km/h)",
+      "weightKg": null,
+      "weightText": "No publicado",
+      "trunk": 2800,
+      "trunkText": "2.800 L",
+      "frunkText": "No",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "3,000 × 1,500 m (largo × ancho)",
+      "charging": "Enchufe doméstico · sin carga rápida CC",
+      "traction": "Delantera",
+      "source": "https://www.aixam-pro.es/es/e-truck/furgon-van"
+    }
+  ],
+  "sources": [
+    "https://www.aixam-pro.es/es/e-truck/furgon-van",
+    "https://www.aixam-pro.es/es/gama-e-truck",
+    "https://www.tifonmotor.com/kawasaki/documentos/precios/Aixam-PVP-08-04-26.pdf",
+    "https://mondial.paris/actualites/auto-news/aixam-devoile-ses-nouveautes-au-mondial-de-lauto-2026-97704.html"
+  ],
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Gama española verificada.",
+    "publicNote": "Capacidad de batería por confirmar."
+  },
+  "buyerNote": "Cuadriciclo de 45 km/h; capacidad de batería por confirmar.",
+  "images": [
+    "img/cars/aixam-e-truck-furgon-van/aixam_e_truck_furgon_van_01.webp",
+    "img/cars/aixam-e-truck-furgon-van/aixam_e_truck_furgon_van_02.webp",
+    "img/cars/aixam-e-truck-furgon-van/aixam_e_truck_furgon_van_03.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/aixam-e-truck-furgon-van/aixam_e_truck_furgon_van_01.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/aixampro-e-truck-fourgon-670c4ad16d1c6.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "E-truck fourgon 3.jpg; biblioteca de prensa del modelo eléctrico."
+    },
+    {
+      "path": "/img/cars/aixam-e-truck-furgon-van/aixam_e_truck_furgon_van_02.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/aixampro-e-truck-fourgon-670c4ad05a2e7.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "E-truck fourgon 2.jpg; biblioteca de prensa del modelo eléctrico."
+    },
+    {
+      "path": "/img/cars/aixam-e-truck-furgon-van/aixam_e_truck_furgon_van_03.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/aixampro-e-truck-fourgon-670c4ad29cf7a.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "E-truck fourgon.jpg; biblioteca de prensa del modelo eléctrico."
+    }
+  ],
+  "photoSources": [
+    "https://www.aixam.pt/ressources/medias/aixampro-e-truck-fourgon-670c4ad16d1c6.webp",
+    "https://www.aixam.pt/ressources/medias/aixampro-e-truck-fourgon-670c4ad05a2e7.webp",
+    "https://www.aixam.pt/ressources/medias/aixampro-e-truck-fourgon-670c4ad29cf7a.webp"
+  ],
+  "videos": [
+    {
+      "title": "Aixam e-Truck Furgón VAN — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Aixam+e-Truck+Furg%C3%B3n+VAN+el%C3%A9ctrico",
+      "thumb": "img/cars/aixam-e-truck-furgon-van/aixam_e_truck_furgon_van_01.webp"
+    }
+  ],
+  "payloadKg": 327,
+  "gvwrKg": 847
+},
+{
+  "id": 304,
+  "brand": "DFSK",
+  "model": "eC75",
+  "slug": "dfsk-ec75",
+  "brandSlug": "dfsk",
+  "type": "Furgón",
+  "launchYear": 2025,
+  "countryOrigin": "China",
+  "automotiveGroup": "Seres Group",
+  "priceMin": 36221.35,
+  "priceMax": 36221.35,
+  "priceText": "36.221 € (referencia)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Precio al contado de referencia de concesionario: 29.935 € más IVA del 21 %. Disponibilidad y precio final sujetos a existencias.",
+    "source": "https://www.milanuncios.com/furgonetas-de-segunda-mano/dfsk-serie-c-ec75-613094201.htm"
+  },
+  "minRangeVal": null,
+  "maxRangeVal": null,
+  "rangeText": "240 km WLTP urbano",
+  "batteryText": "50,38 kWh",
+  "batteryType": "LFP",
+  "powerText": "95 CV (70 kW)",
+  "trunk": 7000,
+  "trunkText": "7 m³ de carga",
+  "frunk": 0,
+  "frunkText": "No",
+  "seats": 2,
+  "seatsText": "2",
+  "weightKg": 1785,
+  "weightText": "1.785 kg en vacío",
+  "acceleration": null,
+  "dimensions": "5,130 × 1,860 × 2,020 m",
+  "charging": "CC: 20–80 % en 45 min",
+  "description": "La DFSK eC75 es una furgoneta eléctrica de dos plazas orientada al reparto de última milla. Su carrocería cerrada de 5,13 metros ofrece 7 m³ de carga y una capacidad útil anunciada de 1.200 kg. El motor de 70 kW y la batería LFP de 50,38 kWh están pensados para el trabajo diario en zonas urbanas.",
+  "highlights": [
+    "7 m³ de capacidad y 1.200 kg de carga útil.",
+    "Batería LFP de 50,38 kWh.",
+    "Recarga rápida del 20 al 80 % en 45 min."
+  ],
+  "considerations": [
+    "Autonomía de 240 km en ciclo urbano, no WLTP combinado.",
+    "Velocidad máxima limitada a 80 km/h.",
+    "Precio de referencia del concesionario."
+  ],
+  "idealFor": [
+    "Distribución urbana",
+    "Reparto de última milla",
+    "Uso profesional"
+  ],
+  "chargingInfo": {
+    "dcMax": null,
+    "acMax": "6,6 kW (ref.)",
+    "fastChargeText": "20–80 % en 45 min",
+    "connector": "Tipo 2 / CCS2"
+  },
+  "warranty": {
+    "vehicle": "3 años / 60.000 km (referencia concesionario)",
+    "battery": "5 años / 120.000 km",
+    "capacity": "Umbral no publicado"
+  },
+  "colors": [
+    {
+      "name": "Blanco",
+      "hex": "#F2F1EE"
+    }
+  ],
+  "colorSources": [
+    "https://concesionariosarregui.com/coches-multimarca-ocasion-stock/dfsk-bev-ec-75-95-5p/"
+  ],
+  "brandUrl": "https://dfsk.es/ec75/",
+  "buyerNote": "Precio orientativo de concesionario y disponibilidad sujeta a existencias.",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Comercializado en España.",
+    "publicNote": "Precio orientativo de concesionario y disponibilidad sujeta a existencias."
+  },
+  "galleryNote": "Vista exterior de la versión de exportación fotografiada en Filipinas; el equipamiento puede variar.",
+  "sources": [
+    "https://dfsk.es/ec75/",
+    "https://grupomamsa.com/descargar-pdf/catalogo-eC75.pdf",
+    "https://www.milanuncios.com/furgonetas-de-segunda-mano/dfsk-serie-c-ec75-613094201.htm",
+    "https://concesionariosarregui.com/coches-multimarca-ocasion-stock/dfsk-bev-ec-75-95-5p/",
+    "https://dfskbarcelona.es/vehiculos/dfsk-ec75/",
+    "https://www.tportal.hr/autozona/clanak/ovo-je-novi-dfsk-ec75-elektricno-dostavno-vozilo-nove-generacije-foto-20250129",
+    "https://dfsk.es/quienes-somos/"
+  ],
+  "technicalNotes": {
+    "price": "Precio de concesionario Arregui contado explícito de 29.935 € + IVA 21 % en anuncio de stock 2026; no PVP oficial. Financiación y ayudas excluidas.",
+    "range": "240 km urbano WLTP según ficha oficial de concesionario español. No ranking mixto.",
+    "charging": "AC 6,6 kW, misma generación exportación Europa en concesionario oficial/Dongfeng Croacia; no potencia CC confirmada España.",
+    "photo": "Exterior de exportación con letras DFSK y distintivo EC75, caja cerrada y puertas traseras dobles; mismo diseño ficha España; fotografiada Filipinas, sin imágenes de cabin."
+  },
+  "images": [
+    "img/cars/dfsk-ec75/dfsk_ec75_01.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/dfsk-ec75/dfsk_ec75_01.webp",
+      "author": "Ominae (recorte)",
+      "source": "https://commons.wikimedia.org/wiki/File:DFSK_EC75_in_EDSA.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Fotografía de la eC75 de exportación; recorte."
+    }
+  ],
+  "trims": [
+    {
+      "name": "Furgón 2 plazas",
+      "price": "36.221 € (referencia)",
+      "priceValue": 36221.35,
+      "battery": "50,38 kWh",
+      "batteryType": "LFP",
+      "power": "95 CV (70 kW)",
+      "range": "240 km WLTP urbano",
+      "rangeValue": null,
+      "weightKg": 1785,
+      "accel": null,
+      "charging": "20–80 % en 45 min",
+      "trunk": 7000,
+      "trunkText": "7 m³",
+      "seats": 2,
+      "dimensions": "5,130 × 1,860 × 2,020 m",
+      "traction": "Tracción delantera",
+      "source": "https://www.milanuncios.com/furgonetas-de-segunda-mano/dfsk-serie-c-ec75-613094201.htm"
+    }
+  ],
+  "brandInfo": {
+    "group": "Seres Group",
+    "relation": "Marca del grupo",
+    "note": "DFSK (Dongfeng Sokon) nació el 27 de junio de 2003 como empresa conjunta de Dongfeng Motor Corporation y Sokon Group, hoy Seres Group. DFSK Ibérica importa la gama comercial de la marca en España y Portugal.",
+    "source": "https://dfsk.es/quienes-somos/",
+    "foundingYear": 2003,
+    "founders": "Dongfeng Motor Corporation y Sokon Group",
+    "country": "China"
+  },
+  "videos": [
+    {
+      "title": "DFSK eC75 — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=dfsk-ec75+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/dfsk-ec75/dfsk_ec75_01.webp"
+    }
+  ]
+},
+{
+  "id": 305,
+  "brand": "Mobilize",
+  "model": "Duo",
+  "brandSlug": "mobilize",
+  "slug": "mobilize-duo",
+  "type": "Cuadriciclo",
+  "launchYear": 2024,
+  "countryOrigin": "Francia",
+  "automotiveGroup": "Renault Group",
+  "brandInfo": {
+    "group": "Renault Group",
+    "relation": "Marca del grupo"
+  },
+  "priceMin": 9990,
+  "priceMax": 12990,
+  "priceText": "9.990–12.990 € (PVP histórico)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "source": "https://www.coches.net/noticias/nuevo-mobilize-duo-y-bento",
+    "note": "Tarifa española de lanzamiento 2025, sin ayudas ni descuentos. Comercialización finalizada en 2026."
+  },
+  "minRangeVal": null,
+  "maxRangeVal": null,
+  "rangeText": "160–161 km WMTC",
+  "batteryText": "10,3 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "8–16 CV (6–12 kW)",
+  "trunk": 94,
+  "trunkText": "94 L (dos espacios junto al asiento del conductor)",
+  "frunk": 0,
+  "frunkText": "Sin maletero delantero",
+  "seats": 2,
+  "seatsText": "2",
+  "acceleration": "No aplicable (velocidad máxima inferior a 100 km/h)",
+  "dimensions": "2,434 × 1,298 × 1,456 m",
+  "charging": "2 kW CA (Tipo 2) / 1,8 kW Schuko",
+  "weightKg": 485,
+  "weightText": "485–508 kg con batería",
+  "brandUrl": "https://www.renault.es/modelos-anteriores/mobilize-duo.html",
+  "sources": [
+    "https://www.renault.es/modelos-anteriores/mobilize-duo.html",
+    "https://www.coches.net/noticias/nuevo-mobilize-duo-y-bento",
+    "https://cdn.group.renault.com/mob/master/mobilize-hub/editorial/maintenance-and-insurance/warranties/CGG-MOBILIZE-DUO-BENTO-FR.pdf.asset.pdf/25eafc1630.pdf"
+  ],
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Descatalogado en 2026",
+    "publicNote": "Descatalogado. Revisar la versión y garantía restante en unidades de ocasión."
+  },
+  "trims": [
+    {
+      "name": "45 Neo (L6e / AM)",
+      "price": "9.990 € (histórico)",
+      "priceValue": 9990,
+      "battery": "10,3 kWh útiles",
+      "batteryType": "NMC",
+      "power": "8 CV (6 kW)",
+      "range": "161 km WMTC",
+      "rangeValue": null,
+      "accel": "No aplicable",
+      "weightKg": 485,
+      "weightText": "485 kg con batería",
+      "trunk": 94,
+      "trunkText": "94 L",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Trasera",
+      "seats": 2,
+      "seatsText": "2 en tándem",
+      "dimensions": "2,434 × 1,298 × 1,456 m",
+      "charging": "2 kW CA (Tipo 2) / 1,8 kW Schuko",
+      "topSpeed": "45 km/h",
+      "source": "https://www.renault.es/modelos-anteriores/mobilize-duo.html"
+    },
+    {
+      "name": "80 Evo (L7e / B)",
+      "price": "12.990 € (histórico)",
+      "priceValue": 12990,
+      "battery": "10,3 kWh útiles",
+      "batteryType": "NMC",
+      "power": "16 CV (12 kW)",
+      "range": "160 km WMTC",
+      "rangeValue": null,
+      "accel": "No aplicable",
+      "weightKg": 508,
+      "weightText": "508 kg con batería",
+      "trunk": 94,
+      "trunkText": "94 L",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Trasera",
+      "seats": 2,
+      "seatsText": "2 en tándem",
+      "dimensions": "2,434 × 1,298 × 1,456 m",
+      "charging": "2 kW CA (Tipo 2) / 1,8 kW Schuko",
+      "topSpeed": "80 km/h",
+      "source": "https://www.renault.es/modelos-anteriores/mobilize-duo.html"
+    }
+  ],
+  "discontinued": true,
+  "description": "El Mobilize Duo recuperó la idea del Renault Twizy: un cuadriciclo eléctrico de dos plazas en tándem, con puertas de apertura vertical y dimensiones pensadas para la ciudad. Ofrecía una versión L6e de 45 km/h y otra L7e de 80 km/h. Renault finalizó su comercialización en 2026.",
+  "highlights": [
+    "160–161 km homologados en ciclo WMTC.",
+    "Dos plazas, puertas de apertura vertical y airbag de conductor.",
+    "Solo 1,30 m de anchura."
+  ],
+  "considerations": [
+    "Modelo descatalogado; el servicio posventa continúa en la red Renault.",
+    "No admite carga rápida de corriente continua.",
+    "La versión 45 requiere permiso AM, la 80 permiso B."
+  ],
+  "idealFor": [
+    "Movilidad urbana",
+    "Segundo vehículo",
+    "Compra de ocasión"
+  ],
+  "chargingInfo": {
+    "dcMax": "Sin carga CC",
+    "acMax": "2,0 kW Tipo 2 / 1,8 kW Schuko",
+    "fastChargeText": "4 h 50 min–5 h 28 min del 10 al 95 %",
+    "connector": "Schuko o Tipo 2 según unidad"
+  },
+  "warranty": {
+    "vehicle": "3 años garantía legal de compra nueva en España",
+    "battery": "8 años / 80.000 km (garantía comercial europea; confirmar unidad)",
+    "capacity": "75 % (garantía comercial europea)"
+  },
+  "colors": [
+    {
+      "name": "Naranja Iconic",
+      "hex": "#ec712c"
+    },
+    {
+      "name": "Verde Exotic",
+      "hex": "#6a9c5b"
+    },
+    {
+      "name": "Gris Galactic",
+      "hex": "#777a7b"
+    },
+    {
+      "name": "Azul Cosmic",
+      "hex": "#305c8c"
+    },
+    {
+      "name": "Violeta Chic",
+      "hex": "#784b84"
+    }
+  ],
+  "colorSources": [
+    "https://www.coches.net/noticias/nuevo-mobilize-duo-y-bento"
+  ],
+  "buyerNote": "Descatalogado. Revisar la versión y garantía restante en unidades de ocasión.",
+  "galleryNote": "Fotografías de unidades de producción y presentación 2024–2026.",
+  "images": [
+    "img/cars/mobilize-duo/mobilize_duo_01.webp",
+    "img/cars/mobilize-duo/mobilize_duo_02.webp",
+    "img/cars/mobilize-duo/mobilize_duo_03.webp",
+    "img/cars/mobilize-duo/mobilize_duo_04.webp",
+    "img/cars/mobilize-duo/mobilize_duo_05.webp",
+    "img/cars/mobilize-duo/mobilize_duo_06.webp",
+    "img/cars/mobilize-duo/mobilize_duo_07.webp",
+    "img/cars/mobilize-duo/mobilize_duo_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mobilize-duo/mobilize_duo_01.webp",
+      "author": "SolanaBogon",
+      "source": "https://commons.wikimedia.org/wiki/File:Mobilize_Duo_grey.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "note": "Vista delantera tres cuartos. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/mobilize-duo/mobilize_duo_02.webp",
+      "author": "Alexandre Prevot from Nancy, France",
+      "source": "https://commons.wikimedia.org/wiki/File:Mobilize_Duo_(55050184703).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Vista lateral. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/mobilize-duo/mobilize_duo_03.webp",
+      "author": "Alexandre Prevot from Nancy, France",
+      "source": "https://commons.wikimedia.org/wiki/File:Mobilize_Duo_(55094100488).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Vista trasera tres cuartos. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/mobilize-duo/mobilize_duo_04.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Mobilize_Duo_Auto_Zuerich_2024_DSC_6827.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Habitáculo. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/mobilize-duo/mobilize_duo_05.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Mobilize_Duo_Auto_Zuerich_2024_DSC_6826.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Puertas abiertas. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/mobilize-duo/mobilize_duo_06.webp",
+      "author": "Matti Blume",
+      "source": "https://commons.wikimedia.org/wiki/File:Mobilize%2C_Auto_2024%2C_Zurich_(PANA0750).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "note": "Vista frontal. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/mobilize-duo/mobilize_duo_07.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Mobilize_Duo_Auto_Zuerich_2024_DSC_6430.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Vista trasera. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/mobilize-duo/mobilize_duo_08.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Mobilize_Duo_Auto_Zuerich_2024_DSC_6426.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Vista delantera. Imagen redimensionada sin cambio de contenido."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Mobilize_Duo_grey.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mobilize_Duo_(55050184703).jpg",
+    "https://commons.wikimedia.org/wiki/File:Mobilize_Duo_(55094100488).jpg",
+    "https://commons.wikimedia.org/wiki/File:Mobilize_Duo_Auto_Zuerich_2024_DSC_6827.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mobilize_Duo_Auto_Zuerich_2024_DSC_6826.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mobilize%2C_Auto_2024%2C_Zurich_(PANA0750).jpg",
+    "https://commons.wikimedia.org/wiki/File:Mobilize_Duo_Auto_Zuerich_2024_DSC_6430.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mobilize_Duo_Auto_Zuerich_2024_DSC_6426.jpg"
+  ],
+  "videos": [
+    {
+      "title": "Mobilize Duo — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=mobilize-duo+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/mobilize-duo/mobilize_duo_01.webp"
+    }
+  ]
+},
+{
+  "id": 306,
+  "brand": "XEV",
+  "model": "Yoyo",
+  "brandSlug": "xev",
+  "slug": "xev-yoyo",
+  "type": "Cuadriciclo",
+  "launchYear": 2023,
+  "countryOrigin": "Italia",
+  "automotiveGroup": "XEV",
+  "brandInfo": {
+    "logo": "img/brands/xev.png",
+    "group": "XEV",
+    "relation": "Marca del grupo"
+  },
+  "priceMin": 16990,
+  "priceMax": 19300,
+  "priceText": "16.990–19.300 € (PVP de referencia)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "source": "https://es.motor1.com/news/672692/xev-yoyo-2023-electrico-restyling/",
+    "note": "Tarifa española MY23 desde 16.990 € hasta 19.300 € Premium, antes de descuentos. Disponibilidad sujeta a existencias."
+  },
+  "minRangeVal": null,
+  "maxRangeVal": null,
+  "rangeText": "150 km (ciclo urbano UDDS)",
+  "batteryText": "10,4 kWh",
+  "batteryType": "LFP",
+  "powerText": "10,2 CV nominales / 20,4 CV máx. (7,5 / 15 kW)",
+  "trunk": 180,
+  "trunkText": "180 L",
+  "frunk": 0,
+  "frunkText": "Sin maletero delantero",
+  "seats": 2,
+  "seatsText": "2",
+  "acceleration": "No aplicable (velocidad máxima inferior a 100 km/h)",
+  "dimensions": "2,53 × 1,50 × 1,56 m",
+  "charging": "2,2 kW CA",
+  "weightKg": 450,
+  "weightText": "450 kg sin batería",
+  "brandUrl": "https://www.xevcars.es/yoyo/",
+  "sources": [
+    "https://www.xevcars.com/EN-brochure-YOYO-23-digital.pdf",
+    "https://es.motor1.com/news/672692/xev-yoyo-2023-electrico-restyling/",
+    "https://www.xevcars.es/yoyo/",
+    "https://automocionanton.com/coches/yoyo-2/",
+    "https://www.torremilano.com/oferta/xev-yoyo-nd-10-del-2025-en-madrid/61149039",
+    "https://www.autonocion.com/xev-yoyo-my23-equipamiento-y-mejoras/"
+  ],
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Precio de referencia; existencias del concesionario.",
+    "publicNote": "Precio de referencia MY23; disponibilidad según existencias."
+  },
+  "trims": [
+    {
+      "name": "Easy (L7e / B)",
+      "price": "16.990 € (referencia)",
+      "priceValue": 16990,
+      "battery": "10,4 kWh",
+      "batteryType": "LFP",
+      "power": "10,2 CV nominales / 20,4 CV máx. (7,5 / 15 kW)",
+      "range": "150 km (UDDS)",
+      "rangeValue": null,
+      "accel": "No aplicable",
+      "weightKg": 450,
+      "weightText": "450 kg sin batería",
+      "trunk": 180,
+      "trunkText": "180 L",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Trasera",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "2,53 × 1,50 × 1,56 m",
+      "charging": "2,2 kW CA",
+      "topSpeed": "90 km/h",
+      "source": "https://www.xevcars.com/EN-brochure-YOYO-23-digital.pdf"
+    },
+    {
+      "name": "City (L7e / B)",
+      "price": "Consultar concesionario",
+      "priceValue": null,
+      "battery": "10,4 kWh",
+      "batteryType": "LFP",
+      "power": "10,2 CV nominales / 20,4 CV máx. (7,5 / 15 kW)",
+      "range": "150 km (UDDS)",
+      "rangeValue": null,
+      "accel": "No aplicable",
+      "weightKg": 450,
+      "weightText": "450 kg sin batería",
+      "trunk": 180,
+      "trunkText": "180 L",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Trasera",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "2,53 × 1,50 × 1,56 m",
+      "charging": "2,2 kW CA",
+      "topSpeed": "90 km/h",
+      "source": "https://www.xevcars.com/EN-brochure-YOYO-23-digital.pdf"
+    },
+    {
+      "name": "Tech (L7e / B)",
+      "price": "Consultar concesionario",
+      "priceValue": null,
+      "battery": "10,4 kWh",
+      "batteryType": "LFP",
+      "power": "10,2 CV nominales / 20,4 CV máx. (7,5 / 15 kW)",
+      "range": "150 km (UDDS)",
+      "rangeValue": null,
+      "accel": "No aplicable",
+      "weightKg": 450,
+      "weightText": "450 kg sin batería",
+      "trunk": 180,
+      "trunkText": "180 L",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Trasera",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "2,53 × 1,50 × 1,56 m",
+      "charging": "2,2 kW CA",
+      "topSpeed": "90 km/h",
+      "source": "https://www.xevcars.com/EN-brochure-YOYO-23-digital.pdf"
+    },
+    {
+      "name": "Premium (L7e / B)",
+      "price": "19.300 € (referencia)",
+      "priceValue": 19300,
+      "battery": "10,4 kWh",
+      "batteryType": "LFP",
+      "power": "10,2 CV nominales / 20,4 CV máx. (7,5 / 15 kW)",
+      "range": "150 km (UDDS)",
+      "rangeValue": null,
+      "accel": "No aplicable",
+      "weightKg": 450,
+      "weightText": "450 kg sin batería",
+      "trunk": 180,
+      "trunkText": "180 L",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Trasera",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "2,53 × 1,50 × 1,56 m",
+      "charging": "2,2 kW CA",
+      "topSpeed": "90 km/h",
+      "source": "https://www.xevcars.com/EN-brochure-YOYO-23-digital.pdf"
+    }
+  ],
+  "description": "El Yoyo es un pequeño cuadriciclo eléctrico de dos plazas diseñado en Turín para desplazamientos urbanos. La actualización de 2023 incorporó mejoras en el sistema de propulsión, suspensión y equipamiento, con una batería LFP modular intercambiable. Su tamaño facilita aparcar en espacios reducidos.",
+  "highlights": [
+    "Solo 2,53 m de longitud y dos plazas.",
+    "Batería modular de 10,4 kWh de tecnología LFP.",
+    "Aire acondicionado, techo panorámico y maletero de 180 litros."
+  ],
+  "considerations": [
+    "Cuadriciclo pesado L7e; requiere permiso B en España.",
+    "Autonomía del ciclo urbano UDDS, no comparable con WLTP.",
+    "La disponibilidad de intercambio de batería en España no está confirmada."
+  ],
+  "idealFor": [
+    "Trayectos urbanos",
+    "Segundo vehículo",
+    "Espacios de aparcamiento reducidos"
+  ],
+  "chargingInfo": {
+    "dcMax": "Sin carga CC",
+    "acMax": "2,2 kW",
+    "fastChargeText": "Menos de 3 h desde el 30 % (según fabricante)",
+    "connector": "Schuko / Tipo 2"
+  },
+  "warranty": {
+    "vehicle": "3 años (garantía original en España)",
+    "battery": "Garantía específica no confirmada",
+    "capacity": "No confirmada"
+  },
+  "colors": [
+    {
+      "name": "Pure White",
+      "hex": "#eeeeec"
+    },
+    {
+      "name": "Space Black",
+      "hex": "#18191b"
+    },
+    {
+      "name": "Urban Grey",
+      "hex": "#747779"
+    },
+    {
+      "name": "Electric Blue",
+      "hex": "#337ca4"
+    },
+    {
+      "name": "Fresh Lime",
+      "hex": "#bcd83c"
+    },
+    {
+      "name": "Midnight Blue",
+      "hex": "#203d5c"
+    },
+    {
+      "name": "Mochaccino",
+      "hex": "#8b6b57"
+    },
+    {
+      "name": "Crushed Mint",
+      "hex": "#9dcfba"
+    },
+    {
+      "name": "Prototype Grey",
+      "hex": "#777779"
+    }
+  ],
+  "colorSources": [
+    "https://www.xevcars.com/EN-brochure-YOYO-23-digital.pdf",
+    "https://www.mercedestraccion.com/yoyo-xevcars"
+  ],
+  "buyerNote": "Precio de referencia MY23; disponibilidad según existencias.",
+  "galleryNote": "Exteriores XEV Yoyo 2023; el diseño exterior no cambió con la actualización de 2023.",
+  "images": [
+    "img/cars/xev-yoyo/xev_yoyo_01.webp",
+    "img/cars/xev-yoyo/xev_yoyo_02.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/xev-yoyo/xev_yoyo_01.webp",
+      "author": "Rutger van der Maar",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_XEV_Yoyo_front.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "note": "Vista frontal de unidad de 2023. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/xev-yoyo/xev_yoyo_02.webp",
+      "author": "Rutger van der Maar",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_XEV_Yoyo_rear.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "note": "Vista trasera de unidad de 2023. Imagen redimensionada sin cambio de contenido."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:2023_XEV_Yoyo_front.jpg",
+    "https://commons.wikimedia.org/wiki/File:2023_XEV_Yoyo_rear.jpg"
+  ],
+  "videos": [
+    {
+      "title": "XEV Yoyo — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=xev-yoyo+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/xev-yoyo/xev_yoyo_01.webp"
+    }
+  ]
+},
+{
+  "brand": "Iveco",
+  "model": "eDaily Furgón",
+  "brandSlug": "iveco",
+  "slug": "iveco-edaily-furgon",
+  "type": "Furgoneta de carga",
+  "launchYear": 2023,
+  "countryOrigin": "Italia",
+  "automotiveGroup": "Tata Motors / Iveco Group",
+  "brandInfo": {
+    "logo": "img/brands/iveco.png",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Iveco_Logo_2023.svg",
+    "group": "Tata Motors / Iveco Group",
+    "relation": "Iveco Bus, Heuliez, FPT Industrial",
+    "note": "Marca italiana especializada en vehículos industriales desde 1975. Forma parte de Tata Motors desde octubre de 2026."
+  },
+  "priceMin": 72243,
+  "priceMax": 72243,
+  "priceText": "72.243 € (ref. PVP)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia con IVA en España, sin transporte, campañas, financiación ni ayudas.",
+    "source": "https://vehiculos-comerciales.drivek.es/iveco/edaily-furgon/versiones/"
+  },
+  "rangeText": "130 km WLTP (simulación fabricante)",
+  "minRangeVal": null,
+  "maxRangeVal": null,
+  "batteryText": "37 kWh (35 útiles aprox.)",
+  "batteryType": "NMC",
+  "powerText": "136 CV (100 kW)",
+  "trunk": 7300,
+  "trunkText": "7,3 m³ de carga",
+  "cargoVolumeLitres": 7300,
+  "frunkText": "No dispone",
+  "seats": 3,
+  "seatsText": "3",
+  "acceleration": "No publicado",
+  "dimensions": "5,167 × 2,010 × 2,315 m",
+  "charging": "40 kW CC (opcional) · 11 kW CA",
+  "weightText": "Según configuración",
+  "description": "El Iveco eDaily es la versión eléctrica del Daily, una furgoneta de trabajo con chasis de largueros, tracción trasera y batería modular bajo el piso. La variante de acceso de 3,5 toneladas cuenta con una batería de 37 kWh y 7,3 m³ de carga. La familia también dispone de otras longitudes y opciones de batería.",
+  "highlights": [
+    "7,3 m³ de carga y tres plazas delanteras en la versión analizada.",
+    "Batería modular instalada dentro del bastidor, sin restar volumen interior.",
+    "Garantía de la batería de ocho años con sustitución si baja del 80 %."
+  ],
+  "considerations": [
+    "La versión corta de una batería ofrece una autonomía orientada al reparto urbano.",
+    "La carga rápida de 40 kW es opcional; conviene confirmar el equipamiento.",
+    "El precio y la carga útil varían según configuración."
+  ],
+  "idealFor": [
+    "Reparto urbano",
+    "Servicios profesionales",
+    "Flotas de última milla"
+  ],
+  "chargingInfo": {
+    "dcMax": "40 kW (opcional)",
+    "acMax": "11 kW",
+    "fastChargeText": "20–80 % en 30 min (opcional)",
+    "connector": "CCS2 / Tipo 2"
+  },
+  "warranty": {
+    "vehicle": "2 años (garantía comercial de referencia)",
+    "battery": "8 años / 160.000 km (1 batería)",
+    "capacity": "80 %"
+  },
+  "colors": [
+    {
+      "name": "Blanco",
+      "hex": "#F2F1EE"
+    }
+  ],
+  "colorAvailability": "Color documentado; otras pinturas según concesionario.",
+  "colorSources": [
+    "https://www.iveco-preowned.es/IVECO-35S14EV-eDaily-19165662?source=new-arrivals-list"
+  ],
+  "brandUrl": "https://www.iveco.com/spain/edaily/edaily-furgon",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Versión 35S10E V de 7,3 m³ contrastada.",
+    "publicNote": "Precio orientativo; consultar configuración y opciones de carga con el concesionario."
+  },
+  "buyerNote": "Precio orientativo; consultar configuración y opciones de carga con el concesionario.",
+  "galleryNote": "La galería muestra otra configuración de furgón eDaily de la misma generación, con mayor longitud y altura.",
+  "technicalNotes": {
+    "price": "DriveK España precio de lista de la 35S10E V 7,3 m³ €72.243 IVA incl., corroborado por JATO/Totalrenting con IVA €12.538,05 al 21 %, separado transporte fijo €774,40. Precio de referencia, no promesa de tarifa fábrica.",
+    "range": "Tabla Iveco MY24: 35S furgón H1, batalla 3.000, 1 batería, 130 km WLTP en condiciones descritas por fabricante. Espejo IDAE de versión 2023: 120 km/30,8 kWh/100 km; no mezclar con referencia MY24 o estimación urbana.",
+    "dimensions": "JATO España 5167 × 2010 × 2315 mm y batalla 3000. No se asigna peso/carga útil sin documento de España para esta configuración. MMA 3500 kg.",
+    "battery": "Módulo FPT Microvast de 37 kWh, aprovechable aprox. 95 % (35,15 kWh); NMC confirmada en ficha IVECO oficial del módulo FPT de 37 kWh y base de vehículos comerciales de Alemania.",
+    "power": "100 kW / 136 CV máximo y 300 Nm con 1 batería; 140 kW de gama sólo con más baterías.",
+    "charging": "40 kW CC opcional en 1 batería. JATO 0,50 h del 20 al 80%; CA 11kW de serie en gama.",
+    "warranty": "Concesionario autorizado Autorisa confirma 8 años/160.000km y sustitución bajo 80% para una batería. JATO 24 meses garantía comercial vehículo.",
+    "group": "Iveco Group pasó a formar parte de Tata Motors el 30/10/2026 (comunicado oficial).",
+    "photos": "Fotografías IAA 2024 del mismo furgón eléctrico eDaily MY24, mayor longitud/altura. Créditos CC BY-SA4 individuales; no se usan diésel, FCEV ni transformaciones."
+  },
+  "sources": [
+    "https://www.iveco.com/spain/edaily/edaily-furgon",
+    "https://vehiculos-comerciales.drivek.es/iveco/edaily-furgon/versiones/",
+    "https://vehiculos-comerciales.drivek.es/compara/renault-master-e-tech-volquete/iveco-edaily-furgon/",
+    "https://totalrenting.es/fichas/iveco/edaily/2024/35s10e-v-7-3m3/",
+    "https://www.iveco.com/-/media/IVECOdotcom/MY24/Brochure/BTS-L2332101MASTER_Brochure_eDaily_Digital.pdf?rev=-1#page=5",
+    "https://www.cochesonline.com/iveco/edaily/2023/idae-597626/",
+    "https://autorisa.com/edaily-furgon/",
+    "https://www.iveco.com/brasil/-/media/IVECOdotcom/Brasil/ProductBrochures/IVECO-eDaily-chassi-e-furgao-v4.pdf?rev=71ee36b8daad4cf2a8b6c6a279f71f38#page=2",
+    "https://www.ivecogroup.com/media/corporate_press_releases/2026/october/tata_motors_completes_initial_settlement_of_recommended_tender_offer_for_iveco_group",
+    "https://www.electrive.com/es/2022/09/23/iveco-presenta-el-transportador-electrico-edaily/",
+    "https://www.iveco-preowned.es/IVECO-35S14EV-eDaily-19165662?source=new-arrivals-list"
+  ],
+  "images": [
+    "img/cars/iveco-edaily-furgon/iveco_edaily_furgon_01.webp",
+    "img/cars/iveco-edaily-furgon/iveco_edaily_furgon_02.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/iveco-edaily-furgon/iveco_edaily_furgon_01.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:IAA_2024,_Hannover_(IMG_1998).jpg",
+      "author": "Celestinesucess",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "IVECO eDaily en IAA 2024, furgón de distinta altura/longitud a la variante corta. Imagen adaptada a WebP."
+    },
+    {
+      "path": "/img/cars/iveco-edaily-furgon/iveco_edaily_furgon_02.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Iveco,_IAA_2024,_Hanover_(P1190963).jpg",
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "IVECO eDaily en IAA 2024, furgón de distinta altura/longitud a la variante corta. Imagen adaptada a WebP."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:IAA_2024,_Hannover_(IMG_1998).jpg",
+    "https://commons.wikimedia.org/wiki/File:Iveco,_IAA_2024,_Hanover_(P1190963).jpg"
+  ],
+  "trims": [
+    {
+      "name": "35S10E V 7,3 m³ (3,5 t)",
+      "price": "72.243 € (ref. PVP)",
+      "priceValue": 72243,
+      "range": "130 km WLTP (simulación fabricante)",
+      "rangeValue": null,
+      "battery": "37 kWh (35 útiles aprox.)",
+      "batteryType": "NMC",
+      "power": "136 CV (100 kW)",
+      "torqueNm": 300,
+      "accel": "No publicado",
+      "seats": 3,
+      "seatsText": "3",
+      "trunk": 7300,
+      "trunkText": "7,3 m³ de carga",
+      "cargoVolumeLitres": 7300,
+      "frunkText": "No dispone",
+      "charging": "40 kW CC (opcional) / 11 kW CA",
+      "traction": "Tracción trasera",
+      "dimensions": "5,167 × 2,010 × 2,315 m",
+      "source": "https://totalrenting.es/fichas/iveco/edaily/2024/35s10e-v-7-3m3/"
+    }
+  ],
+  "id": 307,
+  "videos": [
+    {
+      "title": "Iveco eDaily Furgón — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=iveco-edaily-furgon+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/iveco-edaily-furgon/iveco_edaily_furgon_01.webp"
+    }
+  ]
 }
 ];
