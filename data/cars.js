@@ -68162,5 +68162,497 @@ const carsData = [
       "thumb": "img/cars/kia-niro-ev/kia_niro_ev_01.webp"
     }
   ]
+},
+{
+  "id": 281,
+  "brand": "SERES",
+  "model": "3",
+  "brandSlug": "seres",
+  "slug": "seres-3",
+  "type": "SUV compacto",
+  "launchYear": 2023,
+  "countryOrigin": "China",
+  "automotiveGroup": "SERES Group",
+  "brandInfo": {
+    "logo": "img/brands/seres.png",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Seres_Automobile_(2023)_Logo.png",
+    "group": "SERES Group",
+    "relation": "Marca del grupo",
+    "note": "SERES Group es un fabricante chino especializado en vehículos electrificados; Grupo Invicta distribuye SERES en España."
+  },
+  "priceMin": 43996,
+  "priceMax": 43996,
+  "priceText": "43.996 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia con IVA, comunicado por un concesionario oficial; no incluye ayudas ni financiación.",
+    "source": "https://www.carstoregrup.com/coches/nuevos/seres/seres-3/todoterreno-5-puertas/2025/?ref_brand=seres"
+  },
+  "minRangeVal": 329,
+  "maxRangeVal": 329,
+  "rangeText": "329 km WLTP",
+  "batteryText": "53,61 kWh",
+  "batteryType": "Por confirmar",
+  "powerText": "163 CV (120 kW)",
+  "trunk": 310,
+  "trunkText": "310 L / 1.247 L con asientos abatidos",
+  "frunk": 0,
+  "frunkText": "No dispone",
+  "seats": 5,
+  "seatsText": "5",
+  "acceleration": "8,9 s",
+  "dimensions": "4,385 × 1,850 × 1,650 m",
+  "charging": "100 kW CC · 11 kW CA",
+  "weightKg": 1690,
+  "weightText": "1.690 kg en vacío (1.765 kg MOM)",
+  "description": "El SERES 3 es un SUV compacto que comenzó a venderse en España bajo la marca DFSK y pasó a la gama SERES en 2023. Su motor delantero de 163 CV y su batería de 53,61 kWh anuncian 329 km de autonomía WLTP. El acabado Luxury incorpora techo panorámico, asientos eléctricos, llantas de 18 pulgadas y cámara de aparcamiento.",
+  "highlights": [
+    "Acabado Luxury con equipamiento amplio.",
+    "Carga rápida de hasta 100 kW.",
+    "Garantía de 8 años o 150.000 km para vehículo y batería."
+  ],
+  "considerations": [
+    "Maletero de 310 litros.",
+    "Autonomía limitada frente a algunos SUV eléctricos actuales.",
+    "Conviene confirmar el precio y disponibilidad con el concesionario."
+  ],
+  "idealFor": [
+    "Uso diario",
+    "Familias",
+    "Trayectos periurbanos"
+  ],
+  "chargingInfo": {
+    "dcMax": "100 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "20–80 % en 30 min",
+    "connector": "Tipo 2 / CCS2"
+  },
+  "warranty": {
+    "vehicle": "8 años / 150.000 km",
+    "battery": "8 años / 150.000 km",
+    "capacity": "Umbral de capacidad por confirmar"
+  },
+  "colors": [
+    {
+      "name": "Azul",
+      "hex": "#235993"
+    },
+    {
+      "name": "Rojo",
+      "hex": "#a7222d"
+    },
+    {
+      "name": "Negro",
+      "hex": "#252729"
+    },
+    {
+      "name": "Blanco",
+      "hex": "#f3f2ef"
+    }
+  ],
+  "colorSources": [
+    "https://cdnm.heyzine.com/files/uploaded/v2/3bc625113504c231b54792576f6ce2d6b791d6ee.pdf",
+    "https://cdnc.heyzine.com/flip-book/pdf/2ad3714ec098b8dd87b5faab9198f7a89c4c8935.pdf"
+  ],
+  "brandUrl": "https://seresmotor.es/seres-3-vehiculos-electricos/",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Gama española verificada.",
+    "publicNote": "Precio de referencia; química de la batería no confirmada."
+  },
+  "buyerNote": "Precio de referencia; química de la batería no confirmada.",
+  "galleryNote": "Fotografías de la carrocería vendida en España; las insignias y acabados pueden variar.",
+  "sources": [
+    "https://seresmotor.es/seres-3-vehiculos-electricos/",
+    "https://cdnm.heyzine.com/files/uploaded/v2/3bc625113504c231b54792576f6ce2d6b791d6ee.pdf",
+    "https://cdnc.heyzine.com/flip-book/pdf/2ad3714ec098b8dd87b5faab9198f7a89c4c8935.pdf",
+    "https://www.carstoregrup.com/coches/nuevos/seres/seres-3/todoterreno-5-puertas/2025/?ref_brand=seres",
+    "https://www.km77.com/coches/seres/3/2023/estandar/estandar/33/datos",
+    "https://www.motor.es/pruebas-coches/prueba-seres-3-202396342.html",
+    "https://seresmotor.es/garantia/"
+  ],
+  "technicalNotes": {
+    "price": "Concesionario autorizado publica PVP recomendado vigente 43.996 € por versión Luxury. km77 32.995 referencia distinta y no confirmable por distribuidor. No confundir con promociones/financiación.",
+    "battery": "Ficha PDF oficial española y catálogo (53,61 kWh, 329 WLTP), coincidente con prueba de 2023. Web fabricante indica 54,35 kWh y 331 km; JATO coincide con autonomía 329 y capacidad 54,35. No se distingue útil/bruta en PDF y química no asignada por conflicto: fabricante indica litio ternario; km77/Motor.es LFP.",
+    "weight": "Concesionario indica 1690 kg en vacío; fabricante 1765 kg MOM, diferencia 75 kg.",
+    "photos": "Ocho fotografías auténticas del diseño de parrilla original, corroborado mediante portada del PDF oficial español y prueba de 2023 del SERES 3 Luxury. No se usan fotos del IAA facelift, interiores DFSK de gasolina, ni imágenes artificiales."
+  },
+  "images": [
+    "img/cars/seres-3/seres_3_01.webp",
+    "img/cars/seres-3/seres_3_02.webp",
+    "img/cars/seres-3/seres_3_03.webp",
+    "img/cars/seres-3/seres_3_04.webp",
+    "img/cars/seres-3/seres_3_05.webp",
+    "img/cars/seres-3/seres_3_06.webp",
+    "img/cars/seres-3/seres_3_07.webp",
+    "img/cars/seres-3/seres_3_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/seres-3/seres_3_01.webp",
+      "author": "Kirchenfan",
+      "source": "https://commons.wikimedia.org/wiki/File:Seres_3_a.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Tres cuartos delantero blanco."
+    },
+    {
+      "path": "/img/cars/seres-3/seres_3_02.webp",
+      "author": "Rutger van der Maar",
+      "source": "https://commons.wikimedia.org/wiki/File:Seres_3_rear.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "Vista lateral de la versión europea con rotulación del concesionario."
+    },
+    {
+      "path": "/img/cars/seres-3/seres_3_03.webp",
+      "author": "Kirchenfan",
+      "source": "https://commons.wikimedia.org/wiki/File:Seres_3_b.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Tres cuartos trasero blanco."
+    },
+    {
+      "path": "/img/cars/seres-3/seres_3_04.webp",
+      "author": "Kirchenfan",
+      "source": "https://commons.wikimedia.org/wiki/File:Seres_3_c.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Detalle del portón y pilotos traseros."
+    },
+    {
+      "path": "/img/cars/seres-3/seres_3_05.webp",
+      "author": "Rutger van der Maar",
+      "source": "https://commons.wikimedia.org/wiki/File:2021_Seres_3_front_view_02.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "Tres cuartos delantero rojo."
+    },
+    {
+      "path": "/img/cars/seres-3/seres_3_06.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Seres_3_DSC_7963.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista frontal del modelo europeo."
+    },
+    {
+      "path": "/img/cars/seres-3/seres_3_07.webp",
+      "author": "Cannonball walk",
+      "source": "https://commons.wikimedia.org/wiki/File:Seres_3_in_Farnborough%2C_UK_%28rear%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista trasera desde el lado contrario."
+    },
+    {
+      "path": "/img/cars/seres-3/seres_3_08.webp",
+      "author": "Rutger van der Maar",
+      "source": "https://commons.wikimedia.org/wiki/File:Seres_3_front_view_03.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "Vista delantera azul."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Seres_3_a.jpg",
+    "https://commons.wikimedia.org/wiki/File:Seres_3_rear.jpg",
+    "https://commons.wikimedia.org/wiki/File:Seres_3_b.jpg",
+    "https://commons.wikimedia.org/wiki/File:Seres_3_c.jpg",
+    "https://commons.wikimedia.org/wiki/File:2021_Seres_3_front_view_02.jpg",
+    "https://commons.wikimedia.org/wiki/File:Seres_3_DSC_7963.jpg",
+    "https://commons.wikimedia.org/wiki/File:Seres_3_in_Farnborough%2C_UK_%28rear%29.jpg",
+    "https://commons.wikimedia.org/wiki/File:Seres_3_front_view_03.jpg"
+  ],
+  "trims": [
+    {
+      "name": "Luxury",
+      "price": "43.996 €",
+      "priceValue": 43996,
+      "battery": "53,61 kWh",
+      "batteryType": "Por confirmar",
+      "power": "163 CV (120 kW)",
+      "range": "329 km WLTP",
+      "rangeValue": 329,
+      "accel": "8,9 s",
+      "weightKg": 1690,
+      "weightText": "1.690 kg en vacío",
+      "trunk": 310,
+      "trunkText": "310 L",
+      "frunkText": "No dispone",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,385 × 1,850 × 1,650 m",
+      "charging": "100 kW CC / 11 kW CA",
+      "source": "https://cdnc.heyzine.com/flip-book/pdf/2ad3714ec098b8dd87b5faab9198f7a89c4c8935.pdf"
+    }
+  ],
+  "videos": [
+    {
+      "title": "SERES 3 — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=SERES+3+el%C3%A9ctrico+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/seres-3/seres_3_01.webp"
+    }
+  ]
+},
+{
+  "id": 282,
+  "brand": "SERES",
+  "model": "5",
+  "brandSlug": "seres",
+  "slug": "seres-5",
+  "type": "SUV mediano",
+  "launchYear": 2024,
+  "countryOrigin": "China",
+  "automotiveGroup": "SERES Group",
+  "brandInfo": {
+    "logo": "img/brands/seres.png",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Seres_Automobile_(2023)_Logo.png",
+    "group": "SERES Group",
+    "relation": "Marca del grupo",
+    "note": "SERES Group es un fabricante chino especializado en vehículos electrificados; Grupo Invicta distribuye SERES en España."
+  },
+  "priceMin": 63500,
+  "priceMax": 69995,
+  "priceText": "63.500–69.995 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia con IVA, comunicado por un concesionario oficial; no incluye ayudas ni financiación.",
+    "source": "https://www.carstoregrup.com/coches/nuevos/seres/seres-5/todoterreno-5-puertas/2024/?ref_brand=seres"
+  },
+  "minRangeVal": 483,
+  "maxRangeVal": 500,
+  "rangeText": "483–500 km WLTP",
+  "batteryText": "80 kWh",
+  "batteryType": "LFP",
+  "powerText": "299–584 CV (220–430 kW)",
+  "trunk": 367,
+  "trunkText": "367 L / 723 L con asientos abatidos",
+  "frunk": 67,
+  "frunkText": "67 L",
+  "seats": 5,
+  "seatsText": "5",
+  "acceleration": "4,2–6,8 s",
+  "dimensions": "4,710 × 1,930 × 1,620 m",
+  "charging": "100 kW CC · 10 kW CA",
+  "weightKg": 2220,
+  "weightText": "2.220–2.360 kg (en vacío)",
+  "description": "El SERES 5 es un SUV eléctrico de 4,71 metros que llegó al mercado español en 2024. Ofrece dos versiones con batería LFP de 80 kWh: propulsión trasera con 299 CV y tracción integral con 584 CV. Su equipamiento incluye techo panorámico, asientos delanteros calefactables y ventilados, pantalla central de 15,6 pulgadas y carga bidireccional.",
+  "highlights": [
+    "500 km WLTP en la versión Standard.",
+    "Versión Premium con 584 CV y 0–100 km/h en 4,2 s.",
+    "Maletero delantero de 67 litros y equipamiento amplio.",
+    "Garantía de 8 años o 150.000 km para vehículo y batería."
+  ],
+  "considerations": [
+    "Carga rápida de hasta 100 kW.",
+    "El maletero trasero cubica 367 litros.",
+    "Conviene confirmar el precio y disponibilidad con el concesionario."
+  ],
+  "idealFor": [
+    "Familias",
+    "Viajes",
+    "Quien busca un SUV equipado"
+  ],
+  "chargingInfo": {
+    "dcMax": "100 kW",
+    "acMax": "10 kW",
+    "fastChargeText": "45 min del 30 al 80 % (según ficha española)",
+    "connector": "Tipo 2 / CCS2",
+    "v2l": "3,3 kW"
+  },
+  "warranty": {
+    "vehicle": "8 años / 150.000 km",
+    "battery": "8 años / 150.000 km",
+    "capacity": "Umbral de capacidad por confirmar"
+  },
+  "colors": [
+    {
+      "name": "Verde",
+      "hex": "#7b8b7c"
+    },
+    {
+      "name": "Azul",
+      "hex": "#31516d"
+    },
+    {
+      "name": "Negro",
+      "hex": "#242629"
+    },
+    {
+      "name": "Gris",
+      "hex": "#a6a7a9"
+    },
+    {
+      "name": "Blanco",
+      "hex": "#f3f2ef"
+    }
+  ],
+  "colorSources": [
+    "https://cdnm.heyzine.com/files/uploaded/v2/ccc7d6227e8bc8a728305584eb3406580bc78c0b-6.pdf"
+  ],
+  "brandUrl": "https://seresmotor.es/seres-5-coches-electricos/",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Gama española verificada.",
+    "publicNote": "Precio orientativo de concesionario. Consultar disponibilidad."
+  },
+  "buyerNote": "Precio orientativo de concesionario. Consultar disponibilidad.",
+  "galleryNote": "Fotografías de la versión eléctrica europea en IAA 2023. Los acabados pueden variar.",
+  "sources": [
+    "https://seresmotor.es/seres-5-coches-electricos/",
+    "https://cdnm.heyzine.com/files/uploaded/v2/ccc7d6227e8bc8a728305584eb3406580bc78c0b-6.pdf",
+    "https://www.carstoregrup.com/coches/nuevos/seres/seres-5/todoterreno-5-puertas/2024/?ref_brand=seres",
+    "https://www.km77.com/coches/seres/5/2024/estandar/estandar/5-4x2-80-kwh/datos",
+    "https://www.km77.com/coches/seres/5/2024/estandar/estandar/5-4x4-80-kwh/datos",
+    "https://seresmotor.es/garantia/",
+    "https://seresmotor.es/blog/lanzamiento-del-seres-5-la-revolucion-electrica/"
+  ],
+  "technicalNotes": {
+    "price": "Concesionario autorizado publica PVP recomendado vigente por versión (63.500/69.995). km77 tarifa 01/2026 54.450/58.080 no consolidada con distribuidor actual. No confundir con promociones/financiación.",
+    "charging": "Ficha oficial invierte las potencias CA/CC en la tabla. km77 confirma 100 CC / 10 CA. Duración oficial 45 min 30–80%, no colocar como 10–80.",
+    "photos": "Ocho fotografías europeas auténticas IAA 2023 CC BY-SA 4.0, una frontal recortada del stand. No imágenes AITO M5, SF5 ni REx."
+  },
+  "images": [
+    "img/cars/seres-5/seres_5_01.webp",
+    "img/cars/seres-5/seres_5_02.webp",
+    "img/cars/seres-5/seres_5_03.webp",
+    "img/cars/seres-5/seres_5_04.webp",
+    "img/cars/seres-5/seres_5_05.webp",
+    "img/cars/seres-5/seres_5_06.webp",
+    "img/cars/seres-5/seres_5_07.webp",
+    "img/cars/seres-5/seres_5_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/seres-5/seres_5_01.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Seres_5_IAA_2023_1X7A0327.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Tres cuartos delantero, acabado verde. Fotografía del salón IAA 2023."
+    },
+    {
+      "path": "/img/cars/seres-5/seres_5_02.webp",
+      "author": "Matti Blume",
+      "source": "https://commons.wikimedia.org/wiki/File:Seres%2C_IAA_Summit_2023%2C_Munich_%28P1110661%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Perfil y vista delantera. Fotografía del salón IAA 2023."
+    },
+    {
+      "path": "/img/cars/seres-5/seres_5_03.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Seres_5_IAA_2023_1X7A0214.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Tres cuartos trasero verde. Fotografía del salón IAA 2023."
+    },
+    {
+      "path": "/img/cars/seres-5/seres_5_04.webp",
+      "author": "Alexander-93",
+      "source": "https://commons.wikimedia.org/wiki/File:Seres_5_IAA_2023_1X7A0213.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Salpicadero de la versión europea, volante a la izquierda. Fotografía del salón IAA 2023."
+    },
+    {
+      "path": "/img/cars/seres-5/seres_5_05.webp",
+      "author": "Matti Blume",
+      "source": "https://commons.wikimedia.org/wiki/File:Seres_5%2C_IAA_Summit_2023%2C_Munich_%28P1110762%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Trasera negra desde el lado contrario. Fotografía del salón IAA 2023."
+    },
+    {
+      "path": "/img/cars/seres-5/seres_5_06.webp",
+      "author": "Matti Blume",
+      "source": "https://commons.wikimedia.org/wiki/File:Seres_5%2C_IAA_Summit_2023%2C_Munich_%28P1110761%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista trasera casi frontal. Fotografía del salón IAA 2023."
+    },
+    {
+      "path": "/img/cars/seres-5/seres_5_07.webp",
+      "author": "Alexander-93 (recorte)",
+      "source": "https://commons.wikimedia.org/wiki/File:Seres_IAA_2023_1X7A0353.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista delantera casi frontal, recorte del stand para destacar el SERES 5. Recorte de la fotografía original."
+    },
+    {
+      "path": "/img/cars/seres-5/seres_5_08.webp",
+      "author": "Matti Blume",
+      "source": "https://commons.wikimedia.org/wiki/File:Seres%2C_IAA_Summit_2023%2C_Munich_%28P1110663%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Tres cuartos delantero en negro. Fotografía del salón IAA 2023."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Seres_5_IAA_2023_1X7A0327.jpg",
+    "https://commons.wikimedia.org/wiki/File:Seres%2C_IAA_Summit_2023%2C_Munich_%28P1110661%29.jpg",
+    "https://commons.wikimedia.org/wiki/File:Seres_5_IAA_2023_1X7A0214.jpg",
+    "https://commons.wikimedia.org/wiki/File:Seres_5_IAA_2023_1X7A0213.jpg",
+    "https://commons.wikimedia.org/wiki/File:Seres_5%2C_IAA_Summit_2023%2C_Munich_%28P1110762%29.jpg",
+    "https://commons.wikimedia.org/wiki/File:Seres_5%2C_IAA_Summit_2023%2C_Munich_%28P1110761%29.jpg",
+    "https://commons.wikimedia.org/wiki/File:Seres_IAA_2023_1X7A0353.jpg",
+    "https://commons.wikimedia.org/wiki/File:Seres%2C_IAA_Summit_2023%2C_Munich_%28P1110663%29.jpg"
+  ],
+  "trims": [
+    {
+      "name": "Standard 2WD",
+      "price": "63.500 €",
+      "priceValue": 63500,
+      "battery": "80 kWh",
+      "batteryType": "LFP",
+      "power": "299 CV (220 kW)",
+      "range": "500 km WLTP",
+      "rangeValue": 500,
+      "accel": "6,8 s",
+      "weightKg": 2220,
+      "weightText": "2.220 kg",
+      "trunk": 367,
+      "trunkText": "367 L",
+      "frunkText": "67 L",
+      "traction": "Propulsión trasera",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,710 × 1,930 × 1,620 m",
+      "charging": "100 kW CC / 10 kW CA",
+      "source": "https://cdnm.heyzine.com/files/uploaded/v2/ccc7d6227e8bc8a728305584eb3406580bc78c0b-6.pdf"
+    },
+    {
+      "name": "Premium 4WD",
+      "price": "69.995 €",
+      "priceValue": 69995,
+      "battery": "80 kWh",
+      "batteryType": "LFP",
+      "power": "584 CV (430 kW)",
+      "range": "483 km WLTP",
+      "rangeValue": 483,
+      "accel": "4,2 s",
+      "weightKg": 2360,
+      "weightText": "2.360 kg",
+      "trunk": 367,
+      "trunkText": "367 L",
+      "frunkText": "67 L",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,710 × 1,930 × 1,620 m",
+      "charging": "100 kW CC / 10 kW CA",
+      "source": "https://cdnm.heyzine.com/files/uploaded/v2/ccc7d6227e8bc8a728305584eb3406580bc78c0b-6.pdf"
+    }
+  ],
+  "videos": [
+    {
+      "title": "SERES 5 — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=SERES+5+el%C3%A9ctrico+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/seres-5/seres_5_01.webp"
+    }
+  ]
 }
 ];
