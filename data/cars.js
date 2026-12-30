@@ -70301,5 +70301,919 @@ const carsData = [
       "thumb": "img/cars/audi-sq8-sportback-e-tron/audi_sq8_sportback_e_tron_01.webp"
     }
   ]
+},
+{
+  "id": 289,
+  "brand": "Mercedes-Benz",
+  "model": "EQA",
+  "brandSlug": "mercedes-benz",
+  "slug": "mercedes-eqa",
+  "type": "SUV compacto",
+  "launchYear": 2021,
+  "discontinued": true,
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Fabricante alemán de turismos y vehículos comerciales."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "priceMin": 56450,
+  "priceMax": 61280,
+  "priceText": "56.450–61.280 € (PVP histórico)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Tarifa española de septiembre de 2025, IVA incluido y sin descuentos. Modelo descatalogado.",
+    "source": "https://www.km77.com/coches/mercedes/eqa/2024/estandar/estandar/eqa-250plus/datos"
+  },
+  "minRangeVal": 475,
+  "maxRangeVal": 558,
+  "rangeText": "475–558 km WLTP",
+  "batteryText": "70,5 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "190–292 CV (140–215 kW)",
+  "trunk": 340,
+  "trunkText": "340 L / 1.320 L",
+  "frunk": 0,
+  "frunkText": "Sin maletero delantero",
+  "seats": 5,
+  "seatsText": "5",
+  "acceleration": "6,0–8,6 s",
+  "dimensions": "4,463 × 1,834 × 1,612 m",
+  "charging": "100 kW CC · 11 kW CA",
+  "weightKg": 2050,
+  "weightText": "2.050–2.115 kg",
+  "description": "El EQA fue el SUV eléctrico más compacto de Mercedes-Benz. La gama renovada en 2024 ofreció una batería de 70,5 kWh útiles y tres variantes, con tracción delantera o integral. Sus cinco plazas y 340 litros de maletero lo sitúan como un vehículo de uso cotidiano.",
+  "highlights": [
+    "558 km WLTP en el EQA 250+.",
+    "Tres versiones con potencias entre 190 y 292 CV.",
+    "Bomba de calor y carga en corriente alterna de 11 kW."
+  ],
+  "considerations": [
+    "Maletero de 340 litros.",
+    "Recarga rápida limitada a 100 kW.",
+    "Al comprar una unidad usada, comprueba por bastidor las campañas de batería pendientes."
+  ],
+  "idealFor": [
+    "Uso diario",
+    "Familias",
+    "Desplazamientos interurbanos"
+  ],
+  "chargingInfo": {
+    "dcMax": "100 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 35 min",
+    "connector": "Tipo 2 / CCS2"
+  },
+  "warranty": {
+    "vehicle": "3 años (España)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "colors": [
+    {
+      "name": "Negro noche",
+      "hex": "#171719"
+    },
+    {
+      "name": "Blanco polar",
+      "hex": "#F3F4F4"
+    },
+    {
+      "name": "Gris montaña",
+      "hex": "#6D6D6D"
+    },
+    {
+      "name": "Negro Cosmos",
+      "hex": "#252628"
+    },
+    {
+      "name": "Plata Hightech",
+      "hex": "#B4B7B9"
+    },
+    {
+      "name": "Rojo Patagonia MANUFAKTUR",
+      "hex": "#892A37"
+    },
+    {
+      "name": "Gris montaña magno MANUFAKTUR",
+      "hex": "#797A7A"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/mercedes/eqa/colores"
+  ],
+  "brandUrl": "https://www.mercedes-benz.es/",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Modelo descatalogado; gama española 2025 de referencia.",
+    "publicNote": "Tarifa histórica. Comprueba por bastidor si la unidad tiene campañas de batería pendientes."
+  },
+  "buyerNote": "Tarifa histórica. Comprueba por bastidor si la unidad tiene campañas de batería pendientes.",
+  "galleryNote": "El equipamiento puede variar según la versión.",
+  "sources": [
+    "https://www.km77.com/coches/mercedes/eqa/2024/estandar/estandar/eqa-250plus/datos",
+    "https://www.km77.com/coches/mercedes/eqa/2024/estandar/estandar/eqa-300-4matic2/datos",
+    "https://www.km77.com/coches/mercedes/eqa/2024/estandar/estandar/eqa-350-4matic2/datos",
+    "https://group.mercedes-benz.com/sustainability/environment-climate/decarbonisation/environmental-check/eqa.html",
+    "https://www.carwow.es/mercedes/eqa/colores",
+    "https://media.mercedes-benz.it/nuove-eqa-ed-eqb-lingresso-nel-mondo-full-electric-della-stella-a-partire-da-56630-euro/",
+    "https://media.mercedes-benz.com/en/legal/terms-of-use",
+    "https://www.mercedes-benz.es/passengercars/services/recall.html",
+    "https://media.mercedes-benz.com/en/press-kit/ed441175-5a41-4371-b986-666cf14f06df/article/b72d21d7-a546-4020-b408-01a89d373c7f",
+    "https://www.motor.es/noticias/mercedes-eqa-demanda-bateria-farasis-2026116083.html"
+  ],
+  "technicalNotes": {
+    "price": "PVP histórico km77, descuento oficial 0 €, IVA 21 %. No se afirma que la tarifa sea la última.",
+    "battery": "Gama española final con 70,5 kWh útiles; las unidades anteriores a 2025 pueden tener 66,5 kWh.",
+    "photos": "Galería 2024 facelift exacta, Mercedes-Benz AG, archivos de prensa italiana."
+  },
+  "images": [
+    "img/cars/mercedes-eqa/mercedes_eqa_01.webp",
+    "img/cars/mercedes-eqa/mercedes_eqa_02.webp",
+    "img/cars/mercedes-eqa/mercedes_eqa_03.webp",
+    "img/cars/mercedes-eqa/mercedes_eqa_04.webp",
+    "img/cars/mercedes-eqa/mercedes_eqa_05.webp",
+    "img/cars/mercedes-eqa/mercedes_eqa_06.webp",
+    "img/cars/mercedes-eqa/mercedes_eqa_07.webp",
+    "img/cars/mercedes-eqa/mercedes_eqa_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-eqa/mercedes_eqa_01.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/878a56f2-c074-42f2-a778-2076dbcd10df/nuoveeqaeeqb1",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-eqa/mercedes_eqa_02.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/dfb32e57-5247-457e-875a-dc70c1c682d3/nuoveeqaeeqb23",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-eqa/mercedes_eqa_03.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/1843c85a-c56e-4a3a-8f7e-01270966f5e9/nuoveeqaeeqb20",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-eqa/mercedes_eqa_04.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/6a5d0772-cac0-4c14-8835-edc5f4749517/nuoveeqaeeqb34",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-eqa/mercedes_eqa_05.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/d52fb902-3949-4cdc-b069-0d321b3724ec/nuoveeqaeeqb35",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-eqa/mercedes_eqa_06.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/4d706a06-318c-43ac-ae43-71ac4be54b3f/nuoveeqaeeqb38",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-eqa/mercedes_eqa_07.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/7654d9dc-edaa-4d6a-9013-da9a25661994/nuoveeqaeeqb27",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-eqa/mercedes_eqa_08.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/7b117005-7688-476c-b4a5-2a10f1b1f67b/nuoveeqaeeqb24",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    }
+  ],
+  "trims": [
+    {
+      "name": "250+",
+      "price": "56.450 € (histórico)",
+      "priceValue": 56450,
+      "battery": "70,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "190 CV (140 kW)",
+      "range": "558 km WLTP",
+      "rangeValue": 558,
+      "accel": "8,6 s",
+      "weightKg": 2050,
+      "trunk": 340,
+      "trunkText": "340 L / 1.320 L",
+      "frunk": 0,
+      "frunkText": "Sin maletero delantero",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,463 × 1,834 × 1,612 m",
+      "charging": "100 kW CC / 11 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.km77.com/coches/mercedes/eqa/2024/estandar/estandar/eqa-250plus/datos"
+    },
+    {
+      "name": "300 4MATIC",
+      "price": "59.565 € (histórico)",
+      "priceValue": 59565,
+      "battery": "70,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "228 CV (168 kW)",
+      "range": "475 km WLTP",
+      "rangeValue": 475,
+      "accel": "7,7 s",
+      "weightKg": 2115,
+      "trunk": 340,
+      "trunkText": "340 L / 1.320 L",
+      "frunk": 0,
+      "frunkText": "Sin maletero delantero",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,463 × 1,834 × 1,612 m",
+      "charging": "100 kW CC / 11 kW CA",
+      "traction": "Tracción integral",
+      "source": "https://www.km77.com/coches/mercedes/eqa/2024/estandar/estandar/eqa-300-4matic2/datos"
+    },
+    {
+      "name": "350 4MATIC",
+      "price": "61.280 € (histórico)",
+      "priceValue": 61280,
+      "battery": "70,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "292 CV (215 kW)",
+      "range": "475 km WLTP",
+      "rangeValue": 475,
+      "accel": "6,0 s",
+      "weightKg": 2115,
+      "trunk": 340,
+      "trunkText": "340 L / 1.320 L",
+      "frunk": 0,
+      "frunkText": "Sin maletero delantero",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,463 × 1,834 × 1,612 m",
+      "charging": "100 kW CC / 11 kW CA",
+      "traction": "Tracción integral",
+      "source": "https://www.km77.com/coches/mercedes/eqa/2024/estandar/estandar/eqa-350-4matic2/datos"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Mercedes-Benz EQA — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Mercedes+eqa+el%C3%A9ctrico+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/mercedes-eqa/mercedes_eqa_01.webp"
+    }
+  ]
+},
+{
+  "id": 290,
+  "brand": "Mercedes-Benz",
+  "model": "EQB",
+  "brandSlug": "mercedes-benz",
+  "slug": "mercedes-eqb",
+  "type": "SUV compacto",
+  "launchYear": 2021,
+  "discontinued": true,
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Fabricante alemán de turismos y vehículos comerciales."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "priceMin": 58526,
+  "priceMax": 64532,
+  "priceText": "58.526–64.532 € (PVP histórico)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Tarifa española de octubre de 2025, IVA incluido y sin descuentos. Modelo descatalogado.",
+    "source": "https://www.km77.com/coches/mercedes/eqb/2024/estandar/estandar/eqb-250plus/datos"
+  },
+  "minRangeVal": 458,
+  "maxRangeVal": 535,
+  "rangeText": "458–535 km WLTP",
+  "batteryText": "70,5 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "190–292 CV (140–215 kW)",
+  "trunk": 495,
+  "trunkText": "495 L / 1.710 L con asientos abatidos",
+  "frunk": 0,
+  "frunkText": "Sin maletero delantero",
+  "seats": 7,
+  "seatsText": "5–7",
+  "acceleration": "6,2–8,9 s",
+  "dimensions": "4,684 × 1,834 × 1,673 m",
+  "charging": "100 kW CC · 11 kW CA",
+  "weightKg": 2105,
+  "weightText": "2.105–2.170 kg (5 plazas)",
+  "description": "El EQB fue el SUV compacto eléctrico de Mercedes-Benz con una carrocería más larga y la posibilidad de incorporar una tercera fila de asientos. La actualización de 2024 mantiene su enfoque familiar; las últimas versiones equipaban 70,5 kWh útiles.",
+  "highlights": [
+    "Hasta siete plazas en determinadas versiones.",
+    "535 km WLTP en el EQB 250+ de cinco plazas.",
+    "495 litros de maletero en la versión de cinco plazas."
+  ],
+  "considerations": [
+    "La tercera fila reduce el espacio para equipaje.",
+    "Recarga rápida limitada a 100 kW.",
+    "Al comprar una unidad usada, comprueba por bastidor las campañas de batería pendientes."
+  ],
+  "idealFor": [
+    "Uso diario",
+    "Familias",
+    "Desplazamientos interurbanos"
+  ],
+  "chargingInfo": {
+    "dcMax": "100 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 35 min",
+    "connector": "Tipo 2 / CCS2"
+  },
+  "warranty": {
+    "vehicle": "3 años (España)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "colors": [
+    {
+      "name": "Negro noche",
+      "hex": "#171719"
+    },
+    {
+      "name": "Blanco polar",
+      "hex": "#F3F4F4"
+    },
+    {
+      "name": "Azul Espectra",
+      "hex": "#204C78"
+    },
+    {
+      "name": "Gris montaña",
+      "hex": "#6D6D6D"
+    },
+    {
+      "name": "Negro Cosmos",
+      "hex": "#252628"
+    },
+    {
+      "name": "Plata Hightech",
+      "hex": "#B4B7B9"
+    },
+    {
+      "name": "Rojo Patagonia MANUFAKTUR",
+      "hex": "#892A37"
+    },
+    {
+      "name": "Gris montaña magno MANUFAKTUR",
+      "hex": "#797A7A"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/mercedes/eqb/colores"
+  ],
+  "brandUrl": "https://www.mercedes-benz.es/",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Modelo descatalogado; gama española 2025 de referencia.",
+    "publicNote": "Tarifa histórica. Comprueba por bastidor si la unidad tiene campañas de batería pendientes."
+  },
+  "buyerNote": "Tarifa histórica. Comprueba por bastidor si la unidad tiene campañas de batería pendientes.",
+  "galleryNote": "El equipamiento puede variar según la versión.",
+  "sources": [
+    "https://www.km77.com/coches/mercedes/eqb/2024/estandar/estandar/eqb-250plus/datos",
+    "https://www.km77.com/coches/mercedes/eqb/2024/estandar/estandar/eqb-250-7-plazas/datos",
+    "https://www.km77.com/coches/mercedes/eqb/2024/estandar/estandar/eqb-300-4matic2/datos",
+    "https://www.km77.com/coches/mercedes/eqb/2024/estandar/estandar/eqb-350-4matic2/datos",
+    "https://www.km77.com/coches/mercedes/eqb/2024/estandar/estandar/eqb-350-4matic-7-plazas2/datos",
+    "https://group.mercedes-benz.com/sustainability/environment-climate/decarbonisation/environmental-check/eqb.html",
+    "https://www.carwow.es/mercedes/eqb/colores",
+    "https://media.mercedes-benz.it/nuove-eqa-ed-eqb-lingresso-nel-mondo-full-electric-della-stella-a-partire-da-56630-euro/",
+    "https://media.mercedes-benz.com/en/legal/terms-of-use",
+    "https://www.mercedes-benz.es/passengercars/services/recall.html",
+    "https://media.mercedes-benz.com/en/press-kit/ed441175-5a41-4371-b986-666cf14f06df/article/b72d21d7-a546-4020-b408-01a89d373c7f",
+    "https://www.mercedes-benz.de/passengercars/models/discontinued/eqb.html"
+  ],
+  "technicalNotes": {
+    "price": "PVP histórico km77, descuento oficial 0 €, IVA 21 %. No se afirma que la tarifa sea la última.",
+    "battery": "Gama española final con 70,5 kWh útiles; las unidades anteriores a 2025 pueden tener 66,5 kWh.",
+    "photos": "Galería 2024 facelift exacta, Mercedes-Benz AG, archivos de prensa italiana."
+  },
+  "images": [
+    "img/cars/mercedes-eqb/mercedes_eqb_01.webp",
+    "img/cars/mercedes-eqb/mercedes_eqb_02.webp",
+    "img/cars/mercedes-eqb/mercedes_eqb_03.webp",
+    "img/cars/mercedes-eqb/mercedes_eqb_04.webp",
+    "img/cars/mercedes-eqb/mercedes_eqb_05.webp",
+    "img/cars/mercedes-eqb/mercedes_eqb_06.webp",
+    "img/cars/mercedes-eqb/mercedes_eqb_07.webp",
+    "img/cars/mercedes-eqb/mercedes_eqb_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-eqb/mercedes_eqb_01.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/f2261b82-e5eb-453e-bd91-4aa0e1709a62/nuoveeqaeeqb39",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-eqb/mercedes_eqb_02.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/375153ce-ac45-440c-8885-d486f6b08a6c/nuoveeqaeeqb47",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-eqb/mercedes_eqb_03.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/c168428e-a47a-41a9-8350-fa4c2b7e2bf5/nuoveeqaeeqb40",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-eqb/mercedes_eqb_04.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/9c0f3349-2b22-4175-b912-7eecfa21e355/nuoveeqaeeqb13",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-eqb/mercedes_eqb_05.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/c7e1ffc9-faa5-4713-b5d7-0974f8007284/nuoveeqaeeqb14",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-eqb/mercedes_eqb_06.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/706fcec3-7717-49de-8d00-5df5ae2517a7/nuoveeqaeeqb18",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-eqb/mercedes_eqb_07.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/4773a272-762a-420a-9e34-14a48c976120/nuoveeqaeeqb50",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-eqb/mercedes_eqb_08.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/ce55740b-c85e-42f1-b05a-f9f785acb45d/nuoveeqaeeqb6",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    }
+  ],
+  "trims": [
+    {
+      "name": "250+",
+      "price": "58.526 € (histórico)",
+      "priceValue": 58526,
+      "battery": "70,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "190 CV (140 kW)",
+      "range": "535 km WLTP",
+      "rangeValue": 535,
+      "accel": "8,9 s",
+      "weightKg": 2105,
+      "trunk": 495,
+      "trunkText": "495 L / 1.710 L con asientos abatidos",
+      "frunk": 0,
+      "frunkText": "Sin maletero delantero",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,684 × 1,834 × 1,673 m",
+      "charging": "100 kW CC / 11 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.km77.com/coches/mercedes/eqb/2024/estandar/estandar/eqb-250plus/datos"
+    },
+    {
+      "name": "250+ 7 plazas",
+      "price": "59.633 € (histórico)",
+      "priceValue": 59633,
+      "battery": "70,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "190 CV (140 kW)",
+      "range": "520 km WLTP",
+      "rangeValue": 520,
+      "accel": "8,9 s",
+      "weightKg": null,
+      "trunk": 465,
+      "trunkText": "465 L con tercera fila abatida / 1.620 L máximos",
+      "frunk": 0,
+      "frunkText": "Sin maletero delantero",
+      "seats": 7,
+      "seatsText": "7",
+      "dimensions": "4,684 × 1,834 × 1,673 m",
+      "charging": "100 kW CC / 11 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.km77.com/coches/mercedes/eqb/2024/estandar/estandar/eqb-250-7-plazas/datos"
+    },
+    {
+      "name": "300 4MATIC",
+      "price": "61.087 € (histórico)",
+      "priceValue": 61087,
+      "battery": "70,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "228 CV (168 kW)",
+      "range": "467 km WLTP",
+      "rangeValue": 467,
+      "accel": "8,0 s",
+      "weightKg": 2170,
+      "trunk": 495,
+      "trunkText": "495 L / 1.710 L con asientos abatidos",
+      "frunk": 0,
+      "frunkText": "Sin maletero delantero",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,684 × 1,834 × 1,673 m",
+      "charging": "100 kW CC / 11 kW CA",
+      "traction": "Tracción integral",
+      "source": "https://www.km77.com/coches/mercedes/eqb/2024/estandar/estandar/eqb-300-4matic2/datos"
+    },
+    {
+      "name": "350 4MATIC",
+      "price": "63.425 € (histórico)",
+      "priceValue": 63425,
+      "battery": "70,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "292 CV (215 kW)",
+      "range": "467 km WLTP",
+      "rangeValue": 467,
+      "accel": "6,2 s",
+      "weightKg": 2170,
+      "trunk": 495,
+      "trunkText": "495 L / 1.710 L con asientos abatidos",
+      "frunk": 0,
+      "frunkText": "Sin maletero delantero",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,684 × 1,834 × 1,673 m",
+      "charging": "100 kW CC / 11 kW CA",
+      "traction": "Tracción integral",
+      "source": "https://www.km77.com/coches/mercedes/eqb/2024/estandar/estandar/eqb-350-4matic2/datos"
+    },
+    {
+      "name": "350 4MATIC 7 plazas",
+      "price": "64.532 € (histórico)",
+      "priceValue": 64532,
+      "battery": "70,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "292 CV (215 kW)",
+      "range": "458 km WLTP",
+      "rangeValue": 458,
+      "accel": "6,2 s",
+      "weightKg": null,
+      "trunk": 465,
+      "trunkText": "465 L con tercera fila abatida / 1.620 L máximos",
+      "frunk": 0,
+      "frunkText": "Sin maletero delantero",
+      "seats": 7,
+      "seatsText": "7",
+      "dimensions": "4,684 × 1,834 × 1,673 m",
+      "charging": "100 kW CC / 11 kW CA",
+      "traction": "Tracción integral",
+      "source": "https://www.km77.com/coches/mercedes/eqb/2024/estandar/estandar/eqb-350-4matic-7-plazas2/datos"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Mercedes-Benz EQB — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Mercedes+eqb+el%C3%A9ctrico+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/mercedes-eqb/mercedes_eqb_01.webp"
+    }
+  ]
+},
+{
+  "id": 291,
+  "brand": "Mercedes-Benz",
+  "model": "EQV",
+  "brandSlug": "mercedes-benz",
+  "slug": "mercedes-eqv",
+  "type": "Monovolumen",
+  "launchYear": 2020,
+  "discontinued": true,
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Fabricante alemán de turismos y vehículos comerciales."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "priceMin": 89014,
+  "priceMax": 96904,
+  "priceText": "89.014–96.904 € (PVP histórico)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Tarifa española de junio de 2024, IVA incluido y sin descuentos. Modelo descatalogado.",
+    "source": "https://www.km77.com/coches/mercedes/eqv/2024/estandar/estandar/eqv-largo-150-kw-204-cv-60-kwh/datos"
+  },
+  "minRangeVal": 244,
+  "maxRangeVal": 365,
+  "rangeText": "244–365 km WLTP",
+  "batteryText": "60–90 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "204 CV (150 kW)",
+  "trunk": 1410,
+  "trunkText": "1.030–1.410 L con tres filas",
+  "frunk": 0,
+  "frunkText": "Sin maletero delantero",
+  "seats": 8,
+  "seatsText": "6 de serie / hasta 8",
+  "acceleration": "10,3–12,1 s",
+  "dimensions": "5,140–5,370 × 1,928 × 1,900 m",
+  "charging": "80–110 kW CC · 11 kW CA",
+  "weightKg": 2666,
+  "weightText": "2.666–2.860 kg",
+  "description": "El EQV fue el monovolumen eléctrico de Mercedes-Benz fabricado en Vitoria. Con dos longitudes, seis plazas de serie y opciones hasta ocho, combina un interior flexible con baterías de 60 o 90 kWh útiles. La renovación de 2024 incorporó el nuevo puesto de conducción MBUX; dejó de fabricarse en 2026 con la llegada del VLE.",
+  "highlights": [
+    "Configuraciones entre seis y ocho plazas.",
+    "Maletero de 1.030–1.410 litros con tres filas de asientos.",
+    "365 km WLTP en el EQV 300 Largo."
+  ],
+  "considerations": [
+    "La batería de 60 kWh limita la autonomía de los viajes largos.",
+    "Dimensiones superiores a cinco metros.",
+    "En unidades de ocasión, comprueba el estado de la batería y la garantía restante."
+  ],
+  "idealFor": [
+    "Familias numerosas",
+    "Transporte de pasajeros",
+    "Viajes de grupo"
+  ],
+  "chargingInfo": {
+    "dcMax": "80–110 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 35–40 min",
+    "connector": "Tipo 2 / CCS2"
+  },
+  "warranty": {
+    "vehicle": "3 años (España)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "colors": [
+    {
+      "name": "Azul Acero",
+      "hex": "#315275"
+    },
+    {
+      "name": "Blanco Ártico",
+      "hex": "#F5F5F5"
+    },
+    {
+      "name": "Rojo Júpiter",
+      "hex": "#9D2D3C"
+    },
+    {
+      "name": "Azul vintage",
+      "hex": "#4C7E9A"
+    },
+    {
+      "name": "Gris alpino",
+      "hex": "#8B8C88"
+    },
+    {
+      "name": "Blanco Cristal de roca metalizado",
+      "hex": "#E7E6E0"
+    },
+    {
+      "name": "Gris Grafito metalizado",
+      "hex": "#42464B"
+    },
+    {
+      "name": "Negro Obsidiana metalizado",
+      "hex": "#202225"
+    },
+    {
+      "name": "Rojo Jacinto metalizado",
+      "hex": "#822635"
+    },
+    {
+      "name": "Oro Kalahari metalizado",
+      "hex": "#BEA684"
+    },
+    {
+      "name": "Plata Hightech metalizado",
+      "hex": "#BEC0C2"
+    },
+    {
+      "name": "Azul Sodalita metalizado",
+      "hex": "#263C66"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/mercedes/eqv/colores",
+    "https://www.mercedes-benz-aguinaga.es/vans/news/company-news/sale-of-new-V-Class-and-EQV-2024-begins.html"
+  ],
+  "brandUrl": "https://www.mercedes-benz.es/vans/buy/used-vans/used-electric-vans.html",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Modelo descatalogado; gama histórica española de 2024.",
+    "publicNote": "Tarifa histórica de junio de 2024. Modelo sustituido por el VLE en 2026."
+  },
+  "buyerNote": "Tarifa histórica de junio de 2024. Modelo sustituido por el VLE en 2026.",
+  "galleryNote": "El equipamiento puede variar según la versión.",
+  "sources": [
+    "https://www.km77.com/coches/mercedes/eqv/2024/estandar/estandar/eqv-largo-150-kw-204-cv-60-kwh/datos",
+    "https://www.km77.com/coches/mercedes/eqv/2024/estandar/estandar/eqv-extra-largo-150-kw-204-cv-60-kwh/datos",
+    "https://www.km77.com/coches/mercedes/eqv/2024/estandar/estandar/eqv-largo-150-kw-204-cv-90-kwh/datos",
+    "https://www.km77.com/coches/mercedes/eqv/2024/estandar/estandar/eqv-300-extralargo/datos",
+    "https://media.mercedes-benz.it/le-nuove-eqv-e-classe-v-di-mercedes-benz---ancora-piu-di-classe/",
+    "https://media.mercedes-benz.com/en/legal/terms-of-use",
+    "https://www.carwow.es/mercedes/eqv/colores",
+    "https://www.mercedes-benz-aguinaga.es/vans/news/company-news/sale-of-new-V-Class-and-EQV-2024-begins.html",
+    "https://www.mercedes-benz.de/passengercars/models/discontinued/eqv.html",
+    "https://cincodias.elpais.com/companias/2026-11-20/la-filial-espanola-de-mercedes-benz-cuadruplico-beneficios-en-2025-tras-normalizar-la-actividad-en-la-planta-de-vitoria.html",
+    "https://www.mercedes-benz.es/vans/buy/used-vans/used-electric-vans.html",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/eqv/447-facelift/331871/",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/eqv/447-facelift/331872/",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/eqv/447-facelift/336102/"
+  ],
+  "technicalNotes": {
+    "price": "PVP histórico comprobable km77 06/2024, descuento oficial 0 €, IVA 21 %. No se afirma que la tarifa sea la última. Existe referencia de distribuidor 90.340–99.023 € sin fecha de tarifa ni IVA explícitos, no incorporada.",
+    "battery": "NMC confirmado ficha de fabricante publicada por ADAC para 60 y 90 kWh, misma generación 2024–2026.",
+    "acceleration": "ADAC datos fabricante: 10,3 s 250 Largo; 12,1 s 300 Largo/Extralargo; falta dato específico 250 Extralargo.",
+    "photos": "Galería 2024 facelift exacta, Mercedes-Benz AG, archivos de prensa italiana."
+  },
+  "images": [
+    "img/cars/mercedes-eqv/mercedes_eqv_01.webp",
+    "img/cars/mercedes-eqv/mercedes_eqv_02.webp",
+    "img/cars/mercedes-eqv/mercedes_eqv_03.webp",
+    "img/cars/mercedes-eqv/mercedes_eqv_04.webp",
+    "img/cars/mercedes-eqv/mercedes_eqv_05.webp",
+    "img/cars/mercedes-eqv/mercedes_eqv_06.webp",
+    "img/cars/mercedes-eqv/mercedes_eqv_07.webp",
+    "img/cars/mercedes-eqv/mercedes_eqv_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-eqv/mercedes_eqv_01.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/82a80846-019d-470b-af0e-1aaedc26a84c/24c0050-024",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-eqv/mercedes_eqv_02.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/bffe7610-be88-43ba-a682-4e55261bc33d/24c0051-005",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-eqv/mercedes_eqv_03.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/394f43a6-b7e7-41f5-813a-bf7bdfdd79b7/24c0051-010",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-eqv/mercedes_eqv_04.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/342b3697-55e6-4a25-9859-37b91ff07fa5/24c0051-020",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-eqv/mercedes_eqv_05.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/68cea802-412a-4670-b53c-418c796614e4/24c0051-022",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-eqv/mercedes_eqv_06.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/c0f1cedf-f268-4df1-9003-471b5d84c01e/24c0051-023",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-eqv/mercedes_eqv_07.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/9079a861-a8f3-4790-bcc1-e98d79078c2d/24c0051-019",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-eqv/mercedes_eqv_08.webp",
+      "author": "© Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/2668ed9b-39ad-4a0f-9881-9b65f5506386/24c0050-026",
+      "license": "Uso editorial autorizado",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    }
+  ],
+  "trims": [
+    {
+      "name": "250 Largo",
+      "price": "89.014 € (histórico)",
+      "priceValue": 89014,
+      "battery": "60 kWh útiles",
+      "batteryType": "NMC",
+      "power": "204 CV (150 kW)",
+      "range": "247 km WLTP",
+      "rangeValue": 247,
+      "accel": "10,3 s",
+      "weightKg": 2666,
+      "trunk": 1030,
+      "trunkText": "1.030 L con tres filas",
+      "frunk": 0,
+      "frunkText": "Sin maletero delantero",
+      "seats": 8,
+      "seatsText": "6 de serie / hasta 8",
+      "dimensions": "5,140 × 1,928 × 1,900 m",
+      "charging": "80 kW CC / 11 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.km77.com/coches/mercedes/eqv/2024/estandar/estandar/eqv-largo-150-kw-204-cv-60-kwh/datos"
+    },
+    {
+      "name": "250 Extralargo",
+      "price": "89.928 € (histórico)",
+      "priceValue": 89928,
+      "battery": "60 kWh útiles",
+      "batteryType": "NMC",
+      "power": "204 CV (150 kW)",
+      "range": "244 km WLTP",
+      "rangeValue": 244,
+      "accel": null,
+      "weightKg": 2713,
+      "trunk": 1410,
+      "trunkText": "1.410 L con tres filas",
+      "frunk": 0,
+      "frunkText": "Sin maletero delantero",
+      "seats": 8,
+      "seatsText": "6 de serie / hasta 8",
+      "dimensions": "5,370 × 1,928 × 1,900 m",
+      "charging": "80 kW CC / 11 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.km77.com/coches/mercedes/eqv/2024/estandar/estandar/eqv-extra-largo-150-kw-204-cv-60-kwh/datos"
+    },
+    {
+      "name": "300 Largo",
+      "price": "96.658 € (histórico)",
+      "priceValue": 96658,
+      "battery": "90 kWh útiles",
+      "batteryType": "NMC",
+      "power": "204 CV (150 kW)",
+      "range": "365 km WLTP",
+      "rangeValue": 365,
+      "accel": "12,1 s",
+      "weightKg": 2811,
+      "trunk": 1030,
+      "trunkText": "1.030 L con tres filas",
+      "frunk": 0,
+      "frunkText": "Sin maletero delantero",
+      "seats": 8,
+      "seatsText": "6 de serie / hasta 8",
+      "dimensions": "5,140 × 1,928 × 1,900 m",
+      "charging": "110 kW CC / 11 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.km77.com/coches/mercedes/eqv/2024/estandar/estandar/eqv-largo-150-kw-204-cv-90-kwh/datos"
+    },
+    {
+      "name": "300 Extralargo",
+      "price": "96.904 € (histórico)",
+      "priceValue": 96904,
+      "battery": "90 kWh útiles",
+      "batteryType": "NMC",
+      "power": "204 CV (150 kW)",
+      "range": "362 km WLTP",
+      "rangeValue": 362,
+      "accel": "12,1 s",
+      "weightKg": 2860,
+      "trunk": 1410,
+      "trunkText": "1.410 L con tres filas",
+      "frunk": 0,
+      "frunkText": "Sin maletero delantero",
+      "seats": 8,
+      "seatsText": "6 de serie / hasta 8",
+      "dimensions": "5,370 × 1,928 × 1,900 m",
+      "charging": "110 kW CC / 11 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.km77.com/coches/mercedes/eqv/2024/estandar/estandar/eqv-300-extralargo/datos"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Mercedes-Benz EQV — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Mercedes+eqv+el%C3%A9ctrico+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/mercedes-eqv/mercedes_eqv_01.webp"
+    }
+  ]
 }
 ];
