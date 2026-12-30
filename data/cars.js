@@ -65139,7 +65139,8 @@ const carsData = [
   },
   "dataStatus": {
     "checkedAt": "30/12/2026",
-    "status": "Gama española vigente; PVP de referencia sin descuentos."
+    "status": "Gama española vigente; PVP de referencia sin descuentos.",
+    "publicNote": "Carga rápida opcional en el acabado Comfort."
   },
   "sources": [
     "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-van.html",
@@ -65192,7 +65193,7 @@ const carsData = [
   "trunkText": "2,1–4,3 m³ (hasta 4,6 m³ con mampara abatible)",
   "cargoVolumeLitres": 4300,
   "payloadKgMax": 777,
-  "seats": 2,
+  "seats": 5,
   "seatsText": "2–5",
   "acceleration": "11,6–12,3 s",
   "dimensions": "4,488–4,910 × 1,860 × 1,854–1,864 m",
@@ -66582,7 +66583,8 @@ const carsData = [
   },
   "dataStatus": {
     "checkedAt": "30/12/2026",
-    "status": "Modelo descatalogado en abril de 2026."
+    "status": "Modelo descatalogado en abril de 2026.",
+    "publicNote": "Descatalogado en abril de 2026; puede quedar stock en concesionarios."
   },
   "sources": [
     "https://hondanews.eu/es/es/cars/media/pressreleases/442917/honda-anuncia-los-precios-de-sus-tres-nuevos-suv-electrificados",
@@ -66783,5 +66785,803 @@ const carsData = [
     }
   ],
   "galleryNote": "El equipamiento puede variar según el acabado."
+},
+{
+  "id": 277,
+  "brand": "BMW",
+  "model": "iX",
+  "slug": "bmw-ix",
+  "discontinued": true,
+  "type": "SUV grande",
+  "launchYear": 2021,
+  "seats": 5,
+  "seatsText": "5",
+  "priceMin": 87850,
+  "priceMax": 132500,
+  "priceText": "87.850–132.500 € (ref. PVP)",
+  "rangeText": "600–701 km WLTP",
+  "minRangeVal": 600,
+  "maxRangeVal": 701,
+  "batteryText": "94,8–109,1 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "408–659 CV (300–485 kW)",
+  "trunk": 500,
+  "trunkText": "500 L / 1.750 L con asientos abatidos",
+  "frunkText": "No dispone",
+  "weightKg": 2525,
+  "weightText": "2.525–2.655 kg (EU)",
+  "acceleration": "3,8–5,1 s",
+  "dimensions": "4,965 × 1,970 × 1,695 m",
+  "charging": "175–195 kW CC · 11/22 kW CA",
+  "description": "El BMW iX es el SUV eléctrico de gran tamaño de la marca alemana. La renovación de 2025 mejoró la eficiencia, la autonomía y las prestaciones de sus tres versiones con tracción total. La variante xDrive60 alcanza 701 km WLTP y el M70 xDrive ofrece 659 CV. BMW ha retirado los pedidos a fábrica; la disponibilidad depende del stock de cada concesionario.",
+  "highlights": [
+    "701 km WLTP en el xDrive60.",
+    "Tracción total en las tres versiones.",
+    "500 L de maletero y remolque de 2.500 kg con freno.",
+    "El M70 xDrive desarrolla 659 CV."
+  ],
+  "considerations": [
+    "Modelo retirado del configurador; disponibilidad según stock.",
+    "El cargador de corriente alterna de 22 kW es opcional en xDrive45 y xDrive60.",
+    "No dispone de maletero delantero."
+  ],
+  "idealFor": [
+    "Viajes por carretera",
+    "Familias",
+    "Remolque"
+  ],
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "BMW Group",
+  "brandInfo": {
+    "group": "BMW Group",
+    "relation": "Marca principal del grupo BMW",
+    "logo": "img/brands/bmw.svg",
+    "note": "BMW es un fabricante alemán de turismos y vehículos eléctricos."
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Arctic Race Blue",
+      "hex": "#41678F"
+    },
+    {
+      "name": "Dune Grey",
+      "hex": "#9E978A"
+    },
+    {
+      "name": "Carbon Black",
+      "hex": "#202431"
+    },
+    {
+      "name": "Frozen Deep Grey",
+      "hex": "#43474B"
+    },
+    {
+      "name": "Frozen Pure Grey",
+      "hex": "#858887"
+    },
+    {
+      "name": "Tanzanite Blue",
+      "hex": "#284365"
+    },
+    {
+      "name": "Space Silver",
+      "hex": "#BDC3C7"
+    },
+    {
+      "name": "Alpine White",
+      "hex": "#F2F1EE"
+    }
+  ],
+  "colorSources": [
+    "https://newsroom.bmwgroup.com/emea/es/el-nuevo-bmw-ix/",
+    "https://www.km77.com/coches/bmw/ix/2025/estandar/estandar/datos"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia de la última tarifa española, IVA incluido y sin descuentos ni ayudas. Disponibilidad sujeta a existencias.",
+    "source": "https://newsroom.bmwgroup.com/emea/es/precios-para-espana-nuevo-bmw-ix/"
+  },
+  "chargingInfo": {
+    "dcMax": "195 kW",
+    "acMax": "11/22 kW",
+    "fastChargeText": "10–80 % en 34–35 min",
+    "connector": "Tipo 2 / CCS2"
+  },
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Pedidos a fábrica retirados; stock sujeto a disponibilidad.",
+    "publicNote": "Precio de referencia; disponibilidad sujeta a existencias."
+  },
+  "buyerNote": "Precio de referencia; disponibilidad sujeta a existencias.",
+  "brandUrl": "https://www.bmw.es/content/bmw/marketES/bmw_es/es/coches-bmw/bmw-i/ix/caracteristicas.html",
+  "sources": [
+    "https://www.bmw.es/content/bmw/marketES/bmw_es/es/coches-bmw/bmw-i/ix/caracteristicas.html",
+    "https://newsroom.bmwgroup.com/emea/es/precios-para-espana-nuevo-bmw-ix/",
+    "https://www.km77.com/coches/bmw/ix/2025/estandar/estandar/informacion",
+    "https://www.bmwblog.com/2026/12/20/bmw-i4-removed-configurator-europe/",
+    "https://www.bmw.es/es/topics/accessories-services/service-workshop/servicios-exclusivos-garantia-bmw.html",
+    "https://newsroom.bmwgroup.com/global/the-new-bmw-ix---additional-media-assets/",
+    "https://newsroom.bmwgroup.com/emea/es/el-nuevo-bmw-ix/",
+    "https://ev-database.org/car/3109/BMW-iX-xDrive45",
+    "https://ev-database.org/car/3110/BMW-iX-xDrive60",
+    "https://www.km77.com/coches/bmw/ix/2025/estandar/estandar/ix-xdrive45/datos",
+    "https://www.km77.com/coches/bmw/ix/2025/estandar/estandar/ix-xdrive60/datos",
+    "https://www.km77.com/coches/bmw/ix/2025/estandar/estandar/ix-m70-xdrive/datos"
+  ],
+  "galleryNote": "Imágenes del xDrive60 de la gama renovada; color y acabado pueden variar.",
+  "technicalNotes": {
+    "price": "Última tarifa BMW España 2025, no se usa oferta de stock con descuento.",
+    "availability": "BMW mantiene página de modelos en stock; pedidos retirados, producción anunciada final 31/12/2026. No afirmar finalización antes de esa fecha.",
+    "range": "Autonomías máximas homologadas versión.",
+    "photos": "Galería BMW xDrive60 Barcelona de marzo 2025."
+  },
+  "trims": [
+    {
+      "name": "xDrive45",
+      "price": "87.850 € (ref.)",
+      "priceValue": 87850,
+      "battery": "94,8 kWh útiles",
+      "batteryType": "NMC",
+      "power": "408 CV (300 kW)",
+      "range": "602 km WLTP",
+      "rangeValue": 602,
+      "accel": "5,1 s",
+      "weightKg": 2525,
+      "weightText": "2.525 kg",
+      "trunk": 500,
+      "trunkText": "500 L",
+      "frunkText": "No dispone",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,965 × 1,970 × 1,695 m",
+      "charging": "175 kW CC / 11/22 (opc.) kW CA",
+      "traction": "Tracción integral",
+      "source": "https://www.km77.com/coches/bmw/ix/2025/estandar/estandar/ix-xdrive45/datos"
+    },
+    {
+      "name": "xDrive60",
+      "price": "105.850 € (ref.)",
+      "priceValue": 105850,
+      "battery": "109,1 kWh útiles",
+      "batteryType": "NMC",
+      "power": "544 CV (400 kW)",
+      "range": "701 km WLTP",
+      "rangeValue": 701,
+      "accel": "4,6 s",
+      "weightKg": 2580,
+      "weightText": "2.580 kg",
+      "trunk": 500,
+      "trunkText": "500 L",
+      "frunkText": "No dispone",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,965 × 1,970 × 1,695 m",
+      "charging": "195 kW CC / 11/22 (opc.) kW CA",
+      "traction": "Tracción integral",
+      "source": "https://www.km77.com/coches/bmw/ix/2025/estandar/estandar/ix-xdrive60/datos"
+    },
+    {
+      "name": "M70 xDrive",
+      "price": "132.500 € (ref.)",
+      "priceValue": 132500,
+      "battery": "108,9 kWh útiles",
+      "batteryType": "NMC",
+      "power": "659 CV (485 kW)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "accel": "3,8 s",
+      "weightKg": 2655,
+      "weightText": "2.655 kg",
+      "trunk": 500,
+      "trunkText": "500 L",
+      "frunkText": "No dispone",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,965 × 1,970 × 1,695 m",
+      "charging": "195 kW CC / 22 kW CA",
+      "traction": "Tracción integral",
+      "source": "https://www.km77.com/coches/bmw/ix/2025/estandar/estandar/ix-m70-xdrive/datos"
+    }
+  ],
+  "images": [
+    "img/cars/bmw-ix/bmw_ix_01.webp",
+    "img/cars/bmw-ix/bmw_ix_02.webp",
+    "img/cars/bmw-ix/bmw_ix_03.webp",
+    "img/cars/bmw-ix/bmw_ix_04.webp",
+    "img/cars/bmw-ix/bmw_ix_05.webp",
+    "img/cars/bmw-ix/bmw_ix_06.webp",
+    "img/cars/bmw-ix/bmw_ix_07.webp",
+    "img/cars/bmw-ix/bmw_ix_08.webp"
+  ],
+  "photoSources": [
+    "https://content.presspage.com/uploads/3228/17848d80-d9cc-4488-9bc4-c12004f7b0be/P90590006_highRes_the-new-ix-xdrive60-.jpg?10000",
+    "https://content.presspage.com/uploads/3228/555ba699-011a-4026-9c1f-6e60d7fee34a/P90590001_highRes_the-new-ix-xdrive60-.jpg?10000",
+    "https://content.presspage.com/uploads/3228/bd1f8b3a-6070-48ed-8bcc-58cbf08fe845/P90590024_highRes_the-new-ix-xdrive60-.jpg?10000",
+    "https://content.presspage.com/uploads/3228/07c86214-84fa-4580-ae36-4ac2d9c2c4cd/P90590040_highRes_the-new-ix-xdrive60-.jpg?10000",
+    "https://content.presspage.com/uploads/3228/6c211d79-5dda-48f7-825a-75b2c5aee94e/P90590038_highRes_the-new-ix-xdrive60-.jpg?10000",
+    "https://content.presspage.com/uploads/3228/c3d7ec31-20f9-4757-9128-ab6566a9bbd7/P90590039_highRes_the-new-ix-xdrive60-.jpg?10000",
+    "https://content.presspage.com/uploads/3228/e1b1f1f8-f328-4651-9792-4ddb9a080fa3/P90590036_highRes_the-new-ix-xdrive60-.jpg?10000",
+    "https://content.presspage.com/uploads/3228/79f1253c-c2c0-4a50-ba8a-081c6a2500b9/P90590056_highRes_the-new-ix-xdrive60-.jpg?10000"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/bmw-ix/bmw_ix_01.webp",
+      "author": "BMW AG",
+      "source": "https://content.presspage.com/uploads/3228/17848d80-d9cc-4488-9bc4-c12004f7b0be/P90590006_highRes_the-new-ix-xdrive60-.jpg?10000",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.bmwgroup.com/global/legal-notice/"
+    },
+    {
+      "path": "/img/cars/bmw-ix/bmw_ix_02.webp",
+      "author": "BMW AG",
+      "source": "https://content.presspage.com/uploads/3228/555ba699-011a-4026-9c1f-6e60d7fee34a/P90590001_highRes_the-new-ix-xdrive60-.jpg?10000",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.bmwgroup.com/global/legal-notice/"
+    },
+    {
+      "path": "/img/cars/bmw-ix/bmw_ix_03.webp",
+      "author": "BMW AG",
+      "source": "https://content.presspage.com/uploads/3228/bd1f8b3a-6070-48ed-8bcc-58cbf08fe845/P90590024_highRes_the-new-ix-xdrive60-.jpg?10000",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.bmwgroup.com/global/legal-notice/"
+    },
+    {
+      "path": "/img/cars/bmw-ix/bmw_ix_04.webp",
+      "author": "BMW AG",
+      "source": "https://content.presspage.com/uploads/3228/07c86214-84fa-4580-ae36-4ac2d9c2c4cd/P90590040_highRes_the-new-ix-xdrive60-.jpg?10000",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.bmwgroup.com/global/legal-notice/"
+    },
+    {
+      "path": "/img/cars/bmw-ix/bmw_ix_05.webp",
+      "author": "BMW AG",
+      "source": "https://content.presspage.com/uploads/3228/6c211d79-5dda-48f7-825a-75b2c5aee94e/P90590038_highRes_the-new-ix-xdrive60-.jpg?10000",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.bmwgroup.com/global/legal-notice/"
+    },
+    {
+      "path": "/img/cars/bmw-ix/bmw_ix_06.webp",
+      "author": "BMW AG",
+      "source": "https://content.presspage.com/uploads/3228/c3d7ec31-20f9-4757-9128-ab6566a9bbd7/P90590039_highRes_the-new-ix-xdrive60-.jpg?10000",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.bmwgroup.com/global/legal-notice/"
+    },
+    {
+      "path": "/img/cars/bmw-ix/bmw_ix_07.webp",
+      "author": "BMW AG",
+      "source": "https://content.presspage.com/uploads/3228/e1b1f1f8-f328-4651-9792-4ddb9a080fa3/P90590036_highRes_the-new-ix-xdrive60-.jpg?10000",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.bmwgroup.com/global/legal-notice/"
+    },
+    {
+      "path": "/img/cars/bmw-ix/bmw_ix_08.webp",
+      "author": "BMW AG",
+      "source": "https://content.presspage.com/uploads/3228/79f1253c-c2c0-4a50-ba8a-081c6a2500b9/P90590056_highRes_the-new-ix-xdrive60-.jpg?10000",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://newsroom.bmwgroup.com/global/legal-notice/"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=BMW+iX+2025+prueba",
+      "thumb": "img/cars/bmw-ix/bmw_ix_01.webp"
+    },
+    {
+      "title": "Electricos.eu en Instagram",
+      "url": "https://www.instagram.com/electricos.eu/"
+    },
+    {
+      "title": "Electricos.eu en TikTok",
+      "url": "https://www.tiktok.com/@electricoseu"
+    }
+  ]
+},
+{
+  "id": 278,
+  "brand": "Nissan",
+  "model": "Interstar-e Furgón",
+  "slug": "nissan-interstar-furgon-electrico",
+  "type": "Furgoneta de carga",
+  "launchYear": 2024,
+  "brandInfo": {
+    "logo": "img/brands/nissan-dark.svg",
+    "group": "Nissan Motor Corporation",
+    "relation": "Alianza Renault–Nissan–Mitsubishi",
+    "note": "Nissan es un fabricante japonés fundado en 1933, con sede en Yokohama."
+  },
+  "countryOrigin": "Japón",
+  "automotiveGroup": "Nissan Motor Corporation",
+  "priceMin": 50131,
+  "priceMax": 68390,
+  "priceText": "50.131–68.390 € (ref. PVP)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia para España, IVA y transporte incluidos, sin promociones, ayudas ni financiación.",
+    "source": "https://www.carwow.es/nissan/interstar-ev/caracteristicas-tecnicas"
+  },
+  "batteryText": "40 / 87 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "131–141 CV (96–104 kW)",
+  "frunkText": "No dispone",
+  "brandUrl": "https://www.nissan.es/vehiculos/nuevos-vehiculos/interstar.html",
+  "warranty": {
+    "vehicle": "5 años / 160.000 km",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Gama española vigente; PVP de referencia sin descuentos.",
+    "publicNote": "La versión de 4 t es N2; comprueba el permiso de conducción aplicable."
+  },
+  "sources": [
+    "https://www.nissan.es/vehiculos/nuevos-vehiculos/interstar.html",
+    "https://www.nissan.es/vehiculos/nuevos-vehiculos/interstar/comparar-motorizaciones.html",
+    "https://www.nissan.es/vehiculos/nuevos-vehiculos/interstar/dimensiones.html",
+    "https://www.nissan.es/vehiculos/nuevos-vehiculos/interstar/motores.html",
+    "https://www.carwow.es/nissan/interstar-ev/caracteristicas-tecnicas",
+    "https://www.carwow.es/nissan/interstar-ev/colores",
+    "https://www.gruporofer.com/vehiculos-comerciales/nissan/interstar-electrico/furgon-4-puertas/2024/",
+    "https://www.grupodimolk.com/vehiculos-comerciales/nissan/interstar-electrico/furgon-4-puertas/2024/",
+    "https://www-europe.nissan-cdn.net/content/dam/Nissan/ch/Pricelists-and-Brochures/NewInterstar/nouveau-interstar-listedeprix.pdf",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/master/iv/337599/",
+    "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/interstar/nda-ndb-ndc/339394/",
+    "https://www.carwow.es/nissan/interstar-ev/ofertas",
+    "https://spain.nissannews.com/es-ES/releases/el-furgon-para-negocios-atrevidos-el-nuevo-interstar-ya-disponible-en-los-concesionarios"
+  ],
+  "colorSources": [
+    "https://www.carwow.es/nissan/interstar-ev/colores"
+  ],
+  "colors": [
+    {
+      "name": "Azul Agave",
+      "hex": "#456677"
+    },
+    {
+      "name": "Blanco Mineral",
+      "hex": "#F3F4EF"
+    },
+    {
+      "name": "Gris Urbano",
+      "hex": "#878C8E"
+    },
+    {
+      "name": "Rojo Escarlata",
+      "hex": "#AA2027"
+    },
+    {
+      "name": "Gris Azulado",
+      "hex": "#7F919E"
+    },
+    {
+      "name": "Gris Cometa",
+      "hex": "#B4B5B7"
+    },
+    {
+      "name": "Negro Ébano",
+      "hex": "#181A1B"
+    }
+  ],
+  "rangeText": "180–460 km (WLTP; 460 km en N2)",
+  "minRangeVal": 180,
+  "maxRangeVal": 460,
+  "trunk": 13000,
+  "trunkText": "10,8 / 13,0 m³",
+  "cargoVolumeLitres": 13000,
+  "payloadKgMax": 1694,
+  "seats": 3,
+  "seatsText": "3",
+  "acceleration": "No publicada",
+  "dimensions": "5,685–6,315 × 2,080 × 2,498 m",
+  "charging": "50/130 kW CC · 7,4/22 kW CA",
+  "weightKg": 2106,
+  "weightText": "2.106–2.386 kg (peso en vacío, ref.)",
+  "description": "La Nissan Interstar-e es la furgoneta eléctrica de gran tamaño de Nissan, fabricada en Batilly (Francia). Su gama de furgones cerrados en España ofrece dos longitudes, dos baterías y versiones con masa máxima autorizada de 3,5 o 4 toneladas. La batería de 40 kWh está orientada al reparto urbano; la de 87 kWh facilita los trayectos más largos.",
+  "highlights": [
+    "Dos longitudes: L2H2 de 10,8 m³ y L3H2 de 13,0 m³.",
+    "Con la batería de 87 kWh, carga rápida de 130 kW y carga en alterna de 22 kW.",
+    "Hasta 1.694 kg de carga útil en la variante L2H2 de 4 t, según ficha de dimensiones.",
+    "Habitáculo para tres ocupantes y puerta lateral corredera."
+  ],
+  "considerations": [
+    "La batería de 40 kWh tiene una autonomía y una capacidad de recarga notablemente menores.",
+    "La versión de 4 toneladas pertenece a la categoría N2; comprueba el permiso y las condiciones de uso que correspondan.",
+    "La autonomía y la carga útil varían con la configuración, los accesorios y la carga."
+  ],
+  "idealFor": [
+    "Logística y reparto",
+    "Servicios profesionales",
+    "Flotas"
+  ],
+  "chargingInfo": {
+    "dcMax": "50 / 130 kW",
+    "acMax": "7,4 / 22 kW",
+    "fastChargeText": "87 kWh: recupera 252 km en 30 min (dato de Nissan).",
+    "connector": "Tipo 2 / CCS2"
+  },
+  "buyerNote": "La versión de 4 t es N2; comprueba el permiso de conducción aplicable.",
+  "technicalNotes": {
+    "prices": "Carwow/JATO España 10 furgones cerrados, IVA y transporte. Grupo Rofer y Dimolk confirman PVP base 50.130 € (diferencia de redondeo de 1 €). Excluidas variantes acristaladas, chasis y plataforma.",
+    "range": "Carwow registra 180 km 40 kWh; 400 km 87 kWh 3,5 t; Acenta 4 t 460 km y N-Connecta 4 t 400 km. Nissan España reserva la cifra de 460 km para N2 y la de 200 km para N2 3,8 t (no ofertada en esta gama); no se confunden con WLTP N1. Datos de autonomía JATO para las variantes, contrastar homologación exacta al comprar.",
+    "battery": "Nissan Suiza declara capacidad neta 40/87 kWh; ADAC identifica química NMC en las dos baterías. Carga AC según Nissan España, no la variante alemana de 11 kW.",
+    "power": "Nissan España ficha de lanzamiento 96/105 kW; PVP y fichas MY26 JATO y Grupo Rofer 96/104 kW (131/141 CV), se usa gama comercial española actual. Par de 300 Nm según fabricante.",
+    "weight": "JATO y concesionario indican peso en vacío 2106–2386 kg; la ficha detallada solo permite asignar 2106 a Acenta L2H2/40 y 2303 a N-Connecta L2H2/87/3,5 t. Otras variantes no confirmadas.",
+    "cargo": "Nissan España detalla 10,8 y 13 m³; máximos de carga útil por carrocería y batería en tabla detallada: 1394/1197/1694 kg L2; 1313/1116/1614 kg L3. La cabecera de la web anuncia 1625 kg, se prioriza el dato específico.",
+    "warranty": "5 años/160.000 km + batería 8 años/160.000 km por debajo del 70% de salud, Nissan España."
+  },
+  "trims": [
+    {
+      "name": "Acenta L2H2 · 3,5 t · 40 kWh",
+      "price": "50.131 € (ref.)",
+      "priceValue": 50131,
+      "battery": "40 kWh útiles",
+      "batteryType": "NMC",
+      "power": "131 CV (96 kW)",
+      "range": "180 km WLTP",
+      "rangeValue": 180,
+      "accel": "No publicada",
+      "weightKg": 2106,
+      "weightText": "2.106 kg (ref.)",
+      "trunk": 10800,
+      "trunkText": "10,8 m³",
+      "frunkText": "No dispone",
+      "seats": 3,
+      "seatsText": "3",
+      "dimensions": "5,685 × 2,080 × 2,498 m",
+      "charging": "50 kW CC / 7,4 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/nissan/interstar-ev/caracteristicas-tecnicas",
+      "cargoVolumeLitres": 10800,
+      "payloadKgMax": 1394,
+      "mmaKg": 3500,
+      "grossVehicleWeightKg": 3500,
+      "payloadKg": 1394
+    },
+    {
+      "name": "Acenta L3H2 · 3,5 t · 40 kWh",
+      "price": "50.820 € (ref.)",
+      "priceValue": 50820,
+      "battery": "40 kWh útiles",
+      "batteryType": "NMC",
+      "power": "131 CV (96 kW)",
+      "range": "180 km WLTP",
+      "rangeValue": 180,
+      "accel": "No publicada",
+      "weightKg": null,
+      "weightText": "No confirmado",
+      "trunk": 13000,
+      "trunkText": "13,0 m³",
+      "frunkText": "No dispone",
+      "seats": 3,
+      "seatsText": "3",
+      "dimensions": "6,315 × 2,080 × 2,498 m",
+      "charging": "50 kW CC / 7,4 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/nissan/interstar-ev/caracteristicas-tecnicas",
+      "cargoVolumeLitres": 13000,
+      "payloadKgMax": 1313,
+      "mmaKg": 3500,
+      "grossVehicleWeightKg": 3500,
+      "payloadKg": 1313
+    },
+    {
+      "name": "Acenta L2H2 · 3,5 t · 87 kWh",
+      "price": "64.675 € (ref.)",
+      "priceValue": 64675,
+      "battery": "87 kWh útiles",
+      "batteryType": "NMC",
+      "power": "141 CV (104 kW)",
+      "range": "400 km WLTP",
+      "rangeValue": 400,
+      "accel": "No publicada",
+      "weightKg": null,
+      "weightText": "No confirmado",
+      "trunk": 10800,
+      "trunkText": "10,8 m³",
+      "frunkText": "No dispone",
+      "seats": 3,
+      "seatsText": "3",
+      "dimensions": "5,685 × 2,080 × 2,498 m",
+      "charging": "130 kW CC / 22 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/nissan/interstar-ev/caracteristicas-tecnicas",
+      "cargoVolumeLitres": 10800,
+      "payloadKgMax": 1197,
+      "mmaKg": 3500,
+      "grossVehicleWeightKg": 3500,
+      "payloadKg": 1197
+    },
+    {
+      "name": "Acenta L2H2 · 4 t · 87 kWh",
+      "price": "65.280 € (ref.)",
+      "priceValue": 65280,
+      "battery": "87 kWh útiles",
+      "batteryType": "NMC",
+      "power": "141 CV (104 kW)",
+      "range": "460 km (N2, ref.)",
+      "rangeValue": 460,
+      "accel": "No publicada",
+      "weightKg": null,
+      "weightText": "No confirmado",
+      "trunk": 10800,
+      "trunkText": "10,8 m³",
+      "frunkText": "No dispone",
+      "seats": 3,
+      "seatsText": "3",
+      "dimensions": "5,685 × 2,080 × 2,498 m",
+      "charging": "130 kW CC / 22 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/nissan/interstar-ev/caracteristicas-tecnicas",
+      "cargoVolumeLitres": 10800,
+      "payloadKgMax": 1694,
+      "mmaKg": 4000,
+      "grossVehicleWeightKg": 4000,
+      "payloadKg": 1694
+    },
+    {
+      "name": "Acenta L3H2 · 3,5 t · 87 kWh",
+      "price": "65.365 € (ref.)",
+      "priceValue": 65365,
+      "battery": "87 kWh útiles",
+      "batteryType": "NMC",
+      "power": "141 CV (104 kW)",
+      "range": "400 km WLTP",
+      "rangeValue": 400,
+      "accel": "No publicada",
+      "weightKg": null,
+      "weightText": "No confirmado",
+      "trunk": 13000,
+      "trunkText": "13,0 m³",
+      "frunkText": "No dispone",
+      "seats": 3,
+      "seatsText": "3",
+      "dimensions": "6,315 × 2,080 × 2,498 m",
+      "charging": "130 kW CC / 22 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/nissan/interstar-ev/caracteristicas-tecnicas",
+      "cargoVolumeLitres": 13000,
+      "payloadKgMax": 1116,
+      "mmaKg": 3500,
+      "grossVehicleWeightKg": 3500,
+      "payloadKg": 1116
+    },
+    {
+      "name": "Acenta L3H2 · 4 t · 87 kWh",
+      "price": "65.970 € (ref.)",
+      "priceValue": 65970,
+      "battery": "87 kWh útiles",
+      "batteryType": "NMC",
+      "power": "141 CV (104 kW)",
+      "range": "460 km (N2, ref.)",
+      "rangeValue": 460,
+      "accel": "No publicada",
+      "weightKg": null,
+      "weightText": "No confirmado",
+      "trunk": 13000,
+      "trunkText": "13,0 m³",
+      "frunkText": "No dispone",
+      "seats": 3,
+      "seatsText": "3",
+      "dimensions": "6,315 × 2,080 × 2,498 m",
+      "charging": "130 kW CC / 22 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/nissan/interstar-ev/caracteristicas-tecnicas",
+      "cargoVolumeLitres": 13000,
+      "payloadKgMax": 1614,
+      "mmaKg": 4000,
+      "grossVehicleWeightKg": 4000,
+      "payloadKg": 1614
+    },
+    {
+      "name": "N-Connecta L2H2 · 3,5 t · 87 kWh",
+      "price": "67.095 € (ref.)",
+      "priceValue": 67095,
+      "battery": "87 kWh útiles",
+      "batteryType": "NMC",
+      "power": "141 CV (104 kW)",
+      "range": "400 km WLTP",
+      "rangeValue": 400,
+      "accel": "No publicada",
+      "weightKg": 2303,
+      "weightText": "2.303 kg (ref.)",
+      "trunk": 10800,
+      "trunkText": "10,8 m³",
+      "frunkText": "No dispone",
+      "seats": 3,
+      "seatsText": "3",
+      "dimensions": "5,685 × 2,080 × 2,498 m",
+      "charging": "130 kW CC / 22 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/nissan/interstar-ev/caracteristicas-tecnicas",
+      "cargoVolumeLitres": 10800,
+      "payloadKgMax": 1197,
+      "mmaKg": 3500,
+      "grossVehicleWeightKg": 3500,
+      "payloadKg": 1197
+    },
+    {
+      "name": "N-Connecta L2H2 · 4 t · 87 kWh",
+      "price": "67.700 € (ref.)",
+      "priceValue": 67700,
+      "battery": "87 kWh útiles",
+      "batteryType": "NMC",
+      "power": "141 CV (104 kW)",
+      "range": "400 km (N2, ref.)",
+      "rangeValue": 400,
+      "accel": "No publicada",
+      "weightKg": null,
+      "weightText": "No confirmado",
+      "trunk": 10800,
+      "trunkText": "10,8 m³",
+      "frunkText": "No dispone",
+      "seats": 3,
+      "seatsText": "3",
+      "dimensions": "5,685 × 2,080 × 2,498 m",
+      "charging": "130 kW CC / 22 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/nissan/interstar-ev/caracteristicas-tecnicas",
+      "cargoVolumeLitres": 10800,
+      "payloadKgMax": 1694,
+      "mmaKg": 4000,
+      "grossVehicleWeightKg": 4000,
+      "payloadKg": 1694
+    },
+    {
+      "name": "N-Connecta L3H2 · 3,5 t · 87 kWh",
+      "price": "67.785 € (ref.)",
+      "priceValue": 67785,
+      "battery": "87 kWh útiles",
+      "batteryType": "NMC",
+      "power": "141 CV (104 kW)",
+      "range": "400 km WLTP",
+      "rangeValue": 400,
+      "accel": "No publicada",
+      "weightKg": null,
+      "weightText": "No confirmado",
+      "trunk": 13000,
+      "trunkText": "13,0 m³",
+      "frunkText": "No dispone",
+      "seats": 3,
+      "seatsText": "3",
+      "dimensions": "6,315 × 2,080 × 2,498 m",
+      "charging": "130 kW CC / 22 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/nissan/interstar-ev/caracteristicas-tecnicas",
+      "cargoVolumeLitres": 13000,
+      "payloadKgMax": 1116,
+      "mmaKg": 3500,
+      "grossVehicleWeightKg": 3500,
+      "payloadKg": 1116
+    },
+    {
+      "name": "N-Connecta L3H2 · 4 t · 87 kWh",
+      "price": "68.390 € (ref.)",
+      "priceValue": 68390,
+      "battery": "87 kWh útiles",
+      "batteryType": "NMC",
+      "power": "141 CV (104 kW)",
+      "range": "400 km (N2, ref.)",
+      "rangeValue": 400,
+      "accel": "No publicada",
+      "weightKg": null,
+      "weightText": "No confirmado",
+      "trunk": 13000,
+      "trunkText": "13,0 m³",
+      "frunkText": "No dispone",
+      "seats": 3,
+      "seatsText": "3",
+      "dimensions": "6,315 × 2,080 × 2,498 m",
+      "charging": "130 kW CC / 22 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.carwow.es/nissan/interstar-ev/caracteristicas-tecnicas",
+      "cargoVolumeLitres": 13000,
+      "payloadKgMax": 1614,
+      "mmaKg": 4000,
+      "grossVehicleWeightKg": 4000,
+      "payloadKg": 1614
+    }
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Nissan+Interstar-e+furgon+electrico+prueba",
+      "thumb": "img/cars/nissan-interstar-furgon-electrico/nissan_interstar_furgon_01.webp"
+    },
+    {
+      "title": "Electricos.eu en Instagram",
+      "url": "https://www.instagram.com/electricos.eu/"
+    },
+    {
+      "title": "Electricos.eu en TikTok",
+      "url": "https://www.tiktok.com/@electricoseu"
+    }
+  ],
+  "images": [
+    "img/cars/nissan-interstar-furgon-electrico/nissan_interstar_furgon_01.webp",
+    "img/cars/nissan-interstar-furgon-electrico/nissan_interstar_furgon_02.webp",
+    "img/cars/nissan-interstar-furgon-electrico/nissan_interstar_furgon_03.webp",
+    "img/cars/nissan-interstar-furgon-electrico/nissan_interstar_furgon_04.webp",
+    "img/cars/nissan-interstar-furgon-electrico/nissan_interstar_furgon_05.webp",
+    "img/cars/nissan-interstar-furgon-electrico/nissan_interstar_furgon_06.webp",
+    "img/cars/nissan-interstar-furgon-electrico/nissan_interstar_furgon_07.webp",
+    "img/cars/nissan-interstar-furgon-electrico/nissan_interstar_furgon_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/nissan-interstar-furgon-electrico/nissan_interstar_furgon_01.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-b7dabaebf51ce16e3620250cf400f72a",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    },
+    {
+      "path": "/img/cars/nissan-interstar-furgon-electrico/nissan_interstar_furgon_02.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-10a978635bbd32d6396aabdc02182cce",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    },
+    {
+      "path": "/img/cars/nissan-interstar-furgon-electrico/nissan_interstar_furgon_03.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-b7dabaebf51ce16e3620250cf4015b48",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    },
+    {
+      "path": "/img/cars/nissan-interstar-furgon-electrico/nissan_interstar_furgon_04.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-10a978635bbd32d6396aabdc02189201",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    },
+    {
+      "path": "/img/cars/nissan-interstar-furgon-electrico/nissan_interstar_furgon_05.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-10a978635bbd32d6396aabdc021827f5",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    },
+    {
+      "path": "/img/cars/nissan-interstar-furgon-electrico/nissan_interstar_furgon_06.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-10a978635bbd32d6396aabdc0218356f",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    },
+    {
+      "path": "/img/cars/nissan-interstar-furgon-electrico/nissan_interstar_furgon_07.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-10a978635bbd32d6396aabdc02180ba3",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    },
+    {
+      "path": "/img/cars/nissan-interstar-furgon-electrico/nissan_interstar_furgon_08.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-10a978635bbd32d6396aabdc02179474",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    }
+  ],
+  "photoSources": [
+    "https://germany.nissannews.com/de-DE/photos/photo-b7dabaebf51ce16e3620250cf400f72a",
+    "https://germany.nissannews.com/de-DE/photos/photo-10a978635bbd32d6396aabdc02182cce",
+    "https://germany.nissannews.com/de-DE/photos/photo-b7dabaebf51ce16e3620250cf4015b48",
+    "https://germany.nissannews.com/de-DE/photos/photo-10a978635bbd32d6396aabdc02189201",
+    "https://germany.nissannews.com/de-DE/photos/photo-10a978635bbd32d6396aabdc021827f5",
+    "https://germany.nissannews.com/de-DE/photos/photo-10a978635bbd32d6396aabdc0218356f",
+    "https://germany.nissannews.com/de-DE/photos/photo-10a978635bbd32d6396aabdc02180ba3",
+    "https://germany.nissannews.com/de-DE/photos/photo-10a978635bbd32d6396aabdc02179474"
+  ],
+  "galleryNote": "Imágenes de las versiones furgón eléctrico; el tamaño puede variar según la versión."
 }
 ];
