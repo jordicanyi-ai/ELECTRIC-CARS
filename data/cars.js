@@ -69200,5 +69200,1106 @@ const carsData = [
       "thumb": "img/cars/renault-zoe/renault_zoe_01.webp"
     }
   ]
+},
+{
+  "id": 285,
+  "brand": "Audi",
+  "model": "Q8 e-tron",
+  "brandSlug": "audi",
+  "slug": "audi-q8-e-tron",
+  "type": "SUV grande",
+  "launchYear": 2023,
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Volkswagen Group",
+  "brandInfo": {
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Audi es un fabricante alemán del Grupo Volkswagen.",
+    "logo": "img/brands/audi.svg"
+  },
+  "priceMin": 87310,
+  "priceMax": 103010,
+  "priceText": "87.310–103.010 € (PVP histórico)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Última tarifa de referencia en España (11/2024), IVA incluido, antes de ayudas; modelo descatalogado.",
+    "source": "https://www.km77.com/coches/audi/q8/2023/estandar/e-tron/q8-50-e-tron/datos"
+  },
+  "minRangeVal": 487,
+  "maxRangeVal": 576,
+  "rangeText": "487–576 km WLTP",
+  "batteryText": "89–106 kWh útiles (95–114 brutos)",
+  "batteryType": "NMC (50) / NCA (55)",
+  "powerText": "340–408 CV (250–300 kW)",
+  "trunk": 569,
+  "trunkText": "569 L / 1637 L con asientos abatidos",
+  "frunk": 62,
+  "frunkText": "62 L",
+  "seats": 5,
+  "seatsText": "5",
+  "acceleration": "5,6–6,0 s",
+  "dimensions": "4,915 × 1,937 × 1,633 m",
+  "charging": "150–170 kW CC · 11 kW CA (22 opcional)",
+  "weightKg": 2510,
+  "weightText": "2.510 kg sin conductor",
+  "description": "El Audi Q8 e-tron fue el SUV eléctrico de gran tamaño de la marca entre 2023 y 2025. La gama española se ofreció con dos motorizaciones quattro y baterías de 89 y 106 kWh útiles. La suspensión neumática y el amplio habitáculo favorecen la comodidad en carretera.",
+  "highlights": [
+    "487–576 km WLTP según versión.",
+    "Tracción integral quattro y suspensión neumática.",
+    "Maletero de 569 litros y 62 litros adicionales delante.",
+    "Carga rápida de 170 kW en el 55."
+  ],
+  "considerations": [
+    "Longitud de casi cinco metros y peso elevado.",
+    "Modelo descatalogado; consultar disponibilidad de stock o vehículo usado."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Conducción en carretera",
+    "Uso familiar"
+  ],
+  "chargingInfo": {
+    "dcMax": "150–170 kW",
+    "acMax": "11 kW (22 kW opcional)",
+    "fastChargeText": "28–31 min del 10 al 80 %",
+    "connector": "Tipo 2 / CCS2"
+  },
+  "warranty": {
+    "vehicle": "3 años (desde matriculación)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Gris Magnet",
+      "hex": "#555759"
+    },
+    {
+      "name": "Negro Mythos metalizado",
+      "hex": "#232323"
+    },
+    {
+      "name": "Marrón Madeira metalizado",
+      "hex": "#51423e"
+    },
+    {
+      "name": "Gris Chronos metalizado",
+      "hex": "#646b68"
+    },
+    {
+      "name": "Azul Ultra metalizado",
+      "hex": "#2949ae"
+    }
+  ],
+  "colorSources": [
+    "https://www.km77.com/coches/audi/q8/2023/estandar/e-tron/q8-50-e-tron/datos/equipamiento",
+    "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069"
+  ],
+  "brandUrl": "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069",
+  "discontinued": true,
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Descatalogado",
+    "publicNote": "Modelo descatalogado. Tarifa histórica de noviembre de 2024."
+  },
+  "buyerNote": "Modelo descatalogado. Tarifa histórica de noviembre de 2024.",
+  "galleryNote": "Fotografías oficiales de Audi del modelo 2023–2025.",
+  "sources": [
+    "https://www.km77.com/coches/audi/q8/2023/estandar/e-tron/q8-50-e-tron/datos",
+    "https://www.km77.com/coches/audi/q8/2023/estandar/e-tron/q8-50-e-tron-s-line/datos",
+    "https://www.km77.com/coches/audi/q8/2023/estandar/e-tron/q8-55-e-tron-advanced/datos",
+    "https://www.km77.com/coches/audi/q8/2023/estandar/e-tron/q8-55-e-tron-s-line/datos",
+    "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069/the-facts-15071",
+    "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069/more-battery-capacity-and-higher-charging-power-battery-15072",
+    "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069/increased-efficiency-and-range-sharpened-design-the-new-audi-q8-e-tron-15070",
+    "https://www.audi.es/es/servicios-cliente/garantias/",
+    "https://autonomiacocheselectricos.es/matriculaciones/audi/q8-e-tron/2025/",
+    "https://observatorio.electrips.es/modelo/audi--q8-e-tron",
+    "https://emea-dam.audi.com/adobe/assets/urn%3Aaaid%3Aaem%3Ae82f145e-7f3e-4e8b-b9bf-482b11f03d9b/original/as/audi-quarterly-update-q4-2024.pdf#page=24",
+    "https://ev-database.org/car/1769/Audi-Q8-SUV-e-tron-50-quattro",
+    "https://ev-database.org/car/1770/Audi-Q8-SUV-e-tron-55-quattro",
+    "https://ev-database.org/car/1773/Audi-SQ8-SUV-e-tron",
+    "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069/improved-efficiency-longer-range-drive-system-15073"
+  ],
+  "technicalNotes": {
+    "price": "Tarifa española 11/2024 sin descuento (IVA 21%); producción terminada febrero 2025.",
+    "range": "Valores de fichas españolas por acabado de km77; no se mezclan máximos internacionales.",
+    "weight": "Peso en vacío sin conductor según ficha técnica Audi; km77 incluye 75 kg de conductor.",
+    "photos": "Ocho fotografías oficiales individuales; derechos de uso editorial confirmados por ficha de imagen."
+  },
+  "images": [
+    "img/cars/audi-q8-e-tron/audi_q8_e_tron_01.webp",
+    "img/cars/audi-q8-e-tron/audi_q8_e_tron_02.webp",
+    "img/cars/audi-q8-e-tron/audi_q8_e_tron_03.webp",
+    "img/cars/audi-q8-e-tron/audi_q8_e_tron_04.webp",
+    "img/cars/audi-q8-e-tron/audi_q8_e_tron_05.webp",
+    "img/cars/audi-q8-e-tron/audi_q8_e_tron_06.webp",
+    "img/cars/audi-q8-e-tron/audi_q8_e_tron_07.webp",
+    "img/cars/audi-q8-e-tron/audi_q8_e_tron_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/audi-q8-e-tron/audi_q8_e_tron_01.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-113414",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-113414",
+      "note": "Tres cuartos delantero."
+    },
+    {
+      "path": "/img/cars/audi-q8-e-tron/audi_q8_e_tron_02.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-113417",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-113417",
+      "note": "Perfil."
+    },
+    {
+      "path": "/img/cars/audi-q8-e-tron/audi_q8_e_tron_03.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-113432",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-113432",
+      "note": "Tres cuartos trasero."
+    },
+    {
+      "path": "/img/cars/audi-q8-e-tron/audi_q8_e_tron_04.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-113399",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-113399",
+      "note": "Salpicadero."
+    },
+    {
+      "path": "/img/cars/audi-q8-e-tron/audi_q8_e_tron_05.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-113396",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-113396",
+      "note": "Asientos delanteros."
+    },
+    {
+      "path": "/img/cars/audi-q8-e-tron/audi_q8_e_tron_06.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-113401",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-113401",
+      "note": "Consola central."
+    },
+    {
+      "path": "/img/cars/audi-q8-e-tron/audi_q8_e_tron_07.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-114176",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-114176",
+      "note": "Exterior en carretera."
+    },
+    {
+      "path": "/img/cars/audi-q8-e-tron/audi_q8_e_tron_08.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-113435",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-113435",
+      "note": "Vista delantera en movimiento."
+    }
+  ],
+  "photoSources": [
+    "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-113414",
+    "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-113417",
+    "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-113432",
+    "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-113399",
+    "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-113396",
+    "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-113401",
+    "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-114176",
+    "https://www.audi.com/en/images/detail/audi-q8-55-e-tron-quattro-until-2025-113435"
+  ],
+  "trims": [
+    {
+      "name": "50 Advanced quattro",
+      "price": "87.310 € (histórico)",
+      "priceValue": 87310,
+      "battery": "89 kWh útiles (95 brutos)",
+      "batteryType": "NMC",
+      "power": "340 CV (250 kW)",
+      "range": "487 km WLTP",
+      "rangeValue": 487,
+      "accel": "6,0 s",
+      "weightKg": 2510,
+      "weightText": "2.510 kg sin conductor",
+      "trunk": 569,
+      "trunkText": "569 L",
+      "frunkText": "62 L",
+      "traction": "Tracción integral quattro",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,915 × 1,937 × 1,633 m",
+      "charging": "150 kW CC / 11 kW CA (22 opcional); 28 min 10–80 %",
+      "source": "https://www.km77.com/coches/audi/q8/2023/estandar/e-tron/q8-50-e-tron/datos"
+    },
+    {
+      "name": "50 S line quattro",
+      "price": "92.810 € (histórico)",
+      "priceValue": 92810,
+      "battery": "89 kWh útiles (95 brutos)",
+      "batteryType": "NMC",
+      "power": "340 CV (250 kW)",
+      "range": "487 km WLTP",
+      "rangeValue": 487,
+      "accel": "6,0 s",
+      "weightKg": 2510,
+      "weightText": "2.510 kg sin conductor",
+      "trunk": 569,
+      "trunkText": "569 L",
+      "frunkText": "62 L",
+      "traction": "Tracción integral quattro",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,915 × 1,937 × 1,633 m",
+      "charging": "150 kW CC / 11 kW CA (22 opcional); 28 min 10–80 %",
+      "source": "https://www.km77.com/coches/audi/q8/2023/estandar/e-tron/q8-50-e-tron-s-line/datos"
+    },
+    {
+      "name": "55 Advanced quattro",
+      "price": "97.510 € (histórico)",
+      "priceValue": 97510,
+      "battery": "106 kWh útiles (114 brutos)",
+      "batteryType": "NCA",
+      "power": "408 CV (300 kW)",
+      "range": "576 km WLTP",
+      "rangeValue": 576,
+      "accel": "5,6 s",
+      "weightKg": 2510,
+      "weightText": "2.510 kg sin conductor",
+      "trunk": 569,
+      "trunkText": "569 L",
+      "frunkText": "62 L",
+      "traction": "Tracción integral quattro",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,915 × 1,937 × 1,633 m",
+      "charging": "170 kW CC / 11 kW CA (22 opcional); 31 min 10–80 %",
+      "source": "https://www.km77.com/coches/audi/q8/2023/estandar/e-tron/q8-55-e-tron-advanced/datos"
+    },
+    {
+      "name": "55 S line quattro",
+      "price": "103.010 € (histórico)",
+      "priceValue": 103010,
+      "battery": "106 kWh útiles (114 brutos)",
+      "batteryType": "NCA",
+      "power": "408 CV (300 kW)",
+      "range": "576 km WLTP",
+      "rangeValue": 576,
+      "accel": "5,6 s",
+      "weightKg": 2510,
+      "weightText": "2.510 kg sin conductor",
+      "trunk": 569,
+      "trunkText": "569 L",
+      "frunkText": "62 L",
+      "traction": "Tracción integral quattro",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,915 × 1,937 × 1,633 m",
+      "charging": "170 kW CC / 11 kW CA (22 opcional); 31 min 10–80 %",
+      "source": "https://www.km77.com/coches/audi/q8/2023/estandar/e-tron/q8-55-e-tron-s-line/datos"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Audi Q8 e-tron — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Audi+q8-e-tron+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/audi-q8-e-tron/audi_q8_e_tron_01.webp"
+    }
+  ]
+},
+{
+  "id": 286,
+  "brand": "Audi",
+  "model": "Q8 Sportback e-tron",
+  "brandSlug": "audi",
+  "slug": "audi-q8-sportback-e-tron",
+  "type": "SUV grande",
+  "launchYear": 2023,
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Volkswagen Group",
+  "brandInfo": {
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Audi es un fabricante alemán del Grupo Volkswagen.",
+    "logo": "img/brands/audi.svg"
+  },
+  "priceMin": 89810,
+  "priceMax": 105510,
+  "priceText": "89.810–105.510 € (PVP histórico)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Última tarifa de referencia en España (11/2024), IVA incluido, antes de ayudas; modelo descatalogado.",
+    "source": "https://www.km77.com/coches/audi/q8/2023/sportback/e-tron/q8-sportback-50-e-tron/datos"
+  },
+  "minRangeVal": 501,
+  "maxRangeVal": 595,
+  "rangeText": "501–595 km WLTP",
+  "batteryText": "89–106 kWh útiles (95–114 brutos)",
+  "batteryType": "NMC (50) / NCA (55)",
+  "powerText": "340–408 CV (250–300 kW)",
+  "trunk": 528,
+  "trunkText": "528 L / 1567 L con asientos abatidos",
+  "frunk": 62,
+  "frunkText": "62 L",
+  "seats": 5,
+  "seatsText": "5",
+  "acceleration": "5,6–6,0 s",
+  "dimensions": "4,915 × 1,937 × 1,619 m",
+  "charging": "150–170 kW CC · 11 kW CA (22 opcional)",
+  "weightKg": 2510,
+  "weightText": "2.510 kg sin conductor",
+  "description": "El Audi Q8 Sportback e-tron fue el SUV eléctrico de gran tamaño de la marca entre 2023 y 2025. La gama española se ofreció con dos motorizaciones quattro y baterías de 89 y 106 kWh útiles. La suspensión neumática y el amplio habitáculo favorecen la comodidad en carretera. Su carrocería de silueta cupé mejora la aerodinámica respecto al SUV convencional.",
+  "highlights": [
+    "501–595 km WLTP según versión.",
+    "Tracción integral quattro y suspensión neumática.",
+    "Maletero de 528 litros y 62 litros adicionales delante.",
+    "Carga rápida de 170 kW en el 55."
+  ],
+  "considerations": [
+    "Menor capacidad de maletero que el Q8 e-tron SUV.",
+    "Longitud de casi cinco metros y peso elevado.",
+    "Modelo descatalogado; consultar disponibilidad de stock o vehículo usado."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Conducción en carretera",
+    "Uso familiar"
+  ],
+  "chargingInfo": {
+    "dcMax": "150–170 kW",
+    "acMax": "11 kW (22 kW opcional)",
+    "fastChargeText": "28–31 min del 10 al 80 %",
+    "connector": "Tipo 2 / CCS2"
+  },
+  "warranty": {
+    "vehicle": "3 años (desde matriculación)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Gris Magnet",
+      "hex": "#555759"
+    },
+    {
+      "name": "Negro Mythos metalizado",
+      "hex": "#232323"
+    },
+    {
+      "name": "Marrón Madeira metalizado",
+      "hex": "#51423e"
+    },
+    {
+      "name": "Gris Chronos metalizado",
+      "hex": "#646b68"
+    },
+    {
+      "name": "Azul Ultra metalizado",
+      "hex": "#2949ae"
+    }
+  ],
+  "colorSources": [
+    "https://www.km77.com/coches/audi/q8/2023/estandar/e-tron/q8-50-e-tron/datos/equipamiento",
+    "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069"
+  ],
+  "brandUrl": "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069",
+  "discontinued": true,
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Descatalogado",
+    "publicNote": "Modelo descatalogado. Tarifa histórica de noviembre de 2024."
+  },
+  "buyerNote": "Modelo descatalogado. Tarifa histórica de noviembre de 2024.",
+  "galleryNote": "Fotografías oficiales de Audi del modelo 2023–2025.",
+  "sources": [
+    "https://www.km77.com/coches/audi/q8/2023/sportback/e-tron/q8-sportback-50-e-tron/datos",
+    "https://www.km77.com/coches/audi/q8/2023/sportback/e-tron/q8-sportback-50-e-tron-s-line/datos",
+    "https://www.km77.com/coches/audi/q8/2023/sportback/e-tron/q8-sportback-55-e-tron-advanced/datos",
+    "https://www.km77.com/coches/audi/q8/2023/sportback/e-tron/q8-sportback-55-e-tron-s-line/datos",
+    "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069/the-facts-15071",
+    "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069/more-battery-capacity-and-higher-charging-power-battery-15072",
+    "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069/increased-efficiency-and-range-sharpened-design-the-new-audi-q8-e-tron-15070",
+    "https://www.audi.es/es/servicios-cliente/garantias/",
+    "https://autonomiacocheselectricos.es/matriculaciones/audi/q8-e-tron/2025/",
+    "https://observatorio.electrips.es/modelo/audi--q8-e-tron",
+    "https://emea-dam.audi.com/adobe/assets/urn%3Aaaid%3Aaem%3Ae82f145e-7f3e-4e8b-b9bf-482b11f03d9b/original/as/audi-quarterly-update-q4-2024.pdf#page=24",
+    "https://ev-database.org/car/1769/Audi-Q8-SUV-e-tron-50-quattro",
+    "https://ev-database.org/car/1770/Audi-Q8-SUV-e-tron-55-quattro",
+    "https://ev-database.org/car/1773/Audi-SQ8-SUV-e-tron",
+    "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069/improved-efficiency-longer-range-drive-system-15073"
+  ],
+  "technicalNotes": {
+    "price": "Tarifa española 11/2024 sin descuento (IVA 21%); producción terminada febrero 2025.",
+    "range": "Valores de fichas españolas por acabado de km77; no se mezclan máximos internacionales.",
+    "weight": "Peso en vacío sin conductor según ficha técnica Audi; km77 incluye 75 kg de conductor.",
+    "photos": "Ocho fotografías oficiales individuales; derechos de uso editorial confirmados por ficha de imagen."
+  },
+  "images": [
+    "img/cars/audi-q8-sportback-e-tron/audi_q8_sportback_e_tron_01.webp",
+    "img/cars/audi-q8-sportback-e-tron/audi_q8_sportback_e_tron_02.webp",
+    "img/cars/audi-q8-sportback-e-tron/audi_q8_sportback_e_tron_03.webp",
+    "img/cars/audi-q8-sportback-e-tron/audi_q8_sportback_e_tron_04.webp",
+    "img/cars/audi-q8-sportback-e-tron/audi_q8_sportback_e_tron_05.webp",
+    "img/cars/audi-q8-sportback-e-tron/audi_q8_sportback_e_tron_06.webp",
+    "img/cars/audi-q8-sportback-e-tron/audi_q8_sportback_e_tron_07.webp",
+    "img/cars/audi-q8-sportback-e-tron/audi_q8_sportback_e_tron_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/audi-q8-sportback-e-tron/audi_q8_sportback_e_tron_01.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-113269",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-113269",
+      "note": "Tres cuartos delantero."
+    },
+    {
+      "path": "/img/cars/audi-q8-sportback-e-tron/audi_q8_sportback_e_tron_02.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-113273",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-113273",
+      "note": "Perfil."
+    },
+    {
+      "path": "/img/cars/audi-q8-sportback-e-tron/audi_q8_sportback_e_tron_03.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-113270",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-113270",
+      "note": "Tres cuartos trasero."
+    },
+    {
+      "path": "/img/cars/audi-q8-sportback-e-tron/audi_q8_sportback_e_tron_04.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-113275",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-113275",
+      "note": "Trasera."
+    },
+    {
+      "path": "/img/cars/audi-q8-sportback-e-tron/audi_q8_sportback_e_tron_05.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-113288",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-113288",
+      "note": "Exterior urbano."
+    },
+    {
+      "path": "/img/cars/audi-q8-sportback-e-tron/audi_q8_sportback_e_tron_06.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-114252",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-114252",
+      "note": "Exterior en paisaje volcánico."
+    },
+    {
+      "path": "/img/cars/audi-q8-sportback-e-tron/audi_q8_sportback_e_tron_07.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-114256",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-114256",
+      "note": "Frontal."
+    },
+    {
+      "path": "/img/cars/audi-q8-sportback-e-tron/audi_q8_sportback_e_tron_08.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-113263",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-113263",
+      "note": "Exterior en movimiento."
+    }
+  ],
+  "photoSources": [
+    "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-113269",
+    "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-113273",
+    "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-113270",
+    "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-113275",
+    "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-113288",
+    "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-114252",
+    "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-114256",
+    "https://www.audi.com/en/images/detail/audi-q8-sportback-55-e-tron-quattro-until-2025-113263"
+  ],
+  "trims": [
+    {
+      "name": "50 Advanced quattro",
+      "price": "89.810 € (histórico)",
+      "priceValue": 89810,
+      "battery": "89 kWh útiles (95 brutos)",
+      "batteryType": "NMC",
+      "power": "340 CV (250 kW)",
+      "range": "501 km WLTP",
+      "rangeValue": 501,
+      "accel": "6,0 s",
+      "weightKg": 2510,
+      "weightText": "2.510 kg sin conductor",
+      "trunk": 528,
+      "trunkText": "528 L",
+      "frunkText": "62 L",
+      "traction": "Tracción integral quattro",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,915 × 1,937 × 1,619 m",
+      "charging": "150 kW CC / 11 kW CA (22 opcional); 28 min 10–80 %",
+      "source": "https://www.km77.com/coches/audi/q8/2023/sportback/e-tron/q8-sportback-50-e-tron/datos"
+    },
+    {
+      "name": "50 S line quattro",
+      "price": "95.310 € (histórico)",
+      "priceValue": 95310,
+      "battery": "89 kWh útiles (95 brutos)",
+      "batteryType": "NMC",
+      "power": "340 CV (250 kW)",
+      "range": "501 km WLTP",
+      "rangeValue": 501,
+      "accel": "6,0 s",
+      "weightKg": 2510,
+      "weightText": "2.510 kg sin conductor",
+      "trunk": 528,
+      "trunkText": "528 L",
+      "frunkText": "62 L",
+      "traction": "Tracción integral quattro",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,915 × 1,937 × 1,619 m",
+      "charging": "150 kW CC / 11 kW CA (22 opcional); 28 min 10–80 %",
+      "source": "https://www.km77.com/coches/audi/q8/2023/sportback/e-tron/q8-sportback-50-e-tron-s-line/datos"
+    },
+    {
+      "name": "55 Advanced quattro",
+      "price": "100.010 € (histórico)",
+      "priceValue": 100010,
+      "battery": "106 kWh útiles (114 brutos)",
+      "batteryType": "NCA",
+      "power": "408 CV (300 kW)",
+      "range": "595 km WLTP",
+      "rangeValue": 595,
+      "accel": "5,6 s",
+      "weightKg": 2510,
+      "weightText": "2.510 kg sin conductor",
+      "trunk": 528,
+      "trunkText": "528 L",
+      "frunkText": "62 L",
+      "traction": "Tracción integral quattro",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,915 × 1,937 × 1,619 m",
+      "charging": "170 kW CC / 11 kW CA (22 opcional); 31 min 10–80 %",
+      "source": "https://www.km77.com/coches/audi/q8/2023/sportback/e-tron/q8-sportback-55-e-tron-advanced/datos"
+    },
+    {
+      "name": "55 S line quattro",
+      "price": "105.510 € (histórico)",
+      "priceValue": 105510,
+      "battery": "106 kWh útiles (114 brutos)",
+      "batteryType": "NCA",
+      "power": "408 CV (300 kW)",
+      "range": "595 km WLTP",
+      "rangeValue": 595,
+      "accel": "5,6 s",
+      "weightKg": 2510,
+      "weightText": "2.510 kg sin conductor",
+      "trunk": 528,
+      "trunkText": "528 L",
+      "frunkText": "62 L",
+      "traction": "Tracción integral quattro",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,915 × 1,937 × 1,619 m",
+      "charging": "170 kW CC / 11 kW CA (22 opcional); 31 min 10–80 %",
+      "source": "https://www.km77.com/coches/audi/q8/2023/sportback/e-tron/q8-sportback-55-e-tron-s-line/datos"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Audi Q8 Sportback e-tron — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Audi+q8-sportback-e-tron+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/audi-q8-sportback-e-tron/audi_q8_sportback_e_tron_01.webp"
+    }
+  ]
+},
+{
+  "id": 287,
+  "brand": "Audi",
+  "model": "SQ8 e-tron",
+  "brandSlug": "audi",
+  "slug": "audi-sq8-e-tron",
+  "type": "SUV grande",
+  "launchYear": 2023,
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Volkswagen Group",
+  "brandInfo": {
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Audi es un fabricante alemán del Grupo Volkswagen.",
+    "logo": "img/brands/audi.svg"
+  },
+  "priceMin": 108880,
+  "priceMax": 108880,
+  "priceText": "108.880 € (PVP histórico)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Última tarifa de referencia en España (11/2024), IVA incluido, antes de ayudas; modelo descatalogado.",
+    "source": "https://www.km77.com/coches/audi/q8/2023/estandar/sq8/sq8-e-tron/datos"
+  },
+  "minRangeVal": 438,
+  "maxRangeVal": 438,
+  "rangeText": "438 km WLTP",
+  "batteryText": "106 kWh útiles (114 brutos)",
+  "batteryType": "NCA",
+  "powerText": "503 CV (370 kW)",
+  "trunk": 569,
+  "trunkText": "569 L / 1637 L con asientos abatidos",
+  "frunk": 62,
+  "frunkText": "62 L",
+  "seats": 5,
+  "seatsText": "5",
+  "acceleration": "4,5 s",
+  "dimensions": "4,915 × 1,976 × 1,631 m",
+  "charging": "170 kW CC · 11 kW CA (22 opcional)",
+  "weightKg": 2650,
+  "weightText": "2.650 kg sin conductor",
+  "description": "El Audi SQ8 e-tron fue la versión más deportiva del SUV eléctrico de Audi entre 2023 y 2025. Sus tres motores eléctricos ofrecen 503 CV de potencia máxima y tracción integral quattro, con una batería de 106 kWh útiles.",
+  "highlights": [
+    "503 CV y 0–100 km/h en 4,5 segundos.",
+    "Tracción integral quattro y suspensión neumática.",
+    "Maletero de 569 litros y 62 litros adicionales delante.",
+    "Carga rápida de 170 kW."
+  ],
+  "considerations": [
+    "Autonomía inferior a la de las versiones 50 y 55.",
+    "Longitud de casi cinco metros y peso elevado.",
+    "Modelo descatalogado; consultar disponibilidad de stock o vehículo usado."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Conducción en carretera",
+    "Uso familiar"
+  ],
+  "chargingInfo": {
+    "dcMax": "170 kW",
+    "acMax": "11 kW (22 kW opcional)",
+    "fastChargeText": "31 min del 10 al 80 %",
+    "connector": "Tipo 2 / CCS2"
+  },
+  "warranty": {
+    "vehicle": "3 años (desde matriculación)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Gris Magnet",
+      "hex": "#555759"
+    },
+    {
+      "name": "Negro Mythos metalizado",
+      "hex": "#232323"
+    },
+    {
+      "name": "Gris Chronos metalizado",
+      "hex": "#646b68"
+    },
+    {
+      "name": "Azul Ultra metalizado",
+      "hex": "#2949ae"
+    }
+  ],
+  "colorSources": [
+    "https://www.km77.com/coches/audi/q8/2023/estandar/e-tron/q8-50-e-tron/datos/equipamiento",
+    "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069"
+  ],
+  "brandUrl": "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069",
+  "discontinued": true,
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Descatalogado",
+    "publicNote": "Modelo descatalogado. Tarifa histórica de noviembre de 2024."
+  },
+  "buyerNote": "Modelo descatalogado. Tarifa histórica de noviembre de 2024.",
+  "galleryNote": "Fotografías oficiales de Audi del modelo 2023–2025.",
+  "sources": [
+    "https://www.km77.com/coches/audi/q8/2023/estandar/sq8/sq8-e-tron/datos",
+    "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069/the-facts-15071",
+    "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069/more-battery-capacity-and-higher-charging-power-battery-15072",
+    "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069/increased-efficiency-and-range-sharpened-design-the-new-audi-q8-e-tron-15070",
+    "https://www.audi.es/es/servicios-cliente/garantias/",
+    "https://autonomiacocheselectricos.es/matriculaciones/audi/q8-e-tron/2025/",
+    "https://observatorio.electrips.es/modelo/audi--q8-e-tron",
+    "https://emea-dam.audi.com/adobe/assets/urn%3Aaaid%3Aaem%3Ae82f145e-7f3e-4e8b-b9bf-482b11f03d9b/original/as/audi-quarterly-update-q4-2024.pdf#page=24",
+    "https://ev-database.org/car/1769/Audi-Q8-SUV-e-tron-50-quattro",
+    "https://ev-database.org/car/1770/Audi-Q8-SUV-e-tron-55-quattro",
+    "https://ev-database.org/car/1773/Audi-SQ8-SUV-e-tron",
+    "https://www.audi.com/en/audi-sq8-e-tron-until-2025-14991"
+  ],
+  "technicalNotes": {
+    "price": "Tarifa española 11/2024 sin descuento (IVA 21%); producción terminada febrero 2025.",
+    "range": "Valores de fichas españolas por acabado de km77; no se mezclan máximos internacionales.",
+    "weight": "Peso en vacío sin conductor según ficha técnica Audi; km77 incluye 75 kg de conductor.",
+    "photos": "Ocho fotografías oficiales individuales; derechos de uso editorial confirmados por ficha de imagen."
+  },
+  "images": [
+    "img/cars/audi-sq8-e-tron/audi_sq8_e_tron_01.webp",
+    "img/cars/audi-sq8-e-tron/audi_sq8_e_tron_02.webp",
+    "img/cars/audi-sq8-e-tron/audi_sq8_e_tron_03.webp",
+    "img/cars/audi-sq8-e-tron/audi_sq8_e_tron_04.webp",
+    "img/cars/audi-sq8-e-tron/audi_sq8_e_tron_05.webp",
+    "img/cars/audi-sq8-e-tron/audi_sq8_e_tron_06.webp",
+    "img/cars/audi-sq8-e-tron/audi_sq8_e_tron_07.webp",
+    "img/cars/audi-sq8-e-tron/audi_sq8_e_tron_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/audi-sq8-e-tron/audi_sq8_e_tron_01.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-113289",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-113289",
+      "note": "Tres cuartos delantero."
+    },
+    {
+      "path": "/img/cars/audi-sq8-e-tron/audi_sq8_e_tron_02.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-113295",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-113295",
+      "note": "Perfil."
+    },
+    {
+      "path": "/img/cars/audi-sq8-e-tron/audi_sq8_e_tron_03.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-113290",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-113290",
+      "note": "Tres cuartos trasero."
+    },
+    {
+      "path": "/img/cars/audi-sq8-e-tron/audi_sq8_e_tron_04.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-113296",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-113296",
+      "note": "Exterior urbano."
+    },
+    {
+      "path": "/img/cars/audi-sq8-e-tron/audi_sq8_e_tron_05.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-113300",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-113300",
+      "note": "Trasera en exterior urbano."
+    },
+    {
+      "path": "/img/cars/audi-sq8-e-tron/audi_sq8_e_tron_06.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-113291",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-113291",
+      "note": "Vista delantera desde lado opuesto."
+    },
+    {
+      "path": "/img/cars/audi-sq8-e-tron/audi_sq8_e_tron_07.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-113318",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-113318",
+      "note": "Perfil en movimiento."
+    },
+    {
+      "path": "/img/cars/audi-sq8-e-tron/audi_sq8_e_tron_08.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-114251",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-114251",
+      "note": "Exterior en carretera."
+    }
+  ],
+  "photoSources": [
+    "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-113289",
+    "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-113295",
+    "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-113290",
+    "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-113296",
+    "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-113300",
+    "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-113291",
+    "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-113318",
+    "https://www.audi.com/en/images/detail/audi-sq8-e-tron-until-2025-114251"
+  ],
+  "trims": [
+    {
+      "name": "SQ8 quattro",
+      "price": "108.880 € (histórico)",
+      "priceValue": 108880,
+      "battery": "106 kWh útiles (114 brutos)",
+      "batteryType": "NCA",
+      "power": "503 CV (370 kW)",
+      "range": "438 km WLTP",
+      "rangeValue": 438,
+      "accel": "4,5 s",
+      "weightKg": 2650,
+      "weightText": "2.650 kg sin conductor",
+      "trunk": 569,
+      "trunkText": "569 L",
+      "frunkText": "62 L",
+      "traction": "Tracción integral quattro",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,915 × 1,976 × 1,631 m",
+      "charging": "170 kW CC / 11 kW CA (22 opcional); 31 min 10–80 %",
+      "source": "https://www.km77.com/coches/audi/q8/2023/estandar/sq8/sq8-e-tron/datos"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Audi SQ8 e-tron — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Audi+sq8-e-tron+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/audi-sq8-e-tron/audi_sq8_e_tron_01.webp"
+    }
+  ]
+},
+{
+  "id": 288,
+  "brand": "Audi",
+  "model": "SQ8 Sportback e-tron",
+  "brandSlug": "audi",
+  "slug": "audi-sq8-sportback-e-tron",
+  "type": "SUV grande",
+  "launchYear": 2023,
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Volkswagen Group",
+  "brandInfo": {
+    "group": "Volkswagen Group",
+    "relation": "Marca del grupo",
+    "note": "Audi es un fabricante alemán del Grupo Volkswagen.",
+    "logo": "img/brands/audi.svg"
+  },
+  "priceMin": 111380,
+  "priceMax": 111380,
+  "priceText": "111.380 € (PVP histórico)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Última tarifa de referencia en España (11/2024), IVA incluido, antes de ayudas; modelo descatalogado.",
+    "source": "https://www.km77.com/coches/audi/q8/2023/sportback/sq8/sq8-sportback-e-tron/datos"
+  },
+  "minRangeVal": 450,
+  "maxRangeVal": 450,
+  "rangeText": "450 km WLTP",
+  "batteryText": "106 kWh útiles (114 brutos)",
+  "batteryType": "NCA",
+  "powerText": "503 CV (370 kW)",
+  "trunk": 528,
+  "trunkText": "528 L / 1567 L con asientos abatidos",
+  "frunk": 62,
+  "frunkText": "62 L",
+  "seats": 5,
+  "seatsText": "5",
+  "acceleration": "4,5 s",
+  "dimensions": "4,915 × 1,976 × 1,617 m",
+  "charging": "170 kW CC · 11 kW CA (22 opcional)",
+  "weightKg": 2650,
+  "weightText": "2.650 kg sin conductor",
+  "description": "El Audi SQ8 Sportback e-tron fue la versión más deportiva del SUV eléctrico de Audi entre 2023 y 2025. Sus tres motores eléctricos ofrecen 503 CV de potencia máxima y tracción integral quattro, con una batería de 106 kWh útiles. Su carrocería de silueta cupé mejora la aerodinámica respecto al SUV convencional.",
+  "highlights": [
+    "503 CV y 0–100 km/h en 4,5 segundos.",
+    "Tracción integral quattro y suspensión neumática.",
+    "Maletero de 528 litros y 62 litros adicionales delante.",
+    "Carga rápida de 170 kW."
+  ],
+  "considerations": [
+    "Autonomía inferior a la de las versiones 50 y 55.",
+    "Longitud de casi cinco metros y peso elevado.",
+    "Modelo descatalogado; consultar disponibilidad de stock o vehículo usado."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Conducción en carretera",
+    "Uso familiar"
+  ],
+  "chargingInfo": {
+    "dcMax": "170 kW",
+    "acMax": "11 kW (22 kW opcional)",
+    "fastChargeText": "31 min del 10 al 80 %",
+    "connector": "Tipo 2 / CCS2"
+  },
+  "warranty": {
+    "vehicle": "3 años (desde matriculación)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Gris Magnet",
+      "hex": "#555759"
+    },
+    {
+      "name": "Negro Mythos metalizado",
+      "hex": "#232323"
+    },
+    {
+      "name": "Gris Chronos metalizado",
+      "hex": "#646b68"
+    },
+    {
+      "name": "Azul Ultra metalizado",
+      "hex": "#2949ae"
+    }
+  ],
+  "colorSources": [
+    "https://www.km77.com/coches/audi/q8/2023/estandar/e-tron/q8-50-e-tron/datos/equipamiento",
+    "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069"
+  ],
+  "brandUrl": "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069",
+  "discontinued": true,
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Descatalogado",
+    "publicNote": "Modelo descatalogado. Tarifa histórica de noviembre de 2024."
+  },
+  "buyerNote": "Modelo descatalogado. Tarifa histórica de noviembre de 2024.",
+  "galleryNote": "Fotografías oficiales de Audi del modelo 2023–2025.",
+  "sources": [
+    "https://www.km77.com/coches/audi/q8/2023/sportback/sq8/sq8-sportback-e-tron/datos",
+    "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069/the-facts-15071",
+    "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069/more-battery-capacity-and-higher-charging-power-battery-15072",
+    "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069/increased-efficiency-and-range-sharpened-design-the-new-audi-q8-e-tron-15070",
+    "https://www.audi.es/es/servicios-cliente/garantias/",
+    "https://autonomiacocheselectricos.es/matriculaciones/audi/q8-e-tron/2025/",
+    "https://observatorio.electrips.es/modelo/audi--q8-e-tron",
+    "https://emea-dam.audi.com/adobe/assets/urn%3Aaaid%3Aaem%3Ae82f145e-7f3e-4e8b-b9bf-482b11f03d9b/original/as/audi-quarterly-update-q4-2024.pdf#page=24",
+    "https://ev-database.org/car/1769/Audi-Q8-SUV-e-tron-50-quattro",
+    "https://ev-database.org/car/1770/Audi-Q8-SUV-e-tron-55-quattro",
+    "https://ev-database.org/car/1773/Audi-SQ8-SUV-e-tron",
+    "https://www.audi.com/en/audi-sq8-sportback-e-tron-until-2025-14992"
+  ],
+  "technicalNotes": {
+    "price": "Tarifa española 11/2024 sin descuento (IVA 21%); producción terminada febrero 2025.",
+    "range": "Valores de fichas españolas por acabado de km77; no se mezclan máximos internacionales.",
+    "weight": "Peso en vacío sin conductor según ficha técnica Audi; km77 incluye 75 kg de conductor.",
+    "photos": "Ocho fotografías oficiales individuales; derechos de uso editorial confirmados por ficha de imagen."
+  },
+  "images": [
+    "img/cars/audi-sq8-sportback-e-tron/audi_sq8_sportback_e_tron_01.webp",
+    "img/cars/audi-sq8-sportback-e-tron/audi_sq8_sportback_e_tron_02.webp",
+    "img/cars/audi-sq8-sportback-e-tron/audi_sq8_sportback_e_tron_03.webp",
+    "img/cars/audi-sq8-sportback-e-tron/audi_sq8_sportback_e_tron_04.webp",
+    "img/cars/audi-sq8-sportback-e-tron/audi_sq8_sportback_e_tron_05.webp",
+    "img/cars/audi-sq8-sportback-e-tron/audi_sq8_sportback_e_tron_06.webp",
+    "img/cars/audi-sq8-sportback-e-tron/audi_sq8_sportback_e_tron_07.webp",
+    "img/cars/audi-sq8-sportback-e-tron/audi_sq8_sportback_e_tron_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/audi-sq8-sportback-e-tron/audi_sq8_sportback_e_tron_01.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-113369",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-113369",
+      "note": "Tres cuartos delantero."
+    },
+    {
+      "path": "/img/cars/audi-sq8-sportback-e-tron/audi_sq8_sportback_e_tron_02.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-113372",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-113372",
+      "note": "Perfil."
+    },
+    {
+      "path": "/img/cars/audi-sq8-sportback-e-tron/audi_sq8_sportback_e_tron_03.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-113371",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-113371",
+      "note": "Trasera tres cuartos."
+    },
+    {
+      "path": "/img/cars/audi-sq8-sportback-e-tron/audi_sq8_sportback_e_tron_04.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-113321",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-113321",
+      "note": "Salpicadero."
+    },
+    {
+      "path": "/img/cars/audi-sq8-sportback-e-tron/audi_sq8_sportback_e_tron_05.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-113332",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-113332",
+      "note": "Asientos delanteros."
+    },
+    {
+      "path": "/img/cars/audi-sq8-sportback-e-tron/audi_sq8_sportback_e_tron_06.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-114236",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-114236",
+      "note": "Exterior en paisaje volcánico."
+    },
+    {
+      "path": "/img/cars/audi-sq8-sportback-e-tron/audi_sq8_sportback_e_tron_07.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-114245",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-114245",
+      "note": "Trasera."
+    },
+    {
+      "path": "/img/cars/audi-sq8-sportback-e-tron/audi_sq8_sportback_e_tron_08.webp",
+      "author": "© AUDI AG",
+      "source": "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-113339",
+      "license": "Uso editorial autorizado por Audi",
+      "licenseUrl": "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-113339",
+      "note": "Exterior en movimiento."
+    }
+  ],
+  "photoSources": [
+    "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-113369",
+    "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-113372",
+    "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-113371",
+    "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-113321",
+    "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-113332",
+    "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-114236",
+    "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-114245",
+    "https://www.audi.com/en/images/detail/audi-sq8-sportback-e-tron-until-2025-113339"
+  ],
+  "trims": [
+    {
+      "name": "SQ8 quattro",
+      "price": "111.380 € (histórico)",
+      "priceValue": 111380,
+      "battery": "106 kWh útiles (114 brutos)",
+      "batteryType": "NCA",
+      "power": "503 CV (370 kW)",
+      "range": "450 km WLTP",
+      "rangeValue": 450,
+      "accel": "4,5 s",
+      "weightKg": 2650,
+      "weightText": "2.650 kg sin conductor",
+      "trunk": 528,
+      "trunkText": "528 L",
+      "frunkText": "62 L",
+      "traction": "Tracción integral quattro",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,915 × 1,976 × 1,617 m",
+      "charging": "170 kW CC / 11 kW CA (22 opcional); 31 min 10–80 %",
+      "source": "https://www.km77.com/coches/audi/q8/2023/sportback/sq8/sq8-sportback-e-tron/datos"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Audi SQ8 Sportback e-tron — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Audi+sq8-sportback-e-tron+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/audi-sq8-sportback-e-tron/audi_sq8_sportback_e_tron_01.webp"
+    }
+  ]
 }
 ];
