@@ -63481,5 +63481,303 @@ const carsData = [
     "frunk": "Sin maletero delantero según EV Database.",
     "weight": "Peso en orden de marcha MOM según Mercedes-Benz España."
   }
+},
+{
+  "brand": "Renault",
+  "brandInfo": {
+    "logo": "img/brands/renault.png",
+    "group": "Renault Group",
+    "relation": "Marca del grupo",
+    "note": "Renault es un fabricante francés de automóviles y la marca principal de Renault Group, con una amplia trayectoria en vehículos eléctricos."
+  },
+  "countryOrigin": "Francia",
+  "automotiveGroup": "Renault Group",
+  "seats": 7,
+  "warranty": {
+    "vehicle": "3 años (garantía legal)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "launchYear": 2024,
+  "id": 267,
+  "model": "Grand Kangoo E-Tech eléctrico",
+  "slug": "renault-grand-kangoo-electrico",
+  "type": "Monovolumen",
+  "priceMin": 40629,
+  "priceMax": 42531,
+  "priceText": "40.629–42.531 € (ref. Techno)",
+  "rangeText": "266–274 km WLTP",
+  "minRangeVal": 266,
+  "maxRangeVal": 274,
+  "batteryText": "45 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "121 CV (90 kW)",
+  "trunk": 1350,
+  "trunkText": "500 L (7 plazas) / 1.350 L (5 plazas)",
+  "frunkText": "No",
+  "weightKg": 2007,
+  "weightText": "Desde 2.007 kg (5 plazas)",
+  "acceleration": "12,6 s",
+  "dimensions": "4,910 × 1,860 × 1,815 m",
+  "charging": "80 kW CC · 22 kW CA",
+  "description": "El Grand Kangoo E-Tech eléctrico es la versión de batalla larga del monovolumen Renault. Ofrece cinco o siete plazas individuales, puertas laterales correderas y un enorme espacio de carga. La gama de 45 kWh incorpora un motor de 121 CV y carga rápida de 80 kW.",
+  "highlights": [
+    "Cinco o siete plazas individuales y modulables.",
+    "Maletero de 500 litros con siete plazas y 1.350 con cinco.",
+    "Carga a 22 kW en corriente alterna y 80 kW en continua.",
+    "Remolque de hasta 1.500 kg con freno."
+  ],
+  "considerations": [
+    "Autonomía limitada para viajes largos con el vehículo cargado.",
+    "Renault ha anunciado una batería de 52 kWh; esta ficha corresponde a la gama de 45 kWh disponible."
+  ],
+  "idealFor": [
+    "Familias numerosas",
+    "Transporte de pasajeros",
+    "Uso diario con mucho equipaje"
+  ],
+  "trims": [
+    {
+      "name": "Evolution 5 plazas",
+      "price": "40.629 €",
+      "priceValue": 40629,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "90 kW (121 CV)",
+      "range": "274 km WLTP",
+      "rangeValue": 274,
+      "weightKg": 2007,
+      "accel": "12,6 s",
+      "charging": "80 kW CC / 22 kW CA",
+      "trunk": 1350,
+      "frunkText": "No",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "source": "https://www.renault.es/electricos/grand-kangoo-5-plazas/configurador.html"
+    },
+    {
+      "name": "Evolution 7 plazas",
+      "price": "41.330 €",
+      "priceValue": 41330,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "90 kW (121 CV)",
+      "range": "270 km WLTP",
+      "rangeValue": 270,
+      "weightKg": 2056,
+      "accel": "12,6 s",
+      "charging": "80 kW CC / 22 kW CA",
+      "trunk": 500,
+      "frunkText": "No",
+      "traction": "Tracción delantera",
+      "seats": 7,
+      "source": "https://www.renault.es/electricos/grand-kangoo/configurador.html"
+    },
+    {
+      "name": "Techno 5 plazas",
+      "price": "41.830 € (ref.)",
+      "priceValue": 41830,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "90 kW (121 CV)",
+      "range": "270 km WLTP",
+      "rangeValue": 270,
+      "weightKg": null,
+      "accel": "12,6 s",
+      "charging": "80 kW CC / 22 kW CA",
+      "trunk": 1350,
+      "frunkText": "No",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "source": "https://ev.guru/es-es/coches-electricos/renault-grand-kangoo/",
+      "weightText": "No confirmado"
+    },
+    {
+      "name": "Techno 7 plazas",
+      "price": "42.531 € (ref.)",
+      "priceValue": 42531,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "90 kW (121 CV)",
+      "range": "266 km WLTP",
+      "rangeValue": 266,
+      "weightKg": null,
+      "accel": "12,6 s",
+      "charging": "80 kW CC / 22 kW CA",
+      "trunk": 500,
+      "frunkText": "No",
+      "traction": "Tracción delantera",
+      "seats": 7,
+      "source": "https://ev.guru/es-es/coches-electricos/renault-grand-kangoo/",
+      "weightText": "No confirmado"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Blanco mineral",
+      "hex": "#EEEEEB"
+    },
+    {
+      "name": "Azul sodalita",
+      "hex": "#294A70"
+    },
+    {
+      "name": "Gris highland",
+      "hex": "#A3A6A7"
+    },
+    {
+      "name": "Gris casiopea",
+      "hex": "#66696B"
+    },
+    {
+      "name": "Negro brillante",
+      "hex": "#202124"
+    },
+    {
+      "name": "Marrón terracota",
+      "hex": "#876659"
+    }
+  ],
+  "colorSources": [
+    "https://www.renault.es/electricos/grand-kangoo/configurador.html",
+    "https://www.renault.es/electricos/grand-kangoo-5-plazas/configurador.html"
+  ],
+  "images": [
+    "img/cars/renault-grand-kangoo-electrico/renault_grand_kangoo_01.webp",
+    "img/cars/renault-grand-kangoo-electrico/renault_grand_kangoo_02.webp",
+    "img/cars/renault-grand-kangoo-electrico/renault_grand_kangoo_03.webp",
+    "img/cars/renault-grand-kangoo-electrico/renault_grand_kangoo_04.webp",
+    "img/cars/renault-grand-kangoo-electrico/renault_grand_kangoo_05.webp",
+    "img/cars/renault-grand-kangoo-electrico/renault_grand_kangoo_06.webp",
+    "img/cars/renault-grand-kangoo-electrico/renault_grand_kangoo_07.webp",
+    "img/cars/renault-grand-kangoo-electrico/renault_grand_kangoo_08.webp"
+  ],
+  "photoSources": [
+    "https://media.renault.com.pl/content/articles/9372/all-new%20renault%20grand%20kangoo.jpg",
+    "https://media.renault.com.pl/content/articles/9372/all-new%20renault%20grand%20kangoo%20%281%29.jpg",
+    "https://media.renault.com.pl/content/articles/9372/all-new%20renault%20grand%20kangoo%20%282%29.jpg",
+    "https://media.renault.com.pl/content/articles/9372/all-new%20renault%20grand%20kangoo%20%286%29.jpg",
+    "https://media.renault.com.pl/content/articles/9372/all-new%20renault%20grand%20kangoo%20%288%29.jpg",
+    "https://media.renault.com.pl/content/articles/9372/all-new%20renault%20grand%20kangoo%20%2811%29.jpg",
+    "https://media.renault.com.pl/content/articles/9372/all-new%20renault%20grand%20kangoo%20%283%29.jpg",
+    "https://media.renault.com.pl/content/articles/9372/all-new%20renault%20grand%20kangoo%20%284%29.jpg"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/renault-grand-kangoo-electrico/renault_grand_kangoo_01.webp",
+      "author": "Renault Communications",
+      "source": "https://media.renault.com.pl/content/articles/9372/all-new%20renault%20grand%20kangoo.jpg",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.renault.com.pl/Customer/NewsDetails?Id=9372"
+    },
+    {
+      "path": "/img/cars/renault-grand-kangoo-electrico/renault_grand_kangoo_02.webp",
+      "author": "Renault Communications",
+      "source": "https://media.renault.com.pl/content/articles/9372/all-new%20renault%20grand%20kangoo%20%281%29.jpg",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.renault.com.pl/Customer/NewsDetails?Id=9372"
+    },
+    {
+      "path": "/img/cars/renault-grand-kangoo-electrico/renault_grand_kangoo_03.webp",
+      "author": "Renault Communications",
+      "source": "https://media.renault.com.pl/content/articles/9372/all-new%20renault%20grand%20kangoo%20%282%29.jpg",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.renault.com.pl/Customer/NewsDetails?Id=9372"
+    },
+    {
+      "path": "/img/cars/renault-grand-kangoo-electrico/renault_grand_kangoo_04.webp",
+      "author": "Renault Communications",
+      "source": "https://media.renault.com.pl/content/articles/9372/all-new%20renault%20grand%20kangoo%20%286%29.jpg",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.renault.com.pl/Customer/NewsDetails?Id=9372"
+    },
+    {
+      "path": "/img/cars/renault-grand-kangoo-electrico/renault_grand_kangoo_05.webp",
+      "author": "Renault Communications",
+      "source": "https://media.renault.com.pl/content/articles/9372/all-new%20renault%20grand%20kangoo%20%288%29.jpg",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.renault.com.pl/Customer/NewsDetails?Id=9372"
+    },
+    {
+      "path": "/img/cars/renault-grand-kangoo-electrico/renault_grand_kangoo_06.webp",
+      "author": "Renault Communications",
+      "source": "https://media.renault.com.pl/content/articles/9372/all-new%20renault%20grand%20kangoo%20%2811%29.jpg",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.renault.com.pl/Customer/NewsDetails?Id=9372"
+    },
+    {
+      "path": "/img/cars/renault-grand-kangoo-electrico/renault_grand_kangoo_07.webp",
+      "author": "Renault Communications",
+      "source": "https://media.renault.com.pl/content/articles/9372/all-new%20renault%20grand%20kangoo%20%283%29.jpg",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.renault.com.pl/Customer/NewsDetails?Id=9372"
+    },
+    {
+      "path": "/img/cars/renault-grand-kangoo-electrico/renault_grand_kangoo_08.webp",
+      "author": "Renault Communications",
+      "source": "https://media.renault.com.pl/content/articles/9372/all-new%20renault%20grand%20kangoo%20%284%29.jpg",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.renault.com.pl/Customer/NewsDetails?Id=9372"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Renault+Grand+Kangoo+E-Tech+electrico+45+kWh+prueba",
+      "thumb": "img/cars/renault-grand-kangoo-electrico/renault_grand_kangoo_01.webp"
+    },
+    {
+      "title": "Electricos.eu en Instagram",
+      "url": "https://www.instagram.com/electricos.eu/"
+    },
+    {
+      "title": "Electricos.eu en TikTok",
+      "url": "https://www.tiktok.com/@electricoseu"
+    }
+  ],
+  "brandUrl": "https://www.renault.es/electricos/grand-kangoo.html",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de catálogo al contado, con IVA, sin promociones, ayudas ni financiación. Precios del acabado Techno de referencia.",
+    "source": "https://www.renault.es/electricos/grand-kangoo/configurador.html"
+  },
+  "chargingInfo": {
+    "dcMax": "80 kW",
+    "acMax": "22 kW",
+    "fastChargeText": "10–80 % en 40 min (referencia)",
+    "connector": "Tipo 2 / CCS2",
+    "v2l": null
+  },
+  "sources": [
+    "https://www.renault.es/electricos/grand-kangoo/configurador.html",
+    "https://www.renault.es/electricos/grand-kangoo-5-plazas/configurador.html",
+    "https://www.renault.es/electricos/grand-kangoo/datos-tecnicos.html",
+    "https://www.renault.es/turismos/grand-kangoo/modularidad.html",
+    "https://www.renault.es/electricos/grand-kangoo.html",
+    "https://ev.guru/es-es/coches-electricos/renault-grand-kangoo/",
+    "https://www.carwow.es/renault/grand-kangoo-combi-ev",
+    "https://www.renault.pt/veiculos-eletricos/grand-kangoo-e-tech-eletrico/configurador.html",
+    "https://media.renault.com/renault-unveil-grand-kangoo-at-iaa-mobility-in-munich?lang=eng",
+    "https://prensa.renault.es/renault-kangoo-van-y-renault-kangoo-mejoras-en-autonomia-y-prestaciones-gracias-a-las-nuevas-tecnologias-a-bordo/?lang=spa",
+    "https://ev-database.org/car/2043/Renault-Kangoo-Grand-E-Tech-Electric",
+    "https://www.renault.es/e-tech-electrico/bateria.html"
+  ],
+  "technicalNotes": {
+    "prices": "Evolution 5 y 7 plazas PVP de configurador oficial 30/12/2026; Techno 5/7 PVP ref. configurador consultado 22/12 por ev.guru y corroborado 7 plazas Carwow. No se incluyen ofertas ni ayudas.",
+    "range": "Configurador España Evolution 274/270 km según plazas; Techno 270/266 km ref. configurador diciembre.",
+    "weight": "Masa calculada de MMA menos carga útil en configurador oficial Evolution 5 plazas: 2550-543=2007 kg; 7 plazas: 2650-594=2056 kg. Techno no confirmado.",
+    "trunk": "Renault España modularidad: 1.350 L 5 plazas / 500 L 7 plazas; volumen con dos plazas 3.050 L. 3.750 L con copiloto abatido solo térmico; no se usa.",
+    "battery": "45 kWh plenamente utilizables según Renault global; NMC confirmado por Renault Portugal Grand Kangoo MY26 (misma motorización 90 kW/45 kWh).",
+    "photos": "8 fotos Renault Polska disponibles para uso editorial. Evidencia: matrícula KA-092-GO coincidente en las tomas de exteriores; distintivo E-TECH 100% ELECTRIC y cuadro de instrumentos con SOC 13%; fotos interiores y carga de la misma sesión. No usar para publicidad.",
+    "future": "Renault anuncia actualización de 52 kWh y 324 km WLTP; todavía solo 45 kWh en configurador español."
+  },
+  "dataStatus": {
+    "status": "Gama 45 kWh verificada en configuradores españoles y tarifas actuales.",
+    "checkedAt": "30/12/2026",
+    "publicNote": "Versión de 52 kWh anunciada, aún sin tarifa española."
+  },
+  "buyerNote": "Versión de 52 kWh anunciada, aún sin tarifa española.",
+  "seatsText": "5 o 7"
 }
 ];
