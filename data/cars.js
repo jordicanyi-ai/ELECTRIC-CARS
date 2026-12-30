@@ -71215,5 +71215,2525 @@ const carsData = [
       "thumb": "img/cars/mercedes-eqv/mercedes_eqv_01.webp"
     }
   ]
+},
+{
+  "brand": "Maxus",
+  "model": "eDeliver 9",
+  "brandSlug": "maxus",
+  "slug": "maxus-edeliver-9",
+  "type": "Furgoneta de carga",
+  "launchYear": 2021,
+  "countryOrigin": "China",
+  "automotiveGroup": "SAIC Motor",
+  "brandInfo": {
+    "logo": "img/brands/maxus.png",
+    "group": "SAIC Motor",
+    "relation": "MG, Roewe e IM Motors",
+    "note": "Marca china de vehículos comerciales de SAIC, fundada en 2011; heredera de la histórica firma británica LDV."
+  },
+  "priceMin": 68600,
+  "priceMax": 70100,
+  "priceText": "68.600–70.100 € (ref. PVP)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia en España con IVA, sin campaña, financiación ni ayudas.",
+    "source": "https://www.carstoregrup.com/vehiculos-comerciales/maxus/edeliver-9/furgon-4-puertas/2022/"
+  },
+  "rangeText": "326–328 km WLTP",
+  "minRangeVal": 326,
+  "maxRangeVal": 328,
+  "batteryText": "88 kWh (85,2 útiles)",
+  "batteryType": "LFP",
+  "powerText": "204 CV (150 kW)",
+  "trunk": 11000,
+  "trunkText": "9,7–11,0 m³ (furgón)",
+  "cargoVolumeLitres": 11000,
+  "payloadKgMax": 970,
+  "frunkText": "No dispone",
+  "seats": 3,
+  "seatsText": "3",
+  "acceleration": "No publicado",
+  "dimensions": "5,546–5,940 × 2,062 × 2,515 m",
+  "charging": "90 kW CC · 11 kW CA · 10–80 % en 51 min",
+  "weightText": "2.530–2.590 kg (en vacío)",
+  "weightKg": 2530,
+  "description": "La Maxus eDeliver 9 es la gran furgoneta eléctrica de la marca, disponible en dos longitudes. La gama española de 2026 equipa un motor delantero de 204 CV y una batería LFP de 88 kWh. La renovación mejora la autonomía y el equipamiento del puesto de conducción.",
+  "highlights": [
+    "328 km WLTP en el furgón L2H2.",
+    "9,7 o 11 m³ de espacio de carga, con tres plazas delante.",
+    "Batería LFP, carga bidireccional V2L y pantalla de 12,3 pulgadas."
+  ],
+  "considerations": [
+    "Carga rápida de 90 kW: del 10 al 80 % en 51 minutos.",
+    "Velocidad máxima de 100 km/h."
+  ],
+  "idealFor": [
+    "Reparto urbano e interurbano",
+    "Servicios profesionales",
+    "Flotas"
+  ],
+  "chargingInfo": {
+    "dcMax": "90 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 51 min",
+    "connector": "CCS2 / Tipo 2",
+    "v2l": "Sí"
+  },
+  "warranty": {
+    "vehicle": "5 años / 160.000 km",
+    "battery": "8 años / 200.000 km",
+    "capacity": "Superior al 70 %"
+  },
+  "colors": [
+    {
+      "name": "Blanco Warm",
+      "hex": "#F3F3EF"
+    }
+  ],
+  "colorAvailability": "Color documentado; otras pinturas según concesionario.",
+  "colorSources": [
+    "https://www.coches.net/fichas_tecnicas/maxus/edeliver_9/industriales/4-puertas/l2h2_88_kwh_204cv_electrico/115137/825292520260701/",
+    "https://www.coches.net/fichas_tecnicas/maxus/edeliver_9/industriales/4-puertas/l3h2_88_kwh_204cv_electrico/115139/836036420260701/"
+  ],
+  "brandUrl": "https://www.maxus-automotive.es/furgoneta-electrica-edeliver-9",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Gama española MY26 actualizada y contrastada.",
+    "publicNote": "Precio de referencia; consultar concesionario."
+  },
+  "buyerNote": "Precio de referencia; consultar concesionario.",
+  "galleryNote": "La galería muestra la carrocería y el espacio de carga de la serie anterior al MY26. El cuadro de instrumentos del MY26 se ha renovado.",
+  "technicalNotes": {
+    "price": "PVP L2H2 68.600 € en configuración oficial Car Store Grup con IVA, corroborado JATO MY26 IVA 11.905,78 € al 21 %. L3H2 JATO MY26 IVA 12.166,11 € al 21 %, PVP calculado 70.100 € redondeado. La promoción oficial 36.624–38.871 € es PFF sin IVA ni transporte con campaña, no se usa como PVP.",
+    "range": "L2H2 328 WLTP oficial España; L3H2 326 WLTP JATO y tabla europea oficial septiembre 2026.",
+    "dimensions": "Peso en vacío, MMA 3500 kg y cargas útiles 970/910 kg según página oficial España. Volumen de los furgones 9,7/11 m³.",
+    "photos": "Archivo de imágenes de prensa 2021 del importador oficial de Suiza (Stephan van Leiden, EXIF); la nota de prensa de lanzamiento dirige los medios a estas imágenes. Carrocería exterior y espacios de carga comparados con las fotos oficiales España de agosto 2026, coincidentes; no se usan imágenes de la cabina antigua ni diésel. Usar solo para información editorial, sin anuncios.",
+    "towing": "Tabla EU septiembre indica furgones 1.500; confirmar ficha de homologación de la variante en España.",
+    "warranty": "Página actual de garantía España indica 5 años/160.000 km y batería 8 años/200.000 km >70 %, actualiza PDF antiguo de 160.000 km."
+  },
+  "sources": [
+    "https://www.maxus-automotive.es/notas-de-prensa/maxus-actualiza-la-gama-de-su-furgoneta-electrica-edeliver-9",
+    "https://www.maxus-automotive.es/furgoneta-electrica-edeliver-9",
+    "https://www.maxus-automotive.es/garantia-maxus",
+    "https://www.carstoregrup.com/vehiculos-comerciales/maxus/edeliver-9/furgon-4-puertas/2022/",
+    "https://www.coches.net/fichas_tecnicas/maxus/edeliver_9/industriales/4-puertas/l2h2_88_kwh_204cv_electrico/115137/825292520260701/",
+    "https://www.coches.net/fichas_tecnicas/maxus/edeliver_9/industriales/4-puertas/l3h2_88_kwh_204cv_electrico/115139/836036420260701/",
+    "https://maxus-pr.de/storage/press/2026/09/a6913941-3288-421d-814e-d503a12cb37d.pdf",
+    "https://www.motor.es/maxus/edeliver-9-comercial/"
+  ],
+  "images": [
+    "img/cars/maxus-edeliver-9/maxus_edeliver_9_01.webp",
+    "img/cars/maxus-edeliver-9/maxus_edeliver_9_02.webp",
+    "img/cars/maxus-edeliver-9/maxus_edeliver_9_03.webp",
+    "img/cars/maxus-edeliver-9/maxus_edeliver_9_04.webp",
+    "img/cars/maxus-edeliver-9/maxus_edeliver_9_05.webp",
+    "img/cars/maxus-edeliver-9/maxus_edeliver_9_06.webp",
+    "img/cars/maxus-edeliver-9/maxus_edeliver_9_07.webp",
+    "img/cars/maxus-edeliver-9/maxus_edeliver_9_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/maxus-edeliver-9/maxus_edeliver_9_01.webp",
+      "source": "https://news.maxusmotors.ch/en/media/album/5d5c9792-3224-4095-a17f-0ee8840378cf",
+      "author": "© Stephan van Leiden / Maxus Motors Switzerland – Astara",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.maxusmotors.ch/maxus-edeliver-9-nouvelle-reference-en-matiere-de-fourgon-electrique-fa9ezx",
+      "note": "SvL_Maxus_eDeliver9_025.jpg. Tres cuartos delantero. Archivo de prensa 2021; misma carrocería exterior, sin imágenes del salpicadero anterior."
+    },
+    {
+      "path": "/img/cars/maxus-edeliver-9/maxus_edeliver_9_02.webp",
+      "source": "https://news.maxusmotors.ch/en/media/album/5d5c9792-3224-4095-a17f-0ee8840378cf",
+      "author": "© Stephan van Leiden / Maxus Motors Switzerland – Astara",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.maxusmotors.ch/maxus-edeliver-9-nouvelle-reference-en-matiere-de-fourgon-electrique-fa9ezx",
+      "note": "SvL_Maxus_eDeliver9_006.jpg. Tres cuartos delantero opuesto. Archivo de prensa 2021; misma carrocería exterior, sin imágenes del salpicadero anterior."
+    },
+    {
+      "path": "/img/cars/maxus-edeliver-9/maxus_edeliver_9_03.webp",
+      "source": "https://news.maxusmotors.ch/en/media/album/5d5c9792-3224-4095-a17f-0ee8840378cf",
+      "author": "© Stephan van Leiden / Maxus Motors Switzerland – Astara",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.maxusmotors.ch/maxus-edeliver-9-nouvelle-reference-en-matiere-de-fourgon-electrique-fa9ezx",
+      "note": "SvL_Maxus_eDeliver9_230.jpg. Tres cuartos trasero. Archivo de prensa 2021; misma carrocería exterior, sin imágenes del salpicadero anterior."
+    },
+    {
+      "path": "/img/cars/maxus-edeliver-9/maxus_edeliver_9_04.webp",
+      "source": "https://news.maxusmotors.ch/en/media/album/5d5c9792-3224-4095-a17f-0ee8840378cf",
+      "author": "© Stephan van Leiden / Maxus Motors Switzerland – Astara",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.maxusmotors.ch/maxus-edeliver-9-nouvelle-reference-en-matiere-de-fourgon-electrique-fa9ezx",
+      "note": "SvL_Maxus_eDeliver9_079.jpg. Zona de carga vista desde las puertas traseras. Archivo de prensa 2021; misma carrocería exterior, sin imágenes del salpicadero anterior."
+    },
+    {
+      "path": "/img/cars/maxus-edeliver-9/maxus_edeliver_9_05.webp",
+      "source": "https://news.maxusmotors.ch/en/media/album/5d5c9792-3224-4095-a17f-0ee8840378cf",
+      "author": "© Stephan van Leiden / Maxus Motors Switzerland – Astara",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.maxusmotors.ch/maxus-edeliver-9-nouvelle-reference-en-matiere-de-fourgon-electrique-fa9ezx",
+      "note": "SvL_Maxus_eDeliver9_138.jpg. Accesos lateral y trasero al espacio de carga. Archivo de prensa 2021; misma carrocería exterior, sin imágenes del salpicadero anterior."
+    },
+    {
+      "path": "/img/cars/maxus-edeliver-9/maxus_edeliver_9_06.webp",
+      "source": "https://news.maxusmotors.ch/en/media/album/5d5c9792-3224-4095-a17f-0ee8840378cf",
+      "author": "© Stephan van Leiden / Maxus Motors Switzerland – Astara",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.maxusmotors.ch/maxus-edeliver-9-nouvelle-reference-en-matiere-de-fourgon-electrique-fa9ezx",
+      "note": "SvL_Maxus_eDeliver9_020.jpg. Puerta lateral corredera abierta. Archivo de prensa 2021; misma carrocería exterior, sin imágenes del salpicadero anterior."
+    },
+    {
+      "path": "/img/cars/maxus-edeliver-9/maxus_edeliver_9_07.webp",
+      "source": "https://news.maxusmotors.ch/en/media/album/5d5c9792-3224-4095-a17f-0ee8840378cf",
+      "author": "© Stephan van Leiden / Maxus Motors Switzerland – Astara",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.maxusmotors.ch/maxus-edeliver-9-nouvelle-reference-en-matiere-de-fourgon-electrique-fa9ezx",
+      "note": "SvL_Maxus_eDeliver9_335.jpg. Toma de recarga CCS2. Archivo de prensa 2021; misma carrocería exterior, sin imágenes del salpicadero anterior."
+    },
+    {
+      "path": "/img/cars/maxus-edeliver-9/maxus_edeliver_9_08.webp",
+      "source": "https://news.maxusmotors.ch/en/media/album/5d5c9792-3224-4095-a17f-0ee8840378cf",
+      "author": "© Stephan van Leiden / Maxus Motors Switzerland – Astara",
+      "license": "Material de prensa para uso editorial",
+      "licenseUrl": "https://news.maxusmotors.ch/maxus-edeliver-9-nouvelle-reference-en-matiere-de-fourgon-electrique-fa9ezx",
+      "note": "SvL_Maxus_eDeliver9_073.jpg. Vista exterior en otro entorno. Archivo de prensa 2021; misma carrocería exterior, sin imágenes del salpicadero anterior."
+    }
+  ],
+  "photoSources": [
+    "https://news.maxusmotors.ch/en/media/album/5d5c9792-3224-4095-a17f-0ee8840378cf",
+    "https://news.maxusmotors.ch/maxus-edeliver-9-nouvelle-reference-en-matiere-de-fourgon-electrique-fa9ezx",
+    "https://ucarecdn.com/2a1144ed-5457-4cdb-ad52-7e7d654f8b52~47/archive/zip/Maxus%20eDeliver%209%20-%202021.zip"
+  ],
+  "trims": [
+    {
+      "battery": "88 kWh (85,2 útiles)",
+      "batteryType": "LFP",
+      "power": "204 CV (150 kW)",
+      "torqueNm": 330,
+      "accel": "No publicado",
+      "seats": 3,
+      "seatsText": "3",
+      "frunkText": "No dispone",
+      "charging": "90 kW CC / 11 kW CA",
+      "traction": "Tracción delantera",
+      "name": "L2H2 88 kWh",
+      "price": "68.600 € (ref. PVP)",
+      "priceValue": 68600,
+      "range": "328 km WLTP",
+      "rangeValue": 328,
+      "weightKg": 2530,
+      "weightText": "2.530 kg (en vacío)",
+      "trunk": 9700,
+      "trunkText": "9,7 m³ de carga",
+      "cargoVolumeLitres": 9700,
+      "payloadKg": 970,
+      "dimensions": "5,546 × 2,062 × 2,515 m",
+      "source": "https://www.coches.net/fichas_tecnicas/maxus/edeliver_9/industriales/4-puertas/l2h2_88_kwh_204cv_electrico/115137/825292520260701/"
+    },
+    {
+      "battery": "88 kWh (85,2 útiles)",
+      "batteryType": "LFP",
+      "power": "204 CV (150 kW)",
+      "torqueNm": 330,
+      "accel": "No publicado",
+      "seats": 3,
+      "seatsText": "3",
+      "frunkText": "No dispone",
+      "charging": "90 kW CC / 11 kW CA",
+      "traction": "Tracción delantera",
+      "name": "L3H2 88 kWh",
+      "price": "70.100 € (ref. PVP)",
+      "priceValue": 70100,
+      "range": "326 km WLTP",
+      "rangeValue": 326,
+      "weightKg": 2590,
+      "weightText": "2.590 kg (en vacío)",
+      "trunk": 11000,
+      "trunkText": "11,0 m³ de carga",
+      "cargoVolumeLitres": 11000,
+      "payloadKg": 910,
+      "dimensions": "5,940 × 2,062 × 2,515 m",
+      "source": "https://www.coches.net/fichas_tecnicas/maxus/edeliver_9/industriales/4-puertas/l3h2_88_kwh_204cv_electrico/115139/836036420260701/"
+    }
+  ],
+  "id": 292,
+  "videos": [
+    {
+      "title": "Maxus eDeliver 9 — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=maxus-edeliver-9+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/maxus-edeliver-9/maxus_edeliver_9_01.webp"
+    }
+  ]
+},
+{
+  "id": 293,
+  "brand": "Lexus",
+  "model": "UX 300e",
+  "brandSlug": "lexus",
+  "slug": "lexus-ux-300e",
+  "type": "SUV",
+  "launchYear": 2023,
+  "countryOrigin": "Japón",
+  "automotiveGroup": "Toyota Motor Corporation",
+  "brandInfo": {
+    "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lexus_logo.svg",
+    "group": "Toyota Motor Corporation",
+    "relation": "Marca premium de Toyota",
+    "note": "El UX 300e fue el primer modelo 100 % eléctrico de Lexus."
+  },
+  "priceMin": 51500,
+  "priceMax": 61500,
+  "priceText": "51.500–61.500 € (PVP histórico)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Última tarifa española contrastada, mayo de 2025, con IVA y sin descuentos ni ayudas. Modelo descatalogado.",
+    "source": "https://prensa.lexusauto.es/lexus-presenta-importantes-novedades-en-el-nuevo-ux-300e-2024/"
+  },
+  "minRangeVal": 445,
+  "maxRangeVal": 453,
+  "rangeText": "445–453 km WLTP",
+  "batteryText": "72,8 kWh brutos",
+  "batteryType": "NMC (referencia)",
+  "powerText": "204 CV (150 kW)",
+  "trunk": 367,
+  "trunkText": "367 L (catálogo Lexus; 486 L hasta el techo)",
+  "frunk": 0,
+  "frunkText": "Sin maletero delantero",
+  "seats": 5,
+  "seatsText": "5",
+  "acceleration": "7,5 s",
+  "dimensions": "4,495 × 1,840 × 1,545 m",
+  "charging": "50 kW CC CHAdeMO · 6,6 kW CA",
+  "weightKg": 1800,
+  "weightText": "1.800–1.855 kg en vacío (Lexus)",
+  "description": "El UX 300e fue el primer Lexus totalmente eléctrico. En 2023 recibió una batería de 72,8 kWh y un sistema multimedia renovado; la gama española de 2024 añadió nuevos acabados y actualizó el cuadro de instrumentos. Conserva su motor delantero de 204 CV y cinco plazas. Ya no forma parte de la gama nueva española desde 2026.",
+  "highlights": [
+    "Batería de 72,8 kWh, con 453 km WLTP en los últimos acabados españoles de 17 pulgadas.",
+    "Diseño compacto de 4,50 m, cinco plazas y maletero de 367 litros.",
+    "Garantía de capacidad de la batería ampliable con mantenimiento Lexus."
+  ],
+  "considerations": [
+    "Utiliza CHAdeMO para la carga rápida, no CCS: comprobar disponibilidad de cargadores compatibles.",
+    "Cargador de corriente alterna limitado a 6,6 kW monofásicos.",
+    "En las unidades anteriores a 2023 la batería es de 54,3 kWh y la autonomía es menor."
+  ],
+  "idealFor": [
+    "Trayectos diarios",
+    "SUV compacto premium",
+    "Compra de ocasión"
+  ],
+  "chargingInfo": {
+    "dcMax": "50 kW",
+    "acMax": "6,6 kW",
+    "fastChargeText": "0–80 %: 60 min (gama 2024–2025); CA 0–100 %: 9 h 30 min",
+    "connector": "Tipo 2 + CHAdeMO",
+    "v2l": null
+  },
+  "warranty": {
+    "vehicle": "3 años / 100.000 km de fábrica",
+    "battery": "8 años / 160.000 km (capacidad); ampliable a 10 años / 1.000.000 km con mantenimiento oficial",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Blanco Sonic",
+      "hex": "#f2f1e9"
+    },
+    {
+      "name": "Iridio Sonic",
+      "hex": "#a9a9ad"
+    },
+    {
+      "name": "Gris Sonic",
+      "hex": "#767d81"
+    },
+    {
+      "name": "Titanium",
+      "hex": "#c2c2bf"
+    },
+    {
+      "name": "Negro",
+      "hex": "#111111"
+    },
+    {
+      "name": "Negro Graphite",
+      "hex": "#252a30"
+    },
+    {
+      "name": "Rojo",
+      "hex": "#a41f28"
+    },
+    {
+      "name": "Naranja Carnelian",
+      "hex": "#ce6a30"
+    },
+    {
+      "name": "Verde Oliva",
+      "hex": "#626957"
+    },
+    {
+      "name": "Azul Zafiro",
+      "hex": "#204d9c"
+    },
+    {
+      "name": "Copper Petra",
+      "hex": "#a5654f"
+    }
+  ],
+  "colorSources": [
+    "https://www.lexusauto.es/content/dam/lexus/nmsc/spain/catalogos/Catalogo_UX_EV_MAY23.pdf",
+    "https://prensa.lexusauto.es/lexus-presenta-importantes-novedades-en-el-nuevo-ux-300e-2024/"
+  ],
+  "brandUrl": "https://www.lexusauto.es/modelos/electricos",
+  "discontinued": true,
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Modelo descatalogado desde la gama 2026.",
+    "publicNote": "Descatalogado. Carga rápida mediante CHAdeMO, no CCS."
+  },
+  "buyerNote": "Descatalogado. Carga rápida mediante CHAdeMO, no CCS.",
+  "galleryNote": "UX 300e de 72,8 kWh, galería de la renovación de 2023. El cuadro de instrumentos de algunos acabados cambió en 2024.",
+  "sources": [
+    "https://prensa.lexusauto.es/lexus-presenta-importantes-novedades-en-el-nuevo-ux-300e-2024/",
+    "https://www.lexusauto.es/content/dam/lexus/nmsc/spain/catalogos/Catalogo_UX_EV_MAY23.pdf",
+    "https://prensa.lexusauto.es/lexus-refuerza-su-propuesta-con-la-nueva-gama-ux-2026/",
+    "https://www.lexusauto.es/modelos/electricos",
+    "https://newsroom.lexus.eu/upgrades-improve-the-all-electric-lexus-ux-300e-compact-luxury-suv/",
+    "https://www.lexusauto.es/propietarios/garantia/garantia-del-fabricante",
+    "https://ev-database.org/car/1943/Lexus-UX-300e",
+    "https://autonomiacocheselectricos.es/matriculaciones/lexus/ux/",
+    "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+    "https://media.lexus.co.uk/images/ux-300e-takumi-exterior-static-2023-current/",
+    "https://media.lexus.co.uk/images/ux-300e-takumi-exterior-dynamic-2023-current/",
+    "https://www.km77.com/coches/lexus/ux/2023/estandar/e/ux-300e-e-ux/datos",
+    "https://www.km77.com/coches/lexus/ux/2023/estandar/e/ux-300e-e-uxplus/datos",
+    "https://www.km77.com/coches/lexus/ux/2023/estandar/e/ux-300e-e-relax/datos",
+    "https://www.km77.com/coches/lexus/ux/2023/estandar/e/ux-300e-e-relaxplus/datos"
+  ],
+  "technicalNotes": {
+    "price": "PVP Lexus 06/02/2024 y última tarifa km77 05/2025 coinciden. IVA 21%, descuento oficial 0.",
+    "range": "km77 final e-UX/e-UX+/e-Relax 453; e-Relax+ 445 WLTP. Lexus 2023 y prensa 2024 440–450; se usan fichas exactas de versiones finales, no batería anterior.",
+    "battery": "NMC según EV Database, 64 kWh útiles estimados no confirmados por Lexus; solo 72,8 kWh brutos oficiales en ficha.",
+    "trunk": "Lexus España 2023 367 L bajo bandeja incluyendo hueco bajo piso, 486 L al techo; km77 2025 363 L sin aclarar método. Prioridad catálogo fabricante.",
+    "weight": "Lexus 1800–1855 kg vacío; km77 1830 kg en cuatro acabados finales sin equipamiento adicional.",
+    "charging": "Lexus España 2024 0–80 % 60 min (frente a 80 min en 2023). km77 denomina erróneamente 10–80 %, se mantiene intervalo oficial.",
+    "availability": "Nueva gama UX 2026 solo UX 300h HEV. DGT derivados: 37 UX300e matriculados en 2025, última unidad diciembre 2025; cero 2026 al 17/12. No se presupone que todo stock usado esté agotado.",
+    "photos": "Galería Lexus Media UK junio de 2023 dice copyright free for editorial purposes only. Exteriores de sesión de Edimburgo Daniel Reinhardt, interiores y detalle con EXIF Sony ILCE-7RM4 y artista Agnieszka Doroszewicz. Modelo 72,8 kWh y pantalla táctil nueva; interior LHD 2023, no anterior de 54,3 kWh. Diferencia de cuadro digital MY2024 expresamente indicada."
+  },
+  "images": [
+    "img/cars/lexus-ux-300e/lexus_ux_300e_01.webp",
+    "img/cars/lexus-ux-300e/lexus_ux_300e_02.webp",
+    "img/cars/lexus-ux-300e/lexus_ux_300e_03.webp",
+    "img/cars/lexus-ux-300e/lexus_ux_300e_04.webp",
+    "img/cars/lexus-ux-300e/lexus_ux_300e_05.webp",
+    "img/cars/lexus-ux-300e/lexus_ux_300e_06.webp",
+    "img/cars/lexus-ux-300e/lexus_ux_300e_07.webp",
+    "img/cars/lexus-ux-300e/lexus_ux_300e_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/lexus-ux-300e/lexus_ux_300e_01.webp",
+      "author": "© Lexus / Daniel Reinhardt",
+      "source": "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+      "originalUrl": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2023/06/20230606-z9b-6538-scaled.jpg",
+      "license": "Uso editorial autorizado por Lexus Media",
+      "licenseUrl": "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+      "note": "Vista delantera tres cuartos."
+    },
+    {
+      "path": "/img/cars/lexus-ux-300e/lexus_ux_300e_02.webp",
+      "author": "© Lexus / Daniel Reinhardt",
+      "source": "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+      "originalUrl": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2023/06/20230606-z9a-8169-scaled.jpg",
+      "license": "Uso editorial autorizado por Lexus Media",
+      "licenseUrl": "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+      "note": "Vista frontal."
+    },
+    {
+      "path": "/img/cars/lexus-ux-300e/lexus_ux_300e_03.webp",
+      "author": "© Lexus / Daniel Reinhardt",
+      "source": "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+      "originalUrl": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2023/06/20230607-z9a-2286-scaled.jpg",
+      "license": "Uso editorial autorizado por Lexus Media",
+      "licenseUrl": "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+      "note": "Vista trasera."
+    },
+    {
+      "path": "/img/cars/lexus-ux-300e/lexus_ux_300e_04.webp",
+      "author": "© Lexus / Agnieszka Doroszewicz",
+      "source": "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+      "originalUrl": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2023/06/mc23ux300eeu06.jpg",
+      "license": "Uso editorial autorizado por Lexus Media",
+      "licenseUrl": "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+      "note": "Puesto de conducción con volante a la izquierda."
+    },
+    {
+      "path": "/img/cars/lexus-ux-300e/lexus_ux_300e_05.webp",
+      "author": "© Lexus / Agnieszka Doroszewicz",
+      "source": "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+      "originalUrl": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2023/06/mc23ux300eeu04a.jpg",
+      "license": "Uso editorial autorizado por Lexus Media",
+      "licenseUrl": "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+      "note": "Asientos delanteros y salpicadero."
+    },
+    {
+      "path": "/img/cars/lexus-ux-300e/lexus_ux_300e_06.webp",
+      "author": "© Lexus / Agnieszka Doroszewicz",
+      "source": "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+      "originalUrl": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2023/06/mc23ux300eeudet04.jpg",
+      "license": "Uso editorial autorizado por Lexus Media",
+      "licenseUrl": "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+      "note": "Maletero."
+    },
+    {
+      "path": "/img/cars/lexus-ux-300e/lexus_ux_300e_07.webp",
+      "author": "© Lexus / Agnieszka Doroszewicz",
+      "source": "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+      "originalUrl": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2023/06/mc23ux300eeudet02.jpg",
+      "license": "Uso editorial autorizado por Lexus Media",
+      "licenseUrl": "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+      "note": "Insignia trasera UX 300e."
+    },
+    {
+      "path": "/img/cars/lexus-ux-300e/lexus_ux_300e_08.webp",
+      "author": "© Lexus / Daniel Reinhardt",
+      "source": "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+      "originalUrl": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2023/06/20230606-z9a-9245-scaled.jpg",
+      "license": "Uso editorial autorizado por Lexus Media",
+      "licenseUrl": "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+      "note": "Vista exterior en movimiento."
+    }
+  ],
+  "photoSources": [
+    "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+    "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+    "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+    "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+    "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+    "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+    "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/",
+    "https://media.lexus.co.uk/increased-range-new-features-for-the-all-electric-lexus-ux-300e/"
+  ],
+  "trims": [
+    {
+      "name": "e-UX",
+      "price": "51.500 € (histórico)",
+      "priceValue": 51500,
+      "battery": "72,8 kWh brutos",
+      "batteryType": "NMC (referencia)",
+      "power": "204 CV (150 kW)",
+      "range": "453 km WLTP",
+      "rangeValue": 453,
+      "accel": "7,5 s",
+      "weightKg": 1830,
+      "weightText": "1.830 kg (ficha española)",
+      "trunk": 367,
+      "trunkText": "367 L (catálogo Lexus)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,495 × 1,840 × 1,545 m",
+      "charging": "50 kW CC CHAdeMO / 6,6 kW CA · 0–80 % 60 min",
+      "source": "https://www.km77.com/coches/lexus/ux/2023/estandar/e/ux-300e-e-ux/datos"
+    },
+    {
+      "name": "e-UX+",
+      "price": "52.500 € (histórico)",
+      "priceValue": 52500,
+      "battery": "72,8 kWh brutos",
+      "batteryType": "NMC (referencia)",
+      "power": "204 CV (150 kW)",
+      "range": "453 km WLTP",
+      "rangeValue": 453,
+      "accel": "7,5 s",
+      "weightKg": 1830,
+      "weightText": "1.830 kg (ficha española)",
+      "trunk": 367,
+      "trunkText": "367 L (catálogo Lexus)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,495 × 1,840 × 1,545 m",
+      "charging": "50 kW CC CHAdeMO / 6,6 kW CA · 0–80 % 60 min",
+      "source": "https://www.km77.com/coches/lexus/ux/2023/estandar/e/ux-300e-e-uxplus/datos"
+    },
+    {
+      "name": "e-Relax",
+      "price": "57.500 € (histórico)",
+      "priceValue": 57500,
+      "battery": "72,8 kWh brutos",
+      "batteryType": "NMC (referencia)",
+      "power": "204 CV (150 kW)",
+      "range": "453 km WLTP",
+      "rangeValue": 453,
+      "accel": "7,5 s",
+      "weightKg": 1830,
+      "weightText": "1.830 kg (ficha española)",
+      "trunk": 367,
+      "trunkText": "367 L (catálogo Lexus)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,495 × 1,840 × 1,545 m",
+      "charging": "50 kW CC CHAdeMO / 6,6 kW CA · 0–80 % 60 min",
+      "source": "https://www.km77.com/coches/lexus/ux/2023/estandar/e/ux-300e-e-relax/datos"
+    },
+    {
+      "name": "e-Relax+",
+      "price": "61.500 € (histórico)",
+      "priceValue": 61500,
+      "battery": "72,8 kWh brutos",
+      "batteryType": "NMC (referencia)",
+      "power": "204 CV (150 kW)",
+      "range": "445 km WLTP",
+      "rangeValue": 445,
+      "accel": "7,5 s",
+      "weightKg": 1830,
+      "weightText": "1.830 kg (ficha española)",
+      "trunk": 367,
+      "trunkText": "367 L (catálogo Lexus)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,495 × 1,840 × 1,545 m",
+      "charging": "50 kW CC CHAdeMO / 6,6 kW CA · 0–80 % 60 min",
+      "source": "https://www.km77.com/coches/lexus/ux/2023/estandar/e/ux-300e-e-relaxplus/datos"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Lexus UX 300e — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=lexus-ux-300e+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/lexus-ux-300e/lexus_ux_300e_01.webp"
+    }
+  ]
+},
+{
+  "id": 294,
+  "brand": "Tesla",
+  "model": "Model S (2021–2025)",
+  "brandSlug": "tesla",
+  "slug": "tesla-model-s-2021",
+  "type": "Berlina",
+  "launchYear": 2021,
+  "discontinued": true,
+  "brandInfo": {
+    "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Teslalogo.png",
+    "group": "Tesla, Inc.",
+    "relation": "Fabricante",
+    "note": "Tesla es un fabricante estadounidense especializado en vehículos eléctricos, baterías y tecnologías energéticas."
+  },
+  "countryOrigin": "Estados Unidos",
+  "automotiveGroup": "Tesla, Inc.",
+  "priceMin": 109990,
+  "priceMax": 119990,
+  "priceText": "109.990–119.990 € (PVP histórico)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Tarifa española histórica de abril de 2025, IVA incluido, antes de ayudas y descuentos.",
+    "source": "https://www.km77.com/coches/tesla/model-s/2021/estandar/estandar/model-s-motor-dual-traccion-integral/datos/equipamiento"
+  },
+  "minRangeVal": 600,
+  "maxRangeVal": 634,
+  "rangeText": "600–634 km WLTP",
+  "batteryText": "100 kWh brutos / 95 kWh útiles (estimación)",
+  "batteryType": "NCA (referencia)",
+  "powerText": "670–1.020 CV",
+  "trunk": 709,
+  "trunkText": "709 L",
+  "frunk": 89,
+  "frunkText": "89 L",
+  "seats": 5,
+  "seatsText": "5",
+  "acceleration": "2,1–3,2 s (Plaid sin rollout)",
+  "dimensions": "5,021 × 1,987 × 1,431 m",
+  "charging": "250 kW CC / 11 kW CA",
+  "weightKg": 2170,
+  "weightText": "2.170–2.265 kg (orden de marcha UE)",
+  "description": "La berlina de gran autonomía de Tesla recibió en 2021 una actualización importante, con un habitáculo rediseñado, una pantalla central horizontal y una segunda pantalla para pasajeros traseros. La gama española de 2023–2025 constaba de la versión de dos motores y la deportiva Plaid de tres motores.",
+  "highlights": [
+    "634 km WLTP en la versión de dos motores",
+    "709 L de maletero trasero y 89 L delantero",
+    "Carga rápida de 250 kW"
+  ],
+  "considerations": [
+    "Los 2,1 s del Plaid excluyen el rollout.",
+    "La capacidad exacta de batería no fue publicada por Tesla.",
+    "Modelo descatalogado; precio histórico, no una tarifa de segunda mano."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Conducción en carretera",
+    "Uso familiar"
+  ],
+  "chargingInfo": {
+    "dcMax": "250 kW",
+    "acMax": "11 kW",
+    "connector": "CCS2 (CC) / Tipo 2 (CA)"
+  },
+  "warranty": {
+    "vehicle": "4 años / 80.000 km",
+    "battery": "8 años / 240.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Azul Oscuro",
+      "hex": "#19344c"
+    },
+    {
+      "name": "Blanco Perla Multicapa",
+      "hex": "#eeedeb"
+    },
+    {
+      "name": "Negro Sólido",
+      "hex": "#171719"
+    },
+    {
+      "name": "Ultra Rojo",
+      "hex": "#8e0f16"
+    },
+    {
+      "name": "Gris Sigilo",
+      "hex": "#55575b"
+    },
+    {
+      "name": "Plateado Lunar",
+      "hex": "#b5b5b5"
+    }
+  ],
+  "colorSources": [
+    "https://www.km77.com/coches/tesla/model-s/2021/estandar/estandar/model-s-motor-dual-traccion-integral/datos/equipamiento",
+    "https://www.km77.com/coches/tesla/model-s/2021/estandar/plaid/model-s-plaid/datos/equipamiento"
+  ],
+  "brandUrl": "https://www.tesla.com/es_es/models?redirect=no",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Modelo descatalogado",
+    "publicNote": "Modelo descatalogado. Tarifa histórica de abril de 2025, anterior a la actualización de octubre de 2025."
+  },
+  "buyerNote": "Modelo descatalogado. Tarifa histórica de abril de 2025, anterior a la actualización de octubre de 2025.",
+  "galleryNote": "Fotografías de unidades europeas de la generación 2021–2025; galería incluida de la prueba española del Model S Plaid de 2023.",
+  "sources": [
+    "https://www.km77.com/coches/tesla/model-s/2021/estandar/estandar/model-s-motor-dual-traccion-integral/datos",
+    "https://www.km77.com/coches/tesla/model-s/2021/estandar/plaid/model-s-plaid/datos",
+    "https://www.km77.com/coches/tesla/model-s/2021/estandar/estandar/model-s-motor-dual-traccion-integral/datos/equipamiento",
+    "https://www.km77.com/coches/tesla/model-s/2021/estandar/plaid/model-s-plaid/datos/equipamiento",
+    "https://www.tesla.com/es_es/support/vehicle-warranty",
+    "https://ev-database.org/car/1404/Tesla-Model-S-Dual-Motor",
+    "https://ev-database.org/car/1405/Tesla-Model-S-Plaid",
+    "https://electrek.co/2026/04/01/tesla-model-s-x-production-over-only-inventory-left/"
+  ],
+  "technicalNotes": {
+    "price": "Tarifa histórica km77 abril 2025, IVA 21 %, descuento 0. No representa precio de segunda mano.",
+    "battery": "EV Database estima 100 kWh brutos y 95 útiles, química NCA; Tesla no publica capacidad exacta.",
+    "weight": "Masa en orden de marcha (UE, incluye 75 kg conductor).",
+    "photos": "Galería de Motor.es de la prueba española MY2023, bajo licencia CC BY 4.0 expresa, y Alexander-93 (CC BY-SA 4.0)."
+  },
+  "images": [
+    "img/cars/tesla-model-s-2021/tesla_model_s_2021_01.webp",
+    "img/cars/tesla-model-s-2021/tesla_model_s_2021_02.webp",
+    "img/cars/tesla-model-s-2021/tesla_model_s_2021_03.webp",
+    "img/cars/tesla-model-s-2021/tesla_model_s_2021_04.webp",
+    "img/cars/tesla-model-s-2021/tesla_model_s_2021_05.webp",
+    "img/cars/tesla-model-s-2021/tesla_model_s_2021_06.webp",
+    "img/cars/tesla-model-s-2021/tesla_model_s_2021_07.webp",
+    "img/cars/tesla-model-s-2021/tesla_model_s_2021_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/tesla-model-s-2021/tesla_model_s_2021_01.webp",
+      "author": "Alexander-93",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_S_Plaid_Autofr%C3%BChling_Ulm_IMG_9278.jpg"
+    },
+    {
+      "path": "/img/cars/tesla-model-s-2021/tesla_model_s_2021_02.webp",
+      "author": "Motor.es",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.motor.es/tesla/model-s/fotos/tesla-model-s-plaid-blanco-perla-my2023-321",
+      "originalUrl": "https://images.motor.es/galerias/coches-nuevos/tesla-model-s-plaid-blanco-perla/tesla-model-s-plaid-blanco-perla-36186-1672834830_26.jpg"
+    },
+    {
+      "path": "/img/cars/tesla-model-s-2021/tesla_model_s_2021_03.webp",
+      "author": "Motor.es",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.motor.es/tesla/model-s/fotos/tesla-model-s-plaid-blanco-perla-my2023-321",
+      "originalUrl": "https://images.motor.es/galerias/coches-nuevos/tesla-model-s-plaid-blanco-perla/tesla-model-s-plaid-blanco-perla-36179-1672834822_19.jpg"
+    },
+    {
+      "path": "/img/cars/tesla-model-s-2021/tesla_model_s_2021_04.webp",
+      "author": "Motor.es",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.motor.es/tesla/model-s/fotos/tesla-model-s-plaid-blanco-perla-my2023-321/2",
+      "originalUrl": "https://images.motor.es/galerias/coches-nuevos/tesla-model-s-plaid-blanco-perla/tesla-model-s-plaid-blanco-perla-36196-1672834841_36.jpg"
+    },
+    {
+      "path": "/img/cars/tesla-model-s-2021/tesla_model_s_2021_05.webp",
+      "author": "Motor.es",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.motor.es/tesla/model-s/fotos/tesla-model-s-plaid-blanco-perla-my2023-321/2",
+      "originalUrl": "https://images.motor.es/galerias/coches-nuevos/tesla-model-s-plaid-blanco-perla/tesla-model-s-plaid-blanco-perla-36199-1672834844_39.jpg"
+    },
+    {
+      "path": "/img/cars/tesla-model-s-2021/tesla_model_s_2021_06.webp",
+      "author": "Motor.es",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.motor.es/tesla/model-s/fotos/tesla-model-s-plaid-blanco-perla-my2023-321/2",
+      "originalUrl": "https://images.motor.es/galerias/coches-nuevos/tesla-model-s-plaid-blanco-perla/tesla-model-s-plaid-blanco-perla-36214-1672834857_54.jpg"
+    },
+    {
+      "path": "/img/cars/tesla-model-s-2021/tesla_model_s_2021_07.webp",
+      "author": "Motor.es",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.motor.es/tesla/model-s/fotos/tesla-model-s-plaid-blanco-perla-my2023-321/3",
+      "originalUrl": "https://images.motor.es/galerias/coches-nuevos/tesla-model-s-plaid-blanco-perla/tesla-model-s-plaid-blanco-perla-36217-1672834861_57.jpg"
+    },
+    {
+      "path": "/img/cars/tesla-model-s-2021/tesla_model_s_2021_08.webp",
+      "author": "Motor.es",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.motor.es/tesla/model-s/fotos/tesla-model-s-plaid-blanco-perla-my2023-321",
+      "originalUrl": "https://images.motor.es/galerias/coches-nuevos/tesla-model-s-plaid-blanco-perla/tesla-model-s-plaid-blanco-perla-36164-1672834808_4.jpg"
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Tesla_Model_S_Plaid_Autofr%C3%BChling_Ulm_IMG_9278.jpg",
+    "https://www.motor.es/tesla/model-s/fotos/tesla-model-s-plaid-blanco-perla-my2023-321",
+    "https://www.motor.es/tesla/model-s/fotos/tesla-model-s-plaid-blanco-perla-my2023-321",
+    "https://www.motor.es/tesla/model-s/fotos/tesla-model-s-plaid-blanco-perla-my2023-321/2",
+    "https://www.motor.es/tesla/model-s/fotos/tesla-model-s-plaid-blanco-perla-my2023-321/2",
+    "https://www.motor.es/tesla/model-s/fotos/tesla-model-s-plaid-blanco-perla-my2023-321/2",
+    "https://www.motor.es/tesla/model-s/fotos/tesla-model-s-plaid-blanco-perla-my2023-321/3",
+    "https://www.motor.es/tesla/model-s/fotos/tesla-model-s-plaid-blanco-perla-my2023-321"
+  ],
+  "trims": [
+    {
+      "name": "Motor dual AWD",
+      "price": "109.990 € (histórico)",
+      "priceValue": 109990,
+      "battery": "100 kWh brutos / 95 kWh útiles (estimación)",
+      "batteryType": "NCA (referencia)",
+      "power": "670 CV (493 kW)",
+      "range": "634 km WLTP",
+      "rangeValue": 634,
+      "accel": "3,2 s",
+      "weightKg": 2170,
+      "weightText": "2.170 kg (UE)",
+      "trunk": 709,
+      "trunkText": "709 L",
+      "frunkText": "89 L",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "5,021 × 1,987 × 1,431 m",
+      "charging": "250 kW CC / 11 kW CA",
+      "source": "https://www.km77.com/coches/tesla/model-s/2021/estandar/estandar/model-s-motor-dual-traccion-integral/datos"
+    },
+    {
+      "name": "Plaid",
+      "price": "119.990 € (histórico)",
+      "priceValue": 119990,
+      "battery": "100 kWh brutos / 95 kWh útiles (estimación)",
+      "batteryType": "NCA (referencia)",
+      "power": "1.020 CV (750 kW)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "accel": "2,1 s (sin rollout)",
+      "weightKg": 2265,
+      "weightText": "2.265 kg (UE)",
+      "trunk": 709,
+      "trunkText": "709 L",
+      "frunkText": "89 L",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "5,021 × 1,987 × 1,431 m",
+      "charging": "250 kW CC / 11 kW CA",
+      "source": "https://www.km77.com/coches/tesla/model-s/2021/estandar/plaid/model-s-plaid/datos"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Tesla Model S (2021–2025) — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=tesla-model-s-2021+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/tesla-model-s-2021/tesla_model_s_2021_01.webp"
+    }
+  ]
+},
+{
+  "id": 295,
+  "brand": "Tesla",
+  "model": "Model X (2021–2025)",
+  "brandSlug": "tesla",
+  "slug": "tesla-model-x-2021",
+  "type": "SUV",
+  "launchYear": 2021,
+  "discontinued": true,
+  "brandInfo": {
+    "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Teslalogo.png",
+    "group": "Tesla, Inc.",
+    "relation": "Fabricante",
+    "note": "Tesla es un fabricante estadounidense especializado en vehículos eléctricos, baterías y tecnologías energéticas."
+  },
+  "countryOrigin": "Estados Unidos",
+  "automotiveGroup": "Tesla, Inc.",
+  "priceMin": 114990,
+  "priceMax": 124990,
+  "priceText": "114.990–124.990 € (PVP histórico)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Tarifa española histórica de abril de 2025, IVA incluido, antes de ayudas y descuentos.",
+    "source": "https://www.km77.com/coches/tesla/model-x/2021/estandar/estandar/model-x-motor-dual-traccion-integral/datos/equipamiento"
+  },
+  "minRangeVal": 543,
+  "maxRangeVal": 576,
+  "rangeText": "543–576 km WLTP",
+  "batteryText": "100 kWh brutos / 95 kWh útiles (estimación)",
+  "batteryType": "NCA (referencia)",
+  "powerText": "670–1.020 CV",
+  "trunk": 1050,
+  "trunkText": "425–1.050 L según plazas",
+  "frunk": 183,
+  "frunkText": "183 L",
+  "seats": 7,
+  "seatsText": "5, 6 o 7 según versión",
+  "acceleration": "2,6–3,9 s (Plaid sin rollout)",
+  "dimensions": "5,057 × 1,999 × 1,680 m",
+  "charging": "250 kW CC / 11 kW CA",
+  "weightKg": 2415,
+  "weightText": "2.415–2.539 kg (orden de marcha UE)",
+  "description": "SUV eléctrico de lujo de Tesla con puertas traseras de ala de halcón, tracción total y configuraciones de cinco, seis o siete plazas. La actualización de 2021 renovó el interior e introdujo una pantalla central horizontal. La versión Plaid equipa tres motores, 1.020 CV y seis plazas.",
+  "highlights": [
+    "Hasta siete plazas en la versión de dos motores",
+    "Puertas traseras de ala de halcón",
+    "Remolque de hasta 2.250 kg"
+  ],
+  "considerations": [
+    "Los 2,6 s del Plaid excluyen el rollout.",
+    "El maletero tiene 425 L con las seis o siete plazas ocupadas.",
+    "La configuración AWD de seis plazas costaba 7.800 € más que la de cinco."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Conducción en carretera",
+    "Uso familiar"
+  ],
+  "chargingInfo": {
+    "dcMax": "250 kW",
+    "acMax": "11 kW",
+    "connector": "CCS2 (CC) / Tipo 2 (CA)"
+  },
+  "warranty": {
+    "vehicle": "4 años / 80.000 km",
+    "battery": "8 años / 240.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Azul Oscuro",
+      "hex": "#19344c"
+    },
+    {
+      "name": "Blanco Perla Multicapa",
+      "hex": "#eeedeb"
+    },
+    {
+      "name": "Negro Sólido",
+      "hex": "#171719"
+    },
+    {
+      "name": "Ultra Rojo",
+      "hex": "#8e0f16"
+    },
+    {
+      "name": "Gris Sigilo",
+      "hex": "#55575b"
+    },
+    {
+      "name": "Plateado Lunar",
+      "hex": "#b5b5b5"
+    }
+  ],
+  "colorSources": [
+    "https://www.km77.com/coches/tesla/model-x/2021/estandar/estandar/model-x-motor-dual-traccion-integral/datos/equipamiento",
+    "https://www.km77.com/coches/tesla/model-x/2021/estandar/plaid/model-x-plaid/datos/equipamiento"
+  ],
+  "brandUrl": "https://www.tesla.com/es_es/modelx?redirect=no",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Modelo descatalogado",
+    "publicNote": "Modelo descatalogado. Tarifa histórica de abril de 2025, anterior a la actualización de octubre de 2025."
+  },
+  "buyerNote": "Modelo descatalogado. Tarifa histórica de abril de 2025, anterior a la actualización de octubre de 2025.",
+  "galleryNote": "Unidades de la generación 2021–2025, incluida una unidad norteamericana fotografiada posteriormente; el equipamiento puede variar según mercado y versión.",
+  "sources": [
+    "https://www.km77.com/coches/tesla/model-x/2021/estandar/estandar/model-x-motor-dual-traccion-integral/datos",
+    "https://www.km77.com/coches/tesla/model-x/2021/estandar/plaid/model-x-plaid/datos",
+    "https://www.km77.com/coches/tesla/model-x/2021/estandar/estandar/model-x-motor-dual-traccion-integral/datos/equipamiento",
+    "https://www.km77.com/coches/tesla/model-x/2021/estandar/plaid/model-x-plaid/datos/equipamiento",
+    "https://www.tesla.com/es_es/support/vehicle-warranty",
+    "https://ev-database.org/car/1407/Tesla-Model-X-Dual-Motor",
+    "https://ev-database.org/car/1408/Tesla-Model-X-Plaid",
+    "https://electrek.co/2026/04/01/tesla-model-s-x-production-over-only-inventory-left/",
+    "https://www.km77.com/coches/tesla/model-x/2021/estandar/estandar/model-x-motor-dual-traccion-integral-7-plazas/datos",
+    "https://www.km77.com/coches/tesla/model-x/2021/estandar/estandar/model-x-motor-dual-traccion-integral-7-plazas/datos/equipamiento",
+    "https://www.carmanualsonline.info/tesla-model-x-2023-owners-manual/?srch=cargo",
+    "https://www.tesla.com/ownersmanual/modelx/en_jp/GUID-91E5877F-3CD2-4B3B-B2B8-B5DB4A6C0A05.html"
+  ],
+  "technicalNotes": {
+    "price": "Tarifa histórica km77 abril 2025, IVA 21 %, descuento 0. No representa precio de segunda mano.",
+    "battery": "EV Database estima 100 kWh brutos y 95 útiles, química NCA; Tesla no publica capacidad exacta.",
+    "weight": "Masa en orden de marcha (UE, incluye 75 kg conductor).",
+    "photos": "Fotografías de unidades de la generación anterior al restyling de octubre de 2025, con créditos individuales.",
+    "trunk": "Manual histórico 2023: cinco plazas en uso 1.050 L trasero; seis/siete plazas en uso 425 L; delantero 183 L."
+  },
+  "images": [
+    "img/cars/tesla-model-x-2021/tesla_model_x_2021_01.webp",
+    "img/cars/tesla-model-x-2021/tesla_model_x_2021_02.webp",
+    "img/cars/tesla-model-x-2021/tesla_model_x_2021_03.webp",
+    "img/cars/tesla-model-x-2021/tesla_model_x_2021_04.webp",
+    "img/cars/tesla-model-x-2021/tesla_model_x_2021_05.webp",
+    "img/cars/tesla-model-x-2021/tesla_model_x_2021_06.webp",
+    "img/cars/tesla-model-x-2021/tesla_model_x_2021_07.webp",
+    "img/cars/tesla-model-x-2021/tesla_model_x_2021_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/tesla-model-x-2021/tesla_model_x_2021_01.webp",
+      "author": "Ethan Llamas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_X_Plaid_Shadow_Grey_01.jpg"
+    },
+    {
+      "path": "/img/cars/tesla-model-x-2021/tesla_model_x_2021_02.webp",
+      "author": "HJUdall",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:23_Tesla_Model_X_Plaid.jpg"
+    },
+    {
+      "path": "/img/cars/tesla-model-x-2021/tesla_model_x_2021_03.webp",
+      "author": "Ethan Llamas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_X_Plaid_Shadow_Grey_02.jpg"
+    },
+    {
+      "path": "/img/cars/tesla-model-x-2021/tesla_model_x_2021_04.webp",
+      "author": "Mpelas199",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_X_Plaid_Interior.jpg"
+    },
+    {
+      "path": "/img/cars/tesla-model-x-2021/tesla_model_x_2021_05.webp",
+      "author": "Mpelas199",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_X_Plaid_Interior_2.jpg"
+    },
+    {
+      "path": "/img/cars/tesla-model-x-2021/tesla_model_x_2021_06.webp",
+      "author": "Mpelas199",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_X_Plaid_CCS2_Charger_Port.jpg"
+    },
+    {
+      "path": "/img/cars/tesla-model-x-2021/tesla_model_x_2021_07.webp",
+      "author": "Mpelas199",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_X_Plaid_Front_3.jpg"
+    },
+    {
+      "path": "/img/cars/tesla-model-x-2021/tesla_model_x_2021_08.webp",
+      "author": "Mpelas199",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_X_Plaid_Back.jpg"
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Tesla_Model_X_Plaid_Shadow_Grey_01.jpg",
+    "https://commons.wikimedia.org/wiki/File:23_Tesla_Model_X_Plaid.jpg",
+    "https://commons.wikimedia.org/wiki/File:Tesla_Model_X_Plaid_Shadow_Grey_02.jpg",
+    "https://commons.wikimedia.org/wiki/File:Tesla_Model_X_Plaid_Interior.jpg",
+    "https://commons.wikimedia.org/wiki/File:Tesla_Model_X_Plaid_Interior_2.jpg",
+    "https://commons.wikimedia.org/wiki/File:Tesla_Model_X_Plaid_CCS2_Charger_Port.jpg",
+    "https://commons.wikimedia.org/wiki/File:Tesla_Model_X_Plaid_Front_3.jpg",
+    "https://commons.wikimedia.org/wiki/File:Tesla_Model_X_Plaid_Back.jpg"
+  ],
+  "trims": [
+    {
+      "name": "Motor dual AWD (5 plazas)",
+      "price": "114.990 € (histórico)",
+      "priceValue": 114990,
+      "battery": "100 kWh brutos / 95 kWh útiles (estimación)",
+      "batteryType": "NCA (referencia)",
+      "power": "670 CV (493 kW)",
+      "range": "576 km WLTP",
+      "rangeValue": 576,
+      "accel": "3,9 s",
+      "weightKg": 2415,
+      "weightText": "2.415 kg (UE)",
+      "trunk": 1050,
+      "trunkText": "1.050 L",
+      "frunkText": "183 L",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "5,057 × 1,999 × 1,680 m",
+      "charging": "250 kW CC / 11 kW CA",
+      "source": "https://www.km77.com/coches/tesla/model-x/2021/estandar/estandar/model-x-motor-dual-traccion-integral/datos"
+    },
+    {
+      "name": "Motor dual AWD (7 plazas)",
+      "price": "119.290 € (histórico)",
+      "priceValue": 119290,
+      "battery": "100 kWh brutos / 95 kWh útiles (estimación)",
+      "batteryType": "NCA (referencia)",
+      "power": "670 CV (493 kW)",
+      "range": "576 km WLTP",
+      "rangeValue": 576,
+      "accel": "3,9 s",
+      "weightKg": null,
+      "weightText": "No confirmado",
+      "trunk": 425,
+      "trunkText": "425 L con siete plazas en uso",
+      "frunkText": "183 L",
+      "seats": 7,
+      "seatsText": "7",
+      "dimensions": "5,057 × 1,999 × 1,680 m",
+      "charging": "250 kW CC / 11 kW CA",
+      "source": "https://www.km77.com/coches/tesla/model-x/2021/estandar/estandar/model-x-motor-dual-traccion-integral-7-plazas/datos"
+    },
+    {
+      "name": "Motor dual AWD (6 plazas)",
+      "price": "122.790 € (histórico)",
+      "priceValue": 122790,
+      "battery": "100 kWh brutos / 95 kWh útiles (estimación)",
+      "batteryType": "NCA (referencia)",
+      "power": "670 CV (493 kW)",
+      "range": "No confirmado",
+      "rangeValue": null,
+      "accel": "3,9 s",
+      "weightKg": null,
+      "weightText": "No confirmado",
+      "trunk": 425,
+      "trunkText": "425 L con seis plazas en uso",
+      "frunkText": "183 L",
+      "seats": 6,
+      "seatsText": "6",
+      "dimensions": "5,057 × 1,999 × 1,680 m",
+      "charging": "250 kW CC / 11 kW CA",
+      "source": "https://www.km77.com/coches/tesla/model-x/2021/estandar/estandar/model-x-motor-dual-traccion-integral/datos/equipamiento"
+    },
+    {
+      "name": "Plaid (6 plazas)",
+      "price": "124.990 € (histórico)",
+      "priceValue": 124990,
+      "battery": "100 kWh brutos / 95 kWh útiles (estimación)",
+      "batteryType": "NCA (referencia)",
+      "power": "1.020 CV (750 kW)",
+      "range": "543 km WLTP",
+      "rangeValue": 543,
+      "accel": "2,6 s (sin rollout)",
+      "weightKg": 2539,
+      "weightText": "2.539 kg (UE)",
+      "trunk": 425,
+      "trunkText": "425 L con seis plazas en uso",
+      "frunkText": "183 L",
+      "seats": 6,
+      "seatsText": "6",
+      "dimensions": "5,057 × 1,999 × 1,680 m",
+      "charging": "250 kW CC / 11 kW CA",
+      "source": "https://www.km77.com/coches/tesla/model-x/2021/estandar/plaid/model-x-plaid/datos"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Tesla Model X (2021–2025) — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=tesla-model-x-2021+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/tesla-model-x-2021/tesla_model_x_2021_01.webp"
+    }
+  ]
+},
+{
+  "id": 296,
+  "brand": "Aixam",
+  "model": "City Eléctrico",
+  "brandSlug": "aixam",
+  "slug": "aixam-city-electrico",
+  "type": "Cuadriciclo ligero",
+  "launchYear": 2023,
+  "brandInfo": {
+    "logo": "img/brands/aixam.svg",
+    "group": "Polaris Industries",
+    "relation": "Marca del grupo",
+    "note": "Aixam, fundada en Francia en 1983, pertenece al grupo Polaris desde 2013."
+  },
+  "countryOrigin": "Francia",
+  "automotiveGroup": "Polaris Industries",
+  "brandUrl": "https://www.aixam-mega.com/es/coche-sin-carnet-city-electric",
+  "priceMin": 13999,
+  "priceMax": 17999,
+  "priceText": "13.999–17.999 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP base en España, IVA incluido, antes de ayudas y sin financiación. Incluye preentrega y transporte al concesionario (salvo Canarias); matriculación aparte.",
+    "source": "https://www.aixam-mega.com/es/coche-sin-carnet-city-electric"
+  },
+  "minRangeVal": null,
+  "maxRangeVal": null,
+  "rangeText": "75–113 km WMTC",
+  "batteryText": "5,54–7,44 kWh",
+  "batteryType": "NMC",
+  "powerText": "8,2 CV (6 kW)",
+  "trunk": 422,
+  "trunkText": "422 L",
+  "frunk": 0,
+  "frunkText": "No",
+  "seats": 2,
+  "seatsText": "2",
+  "acceleration": "No aplicable (velocidad máxima de 45 km/h)",
+  "dimensions": "2,789–2,800 × 1,500 m (largo × ancho) · batalla 1,795 m",
+  "weightKg": 398,
+  "weightText": "398–415 kg",
+  "charging": "Enchufe doméstico · 2 h 30 min (batería de 5,54 kWh) · sin carga rápida CC",
+  "chargingInfo": {
+    "dcMax": "No",
+    "acMax": "No publicado",
+    "fastChargeText": "Recarga doméstica, sin carga rápida CC",
+    "connector": "Toma doméstica 230 V"
+  },
+  "description": "El City eléctrico es el cuadriciclo compacto de la gama principal de Aixam, con dos plazas y tres niveles de acabado. En la ciudad ofrece la comodidad de un habitáculo cerrado, un maletero de 422 litros y dos tamaños de batería. La gama más reciente cuenta con una pantalla panorámica de 58 cm.",
+  "highlights": [
+    "Dos baterías NMC: 75 o 113 km WMTC.",
+    "Maletero de 422 litros en menos de 2,80 metros.",
+    "Cargador de uso doméstico y sensor de aparcamiento."
+  ],
+  "considerations": [
+    "Cuadriciclo ligero L6e: permiso AM desde 15 años en España.",
+    "Limitado a 45 km/h; no apto para autopistas.",
+    "El aire acondicionado es opcional; sin carga rápida CC."
+  ],
+  "idealFor": [
+    "Movilidad urbana",
+    "Desplazamientos diarios",
+    "Segundo vehículo"
+  ],
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "5 años (consultar condiciones)",
+    "capacity": "No publicada",
+    "source": "https://www.aixam-mega.com/es/motorizacion"
+  },
+  "colors": [
+    {
+      "name": "Azul Colvert",
+      "hex": "#1B6773"
+    },
+    {
+      "name": "Azul Zafiro",
+      "hex": "#255B92"
+    },
+    {
+      "name": "Blanco Puro",
+      "hex": "#F3F4EF"
+    },
+    {
+      "name": "Gris Satinado",
+      "hex": "#A6A9A9"
+    },
+    {
+      "name": "Gris Titanio",
+      "hex": "#6A747C"
+    },
+    {
+      "name": "Negro",
+      "hex": "#222222"
+    },
+    {
+      "name": "Rojo Nacarado",
+      "hex": "#AA2837"
+    }
+  ],
+  "colorSources": [
+    "https://www.aixam-mega.com/es/coche-sin-carnet/pack",
+    "https://www.aixam-mega.com/es/coche-sin-carnet-city-electric/pack-electrico",
+    "https://www.aixam-mega.com/es/coche-sin-carnet/sport",
+    "https://www.aixam-mega.com/es/coche-sin-carnet/gto"
+  ],
+  "technicalNotes": {
+    "price": "PVP oficial España 13.999/14.999/16.799/17.999 € confirmado por tarifa Tifón 7/4/2026 y gama fabricante.",
+    "battery": "Ficha técnica 5,54 kWh (encabezado precio 5,44 erróneo); 7,44 kWh larga.",
+    "range": "WMTC, valores nulos de ranking WLTP.",
+    "trunk": "422 L ficha técnica y página general, no 492 del equipamiento genérico.",
+    "photos": "Cuatro Commons e-City (Pack/Sport 2025 y City Electric 2027), cuatro prensa biblioteca portuguesa bajo secciones explícitas e-City Pack/Sport. Todos modelos misma generación Ambition; interior actualizado España 2026.",
+    "charge": "2h30 batería estándar según motor oficial; duración exacta larga no publicada en ficha de City."
+  },
+  "trims": [
+    {
+      "name": "Pack 5,54 kWh",
+      "price": "13.999 €",
+      "priceValue": 13999,
+      "battery": "5,54 kWh",
+      "batteryType": "NMC",
+      "power": "8,2 CV (6 kW)",
+      "range": "75 km WMTC",
+      "rangeValue": null,
+      "accel": "No aplicable (45 km/h)",
+      "weightKg": 398,
+      "weightText": "398 kg",
+      "trunk": 422,
+      "trunkText": "422 L",
+      "frunkText": "No",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "2,789 × 1,500 m (largo × ancho)",
+      "charging": "Enchufe doméstico · 2 h 30 min",
+      "traction": "Delantera",
+      "source": "https://www.aixam-mega.com/es/coche-sin-carnet/pack"
+    },
+    {
+      "name": "Pack 7,44 kWh",
+      "price": "14.999 €",
+      "priceValue": 14999,
+      "battery": "7,44 kWh",
+      "batteryType": "NMC",
+      "power": "8,2 CV (6 kW)",
+      "range": "113 km WMTC",
+      "rangeValue": null,
+      "accel": "No aplicable (45 km/h)",
+      "weightKg": 415,
+      "weightText": "415 kg",
+      "trunk": 422,
+      "trunkText": "422 L",
+      "frunkText": "No",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "2,789 × 1,500 m (largo × ancho)",
+      "charging": "Enchufe doméstico · duración no publicada",
+      "traction": "Delantera",
+      "source": "https://www.aixam-mega.com/es/coche-sin-carnet-city-electric/pack-electrico"
+    },
+    {
+      "name": "Sport",
+      "price": "16.799 €",
+      "priceValue": 16799,
+      "battery": "7,44 kWh",
+      "batteryType": "NMC",
+      "power": "8,2 CV (6 kW)",
+      "range": "113 km WMTC",
+      "rangeValue": null,
+      "accel": "No aplicable (45 km/h)",
+      "weightKg": 415,
+      "weightText": "415 kg",
+      "trunk": 422,
+      "trunkText": "422 L",
+      "frunkText": "No",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "2,789 × 1,500 m (largo × ancho)",
+      "charging": "Enchufe doméstico · duración no publicada",
+      "traction": "Delantera",
+      "source": "https://www.aixam-mega.com/es/coche-sin-carnet/sport"
+    },
+    {
+      "name": "GTO",
+      "price": "17.999 €",
+      "priceValue": 17999,
+      "battery": "7,44 kWh",
+      "batteryType": "NMC",
+      "power": "8,2 CV (6 kW)",
+      "range": "113 km WMTC",
+      "rangeValue": null,
+      "accel": "No aplicable (45 km/h)",
+      "weightKg": 415,
+      "weightText": "415 kg",
+      "trunk": 422,
+      "trunkText": "422 L",
+      "frunkText": "No",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "2,800 × 1,500 m (largo × ancho)",
+      "charging": "Enchufe doméstico · duración no publicada",
+      "traction": "Delantera",
+      "source": "https://www.aixam-mega.com/es/coche-sin-carnet/gto"
+    }
+  ],
+  "sources": [
+    "https://www.aixam-mega.com/es/coche-sin-carnet-city-electric",
+    "https://www.aixam-mega.com/es/coche-sin-carnet/pack",
+    "https://www.aixam-mega.com/es/coche-sin-carnet-city-electric/pack-electrico",
+    "https://www.aixam-mega.com/es/coche-sin-carnet/sport",
+    "https://www.aixam-mega.com/es/coche-sin-carnet/gto",
+    "https://www.aixam-mega.com/es/motorizacion",
+    "https://www.tifonmotor.com/kawasaki/documentos/precios/Aixam-PVP-08-04-26.pdf",
+    "https://www.aixam-mega.com/es/-cuanto-cuesta-cambiar-las-baterias-de-un-cuadriciclo-ligero"
+  ],
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Gama española verificada.",
+    "publicNote": "Autonomía WMTC; permiso AM desde 15 años."
+  },
+  "buyerNote": "Cuadriciclo L6e de 45 km/h; permiso AM desde 15 años.",
+  "galleryNote": "Imágenes de diferentes acabados de la gama eléctrica. El equipamiento puede variar según la versión.",
+  "images": [
+    "img/cars/aixam-city-electrico/aixam_city_electrico_01.webp",
+    "img/cars/aixam-city-electrico/aixam_city_electrico_02.webp",
+    "img/cars/aixam-city-electrico/aixam_city_electrico_03.webp",
+    "img/cars/aixam-city-electrico/aixam_city_electrico_04.webp",
+    "img/cars/aixam-city-electrico/aixam_city_electrico_05.webp",
+    "img/cars/aixam-city-electrico/aixam_city_electrico_06.webp",
+    "img/cars/aixam-city-electrico/aixam_city_electrico_07.webp",
+    "img/cars/aixam-city-electrico/aixam_city_electrico_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/aixam-city-electrico/aixam_city_electrico_01.webp",
+      "author": "Bagnole55",
+      "source": "https://commons.wikimedia.org/wiki/File:Aixam_City_Electric_2027.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Conversión a WebP y cambio de tamaño, sin recorte."
+    },
+    {
+      "path": "/img/cars/aixam-city-electrico/aixam_city_electrico_02.webp",
+      "author": "Xaamev",
+      "source": "https://commons.wikimedia.org/wiki/File:Aixam_e-City_Pack_2025.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Conversión a WebP y cambio de tamaño, sin recorte."
+    },
+    {
+      "path": "/img/cars/aixam-city-electrico/aixam_city_electrico_03.webp",
+      "author": "Xaamev",
+      "source": "https://commons.wikimedia.org/wiki/File:Aixam_e-City_Sport_2025_rear.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Conversión a WebP y cambio de tamaño, sin recorte."
+    },
+    {
+      "path": "/img/cars/aixam-city-electrico/aixam_city_electrico_04.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/eaixam-city-packlectrique75kwh-6a197af868b23.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "City Pack elec.jpeg; biblioteca de prensa del modelo eléctrico."
+    },
+    {
+      "path": "/img/cars/aixam-city-electrico/aixam_city_electrico_05.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/eaixam-city-packlectrique75kwh-6a197aeb97d76.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "City Pack elec (3).jpeg; biblioteca de prensa del modelo eléctrico."
+    },
+    {
+      "path": "/img/cars/aixam-city-electrico/aixam_city_electrico_06.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/eaixam-city-sportlectrique-6a1967adedfd6.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "Interieur SPORT Electrique V2 - parement Noir laque.jpg; biblioteca de prensa del modelo eléctrico."
+    },
+    {
+      "path": "/img/cars/aixam-city-electrico/aixam_city_electrico_07.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/eaixam-city-packlectrique75kwh-6a197b279002e.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "SITU_CITPACK_SILV_PNG (106).jpg; biblioteca de prensa del modelo eléctrico."
+    },
+    {
+      "path": "/img/cars/aixam-city-electrico/aixam_city_electrico_08.webp",
+      "author": "Xaamev",
+      "source": "https://commons.wikimedia.org/wiki/File:Aixam_e-City_Sport_2025_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Conversión a WebP y cambio de tamaño, sin recorte."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Aixam_City_Electric_2027.jpg",
+    "https://commons.wikimedia.org/wiki/File:Aixam_e-City_Pack_2025.jpg",
+    "https://commons.wikimedia.org/wiki/File:Aixam_e-City_Sport_2025_rear.jpg",
+    "https://www.aixam.pt/ressources/medias/eaixam-city-packlectrique75kwh-6a197af868b23.webp",
+    "https://www.aixam.pt/ressources/medias/eaixam-city-packlectrique75kwh-6a197aeb97d76.webp",
+    "https://www.aixam.pt/ressources/medias/eaixam-city-sportlectrique-6a1967adedfd6.webp",
+    "https://www.aixam.pt/ressources/medias/eaixam-city-packlectrique75kwh-6a197b279002e.webp",
+    "https://commons.wikimedia.org/wiki/File:Aixam_e-City_Sport_2025_front.jpg"
+  ],
+  "videos": [
+    {
+      "title": "Aixam City Eléctrico — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Aixam+City+El%C3%A9ctrico+el%C3%A9ctrico",
+      "thumb": "img/cars/aixam-city-electrico/aixam_city_electrico_01.webp"
+    }
+  ]
+},
+{
+  "id": 297,
+  "brand": "Aixam",
+  "model": "e-Scouty EVO (MEGA)",
+  "brandSlug": "aixam",
+  "slug": "aixam-e-scouty-evo",
+  "type": "Cuadriciclo ligero",
+  "launchYear": 2024,
+  "brandInfo": {
+    "logo": "img/brands/aixam.svg",
+    "group": "Polaris Industries",
+    "relation": "Marca del grupo",
+    "note": "Aixam, fundada en Francia en 1983, pertenece al grupo Polaris desde 2013."
+  },
+  "countryOrigin": "Francia",
+  "automotiveGroup": "Polaris Industries",
+  "brandUrl": "https://www.aixam-mega.com/es/e-scouty-evo/e-scouty-evo",
+  "priceMin": 13999,
+  "priceMax": 13999,
+  "priceText": "13.999 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP base en España, IVA incluido, antes de ayudas y sin financiación. Incluye preentrega y transporte al concesionario (salvo Canarias); matriculación aparte.",
+    "source": "https://www.aixam-mega.com/es/e-scouty-evo/e-scouty-evo"
+  },
+  "minRangeVal": null,
+  "maxRangeVal": null,
+  "rangeText": "75 km WMTC",
+  "batteryText": "5,54 kWh",
+  "batteryType": "NMC",
+  "powerText": "8,2 CV (6 kW)",
+  "trunk": 422,
+  "trunkText": "422 L",
+  "frunk": 0,
+  "frunkText": "No",
+  "seats": 2,
+  "seatsText": "2",
+  "acceleration": "No aplicable (velocidad máxima de 45 km/h)",
+  "dimensions": "2,650 × 1,500 m (largo × ancho) · batalla 1,795 m",
+  "weightKg": 380,
+  "weightText": "380 kg",
+  "charging": "Enchufe doméstico · 2 h 30 min · sin carga rápida CC",
+  "chargingInfo": {
+    "dcMax": "No",
+    "acMax": "No publicado",
+    "fastChargeText": "Recarga doméstica, sin carga rápida CC",
+    "connector": "Toma doméstica 230 V"
+  },
+  "description": "El e-Scouty EVO es el cuadriciclo eléctrico de la gama MEGA de Aixam. Su estética de buggy, con ruedas expuestas, lo distingue dentro de los coches sin carnet. Cuenta con dos plazas, una batería de 5,54 kWh y una velocidad máxima de 45 km/h.",
+  "highlights": [
+    "Diseño compacto de 2,65 metros.",
+    "75 km de autonomía homologada WMTC.",
+    "Recarga en una toma doméstica en unas 2 h 30 min."
+  ],
+  "considerations": [
+    "Requiere permiso AM desde los 15 años.",
+    "Velocidad máxima de 45 km/h: no puede circular por autopistas.",
+    "La gama actual española publica el color Blanco Puro; otros acabados en imágenes son de prensa europea."
+  ],
+  "idealFor": [
+    "Movilidad urbana",
+    "Desplazamientos diarios",
+    "Segundo vehículo"
+  ],
+  "warranty": {
+    "vehicle": "3 años",
+    "battery": "Consultar garantía específica de MEGA",
+    "capacity": "No publicada",
+    "source": "https://www.aixam-mega.com/es/e-scouty-evo/e-scouty-evo"
+  },
+  "colors": [
+    {
+      "name": "Blanco Puro",
+      "hex": "#F3F4EF"
+    }
+  ],
+  "colorSources": [
+    "https://www.aixam-mega.com/es/e-scouty-evo/e-scouty-evo"
+  ],
+  "technicalNotes": {
+    "price": "PVP oficial España vigente 13.999 €, corroborado por concesionario Autos Losan; tarifa abril 2026 13.499 € desactualizada.",
+    "battery": "Ficha técnica 5,54 kWh NMC; 5,44 en título precio errata.",
+    "range": "75 km WMTC oficial actual, no 113 km del PDF antiguo erróneamente compartido.",
+    "photos": "Ocho fotos oficiales prensa específica e-Scouty EVO Portugal e Italia. Dos imágenes contextuales muestran una persona al lado/cargando sin ocultar el coche. Evitado modelo e-Scouty previo.",
+    "warranty": "3 años vehículo según página española e-Scouty. Garantía específica de batería MEGA no confirmada; condiciones generales Aixam 5 años no extrapoladas."
+  },
+  "trims": [
+    {
+      "name": "EVO",
+      "price": "13.999 €",
+      "priceValue": 13999,
+      "battery": "5,54 kWh",
+      "batteryType": "NMC",
+      "power": "8,2 CV (6 kW)",
+      "range": "75 km WMTC",
+      "rangeValue": null,
+      "accel": "No aplicable (45 km/h)",
+      "weightKg": 380,
+      "weightText": "380 kg",
+      "trunk": 422,
+      "trunkText": "422 L",
+      "frunkText": "No",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "2,650 × 1,500 m (largo × ancho)",
+      "charging": "Enchufe doméstico · 2 h 30 min · sin carga rápida CC",
+      "traction": "Delantera",
+      "source": "https://www.aixam-mega.com/es/e-scouty-evo/e-scouty-evo"
+    }
+  ],
+  "sources": [
+    "https://www.aixam-mega.com/es/e-scouty-evo/e-scouty-evo",
+    "https://www.aixam-mega.com/es/e-scouty-evo/e-scouty-evo",
+    "https://www.aixam-mega.com/es/motorizacion",
+    "https://www.tifonmotor.com/kawasaki/documentos/precios/Aixam-PVP-08-04-26.pdf",
+    "https://www.aixam-mega.com/es/-cuanto-cuesta-cambiar-las-baterias-de-un-cuadriciclo-ligero"
+  ],
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Gama española verificada.",
+    "publicNote": "Autonomía WMTC; permiso AM desde 15 años."
+  },
+  "buyerNote": "Cuadriciclo L6e de 45 km/h; permiso AM desde 15 años.",
+  "galleryNote": "Fotografías del e-Scouty EVO de la gama MEGA, con diferentes colores de presentación.",
+  "images": [
+    "img/cars/aixam-e-scouty-evo/aixam_e_scouty_evo_01.webp",
+    "img/cars/aixam-e-scouty-evo/aixam_e_scouty_evo_02.webp",
+    "img/cars/aixam-e-scouty-evo/aixam_e_scouty_evo_03.webp",
+    "img/cars/aixam-e-scouty-evo/aixam_e_scouty_evo_04.webp",
+    "img/cars/aixam-e-scouty-evo/aixam_e_scouty_evo_05.webp",
+    "img/cars/aixam-e-scouty-evo/aixam_e_scouty_evo_06.webp",
+    "img/cars/aixam-e-scouty-evo/aixam_e_scouty_evo_07.webp",
+    "img/cars/aixam-e-scouty-evo/aixam_e_scouty_evo_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/aixam-e-scouty-evo/aixam_e_scouty_evo_01.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/mega-e-scouty-evo-69cfda952dc06.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "1.jpg; biblioteca de prensa del modelo eléctrico."
+    },
+    {
+      "path": "/img/cars/aixam-e-scouty-evo/aixam_e_scouty_evo_02.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/mega-e-scouty-evo-69cfdaa531b03.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "2.jpg; biblioteca de prensa del modelo eléctrico."
+    },
+    {
+      "path": "/img/cars/aixam-e-scouty-evo/aixam_e_scouty_evo_03.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/mega-e-scouty-evo-69cfdace0e6f3.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "ESCOUTY_34AR_RED_5_JPG.jpg; biblioteca de prensa del modelo eléctrico."
+    },
+    {
+      "path": "/img/cars/aixam-e-scouty-evo/aixam_e_scouty_evo_04.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/mega-e-scouty-evo-69cfdaf9e9de8.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "ESCOUTY_INTE_RED_JPG.jpg; biblioteca de prensa del modelo eléctrico."
+    },
+    {
+      "path": "/img/cars/aixam-e-scouty-evo/aixam_e_scouty_evo_05.webp",
+      "author": "© AIXAM Mega Italia",
+      "source": "https://drive.google.com/file/d/1R3uVXCWbweQyW-92iOVpjXyEoVKWIi-R/view",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.it/it/-6",
+      "note": "E-Scouty-Evo-03.jpg Image; press kit oficial."
+    },
+    {
+      "path": "/img/cars/aixam-e-scouty-evo/aixam_e_scouty_evo_06.webp",
+      "author": "© AIXAM Mega",
+      "source": "https://www.aixam.pt/ressources/medias/mega-e-scouty-evo-69cfdae439cde.webp",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.pt/pt/dossier-de-imprensa/biblioteca-de-media",
+      "note": "ESCOUTY_34AV_RED_1_JPG.jpg; biblioteca de prensa del modelo eléctrico."
+    },
+    {
+      "path": "/img/cars/aixam-e-scouty-evo/aixam_e_scouty_evo_07.webp",
+      "author": "© AIXAM Mega Italia",
+      "source": "https://drive.google.com/file/d/1C-r58SUvW8_GI-KSWYjjPjzpECPrx9uy/view",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.it/it/-6",
+      "note": "E-Scouty-Evo-02.jpg Image; press kit oficial."
+    },
+    {
+      "path": "/img/cars/aixam-e-scouty-evo/aixam_e_scouty_evo_08.webp",
+      "author": "© AIXAM Mega Italia",
+      "source": "https://drive.google.com/file/d/1wvb8eZ9I-Jw8aUT4Lx0E_pwpbk3Rpe-_/view",
+      "license": "Material de prensa oficial para uso editorial",
+      "licenseUrl": "https://www.aixam.it/it/-6",
+      "note": "E-Scouty-Evo-04.jpg Image; press kit oficial."
+    }
+  ],
+  "photoSources": [
+    "https://www.aixam.pt/ressources/medias/mega-e-scouty-evo-69cfda952dc06.webp",
+    "https://www.aixam.pt/ressources/medias/mega-e-scouty-evo-69cfdaa531b03.webp",
+    "https://www.aixam.pt/ressources/medias/mega-e-scouty-evo-69cfdace0e6f3.webp",
+    "https://www.aixam.pt/ressources/medias/mega-e-scouty-evo-69cfdaf9e9de8.webp",
+    "https://drive.google.com/file/d/1R3uVXCWbweQyW-92iOVpjXyEoVKWIi-R/view",
+    "https://www.aixam.pt/ressources/medias/mega-e-scouty-evo-69cfdae439cde.webp",
+    "https://drive.google.com/file/d/1C-r58SUvW8_GI-KSWYjjPjzpECPrx9uy/view",
+    "https://drive.google.com/file/d/1wvb8eZ9I-Jw8aUT4Lx0E_pwpbk3Rpe-_/view"
+  ],
+  "videos": [
+    {
+      "title": "Aixam e-Scouty EVO (MEGA) — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Aixam+e-Scouty+EVO+%28MEGA%29+el%C3%A9ctrico",
+      "thumb": "img/cars/aixam-e-scouty-evo/aixam_e_scouty_evo_01.webp"
+    }
+  ]
+},
+{
+  "id": 298,
+  "brand": "Range Rover",
+  "model": "Electric",
+  "brandSlug": "range-rover",
+  "slug": "range-rover-electric",
+  "type": "SUV grande",
+  "launchYear": 2027,
+  "countryOrigin": "Reino Unido",
+  "automotiveGroup": "Jaguar Land Rover (Tata Motors)",
+  "brandInfo": {
+    "group": "Jaguar Land Rover (Tata Motors)",
+    "relation": "Marca del grupo",
+    "note": "Range Rover es una marca británica de Jaguar Land Rover, propiedad de Tata Motors.",
+    "logo": "img/brands/range-rover.svg",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Range_Rover.svg"
+  },
+  "priceMin": 163250,
+  "priceMax": 329967,
+  "priceText": "163.250–329.967 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa española con IVA, sin descuentos, ayudas ni financiación.",
+    "source": "https://www.km77.com/coches/range-rover/range-rover/2024/swb/electrico/datos"
+  },
+  "minRangeVal": 600,
+  "maxRangeVal": 600,
+  "rangeText": "600 km WLTP",
+  "batteryText": "118,5 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "450–550 CV (331–405 kW)",
+  "trunk": 733,
+  "trunkText": "733 L (SWB) / 571 L (LWB, referencia europea VDA)",
+  "frunk": 0,
+  "frunkText": "Sin maletero delantero",
+  "seats": 5,
+  "seatsText": "4–5 según configuración",
+  "acceleration": "4,5–5,6 s",
+  "dimensions": "5,052–5,252 × 2,047 × 1,867–1,870 m",
+  "charging": "325 kW CC · 22 kW CA",
+  "weightKg": 2810,
+  "weightText": "2.810 kg (UE)",
+  "description": "El Range Rover Electric es la primera versión 100 % eléctrica del todoterreno de lujo británico, fabricado en Solihull. Su gama combina dos motores de tracción integral, baterías de 118,5 kWh útiles y dos potencias de 450 y 550 CV. Puede elegirse con batalla normal o larga según acabado, con especial atención al confort y a la capacidad todoterreno.",
+  "highlights": [
+    "600 km WLTP de referencia en las fichas españolas.",
+    "Arquitectura de 800 V: 22 min para recargar del 10 al 80 %.",
+    "Tracción integral y 900 mm de capacidad de vadeo.",
+    "Capacidad de remolque de 2.500 kg."
+  ],
+  "considerations": [
+    "Precio elevado y dimensiones grandes.",
+    "No dispone de maletero delantero.",
+    "Primeras entregas previstas a principios de 2027."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Conducción todoterreno",
+    "Uso familiar"
+  ],
+  "chargingInfo": {
+    "dcMax": "325 kW",
+    "acMax": "22 kW",
+    "fastChargeText": "22 min del 10 al 80 %",
+    "connector": "Tipo 2 / CCS2"
+  },
+  "warranty": {
+    "vehicle": "5 años / 150.000 km",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Fuji White",
+      "hex": "#f3f4ef"
+    },
+    {
+      "name": "Verde",
+      "hex": "#364c46"
+    },
+    {
+      "name": "Bronce",
+      "hex": "#80645f"
+    }
+  ],
+  "colorSources": [
+    "https://media.jlr.com/range-rover/image-packs/range-rover-electric-exterior-images",
+    "https://media.jlr.com/range-rover/image-packs/range-rover-electric-interior-images",
+    "https://www.km77.com/coches/range-rover/range-rover/2024/swb/electrico/electric-450-cv/datos/equipamiento"
+  ],
+  "brandUrl": "https://www.rangerover.com/es-es/range-rover/electric.html",
+  "buyerNote": "Pedidos abiertos en España; primeras entregas previstas a principios de 2027.",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Pedidos abiertos en España",
+    "publicNote": "Pedidos abiertos en España; primeras entregas previstas a principios de 2027."
+  },
+  "galleryNote": "Fotografías de la presentación oficial del modelo eléctrico 2027.",
+  "sources": [
+    "https://www.rangerover.com/es-es/range-rover/electric.html",
+    "https://media.jlr.com/range-rover/es-es/news/2026/09/range-rover-electric-una-nueva-era-para-el-suv-de-lujo-original",
+    "https://www.km77.com/coches/range-rover/range-rover/2024/swb/electrico/datos",
+    "https://www.km77.com/coches/range-rover/range-rover/2024/lwb/electrico/datos",
+    "https://web.landrover.pl/uploads/Cennik-RR-MY27-EV.pdf#page=5",
+    "https://www.rangerover.com/en-gb/range-rover-frequently-asked-questions.html",
+    "https://media.jlr.com/range-rover/news/2026/09/range-rover-electric-new-era-original-luxury-suv",
+    "https://media.jlr.com/corporate/news/2026/11/jlr-delivers-operating-profit-second-quarter-and-launches-three-luxury-electric",
+    "https://www.km77.com/coches/range-rover/range-rover/2024/swb/electrico/ev550-1185-kwh-electrico-sv-ultra-batalla-normal/datos",
+    "https://www.km77.com/coches/range-rover/range-rover/2024/swb/electrico/ev450-1185-kwh-electrico-hse-batalla-normal/datos",
+    "https://www.km77.com/coches/range-rover/range-rover/2024/swb/electrico/electric-swb-550-cv/datos",
+    "https://www.km77.com/coches/range-rover/range-rover/2024/lwb/electrico/ev550-1185-kwh-electrico-sv-ultra-batalla-larga/datos",
+    "https://www.km77.com/coches/range-rover/range-rover/2024/swb/electrico/ev450-1185-kwh-electrico-autobiography-batalla-normal/datos",
+    "https://www.km77.com/coches/range-rover/range-rover/2024/lwb/electrico/electric-lwb-550-cv/datos",
+    "https://www.km77.com/coches/range-rover/range-rover/2024/swb/electrico/electric-450-cv/datos",
+    "https://www.km77.com/coches/range-rover/range-rover/2024/swb/electrico/ev550-1185-kwh-electrico-sv-batalla-normal/datos",
+    "https://www.km77.com/coches/range-rover/range-rover/2024/swb/electrico/ev550-1185-kwh-electrico-sv-black-batalla-normal/datos",
+    "https://www.km77.com/coches/range-rover/range-rover/2024/swb/electrico/ev550-1185-kwh-electrico-first-edition-batalla-normal/datos",
+    "https://www.km77.com/coches/range-rover/range-rover/2024/lwb/electrico/ev550-1185-kwh-electrico-sv-black-batalla-larga/datos",
+    "https://www.km77.com/coches/range-rover/range-rover/2024/swb/electrico/ev550-1185-kwh-electrico-autobiography-batalla-normal/datos"
+  ],
+  "technicalNotes": {
+    "price": "Gama por tarifa España km77 (09–11/2026), IVA 21% y descuento oficial cero.",
+    "charging": "Potencia máxima admitida 325 kW confirmada FAQ/tabla de fabricante, no 350 kW de estación.",
+    "trunk": "Capacidad de referencia fabricante VDA europea 733 SWB/571 LWB; no mezclar con 818 L de combustión. Dossier oficial confirma configuraciones 4 o 5 plazas, no 7.",
+    "photos": "Galerías MY27 JLR Media licencia editorial 3/4; fotografías exactas EV sin personas visibles, interiores volante a la izquierda."
+  },
+  "images": [
+    "img/cars/range-rover-electric/range_rover_electric_01.webp",
+    "img/cars/range-rover-electric/range_rover_electric_02.webp",
+    "img/cars/range-rover-electric/range_rover_electric_03.webp",
+    "img/cars/range-rover-electric/range_rover_electric_04.webp",
+    "img/cars/range-rover-electric/range_rover_electric_05.webp",
+    "img/cars/range-rover-electric/range_rover_electric_06.webp",
+    "img/cars/range-rover-electric/range_rover_electric_07.webp",
+    "img/cars/range-rover-electric/range_rover_electric_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/range-rover-electric/range_rover_electric_01.webp",
+      "author": "© Triggershoots LTD / Jaguar Land Rover",
+      "source": "https://media.jlr.com/range-rover/image-packs/range-rover-electric-exterior-images",
+      "license": "Licencia de usuario de JLR Media (uso editorial)",
+      "licenseUrl": "https://media.jlr.com/range-rover/es-es/licencia-de-usuario-0",
+      "note": "Tres cuartos delantero."
+    },
+    {
+      "path": "/img/cars/range-rover-electric/range_rover_electric_02.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/range-rover/image-packs/range-rover-electric-exterior-images",
+      "license": "Licencia de usuario de JLR Media (uso editorial)",
+      "licenseUrl": "https://media.jlr.com/range-rover/es-es/licencia-de-usuario-0",
+      "note": "Perfil."
+    },
+    {
+      "path": "/img/cars/range-rover-electric/range_rover_electric_03.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/range-rover/image-packs/range-rover-electric-exterior-images",
+      "license": "Licencia de usuario de JLR Media (uso editorial)",
+      "licenseUrl": "https://media.jlr.com/range-rover/es-es/licencia-de-usuario-0",
+      "note": "Tres cuartos trasero."
+    },
+    {
+      "path": "/img/cars/range-rover-electric/range_rover_electric_04.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/range-rover/image-packs/range-rover-electric-interior-images",
+      "license": "Licencia de usuario de JLR Media (uso editorial)",
+      "licenseUrl": "https://media.jlr.com/range-rover/es-es/licencia-de-usuario-0",
+      "note": "Pantalla central o salpicadero."
+    },
+    {
+      "path": "/img/cars/range-rover-electric/range_rover_electric_05.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/range-rover/image-packs/range-rover-electric-interior-images",
+      "license": "Licencia de usuario de JLR Media (uso editorial)",
+      "licenseUrl": "https://media.jlr.com/range-rover/es-es/licencia-de-usuario-0",
+      "note": "Asientos delanteros."
+    },
+    {
+      "path": "/img/cars/range-rover-electric/range_rover_electric_06.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/range-rover/image-packs/range-rover-electric-interior-images",
+      "license": "Licencia de usuario de JLR Media (uso editorial)",
+      "licenseUrl": "https://media.jlr.com/range-rover/es-es/licencia-de-usuario-0",
+      "note": "Consola o pantalla multimedia."
+    },
+    {
+      "path": "/img/cars/range-rover-electric/range_rover_electric_07.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/range-rover/image-packs/range-rover-electric-exterior-images",
+      "license": "Licencia de usuario de JLR Media (uso editorial)",
+      "licenseUrl": "https://media.jlr.com/range-rover/es-es/licencia-de-usuario-0",
+      "note": "Capacidad todoterreno o toma de carga."
+    },
+    {
+      "path": "/img/cars/range-rover-electric/range_rover_electric_08.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/range-rover/image-packs/range-rover-electric-exterior-images",
+      "license": "Licencia de usuario de JLR Media (uso editorial)",
+      "licenseUrl": "https://media.jlr.com/range-rover/es-es/licencia-de-usuario-0",
+      "note": "Exterior en movimiento."
+    }
+  ],
+  "photoSources": [
+    "https://media.jlr.com/range-rover/image-packs/range-rover-electric-exterior-images",
+    "https://media.jlr.com/range-rover/image-packs/range-rover-electric-exterior-images",
+    "https://media.jlr.com/range-rover/image-packs/range-rover-electric-exterior-images",
+    "https://media.jlr.com/range-rover/image-packs/range-rover-electric-interior-images",
+    "https://media.jlr.com/range-rover/image-packs/range-rover-electric-interior-images",
+    "https://media.jlr.com/range-rover/image-packs/range-rover-electric-interior-images",
+    "https://media.jlr.com/range-rover/image-packs/range-rover-electric-exterior-images",
+    "https://media.jlr.com/range-rover/image-packs/range-rover-electric-exterior-images"
+  ],
+  "trims": [
+    {
+      "name": "SE EV450 · batalla normal",
+      "price": "163.250 €",
+      "priceValue": 163250,
+      "battery": "118,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "450 CV (331 kW)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "accel": "5,6 s",
+      "weightKg": 2810,
+      "weightText": "2.810 kg (UE)",
+      "trunk": 733,
+      "trunkText": "733 L (ref. VDA europea)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "5,052 × 2,047 × 1,867 m",
+      "charging": "325 kW CC / 22 kW CA; 22 min del 10 al 80 %",
+      "source": "https://www.km77.com/coches/range-rover/range-rover/2024/swb/electrico/electric-450-cv/datos"
+    },
+    {
+      "name": "HSE EV450 · batalla normal",
+      "price": "171.700 €",
+      "priceValue": 171700,
+      "battery": "118,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "450 CV (331 kW)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "accel": "5,6 s",
+      "weightKg": 2810,
+      "weightText": "2.810 kg (UE)",
+      "trunk": 733,
+      "trunkText": "733 L (ref. VDA europea)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "5,052 × 2,047 × 1,867 m",
+      "charging": "325 kW CC / 22 kW CA; 22 min del 10 al 80 %",
+      "source": "https://www.km77.com/coches/range-rover/range-rover/2024/swb/electrico/ev450-1185-kwh-electrico-hse-batalla-normal/datos"
+    },
+    {
+      "name": "HSE EV550 · batalla normal",
+      "price": "179.750 €",
+      "priceValue": 179750,
+      "battery": "118,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "550 CV (405 kW)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "accel": "4,5 s",
+      "weightKg": 2810,
+      "weightText": "2.810 kg (UE)",
+      "trunk": 733,
+      "trunkText": "733 L (ref. VDA europea)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "5,052 × 2,047 × 1,867 m",
+      "charging": "325 kW CC / 22 kW CA; 22 min del 10 al 80 %",
+      "source": "https://www.km77.com/coches/range-rover/range-rover/2024/swb/electrico/electric-swb-550-cv/datos"
+    },
+    {
+      "name": "Autobiography EV450 · batalla normal",
+      "price": "188.600 €",
+      "priceValue": 188600,
+      "battery": "118,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "450 CV (331 kW)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "accel": "5,6 s",
+      "weightKg": 2810,
+      "weightText": "2.810 kg (UE)",
+      "trunk": 733,
+      "trunkText": "733 L (ref. VDA europea)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "5,052 × 2,047 × 1,867 m",
+      "charging": "325 kW CC / 22 kW CA; 22 min del 10 al 80 %",
+      "source": "https://www.km77.com/coches/range-rover/range-rover/2024/swb/electrico/ev450-1185-kwh-electrico-autobiography-batalla-normal/datos"
+    },
+    {
+      "name": "Autobiography EV550 · batalla normal",
+      "price": "196.550 €",
+      "priceValue": 196550,
+      "battery": "118,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "550 CV (405 kW)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "accel": "4,5 s",
+      "weightKg": 2810,
+      "weightText": "2.810 kg (UE)",
+      "trunk": 733,
+      "trunkText": "733 L (ref. VDA europea)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "5,052 × 2,047 × 1,867 m",
+      "charging": "325 kW CC / 22 kW CA; 22 min del 10 al 80 %",
+      "source": "https://www.km77.com/coches/range-rover/range-rover/2024/swb/electrico/ev550-1185-kwh-electrico-autobiography-batalla-normal/datos"
+    },
+    {
+      "name": "First Edition EV550 · batalla normal",
+      "price": "201.050 €",
+      "priceValue": 201050,
+      "battery": "118,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "550 CV (405 kW)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "accel": "4,5 s",
+      "weightKg": 2810,
+      "weightText": "2.810 kg (UE)",
+      "trunk": 733,
+      "trunkText": "733 L (ref. VDA europea)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "5,052 × 2,047 × 1,867 m",
+      "charging": "325 kW CC / 22 kW CA; 22 min del 10 al 80 %",
+      "source": "https://www.km77.com/coches/range-rover/range-rover/2024/swb/electrico/ev550-1185-kwh-electrico-first-edition-batalla-normal/datos"
+    },
+    {
+      "name": "SV EV550 · batalla normal",
+      "price": "243.550 €",
+      "priceValue": 243550,
+      "battery": "118,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "550 CV (405 kW)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "accel": "4,5 s",
+      "weightKg": 2810,
+      "weightText": "2.810 kg (UE)",
+      "trunk": 733,
+      "trunkText": "733 L (ref. VDA europea)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "seatsText": "4–5 según configuración",
+      "dimensions": "5,052 × 2,047 × 1,867 m",
+      "charging": "325 kW CC / 22 kW CA; 22 min del 10 al 80 %",
+      "source": "https://www.km77.com/coches/range-rover/range-rover/2024/swb/electrico/ev550-1185-kwh-electrico-sv-batalla-normal/datos"
+    },
+    {
+      "name": "SV Black EV550 · batalla normal",
+      "price": "260.950 €",
+      "priceValue": 260950,
+      "battery": "118,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "550 CV (405 kW)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "accel": "4,5 s",
+      "weightKg": 2810,
+      "weightText": "2.810 kg (UE)",
+      "trunk": 733,
+      "trunkText": "733 L (ref. VDA europea)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "seatsText": "4–5 según configuración",
+      "dimensions": "5,052 × 2,047 × 1,867 m",
+      "charging": "325 kW CC / 22 kW CA; 22 min del 10 al 80 %",
+      "source": "https://www.km77.com/coches/range-rover/range-rover/2024/swb/electrico/ev550-1185-kwh-electrico-sv-black-batalla-normal/datos"
+    },
+    {
+      "name": "SV EV550 · batalla larga",
+      "price": "281.000 €",
+      "priceValue": 281000,
+      "battery": "118,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "550 CV (405 kW)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "accel": "4,7 s",
+      "weightKg": 2810,
+      "weightText": "2.810 kg (UE)",
+      "trunk": 571,
+      "trunkText": "571 L (ref. VDA europea)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "seatsText": "4–5 según configuración",
+      "dimensions": "5,252 × 2,047 × 1,870 m",
+      "charging": "325 kW CC / 22 kW CA; 22 min del 10 al 80 %",
+      "source": "https://www.km77.com/coches/range-rover/range-rover/2024/lwb/electrico/electric-lwb-550-cv/datos"
+    },
+    {
+      "name": "SV Black EV550 · batalla larga",
+      "price": "293.450 €",
+      "priceValue": 293450,
+      "battery": "118,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "550 CV (405 kW)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "accel": "4,7 s",
+      "weightKg": 2810,
+      "weightText": "2.810 kg (UE)",
+      "trunk": 571,
+      "trunkText": "571 L (ref. VDA europea)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "seatsText": "4–5 según configuración",
+      "dimensions": "5,252 × 2,047 × 1,870 m",
+      "charging": "325 kW CC / 22 kW CA; 22 min del 10 al 80 %",
+      "source": "https://www.km77.com/coches/range-rover/range-rover/2024/lwb/electrico/ev550-1185-kwh-electrico-sv-black-batalla-larga/datos"
+    },
+    {
+      "name": "SV Ultra EV550 · batalla normal",
+      "price": "297.367 €",
+      "priceValue": 297367,
+      "battery": "118,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "550 CV (405 kW)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "accel": "4,5 s",
+      "weightKg": 2810,
+      "weightText": "2.810 kg (UE)",
+      "trunk": 733,
+      "trunkText": "733 L (ref. VDA europea)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "seatsText": "4–5 según configuración",
+      "dimensions": "5,052 × 2,047 × 1,867 m",
+      "charging": "325 kW CC / 22 kW CA; 22 min del 10 al 80 %",
+      "source": "https://www.km77.com/coches/range-rover/range-rover/2024/swb/electrico/ev550-1185-kwh-electrico-sv-ultra-batalla-normal/datos"
+    },
+    {
+      "name": "SV Ultra EV550 · batalla larga",
+      "price": "329.967 €",
+      "priceValue": 329967,
+      "battery": "118,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "550 CV (405 kW)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "accel": "4,7 s",
+      "weightKg": 2810,
+      "weightText": "2.810 kg (UE)",
+      "trunk": 571,
+      "trunkText": "571 L (ref. VDA europea)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "seatsText": "4–5 según configuración",
+      "dimensions": "5,252 × 2,047 × 1,870 m",
+      "charging": "325 kW CC / 22 kW CA; 22 min del 10 al 80 %",
+      "source": "https://www.km77.com/coches/range-rover/range-rover/2024/lwb/electrico/ev550-1185-kwh-electrico-sv-ultra-batalla-larga/datos"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Range Rover Electric — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=range-rover-electric+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/range-rover-electric/range_rover_electric_01.webp"
+    }
+  ]
+},
+{
+  "id": 299,
+  "brand": "Range Rover",
+  "model": "Sport Electric",
+  "brandSlug": "range-rover",
+  "slug": "range-rover-sport-electric",
+  "type": "SUV grande",
+  "launchYear": 2027,
+  "countryOrigin": "Reino Unido",
+  "automotiveGroup": "Jaguar Land Rover (Tata Motors)",
+  "brandInfo": {
+    "group": "Jaguar Land Rover (Tata Motors)",
+    "relation": "Marca del grupo",
+    "note": "Range Rover es una marca británica de Jaguar Land Rover, propiedad de Tata Motors.",
+    "logo": "img/brands/range-rover.svg",
+    "logoSource": "https://commons.wikimedia.org/wiki/File:Range_Rover.svg"
+  },
+  "priceMin": 120450,
+  "priceMax": 153350,
+  "priceText": "120.450–153.350 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de tarifa española con IVA, sin descuentos, ayudas ni financiación.",
+    "source": "https://www.km77.com/coches/range-rover/sport/2024/estandar/electric/datos"
+  },
+  "minRangeVal": 596,
+  "maxRangeVal": 609,
+  "rangeText": "596–609 km WLTP",
+  "batteryText": "118,5 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "450–550 CV (331–405 kW)",
+  "trunk": 789,
+  "trunkText": "789 L (ficha técnica de fabricante); 835 L hasta el techo",
+  "frunk": 0,
+  "frunkText": "Sin maletero delantero",
+  "seats": 5,
+  "seatsText": "5",
+  "acceleration": "4,5–5,6 s",
+  "dimensions": "4,946 × 2,047 × 1,819 m",
+  "charging": "325 kW CC · 22 kW CA",
+  "weightKg": 2770,
+  "weightText": "2.770 kg (UE)",
+  "description": "El Range Rover Sport Electric es la primera versión totalmente eléctrica del SUV deportivo británico. Dos motores con tracción integral ofrecen 450 o 550 CV y una batería de 118,5 kWh útiles. La arquitectura de 800 V, la suspensión neumática dinámica y el control activo de balanceo combinan capacidad en carretera y fuera del asfalto.",
+  "highlights": [
+    "596–609 km WLTP.",
+    "Arquitectura de 800 V: 22 min para recargar del 10 al 80 %.",
+    "Tracción integral y 900 mm de capacidad de vadeo.",
+    "Capacidad de remolque de 2.500 kg."
+  ],
+  "considerations": [
+    "Precio elevado y dimensiones grandes.",
+    "No dispone de maletero delantero.",
+    "Primeras entregas previstas a principios de 2027."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Conducción todoterreno",
+    "Uso familiar"
+  ],
+  "chargingInfo": {
+    "dcMax": "325 kW",
+    "acMax": "22 kW",
+    "fastChargeText": "22 min del 10 al 80 %",
+    "connector": "Tipo 2 / CCS2"
+  },
+  "warranty": {
+    "vehicle": "5 años / 150.000 km",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %"
+  },
+  "colors": [
+    {
+      "name": "Gris Zadar",
+      "hex": "#8c8d8a"
+    },
+    {
+      "name": "Azul Petrolix",
+      "hex": "#33536a"
+    }
+  ],
+  "colorSources": [
+    "https://media.jlr.com/range-rover/image-packs/range-rover-sport-electric-petrolix-blue",
+    "https://media.jlr.com/range-rover/image-packs/range-rover-sport-electric-zadar-grey-details",
+    "https://media.jlr.com/range-rover/image-packs/range-rover-sport-electric-zadar-grey-exterior",
+    "https://media.jlr.com/range-rover/image-packs/range-rover-sport-electric-zadar-grey-interior"
+  ],
+  "brandUrl": "https://www.rangerover.com/es-es/range-rover-sport/electric",
+  "buyerNote": "Pedidos abiertos en España; primeras entregas previstas a principios de 2027.",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Pedidos abiertos en España",
+    "publicNote": "Pedidos abiertos en España; primeras entregas previstas a principios de 2027."
+  },
+  "galleryNote": "Fotografías de la presentación oficial del modelo eléctrico 2027.",
+  "sources": [
+    "https://www.rangerover.com/es-es/range-rover-sport/electric",
+    "https://media.jlr.com/range-rover/es-es/news/2026/09/range-rover-sport-electric-disenado-para-un-rendimiento-emocionante",
+    "https://www.km77.com/coches/range-rover/sport/2024/estandar/electric/datos",
+    "https://cdn.motor1.com/pdf-files/rr-sport-ev-tech-1.pdf",
+    "https://www.rangerover.com/en-au/electric/public-charging.html",
+    "https://media.jlr.com/corporate/news/2026/11/jlr-delivers-operating-profit-second-quarter-and-launches-three-luxury-electric",
+    "https://www.km77.com/coches/range-rover/sport/2024/estandar/electric/sport-first-edition-ev550-1185kwh-electrico/datos",
+    "https://www.km77.com/coches/range-rover/sport/2024/estandar/electric/sport-dynamic-hse-ev550-1185kwh-electrico/datos",
+    "https://www.km77.com/coches/range-rover/sport/2024/estandar/electric/sport-autobiography-ev450-1185kwh-electrico/datos",
+    "https://www.km77.com/coches/range-rover/sport/2024/estandar/electric/sport-dynamic-hse-ev450-1185kwh-electrico/datos",
+    "https://www.km77.com/coches/range-rover/sport/2024/estandar/electric/sport-dynamic-se-ev450-1185kwh-electrico/datos",
+    "https://www.km77.com/coches/range-rover/sport/2024/estandar/electric/sport-autobiography-ev550-1185kwh-electrico/datos"
+  ],
+  "technicalNotes": {
+    "price": "Gama por tarifa España km77 (09–11/2026), IVA 21% y descuento oficial cero.",
+    "charging": "Potencia máxima admitida 325 kW confirmada FAQ/tabla de fabricante, no 350 kW de estación.",
+    "trunk": "Luggage Capacity 789 L en ficha técnica MY27; nota de prensa 835 L hasta techo. El listado genérico km77 450 L no coincide con la ficha BEV.",
+    "photos": "Galerías MY27 JLR Media licencia editorial 3/4; fotografías exactas EV sin personas visibles, interiores volante a la izquierda."
+  },
+  "images": [
+    "img/cars/range-rover-sport-electric/range_rover_sport_electric_01.webp",
+    "img/cars/range-rover-sport-electric/range_rover_sport_electric_02.webp",
+    "img/cars/range-rover-sport-electric/range_rover_sport_electric_03.webp",
+    "img/cars/range-rover-sport-electric/range_rover_sport_electric_04.webp",
+    "img/cars/range-rover-sport-electric/range_rover_sport_electric_05.webp",
+    "img/cars/range-rover-sport-electric/range_rover_sport_electric_06.webp",
+    "img/cars/range-rover-sport-electric/range_rover_sport_electric_07.webp",
+    "img/cars/range-rover-sport-electric/range_rover_sport_electric_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/range-rover-sport-electric/range_rover_sport_electric_01.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/range-rover/image-packs/range-rover-sport-electric-zadar-grey-exterior",
+      "license": "Licencia de usuario de JLR Media (uso editorial)",
+      "licenseUrl": "https://media.jlr.com/range-rover/es-es/licencia-de-usuario-0",
+      "note": "Tres cuartos delantero."
+    },
+    {
+      "path": "/img/cars/range-rover-sport-electric/range_rover_sport_electric_02.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/range-rover/image-packs/range-rover-sport-electric-zadar-grey-exterior",
+      "license": "Licencia de usuario de JLR Media (uso editorial)",
+      "licenseUrl": "https://media.jlr.com/range-rover/es-es/licencia-de-usuario-0",
+      "note": "Perfil."
+    },
+    {
+      "path": "/img/cars/range-rover-sport-electric/range_rover_sport_electric_03.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/range-rover/image-packs/range-rover-sport-electric-zadar-grey-exterior",
+      "license": "Licencia de usuario de JLR Media (uso editorial)",
+      "licenseUrl": "https://media.jlr.com/range-rover/es-es/licencia-de-usuario-0",
+      "note": "Tres cuartos trasero."
+    },
+    {
+      "path": "/img/cars/range-rover-sport-electric/range_rover_sport_electric_04.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/range-rover/image-packs/range-rover-sport-electric-zadar-grey-interior",
+      "license": "Licencia de usuario de JLR Media (uso editorial)",
+      "licenseUrl": "https://media.jlr.com/range-rover/es-es/licencia-de-usuario-0",
+      "note": "Pantalla central o salpicadero."
+    },
+    {
+      "path": "/img/cars/range-rover-sport-electric/range_rover_sport_electric_05.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/range-rover/image-packs/range-rover-sport-electric-zadar-grey-interior",
+      "license": "Licencia de usuario de JLR Media (uso editorial)",
+      "licenseUrl": "https://media.jlr.com/range-rover/es-es/licencia-de-usuario-0",
+      "note": "Asientos delanteros."
+    },
+    {
+      "path": "/img/cars/range-rover-sport-electric/range_rover_sport_electric_06.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/range-rover/image-packs/range-rover-sport-electric-zadar-grey-interior",
+      "license": "Licencia de usuario de JLR Media (uso editorial)",
+      "licenseUrl": "https://media.jlr.com/range-rover/es-es/licencia-de-usuario-0",
+      "note": "Consola o pantalla multimedia."
+    },
+    {
+      "path": "/img/cars/range-rover-sport-electric/range_rover_sport_electric_07.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/range-rover/image-packs/range-rover-sport-electric-zadar-grey-details",
+      "license": "Licencia de usuario de JLR Media (uso editorial)",
+      "licenseUrl": "https://media.jlr.com/range-rover/es-es/licencia-de-usuario-0",
+      "note": "Capacidad todoterreno o toma de carga."
+    },
+    {
+      "path": "/img/cars/range-rover-sport-electric/range_rover_sport_electric_08.webp",
+      "author": "© Jaguar Land Rover",
+      "source": "https://media.jlr.com/range-rover/image-packs/range-rover-sport-electric-petrolix-blue",
+      "license": "Licencia de usuario de JLR Media (uso editorial)",
+      "licenseUrl": "https://media.jlr.com/range-rover/es-es/licencia-de-usuario-0",
+      "note": "Exterior en movimiento."
+    }
+  ],
+  "photoSources": [
+    "https://media.jlr.com/range-rover/image-packs/range-rover-sport-electric-zadar-grey-exterior",
+    "https://media.jlr.com/range-rover/image-packs/range-rover-sport-electric-zadar-grey-exterior",
+    "https://media.jlr.com/range-rover/image-packs/range-rover-sport-electric-zadar-grey-exterior",
+    "https://media.jlr.com/range-rover/image-packs/range-rover-sport-electric-zadar-grey-interior",
+    "https://media.jlr.com/range-rover/image-packs/range-rover-sport-electric-zadar-grey-interior",
+    "https://media.jlr.com/range-rover/image-packs/range-rover-sport-electric-zadar-grey-interior",
+    "https://media.jlr.com/range-rover/image-packs/range-rover-sport-electric-zadar-grey-details",
+    "https://media.jlr.com/range-rover/image-packs/range-rover-sport-electric-petrolix-blue"
+  ],
+  "trims": [
+    {
+      "name": "Dynamic SE EV450",
+      "price": "120.450 €",
+      "priceValue": 120450,
+      "battery": "118,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "450 CV (331 kW)",
+      "range": "609 km WLTP",
+      "rangeValue": 609,
+      "accel": "5,6 s",
+      "weightKg": 2770,
+      "weightText": "2.770 kg (UE)",
+      "trunk": 789,
+      "trunkText": "789 L (ficha técnica de fabricante)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,946 × 2,047 × 1,819 m",
+      "charging": "325 kW CC / 22 kW CA; 22 min del 10 al 80 %",
+      "source": "https://www.km77.com/coches/range-rover/sport/2024/estandar/electric/sport-dynamic-se-ev450-1185kwh-electrico/datos"
+    },
+    {
+      "name": "Dynamic HSE EV450",
+      "price": "128.700 €",
+      "priceValue": 128700,
+      "battery": "118,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "450 CV (331 kW)",
+      "range": "608 km WLTP",
+      "rangeValue": 608,
+      "accel": "5,6 s",
+      "weightKg": 2770,
+      "weightText": "2.770 kg (UE)",
+      "trunk": 789,
+      "trunkText": "789 L (ficha técnica de fabricante)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,946 × 2,047 × 1,819 m",
+      "charging": "325 kW CC / 22 kW CA; 22 min del 10 al 80 %",
+      "source": "https://www.km77.com/coches/range-rover/sport/2024/estandar/electric/sport-dynamic-hse-ev450-1185kwh-electrico/datos"
+    },
+    {
+      "name": "Autobiography EV450",
+      "price": "138.150 €",
+      "priceValue": 138150,
+      "battery": "118,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "450 CV (331 kW)",
+      "range": "604 km WLTP",
+      "rangeValue": 604,
+      "accel": "5,6 s",
+      "weightKg": 2770,
+      "weightText": "2.770 kg (UE)",
+      "trunk": 789,
+      "trunkText": "789 L (ficha técnica de fabricante)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,946 × 2,047 × 1,819 m",
+      "charging": "325 kW CC / 22 kW CA; 22 min del 10 al 80 %",
+      "source": "https://www.km77.com/coches/range-rover/sport/2024/estandar/electric/sport-autobiography-ev450-1185kwh-electrico/datos"
+    },
+    {
+      "name": "Dynamic HSE EV550",
+      "price": "140.600 €",
+      "priceValue": 140600,
+      "battery": "118,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "550 CV (405 kW)",
+      "range": "605 km WLTP",
+      "rangeValue": 605,
+      "accel": "4,5 s",
+      "weightKg": 2770,
+      "weightText": "2.770 kg (UE)",
+      "trunk": 789,
+      "trunkText": "789 L (ficha técnica de fabricante)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,946 × 2,047 × 1,819 m",
+      "charging": "325 kW CC / 22 kW CA; 22 min del 10 al 80 %",
+      "source": "https://www.km77.com/coches/range-rover/sport/2024/estandar/electric/sport-dynamic-hse-ev550-1185kwh-electrico/datos"
+    },
+    {
+      "name": "Autobiography EV550",
+      "price": "150.250 €",
+      "priceValue": 150250,
+      "battery": "118,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "550 CV (405 kW)",
+      "range": "600 km WLTP",
+      "rangeValue": 600,
+      "accel": "4,5 s",
+      "weightKg": 2770,
+      "weightText": "2.770 kg (UE)",
+      "trunk": 789,
+      "trunkText": "789 L (ficha técnica de fabricante)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,946 × 2,047 × 1,819 m",
+      "charging": "325 kW CC / 22 kW CA; 22 min del 10 al 80 %",
+      "source": "https://www.km77.com/coches/range-rover/sport/2024/estandar/electric/sport-autobiography-ev550-1185kwh-electrico/datos"
+    },
+    {
+      "name": "First Edition EV550",
+      "price": "153.350 €",
+      "priceValue": 153350,
+      "battery": "118,5 kWh útiles",
+      "batteryType": "NMC",
+      "power": "550 CV (405 kW)",
+      "range": "596 km WLTP",
+      "rangeValue": 596,
+      "accel": "4,5 s",
+      "weightKg": 2770,
+      "weightText": "2.770 kg (UE)",
+      "trunk": 789,
+      "trunkText": "789 L (ficha técnica de fabricante)",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción integral",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,946 × 2,047 × 1,819 m",
+      "charging": "325 kW CC / 22 kW CA; 22 min del 10 al 80 %",
+      "source": "https://www.km77.com/coches/range-rover/sport/2024/estandar/electric/sport-first-edition-ev550-1185kwh-electrico/datos"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Range Rover Sport Electric — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=range-rover-sport-electric+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/range-rover-sport-electric/range_rover_sport_electric_01.webp"
+    }
+  ]
 }
 ];
