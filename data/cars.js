@@ -63135,5 +63135,351 @@ const carsData = [
     "https://www.motor.es/dongfeng/box/fotos/dongfeng-box-my2025-492",
     "https://www.motor.es/dongfeng/box/fotos/dongfeng-box-my2025-492/2"
   ]
+},
+{
+  "brand": "Mercedes-Benz",
+  "id": 266,
+  "model": "EQS Berlina",
+  "slug": "mercedes-eqs-berlina",
+  "type": "Berlina",
+  "launchYear": 2021,
+  "seats": 5,
+  "priceMin": 111355.25,
+  "priceMax": 147230.25,
+  "priceText": "111.355–147.230 €",
+  "rangeText": "785–867 km",
+  "minRangeVal": 785,
+  "maxRangeVal": 867,
+  "batteryText": "112–122 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "367–585 CV",
+  "trunk": 610,
+  "frunk": 0,
+  "frunkText": "No",
+  "weightKg": 2550,
+  "weightText": "2.550–2.660 kg (MOM)",
+  "acceleration": "4,1–6,2 s",
+  "dimensions": "5,225 × 1,926 × 1,510 m",
+  "charging": "330–350 kW CC · 10–80 % en 25–27 min",
+  "description": "El EQS es la berlina eléctrica de representación de Mercedes-Benz. La gama 2027, renovada en 2026, estrena arquitectura de 800 V, una nueva generación de motores y una caja de dos velocidades en el eje trasero. El EQS 450+ es la versión de mayor autonomía, con 867 km WLTP; el 580 4MATIC prioriza las prestaciones con tracción total. La dirección por cable con volante tipo yugo es opcional.",
+  "highlights": [
+    "867 km WLTP en la versión EQS 450+.",
+    "Arquitectura de 800 V y carga rápida de 330–350 kW.",
+    "Maletero de 610 litros y cinco plazas.",
+    "Garantía de batería de 10 años o 250.000 km."
+  ],
+  "considerations": [
+    "Longitud de 5,23 m y peso en orden de marcha superior a 2.500 kg.",
+    "La carga en CA de 22 kW es opcional.",
+    "La dirección por cable y parte del equipamiento de confort son opcionales."
+  ],
+  "idealFor": [
+    "Viajes largos",
+    "Berlina premium",
+    "Representación"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de partida con IVA, antes de descuentos y opciones. EQS 400 confirmado en configurador; 450+ y 580 4MATIC, tarifas de referencia.",
+    "source": "https://www.mercedes-benz.es/passengercars/mercedes-benz-cars/car-configurator.html/start/CCci/ES/es/tc/V297"
+  },
+  "chargingInfo": {
+    "dcMax": "350 kW",
+    "acMax": "11 kW (22 opcional)",
+    "fastChargeText": "10–80 % en 25–27 min",
+    "connector": "CCS2",
+    "voltage": "800 V",
+    "v2l": null
+  },
+  "warranty": {
+    "vehicle": "3 años sin límite de kilometraje",
+    "battery": "10 años / 250.000 km",
+    "capacity": "70 %",
+    "source": "https://www.mercedes-benz.es/passengercars/models/electric.html"
+  },
+  "trims": [
+    {
+      "name": "EQS 400",
+      "price": "111.355,25 €",
+      "priceValue": 111355.25,
+      "battery": "112 kWh útiles",
+      "batteryType": "NMC",
+      "power": "270 kW (367 CV)",
+      "range": "785 km WLTP",
+      "rangeValue": 785,
+      "weightKg": 2550,
+      "accel": "6,2 s",
+      "charging": "330 kW CC / 11 kW CA (22 opc.) · 10–80 % en 25 min",
+      "trunk": 610,
+      "frunkText": "No",
+      "traction": "Tracción trasera",
+      "torqueNm": 505,
+      "towingKg": 1600,
+      "source": "https://www.mercedes-benz.es/passengercars/models/saloon/eqs/overview.html",
+      "priceSource": "https://www.mercedes-benz.es/passengercars/mercedes-benz-cars/car-configurator.html/start/CCci/ES/es/tc/V297"
+    },
+    {
+      "name": "EQS 450+",
+      "price": "125.605,25 € (ref.)",
+      "priceValue": 125605.25,
+      "battery": "122 kWh útiles",
+      "batteryType": "NMC",
+      "power": "300 kW (408 CV)",
+      "range": "867 km WLTP",
+      "rangeValue": 867,
+      "weightKg": 2550,
+      "accel": "5,9 s",
+      "charging": "350 kW CC / 11 kW CA (22 opc.) · 10–80 % en 27 min",
+      "trunk": 610,
+      "frunkText": "No",
+      "traction": "Tracción trasera",
+      "torqueNm": 505,
+      "towingKg": 1600,
+      "source": "https://www.mercedes-benz.es/passengercars/models/saloon/eqs/overview.html",
+      "priceSource": "https://usuariogeek.es/mercedes-eqs-precio-ficha-tecnica/"
+    },
+    {
+      "name": "EQS 580 4MATIC",
+      "price": "147.230,25 € (ref.)",
+      "priceValue": 147230.25,
+      "battery": "122 kWh útiles",
+      "batteryType": "NMC",
+      "power": "430 kW (585 CV)",
+      "range": "842 km WLTP",
+      "rangeValue": 842,
+      "weightKg": 2660,
+      "accel": "4,1 s",
+      "charging": "350 kW CC / 11 kW CA (22 opc.) · 10–80 % en 27 min",
+      "trunk": 610,
+      "frunkText": "No",
+      "traction": "Tracción integral",
+      "torqueNm": 800,
+      "towingKg": 1700,
+      "source": "https://www.mercedes-benz.es/passengercars/models/saloon/eqs/overview.html",
+      "priceSource": "https://usuariogeek.es/mercedes-eqs-precio-ficha-tecnica/"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Azul Náutico metalizado",
+      "hex": "#263747"
+    },
+    {
+      "name": "Azul Sodalita metalizado",
+      "hex": "#303F59"
+    },
+    {
+      "name": "Blanco Polar",
+      "hex": "#F4F4EF"
+    },
+    {
+      "name": "Plata High-tech metalizado",
+      "hex": "#B4B8BC"
+    },
+    {
+      "name": "Gris Cálido",
+      "hex": "#8C8B83"
+    },
+    {
+      "name": "Gris Grafito metalizado",
+      "hex": "#53575B"
+    },
+    {
+      "name": "Negro Obsidiana metalizado",
+      "hex": "#202326"
+    },
+    {
+      "name": "Negro",
+      "hex": "#181A1B"
+    },
+    {
+      "name": "Marrón Terciopelo metalizado",
+      "hex": "#58483B"
+    },
+    {
+      "name": "Blanco Opalita Bright MANUFAKTUR",
+      "hex": "#EDECE6"
+    },
+    {
+      "name": "Rojo Patagonia metalizado MANUFAKTUR",
+      "hex": "#9D2F37"
+    },
+    {
+      "name": "Rojo Rubelita metalizado MANUFAKTUR",
+      "hex": "#702D37"
+    },
+    {
+      "name": "Gris Silicio sólido MANUFAKTUR",
+      "hex": "#696C68"
+    },
+    {
+      "name": "Azul Vintage sólido MANUFAKTUR",
+      "hex": "#687A89"
+    },
+    {
+      "name": "Negro Noche Magno MANUFAKTUR",
+      "hex": "#26292B"
+    },
+    {
+      "name": "Gris Grafito Magno MANUFAKTUR",
+      "hex": "#57595B"
+    },
+    {
+      "name": "Dorado Kalahari Magno MANUFAKTUR",
+      "hex": "#B1A084"
+    },
+    {
+      "name": "Blanco Opalita Magno MANUFAKTUR",
+      "hex": "#E8E7DF"
+    },
+    {
+      "name": "Verde Silver Magno MANUFAKTUR",
+      "hex": "#80978A"
+    },
+    {
+      "name": "Negro Sparkling MANUFAKTUR",
+      "hex": "#242427"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/mercedes/eqs/colores"
+  ],
+  "images": [
+    "img/cars/mercedes-eqs-berlina/mercedes_eqs_berlina_01.webp",
+    "img/cars/mercedes-eqs-berlina/mercedes_eqs_berlina_02.webp",
+    "img/cars/mercedes-eqs-berlina/mercedes_eqs_berlina_03.webp",
+    "img/cars/mercedes-eqs-berlina/mercedes_eqs_berlina_04.webp",
+    "img/cars/mercedes-eqs-berlina/mercedes_eqs_berlina_05.webp",
+    "img/cars/mercedes-eqs-berlina/mercedes_eqs_berlina_06.webp",
+    "img/cars/mercedes-eqs-berlina/mercedes_eqs_berlina_07.webp",
+    "img/cars/mercedes-eqs-berlina/mercedes_eqs_berlina_08.webp"
+  ],
+  "photoSources": [
+    "https://media.mercedes-benz.it/asset/34089d93-acf6-4203-b247-20fcb8758698/26c0111_001",
+    "https://media.mercedes-benz.it/asset/f794594d-aa26-43d7-be1e-3a70e4cb97f7/26c0110_004",
+    "https://media.mercedes-benz.it/asset/8ec437a3-8eb5-49ed-a829-0b2f5833f4dc/26c0111_002",
+    "https://media.mercedes-benz.it/asset/944b32a2-bcd3-48c0-8c1d-dcf6088b43d6/26c0110_001",
+    "https://media.mercedes-benz.it/asset/2a795edf-2e96-4163-a27b-404090684cca/26c0111_007",
+    "https://media.mercedes-benz.it/asset/6cb925c2-3029-425f-8a2e-7b9164362505/26c0110_011",
+    "https://media.mercedes-benz.it/asset/1e6a2693-4523-4b35-b5c3-fbf5a56b9650/26c0110_012",
+    "https://media.mercedes-benz.it/asset/3e4e4563-b6be-44c6-a46a-935db0e856b4/26c0110_005"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-eqs-berlina/mercedes_eqs_berlina_01.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/34089d93-acf6-4203-b247-20fcb8758698/26c0111_001",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "note": "Mercedes-Benz EQS 580 4MATIC, actualización 2026 (gama MY27). El equipamiento mostrado puede ser opcional."
+    },
+    {
+      "path": "/img/cars/mercedes-eqs-berlina/mercedes_eqs_berlina_02.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/f794594d-aa26-43d7-be1e-3a70e4cb97f7/26c0110_004",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "note": "Mercedes-Benz EQS 580 4MATIC, actualización 2026 (gama MY27). El equipamiento mostrado puede ser opcional."
+    },
+    {
+      "path": "/img/cars/mercedes-eqs-berlina/mercedes_eqs_berlina_03.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/8ec437a3-8eb5-49ed-a829-0b2f5833f4dc/26c0111_002",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "note": "Mercedes-Benz EQS 580 4MATIC, actualización 2026 (gama MY27). El equipamiento mostrado puede ser opcional."
+    },
+    {
+      "path": "/img/cars/mercedes-eqs-berlina/mercedes_eqs_berlina_04.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/944b32a2-bcd3-48c0-8c1d-dcf6088b43d6/26c0110_001",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "note": "Mercedes-Benz EQS 580 4MATIC, actualización 2026 (gama MY27). El equipamiento mostrado puede ser opcional."
+    },
+    {
+      "path": "/img/cars/mercedes-eqs-berlina/mercedes_eqs_berlina_05.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/2a795edf-2e96-4163-a27b-404090684cca/26c0111_007",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "note": "Mercedes-Benz EQS 580 4MATIC, actualización 2026 (gama MY27). El equipamiento mostrado puede ser opcional."
+    },
+    {
+      "path": "/img/cars/mercedes-eqs-berlina/mercedes_eqs_berlina_06.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/6cb925c2-3029-425f-8a2e-7b9164362505/26c0110_011",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "note": "Mercedes-Benz EQS 580 4MATIC, actualización 2026 (gama MY27). El equipamiento mostrado puede ser opcional."
+    },
+    {
+      "path": "/img/cars/mercedes-eqs-berlina/mercedes_eqs_berlina_07.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/1e6a2693-4523-4b35-b5c3-fbf5a56b9650/26c0110_012",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "note": "Mercedes-Benz EQS 580 4MATIC, actualización 2026 (gama MY27). El equipamiento mostrado puede ser opcional."
+    },
+    {
+      "path": "/img/cars/mercedes-eqs-berlina/mercedes_eqs_berlina_08.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/3e4e4563-b6be-44c6-a46a-935db0e856b4/26c0110_005",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use",
+      "note": "Mercedes-Benz EQS 580 4MATIC, actualización 2026 (gama MY27). El equipamiento mostrado puede ser opcional."
+    }
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Mercedes-Benz+EQS+2027+prueba",
+      "thumb": "img/cars/mercedes-eqs-berlina/mercedes_eqs_berlina_01.webp"
+    },
+    {
+      "title": "Electricos.eu en Instagram",
+      "url": "https://www.instagram.com/electricos.eu/"
+    },
+    {
+      "title": "Electricos.eu en TikTok",
+      "url": "https://www.tiktok.com/@electricoseu"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Mercedes-Benz es una marca alemana de Mercedes-Benz Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "brandUrl": "https://www.mercedes-benz.es/passengercars/models/saloon/eqs/overview.html",
+  "sources": [
+    "https://www.mercedes-benz.es/passengercars/models/saloon/eqs/overview.html",
+    "https://www.mercedes-benz.es/passengercars/mercedes-benz-cars/car-configurator.html/start/CCci/ES/es/tc/V297",
+    "https://usuariogeek.es/mercedes-eqs-precio-ficha-tecnica/",
+    "https://www.carwow.es/mercedes/eqs/colores",
+    "https://www.mercedes-benz.es/passengercars/services/warranty.html",
+    "https://www.mercedes-benz.es/passengercars/models/electric.html",
+    "https://media.mercedes-benz.com/en/article/13f85725-7f56-4edf-b5bf-acf0fe26e122",
+    "https://ev-database.org/car/3577/Mercedes-Benz-EQS-400",
+    "https://ev-database.org/uk/car/3578/Mercedes-Benz-EQS-450plus",
+    "https://ev-database.org/car/3580/Mercedes-Benz-EQS-580-4MATIC",
+    "https://media.mercedes-benz.it/la-nuova-mercedes-benz-eqs-piu-intelligente-che-mai-tre-versioni-e-prezzi-a-partire-da-97402-euro/"
+  ],
+  "dataStatus": {
+    "status": "Gama española MY27. Especificaciones de Mercedes-Benz España, 400 PVP oficial actual; 450+/580 referencia configurador de noviembre según UsuarioGeek y PVP Carwow actual. NMC según referencias técnicas de EV Database, colores catálogo Carwow según acabado.",
+    "checkedAt": "30/12/2026",
+    "publicNote": "PVP de 450+ y 580 4MATIC de referencia."
+  },
+  "technicalNotes": {
+    "battery": "Capacidad útil 112/122 kWh oficial. Química NMC EV Database, no dato explícito de fabricante.",
+    "prices": "EQS 400 €111.355,25 oficial diciembre; EQS 450+ €125.605,25 y EQS 580 €147.230,25 según configurador noviembre reportado y PVP Carwow vigente redondeado. Sin descuentos/financiación/ayudas. El PVP final depende de configuración.",
+    "photos": "8 fotos oficiales del EQS 580 4MATIC renovado 2026 MY27. Material de prensa, uso editorial solo. No uso publicitario de las imágenes.",
+    "colors": "20 denominaciones de catálogo Carwow España; muestras hex orientativas, disponibilidad según acabado.",
+    "frunk": "Sin maletero delantero según EV Database.",
+    "weight": "Peso en orden de marcha MOM según Mercedes-Benz España."
+  }
 }
 ];
