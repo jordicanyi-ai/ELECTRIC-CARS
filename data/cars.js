@@ -68654,5 +68654,551 @@ const carsData = [
       "thumb": "img/cars/seres-5/seres_5_01.webp"
     }
   ]
+},
+{
+  "id": 283,
+  "brand": "Renault",
+  "model": "Trafic Furgón E-Tech",
+  "brandSlug": "renault",
+  "slug": "renault-trafic-furgon-electrico",
+  "type": "Furgoneta de carga",
+  "launchYear": 2027,
+  "countryOrigin": "Francia",
+  "automotiveGroup": "Renault Group",
+  "brandInfo": {
+    "logo": "img/brands/renault.png",
+    "group": "Renault Group",
+    "relation": "Marca del grupo",
+    "note": "Renault es un fabricante francés; este modelo se produce en Sandouville, Francia."
+  },
+  "priceMin": 55672,
+  "priceMax": 57487,
+  "priceText": "55.672–57.487 €",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP al contado con impuestos del configurador español, sin promociones ni Plan Auto+.",
+    "source": "https://empresas.renault.es/gama-trafic-furgon/trafic-furgon-e-tech/configurador.html"
+  },
+  "minRangeVal": null,
+  "maxRangeVal": null,
+  "rangeText": "463–470 km WLTP (pendiente de homologación)",
+  "batteryText": "81 kWh",
+  "batteryType": "NMC",
+  "powerText": "224 CV (165 kW)",
+  "trunk": 5800,
+  "trunkText": "5,1–5,8 m³ de carga",
+  "frunk": null,
+  "frunkText": "No indicado",
+  "seats": 3,
+  "seatsText": "2–3",
+  "acceleration": "No confirmada",
+  "dimensions": "4,869–5,269 × 2,005 × 1,889–1,891 m",
+  "charging": "190 kW CC · 11 kW CA (22 kW opcional)",
+  "weightKg": null,
+  "weightText": "MMA 3.200–3.250 kg; carga útil 847–853 kg en configuración base",
+  "description": "El nuevo Trafic Furgón E-Tech es una furgoneta eléctrica de plataforma específica y arquitectura de 800 voltios. Se fabrica en Sandouville y llega con dos longitudes, motor trasero de 224 CV y batería de 81 kWh. Puede remolcar hasta dos toneladas y alimentar herramientas con una toma V2L. La cabina incorpora una pantalla central de 12 pulgadas orientada al conductor.",
+  "highlights": [
+    "190 kW de recarga rápida y 800 V.",
+    "5,1 o 5,8 m³ de zona de carga, según longitud.",
+    "Capacidad de remolque de 2.000 kg y toma V2L incluida.",
+    "Radio de giro de 10,3 m en L1."
+  ],
+  "considerations": [
+    "Autonomía y especificaciones aún pendientes de homologación.",
+    "La batería LFP de 60 kWh se anuncia para más adelante.",
+    "La carga útil de las versiones españolas de 81 kWh varía con el equipamiento."
+  ],
+  "idealFor": [
+    "Reparto urbano e interurbano",
+    "Profesionales",
+    "Flotas"
+  ],
+  "chargingInfo": {
+    "dcMax": "190 kW",
+    "acMax": "11 kW de serie; 22 kW opcional",
+    "fastChargeText": "22 min del 15 al 80 % (pendiente de homologación)",
+    "connector": "Tipo 2 / CCS2",
+    "v2l": "Incluido"
+  },
+  "warranty": {
+    "vehicle": "2–3 años según modelo; confirmar cobertura específica",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % según condiciones E-Tech de Renault"
+  },
+  "colors": [
+    {
+      "name": "Blanco Glaciar",
+      "hex": "#f1f1ef"
+    },
+    {
+      "name": "Gris Highland",
+      "hex": "#767c83"
+    },
+    {
+      "name": "Gris Urbano",
+      "hex": "#858783"
+    }
+  ],
+  "colorSources": [
+    "https://empresas.renault.es/gama-trafic-furgon/trafic-furgon-e-tech/configurador.html"
+  ],
+  "brandUrl": "https://empresas.renault.es/gama-trafic-furgon/trafic-furgon-e-tech.html",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Precio español publicado, homologación pendiente.",
+    "publicNote": "Homologación y fecha de entrega por confirmar."
+  },
+  "buyerNote": "Homologación y fecha de entrega por confirmar.",
+  "galleryNote": "Fotografías de unidades de exposición de la nueva generación.",
+  "sources": [
+    "https://empresas.renault.es/gama-trafic-furgon/trafic-furgon-e-tech/configurador.html",
+    "https://empresas.renault.es/gama-trafic-furgon/trafic-furgon-e-tech/precios-versiones.html?bodyTypeCode=PT1261_furgon",
+    "https://empresas.renault.es/gama-trafic-furgon/trafic-furgon-e-tech/medidas.html",
+    "https://empresas.renault.es/gama-trafic-furgon/trafic-furgon-e-tech/recarga.html",
+    "https://prensa.renault.es/iaa-transportation-2026-hannover-renault-inaugura-una-nueva-etapa-en-su-estrategia-de-vehiculos-comerciales-ligeros-con-el-nuevo-trafic-furgon-e-tech-electrico/?lang=spa",
+    "https://prensa.renault.es/nuevo-renault-trafic-furgon-e-tech-electrico-una-nueva-herramienta-flexible-inteligente-y-responsable-para-los-profesionales/?lang=spa",
+    "https://empresas.renault.es/tecnologia-e-tech-electrica/mantenimiento.html",
+    "https://www.renault.es/e-tech-electrico/bateria.html",
+    "https://www.renault.es/garantias.html"
+  ],
+  "technicalNotes": {
+    "price": "PVP contado sin promociones ni Auto+ con impuestos: 55.672 € L1H1, 57.487 € L2H1; ambos en JSON oficial incrustado en configurador (startingPrice y pricedVersion), no confundir oferta excl. IVA.",
+    "range": "Configurador ES contiene 470 L1 y 463 L2; ambos provisional y excluidos de ranking mediante minRangeVal/maxRangeVal null.",
+    "weight": "Valores publicados de carga útil configuración base 847/853 kg y MMA 3200/3250; masa en vacío no publicada separadamente.",
+    "power": "Configurador diciembre 2026: 165 kW 224 CV, 350 Nm, no usar 150 kW inicial.",
+    "pictures": "Ocho fotos auténticas Commons CC BY-SA4.0 de Trafic IV panel van; excluye chasis, caja frigorífica, versión Renault Trucks y personas delante del vehículo.",
+    "availability": "Web oficial indica apertura de pedidos finales 2026 y configurador modelo homologación en curso, no afirmar entregas."
+  },
+  "images": [
+    "img/cars/renault-trafic-furgon-electrico/renault_trafic_furgon_01.webp",
+    "img/cars/renault-trafic-furgon-electrico/renault_trafic_furgon_02.webp",
+    "img/cars/renault-trafic-furgon-electrico/renault_trafic_furgon_03.webp",
+    "img/cars/renault-trafic-furgon-electrico/renault_trafic_furgon_04.webp",
+    "img/cars/renault-trafic-furgon-electrico/renault_trafic_furgon_05.webp",
+    "img/cars/renault-trafic-furgon-electrico/renault_trafic_furgon_06.webp",
+    "img/cars/renault-trafic-furgon-electrico/renault_trafic_furgon_07.webp",
+    "img/cars/renault-trafic-furgon-electrico/renault_trafic_furgon_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/renault-trafic-furgon-electrico/renault_trafic_furgon_01.webp",
+      "author": "MarcelX42",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Trafic_E-Tech_IAA_Transportation_2026_(DSC2179).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista delantera tres cuartos. IAA Transportation 2026. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/renault-trafic-furgon-electrico/renault_trafic_furgon_02.webp",
+      "author": "Matti Blume",
+      "source": "https://commons.wikimedia.org/wiki/File:Auto_2026%2C_Zurich_(20261104-P1109618).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista lateral delantera en el salón de Zúrich. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/renault-trafic-furgon-electrico/renault_trafic_furgon_03.webp",
+      "author": "Y.Leclercq",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Trafic_E-Tech_-_Arri%C3%A8re.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista trasera tres cuartos en Mondial de l’Auto 2026. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/renault-trafic-furgon-electrico/renault_trafic_furgon_04.webp",
+      "author": "Y.Leclercq",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Trafic_E-Tech_-_Int%C3%A9rieur.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Puesto de conducción con volante a la izquierda. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/renault-trafic-furgon-electrico/renault_trafic_furgon_05.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Trafic_E-Tech_(2026)_Auto_Zuerich_2026_IMG_9205.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista delantera en Auto Zürich 2026. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/renault-trafic-furgon-electrico/renault_trafic_furgon_06.webp",
+      "author": "Matti Blume",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Pro%2B%2C_IAA_2026%2C_Hanover_(20260914-P1050346).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista trasera en IAA 2026. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/renault-trafic-furgon-electrico/renault_trafic_furgon_07.webp",
+      "author": "Matti Blume",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Trafic%2C_IAA_2026%2C_Hanover_(20260914-P1050398).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista lateral y trasera en exterior, Hannover 2026. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/renault-trafic-furgon-electrico/renault_trafic_furgon_08.webp",
+      "author": "Y.Leclercq",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Trafic_E-Tech_-_Avant.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "note": "Vista frontal y lateral opuesto, París 2026. Imagen redimensionada sin cambio de contenido."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Renault_Trafic_E-Tech_IAA_Transportation_2026_(DSC2179).jpg",
+    "https://commons.wikimedia.org/wiki/File:Auto_2026%2C_Zurich_(20261104-P1109618).jpg",
+    "https://commons.wikimedia.org/wiki/File:Renault_Trafic_E-Tech_-_Arri%C3%A8re.jpg",
+    "https://commons.wikimedia.org/wiki/File:Renault_Trafic_E-Tech_-_Int%C3%A9rieur.jpg",
+    "https://commons.wikimedia.org/wiki/File:Renault_Trafic_E-Tech_(2026)_Auto_Zuerich_2026_IMG_9205.jpg",
+    "https://commons.wikimedia.org/wiki/File:Renault_Pro%2B%2C_IAA_2026%2C_Hanover_(20260914-P1050346).jpg",
+    "https://commons.wikimedia.org/wiki/File:Renault_Trafic%2C_IAA_2026%2C_Hanover_(20260914-P1050398).jpg",
+    "https://commons.wikimedia.org/wiki/File:Renault_Trafic_E-Tech_-_Avant.jpg"
+  ],
+  "trims": [
+    {
+      "name": "L1H1 Advance LG",
+      "price": "55.672 €",
+      "priceValue": 55672,
+      "battery": "81 kWh",
+      "batteryType": "NMC",
+      "power": "224 CV (165 kW)",
+      "range": "470 km WLTP (pendiente de homologación)",
+      "rangeValue": null,
+      "accel": "No confirmada",
+      "weightKg": null,
+      "weightText": "MMA 3.200 kg",
+      "trunk": 5100,
+      "trunkText": "5,1 m³ / 847 kg de carga útil",
+      "frunkText": "No indicado",
+      "traction": "Propulsión trasera",
+      "seats": 3,
+      "seatsText": "2–3",
+      "dimensions": "4,869 × 2,005 × 1,891 m",
+      "charging": "190 kW CC / 11 kW CA (22 kW opcional)",
+      "source": "https://empresas.renault.es/gama-trafic-furgon/trafic-furgon-e-tech/configurador.html"
+    },
+    {
+      "name": "L2H1 Advance LG",
+      "price": "57.487 €",
+      "priceValue": 57487,
+      "battery": "81 kWh",
+      "batteryType": "NMC",
+      "power": "224 CV (165 kW)",
+      "range": "463 km WLTP (pendiente de homologación)",
+      "rangeValue": null,
+      "accel": "No confirmada",
+      "weightKg": null,
+      "weightText": "MMA 3.250 kg",
+      "trunk": 5800,
+      "trunkText": "5,8 m³ / 853 kg de carga útil",
+      "frunkText": "No indicado",
+      "traction": "Propulsión trasera",
+      "seats": 3,
+      "seatsText": "2–3",
+      "dimensions": "5,269 × 2,005 × 1,889 m",
+      "charging": "190 kW CC / 11 kW CA (22 kW opcional)",
+      "source": "https://empresas.renault.es/gama-trafic-furgon/trafic-furgon-e-tech/configurador.html"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Renault Trafic Furgón E-Tech — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Renault+trafic+electric+Espa%C3%B1a",
+      "thumb": "img/cars/renault-trafic-furgon-electrico/renault_trafic_furgon_01.webp"
+    }
+  ]
+},
+{
+  "id": 284,
+  "brand": "Renault",
+  "model": "ZOE",
+  "brandSlug": "renault",
+  "slug": "renault-zoe",
+  "type": "Utilitario",
+  "launchYear": 2019,
+  "countryOrigin": "Francia",
+  "automotiveGroup": "Renault Group",
+  "brandInfo": {
+    "logo": "img/brands/renault.png",
+    "group": "Renault Group",
+    "relation": "Marca del grupo",
+    "note": "Renault fabricó el ZOE en Flins, Francia, hasta marzo de 2024."
+  },
+  "priceMin": 36030,
+  "priceMax": 39680,
+  "priceText": "36.030–39.680 € (PVP histórico)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Tarifa histórica de noviembre de 2023 con IVA, antes de descuentos y ayudas. Modelo descatalogado.",
+    "source": "https://www.km77.com/coches/renault/zoe/2020/5-puertas/estandar/equilibre-80-kw-r110-bateria-40-kwh/datos"
+  },
+  "minRangeVal": 313,
+  "maxRangeVal": 395,
+  "rangeText": "313–395 km WLTP",
+  "batteryText": "41–52 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "109–136 CV (80–100 kW)",
+  "trunk": 338,
+  "trunkText": "338 L / 1.225 L con asientos abatidos",
+  "frunk": 0,
+  "frunkText": "Sin maletero delantero",
+  "seats": 5,
+  "seatsText": "5",
+  "acceleration": "9,5–11,4 s",
+  "dimensions": "4,087 × 1,787 × 1,562 m",
+  "charging": "50 kW CC (opcional) · 22 kW CA",
+  "weightKg": 1502,
+  "weightText": "1.502 kg sin conductor",
+  "description": "El ZOE fue uno de los primeros eléctricos de gran difusión en Europa. La última evolución, presentada en 2019, terminó su producción en marzo de 2024. Su gama española final combinaba dos motores de tracción delantera y dos baterías de 41 y 52 kWh útiles. El cargador de corriente alterna de 22 kW era especialmente práctico para los puntos de carga urbanos.",
+  "highlights": [
+    "395 km WLTP en el R110 con batería de 52 kWh.",
+    "Cargador de corriente alterna de 22 kW de serie.",
+    "338 litros de maletero en un utilitario de 4,09 m."
+  ],
+  "considerations": [
+    "La conexión CCS de 50 kW era opcional; conviene comprobar que la unidad de ocasión la incorpora.",
+    "No está homologado para remolque.",
+    "La cifra de precio corresponde a la última tarifa histórica contrastada, no a una oferta actual."
+  ],
+  "idealFor": [
+    "Ciudad y desplazamientos diarios",
+    "Segundo coche familiar",
+    "Compra de ocasión"
+  ],
+  "chargingInfo": {
+    "dcMax": "50 kW (opcional)",
+    "acMax": "22 kW",
+    "fastChargeText": "52–70 min del 0 al 80 % (según batería)",
+    "connector": "Tipo 2; CCS2 opcional"
+  },
+  "warranty": {
+    "vehicle": "2 años (garantía original; comprobar unidad)",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % según catálogo español de gama final"
+  },
+  "colors": [
+    {
+      "name": "Blanco Glaciar",
+      "hex": "#f6f5f2"
+    },
+    {
+      "name": "Gris Pizarra",
+      "hex": "#64676c"
+    },
+    {
+      "name": "Azul Celadón",
+      "hex": "#91b4c1"
+    },
+    {
+      "name": "Negro Brillante",
+      "hex": "#202124"
+    },
+    {
+      "name": "Azul Noche",
+      "hex": "#233d64"
+    },
+    {
+      "name": "Rojo Deseo",
+      "hex": "#ae2933"
+    },
+    {
+      "name": "Morado Blueberry",
+      "hex": "#554568"
+    }
+  ],
+  "colorSources": [
+    "https://cdn.group.renault.com/ren/es/modelos/zoe/catalogo/catalogo_zoe.pdf"
+  ],
+  "brandUrl": "https://www.renault.es/modelos-anteriores/renault-zoe.html",
+  "discontinued": true,
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Modelo descatalogado desde 2024.",
+    "publicNote": "Descatalogado en 2024. Comprobar si dispone de carga rápida CCS."
+  },
+  "buyerNote": "Descatalogado en 2024. Comprobar si dispone de carga rápida CCS.",
+  "galleryNote": "Renault ZOE de la etapa 2019–2024; acabados según mercado.",
+  "sources": [
+    "https://cdn.group.renault.com/ren/es/modelos/zoe/catalogo/catalogo_zoe.pdf",
+    "https://www.km77.com/coches/renault/zoe/2020/5-puertas/estandar/equilibre-80-kw-r110-bateria-40-kwh/datos",
+    "https://www.km77.com/coches/renault/zoe/2020/5-puertas/estandar/zoe-evolution-80-kw-r110-bateria-50-kwh/datos",
+    "https://www.km77.com/coches/renault/zoe/2020/5-puertas/intens/zoe-iconic-100-kw-r135-bateria-50-kwh/datos",
+    "https://www.renaultgroup.com/en/magazine/energy-and-powertrains/renault-zoe-lithium-ion-batteries-for-more-power-and-range/",
+    "https://www.renaultgroup.com/en/magazine/energy-and-powertrains/how-does-the-renault-zoe-batterys-warranty-work/",
+    "https://www.renaultgroup.com/en/group/refactory/",
+    "https://www.renault.es/modelos-anteriores/renault-zoe.html",
+    "https://www.renault.es/garantias.html"
+  ],
+  "technicalNotes": {
+    "price": "Tarifa km77 11/2023: 34.589+1.441 = 36.030 €, 36.269+1.511=37.780 €, 38.093+1.587=39.680 €, sin descuentos. Precios base sin IVA 29.777/31.223/32.793 *1,21 mismo resultado redondeado.",
+    "weight": "Catálogo fabricante España: 1502 kg sin conductor. km77: 1577 kg incl conductor convencional 75 kg.",
+    "charging": "Catálogo España especifica 0–80 (no 10–80), 52/70 min. DC 50 kW opcional según equipamientos km77 (1100 euros).",
+    "warranty": "Catálogo España final batería 8 años 160000 km 70%, garantía vehículo 2 años indicada en catálogo 2021; posterior general Renault 2–3 años por modelo.",
+    "photos": "Todas las fotos mismo facelift 2019–2024, licencia Commons verificada. Interior LHD."
+  },
+  "images": [
+    "img/cars/renault-zoe/renault_zoe_01.webp",
+    "img/cars/renault-zoe/renault_zoe_02.webp",
+    "img/cars/renault-zoe/renault_zoe_03.webp",
+    "img/cars/renault-zoe/renault_zoe_04.webp",
+    "img/cars/renault-zoe/renault_zoe_05.webp",
+    "img/cars/renault-zoe/renault_zoe_06.webp",
+    "img/cars/renault-zoe/renault_zoe_07.webp",
+    "img/cars/renault-zoe/renault_zoe_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/renault-zoe/renault_zoe_01.webp",
+      "author": "© M 93",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Zoe_R110_Z.E._50_Experience_(Facelift)_%E2%80%93_f_22112020.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "note": "Vista delantera tres cuartos. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/renault-zoe/renault_zoe_02.webp",
+      "author": "Nick.Pr",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Zoe_in_Berlin_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Vista lateral. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/renault-zoe/renault_zoe_03.webp",
+      "author": "© M 93",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Zoe_R110_Z.E._50_Experience_(Facelift)_%E2%80%93_h_22112020.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "note": "Vista trasera tres cuartos. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/renault-zoe/renault_zoe_04.webp",
+      "author": "Vauxford",
+      "source": "https://commons.wikimedia.org/wiki/File:2020_Renault_Zoe_Intens_R135_Z.E._50_Interior.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Puesto de conducción con volante a la izquierda. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/renault-zoe/renault_zoe_05.webp",
+      "author": "Tom Page",
+      "source": "https://commons.wikimedia.org/wiki/File:Charging_a_Renault_Zoe.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "note": "Detalle de la toma de carga frontal. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/renault-zoe/renault_zoe_06.webp",
+      "author": "Nick.Pr",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Zoe_in_Berlin_5.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Vista frontal. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/renault-zoe/renault_zoe_07.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Zoe_(2019)_IMG_2531.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Vista trasera desde el lado contrario. Imagen redimensionada sin cambio de contenido."
+    },
+    {
+      "path": "/img/cars/renault-zoe/renault_zoe_08.webp",
+      "author": "DaMastah",
+      "source": "https://commons.wikimedia.org/wiki/File:Renault_Zoe_ZE50_White.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "note": "Vista exterior delantera tres cuartos. Imagen redimensionada sin cambio de contenido."
+    }
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Renault_Zoe_R110_Z.E._50_Experience_(Facelift)_%E2%80%93_f_22112020.jpg",
+    "https://commons.wikimedia.org/wiki/File:Renault_Zoe_in_Berlin_2.jpg",
+    "https://commons.wikimedia.org/wiki/File:Renault_Zoe_R110_Z.E._50_Experience_(Facelift)_%E2%80%93_h_22112020.jpg",
+    "https://commons.wikimedia.org/wiki/File:2020_Renault_Zoe_Intens_R135_Z.E._50_Interior.jpg",
+    "https://commons.wikimedia.org/wiki/File:Charging_a_Renault_Zoe.jpg",
+    "https://commons.wikimedia.org/wiki/File:Renault_Zoe_in_Berlin_5.jpg",
+    "https://commons.wikimedia.org/wiki/File:Renault_Zoe_(2019)_IMG_2531.jpg",
+    "https://commons.wikimedia.org/wiki/File:Renault_Zoe_ZE50_White.jpg"
+  ],
+  "trims": [
+    {
+      "name": "Equilibre R110",
+      "price": "36.030 € (histórico)",
+      "priceValue": 36030,
+      "battery": "41 kWh útiles",
+      "batteryType": "NMC",
+      "power": "109 CV (80 kW)",
+      "range": "313 km WLTP",
+      "rangeValue": 313,
+      "accel": "11,4 s",
+      "weightKg": 1502,
+      "weightText": "1.502 kg sin conductor",
+      "trunk": 338,
+      "trunkText": "338 L",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,087 × 1,787 × 1,562 m",
+      "charging": "50 kW CC (opcional) / 22 kW CA · 0–80 % 52 min",
+      "source": "https://www.km77.com/coches/renault/zoe/2020/5-puertas/estandar/equilibre-80-kw-r110-bateria-40-kwh/datos"
+    },
+    {
+      "name": "Evolution R110",
+      "price": "37.780 € (histórico)",
+      "priceValue": 37780,
+      "battery": "52 kWh útiles",
+      "batteryType": "NMC",
+      "power": "109 CV (80 kW)",
+      "range": "395 km WLTP",
+      "rangeValue": 395,
+      "accel": "11,4 s",
+      "weightKg": 1502,
+      "weightText": "1.502 kg sin conductor",
+      "trunk": 338,
+      "trunkText": "338 L",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,087 × 1,787 × 1,562 m",
+      "charging": "50 kW CC (opcional) / 22 kW CA · 0–80 % 70 min",
+      "source": "https://www.km77.com/coches/renault/zoe/2020/5-puertas/estandar/zoe-evolution-80-kw-r110-bateria-50-kwh/datos"
+    },
+    {
+      "name": "Iconic R135",
+      "price": "39.680 € (histórico)",
+      "priceValue": 39680,
+      "battery": "52 kWh útiles",
+      "batteryType": "NMC",
+      "power": "136 CV (100 kW)",
+      "range": "389 km WLTP",
+      "rangeValue": 389,
+      "accel": "9,5 s",
+      "weightKg": 1502,
+      "weightText": "1.502 kg sin conductor",
+      "trunk": 338,
+      "trunkText": "338 L",
+      "frunkText": "Sin maletero delantero",
+      "traction": "Tracción delantera",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,087 × 1,787 × 1,562 m",
+      "charging": "50 kW CC (opcional) / 22 kW CA · 0–80 % 70 min",
+      "source": "https://www.km77.com/coches/renault/zoe/2020/5-puertas/intens/zoe-iconic-100-kw-r135-bateria-50-kwh/datos"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Renault ZOE — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Renault+zoe+electric+Espa%C3%B1a",
+      "thumb": "img/cars/renault-zoe/renault_zoe_01.webp"
+    }
+  ]
 }
 ];
