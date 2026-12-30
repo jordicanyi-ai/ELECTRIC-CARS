@@ -63779,5 +63779,664 @@ const carsData = [
   },
   "buyerNote": "Versión de 52 kWh anunciada, aún sin tarifa española.",
   "seatsText": "5 o 7"
+},
+{
+  "id": 268,
+  "brand": "CUPRA",
+  "model": "Tavascan",
+  "slug": "cupra-tavascan",
+  "type": "SUV coupé",
+  "launchYear": 2024,
+  "seats": 5,
+  "seatsText": "5 plazas",
+  "countryOrigin": "España",
+  "automotiveGroup": "Volkswagen Group",
+  "priceMin": 43010,
+  "priceMax": 59530,
+  "priceText": "43.010–59.530 €",
+  "rangeText": "403–557 km WLTP",
+  "minRangeVal": 403,
+  "maxRangeVal": 557,
+  "batteryText": "58–77 kWh útiles (61–82 brutos)",
+  "batteryType": "LFP (58 kWh) / NMC (77 kWh)",
+  "powerText": "190–340 CV",
+  "trunk": 540,
+  "trunkText": "540 L",
+  "frunkText": "No disponible",
+  "weightKg": 2021,
+  "weightText": "2.021–2.193 kg (sin conductor)",
+  "acceleration": "5,5–8,6 s",
+  "dimensions": "4,644 × 1,861 × 1,598 m",
+  "charging": "105–135 kW CC · 11 kW CA",
+  "description": "El Tavascan es el primer SUV coupé totalmente eléctrico de CUPRA. Diseñado en Barcelona, ofrece cinco plazas, 540 litros de maletero y versiones de tracción trasera o total. La actualización MY27 incorpora un motor de acceso de 190 CV y batería LFP, mandos físicos en el volante y un cuadro digital de 10,25 pulgadas.",
+  "highlights": [
+    "557 km WLTP en Endurance",
+    "Versión VZ con 340 CV y tracción total",
+    "Maletero de 540 litros",
+    "Pantalla central de 15 pulgadas, cuadro de 10,25 pulgadas y mandos físicos"
+  ],
+  "considerations": [
+    "Bomba de calor opcional en Winter Pack",
+    "La autonomía depende de la versión y los neumáticos",
+    "Black Edition es un paquete disponible con Endurance y VZ, no una motorización independiente"
+  ],
+  "idealFor": [
+    "Familias de cinco plazas",
+    "Viajes por carretera",
+    "Conductores que buscan un SUV coupé eléctrico"
+  ],
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de catálogo con IVA, sin descuentos, financiación ni ayudas.",
+    "source": "https://exclusive.vwgroupretail.es/coches/nuevos/cupra/tavascan/todoterreno-5-puertas/2024/"
+  },
+  "chargingInfo": {
+    "dcMax": "105 kW (58 kWh) / 135 kW (77 kWh)",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 %: 26 min / 29 min",
+    "connector": "CCS2",
+    "v2l": "Según equipamiento"
+  },
+  "warranty": {
+    "vehicle": "3 años; ampliación opcional a 5 años / 100.000 km",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 %",
+    "source": "https://www.cupra.com/es-es/propietarios/garantias-de-coche"
+  },
+  "trims": [
+    {
+      "name": "Tavascan 58 kWh",
+      "price": "43.010 €",
+      "priceValue": 43010,
+      "battery": "58 útiles / 61 brutos kWh",
+      "batteryType": "LFP",
+      "power": "190 CV (140 kW)",
+      "range": "403–441 km WLTP",
+      "rangeValue": 441,
+      "accel": "8,6 s",
+      "weightKg": 2021,
+      "trunk": 540,
+      "frunkText": "No disponible",
+      "charging": "105 kW CC; 11 kW CA; 26 min 10–80 %"
+    },
+    {
+      "name": "Endurance Lite 77 kWh",
+      "price": "47.980 €",
+      "priceValue": 47980,
+      "battery": "77 útiles / 82 brutos kWh",
+      "batteryType": "NMC",
+      "power": "286 CV (210 kW)",
+      "range": "468–557 km WLTP",
+      "rangeValue": 557,
+      "accel": "6,8 s",
+      "weightKg": 2102,
+      "trunk": 540,
+      "frunkText": "No disponible",
+      "charging": "135 kW CC; 11 kW CA; 29 min 10–80 %"
+    },
+    {
+      "name": "Endurance 77 kWh",
+      "price": "50.780 €",
+      "priceValue": 50780,
+      "battery": "77 útiles / 82 brutos kWh",
+      "batteryType": "NMC",
+      "power": "286 CV (210 kW)",
+      "range": "468–557 km WLTP",
+      "rangeValue": 557,
+      "accel": "6,8 s",
+      "weightKg": 2102,
+      "trunk": 540,
+      "frunkText": "No disponible",
+      "charging": "135 kW CC; 11 kW CA; 29 min 10–80 %"
+    },
+    {
+      "name": "VZ Lite 4Drive 77 kWh",
+      "price": "55.550 €",
+      "priceValue": 55550,
+      "battery": "77 útiles / 82 brutos kWh",
+      "batteryType": "NMC",
+      "power": "340 CV (250 kW)",
+      "range": "451–533 km WLTP",
+      "rangeValue": 533,
+      "accel": "5,5 s",
+      "weightKg": 2193,
+      "trunk": 540,
+      "frunkText": "No disponible",
+      "charging": "135 kW CC; 11 kW CA; 29 min 10–80 %"
+    },
+    {
+      "name": "VZ 4Drive 77 kWh",
+      "price": "59.530 €",
+      "priceValue": 59530,
+      "battery": "77 útiles / 82 brutos kWh",
+      "batteryType": "NMC",
+      "power": "340 CV (250 kW)",
+      "range": "451–533 km WLTP",
+      "rangeValue": 533,
+      "accel": "5,5 s",
+      "weightKg": 2193,
+      "trunk": 540,
+      "frunkText": "No disponible",
+      "charging": "135 kW CC; 11 kW CA; 29 min 10–80 %"
+    }
+  ],
+  "colors": [
+    {
+      "name": "Atacama Desert",
+      "hex": "#877b6b"
+    },
+    {
+      "name": "White Silver",
+      "hex": "#e1e2e3"
+    },
+    {
+      "name": "Midnight Black",
+      "hex": "#242428"
+    },
+    {
+      "name": "Basalt Grey",
+      "hex": "#777675"
+    },
+    {
+      "name": "Dark Void",
+      "hex": "#443a50"
+    },
+    {
+      "name": "Tavascan Blue",
+      "hex": "#334c65"
+    },
+    {
+      "name": "Bronce Century Mate",
+      "hex": "#74614b"
+    }
+  ],
+  "colorSources": [
+    "https://www.cupra.com/es-es/coches/tavascan"
+  ],
+  "images": [
+    "img/cars/cupra-tavascan/cupra-tavascan_01.webp",
+    "img/cars/cupra-tavascan/cupra-tavascan_02.webp",
+    "img/cars/cupra-tavascan/cupra-tavascan_03.webp",
+    "img/cars/cupra-tavascan/cupra-tavascan_04.webp",
+    "img/cars/cupra-tavascan/cupra-tavascan_05.webp",
+    "img/cars/cupra-tavascan/cupra-tavascan_06.webp",
+    "img/cars/cupra-tavascan/cupra-tavascan_07.webp",
+    "img/cars/cupra-tavascan/cupra-tavascan_08.webp"
+  ],
+  "photoSources": [
+    "https://commons.wikimedia.org/wiki/File:Cupra_Tavascan_Endurance_%E2%80%93_f_18042026.jpg",
+    "https://commons.wikimedia.org/wiki/File:Cupra_Tavascan_Endurance_%E2%80%93_h_18042026.jpg",
+    "https://commons.wikimedia.org/wiki/File:Cupra_Tavascan_145209.jpg",
+    "https://via.tt.se/files/3235528/4305627/308564/sv",
+    "https://via.tt.se/files/3235528/4443926/360257/sv",
+    "https://via.tt.se/files/3235528/4305627/308562/sv",
+    "https://commons.wikimedia.org/wiki/File:Cupra_Tavascan_en_Visby.jpg",
+    "https://commons.wikimedia.org/wiki/File:Cupra_Tavascan_DSC_7784.jpg"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/cupra-tavascan/cupra-tavascan_01.webp",
+      "author": "M 93",
+      "source": "https://commons.wikimedia.org/wiki/File:Cupra_Tavascan_Endurance_%E2%80%93_f_18042026.jpg",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/"
+    },
+    {
+      "path": "/img/cars/cupra-tavascan/cupra-tavascan_02.webp",
+      "author": "M 93",
+      "source": "https://commons.wikimedia.org/wiki/File:Cupra_Tavascan_Endurance_%E2%80%93_h_18042026.jpg",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/"
+    },
+    {
+      "path": "/img/cars/cupra-tavascan/cupra-tavascan_03.webp",
+      "author": "Trop86",
+      "source": "https://commons.wikimedia.org/wiki/File:Cupra_Tavascan_145209.jpg",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "path": "/img/cars/cupra-tavascan/cupra-tavascan_04.webp",
+      "author": "CUPRA Communications",
+      "source": "https://via.tt.se/files/3235528/4305627/308564/sv",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/seat-danmark/images/02-cupra-tavascan-punktum-tif-3439980"
+    },
+    {
+      "path": "/img/cars/cupra-tavascan/cupra-tavascan_05.webp",
+      "author": "CUPRA Communications",
+      "source": "https://via.tt.se/files/3235528/4443926/360257/sv",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://via.tt.se/pressmeddelande/4443926/cupra-lanserar-tavascan-black-edition-djarvare-och-skarpare-an-nagonsin?lang=sv&publisherId=3235528"
+    },
+    {
+      "path": "/img/cars/cupra-tavascan/cupra-tavascan_06.webp",
+      "author": "CUPRA Communications",
+      "source": "https://via.tt.se/files/3235528/4305627/308562/sv",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://www.mynewsdesk.com/dk/seat-danmark/images/03-cupra-tavascan-punktum-tif-3439981"
+    },
+    {
+      "path": "/img/cars/cupra-tavascan/cupra-tavascan_07.webp",
+      "author": "Bene Riobó",
+      "source": "https://commons.wikimedia.org/wiki/File:Cupra_Tavascan_en_Visby.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "path": "/img/cars/cupra-tavascan/cupra-tavascan_08.webp",
+      "author": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Cupra_Tavascan_DSC_7784.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "videos": [
+    {
+      "title": "CUPRA Tavascan — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=CUPRA+Tavascan+2027+prueba+espana",
+      "thumb": "img/cars/cupra-tavascan/cupra-tavascan_01.webp"
+    }
+  ],
+  "brandInfo": {
+    "logo": "img/brands/cupra.svg",
+    "group": "Volkswagen Group",
+    "relation": "Marca de SEAT S.A.",
+    "note": "CUPRA pertenece a SEAT S.A., empresa del Grupo Volkswagen."
+  },
+  "brandUrl": "https://www.cupra.com/es-es/coches/tavascan",
+  "sources": [
+    "https://exclusive.vwgroupretail.es/coches/nuevos/cupra/tavascan/todoterreno-5-puertas/2024/",
+    "https://www.seat-cupra-mediacenter.es/content/dam/seat-media-center/models-all-brands/cupra-models/cupra-tavascan/technical-data/Ficha%20te%CC%81cnica%20CUPRA%20Tavascan%202026.pdf",
+    "https://www.cupra.com/es-es/coches/tavascan",
+    "https://www.cupra.com/es-es/propietarios/garantias-de-coche",
+    "https://www.seat-cupra-mediacenter.es/content/dam/seat-media-center/models-all-brands/cupra-models/cupra-tavascan/listado-de-precios-y-equipamiento/Listado%20de%20precios%20%28PVP%29%20y%20equipamiento%20-%20Gama%20CUPRA%20Tavascan%20%28junio%202026%29.pdf",
+    "https://www.seat-cupra-mediacenter.es/CUPRA-Brand/noticias/2026/nueva-gama-cupra-tavascan-abren-pedidos-llegada-exclusivo-black-edition-nueva-version-acceso"
+  ],
+  "technicalNotes": "PVP vigentes del concesionario oficial Volkswagen Group Retail España, confirmados 30/12/2026. La ficha técnica oficial española indica 403–441/468–557/451–533 km según motorización y equipamiento y 2096/2177/2268 kg en orden de marcha con conductor. Se restan 75 kg para comparar sin conductor. Altura 1598 en la ficha técnica actual pese a 1597 en documentación anterior. Interior MY27 de las notas oficiales marzo/junio 2026; exteriores de la misma carrocería de producción antes de la actualización interior, sin mezclar el cockpit antiguo. Los colores y acabados no son garantía de disponibilidad en un concesionario concreto.",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Gama y PVP de catálogo contrastados; ficha técnica oficial.",
+    "sources": [
+      "https://exclusive.vwgroupretail.es/coches/nuevos/cupra/tavascan/todoterreno-5-puertas/2024/",
+      "https://www.seat-cupra-mediacenter.es/content/dam/seat-media-center/models-all-brands/cupra-models/cupra-tavascan/technical-data/Ficha%20te%CC%81cnica%20CUPRA%20Tavascan%202026.pdf",
+      "https://www.cupra.com/es-es/coches/tavascan",
+      "https://www.cupra.com/es-es/propietarios/garantias-de-coche",
+      "https://www.seat-cupra-mediacenter.es/content/dam/seat-media-center/models-all-brands/cupra-models/cupra-tavascan/listado-de-precios-y-equipamiento/Listado%20de%20precios%20%28PVP%29%20y%20equipamiento%20-%20Gama%20CUPRA%20Tavascan%20%28junio%202026%29.pdf",
+      "https://www.seat-cupra-mediacenter.es/CUPRA-Brand/noticias/2026/nueva-gama-cupra-tavascan-abren-pedidos-llegada-exclusivo-black-edition-nueva-version-acceso"
+    ],
+    "publicNote": "La bomba de calor es opcional; la autonomía depende de llantas y equipamiento."
+  },
+  "buyerNote": "La bomba de calor es opcional; la autonomía depende de llantas y equipamiento."
+},
+{
+  "id": 269,
+  "brand": "Mercedes-Benz",
+  "model": "eVito Tourer",
+  "slug": "mercedes-evito-tourer",
+  "type": "Monovolumen",
+  "launchYear": 2024,
+  "brandInfo": {
+    "logo": "img/brands/mercedes-benz.svg",
+    "group": "Mercedes-Benz Group",
+    "relation": "Marca del grupo",
+    "note": "Mercedes-Benz es una marca alemana de Mercedes-Benz Group."
+  },
+  "countryOrigin": "Alemania",
+  "automotiveGroup": "Mercedes-Benz Group",
+  "priceMin": 77643,
+  "priceMax": 86162,
+  "priceText": "77.643–86.162 € (ref. PVP)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia con IVA y transporte, antes de promociones, ayudas o financiación.",
+    "source": "https://www.carwow.es/mercedes/e-vito-tourer/caracteristicas-tecnicas"
+  },
+  "rangeText": "248–370 km WLTP",
+  "minRangeVal": 248,
+  "maxRangeVal": 370,
+  "batteryText": "66–100 kWh brutos (62,2–93,3 útiles)",
+  "batteryType": "NMC",
+  "powerText": "116–204 CV",
+  "trunk": 1390,
+  "trunkText": "990–1.390 L según longitud (8 plazas)",
+  "frunkText": "No",
+  "seats": 8,
+  "seatsText": "8 (9 opc.)",
+  "acceleration": "No publicada",
+  "dimensions": "5,140–5,370 × 1,928 × 1,890 m",
+  "charging": "80–110 kW CC (opc.) · 11 kW CA",
+  "weightKg": 2557,
+  "weightText": "Desde 2.557 kg (referencia)",
+  "description": "El eVito Tourer es el Vito de pasajeros con propulsión eléctrica y dos longitudes, larga y extralarga. Tiene ocho plazas de serie y una novena opcional, batería bajo el suelo y un interior modular con tres filas de asientos. Su renovación incorporó el multimedia MBUX de 10,25 pulgadas.",
+  "highlights": [
+    "Ocho plazas de serie y hasta nueve según configuración.",
+    "Maletero de 990 a 1.390 litros con tres filas.",
+    "370 km WLTP en el 129 de batería grande.",
+    "Puertas correderas y versatilidad para transporte de pasajeros."
+  ],
+  "considerations": [
+    "Las variantes 126 ofrecen 248–250 km WLTP.",
+    "La carga rápida de mayor potencia depende de configuración.",
+    "El 119 de 116 CV solo está disponible según existencias."
+  ],
+  "idealFor": [
+    "Transporte de viajeros",
+    "Familias numerosas",
+    "Servicios de traslado"
+  ],
+  "chargingInfo": {
+    "dcMax": "80–110 kW (opc.)",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 35–40 min (según batería)",
+    "connector": "CCS2"
+  },
+  "warranty": {
+    "vehicle": "3 años / kilometraje ilimitado",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "colors": [
+    {
+      "name": "Azul Acero",
+      "hex": "#374C66"
+    },
+    {
+      "name": "Azul Vintage",
+      "hex": "#729EB8"
+    },
+    {
+      "name": "Blanco Ártico",
+      "hex": "#F0F1EE"
+    },
+    {
+      "name": "Gris Alpino",
+      "hex": "#C6C9C8"
+    },
+    {
+      "name": "Rojo Júpiter",
+      "hex": "#9B191E"
+    },
+    {
+      "name": "Blanco Puro Extra",
+      "hex": "#FFFFFF"
+    },
+    {
+      "name": "Blanco Cristal de roca",
+      "hex": "#F8F9F6"
+    },
+    {
+      "name": "Gris Grafito",
+      "hex": "#484C4F"
+    },
+    {
+      "name": "Negro Obsidiana",
+      "hex": "#191B20"
+    },
+    {
+      "name": "Rojo Jacinto",
+      "hex": "#9E1928"
+    },
+    {
+      "name": "Azul Sodalita",
+      "hex": "#263E60"
+    },
+    {
+      "name": "Oro Kalahari",
+      "hex": "#9B8B70"
+    },
+    {
+      "name": "Plata Hightech",
+      "hex": "#BFC5C7"
+    }
+  ],
+  "colorSources": [
+    "https://www.carwow.es/mercedes/e-vito-tourer/colores"
+  ],
+  "trims": [
+    {
+      "name": "126 Tourer Pro Larga",
+      "price": "77.643 € (ref.)",
+      "priceValue": 77643,
+      "battery": "66 kWh brutos",
+      "batteryType": "NMC",
+      "power": "204 CV (150 kW)",
+      "range": "250 km WLTP",
+      "rangeValue": 250,
+      "weightKg": 2557,
+      "accel": "No publicada",
+      "charging": "80 kW CC (opc.) / 11 kW CA",
+      "trunk": 990,
+      "frunkText": "No",
+      "traction": "Tracción delantera",
+      "seats": 8,
+      "seatsText": "8 (9 opc.)",
+      "dimensions": "5,140 × 1,928 × 1,890 m",
+      "source": "https://www.km77.com/coches/mercedes/vito/2024/larga/electrica/evito-126-tourer-pro-larga/datos"
+    },
+    {
+      "name": "126 Tourer Pro Extralarga",
+      "price": "78.520 € (ref.)",
+      "priceValue": 78520,
+      "battery": "66 kWh brutos",
+      "batteryType": "NMC",
+      "power": "204 CV (150 kW)",
+      "range": "248 km WLTP",
+      "rangeValue": 248,
+      "weightKg": null,
+      "accel": "No publicada",
+      "charging": "80 kW CC (opc.) / 11 kW CA",
+      "trunk": 1390,
+      "frunkText": "No",
+      "traction": "Tracción delantera",
+      "seats": 8,
+      "seatsText": "8 (9 opc.)",
+      "dimensions": "5,370 × 1,928 × 1,890 m",
+      "source": "https://www.km77.com/coches/mercedes/vito/2024/extralarga/electrica/evito-126-tourer-pro-extralarga/datos"
+    },
+    {
+      "name": "119 Tourer Pro Larga (stock)",
+      "price": "83.568 € (ref.)",
+      "priceValue": 83568,
+      "battery": "100 kWh brutos",
+      "batteryType": "NMC",
+      "power": "116 CV (85 kW)",
+      "range": "No publicada",
+      "rangeValue": null,
+      "weightKg": null,
+      "accel": "No publicada",
+      "charging": "110 kW CC (opc.) / 11 kW CA",
+      "trunk": 990,
+      "frunkText": "No",
+      "traction": "Tracción delantera",
+      "seats": 8,
+      "seatsText": "8 (9 opc.)",
+      "dimensions": "5,140 × 1,928 × 1,890 m",
+      "source": "https://www.coches.net/fichas_tecnicas/mercedes-benz/vito/monovolumen/4-puertas/evito_119_tourer_pro_larga_116cv_electrico/117325/852064620260326/"
+    },
+    {
+      "name": "119 Tourer Pro Extralarga (stock)",
+      "price": "84.443 € (ref.)",
+      "priceValue": 84443,
+      "battery": "100 kWh brutos",
+      "batteryType": "NMC",
+      "power": "116 CV (85 kW)",
+      "range": "No publicada",
+      "rangeValue": null,
+      "weightKg": null,
+      "accel": "No publicada",
+      "charging": "110 kW CC (opc.) / 11 kW CA",
+      "trunk": 1390,
+      "frunkText": "No",
+      "traction": "Tracción delantera",
+      "seats": 8,
+      "seatsText": "8 (9 opc.)",
+      "dimensions": "5,370 × 1,928 × 1,890 m",
+      "source": "https://www.coches.net/fichas_tecnicas/mercedes-benz/vito/monovolumen/4-puertas/evito_119_tourer_pro_extralarga_116cv_electrico/117324/852064520260326/"
+    },
+    {
+      "name": "129 Tourer Pro Larga",
+      "price": "85.287 € (ref.)",
+      "priceValue": 85287,
+      "battery": "100 kWh brutos",
+      "batteryType": "NMC",
+      "power": "204 CV (150 kW)",
+      "range": "370 km WLTP",
+      "rangeValue": 370,
+      "weightKg": null,
+      "accel": "No publicada",
+      "charging": "110 kW CC (opc.) / 11 kW CA",
+      "trunk": 990,
+      "frunkText": "No",
+      "traction": "Tracción delantera",
+      "seats": 8,
+      "seatsText": "8 (9 opc.)",
+      "dimensions": "5,140 × 1,928 × 1,890 m",
+      "source": "https://www.km77.com/coches/mercedes/vito/2024/larga/electrica/evito-129-tourer-pro-larga/datos"
+    },
+    {
+      "name": "129 Tourer Pro Extralarga",
+      "price": "86.162 € (ref.)",
+      "priceValue": 86162,
+      "battery": "100 kWh brutos",
+      "batteryType": "NMC",
+      "power": "204 CV (150 kW)",
+      "range": "370 km WLTP",
+      "rangeValue": 370,
+      "weightKg": null,
+      "accel": "No publicada",
+      "charging": "110 kW CC (opc.) / 11 kW CA",
+      "trunk": 1390,
+      "frunkText": "No",
+      "traction": "Tracción delantera",
+      "seats": 8,
+      "seatsText": "8 (9 opc.)",
+      "dimensions": "5,370 × 1,928 × 1,890 m",
+      "source": "https://www.carwow.es/mercedes/e-vito-tourer/caracteristicas-tecnicas"
+    }
+  ],
+  "brandUrl": "https://www.mercedes-benz.es/vans/models/evito/tourer/overview.html",
+  "images": [
+    "img/cars/mercedes-evito-tourer/mercedes_evito_tourer_01.webp",
+    "img/cars/mercedes-evito-tourer/mercedes_evito_tourer_02.webp",
+    "img/cars/mercedes-evito-tourer/mercedes_evito_tourer_03.webp",
+    "img/cars/mercedes-evito-tourer/mercedes_evito_tourer_04.webp",
+    "img/cars/mercedes-evito-tourer/mercedes_evito_tourer_05.webp",
+    "img/cars/mercedes-evito-tourer/mercedes_evito_tourer_06.webp",
+    "img/cars/mercedes-evito-tourer/mercedes_evito_tourer_07.webp",
+    "img/cars/mercedes-evito-tourer/mercedes_evito_tourer_08.webp"
+  ],
+  "photoSources": [
+    "https://media.mercedes-benz.it/asset/d0a7d6d3-d939-4cff-a2b4-b77b4dea6bd4/24c0126-030",
+    "https://media.mercedes-benz.it/asset/cc0fd0ed-866b-4d88-bab2-4289c8c9f1bb/24c0126-032",
+    "https://media.mercedes-benz.it/asset/d0e0a184-fb12-4c6a-bc51-7fea2fa8e52b/24c0126-033",
+    "https://media.mercedes-benz.it/asset/96210a3a-fab5-476c-bdc8-113721c4dfb2/24c0126-039",
+    "https://media.mercedes-benz.it/asset/14576e44-f505-4bf6-aed7-ead3e4a80d5c/24c0126-038",
+    "https://media.mercedes-benz.it/asset/198fc4a3-39f4-4f2c-9809-450aa483c400/24c0126-037",
+    "https://media.mercedes-benz.it/asset/8d3f7f3c-f72b-4677-abed-e60ae3124750/24c0126-034",
+    "https://media.mercedes-benz.it/asset/1405d3b2-7dd3-4e44-b882-f43d339be912/24c0126-035"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/mercedes-evito-tourer/mercedes_evito_tourer_01.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/d0a7d6d3-d939-4cff-a2b4-b77b4dea6bd4/24c0126-030",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-evito-tourer/mercedes_evito_tourer_02.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/cc0fd0ed-866b-4d88-bab2-4289c8c9f1bb/24c0126-032",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-evito-tourer/mercedes_evito_tourer_03.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/d0e0a184-fb12-4c6a-bc51-7fea2fa8e52b/24c0126-033",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-evito-tourer/mercedes_evito_tourer_04.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/96210a3a-fab5-476c-bdc8-113721c4dfb2/24c0126-039",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-evito-tourer/mercedes_evito_tourer_05.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/14576e44-f505-4bf6-aed7-ead3e4a80d5c/24c0126-038",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-evito-tourer/mercedes_evito_tourer_06.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/198fc4a3-39f4-4f2c-9809-450aa483c400/24c0126-037",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-evito-tourer/mercedes_evito_tourer_07.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/8d3f7f3c-f72b-4677-abed-e60ae3124750/24c0126-034",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    },
+    {
+      "path": "/img/cars/mercedes-evito-tourer/mercedes_evito_tourer_08.webp",
+      "author": "Mercedes-Benz AG",
+      "source": "https://media.mercedes-benz.it/asset/1405d3b2-7dd3-4e44-b882-f43d339be912/24c0126-035",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://media.mercedes-benz.com/en/legal/terms-of-use"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Mercedes+eVito+Tourer+2024+prueba",
+      "thumb": "img/cars/mercedes-evito-tourer/mercedes_evito_tourer_01.webp"
+    },
+    {
+      "title": "Electricos.eu en Instagram",
+      "url": "https://www.instagram.com/electricos.eu/"
+    },
+    {
+      "title": "Electricos.eu en TikTok",
+      "url": "https://www.tiktok.com/@electricoseu"
+    }
+  ],
+  "dataStatus": {
+    "status": "Gama española Pro; PVP de referencia Carwow. 119 sujeto a stock.",
+    "checkedAt": "30/12/2026",
+    "publicNote": "El 119 de 116 CV está sujeto a existencias; autonomía no publicada."
+  },
+  "sources": [
+    "https://www.mercedes-benz.es/vans/models/evito/tourer/overview.html",
+    "https://www.carwow.es/mercedes/e-vito-tourer/caracteristicas-tecnicas",
+    "https://www.carwow.es/mercedes/e-vito-tourer",
+    "https://www.carwow.es/mercedes/e-vito-tourer/colores",
+    "https://www.km77.com/coches/mercedes/vito/2024/larga/electrica/evito-126-tourer-pro-larga/datos",
+    "https://www.km77.com/coches/mercedes/vito/2024/extralarga/electrica/evito-126-tourer-pro-extralarga/datos",
+    "https://www.km77.com/coches/mercedes/vito/2024/larga/electrica/evito-129-tourer-pro-larga/datos",
+    "https://www.coches.net/fichas_tecnicas/mercedes-benz/vito/monovolumen/4-puertas/evito_119_tourer_pro_larga_116cv_electrico/117325/852064620260326/",
+    "https://www.coches.net/fichas_tecnicas/mercedes-benz/vito/monovolumen/4-puertas/evito_119_tourer_pro_extralarga_116cv_electrico/117324/852064520260326/",
+    "https://media.mercedes-benz.it/piu-premium-per-il-business-i-nuovi-veicoli-mercedes-benz-di-medie-e-grandi-dimensioni/",
+    "https://media.mercedes-benz.com/en/article/3801ccf2-ec19-488c-aec2-afce0527a545"
+  ],
+  "technicalNotes": {
+    "prices": "Carwow PVP 6 versiones, IVA y transporte incluidos. Oficial España 126 Larga 77.037,07 € más 605 € transporte = 77.642,07 €, coincide prácticamente con 77.643 € JATO.",
+    "battery": "66/100 kWh brutos JATO; fabricante España anuncia 62,2/93,3 útiles, prensa anterior 60/90 útiles; usar bruto para no mezclar. NMC según misma batería eVito.",
+    "weight": "Solo versión 126 larga 2.557 kg EU JATO, los pesos de tarifa km77 2024 no se mezclan.",
+    "trunk": "990/1390 L referencia km77 España con tres filas; Carwow 830 L bajo ventanas VDA.",
+    "photos": "8 fotos exactas eVito Tourer Alpine Grey facelift 2024 Mercedes press Italy; 3 interiores detalle (pantalla MBUX carga, carga inalámbrica, control portón), no vista completa de cabina ni filas traseras. Material de prensa uso editorial solo.",
+    "availability": "119 116 CV actualmente solo según unidades existentes, WLTP específico no publicado; excluir de rankings autonomía."
+  },
+  "buyerNote": "El 119 de 116 CV está sujeto a existencias; autonomía no publicada."
 }
 ];
