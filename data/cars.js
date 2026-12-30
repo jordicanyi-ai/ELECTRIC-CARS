@@ -64774,5 +64774,694 @@ const carsData = [
     }
   ],
   "id": 270
+},
+{
+  "id": 271,
+  "brand": "Nissan",
+  "model": "Townstar Combi Eléctrica",
+  "slug": "nissan-townstar-combi-electrico",
+  "type": "Monovolumen",
+  "launchYear": 2023,
+  "brandInfo": {
+    "logo": "img/brands/nissan-dark.svg",
+    "group": "Nissan Motor Corporation",
+    "relation": "Alianza Renault–Nissan–Mitsubishi",
+    "note": "Nissan es un fabricante japonés fundado en 1933, con sede en Yokohama."
+  },
+  "countryOrigin": "Japón",
+  "automotiveGroup": "Nissan Motor Corporation",
+  "priceMin": 41340,
+  "priceMax": 47632,
+  "priceText": "41.340–47.632 € (ref. PVP)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia para España con IVA y transporte, antes de descuentos, ayudas y financiación.",
+    "source": "https://www.carwow.es/nissan/townstar-combi-ev/caracteristicas-tecnicas"
+  },
+  "batteryText": "45 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "122 CV (90 kW)",
+  "frunkText": "No dispone",
+  "brandUrl": "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-combi.html",
+  "warranty": {
+    "vehicle": "5 años / 160.000 km",
+    "battery": "8 años / 160.000 km",
+    "capacity": "70 % mínimo"
+  },
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Gama española vigente; PVP de referencia sin descuentos."
+  },
+  "sources": [
+    "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-combi.html",
+    "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-combi/precios-y-versiones.html",
+    "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-combi/dimensiones.html",
+    "https://www.carwow.es/nissan/townstar-combi-ev/caracteristicas-tecnicas",
+    "https://www.carwow.es/nissan/townstar-combi-ev/colores",
+    "https://www-europe.nissan-cdn.net/content/dam/Nissan/fr/brochures/fiches_techniques/fiche_technique_Townstar_Fourgon.pdf",
+    "https://www.grupodimolk.com/coches/nuevos/nissan/townstar-ev/monovolumen-compacto-5-puertas/2025/?ref_brand=nissan",
+    "https://www.km77.com/coches/nissan/townstar/2022/estandar/electrica/townstar-combi-acenta-electrica-45-kwh/datos",
+    "https://www.km77.com/coches/nissan/townstar/2024/evalia/electrica/townstar-evalia-tekna-electrica-45-kwh/datos",
+    "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-combi/furgoneta-electrica.html"
+  ],
+  "colorSources": [
+    "https://www.carwow.es/nissan/townstar-combi-ev/colores"
+  ],
+  "colors": [
+    {
+      "name": "Blanco Mineral",
+      "hex": "#F3F4EF"
+    },
+    {
+      "name": "Gris Urbano",
+      "hex": "#7C8588"
+    },
+    {
+      "name": "Gris Constelación",
+      "hex": "#51575B"
+    },
+    {
+      "name": "Gris Ontario",
+      "hex": "#ACAFAF"
+    },
+    {
+      "name": "Negro Metal",
+      "hex": "#161619"
+    },
+    {
+      "name": "Rojo Carmín",
+      "hex": "#9C1728"
+    }
+  ],
+  "rangeText": "260–280 km WLTP",
+  "minRangeVal": 260,
+  "maxRangeVal": 280,
+  "trunk": 775,
+  "trunkText": "775 L (5 plazas) / 500 L (7 plazas)",
+  "seats": 7,
+  "seatsText": "5 o 7",
+  "acceleration": "12,6–13,3 s",
+  "dimensions": "4,488–4,911 × 1,860 × 1,815–1,838 m (sin barras)",
+  "charging": "80 kW CC · 22 kW CA",
+  "weightKg": 1864,
+  "weightText": "1.864–2.041 kg (ref.)",
+  "description": "La Townstar Combi Eléctrica es el monovolumen compacto de Nissan con puertas laterales correderas. Su variante L1 tiene cinco plazas; la Evalia L2 aumenta la longitud y añade dos asientos. Ambas utilizan la batería de 45 kWh y el motor de 122 CV.",
+  "highlights": [
+    "Cinco plazas en Combi y siete en Evalia.",
+    "775 L en la versión corta y 500 L con siete plazas.",
+    "Cargador de corriente alterna de 22 kW.",
+    "Remolque con freno de 1.500 kg."
+  ],
+  "considerations": [
+    "La autonomía WLTP de la Evalia de siete plazas es de 260 km.",
+    "La carga rápida alcanza 80 kW.",
+    "La carrocería larga mide 4,91 metros."
+  ],
+  "idealFor": [
+    "Familias",
+    "Transporte de pasajeros",
+    "Uso diario"
+  ],
+  "chargingInfo": {
+    "dcMax": "80 kW",
+    "acMax": "22 kW",
+    "fastChargeText": "15–80 % en 37 min",
+    "connector": "Tipo 2 / CCS2"
+  },
+  "buyerNote": "La Evalia tiene siete plazas de serie.",
+  "technicalNotes": {
+    "prices": "PVP España JATO/Carwow, IVA y transporte incluidos. Concesionario oficial Grupo Dimolk confirma tres L1.",
+    "range": "WLTP combinado por acabado Nissan España.",
+    "weight": "Referencias km77 gama 2025, no se emplea el peso de 1.475 kg que JATO parece mezclar con motorización térmica.",
+    "trunk": "Capacidad bajo bandeja Nissan España: 775 L L1 y 500 L Evalia con siete plazas."
+  },
+  "trims": [
+    {
+      "name": "Acenta+ L1 · 5 plazas",
+      "price": "41.340 € (ref.)",
+      "priceValue": 41340,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "122 CV (90 kW)",
+      "range": "280 km WLTP",
+      "rangeValue": 280,
+      "accel": "12,6 s",
+      "weightKg": 1864,
+      "weightText": "1.864 kg (ref.)",
+      "trunk": 775,
+      "trunkText": "775 L",
+      "frunkText": "No dispone",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,488 × 1,860 × 1,838 m",
+      "charging": "80 kW CC / 22 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-combi/precios-y-versiones.html"
+    },
+    {
+      "name": "N-Connecta L1 · 5 plazas",
+      "price": "43.155 € (ref.)",
+      "priceValue": 43155,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "122 CV (90 kW)",
+      "range": "279 km WLTP",
+      "rangeValue": 279,
+      "accel": "12,6 s",
+      "weightKg": 1864,
+      "weightText": "1.864 kg (ref.)",
+      "trunk": 775,
+      "trunkText": "775 L",
+      "frunkText": "No dispone",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,488 × 1,860 × 1,838 m",
+      "charging": "80 kW CC / 22 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-combi/precios-y-versiones.html"
+    },
+    {
+      "name": "Evalia N-Connecta L2 · 7 plazas",
+      "price": "45.212 € (ref.)",
+      "priceValue": 45212,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "122 CV (90 kW)",
+      "range": "260 km WLTP",
+      "rangeValue": 260,
+      "accel": "13,3 s",
+      "weightKg": 2041,
+      "weightText": "2.041 kg (ref.)",
+      "trunk": 500,
+      "trunkText": "500 L",
+      "frunkText": "No dispone",
+      "seats": 7,
+      "seatsText": "7",
+      "dimensions": "4,911 × 1,860 × 1,815 m",
+      "charging": "80 kW CC / 22 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-combi/precios-y-versiones.html"
+    },
+    {
+      "name": "Tekna L1 · 5 plazas",
+      "price": "45.575 € (ref.)",
+      "priceValue": 45575,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "122 CV (90 kW)",
+      "range": "273 km WLTP",
+      "rangeValue": 273,
+      "accel": "12,6 s",
+      "weightKg": 1864,
+      "weightText": "1.864 kg (ref.)",
+      "trunk": 775,
+      "trunkText": "775 L",
+      "frunkText": "No dispone",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,488 × 1,860 × 1,838 m",
+      "charging": "80 kW CC / 22 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-combi/precios-y-versiones.html"
+    },
+    {
+      "name": "Evalia Tekna L2 · 7 plazas",
+      "price": "47.632 € (ref.)",
+      "priceValue": 47632,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "122 CV (90 kW)",
+      "range": "260 km WLTP",
+      "rangeValue": 260,
+      "accel": "13,3 s",
+      "weightKg": 2041,
+      "weightText": "2.041 kg (ref.)",
+      "trunk": 500,
+      "trunkText": "500 L",
+      "frunkText": "No dispone",
+      "seats": 7,
+      "seatsText": "7",
+      "dimensions": "4,911 × 1,860 × 1,815 m",
+      "charging": "80 kW CC / 22 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-combi/precios-y-versiones.html"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Nissan+Townstar+Combi+El%C3%A9ctrica+prueba",
+      "thumb": "img/cars/nissan-townstar-combi-electrico/nissan_townstar_combi_01.webp"
+    },
+    {
+      "title": "Electricos.eu en Instagram",
+      "url": "https://www.instagram.com/electricos.eu/"
+    },
+    {
+      "title": "Electricos.eu en TikTok",
+      "url": "https://www.tiktok.com/@electricoseu"
+    }
+  ],
+  "images": [
+    "img/cars/nissan-townstar-combi-electrico/nissan_townstar_combi_01.webp",
+    "img/cars/nissan-townstar-combi-electrico/nissan_townstar_combi_02.webp",
+    "img/cars/nissan-townstar-combi-electrico/nissan_townstar_combi_03.webp",
+    "img/cars/nissan-townstar-combi-electrico/nissan_townstar_combi_04.webp",
+    "img/cars/nissan-townstar-combi-electrico/nissan_townstar_combi_05.webp",
+    "img/cars/nissan-townstar-combi-electrico/nissan_townstar_combi_06.webp",
+    "img/cars/nissan-townstar-combi-electrico/nissan_townstar_combi_07.webp",
+    "img/cars/nissan-townstar-combi-electrico/nissan_townstar_combi_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/nissan-townstar-combi-electrico/nissan_townstar_combi_01.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-53eded77170b31a76f9130c7b25c32fe",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    },
+    {
+      "path": "/img/cars/nissan-townstar-combi-electrico/nissan_townstar_combi_02.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-53eded77170b31a76f9130c7b25c2e55",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    },
+    {
+      "path": "/img/cars/nissan-townstar-combi-electrico/nissan_townstar_combi_03.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-53eded77170b31a76f9130c7b25c996a",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    },
+    {
+      "path": "/img/cars/nissan-townstar-combi-electrico/nissan_townstar_combi_04.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-53eded77170b31a76f9130c7b25c6184",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    },
+    {
+      "path": "/img/cars/nissan-townstar-combi-electrico/nissan_townstar_combi_05.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-53eded77170b31a76f9130c7b25c8a41",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    },
+    {
+      "path": "/img/cars/nissan-townstar-combi-electrico/nissan_townstar_combi_06.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-53eded77170b31a76f9130c7b25c8f56",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    },
+    {
+      "path": "/img/cars/nissan-townstar-combi-electrico/nissan_townstar_combi_07.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-53eded77170b31a76f9130c7b25c4136",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    },
+    {
+      "path": "/img/cars/nissan-townstar-combi-electrico/nissan_townstar_combi_08.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-53eded77170b31a76f9130c7b25c93df",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    }
+  ],
+  "photoSources": [
+    "https://germany.nissannews.com/de-DE/photos/photo-53eded77170b31a76f9130c7b25c32fe",
+    "https://germany.nissannews.com/de-DE/photos/photo-53eded77170b31a76f9130c7b25c2e55",
+    "https://germany.nissannews.com/de-DE/photos/photo-53eded77170b31a76f9130c7b25c996a",
+    "https://germany.nissannews.com/de-DE/photos/photo-53eded77170b31a76f9130c7b25c6184",
+    "https://germany.nissannews.com/de-DE/photos/photo-53eded77170b31a76f9130c7b25c8a41",
+    "https://germany.nissannews.com/de-DE/photos/photo-53eded77170b31a76f9130c7b25c8f56",
+    "https://germany.nissannews.com/de-DE/photos/photo-53eded77170b31a76f9130c7b25c4136",
+    "https://germany.nissannews.com/de-DE/photos/photo-53eded77170b31a76f9130c7b25c93df"
+  ],
+  "galleryNote": "Imágenes de la versión L1 de cinco plazas."
+},
+{
+  "id": 272,
+  "brand": "Nissan",
+  "model": "Townstar Furgón Eléctrica",
+  "slug": "nissan-townstar-furgon-electrico",
+  "type": "Furgoneta de carga",
+  "launchYear": 2022,
+  "brandInfo": {
+    "logo": "img/brands/nissan-dark.svg",
+    "group": "Nissan Motor Corporation",
+    "relation": "Alianza Renault–Nissan–Mitsubishi",
+    "note": "Nissan es un fabricante japonés fundado en 1933, con sede en Yokohama."
+  },
+  "countryOrigin": "Japón",
+  "automotiveGroup": "Nissan Motor Corporation",
+  "priceMin": 43821,
+  "priceMax": 46846,
+  "priceText": "43.821–46.846 € (ref. PVP)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "PVP de referencia para España con IVA y transporte, antes de descuentos, ayudas y financiación.",
+    "source": "https://www.carwow.es/nissan/townstar-furgon-ev/caracteristicas-tecnicas"
+  },
+  "batteryText": "45 kWh útiles",
+  "batteryType": "NMC",
+  "powerText": "122 CV (90 kW)",
+  "frunkText": "No dispone",
+  "brandUrl": "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-van.html",
+  "warranty": {
+    "vehicle": "5 años / 160.000 km",
+    "battery": "8 años / 160.000 km",
+    "capacity": "9 de 12 barras"
+  },
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Gama española vigente; PVP de referencia sin descuentos."
+  },
+  "sources": [
+    "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-van.html",
+    "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-van/precios-y-versiones.html",
+    "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-van/dimensiones.html",
+    "https://www.carwow.es/nissan/townstar-furgon-ev/caracteristicas-tecnicas",
+    "https://www.carwow.es/nissan/townstar-furgon-ev/colores",
+    "https://www-europe.nissan-cdn.net/content/dam/Nissan/fr/brochures/fiches_techniques/fiche_technique_Townstar_Fourgon.pdf",
+    "https://www.nissanpamplona.com/vehiculos-comerciales/nissan/?fuelType=el%C3%A9ctrico",
+    "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-van/comparar-sistemas-motrices.html",
+    "https://configurador.nissan.es/townstar-furgon"
+  ],
+  "colorSources": [
+    "https://www.carwow.es/nissan/townstar-furgon-ev/colores"
+  ],
+  "colors": [
+    {
+      "name": "Blanco Mineral",
+      "hex": "#F3F4EF"
+    },
+    {
+      "name": "Gris Urbano",
+      "hex": "#7C8588"
+    },
+    {
+      "name": "Gris Constelación",
+      "hex": "#51575B"
+    },
+    {
+      "name": "Gris Ontario",
+      "hex": "#ACAFAF"
+    },
+    {
+      "name": "Enigma Black",
+      "hex": "#161619"
+    },
+    {
+      "name": "Rojo Carmín",
+      "hex": "#9C1728"
+    },
+    {
+      "name": "Rojo Magma",
+      "hex": "#CB262B"
+    }
+  ],
+  "rangeText": "268–288 km WLTP",
+  "minRangeVal": 268,
+  "maxRangeVal": 288,
+  "trunk": 4300,
+  "trunkText": "2,1–4,3 m³ (hasta 4,6 m³ con mampara abatible)",
+  "cargoVolumeLitres": 4300,
+  "payloadKgMax": 777,
+  "seats": 2,
+  "seatsText": "2–5",
+  "acceleration": "11,6–12,3 s",
+  "dimensions": "4,488–4,910 × 1,860 × 1,854–1,864 m",
+  "charging": "80 kW CC (opcional Comfort) · 11/22 kW CA",
+  "weightKg": 1683,
+  "weightText": "1.683 kg (L1, referencia en orden de marcha)",
+  "description": "La Nissan Townstar Furgón Eléctrica es una furgoneta compacta de reparto, fabricada en Maubeuge (Francia). Puede elegirse con carrocería corta L1, larga L2 o doble cabina de cinco plazas. Todas utilizan el mismo motor de 122 CV y la batería de 45 kWh.",
+  "highlights": [
+    "Dos longitudes y una versión de doble cabina.",
+    "3,3 o 4,3 m³ de carga en los furgones de dos o tres plazas.",
+    "Hasta 777 kg de carga útil sin conductor en L2.",
+    "Remolque con freno de 1.500 kg."
+  ],
+  "considerations": [
+    "La carga rápida de 80 kW y el cargador de 22 kW son opcionales en Comfort.",
+    "La versión doble cabina ofrece 2,1 m³ con las cinco plazas ocupadas.",
+    "La autonomía varía según la longitud y el número de plazas."
+  ],
+  "idealFor": [
+    "Reparto urbano",
+    "Servicios profesionales",
+    "Flotas"
+  ],
+  "chargingInfo": {
+    "dcMax": "80 kW (opc. Comfort)",
+    "acMax": "11 kW / 22 kW",
+    "fastChargeText": "15–80 % en 37 min (80 kW)",
+    "connector": "Tipo 2 / CCS2 (con carga rápida)"
+  },
+  "buyerNote": "Carga rápida opcional en el acabado Comfort.",
+  "technicalNotes": {
+    "prices": "PVP JATO/Carwow de las seis variantes, IVA y transporte; concesionario Nissan Pamplona confirma referencias de entrada con diferencia de redondeo de 1 €.",
+    "range": "WLTP de Nissan España por acabado L1/L2/ Premium y doble cabina. Las dos variantes de tres plazas diferenciadas se documentan en JATO; no mezclamos la autonomía urbana ni los 301 km de publicidad de lanzamiento.",
+    "weight": "Solo referencia JATO L1 1.683 kg incluyendo conductor; los pesos del resto de variantes no se han confirmado.",
+    "warranty": "Nissan indica cobertura eléctrica comercial 5 años/100.000 km y batería 8 años/160.000 km por debajo de 9 de 12 barras."
+  },
+  "trims": [
+    {
+      "name": "Comfort L1 · 2 plazas",
+      "price": "43.821 € (ref.)",
+      "priceValue": 43821,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "122 CV (90 kW)",
+      "range": "288 km WLTP",
+      "rangeValue": 288,
+      "accel": "11,6 s",
+      "weightKg": 1683,
+      "weightText": "1.683 kg (ref.)",
+      "trunk": 3300,
+      "trunkText": "3,3 m³",
+      "frunkText": "No dispone",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "4,488 × 1,860 × 1,864 m",
+      "charging": "80 kW CC (opc.) / 11/22 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-van/precios-y-versiones.html",
+      "cargoVolumeLitres": 3300
+    },
+    {
+      "name": "Comfort L2 · 2 plazas",
+      "price": "44.910 € (ref.)",
+      "priceValue": 44910,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "122 CV (90 kW)",
+      "range": "288 km WLTP",
+      "rangeValue": 288,
+      "accel": "11,6 s",
+      "weightKg": null,
+      "weightText": "No confirmado",
+      "trunk": 4300,
+      "trunkText": "4,3 m³",
+      "frunkText": "No dispone",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "4,910 × 1,860 × 1,854 m",
+      "charging": "80 kW CC (opc.) / 11/22 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-van/precios-y-versiones.html",
+      "cargoVolumeLitres": 4300
+    },
+    {
+      "name": "Comfort L1 · 3 plazas",
+      "price": "45.031 € (ref.)",
+      "priceValue": 45031,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "122 CV (90 kW)",
+      "range": "268 km WLTP",
+      "rangeValue": 268,
+      "accel": "11,6 s",
+      "weightKg": null,
+      "weightText": "No confirmado",
+      "trunk": 3300,
+      "trunkText": "3,3 m³",
+      "frunkText": "No dispone",
+      "seats": 3,
+      "seatsText": "3",
+      "dimensions": "4,488 × 1,860 × 1,864 m",
+      "charging": "80 kW CC (opc.) / 11/22 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-van/precios-y-versiones.html",
+      "cargoVolumeLitres": 3300
+    },
+    {
+      "name": "Comfort L2 · 3 plazas",
+      "price": "46.120 € (ref.)",
+      "priceValue": 46120,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "122 CV (90 kW)",
+      "range": "287 km WLTP",
+      "rangeValue": 287,
+      "accel": "11,6 s",
+      "weightKg": null,
+      "weightText": "No confirmado",
+      "trunk": 4300,
+      "trunkText": "4,3 m³",
+      "frunkText": "No dispone",
+      "seats": 3,
+      "seatsText": "3",
+      "dimensions": "4,910 × 1,860 × 1,854 m",
+      "charging": "80 kW CC (opc.) / 11/22 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-van/precios-y-versiones.html",
+      "cargoVolumeLitres": 4300
+    },
+    {
+      "name": "Comfort L2 doble cabina · 5 plazas",
+      "price": "46.422 € (ref.)",
+      "priceValue": 46422,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "122 CV (90 kW)",
+      "range": "288 km WLTP",
+      "rangeValue": 288,
+      "accel": "12,3 s",
+      "weightKg": null,
+      "weightText": "No confirmado",
+      "trunk": 2100,
+      "trunkText": "2,1 m³",
+      "frunkText": "No dispone",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,910 × 1,860 × 1,854 m",
+      "charging": "80 kW CC (opc.) / 11/22 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-van/precios-y-versiones.html",
+      "cargoVolumeLitres": 2100
+    },
+    {
+      "name": "Premium L1 · 2 plazas",
+      "price": "46.846 € (ref.)",
+      "priceValue": 46846,
+      "battery": "45 kWh útiles",
+      "batteryType": "NMC",
+      "power": "122 CV (90 kW)",
+      "range": "278 km WLTP",
+      "rangeValue": 278,
+      "accel": "11,6 s",
+      "weightKg": 1683,
+      "weightText": "1.683 kg (ref.)",
+      "trunk": 3300,
+      "trunkText": "3,3 m³",
+      "frunkText": "No dispone",
+      "seats": 2,
+      "seatsText": "2",
+      "dimensions": "4,488 × 1,860 × 1,864 m",
+      "charging": "80 kW CC / 22 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.nissan.es/vehiculos/nuevos-vehiculos/townstar-van/precios-y-versiones.html",
+      "cargoVolumeLitres": 3300
+    }
+  ],
+  "videos": [
+    {
+      "title": "Buscar vídeos en YouTube",
+      "url": "https://www.youtube.com/results?search_query=Nissan+Townstar+Furg%C3%B3n+El%C3%A9ctrica+prueba",
+      "thumb": "img/cars/nissan-townstar-furgon-electrico/nissan_townstar_furgon_01.webp"
+    },
+    {
+      "title": "Electricos.eu en Instagram",
+      "url": "https://www.instagram.com/electricos.eu/"
+    },
+    {
+      "title": "Electricos.eu en TikTok",
+      "url": "https://www.tiktok.com/@electricoseu"
+    }
+  ],
+  "images": [
+    "img/cars/nissan-townstar-furgon-electrico/nissan_townstar_furgon_01.webp",
+    "img/cars/nissan-townstar-furgon-electrico/nissan_townstar_furgon_02.webp",
+    "img/cars/nissan-townstar-furgon-electrico/nissan_townstar_furgon_03.webp",
+    "img/cars/nissan-townstar-furgon-electrico/nissan_townstar_furgon_04.webp",
+    "img/cars/nissan-townstar-furgon-electrico/nissan_townstar_furgon_05.webp",
+    "img/cars/nissan-townstar-furgon-electrico/nissan_townstar_furgon_06.webp",
+    "img/cars/nissan-townstar-furgon-electrico/nissan_townstar_furgon_07.webp",
+    "img/cars/nissan-townstar-furgon-electrico/nissan_townstar_furgon_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/nissan-townstar-furgon-electrico/nissan_townstar_furgon_01.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-4f60d19762f291f452ebdcefa80ff171",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    },
+    {
+      "path": "/img/cars/nissan-townstar-furgon-electrico/nissan_townstar_furgon_02.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-4f60d19762f291f452ebdcefa81005c6",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    },
+    {
+      "path": "/img/cars/nissan-townstar-furgon-electrico/nissan_townstar_furgon_03.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-4f60d19762f291f452ebdcefa80ffe4e",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    },
+    {
+      "path": "/img/cars/nissan-townstar-furgon-electrico/nissan_townstar_furgon_04.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-4f60d19762f291f452ebdcefa810261c",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    },
+    {
+      "path": "/img/cars/nissan-townstar-furgon-electrico/nissan_townstar_furgon_05.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-4f60d19762f291f452ebdcefa8105ee8",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    },
+    {
+      "path": "/img/cars/nissan-townstar-furgon-electrico/nissan_townstar_furgon_06.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-4f60d19762f291f452ebdcefa81035a1",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    },
+    {
+      "path": "/img/cars/nissan-townstar-furgon-electrico/nissan_townstar_furgon_07.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-4f60d19762f291f452ebdcefa80f9e09",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    },
+    {
+      "path": "/img/cars/nissan-townstar-furgon-electrico/nissan_townstar_furgon_08.webp",
+      "author": "Nissan Deutschland",
+      "source": "https://germany.nissannews.com/de-DE/photos/photo-9cd833c24c8642e8989dd68277257ea3",
+      "license": "Material de prensa · uso editorial",
+      "licenseUrl": "https://germany.nissannews.com/de-DE/germany-copyright"
+    }
+  ],
+  "photoSources": [
+    "https://germany.nissannews.com/de-DE/photos/photo-4f60d19762f291f452ebdcefa80ff171",
+    "https://germany.nissannews.com/de-DE/photos/photo-4f60d19762f291f452ebdcefa81005c6",
+    "https://germany.nissannews.com/de-DE/photos/photo-4f60d19762f291f452ebdcefa80ffe4e",
+    "https://germany.nissannews.com/de-DE/photos/photo-4f60d19762f291f452ebdcefa810261c",
+    "https://germany.nissannews.com/de-DE/photos/photo-4f60d19762f291f452ebdcefa8105ee8",
+    "https://germany.nissannews.com/de-DE/photos/photo-4f60d19762f291f452ebdcefa81035a1",
+    "https://germany.nissannews.com/de-DE/photos/photo-4f60d19762f291f452ebdcefa80f9e09",
+    "https://germany.nissannews.com/de-DE/photos/photo-9cd833c24c8642e8989dd68277257ea3"
+  ],
+  "galleryNote": "Imágenes de la versión L1."
 }
 ];
