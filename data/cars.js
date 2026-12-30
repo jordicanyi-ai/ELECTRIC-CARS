@@ -67853,5 +67853,314 @@ const carsData = [
       "url": "https://www.tiktok.com/@electricoseu"
     }
   ]
+},
+{
+  "id": 280,
+  "brand": "Kia",
+  "model": "e-Niro",
+  "brandSlug": "kia",
+  "slug": "kia-niro-ev",
+  "type": "SUV compacto",
+  "launchYear": 2022,
+  "discontinued": true,
+  "brandInfo": {
+    "logo": "img/brands/kia.png",
+    "group": "Hyundai Motor Group",
+    "relation": "Marca del grupo",
+    "note": "Kia es un fabricante surcoreano que forma parte de Hyundai Motor Group."
+  },
+  "countryOrigin": "Corea del Sur",
+  "automotiveGroup": "Hyundai Motor Group",
+  "priceMin": 45440,
+  "priceMax": 51240,
+  "priceText": "45.440–51.240 € (PVP histórico)",
+  "priceInfo": {
+    "includesVat": true,
+    "includesAid": false,
+    "note": "Tarifa española de marzo de 2025, IVA incluido y sin descuentos. Modelo descatalogado.",
+    "source": "https://www.km77.com/coches/kia/niro/2022/estandar/electrico/niro-electrico/datos/equipamiento"
+  },
+  "minRangeVal": 460,
+  "maxRangeVal": 460,
+  "rangeText": "460 km WLTP",
+  "batteryText": "64,8 kWh",
+  "batteryType": "NMC",
+  "powerText": "204 CV (150 kW)",
+  "trunk": 475,
+  "trunkText": "475 L / 1.392 L con asientos abatidos",
+  "frunk": 20,
+  "frunkText": "20 L",
+  "seats": 5,
+  "seatsText": "5",
+  "acceleration": "7,8 s",
+  "dimensions": "4,420 × 1,825 × 1,570 m",
+  "charging": "80 kW CC · 11 kW CA",
+  "weightKg": 1682,
+  "weightText": "1.682–1.739 kg",
+  "description": "La segunda generación del Kia e-Niro combinó un SUV compacto de cinco plazas con 460 km de autonomía homologada y un motor delantero de 204 CV. La batería de 64,8 kWh, el maletero de 475 litros y su interior espacioso lo convierten en una alternativa interesante de ocasión. La versión eléctrica dejó de comercializarse como modelo nuevo en 2026.",
+  "highlights": [
+    "460 km de autonomía WLTP.",
+    "475 litros de maletero y 20 litros adicionales bajo el capó.",
+    "Potencia de 204 CV, con 255 Nm de par."
+  ],
+  "considerations": [
+    "La recarga rápida tarda alrededor de 43–45 minutos del 10 al 80 %.",
+    "La bomba de calor y la carga V2L dependen del acabado.",
+    "Al comprar una unidad usada, conviene comprobar el estado de la batería y la garantía restante."
+  ],
+  "idealFor": [
+    "Uso diario",
+    "Familias",
+    "Desplazamientos interurbanos"
+  ],
+  "chargingInfo": {
+    "dcMax": "80 kW",
+    "acMax": "11 kW",
+    "fastChargeText": "10–80 % en 43–45 min",
+    "connector": "Tipo 2 / CCS2"
+  },
+  "warranty": {
+    "vehicle": "7 años / 150.000 km",
+    "battery": "MY26: 8 años / 160.000 km",
+    "capacity": "70 % mínimo (80 % durante 5 años / 100.000 km)"
+  },
+  "colors": [
+    {
+      "name": "Clear White",
+      "hex": "#F5F5F3"
+    },
+    {
+      "name": "Snow White Pearl",
+      "hex": "#F0EFEA"
+    },
+    {
+      "name": "Aurora Black Pearl",
+      "hex": "#202020"
+    },
+    {
+      "name": "Interstellar Gray",
+      "hex": "#64696D"
+    },
+    {
+      "name": "Runway Red",
+      "hex": "#A91F2A"
+    },
+    {
+      "name": "Mineral Blue",
+      "hex": "#42718C"
+    },
+    {
+      "name": "Steel Gray",
+      "hex": "#969A9D"
+    },
+    {
+      "name": "Cityscape Green",
+      "hex": "#485B4D"
+    }
+  ],
+  "colorSources": [
+    "https://eu-www.kia.com/content/dam/kwcms/kme/es/es/assets/contents/catalogos/niro/enero-2026/Kia-Niro-MY26-catalogo.pdf"
+  ],
+  "brandUrl": "https://www.kia.com/es/quiero-un-kia/configurador/",
+  "dataStatus": {
+    "checkedAt": "30/12/2026",
+    "status": "Modelo descatalogado; gama histórica española.",
+    "publicNote": "Tarifa histórica de marzo de 2025; garantía según fecha de matriculación."
+  },
+  "buyerNote": "Tarifa histórica de marzo de 2025; garantía según fecha de matriculación.",
+  "galleryNote": "El equipamiento puede variar según la versión.",
+  "sources": [
+    "https://eu-www.kia.com/content/dam/kwcms/kme/es/es/assets/contents/catalogos/niro/enero-2026/Kia-Niro-MY26-catalogo.pdf",
+    "https://press.kia.com/es/es/home/notas-de-prensa/press-releases/2022/el-nuevo-kia-niro-impulsa-la-movilidad-sostenible.html",
+    "https://www.km77.com/coches/kia/niro/2022/estandar/electrico/e-niro-drive/datos",
+    "https://kwp2.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/battery_info/battery_info.pdf",
+    "https://www.kia.com/es/quiero-un-kia/configurador/",
+    "https://www.km77.com/coches/kia/niro/2022/estandar/electrico/niro-electrico/datos/equipamiento",
+    "https://www.km77.com/coches/kia/niro/2022/estandar/electrico/e-niro-drive/datos/equipamiento",
+    "https://www.km77.com/coches/kia/niro/2022/estandar/electrico/e-niro-winter-edition-150-kw-204-cv-65-kwh/datos/equipamiento",
+    "https://www.km77.com/coches/kia/niro/2022/estandar/electrico/e-niro-emotion/datos/equipamiento"
+  ],
+  "technicalNotes": {
+    "price": "Cuatro acabados documentados en km77, tarifa 03/2025 con descuento oficial 0 €; catálogo España enero 2026 documenta Winter Edition. No se afirma que la tarifa sea la última.",
+    "weight": "Masa en orden de marcha según catálogo Kia España 2026, intervalo por equipamiento.",
+    "trunk": "475 litros traseros y 20 litros delanteros separados; 495 litros es suma, no maletero trasero.",
+    "battery": "Química NCM según ficha Kia Korea 2026 exacto vehículo 64,8 kWh.",
+    "warranty": "Condiciones de capacidad MY26; no se presume retroactivas para unidades previas."
+  },
+  "images": [
+    "img/cars/kia-niro-ev/kia_niro_ev_01.webp",
+    "img/cars/kia-niro-ev/kia_niro_ev_02.webp",
+    "img/cars/kia-niro-ev/kia_niro_ev_03.webp",
+    "img/cars/kia-niro-ev/kia_niro_ev_04.webp",
+    "img/cars/kia-niro-ev/kia_niro_ev_05.webp",
+    "img/cars/kia-niro-ev/kia_niro_ev_06.webp",
+    "img/cars/kia-niro-ev/kia_niro_ev_07.webp",
+    "img/cars/kia-niro-ev/kia_niro_ev_08.webp"
+  ],
+  "photoCredits": [
+    {
+      "path": "/img/cars/kia-niro-ev/kia_niro_ev_01.webp",
+      "author": "© Kia Sweden AB",
+      "source": "https://www.mynewsdesk.com/se/kia/images/kia-niro-001-3600x2400-2472056",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/kia/images/kia-niro-001-3600x2400-2472056"
+    },
+    {
+      "path": "/img/cars/kia-niro-ev/kia_niro_ev_02.webp",
+      "author": "© Kia Sweden AB",
+      "source": "https://www.mynewsdesk.com/se/kia/images/kia-niro-003-3600x2400-2472061",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/kia/images/kia-niro-003-3600x2400-2472061"
+    },
+    {
+      "path": "/img/cars/kia-niro-ev/kia_niro_ev_03.webp",
+      "author": "© Kia Sweden AB",
+      "source": "https://www.mynewsdesk.com/se/kia/images/kia-niro-002-3600x2400-2472064",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/kia/images/kia-niro-002-3600x2400-2472064"
+    },
+    {
+      "path": "/img/cars/kia-niro-ev/kia_niro_ev_04.webp",
+      "author": "© Kia Sweden AB",
+      "source": "https://www.mynewsdesk.com/se/kia/images/kia-niro-007-3600x2400-2472076",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/kia/images/kia-niro-007-3600x2400-2472076"
+    },
+    {
+      "path": "/img/cars/kia-niro-ev/kia_niro_ev_05.webp",
+      "author": "© Kia Sweden AB",
+      "source": "https://www.mynewsdesk.com/se/kia/images/kia-niro-008-3600x2400-2472079",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/kia/images/kia-niro-008-3600x2400-2472079"
+    },
+    {
+      "path": "/img/cars/kia-niro-ev/kia_niro_ev_06.webp",
+      "author": "© Kia Sweden AB",
+      "source": "https://www.mynewsdesk.com/se/kia/images/kia-niro-016-3600x2400-2472073",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/kia/images/kia-niro-016-3600x2400-2472073"
+    },
+    {
+      "path": "/img/cars/kia-niro-ev/kia_niro_ev_07.webp",
+      "author": "© Kia Sweden AB",
+      "source": "https://www.mynewsdesk.com/se/kia/images/kia-niro-018-3600x2400-2472067",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/kia/images/kia-niro-018-3600x2400-2472067"
+    },
+    {
+      "path": "/img/cars/kia-niro-ev/kia_niro_ev_08.webp",
+      "author": "© Kia Sweden AB",
+      "source": "https://www.mynewsdesk.com/se/kia/images/print-3600x2400-niro-pr-2-2473070",
+      "license": "Uso editorial autorizado (Medieanvändning)",
+      "licenseUrl": "https://www.mynewsdesk.com/se/kia/images/print-3600x2400-niro-pr-2-2473070"
+    }
+  ],
+  "photoSources": [
+    "https://www.mynewsdesk.com/se/kia/images/kia-niro-001-3600x2400-2472056",
+    "https://www.mynewsdesk.com/se/kia/images/kia-niro-003-3600x2400-2472061",
+    "https://www.mynewsdesk.com/se/kia/images/kia-niro-002-3600x2400-2472064",
+    "https://www.mynewsdesk.com/se/kia/images/kia-niro-007-3600x2400-2472076",
+    "https://www.mynewsdesk.com/se/kia/images/kia-niro-008-3600x2400-2472079",
+    "https://www.mynewsdesk.com/se/kia/images/kia-niro-016-3600x2400-2472073",
+    "https://www.mynewsdesk.com/se/kia/images/kia-niro-018-3600x2400-2472067",
+    "https://www.mynewsdesk.com/se/kia/images/print-3600x2400-niro-pr-2-2473070"
+  ],
+  "trims": [
+    {
+      "name": "Concept",
+      "price": "45.440 € (histórico)",
+      "priceValue": 45440,
+      "battery": "64,8 kWh",
+      "batteryType": "NMC",
+      "power": "204 CV (150 kW)",
+      "range": "460 km WLTP",
+      "rangeValue": 460,
+      "accel": "7,8 s",
+      "weightKg": 1682,
+      "weightText": "1.682–1.739 kg (según equipamiento)",
+      "trunk": 475,
+      "trunkText": "475 L / 1.392 L con asientos abatidos",
+      "frunkText": "20 L",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,420 × 1,825 × 1,570 m",
+      "charging": "80 kW CC / 11 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.km77.com/coches/kia/niro/2022/estandar/electrico/niro-electrico/datos/equipamiento"
+    },
+    {
+      "name": "Drive",
+      "price": "48.240 € (histórico)",
+      "priceValue": 48240,
+      "battery": "64,8 kWh",
+      "batteryType": "NMC",
+      "power": "204 CV (150 kW)",
+      "range": "460 km WLTP",
+      "rangeValue": 460,
+      "accel": "7,8 s",
+      "weightKg": 1682,
+      "weightText": "1.682–1.739 kg (según equipamiento)",
+      "trunk": 475,
+      "trunkText": "475 L / 1.392 L con asientos abatidos",
+      "frunkText": "20 L",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,420 × 1,825 × 1,570 m",
+      "charging": "80 kW CC / 11 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.km77.com/coches/kia/niro/2022/estandar/electrico/e-niro-drive/datos/equipamiento"
+    },
+    {
+      "name": "Winter Edition",
+      "price": "48.265 € (histórico)",
+      "priceValue": 48265,
+      "battery": "64,8 kWh",
+      "batteryType": "NMC",
+      "power": "204 CV (150 kW)",
+      "range": "460 km WLTP",
+      "rangeValue": 460,
+      "accel": "7,8 s",
+      "weightKg": 1682,
+      "weightText": "1.682–1.739 kg (según equipamiento)",
+      "trunk": 475,
+      "trunkText": "475 L / 1.392 L con asientos abatidos",
+      "frunkText": "20 L",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,420 × 1,825 × 1,570 m",
+      "charging": "80 kW CC / 11 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.km77.com/coches/kia/niro/2022/estandar/electrico/e-niro-winter-edition-150-kw-204-cv-65-kwh/datos/equipamiento"
+    },
+    {
+      "name": "Emotion",
+      "price": "51.240 € (histórico)",
+      "priceValue": 51240,
+      "battery": "64,8 kWh",
+      "batteryType": "NMC",
+      "power": "204 CV (150 kW)",
+      "range": "460 km WLTP",
+      "rangeValue": 460,
+      "accel": "7,8 s",
+      "weightKg": 1682,
+      "weightText": "1.682–1.739 kg (según equipamiento)",
+      "trunk": 475,
+      "trunkText": "475 L / 1.392 L con asientos abatidos",
+      "frunkText": "20 L",
+      "seats": 5,
+      "seatsText": "5",
+      "dimensions": "4,420 × 1,825 × 1,570 m",
+      "charging": "80 kW CC / 11 kW CA",
+      "traction": "Tracción delantera",
+      "source": "https://www.km77.com/coches/kia/niro/2022/estandar/electrico/e-niro-emotion/datos/equipamiento"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Kia e-Niro — vídeos y pruebas",
+      "url": "https://www.youtube.com/results?search_query=Kia+e-Niro+2022+prueba+Espa%C3%B1a",
+      "thumb": "img/cars/kia-niro-ev/kia_niro_ev_01.webp"
+    }
+  ]
 }
 ];
